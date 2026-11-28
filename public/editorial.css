@@ -1999,6 +1999,91 @@ html:has(body.editorial) {
   padding: 5px 11px;
 }
 
+/* Masked rows card: the hero file card as a real table (role list pages).
+   Dots are typed into the HTML; nothing real is hidden with CSS. */
+.editorial .ed-maskcard {
+  max-width: 760px;
+}
+.editorial .ed-maskcard-scroll {
+  overflow-x: auto;
+}
+.editorial .ed-maskcard table {
+  width: 100%;
+  min-width: 0;
+  border-collapse: collapse;
+}
+.editorial .ed-maskcard th,
+.editorial .ed-maskcard td {
+  width: auto;
+  background: transparent;
+}
+.editorial .ed-maskcard thead th {
+  text-align: left;
+  padding: 14px 20px 6px;
+  font: 600 0.68rem/1.3 "JetBrains Mono", "JetBrains Mono Fallback", monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #5c7264;
+}
+.editorial .ed-maskcard thead th:last-child,
+.editorial .ed-maskcard .ed-mask-email {
+  text-align: right;
+}
+.editorial .ed-maskcard tbody td {
+  padding: 12px 20px;
+  border-bottom: 1px solid #edf2ee;
+  vertical-align: middle;
+}
+.editorial .ed-maskcard tbody tr:last-child td {
+  border-bottom: 0;
+}
+.editorial .ed-mask-person {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.editorial .ed-maskcard .ed-mask-person strong {
+  display: block;
+  white-space: normal;
+  letter-spacing: 0.02em;
+}
+.editorial .ed-mask-person small {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.75rem;
+  color: #5c7264;
+}
+.editorial .ed-mask-email {
+  font-size: 0.8125rem;
+  color: #5c7264;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .editorial .ed-maskcard thead {
+    display: none;
+  }
+  .editorial .ed-maskcard table,
+  .editorial .ed-maskcard tbody,
+  .editorial .ed-maskcard tr,
+  .editorial .ed-maskcard td {
+    display: block;
+  }
+  .editorial .ed-maskcard tbody td {
+    padding: 12px 16px 2px;
+    border-bottom: 0;
+  }
+  .editorial .ed-maskcard tbody td.ed-mask-email {
+    padding: 2px 16px 12px 62px;
+    text-align: left;
+    border-bottom: 1px solid #edf2ee;
+  }
+  .editorial .ed-maskcard tbody tr:last-child td.ed-mask-email {
+    border-bottom: 0;
+  }
+}
+
 /* Benefit strip under the hero (homepage hero-proof style) */
 .editorial .ed-strip {
   display: grid;

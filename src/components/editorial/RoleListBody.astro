@@ -11,6 +11,9 @@ import InlineLinks from "./InlineLinks.astro";
 
 const { role } = Astro.props;
 const sampleVisible = role.sample.rows.length > 0;
+const PREVIEW_INTRO =
+  "Here is how rows are laid out in the file, using the kinds of titles and industries a brief can ask for. Names and emails are masked. Ask for a free sample built to your ICP to review full rows from your own audience.";
+const avatarClasses = ["a0", "a1", "a2"];
 ---
 
 <Hero
@@ -122,6 +125,60 @@ const sampleVisible = role.sample.rows.length > 0;
   </div>
 </section>
 
+{role.preview && (
+  <section class="ed-section" aria-labelledby="role-preview">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FILE PREVIEW</p>
+          <h2 id="role-preview">{role.preview.heading}</h2>
+        </div>
+        <p>{PREVIEW_INTRO}</p>
+      </div>
+      <div class="ed-filecard ed-maskcard">
+        <div class="ed-filecard-bar">
+          <span class="ed-file-symbol" aria-hidden="true">▤</span>
+          <div>
+            <strong>{role.preview.fileName}</strong>
+            <span>Row layout preview</span>
+          </div>
+          <span class="ed-file-menu" aria-hidden="true">•••</span>
+        </div>
+        <div class="ed-maskcard-scroll" role="region" aria-label={`${role.preview.fileName} row layout preview`} tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Name and title</th>
+                <th scope="col">Email</th>
+              </tr>
+            </thead>
+            <tbody class="ed-filecard-rows">
+              {role.preview.rows.map(([initials, name, detail, email], i) => (
+                <tr>
+                  <td>
+                    <div class="ed-mask-person">
+                      <span class={`avatar ${avatarClasses[i % 3]}`} aria-hidden="true">{initials}</span>
+                      <div>
+                        <strong>{name}</strong>
+                        <small>{detail}</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="ed-mask-email">{email}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div class="ed-filecard-chips">
+          <span>LinkedIn URLs</span>
+          <span>Business email field</span>
+        </div>
+      </div>
+    </div>
+  </section>
+)}
+
 <section class="ed-section ed-tint" aria-labelledby="role-titles">
   <div class="ed-wrap">
     <div class="ed-section-head">
@@ -187,6 +244,39 @@ const sampleVisible = role.sample.rows.length > 0;
           <p><InlineLinks text={text} /></p>
         ))}
       </div>
+    </div>
+  </section>
+)}
+
+{role.briefProblems && (
+  <section class="ed-section" aria-labelledby="role-brief-problems">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BRIEF CHECKLIST</p>
+          <h2 id="role-brief-problems">{role.briefProblems.heading}</h2>
+        </div>
+        <p>{role.briefProblems.intro}</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label={role.briefProblems.heading} tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Problem</th>
+              <th scope="col">What to put in your brief</th>
+            </tr>
+          </thead>
+          <tbody>
+            {role.briefProblems.rows.map(([problem, fix]) => (
+              <tr>
+                <th scope="row">{problem}</th>
+                <td data-label="What to put in your brief">{fix}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p><InlineLinks text={role.briefProblems.close} /></p>
     </div>
   </section>
 )}
@@ -292,6 +382,43 @@ const sampleVisible = role.sample.rows.length > 0;
   </div>
 </section>
 
+{role.costPerContact && (
+  <section class="ed-section" aria-labelledby="role-cost">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">COST PER CONTACT</p>
+          <h2 id="role-cost">{role.costPerContact.heading}</h2>
+        </div>
+        <p>{role.costPerContact.lead}</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label={role.costPerContact.heading} tabindex="0">
+        <table class="ed-table ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Package</th>
+              <th scope="col">Price, paid once</th>
+              <th scope="col">Per 1,000</th>
+              <th scope="col">Per contact</th>
+            </tr>
+          </thead>
+          <tbody>
+            {role.costPerContact.rows.map(([pack, price, per1000, perContact]) => (
+              <tr>
+                <th scope="row">{pack}</th>
+                <td data-label="Price, paid once">{price}</td>
+                <td data-label="Per 1,000">{per1000}</td>
+                <td data-label="Per contact">{perContact}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p><InlineLinks text={role.costPerContact.close} /></p>
+    </div>
+  </section>
+)}
+
 <section class="ed-section" aria-labelledby="role-prebuilt">
   <div class="ed-wrap">
     <div class="ed-section-head">
@@ -331,6 +458,22 @@ const sampleVisible = role.sample.rows.length > 0;
     <p><InlineLinks text={role.prebuilt.close} /></p>
   </div>
 </section>
+
+{role.whereToGet && (
+  <section class="ed-section" aria-labelledby="role-where">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHERE TO BUY</p>
+        <h2 id="role-where">{role.whereToGet.heading}</h2>
+      </div>
+      <div>
+        {role.whereToGet.paragraphs.map((text) => (
+          <p><InlineLinks text={text} /></p>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
 
 <section class="ed-section ed-tint" aria-labelledby="role-buyers">
   <div class="ed-wrap">

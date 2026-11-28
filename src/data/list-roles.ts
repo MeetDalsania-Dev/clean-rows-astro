@@ -47,6 +47,14 @@ export interface RolePage {
   closing: { heading: string; body: string; crossLink: string };
   /** Optional section for secondary search terms, shown after the count section. */
   extra?: { kicker: string; heading: string; paragraphs: string[] };
+  /** Optional masked row layout card, shown after the fields section. Rows: initials, masked name, title · industry, masked email. */
+  preview?: { heading: string; fileName: string; rows: [string, string, string, string][] };
+  /** Optional brief checklist table, shown after the extra section. */
+  briefProblems?: { heading: string; intro: string; rows: [string, string][]; close: string };
+  /** Optional cost per contact table, shown after the packages section. */
+  costPerContact?: { heading: string; lead: string; rows: [string, string, string, string][]; close: string };
+  /** Optional where to buy section, shown after the prebuilt comparison. */
+  whereToGet?: { heading: string; paragraphs: string[] };
   serviceSchema: Record<string, unknown>;
   related: [string, string, string][];
 }
@@ -424,6 +432,9 @@ rolePages.push({
     ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
     ["Is a CEO mailing list the same as a CEO email list?", "Mostly yes. Both are files of company leaders with contact details, but a mailing list can also mean postal addresses. Our CEO email list has verified business emails, LinkedIn URLs and company details, with mobiles marked where we find them."],
     ["Can I get chief executive officer emails for one industry only?", "Yes. Industry is part of the brief, along with company size and locations."],
+    ["How do I find out who the CEO of a company is?", "Check the company’s own website first, usually the about, leadership or press page. Public company filings and the leader’s LinkedIn profile can also show who holds the role today. At small companies the title may be Founder, Owner or Managing Director instead of CEO, so include those titles in your brief."],
+    ["What subject line works for emailing a CEO?", "A short subject line that names one concrete topic from the CEO’s own business works well. Refer to something real, such as a new market, a hiring push or a product launch. Avoid hype and fake reply prefixes. Test two versions on a small batch before you send to everyone."],
+    ["Can I import a CEO email list into my CRM?", "Yes. Your list arrives as a CSV or Google Sheet file with names, titles, emails and company details in columns. A CSV imports into most CRMs and outreach tools, so map each column to the matching field before you upload."],
   ],
   closing: {
     heading: "Get a CEO sample built to your brief",
@@ -439,6 +450,17 @@ rolePages.push({
     ]
   },
 
+  preview: {
+    heading: "How a CEO list row is laid out",
+    fileName: "ceo_email_list.csv",
+    rows: [
+      ["RK", "R•••• K•••••", "Chief Executive Officer · Software", "r•••••@••••••.com"],
+      ["SL", "S•••• L•••••", "Founder and CEO · Logistics", "s•••••@••••••.com"],
+      ["MT", "M•••• T•••••", "Managing Director · Industrial machinery", "m•••••@••••••.com"],
+      ["PD", "P•••• D•••••", "Owner · Marketing services", "p•••••@••••••.com"],
+      ["NB", "N•••• B•••••", "Cofounder and CEO · Healthcare services", "n•••••@••••••.com"],
+    ],
+  },
   serviceSchema: serviceSchema(
     "CEO email list",
     "CEO and founder email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -629,7 +651,7 @@ rolePages.push({
     rows: [
       ["CM", "CMO, Chief Marketing Officer"],
       ["VM", "VP of Marketing"],
-      ["MK", "Marketing Director, Director of Marketing"],
+      ["MK", "Marketing Director"],
     ],
     chips: ["Verified emails", "LinkedIn profiles"],
   },
@@ -722,6 +744,9 @@ rolePages.push({
     ["Do you include tech stack data?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Every row has the standard contact and company fields listed above."],
     ["Is there a CMO email database I can search myself?", "Not with Clean Rows. We do not sell database access; we research a CMO list to your brief and deliver the finished file. 10,000 contacts cost $199, paid once, with no seats."],
     ["Can one list mix CMOs, Marketing Directors and Marketing Managers?", "Yes. You choose which titles count in the brief and we agree the title map before research starts. Each row shows the exact job title, so you can split the file by level in your outreach tool."],
+    ["Can I filter a marketing directors email list by industry and company size?", "Yes. Set industries, employee bands, locations and marketing titles in your brief, along with any companies to leave out. The list is researched to those filters."],
+    ["Does the list include marketing agencies?", "That is your choice. Tell us in the brief whether you sell to in house marketing teams, to marketing agencies or to both. Name the agency industries to include or leave out. The list is researched to that rule."],
+    ["How do I use a marketing directors email list?", "Import it into your CRM or outreach tool, then split it by title and company type before you send. Give CMOs, Directors and Managers their own message if they sit in the same file. Start with a small batch and watch bounces and replies. Remove anyone who opts out."],
   ],
   closing: {
     heading: "Get a Marketing Director sample built to your brief",
@@ -738,6 +763,27 @@ rolePages.push({
     ]
   },
 
+  preview: {
+    heading: "How a marketing director list row is laid out",
+    fileName: "marketing_director_email_list.csv",
+    rows: [
+      ["HV", "H•••• V•••••", "Chief Marketing Officer · Software", "h•••••@••••••.com"],
+      ["CA", "C•••• A•••••", "VP of Marketing · Financial services", "c•••••@••••••.com"],
+      ["BF", "B•••• F•••••", "Marketing Director · Healthcare services", "b•••••@••••••.com"],
+      ["YM", "Y•••• M•••••", "Head of Growth · Retail", "y•••••@••••••.com"],
+      ["GO", "G•••• O•••••", "Director of Demand Generation · IT services", "g•••••@••••••.com"],
+    ],
+  },
+  costPerContact: {
+    heading: "What a marketing directors email list costs per contact",
+    lead: "10,000 Marketing Director contacts cost $199, paid once, which is about 2 cents a contact. The 50,000 package costs less per contact.",
+    rows: [
+      ["10,000 contacts", "$199", "$19.90", "About 2 cents"],
+      ["50,000 contacts", "$799", "$15.98", "About 1.6 cents"],
+      ["100,000 or more", "Custom quote", "Quoted", "Quoted"],
+    ],
+    close: "There are no seats and no credits. To weigh this against a plan, see [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
+  },
   serviceSchema: serviceSchema(
     "Marketing Director email list",
     "Marketing Director email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -778,7 +824,7 @@ rolePages.push({
     rows: [
       ["CF", "CFO, Chief Financial Officer"],
       ["VF", "VP of Finance"],
-      ["FD", "Finance Director, Director of Finance"],
+      ["FD", "Finance Director"],
     ],
     chips: ["Verified emails", "LinkedIn profiles"],
   },
@@ -870,6 +916,9 @@ rolePages.push({
     ["Do you include tech stack data?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Every row has the standard contact and company fields listed above."],
     ["Can I get a hospital CFO email list?", "Yes. Add hospitals or health systems to your brief, along with company size and location. We build the list to those filters. The free sample shows rows built to your brief."],
     ["Is a CFO email database different from a CFO email list?", "A database is a platform you search yourself, usually on a subscription with seats. Our chief financial officer email list is a finished file built to your brief and paid once: 10,000 contacts for $199."],
+    ["Do private companies have CFOs?", "Many do, but not all. At smaller private companies a Finance Director, Head of Finance or Controller may hold the top finance job. Sometimes the owner handles finance. List every title that counts for you in the brief so those companies are not missed."],
+    ["What information should a CFO email list include?", "It should include first and last name, exact job title, company and a verified business email. Clean Rows fields also cover company domain, company phone, personal and company LinkedIn URLs, company size, industry and location. A mobile appears on roughly 50 to 60 percent of rows and each one is marked."],
+    ["Is a bought CFO email list ready for outreach?", "That depends on how the list was built, so check a sample before you send. See whether the titles and companies match your brief and ask how the emails were checked. Clean Rows checks business emails with two verification tools, a person reviews each list and duplicates are removed. Your campaign still needs honest sender details and a working opt out."],
   ],
   closing: {
     heading: "Get a CFO sample built to your brief",
@@ -886,6 +935,24 @@ rolePages.push({
     ]
   },
 
+  preview: {
+    heading: "How a CFO list row is laid out",
+    fileName: "cfo_email_list.csv",
+    rows: [
+      ["JM", "J•••• M•••••", "Chief Financial Officer · Software", "j•••••@••••••.com"],
+      ["AR", "A•••• R•••••", "VP of Finance · Logistics", "a•••••@••••••.com"],
+      ["KS", "K•••• S•••••", "Finance Director · Industrial machinery", "k•••••@••••••.com"],
+      ["TN", "T•••• N•••••", "Head of Finance · Marketing services", "t•••••@••••••.com"],
+      ["LP", "L•••• P•••••", "Financial Controller · Building products", "l•••••@••••••.com"],
+    ],
+  },
+  whereToGet: {
+    heading: "Where to get a CFO email list",
+    paragraphs: [
+      "You can get a CFO email list as a finished file built to your brief or from a data platform. Clean Rows builds the file for you: 10,000 contacts for $199, paid once.",
+      "Credits and finished lists are different products, so compare what you receive as well as the price.",
+    ],
+  },
   serviceSchema: serviceSchema(
     "CFO email list",
     "CFO email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -1161,11 +1228,35 @@ rolePages.push({
     ["How do you verify CIO emails?", "Every business email is checked with two separate verification tools. A person then reviews titles and companies against your brief before the file is delivered."],
     ["Can I see a sample of the CIO list first?", "Yes. Send your IT brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
     ["Is it legal to email CIOs?", "Emailing business contacts from public B2B sources is allowed in most places when you follow the outreach rules. Use honest sender details, include a working opt out and honor every removal request; in the UK and EU, GDPR also applies. This is general information, not legal advice."],
+    ["Do CIO contacts include phone numbers?", "Yes. The fields include the company phone, plus a mobile where we find one. Expect a mobile on roughly 50 to 60 percent of rows, with each one marked."],
+    ["Can I get a hospital CIO email list?", "Yes. Add hospitals or health systems to your brief with the IT titles, company size and locations you want. We build the list to those filters. Use the free sample to check the titles first."],
+    ["Why not buy a general C suite list?", "You can, but a general C suite list also holds leaders who may have no say in IT purchases. A CIO list stays with the IT titles you choose, such as CIO, VP of IT, IT Director and Head of IT. That keeps your IT message with people whose job it fits."],
   ],
   closing: {
     heading: "Get a CIO sample built to your brief",
     body: "Send the IT titles, industries, company size and locations you want. We deliver a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to engineering leaders as well? See the [CTO email list](/lists/cto-email-list). Need finance sign off too? See the [CFO email list](/lists/cfo-email-list).",
+  },
+  preview: {
+    heading: "How a CIO list row is laid out",
+    fileName: "cio_email_list.csv",
+    rows: [
+      ["DH", "D•••• H•••••", "Chief Information Officer · Healthcare services", "d•••••@••••••.com"],
+      ["MC", "M•••• C•••••", "VP of IT · Financial services", "m•••••@••••••.com"],
+      ["SW", "S•••• W•••••", "IT Director · Food and beverage", "s•••••@••••••.com"],
+      ["RG", "R•••• G•••••", "Head of IT · Retail", "r•••••@••••••.com"],
+      ["EJ", "E•••• J•••••", "Director of IT Operations · Logistics", "e•••••@••••••.com"],
+    ],
+  },
+  costPerContact: {
+    heading: "What a CIO email list costs per contact",
+    lead: "10,000 CIO and IT leader contacts cost $199, paid once, which is about 2 cents a contact. The 50,000 package costs less per contact.",
+    rows: [
+      ["10,000 contacts", "$199", "$19.90", "About 2 cents"],
+      ["50,000 contacts", "$799", "$15.98", "About 1.6 cents"],
+      ["100,000 or more", "Custom quote", "Quoted", "Quoted"],
+    ],
+    close: "There are no seats and no credits. To weigh this against a plan, see [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   serviceSchema: serviceSchema(
     "CIO email list",
@@ -1450,11 +1541,37 @@ rolePages.push({
     ["Can I get contacts for several plants at one company?", "Yes. Ask for one contact per site and we look for the plant manager at each location the company lists."],
     ["How do you verify the emails?", "We run every business email through two separate verification tools. A person then checks titles, companies and sub sectors against your brief before delivery."],
     ["Can I try a manufacturing list before I buy?", "Yes. Send your sub sectors, company size and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
+    ["What information comes with each manufacturing contact?", "The fields are first and last name, exact job title, company, domain and a verified business email. They also include company phone, personal and company LinkedIn URLs, company size, industry and location. A mobile appears on roughly 50 to 60 percent of rows and each one is marked."],
+    ["How often is the manufacturing contact data updated?", "Your list is researched to your brief when you order it. Two email verification tools check the business emails. A person then reviews the list and duplicates are removed."],
+    ["Is it legal to buy a manufacturing email list?", "Buying business contact data from public B2B sources is legal in most places and the rules cover how you email people. Check the rules where your prospects are, use honest sender details and include a working opt out. We use public B2B sources only and honor removal requests. This is general information, not legal advice."],
   ],
   closing: {
     heading: "Get a manufacturing list sample built to your brief",
     body: "Send the sub sectors, company size, locations and roles you want. A free sample reaches you within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the owner or the top of the company? See the [CEO email list](/lists/ceo-email-list). Need finance approval too? See the [CFO email list](/lists/cfo-email-list).",
+  },
+  preview: {
+    heading: "How a manufacturing list row is laid out",
+    fileName: "manufacturing_email_list.csv",
+    rows: [
+      ["WE", "W•••• E•••••", "Plant Manager · Food and beverage", "w•••••@••••••.com"],
+      ["FS", "F•••• S•••••", "VP Operations · Industrial machinery", "f•••••@••••••.com"],
+      ["OT", "O•••• T•••••", "Head of Procurement · Metal fabrication", "o•••••@••••••.com"],
+      ["VK", "V•••• K•••••", "Supply Chain Director · Plastics and rubber", "v•••••@••••••.com"],
+      ["IR", "I•••• R•••••", "Owner · Packaging", "i•••••@••••••.com"],
+    ],
+  },
+  briefProblems: {
+    heading: "Manufacturing list problems to solve in your brief",
+    intro: "A broad brief can fill a file with the wrong companies or roles. Write these points down so research starts in the right place.",
+    rows: [
+      ["Distributors mixed in with producers", "Say you want companies that make products themselves and whether distributors go in a separate group"],
+      ["Sub sectors that have no use for your product", "The sub sectors to include and any to leave out"],
+      ["The wrong function for your offer", "The roles you sell to, such as plant, operations, procurement, supply chain, quality or ownership"],
+      ["One contact where several sites matter", "One contact per site or several per company"],
+      ["Accounts you already have", "Customers, open deals and domains to exclude"],
+    ],
+    close: "Send those answers with company size and locations, then check the free sample before you pay. 10,000 contacts cost $199, paid once. If the delivered list misses your brief, we rebuild it free or refund you.",
   },
   serviceSchema: serviceSchema(
     "Manufacturing industry email list",
