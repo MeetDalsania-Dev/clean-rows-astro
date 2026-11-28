@@ -13,7 +13,7 @@ These rules apply to every session that touches copy, pages or marketing content
 - No hyphens, en dashes or em dashes. No Oxford comma. No comma directly before "and" or "or".
 - No hype words: best, ultimate, #1, revolutionary, game changing, world class, cutting edge, unlock, supercharge.
 - No unprovable claims: no accuracy percentages, client counts, testimonials, awards, "we tested", "most popular".
-- No fixed database size or typical build size; the count is confirmed for the buyer's ICP before payment.
+- No fixed database size or typical build size. Never say the count or availability is confirmed before payment, never promise an exact count and never describe how short builds are billed.
 - Lead with 10,000 contacts for $199. Never lead titles or headings with $25. No small numbers as proof of scale. The free sample size (100) may appear only in CTA buttons, the Contact component, the homepage, /free-sample, the legal pages (/terms and /refund) and llms.txt. Never in titles, headings, hero copy or body copy of other pages.
 - Never label examples or sample rows as fictional or illustrative.
 - Never use target countries as a selling point.

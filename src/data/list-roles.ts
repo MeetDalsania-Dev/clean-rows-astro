@@ -107,7 +107,7 @@ const fieldsIntro =
 const PREBUILT_ROWS: [string, string, string][] = [
   ["When is the data gathered?", "Before you buy, on the seller's own refresh schedule", "For your order, after you brief us"],
   ["Who decides which titles count?", "The seller's title rules", "You, agreed with us before research"],
-  ["How many contacts?", "A fixed total for the whole file", "The exact count for your ICP, confirmed before payment"],
+  ["How many contacts?", "A fixed total for the whole file", "Every list is built fresh to your ICP"],
   ["How do you filter?", "By the seller's categories", "Industry, company size, location, seniority, target accounts and exclusions"],
   ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
   ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
@@ -137,15 +137,14 @@ const filterRows = (seniority: string, size: string): [string, string][] => [
 ];
 
 const CALC_LINE =
-  "[Estimate the size of your list with our calculator](/calculator), then send us the brief to confirm the exact count.";
+  "[Estimate the size of your list with our calculator](/calculator), then send us the brief.";
 
 const COUNT_P2 =
-  "We confirm the exact count for your ICP before you pay. If your market holds fewer matching leaders than the package you picked, we tell you at that point and suggest the package that fits.";
+  "Every list is built fresh to your ICP.";
 
 
 const builtSteps = (step1: [string, string]): [string, string][] => [
   step1,
-  ["Count and price", "We confirm the exact count and price for your ICP before you pay."],
   ["Research", "We research every row fresh from [public B2B sources](/data-sources): LinkedIn, company websites, public directories and public filings."],
   ["Email verification", "Each email passes two verification tools."],
   ["Deduplication", "Duplicate people and rows are removed."],
@@ -264,10 +263,10 @@ rolePages.push({
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a VP of Sales email list?", "A VP of Sales email list is a file of sales leaders with names, exact titles, verified business emails and company details. Sales teams and agencies use it for cold email, calls and LinkedIn outreach to the people who own the sales number. Clean Rows builds each list fresh to the buyer's ICP."],
-    ["Where can I buy a VP of Sales email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows you send your ICP and we confirm the exact count and price. Then you get 10,000 contacts for $199 within 24 hours."],
+    ["Where can I buy a VP of Sales email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. 10,000 contacts cost $199 and arrive within 24 hours."],
     ["How much does a VP of Sales email list cost?", "At Clean Rows, 10,000 VP of Sales contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
     ["Is it legal to buy a VP of Sales email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
-    ["How many VPs of Sales will my list have?", "That depends on your ICP, so we confirm the exact count before you pay. We build every list fresh rather than selling one fixed file. If your market holds fewer matching leaders than your package, we tell you before payment."],
+    ["How many VPs of Sales will my list have?", "That depends on your ICP. We build every list fresh rather than selling one fixed file."],
     ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
     ["How do you verify the emails?", "Every email is checked with two separate verification tools, then a person reviews the whole list before delivery. Duplicates are removed before the file reaches you."],
     ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
@@ -283,7 +282,7 @@ rolePages.push({
   ],
   closing: {
     heading: "Get a VP of Sales sample built to your brief",
-    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours, then confirm the count and price for your full list. No card, no call and no signup.",
+    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the top of the company instead? See our [CEO and founder email lists](/lists/ceo-email-list). Need another role, such as VP of Operations? We build it as a [custom lead list to your brief](/services/custom-lists).",
   },  extra: {
     "kicker": "VP EMAIL LIST",
@@ -415,7 +414,7 @@ rolePages.push({
     ["What format do CEO email addresses use?", "Most business addresses follow the company's pattern, such as first name at domain or first name dot last name at domain. Small companies often use the first name only. Always verify a guessed address before you send to protect your sender reputation."],
     ["Is it legal to buy a CEO email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
     ["How much does a CEO email list cost?", "At Clean Rows, 10,000 CEO contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["How many CEOs will my list have?", "That depends on your ICP, so we confirm the exact count before you pay. Most companies have one CEO, so the count follows the number of matching companies plus any founders you add. If your market holds fewer leaders than your package, we tell you before payment."],
+    ["How many CEOs will my list have?", "That depends on your ICP. Most companies have one CEO, so the count follows the number of matching companies plus any founders you add."],
     ["Can I get more than one leader per company?", "Yes. Choose the most senior leader only or every founder still in the business. The rule is set in your brief, not assumed."],
     ["Can former or fractional CEOs be left out?", "Yes. Former, fractional, interim and advisory titles are left out unless you ask for them. The human review checks that the rule held before delivery."],
     ["Can I get a CEO email list as a PDF?", "We deliver a CSV or Google Sheet, not a PDF. Both import straight into a CRM or outreach tool, which a PDF cannot do."],
@@ -424,11 +423,11 @@ rolePages.push({
     ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you agree before payment is the standard we check against, so titles, industries, company size and locations must match it."],
     ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
     ["Is a CEO mailing list the same as a CEO email list?", "Mostly yes. Both are files of company leaders with contact details, but a mailing list can also mean postal addresses. Our CEO email list has verified business emails, LinkedIn URLs and company details, with mobiles marked where we find them."],
-    ["Can I get chief executive officer emails for one industry only?", "Yes. Industry is part of the brief, along with company size and locations. We confirm the count for that slice before you pay, so you know what the file will hold."],
+    ["Can I get chief executive officer emails for one industry only?", "Yes. Industry is part of the brief, along with company size and locations."],
   ],
   closing: {
     heading: "Get a CEO sample built to your brief",
-    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours, then confirm the count and price for your full list. No card, no call and no signup.",
+    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the person who runs daily operations? See the [general managers email list](/lists/general-managers-email-list). Need a role that is not here? We build it as a [custom lead list to your brief](/services/custom-lists).",
   },  extra: {
     "kicker": "CEO EMAIL DATABASE",
@@ -555,10 +554,10 @@ rolePages.push({
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is an HR Director email list?", "An HR Director email list is a file of HR leaders, such as HR Directors, Heads of People and CHROs, with verified business emails, titles and company details. Recruiters, HR tech companies and agencies use it to reach the people who own hiring and people budgets. Clean Rows builds each list fresh to the buyer's ICP."],
-    ["Where can I buy an HR Director email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows you send your ICP and we confirm the exact count and price. Then you get 10,000 contacts for $199 within 24 hours."],
+    ["Where can I buy an HR Director email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. 10,000 contacts cost $199 and arrive within 24 hours."],
     ["How much does an HR Director email list cost?", "At Clean Rows, 10,000 HR Director contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
     ["Is it legal to buy an HR Director email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
-    ["How many HR Directors will my list have?", "That depends on your ICP, so we confirm the exact count before you pay. We build every list fresh rather than selling one fixed file. If your market holds fewer matching leaders than your package, we tell you before payment."],
+    ["How many HR Directors will my list have?", "That depends on your ICP. We build every list fresh rather than selling one fixed file."],
     ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
     ["How do you verify the emails?", "Every email is checked with two separate verification tools, then a person reviews the whole list before delivery. Duplicates are removed before the file reaches you."],
     ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
@@ -566,18 +565,18 @@ rolePages.push({
     ["Should I contact the HR Director or Talent Acquisition?", "Contact Talent Acquisition when you sell recruiting services or hiring tools, since they own the hiring process. Contact the HR Director for HR software, benefits, training or policy work. You can include both in one brief."],
     ["Who reports to the HR Director?", "Usually HR Managers and HR Business Partners, plus teams for Talent Acquisition, Learning and Development, Payroll and Benefits. At larger companies the HR Director reports to a CHRO or Chief People Officer. That makes the HR Director the right first contact for anything that changes how the whole HR team works."],
     ["How do I find an HR Director's email address?", "For one company, check the website, the careers page and the person's LinkedIn profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of HR leaders, a list built to your ICP saves days of research. Clean Rows delivers 10,000 verified contacts in 24 hours."],
-    ["Where can I find an HR email list?", "You can buy an HR email list from a list seller or a data platform. You can also have one built to your ICP by a list building service like Clean Rows. We confirm the exact count and price for your brief before you pay. 10,000 HR contacts cost $199."],
+    ["Where can I find an HR email list?", "You can buy an HR email list from a list seller or a data platform. You can also have one built to your ICP by a list building service like Clean Rows. 10,000 HR contacts cost $199."],
     ["How do I contact HR through email?", "Write to a named HR leader with a short subject line that says why you are writing and one clear ask. If you are a job seeker or an employee, use the company's careers page or internal HR channels instead; our lists are for B2B outreach to HR teams as buyers."],
     ["Can I get a list of companies with HR contact details?", "Yes. Every row pairs the company name, domain and HQ phone with a named HR leader's verified business email and LinkedIn profile. Mobile numbers are added where found and marked per row."],
     ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
     ["Can I get a free sample first?", "Yes. Send your brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
     ["Do you include tech stack data?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Every row has the standard contact and company fields listed above."],
-    ["Can I get a CHRO email list?", "Yes. Add CHRO, Chief People Officer and VP of HR to the titles in your brief. We can deliver them on their own or alongside HR Directors. We confirm the count before you pay."],
+    ["Can I get a CHRO email list?", "Yes. Add CHRO, Chief People Officer and VP of HR to the titles in your brief. We can deliver them on their own or alongside HR Directors."],
     ["What is in an HR email database from Clean Rows?", "Each row has the name, exact job title, company, domain, verified business email, company HQ phone, LinkedIn URLs, company size, industry and location. Mobiles are found for roughly 50 to 60 percent of rows and marked."],
   ],
   closing: {
     heading: "Get an HR Director sample built to your brief",
-    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours, then confirm the count and price for your full list. No card, no call and no signup.",
+    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to sales or company leaders too? See our [VP of Sales email list](/lists/vp-of-sales-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
   },  extra: {
     "kicker": "CHRO AND HR EXECUTIVES",
@@ -705,10 +704,10 @@ rolePages.push({
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a Marketing Director email list?", "A Marketing Director email list is a file of marketing leaders, such as CMOs, VPs of Marketing and Marketing Directors, with verified business emails, titles and company details. Agencies, martech companies and media sellers use it to reach the people who own marketing budgets. Clean Rows builds each list fresh to the buyer's ICP."],
-    ["Where can I buy a Marketing Director email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows you send your ICP and we confirm the exact count and price. Then you get 10,000 contacts for $199 within 24 hours."],
+    ["Where can I buy a Marketing Director email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. 10,000 contacts cost $199 and arrive within 24 hours."],
     ["How much does a Marketing Director email list cost?", "At Clean Rows, 10,000 Marketing Director contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
     ["Is it legal to buy a Marketing Director email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
-    ["How many Marketing Directors will my list have?", "That depends on your ICP, so we confirm the exact count before you pay. We build every list fresh rather than selling one fixed file. If your market holds fewer matching leaders than your package, we tell you before payment."],
+    ["How many Marketing Directors will my list have?", "That depends on your ICP. We build every list fresh rather than selling one fixed file."],
     ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
     ["How do you verify the emails?", "Every email is checked with two separate verification tools, then a person reviews the whole list before delivery. Duplicates are removed before the file reaches you."],
     ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
@@ -726,7 +725,7 @@ rolePages.push({
   ],
   closing: {
     heading: "Get a Marketing Director sample built to your brief",
-    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours, then confirm the count and price for your full list. No card, no call and no signup.",
+    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to sales leaders as well? See our [VP of Sales email list](/lists/vp-of-sales-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
   },  extra: {
     "kicker": "MANAGERS AND CMOS",
@@ -854,10 +853,10 @@ rolePages.push({
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a CFO email list?", "A CFO email list is a file of finance leaders, such as CFOs, VPs of Finance and Finance Directors, with verified business emails, titles and company details. Finance software companies, advisers and agencies use it to reach the people who own budgets and spending decisions. Clean Rows builds each list fresh to the buyer's ICP."],
-    ["Where can I buy a CFO email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows you send your ICP and we confirm the exact count and price. Then you get 10,000 contacts for $199 within 24 hours."],
+    ["Where can I buy a CFO email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. 10,000 contacts cost $199 and arrive within 24 hours."],
     ["How much does a CFO email list cost?", "At Clean Rows, 10,000 CFO contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
     ["Is it legal to buy a CFO email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
-    ["How many CFOs will my list have?", "That depends on your ICP, so we confirm the exact count before you pay. We build every list fresh rather than selling one fixed file. If your market holds fewer matching leaders than your package, we tell you before payment."],
+    ["How many CFOs will my list have?", "That depends on your ICP. We build every list fresh rather than selling one fixed file."],
     ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
     ["How do you verify the emails?", "Every email is checked with two separate verification tools, then a person reviews the whole list before delivery. Duplicates are removed before the file reaches you."],
     ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
@@ -869,12 +868,12 @@ rolePages.push({
     ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
     ["Can I get a free sample first?", "Yes. Send your brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
     ["Do you include tech stack data?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Every row has the standard contact and company fields listed above."],
-    ["Can I get a hospital CFO email list?", "Yes. Add hospitals or health systems to your brief, along with company size and location. We build the list to those filters. We confirm the count before you pay. The free sample shows rows built to your brief."],
+    ["Can I get a hospital CFO email list?", "Yes. Add hospitals or health systems to your brief, along with company size and location. We build the list to those filters. The free sample shows rows built to your brief."],
     ["Is a CFO email database different from a CFO email list?", "A database is a platform you search yourself, usually on a subscription with seats. Our chief financial officer email list is a finished file built to your brief and paid once: 10,000 contacts for $199."],
   ],
   closing: {
     heading: "Get a CFO sample built to your brief",
-    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours, then confirm the count and price for your full list. No card, no call and no signup.",
+    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
   },  extra: {
     "kicker": "HOSPITAL AND HEALTHCARE CFOS",
@@ -1002,10 +1001,10 @@ rolePages.push({
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a CTO email list?", "A CTO email list is a file of technology leaders, such as CTOs, VPs of Engineering and IT Directors, with verified business emails, titles and company details. Developer tool companies, IT services firms and agencies use it to reach the people who approve technical spend. Clean Rows builds each list fresh to the buyer's ICP."],
-    ["Where can I buy a CTO email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows you send your ICP and we confirm the exact count and price. Then you get 10,000 contacts for $199 within 24 hours."],
+    ["Where can I buy a CTO email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. 10,000 contacts cost $199 and arrive within 24 hours."],
     ["How much does a CTO email list cost?", "At Clean Rows, 10,000 CTO contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
     ["Is it legal to buy a CTO email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
-    ["How many CTOs will my list have?", "That depends on your ICP, so we confirm the exact count before you pay. We build every list fresh rather than selling one fixed file. If your market holds fewer matching leaders than your package, we tell you before payment."],
+    ["How many CTOs will my list have?", "That depends on your ICP. We build every list fresh rather than selling one fixed file."],
     ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
     ["How do you verify the emails?", "Every email is checked with two separate verification tools, then a person reviews the whole list before delivery. Duplicates are removed before the file reaches you."],
     ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
@@ -1013,14 +1012,14 @@ rolePages.push({
     ["Should I contact the CTO or the CIO?", "Contact the CTO at software companies, where the CTO owns the product and engineering team. Contact the CIO or IT Director at other companies, where they own internal systems and IT vendors. You can include both and let the company type decide."],
     ["Who reports to the CTO?", "Usually the VP of Engineering, engineering managers, architects and the heads of DevOps, data and security. At startups the CTO may still write code and lead a small team directly. The CTO reports to the CEO."],
     ["How do I find a CTO's email address?", "For one company, check the website, the engineering blog and the CTO's LinkedIn or GitHub profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of technology leaders, a list built to your ICP saves days of research. Clean Rows delivers 10,000 verified contacts in 24 hours."],
-    ["Can I get CTOs at startups only?", "Yes. Set company size bands in your brief, for example 10 to 50 staff. Then choose whether cofounders who hold the CTO title count. We confirm the exact count before you pay."],
+    ["Can I get CTOs at startups only?", "Yes. Set company size bands in your brief, for example 10 to 50 staff. Then choose whether cofounders who hold the CTO title count."],
     ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
     ["Can I get a free sample first?", "Yes. Send your brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
     ["Can I filter CTOs by the technology their company uses?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Filter by industry, company size, location and title instead, then read each company's engineering blog or job posts before you write."],
   ],
   closing: {
     heading: "Get a CTO sample built to your brief",
-    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours, then confirm the count and price for your full list. No card, no call and no signup.",
+    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the whole IT buying group? See the [IT decision makers email list](/lists/it-decision-makers-email-list). Selling to the engineers on their team? See the [software engineers email list](/lists/software-engineers-email-list). Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
   },
   serviceSchema: serviceSchema(
@@ -1157,7 +1156,7 @@ rolePages.push({
     ["What is the difference between a CIO list and a CTO list?", "A CIO runs internal IT for the whole company, so they buy infrastructure, security tools and business systems. A CTO usually leads engineering at a software company and buys tools for the product team. If you sell to IT departments, start with the CIO list; if you sell to developers, see the CTO list."],
     ["Can a CIO email list include other IT leaders?", "Yes. Add VPs of IT, IT Directors, Heads of IT and security or infrastructure heads to the same brief. We agree the title map before research, so the file only holds the IT roles you want."],
     ["How much does a CIO email list cost?", "10,000 CIO and IT leader contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Can you target IT Directors at mid sized companies only?", "Yes. Set employee bands in the brief (for example 200 to 1,000) and choose IT Director as the title. We confirm the exact count for that slice before you pay."],
+    ["Can you target IT Directors at mid sized companies only?", "Yes. Set employee bands in the brief (for example 200 to 1,000) and choose IT Director as the title."],
     ["Do you include CISOs?", "Only if you ask for them. Security leaders can sit in the same file as CIOs and IT Directors. They can also go in a separate order if you run a security campaign."],
     ["How do you verify CIO emails?", "Every business email is checked with two separate verification tools. A person then reviews titles and companies against your brief before the file is delivered."],
     ["Can I see a sample of the CIO list first?", "Yes. Send your IT brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
@@ -1165,7 +1164,7 @@ rolePages.push({
   ],
   closing: {
     heading: "Get a CIO sample built to your brief",
-    body: "Send the IT titles, industries, company size and locations you want. We deliver a free sample within 24 hours, then confirm the count and price for the full list. No card, no call and no signup.",
+    body: "Send the IT titles, industries, company size and locations you want. We deliver a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to engineering leaders as well? See the [CTO email list](/lists/cto-email-list). Need finance sign off too? See the [CFO email list](/lists/cfo-email-list).",
   },
   serviceSchema: serviceSchema(
@@ -1310,7 +1309,7 @@ rolePages.push({
   ],
   closing: {
     heading: "Get a lawyers email list sample built to your brief",
-    body: "Send the practice areas, firm sizes, locations and roles you want. Your free sample arrives within 24 hours. After that we confirm the count and price for the full list, with no card, no call and no signup.",
+    body: "Send the practice areas, firm sizes, locations and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
     crossLink: "Selling to accounting firms too? See the [accountants email list](/lists/accountants-email-list). Selling to the owners of small firms in any field? See the [small business email list](/lists/business-owners-email-list).",
   },
   serviceSchema: serviceSchema(
@@ -1448,13 +1447,13 @@ rolePages.push({
     ["Do you separate manufacturers from distributors?", "Yes. Industry codes often mix producers with wholesalers and resellers, so a person checks whether each company makes products itself. Tell us if you want distributors included as a separate group."],
     ["Who should I contact at a manufacturer?", "Contact the plant manager for anything used on the production floor and procurement for materials, parts and supplies. Contact the operations director or owner for larger purchases that affect every site. You can include all of them in one brief."],
     ["How much does a manufacturing email list cost?", "10,000 manufacturing contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Can I get contacts for several plants at one company?", "Yes. Ask for one contact per site and we look for the plant manager at each location the company lists. Coverage depends on what each company publishes, so we confirm the count before you pay."],
+    ["Can I get contacts for several plants at one company?", "Yes. Ask for one contact per site and we look for the plant manager at each location the company lists."],
     ["How do you verify the emails?", "We run every business email through two separate verification tools. A person then checks titles, companies and sub sectors against your brief before delivery."],
     ["Can I try a manufacturing list before I buy?", "Yes. Send your sub sectors, company size and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
   ],
   closing: {
     heading: "Get a manufacturing list sample built to your brief",
-    body: "Send the sub sectors, company size, locations and roles you want. A free sample reaches you within 24 hours and we confirm the full count and price after you review it. No card, no call and no signup.",
+    body: "Send the sub sectors, company size, locations and roles you want. A free sample reaches you within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the owner or the top of the company? See the [CEO email list](/lists/ceo-email-list). Need finance approval too? See the [CFO email list](/lists/cfo-email-list).",
   },
   serviceSchema: serviceSchema(
@@ -1598,7 +1597,7 @@ rolePages.push({
   ],
   closing: {
     heading: "Get an accountants email list sample built to your brief",
-    body: "Send the firm sizes, services, locations and roles you want. We send a free sample within 24 hours, then quote the exact count and price for the full list. No card, no call and no signup.",
+    body: "Send the firm sizes, services, locations and roles you want. We send a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to finance leaders inside companies? See the [CFO email list](/lists/cfo-email-list). Selling to other professional firms? See the [lawyers email list](/lists/law-firms-email-list).",
   },
   serviceSchema: serviceSchema(
@@ -1742,7 +1741,7 @@ rolePages.push({
   ],
   closing: {
     heading: "Get a small business email list sample built to your brief",
-    body: "Send the business types, company size, locations and owner titles you want. You get a free sample within 24 hours. Then we confirm how many owners match and what the full list costs. No card, no call and no signup.",
+    body: "Send the business types, company size, locations and owner titles you want. You get a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the CEOs of larger companies? See the [CEO email list](/lists/ceo-email-list). Selling to the people who run operations? See the [general managers email list](/lists/general-managers-email-list). Selling to online stores? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list).",
   },
   serviceSchema: serviceSchema(
@@ -1880,13 +1879,13 @@ rolePages.push({
     ["Who should I contact at a hotel?", "Contact the general manager for anything used at the property and the director of sales for marketing, booking and event services. Contact the revenue manager for pricing and distribution tools. For chain hotels, add the management group, which often makes the decision."],
     ["Is a hospitality industry email list different from a hotel list?", "Yes. A hotel list covers hotel properties, while a hospitality industry email list can also include hospitality groups, management companies, resorts and serviced apartments. Tell us how wide you want it and we agree the brief before research."],
     ["How much does a hotel email list cost?", "10,000 hotel contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Can I get several contacts at each hotel?", "Yes. Ask for the general manager, director of sales and revenue manager at each property and we look for all three. Coverage depends on what each hotel publishes, so we confirm the count before you pay."],
+    ["Can I get several contacts at each hotel?", "Yes. Ask for the general manager, director of sales and revenue manager at each property and we look for all three."],
     ["How do you verify hotel emails?", "Every business email passes two separate verification tools. A person then checks titles and properties against your brief before delivery."],
     ["Can I get a free sample of a hotel list?", "Yes. Send your property types, sizes, locations and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
   ],
   closing: {
     heading: "Get a hotel email list sample built to your brief",
-    body: "Send the property types, sizes, locations and hotel roles you want. We build a free sample within 24 hours and then confirm the count and price for every property in your brief. No card, no call and no signup.",
+    body: "Send the property types, sizes, locations and hotel roles you want. We build a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to small hospitality businesses too? See the [small business email list](/lists/business-owners-email-list). Selling to marketing leaders at hotel groups? See the [marketing directors email list](/lists/marketing-director-email-list).",
   },
   serviceSchema: serviceSchema(
@@ -2020,7 +2019,7 @@ rolePages.push({
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a retail industry email list?", "A retail industry email list is a file of decision makers at retailers, such as owners, directors of stores, buyers and ecommerce heads, with verified business emails and company details. Brands, wholesalers and retail software companies use it for outreach. Clean Rows builds each list fresh to the categories and store counts you choose."],
-    ["Can I filter retailers by store count?", "Yes. Choose single store retailers, small chains or larger chains and we check each retailer's store locator or website for the count. Coverage depends on what each retailer publishes, so we confirm the total before you pay."],
+    ["Can I filter retailers by store count?", "Yes. Choose single store retailers, small chains or larger chains and we check each retailer's store locator or website for the count."],
     ["Can I reach retail buyers for my products?", "Yes. Ask for merchandising heads, buying directors and category managers in your product category. Larger chains usually have a buyer per category, while smaller retailers leave buying to the owner."],
     ["Do you include online only retailers?", "Yes, if you ask for them. Choose store based retailers, online only retailers or both. For stores built on Shopify, see the Shopify store owners email list."],
     ["How much does a retail industry email list cost?", "10,000 retail contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
@@ -2030,7 +2029,7 @@ rolePages.push({
   ],
   closing: {
     heading: "Get a retail industry email list sample built to your brief",
-    body: "Send the categories, store counts, channels and roles you want. A free sample arrives within 24 hours, then we confirm the count and price for the full list. No card, no call and no signup.",
+    body: "Send the categories, store counts, channels and roles you want. A free sample arrives within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to online stores on Shopify? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to local shop owners? See the [small business email list](/lists/business-owners-email-list).",
   },
   serviceSchema: serviceSchema(
@@ -2165,17 +2164,17 @@ rolePages.push({
   faqs: [
     ["What is a banking industry email list?", "A banking industry email list is a file of decision makers at banks and credit unions, such as executives, branch managers and compliance, risk and IT leaders, with verified business emails and institution details. Banking software vendors, compliance firms and consultants use it for outreach. Clean Rows researches each list fresh to the institution types and sizes you choose."],
     ["Do you include credit unions?", "Yes. Choose credit unions, banks or both in your brief. Credit unions often have smaller teams, so the CEO or a senior manager may cover several roles."],
-    ["Can I target compliance and risk officers only?", "Yes. Ask for Chief Compliance Officers, BSA Officers and Chief Risk Officers and we leave other roles out. We confirm the count for that slice before you pay."],
+    ["Can I target compliance and risk officers only?", "Yes. Ask for Chief Compliance Officers, BSA Officers and Chief Risk Officers and we leave other roles out."],
     ["Is a banking email list the same as a fintech list?", "No. A banking email list covers banks and credit unions that hold deposits, while a fintech list covers technology companies that build financial products. If you sell to both, the fintech companies email list can sit in the same order."],
     ["How much does a banking industry email list cost?", "10,000 banking contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Can I get branch managers for every branch?", "Yes. Ask for one contact per branch and we look for the manager at each branch the institution lists. Coverage depends on what each institution publishes, so we confirm the count first."],
+    ["Can I get branch managers for every branch?", "Yes. Ask for one contact per branch and we look for the manager at each branch the institution lists."],
     ["How do you verify banking contacts?", "Each business email passes two separate verification tools. A person then checks titles, institutions and locations against your brief before delivery."],
     ["Can I see a free sample of a banking list?", "Yes. Send your institution types, sizes, locations and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
     ["Is it legal to email bank executives?", "Emailing bank leaders at their work address is allowed in most places when you follow the outreach rules. Identify yourself honestly, give a working opt out and act on every removal request; GDPR also applies in the UK and EU. This is general information, not legal advice."],
   ],
   closing: {
     heading: "Get a banking industry email list sample built to your brief",
-    body: "Send the institution types, sizes, locations and roles you want. We deliver a free sample within 24 hours and then confirm the count and price for the full list. No card, no call and no signup.",
+    body: "Send the institution types, sizes, locations and roles you want. We deliver a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to fintech companies too? See the [fintech companies email list](/lists/fintech). Selling to finance leaders outside banking? See the [CFO email list](/lists/cfo-email-list).",
   },
   serviceSchema: serviceSchema(
@@ -2311,15 +2310,15 @@ rolePages.push({
     ["What is a general managers email list?", "A general managers email list is a file of general managers, COOs and operations leaders with names, exact titles, verified business emails and company details. Operations software companies and B2B service providers use it to reach the people who run the business day to day. Clean Rows builds each list fresh to the industries and company sizes you choose."],
     ["Should I contact the general manager or the CEO?", "Contact the general manager for anything used in daily operations, such as services, equipment or operations software. Contact the CEO for company wide decisions or when the company is small enough that the CEO runs operations. You can include both in one brief."],
     ["Can I get an operations directors email list too?", "Yes. Add Operations Directors, VPs of Operations and COOs to the same brief and we agree the title map before research. Many buyers order both levels together."],
-    ["Can I get the operating manager for each of my target accounts?", "Yes. Send your company names or domains and we find the person who runs operations at each one. We confirm how many accounts we can match before you pay."],
+    ["Can I get the operating manager for each of my target accounts?", "Yes. Send your company names or domains and we find the person who runs operations at each one."],
     ["How much does a general managers email list cost?", "10,000 general manager contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Can I get one general manager per site?", "Yes. Ask for one contact per site and we look for the general manager at each location the company lists. Coverage depends on what each company publishes, so we confirm the count first."],
+    ["Can I get one general manager per site?", "Yes. Ask for one contact per site and we look for the general manager at each location the company lists."],
     ["How do you verify the emails?", "Every business email goes through two separate verification tools. A person then checks titles, companies and sites against your brief before delivery."],
     ["Can I get a free sample first?", "Yes. Send your industries, company size, locations and titles and we deliver a free sample within 24 hours. No card, no call and no signup."],
   ],
   closing: {
     heading: "Get a general managers email list sample built to your brief",
-    body: "Send the industries, company size, locations and operations titles you want. Your free sample arrives within 24 hours, then we confirm the count and price for the full list. No card, no call and no signup.",
+    body: "Send the industries, company size, locations and operations titles you want. Your free sample arrives within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the CEO as well? See the [CEO email list](/lists/ceo-email-list). Selling to owners of small companies? See the [small business email list](/lists/business-owners-email-list).",
   },
   serviceSchema: serviceSchema(
@@ -2463,7 +2462,7 @@ rolePages.push({
   ],
   closing: {
     heading: "Get a software engineers email list sample built to your brief",
-    body: "Send the specialties, seniority, company types and locations you want. We deliver a free sample in 24 hours and confirm the count and price for the full engineering list afterwards. No card, no call and no signup.",
+    body: "Send the specialties, seniority, company types and locations you want. We deliver a free sample in 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the person who signs for engineering tools? See the [CTO email list](/lists/cto-email-list). Recruiting? See [B2B lead lists for recruiters](/for/recruitment).",
   },
   serviceSchema: serviceSchema(
@@ -2607,7 +2606,7 @@ rolePages.push({
   ],
   closing: {
     heading: "Get a Shopify store owners email list sample built to your brief",
-    body: "Send the product categories, store sizes, locations and roles you want. You get a free sample within 24 hours and then a confirmed count and price for the full list. No card, no call and no signup.",
+    body: "Send the product categories, store sizes, locations and roles you want. You get a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to retailers with physical stores? See the [retail industry email list](/lists/retail-email-list). Selling to owners of local businesses? See the [small business email list](/lists/business-owners-email-list).",
   },
   serviceSchema: serviceSchema(
@@ -2750,7 +2749,7 @@ rolePages.push({
   ],
   closing: {
     heading: "Get an IT decision makers sample built to your brief",
-    body: "Send the IT roles, industries, company size and locations you want. A free sample built to that brief arrives within 24 hours, then we confirm the count and price for the full list. No card, no call and no signup.",
+    body: "Send the IT roles, industries, company size and locations you want. A free sample built to that brief arrives within 24 hours. No card, no call and no signup.",
     crossLink: "Need only the most senior IT leader at each company? See the [CIO email list](/lists/cio-email-list). Selling to product and engineering teams? See the [CTO email list](/lists/cto-email-list).",
   },
   serviceSchema: serviceSchema(

@@ -39,26 +39,18 @@ const faqs = [
     "Yes. Every paid order comes with an invoice for the amount you pay, so you can keep it for your records or share it with your finance team.",
   ],
   [
-    "What if my ICP has fewer contacts than a package?",
-    "We confirm the count for your ICP before payment. If fewer people match than the volume you had in mind, we tell you the real number first and you decide whether to adjust the brief or order fewer leads.",
-  ],
-  [
     "Can I split one package across clients?",
     "Yes. Splits by client, territory or campaign are agreed in the brief before research starts. Each file can carry the column names your import needs.",
   ],
   [
     "Can I get recurring monthly delivery?",
-    "Yes, on request. Recurring delivery is agreed separately from a one time package: you set the schedule, volume and price in advance. We confirm coverage before each delivery. Standard packages have no automatic renewal.",
+    "Yes, on request. Recurring delivery is agreed separately from a one time package: you set the schedule, volume and price in advance. Standard packages have no automatic renewal.",
   ],
 ];
 const orderSteps: [string, string][] = [
   [
     "Send the brief",
     "Roles, seniority, industries, company sizes and locations, plus named accounts and exclusions. No portal and no onboarding call.",
-  ],
-  [
-    "Count and price confirmed",
-    "We confirm the exact count for your ICP and the price for it, in writing, before you pay. No padded numbers.",
   ],
   [
     "Research and checks",
@@ -126,7 +118,7 @@ const deliveryRows: [string, string][] = [
     sampleNote="Your first sample is free."
     sampleCta="Get a free sample"
     heading="Buy verified B2B email lists by volume, not by seat"
-    description="The same standard field groups across every package. Your targeting, coverage and delivery date are confirmed before payment; narrow audiences and specialist research may need a custom quote."
+    description="The same standard field groups across every package. Your targeting and delivery date are confirmed before payment; narrow audiences and specialist research may need a custom quote."
   />
   <div class="ed-wrap">
     <p class="ed-note"><a class="ed-inline" href="/calculator">Estimate your list size with our calculator</a> before you pick a package.</p>
@@ -142,7 +134,7 @@ const deliveryRows: [string, string][] = [
         </div>
         <p>
           Choosing a package opens a request, it does not charge you or start a
-          subscription. These are the five steps, in order, with the delivery
+          subscription. These are the four steps, in order, with the delivery
           time each list size takes.
         </p>
       </div>
@@ -198,7 +190,6 @@ const deliveryRows: [string, string][] = [
           <h3>Before you pay</h3>
           <ul>
             <li>A free sample, no card and no call</li>
-            <li>The count for your ICP confirmed before payment</li>
             <li>No subscription and no automatic renewal</li>
           </ul>
         </article>
@@ -246,8 +237,6 @@ const deliveryRows: [string, string][] = [
         <article>
           <h3>Confirm before ordering</h3>
           <ul>
-            <li>Coverage for narrow or specialist audiences</li>
-            <li>Phone availability for your market</li>
             <li>Additional research and custom columns</li>
             <li>Per client splits and recurring schedules</li>
             <li>Delivery timing and acceptance criteria</li>
@@ -333,7 +322,7 @@ const deliveryRows: [string, string][] = [
     heading="Choose a package."
     emphasis="Check the fit first."
     closing=""
-    description="Send your audience and intended volume. We’ll confirm coverage, timing and any custom scope before you pay. You can start with a free sample."
+    description="Send your audience and intended volume. We’ll confirm timing and any custom scope before you pay. You can start with a free sample."
   />
   <Related
     items={[
