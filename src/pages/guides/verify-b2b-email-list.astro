@@ -1,0 +1,290 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs = [
+  [
+    "How can I check if an email will bounce?",
+    "You can lower the risk, but you cannot know for certain before you send. Check the syntax, the domain’s mail records and the server’s SMTP reply. Treat catch all and unknown results with care."
+  ],
+  [
+    "Should I double verify a cold email list?",
+    "It is worth doing because a second tool gives another reading of the same address. Keep the rows both tools pass, hold the rows where they disagree and remove the rows both fail. Clean Rows checks every business email with two verification tools before delivery."
+  ],
+  [
+    "Can a verified email still bounce?",
+    "Yes. A check describes the address at the time it ran, while people change jobs and mail settings change afterwards. Some servers also check recipients late, so an early acceptance is not proof."
+  ],
+  [
+    "How do I calculate email bounce rate?",
+    "Divide the number of bounced emails by the number of emails you sent, then multiply by 100. Count permanent and temporary bounces separately so you know which addresses to remove. Track the result for each batch and sending domain."
+  ],
+  [
+    "When should I verify my list again?",
+    "Verify it again before a send if more than a few weeks have passed since the last check. Recheck old CRM exports, paused campaigns and any list where bounces start to rise. Record the check date in the file so you know its age."
+  ]
+];
+
+const articleSchema = {"@context": "https://schema.org", "@type": "Article", "headline": "How to verify a B2B email list before you send", "description": "How to verify a B2B email list: syntax, domain and SMTP checks, catch all handling, why two tools help, when to recheck and a checklist before you send.", "mainEntityOfPage": "https://www.cleanrowsdata.com/guides/verify-b2b-email-list", "author": {"@type": "Organization", "name": "Clean Rows", "url": "https://www.cleanrowsdata.com/"}, "publisher": {"@type": "Organization", "name": "Clean Rows", "url": "https://www.cleanrowsdata.com/"}, "datePublished": "2026-11-28", "dateModified": "2026-11-28"};
+const crumb: [string, string] = ["/guides", "Guides"];
+---
+
+<Layout
+  title="How to Verify a B2B Email List Before You Send | Clean Rows"
+  description="How to verify a B2B email list: syntax, domain and SMTP checks, catch all handling, why two tools help, when to recheck and a checklist before you send."
+  modified="2026-11-28"
+  label="Verify a B2B email list"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[articleSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Verify a B2B email list"
+    title="How to verify a B2B email list before you send"
+    description="To verify a B2B email list, check each address for correct syntax, a domain that can receive mail and the server\u2019s SMTP reply, then hold catch all results apart and remove the failures. Clean Rows, a list building service, checks every business email with two verification tools and a person reviews each list before delivery."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="Read the guide"
+    secondaryHref="#gv-checks"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "CI", title: "CIO" },
+      ],
+      chips: ["Verified emails", "LinkedIn profiles"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="gv-checks">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">EMAIL VERIFICATION GUIDE</p>
+          <h2 id="gv-checks">How to verify a B2B email list in three checks</h2>
+        </div>
+      </div>
+      <p>Run these checks in order. Each one asks a narrower question than the one before.</p>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="How to verify a B2B email list in three checks" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Check</th><th scope="col">Question it answers</th><th scope="col">What it cannot tell you</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Syntax</th><td data-label="Question it answers">Is the address written in a usable form?</td><td data-label="What it cannot tell you">Whether the domain or mailbox exists</td></tr>
+            <tr><th scope="row">Domain</th><td data-label="Question it answers">Can this domain receive mail?</td><td data-label="What it cannot tell you">Whether this mailbox exists</td></tr>
+            <tr><th scope="row">SMTP</th><td data-label="Question it answers">How does the receiving server answer for this address?</td><td data-label="What it cannot tell you">Who reads it or whether your email will reach the inbox</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="ed-subhead">1. Syntax check</h3>
+      <p>The mail standard names a mailbox as a local part, an @ sign and a domain (<a class="ed-inline" href="https://www.rfc-editor.org/rfc/rfc5321.html" rel="noopener">RFC 5321, section 2.3.11</a>, checked November 2026). Look for clear typing errors, such as a missing @ sign or a stray space. Check any fix against the company website so you do not turn a typing error into a guess.</p>
+      <h3 class="ed-subhead">2. Domain check</h3>
+      <p>A sending server first looks for the domain’s MX records. If it finds none, the standard treats the domain itself as the mail host and uses its address record (<a class="ed-inline" href="https://www.rfc-editor.org/rfc/rfc5321.html" rel="noopener">RFC 5321, section 5.1</a>, checked November 2026). A domain can also publish a Null MX record to show that it accepts no mail (<a class="ed-inline" href="https://www.rfc-editor.org/rfc/rfc7505.html" rel="noopener">RFC 7505</a>, checked November 2026).</p>
+      <p>Hold any address whose domain publishes a Null MX or has neither an MX record nor an address record. Look for a typing error or a new company domain before you remove it.</p>
+      <h3 class="ed-subhead">3. SMTP check</h3>
+      <p>SMTP is the protocol mail servers use to pass messages. The sending side names each recipient and the receiving server replies (<a class="ed-inline" href="https://www.rfc-editor.org/rfc/rfc5321.html" rel="noopener">RFC 5321, section 3.3</a>, checked November 2026). A reply that starts with 2 means success, 4 means a temporary failure and 5 means a permanent one (<a class="ed-inline" href="https://www.rfc-editor.org/rfc/rfc5321.html" rel="noopener">RFC 5321, section 4.2.1</a>, checked November 2026).</p>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="SMTP reply codes" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Reply starts with</th><th scope="col">What it tells you</th><th scope="col">What to do</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2</th><td data-label="What it tells you">The server accepted the command</td><td data-label="What to do">Treat it as a pass only if the domain is not catch all</td></tr>
+            <tr><th scope="row">4</th><td data-label="What it tells you">A temporary failure</td><td data-label="What to do">Try again later and leave it out until it passes</td></tr>
+            <tr><th scope="row">5</th><td data-label="What it tells you">A permanent failure</td><td data-label="What to do">Read the full reply to see whether it is about the mailbox, then take the row out of this send</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>A pass at this stage has limits. Some servers do not check recipients until after the message text arrives (<a class="ed-inline" href="https://www.rfc-editor.org/rfc/rfc5321.html" rel="noopener">RFC 5321, section 3.3</a>, checked November 2026). A server operator can also disable the VRFY command, so do not rely on it (<a class="ed-inline" href="https://www.rfc-editor.org/rfc/rfc5321.html" rel="noopener">RFC 5321, section 3.5.2</a>, checked November 2026).</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="gv-catchall">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CATCH ALL DOMAINS</p>
+          <h2 id="gv-catchall">How to handle catch all domains</h2>
+        </div>
+      </div>
+      <p>A catch all address collects mail sent to wrong or missing addresses at a domain (<a class="ed-inline" href="https://support.google.com/a/answer/12943537" rel="noopener">Google Workspace Admin Help</a>, checked November 2026). On a domain set up this way, an accepted reply does not show that the named person has a mailbox. Treat the result as unknown: neither a pass nor a fail.</p>
+      <div class="ed-two-lists ed-one-list">
+        <ul>
+          <li>Label every catch all row so it stays visible in your file</li>
+          <li>Check that the person still holds the role on the company website or LinkedIn</li>
+          <li>Send these rows as a separate small batch so you can read their bounces on their own</li>
+          <li>Pause that batch if bounces start</li>
+          <li>Leave the rows out when your sending domain is new or you cannot watch the results</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="gv-two">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TWO TOOLS</p>
+          <h2 id="gv-two">Why use two verification tools</h2>
+        </div>
+      </div>
+      <p>A second tool gives you another reading of the same address. Where the two disagree, you know the row needs care before it goes into a campaign. Agreement is still not proof. Both tools may rely on the same server replies and neither result shows that the person still holds the job.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="gv-decide">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">DECISION TABLE</p>
+          <h2 id="gv-decide">Decision table: what to do with two results</h2>
+        </div>
+      </div>
+      <p>Run both tools on the same rows. The order of the two results does not matter.</p>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Decision table: what to do with two results" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Result from one tool</th><th scope="col">Result from the other</th><th scope="col">What to do</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Pass</th><td data-label="Result from the other">Pass</td><td data-label="What to do">Keep it, unless you know the domain is catch all</td></tr>
+            <tr><th scope="row">Pass</th><td data-label="Result from the other">Catch all or unknown</td><td data-label="What to do">Hold it. Check the person and company, then use the separate batch</td></tr>
+            <tr><th scope="row">Pass</th><td data-label="Result from the other">Fail</td><td data-label="What to do">Hold it. Check for a typing error or a new domain and run both again later. Leave it out if they still disagree</td></tr>
+            <tr><th scope="row">Catch all or unknown</th><td data-label="Result from the other">Catch all or unknown</td><td data-label="What to do">Use the separate batch or leave it out</td></tr>
+            <tr><th scope="row">Fail</th><td data-label="Result from the other">Catch all or unknown</td><td data-label="What to do">Leave it out</td></tr>
+            <tr><th scope="row">Fail</th><td data-label="Result from the other">Fail</td><td data-label="What to do">Remove it</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="gv-checklist">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CHECKLIST</p>
+          <h2 id="gv-checklist">Step by step checklist before you send</h2>
+        </div>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Step by step checklist before you send" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Step</th><th scope="col">Task</th><th scope="col">Done</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1</th><td data-label="Task">Keep an untouched copy of the original file</td><td data-label="Done"></td></tr>
+            <tr><th scope="row">2</th><td data-label="Task">Remove duplicate people and duplicate addresses</td><td data-label="Done"></td></tr>
+            <tr><th scope="row">3</th><td data-label="Task">Remove everyone on your opt out list and any customers you do not want to email</td><td data-label="Done"></td></tr>
+            <tr><th scope="row">4</th><td data-label="Task">Check syntax and check each fix against the company website</td><td data-label="Done"></td></tr>
+            <tr><th scope="row">5</th><td data-label="Task">Check each domain for mail records and for a Null MX</td><td data-label="Done"></td></tr>
+            <tr><th scope="row">6</th><td data-label="Task">Run two verification tools</td><td data-label="Done"></td></tr>
+            <tr><th scope="row">7</th><td data-label="Task">Label catch all and unknown rows</td><td data-label="Done"></td></tr>
+            <tr><th scope="row">8</th><td data-label="Task">Apply the decision table</td><td data-label="Done"></td></tr>
+            <tr><th scope="row">9</th><td data-label="Task">Spot check job titles and companies against company websites or LinkedIn</td><td data-label="Done"></td></tr>
+            <tr><th scope="row">10</th><td data-label="Task">Add a column with the date of the check</td><td data-label="Done"></td></tr>
+            <tr><th scope="row">11</th><td data-label="Task">Send a small first batch and watch the server replies</td><td data-label="Done"></td></tr>
+            <tr><th scope="row">12</th><td data-label="Task">Remove permanent bounces and opt outs before the next send</td><td data-label="Done"></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>If messages start to bounce or get deferred, Gmail’s guidance is to lower your sending volume until the error rate falls (<a class="ed-inline" href="https://support.google.com/mail/answer/81126?hl=en-EN" rel="noopener">Gmail email sender guidelines</a>, checked November 2026).</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="gv-again">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">RECHECK</p>
+          <h2 id="gv-again">When to verify the list again</h2>
+        </div>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="When to verify the list again" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">What happened</th><th scope="col">What to do</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">More than a few weeks have passed since the last check</th><td data-label="What to do">Verify again before you send</td></tr>
+            <tr><th scope="row">You found an old CRM export</th><td data-label="What to do">Verify it and check job titles before any send</td></tr>
+            <tr><th scope="row">A campaign has been paused</th><td data-label="What to do">Recheck the unsent rows</td></tr>
+            <tr><th scope="row">Bounces start to rise</th><td data-label="What to do">Pause, recheck the remaining rows and find the cause</td></tr>
+            <tr><th scope="row">A company renamed, merged or changed domain</th><td data-label="What to do">Check the people and addresses at that company</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Contact data ages as people and companies change. Read <a class="ed-inline" href="/blog/b2b-data-decay">how B2B data decays</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="gv-permission">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">NOT PERMISSION</p>
+          <h2 id="gv-permission">Verification is not permission</h2>
+        </div>
+      </div>
+      <p>A pass does not mean the person wants your email. Gmail’s guidelines, written for mail to personal Gmail accounts, ask senders to make sure recipients opt in (<a class="ed-inline" href="https://support.google.com/mail/answer/81126?hl=en-EN" rel="noopener">Gmail email sender guidelines</a>, checked November 2026). Read the rules of your sending tool and mailbox provider. Check the email laws that apply where your recipients are too, starting with <a class="ed-inline" href="/guides/buying-email-lists-legal">whether buying an email list is legal</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="gv-us">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CLEAN ROWS</p>
+          <h2 id="gv-us">How Clean Rows checks a list</h2>
+        </div>
+      </div>
+      <p>Clean Rows builds each lead list fresh to your ICP from public B2B sources. Every business email goes through two verification tools, duplicates are removed and a person reviews the list. You get 10,000 contacts for $199, paid once, as a CSV or Google Sheet file. See <a class="ed-inline" href="/whats-in-the-file">what is in the file</a>, <a class="ed-inline" href="/data-sources">where the data comes from</a> and <a class="ed-inline" href="/pricing">pricing</a>. If the list misses the agreed brief, you get a free rebuild or a refund.</p>
+      <p>Looking for a specific audience? See the <a class="ed-inline" href="/lists/ceo-email-list">CEO email list</a>, the <a class="ed-inline" href="/lists/cto-email-list">CTO email list</a>, the <a class="ed-inline" href="/lists/vp-of-sales-email-list">VP of Sales email list</a> or <a class="ed-inline" href="/buy-b2b-leads">all the ways to buy B2B leads</a>. If you are choosing between a data platform and a finished file, read <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a> and our guide to <a class="ed-inline" href="/guides/b2b-lead-list-cost">B2B lead list cost</a>.</p>
+    </div>
+  </section>
+
+  <FAQ title="Questions about email verification" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="gv-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="gv-try">Test a list built to your brief</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours with no card, no call and no signup. Run your own checks on it before you decide.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="gv-sources">
+    <div class="ed-wrap">
+      <h2 id="gv-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.rfc-editor.org/rfc/rfc5321.html" rel="noopener">RFC 5321: Simple Mail Transfer Protocol</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://www.rfc-editor.org/rfc/rfc7505.html" rel="noopener">RFC 7505: the Null MX record</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://support.google.com/a/answer/12943537" rel="noopener">Google Workspace Admin Help: catch all mailbox</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://support.google.com/mail/answer/81126?hl=en-EN" rel="noopener">Gmail email sender guidelines</a><span>Checked November 2026.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/guides/b2b-lead-list-cost", "B2B lead list cost", "Per seat, per credit and per list, with worked sums."], ["/guides/buying-email-lists-legal", "Is buying an email list legal?", "CAN SPAM, GDPR and ICO rules, with official sources."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/whats-in-the-file", "See what's in the file", "The standard fields and a CSV preview."], ["/pricing", "Pricing", "One time packages, no seat fees."]]} />
+</Layout>

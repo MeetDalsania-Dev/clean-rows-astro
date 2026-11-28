@@ -843,7 +843,7 @@ rolePages.push({
   closing: {
     heading: "Get a Marketing Director sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to sales leaders as well? See our [VP of Sales email list](/lists/vp-of-sales-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
+    crossLink: "Selling to sales leaders as well? See our [VP of Sales email list](/lists/vp-of-sales-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists). Selling to hotels? See the [hotel email list](/lists/hotel-email-list).",
   },  extra: {
     "kicker": "MANAGERS AND CMOS",
     "heading": "Marketing managers email list and CMO email database",
@@ -2188,7 +2188,7 @@ rolePages.push({
   closing: {
     heading: "Get a small business email list sample built to your brief",
     body: "Send the business types, company size, locations and owner titles you want. You get a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the CEOs of larger companies? See the [CEO email list](/lists/ceo-email-list). Selling to the people who run operations? See the [general managers email list](/lists/general-managers-email-list). Selling to online stores? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list).",
+    crossLink: "Selling to the CEOs of larger companies? See the [CEO email list](/lists/ceo-email-list). Selling to the people who run operations? See the [general managers email list](/lists/general-managers-email-list). Selling to online stores? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to hotels? See the [hotel email list](/lists/hotel-email-list).",
   },
   serviceSchema: serviceSchema(
     "Small business email list",
@@ -2479,7 +2479,7 @@ rolePages.push({
   closing: {
     heading: "Get a retail industry email list sample built to your brief",
     body: "Send the categories, store counts, channels and roles you want. A free sample arrives within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to online stores on Shopify? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to local shop owners? See the [small business email list](/lists/business-owners-email-list).",
+    crossLink: "Selling to online stores on Shopify? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to local shop owners? See the [small business email list](/lists/business-owners-email-list). Selling to hotels? See the [hotel email list](/lists/hotel-email-list).",
   },
   preview: {
     "heading": "How a retail list row is laid out",

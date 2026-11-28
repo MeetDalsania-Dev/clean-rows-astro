@@ -251,6 +251,11 @@
 .editorial .ed-two-lists article + article li::before {
   content: "↳";
 }
+@media (min-width: 801px) {
+  .editorial .ed-cards.ed-cards-two {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 .editorial .ed-cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

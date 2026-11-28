@@ -58,6 +58,13 @@ Key facts:
 - [Shopify store owners email list](https://www.cleanrowsdata.com/lists/shopify-store-owners-email-list): Owners, founders and ecommerce managers of Shopify stores; the domain field is the store URL.
 - [Fintech lists](https://www.cleanrowsdata.com/lists/fintech): Subsector definitions before contacts.
 
+## Guides
+
+- [Guides](https://www.cleanrowsdata.com/guides): Index of Clean Rows guides to buying and using B2B lead data.
+- [B2B lead list cost](https://www.cleanrowsdata.com/guides/b2b-lead-list-cost): Per seat, per credit and per list pricing with worked cost per contact sums.
+- [Verify a B2B email list](https://www.cleanrowsdata.com/guides/verify-b2b-email-list): Syntax, domain and SMTP checks, catch all handling and a checklist before you send.
+- [Is it legal to buy a B2B email list?](https://www.cleanrowsdata.com/guides/buying-email-lists-legal): CAN SPAM, GDPR and ICO guidance by recipient type, with official sources. General information, not legal advice.
+
 ## Comparisons
 
 - [B2B data subscription or pay per list](https://www.cleanrowsdata.com/compare/b2b-data-subscriptions): Do you need a B2B data subscription? A delivered list priced per list versus a database subscription priced per seat.

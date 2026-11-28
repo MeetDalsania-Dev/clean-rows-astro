@@ -1,0 +1,268 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs = [
+  [
+    "Is B2B cold email legal?",
+    "It can be, but no single rule covers every recipient. The FTC says the CAN SPAM Act also covers business to business email and sets conditions for each commercial message. UK and EU rules treat some recipients differently from others, so check the rule for each group before you send."
+  ],
+  [
+    "Is it legal to buy leads?",
+    "Buying contact details can be lawful, but paying for them does not give you a right to use them any way you like. For UK rules, ICO guidance says to run proportionate checks on the source before you get the information. Ask the seller who collected the data, where it came from and how objections are handled."
+  ],
+  [
+    "Does CAN SPAM apply to business to business email?",
+    "Yes. The FTC says the law makes no exception for business email. Each commercial message needs honest sender details and an honest subject line, a clear notice that it is an ad, a valid postal address and a clear way to opt out."
+  ],
+  [
+    "Can I email a bought list under UK rules?",
+    "It depends on the type of recipient. ICO says the PECR consent rule for marketing email does not apply to corporate subscribers, although UK GDPR still applies when you use a named person’s details. For sole traders and ordinary partnerships you need valid consent or a soft opt in, so check that any consent on a bought list covers you and email."
+  ],
+  [
+    "Do I have to tell people where I got their email address?",
+    "Under UK rules, ICO says you must give people your own privacy information, covering anything they have not been told, after you get their details from another source. Do it within a reasonable period, at the latest within a month and sooner if you contact them first. State the source in plain words and give an easy way to object."
+  ]
+];
+
+const articleSchema = {"@context": "https://schema.org", "@type": "Article", "headline": "Is it legal to buy a B2B email list?", "description": "Is it legal to buy a B2B email list? It depends on who you email and where. CAN SPAM, GDPR legitimate interest and ICO guidance, with a decision table.", "mainEntityOfPage": "https://www.cleanrowsdata.com/guides/buying-email-lists-legal", "author": {"@type": "Organization", "name": "Clean Rows", "url": "https://www.cleanrowsdata.com/"}, "publisher": {"@type": "Organization", "name": "Clean Rows", "url": "https://www.cleanrowsdata.com/"}, "datePublished": "2026-11-28", "dateModified": "2026-11-28"};
+const crumb: [string, string] = ["/guides", "Guides"];
+---
+
+<Layout
+  title="Is It Legal to Buy a B2B Email List? | Clean Rows"
+  description="Is it legal to buy a B2B email list? It depends on who you email and where. CAN SPAM, GDPR legitimate interest and ICO guidance, with a decision table."
+  modified="2026-11-28"
+  label="Is buying a B2B email list legal"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[articleSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Is buying a B2B email list legal"
+    title="Is it legal to buy a B2B email list?"
+    description="It can be legal to buy a B2B email list, but whether you may email the people on it depends on who they are, where they are, how their details were collected and what you send. Clean Rows, a list building service, builds lists from public B2B sources and honors removal requests, but you stay responsible for how you use a list, so check the rules for your recipients before you send."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="Read the guide"
+    secondaryHref="#gl-two"
+    note="This page is general information, not legal advice. Laws and official guidance change. Ask a qualified lawyer about your own campaign."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "CI", title: "CIO" },
+      ],
+      chips: ["Verified emails", "LinkedIn profiles"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="gl-two">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">EMAIL LAW GUIDE</p>
+          <h2 id="gl-two">Is it legal to buy a B2B email list and then email it?</h2>
+        </div>
+      </div>
+      <p>These are two questions.</p>
+      <p>The first is whether the data was collected and shared lawfully. The second is whether you may send your message to each person on it. A yes to the first does not answer the second. This page looks at official sources for the United States, the United Kingdom and the European Union. It does not cover other places.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="gl-decide">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">DECISION TABLE</p>
+          <h2 id="gl-decide">Decision table: check the rule before you send</h2>
+        </div>
+      </div>
+      <p>Find each group of recipients on your list. A list can fall into more than one row.</p>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Decision table: check the rule before you send" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Who you plan to email</th><th scope="col">What the official source says</th><th scope="col">What to do before you send</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Recipients covered by the US CAN SPAM Act, including businesses</th><td data-label="What the official source says">Commercial email has to meet the Act’s conditions, with no exception for business email (<a class="ed-inline" href="https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business" rel="noopener">FTC</a>, checked November 2026)</td><td data-label="What to do before you send">Check every message against the CAN SPAM list below</td></tr>
+            <tr><th scope="row">UK corporate subscribers, such as companies and limited liability partnerships</th><td data-label="What the official source says">The PECR consent rule for marketing email does not apply (<a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/how-do-we-comply-with-the-pecr-electronic-mail-marketing-rules/" rel="noopener">ICO</a>, checked November 2026). A named person’s business details are still personal data (<a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/" rel="noopener">ICO</a>, checked November 2026)</td><td data-label="What to do before you send">Record your UK GDPR lawful basis, give privacy information, say who you are and offer an opt out</td></tr>
+            <tr><th scope="row">UK sole traders and ordinary partnerships</th><td data-label="What the official source says">They count as individual subscribers, so unsolicited marketing email needs consent or a soft opt in (<a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/how-do-we-comply-with-the-pecr-electronic-mail-marketing-rules/" rel="noopener">ICO</a>, checked November 2026)</td><td data-label="What to do before you send">Leave them out of a bought list unless you can show valid consent that covers you and email</td></tr>
+            <tr><th scope="row">People who subscribe as individuals in the EU</th><td data-label="What the official source says">The ePrivacy Directive allows marketing email to them only with prior consent (<a class="ed-inline" href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:02002L0058-20091219" rel="noopener">Directive 2002/58/EC, Article 13</a>, checked November 2026). It has a separate rule for details gathered during a sale</td><td data-label="What to do before you send">Do not email them from a bought list without consent that covers your message. A bought list is not your own customer list</td></tr>
+            <tr><th scope="row">EU companies and other subscribers that are not individuals</th><td data-label="What the official source says">The Directive asks each member state to protect their legitimate interests through its own law (<a class="ed-inline" href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219" rel="noopener">Directive 2002/58/EC, Article 13</a>, checked November 2026)</td><td data-label="What to do before you send">Check the national law where the recipient is before you send</td></tr>
+            <tr><th scope="row">Anyone elsewhere</th><td data-label="What the official source says">This page does not cover it</td><td data-label="What to do before you send">Check the local law first</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="gl-canspam">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CAN SPAM</p>
+          <h2 id="gl-canspam">What CAN SPAM asks of each commercial email</h2>
+        </div>
+      </div>
+      <p>The FTC guide sets out these points (<a class="ed-inline" href="https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business" rel="noopener">FTC CAN SPAM compliance guide</a>, checked November 2026):</p>
+      <div class="ed-two-lists ed-one-list">
+        <ul>
+          <li>Sender and routing details are correct and identify who started the message</li>
+          <li>The subject line reflects what the message says</li>
+          <li>The message discloses clearly that it is an ad</li>
+          <li>It includes your valid physical postal address</li>
+          <li>It explains clearly how to opt out of future email</li>
+          <li>You act on an opt out request within 10 business days</li>
+          <li>After a person opts out, you do not sell or transfer their address, apart from passing it to a company you hire to help you comply</li>
+          <li>Hiring another company to send does not move your legal responsibility to them</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="gl-ico">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">UK RULES</p>
+          <h2 id="gl-ico">What ICO says about UK rules</h2>
+        </div>
+      </div>
+      <p>PECR is the set of UK rules on electronic marketing. It treats a corporate body with its own legal status, such as a company, differently from a sole trader (<a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/" rel="noopener">ICO business to business marketing</a>, checked November 2026). ICO says on that page that the guidance is under review because of the Data (Use and Access) Act, so read the live page before you rely on it.</p>
+      <p>Under PECR, whoever you email, you must not hide who you are and you must give a valid contact address for opting out (<a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/how-do-we-comply-with-the-pecr-electronic-mail-marketing-rules/" rel="noopener">ICO electronic mail rules</a>, checked November 2026). For individual subscribers, a bought list needs care: consent has to be valid and has to cover your organization and the way you plan to contact them (<a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/how-do-we-comply-with-the-pecr-electronic-mail-marketing-rules/" rel="noopener">ICO electronic mail rules</a>, checked November 2026).</p>
+      <p>Before you get information from another source, ICO says to run proportionate checks. Ask who compiled it and where it came from. Check it against your own list of people who asked you not to contact them (<a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/direct-marketing-guidance/collect-information-and-generate-leads/" rel="noopener">ICO collecting information and generating leads</a>, checked November 2026).</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="gl-gdpr">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">GDPR</p>
+          <h2 id="gl-gdpr">GDPR and legitimate interest</h2>
+        </div>
+      </div>
+      <p>Using a named person’s work email is use of personal data, even when they act for their business (<a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/" rel="noopener">ICO business to business marketing</a>, checked November 2026). Under UK GDPR, ICO says legitimate interests will often be the fitting lawful basis where PECR does not require consent, but you still need to work through its three part test (<a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/" rel="noopener">ICO business to business marketing</a>, checked November 2026). When someone objects to the use of their data for direct marketing, you must stop. ICO says there are no grounds to refuse (<a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/" rel="noopener">ICO business to business marketing</a>, checked November 2026).</p>
+      <p>The EU GDPR lists legitimate interests as one lawful basis in Article 6(1)(f), which depends on a balance with the person’s interests and rights. Recital 47 says direct marketing may be regarded as a legitimate interest. It also says a legitimate interest needs careful assessment, including what the person can reasonably expect. Article 14 sets what you must tell people when their data came from someone else, including the source and the time limit for telling them. Article 21 gives people a right to object to direct marketing at any time, after which their data is no longer used for it (<a class="ed-inline" href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng" rel="noopener">GDPR official text on EUR Lex</a>, checked November 2026).</p>
+      <p>A lawful basis does not settle the marketing rules. ICO says PECR can affect which UK GDPR basis you choose because PECR sometimes requires consent (<a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/sending-direct-marketing-choosing-your-lawful-basis/" rel="noopener">ICO choosing your lawful basis</a>, checked November 2026). Check both.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="gl-ask">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BEFORE YOU BUY</p>
+          <h2 id="gl-ask">Questions to ask before you buy a list</h2>
+        </div>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Questions to ask before you buy a list" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Ask the seller</th><th scope="col">Why it matters</th><th scope="col">Answer</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Who compiled the data?</th><td data-label="Why it matters">You need to know whose collection you are relying on</td><td data-label="Answer"></td></tr>
+            <tr><th scope="row">Where did the details come from?</th><td data-label="Why it matters">You may need to tell people the source</td><td data-label="Answer"></td></tr>
+            <tr><th scope="row">What were people told when their details were collected?</th><td data-label="Why it matters">It shapes what you still need to tell them</td><td data-label="Answer"></td></tr>
+            <tr><th scope="row">How are objections and removal requests handled?</th><td data-label="Why it matters">People who objected should not come back on a new list</td><td data-label="Answer"></td></tr>
+            <tr><th scope="row">Does the list include sole traders, partnerships or personal addresses?</th><td data-label="Why it matters">Different rules can apply to them</td><td data-label="Answer"></td></tr>
+            <tr><th scope="row">Is any consent claimed? Who did it name and what did it cover?</th><td data-label="Why it matters">A general consent may not cover you</td><td data-label="Answer"></td></tr>
+            <tr><th scope="row">When was the data checked?</th><td data-label="Why it matters">Old details are more likely to be wrong</td><td data-label="Answer"></td></tr>
+            <tr><th scope="row">Can I see sample rows first?</th><td data-label="Why it matters">You can check fit and source fields before you pay</td><td data-label="Answer"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="gl-us">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CLEAN ROWS</p>
+          <h2 id="gl-us">Where Clean Rows fits</h2>
+        </div>
+      </div>
+      <p>Clean Rows builds each lead list fresh to your ICP from public B2B sources and honors removal requests. It is a service, not a database or software. Every business email goes through two verification tools, duplicates are removed and a person reviews the list. These checks are about data quality. They do not give you permission to email anyone.</p>
+      <p>Do not treat a Clean Rows list as an opt in list. Our <a class="ed-inline" href="/gdpr">GDPR page</a> says Clean Rows relies on legitimate interests and sets out what customers must do when they use the data. Read it with <a class="ed-inline" href="/data-sources">where the data comes from</a>.</p>
+      <p>Pricing is simple: 10,000 contacts for $199, paid once. See <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and <a class="ed-inline" href="/pricing">pricing</a>. If the list misses the agreed brief, you get a free rebuild or a refund.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="gl-first">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BEFORE YOUR FIRST SEND</p>
+          <h2 id="gl-first">Before your first send</h2>
+        </div>
+      </div>
+      <div class="ed-two-lists ed-one-list">
+        <ul>
+          <li>Sort your list by where each recipient is and what kind of subscriber they are</li>
+          <li>Remove groups you cannot show a rule for</li>
+          <li>Remove anyone on your own opt out list</li>
+          <li>Write down your lawful basis and your reasons</li>
+          <li>Add your identity, the source of the data and an easy way to opt out</li>
+          <li>Verify the addresses and act on every opt out</li>
+        </ul>
+      </div>
+      <p>Related reading: <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>, <a class="ed-inline" href="/blog/buy-b2b-email-list">how to buy a B2B email list</a>, <a class="ed-inline" href="/buy-b2b-leads">ways to buy B2B leads</a>, the <a class="ed-inline" href="/lists/ceo-email-list">CEO email list</a> and the <a class="ed-inline" href="/lists/law-firms-email-list">law firms email list</a>. To check the addresses, read how to <a class="ed-inline" href="/guides/verify-b2b-email-list">verify a B2B email list</a>. For prices, see <a class="ed-inline" href="/guides/b2b-lead-list-cost">B2B lead list cost</a>.</p>
+    </div>
+  </section>
+
+  <FAQ title="Questions about B2B email law" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="gl-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="gl-try">See sample rows before you decide</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours with no card, no call and no signup. Check the fit, then check the rules for those recipients.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="gl-sources">
+    <div class="ed-wrap">
+      <h2 id="gl-sources" class="ed-kicker">OFFICIAL SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business" rel="noopener">FTC: CAN SPAM Act compliance guide for business</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/" rel="noopener">ICO: business to business marketing</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/how-do-we-comply-with-the-pecr-electronic-mail-marketing-rules/" rel="noopener">ICO: how to comply with the PECR electronic mail marketing rules</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/direct-marketing-guidance/collect-information-and-generate-leads/" rel="noopener">ICO: collect information and generate leads</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:02002L0058-20091219" rel="noopener">EUR Lex: ePrivacy Directive 2002/58/EC, consolidated text of 19 December 2009</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219" rel="noopener">EUR Lex: ePrivacy Directive, web view of the same text</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/sending-direct-marketing-choosing-your-lawful-basis/" rel="noopener">ICO: sending direct marketing, choosing your lawful basis</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng" rel="noopener">EUR Lex: GDPR, Regulation (EU) 2016/679</a><span>Checked November 2026.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/guides/b2b-lead-list-cost", "B2B lead list cost", "Per seat, per credit and per list, with worked sums."], ["/guides/verify-b2b-email-list", "Verify a B2B email list", "Syntax, domain and SMTP checks before you send."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/whats-in-the-file", "See what's in the file", "The standard fields and a CSV preview."], ["/pricing", "Pricing", "One time packages, no seat fees."]]} />
+</Layout>

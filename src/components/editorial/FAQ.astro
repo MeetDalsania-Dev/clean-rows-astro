@@ -1,4 +1,5 @@
 ---
+import InlineLinks from "./InlineLinks.astro";
 const { title = "A few things worth knowing.", items } = Astro.props;
 ---
 
@@ -23,12 +24,11 @@ const { title = "A few things worth knowing.", items } = Astro.props;
           </summary>
           <p>
             <strong>
-              {answer.split(". ")[0]}
+              <InlineLinks text={answer.split(". ")[0]} />
               {answer.includes(". ") ? "." : ""}
             </strong>
-            {answer.includes(". ")
-              ? " " + answer.split(". ").slice(1).join(". ")
-              : ""}
+            {answer.includes(". ") && " "}
+            {answer.includes(". ") && <InlineLinks text={answer.split(". ").slice(1).join(". ")} />}
           </p>
         </details>
       ))}

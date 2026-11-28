@@ -426,8 +426,10 @@ body.tools-page {
   margin-bottom: 16px;
 }
 
-.tool-warnings h3,
-.tool-positives h3 {
+.tool-warnings :is(h2, h3),
+.tool-positives :is(h2, h3) {
+  max-width: none;
+  line-height: 1.13;
   font-family: Manrope, "Manrope Fallback", Inter, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;

@@ -1,0 +1,256 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs = [
+  [
+    "What are the main pricing models for B2B lead data?",
+    "Three common ones are per seat, per credit and per list. Per seat charges for each user, per credit charges as you spend credits on data and per list charges one price for a file. A plan can combine more than one, so read what the total covers."
+  ],
+  [
+    "What is a reasonable cost per lead?",
+    "A reasonable cost per lead is one your campaign can earn back, so no single figure fits every buyer. Work out the cost per usable contact first. Then compare it with what a new customer is worth to you and how many contacts you usually need to win one."
+  ],
+  [
+    "How do I work out the real cost per contact?",
+    "Divide everything you paid by the number of contacts you can use. Count every seat, credit pack and fee for the whole term, then remove wrong fits, duplicates and addresses that fail your check. Run the same sum for each quote so you compare like with like."
+  ],
+  [
+    "How much does a Clean Rows lead list cost?",
+    "10,000 contacts cost $199 and 50,000 contacts cost $799, paid once per order. Orders of 100,000 contacts or more get a custom quote. There are no seats and no subscription. See [Clean Rows pricing](/pricing) for the packages."
+  ],
+  [
+    "Is it cheaper to buy a lead list or to pay for a data subscription?",
+    "It depends on how often you need new contacts and how many of them you can use. A subscription can cost less per contact when a team uses it heavily, while buying per list can suit a defined campaign with no ongoing need. Put both quotes through the cost per usable contact sum before you decide."
+  ]
+];
+
+const articleSchema = {"@context": "https://schema.org", "@type": "Article", "headline": "How much does a B2B lead list cost?", "description": "B2B lead list cost depends on the model: per seat, per credit or per list. See worked cost per contact sums. At Clean Rows 10,000 contacts cost $199.", "mainEntityOfPage": "https://www.cleanrowsdata.com/guides/b2b-lead-list-cost", "author": {"@type": "Organization", "name": "Clean Rows", "url": "https://www.cleanrowsdata.com/"}, "publisher": {"@type": "Organization", "name": "Clean Rows", "url": "https://www.cleanrowsdata.com/"}, "datePublished": "2026-11-28", "dateModified": "2026-11-28"};
+const crumb: [string, string] = ["/guides", "Guides"];
+---
+
+<Layout
+  title="B2B Lead List Cost: 3 Pricing Models Compared | Clean Rows"
+  description="B2B lead list cost depends on the model: per seat, per credit or per list. See worked cost per contact sums. At Clean Rows 10,000 contacts cost $199."
+  modified="2026-11-28"
+  label="B2B lead list cost"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[articleSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="B2B lead list cost"
+    title="How much does a B2B lead list cost?"
+    description="At Clean Rows, a list building service, the B2B lead list cost is $199 for 10,000 contacts, paid once, which is about 2 cents a contact. With other sellers the price depends on the pricing model: per seat, per credit or per list."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="Read the guide"
+    secondaryHref="#gc-models"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "CI", title: "CIO" },
+      ],
+      chips: ["Verified emails", "LinkedIn profiles"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="gc-models">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PRICING GUIDE</p>
+          <h2 id="gc-models">The 3 ways B2B lead lists are priced</h2>
+        </div>
+      </div>
+      <p>Per seat pricing means you pay for each person who gets a login, usually by the month or the year. Per credit pricing means you get an allowance of credits and spend them to get contact details such as an email address or a phone number. Per list pricing means you pay one price for a finished file.</p>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="The 3 ways B2B lead lists are priced" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Pricing model</th><th scope="col">What you pay for</th><th scope="col">What changes your cost per contact</th><th scope="col">What to ask before you buy</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Per seat</th><td data-label="What you pay for">Each person who has access</td><td data-label="What changes your cost per contact">The number of users, the months you pay for and how many contacts the team exports</td><td data-label="What to ask before you buy">Is there an export limit per seat? What happens at renewal?</td></tr>
+            <tr><th scope="row">Per credit</th><td data-label="What you pay for">Credits that you spend to get data</td><td data-label="What changes your cost per contact">How many credits one email or phone number uses</td><td data-label="What to ask before you buy">Are emails and phone numbers charged separately? Do unused credits expire?</td></tr>
+            <tr><th scope="row">Per list</th><td data-label="What you pay for">One file for one order</td><td data-label="What changes your cost per contact">The size of the order and the research it needs</td><td data-label="What to ask before you buy">What is in the file? What happens if it misses the brief?</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>One seller can combine models, such as a seat fee plus a credit allowance. Read the whole quote, not only the headline figure.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="gc-example">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WORKED EXAMPLE</p>
+          <h2 id="gc-example">B2B lead list cost: a worked example per contact</h2>
+        </div>
+      </div>
+      <p>The first sum is the same for every model: total money paid divided by the usable contacts you get. The per seat and per credit examples use published prices from Apollo and Lusha. The three examples buy different things, so read what each price includes before you compare them.</p>
+      <h3 class="ed-subhead">Per seat</h3>
+      <p>These Apollo prices are per seat and billed annually (<a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a>, checked November 2026). Each yearly total is the monthly price multiplied by 12.</p>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Apollo per seat example" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Apollo plan</th><th scope="col">Price per seat, billed annually</th><th scope="col">One seat for one year</th><th scope="col">Cost per contact</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Basic</th><td data-label="Price per seat, billed annually"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$49 a month</a></td><td data-label="One seat for one year">$588</td><td data-label="Cost per contact">$588 divided by the usable contacts you take that year</td></tr>
+            <tr><th scope="row">Professional</th><td data-label="Price per seat, billed annually"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$79 a month</a></td><td data-label="One seat for one year">$948</td><td data-label="Cost per contact">$948 divided by the usable contacts you take that year</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The more usable contacts one seat takes in the year, the lower the cost of each. Your plan’s credit allowance can limit that number, so read it before you do the sum. A second seat doubles the yearly total.</p>
+      <h3 class="ed-subhead">Per credit</h3>
+      <p>Lusha lists its Starter plan at <a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">$49.90 a month billed monthly</a> with 400 credits a month. An email address uses 1 credit and a phone number uses 5. A free plan with 40 credits a month is also listed (<a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Lusha pricing</a>, checked November 2026).</p>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Lusha per credit example" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">What you take for each contact</th><th scope="col">Credits used</th><th scope="col">Cost per contact on Starter</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Email address</th><td data-label="Credits used">1</td><td data-label="Cost per contact on Starter">About 12.5 cents</td></tr>
+            <tr><th scope="row">Email address and phone number</th><td data-label="Credits used">6</td><td data-label="Cost per contact on Starter">About 75 cents</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The sum is <a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">$49.90</a> divided by 400 credits, then multiplied by the credits one contact uses (price checked November 2026). It counts the case where you spend every credit and can use every result. Yearly billing and larger plans have other prices on the same page.</p>
+      <h3 class="ed-subhead">Per list</h3>
+      <p>These are the Clean Rows package prices.</p>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Clean Rows per list example" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Package</th><th scope="col">Price, paid once</th><th scope="col">Cost per contact</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">10,000 contacts</th><td data-label="Price, paid once">$199</td><td data-label="Cost per contact">About 2 cents</td></tr>
+            <tr><th scope="row">50,000 contacts</th><td data-label="Price, paid once">$799</td><td data-label="Cost per contact">About 1.6 cents</td></tr>
+            <tr><th scope="row">100,000 or more</th><td data-label="Price, paid once">Custom quote</td><td data-label="Cost per contact">Quoted</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Every package has the same standard fields. A mobile appears on roughly 50 to 60 percent of rows and each one is marked.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="gc-worksheet">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WORKSHEET</p>
+          <h2 id="gc-worksheet">Worksheet: cost per usable contact</h2>
+        </div>
+      </div>
+      <p>A low price per contact means little if you cannot use the contact. Fill in this worksheet once for each quote.</p>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Worksheet: cost per usable contact" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Line</th><th scope="col">What to write</th><th scope="col">Your figure</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A. Total paid</th><td data-label="What to write">Every seat, credit pack, add on and fee for the whole term</td><td data-label="Your figure"></td></tr>
+            <tr><th scope="row">B. Contacts received</th><td data-label="What to write">Contacts delivered or exported in that term</td><td data-label="Your figure"></td></tr>
+            <tr><th scope="row">C. Contacts you cannot use</th><td data-label="What to write">Wrong titles, wrong companies, duplicates, current customers and addresses that fail your check</td><td data-label="Your figure"></td></tr>
+            <tr><th scope="row">D. Usable contacts</th><td data-label="What to write">Line B minus line C</td><td data-label="Your figure"></td></tr>
+            <tr><th scope="row">E. Cost per usable contact</th><td data-label="What to write">Line A divided by line D</td><td data-label="Your figure"></td></tr>
+            <tr><th scope="row">F. Your own time</th><td data-label="What to write">Hours spent searching, exporting and cleaning, priced at your hourly cost</td><td data-label="Your figure"></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Compare line E first. Then add line F to line A and run line E again to see what the work costs you. Before you pay, check a sample built to your own brief to learn what is likely to land in line C.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="gc-compare">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BEYOND THE PRICE</p>
+          <h2 id="gc-compare">What to compare besides the price</h2>
+        </div>
+      </div>
+      <div class="ed-two-lists ed-one-list">
+        <ul>
+          <li>Fit: can you set roles, seniority, industries, company size and locations?</li>
+          <li>Fields: which columns do you get and how full are they?</li>
+          <li>Email checks: how are addresses checked and when?</li>
+          <li>Work: who searches, removes duplicates and reviews the file?</li>
+          <li>Term: is there a renewal, a notice period or an expiry date on credits?</li>
+          <li>Remedy: what happens if the data does not match what you asked for?</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="gc-us">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CLEAN ROWS</p>
+          <h2 id="gc-us">What you get from Clean Rows for $199</h2>
+        </div>
+      </div>
+      <p>Clean Rows is a service that builds each lead list fresh to your ICP. It is not a database or software. You get 10,000 contacts for $199 as a CSV or Google Sheet file. Business emails go through two email verification tools, duplicates are removed and a person reviews the list. Research uses public B2B sources only. See <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> for the fields and <a class="ed-inline" href="/pricing">pricing</a> for the packages.</p>
+      <p>If the list misses the agreed brief, you get a free rebuild or a refund.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="gc-platforms">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">NAMED PLATFORMS</p>
+          <h2 id="gc-platforms">Comparing named data platforms</h2>
+        </div>
+      </div>
+      <p>For prices from more platforms, with links to the sellers’ own pricing pages and the month each was checked, see <a class="ed-inline" href="/compare/apollo-alternatives">Apollo alternatives</a> and <a class="ed-inline" href="/compare/zoominfo-alternatives">ZoomInfo alternatives</a>. To choose between a plan and a single order, read <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+      <p>For the audience itself, see <a class="ed-inline" href="/buy-b2b-leads">how to buy B2B leads</a> or start with the <a class="ed-inline" href="/lists/ceo-email-list">CEO email list</a>, the <a class="ed-inline" href="/lists/marketing-director-email-list">marketing director email list</a> or the <a class="ed-inline" href="/lists/it-decision-makers-email-list">IT decision makers email list</a>. Before you send, read how to <a class="ed-inline" href="/guides/verify-b2b-email-list">verify a B2B email list</a> and <a class="ed-inline" href="/guides/buying-email-lists-legal">whether buying an email list is legal</a>.</p>
+    </div>
+  </section>
+
+  <FAQ title="Questions about lead list prices" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="gc-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="gc-try">Check the fit before you pay</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours with no card, no call and no signup.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="gc-sources">
+    <div class="ed-wrap">
+      <h2 id="gc-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Lusha pricing</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/guides/verify-b2b-email-list", "Verify a B2B email list", "Syntax, domain and SMTP checks before you send."], ["/guides/buying-email-lists-legal", "Is buying an email list legal?", "CAN SPAM, GDPR and ICO rules, with official sources."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/whats-in-the-file", "See what's in the file", "The standard fields and a CSV preview."], ["/pricing", "Pricing", "One time packages, no seat fees."]]} />
+</Layout>

@@ -38,7 +38,7 @@ const schema = [
           mainEntity: faqs.map(([name, text]) => ({
             "@type": "Question",
             name,
-            acceptedAnswer: { "@type": "Answer", text },
+            acceptedAnswer: { "@type": "Answer", text: text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") },
           })),
         },
       ]

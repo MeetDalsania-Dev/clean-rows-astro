@@ -2,17 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 const origin = Astro.site || new URL('https://www.cleanrowsdata.com');
 const toolUrl = new URL('/tools/cold-email-checker', origin).href;
-const software = {
-  '@type': 'SoftwareApplication',
-  name: 'Clean Rows Email Spam Checker',
-  alternateName: 'Cold Email Checker',
-  description: 'A free email spam checker for cold emails: 19 checks covering 120+ spam patterns in the subject and body, with a score out of 100 and specific fixes.',
-  applicationCategory: 'BusinessApplication',
-  operatingSystem: 'Web',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-  url: toolUrl,
-  publisher: { '@id': new URL('/#organization', origin).href },
-};
 const helpFaqs = [
   [
     'Is this a real spam filter score?',
@@ -62,7 +51,7 @@ const faqSchema = {
   scripts="none"
   title="Email Spam Checker: Free Cold Email Test | Clean Rows"
   description="A free email spam checker for cold emails: paste your copy for a score out of 100 from 19 checks, with specific fixes. A quick email spam test, no signup."
-  schema={[software, faqSchema]}
+  schema={[faqSchema]}
 >
 <link rel="stylesheet" href="/tools.css">
 
@@ -120,11 +109,11 @@ const faqSchema = {
           </div>
         </div>
         <div class="tool-warnings">
-          <h3>Fix these before you send</h3>
+          <h2>Fix these before you send</h2>
           <div id="warning-list"><p class="tool-no-warnings">No checks run yet.</p></div>
         </div>
         <div class="tool-positives">
-          <h3>What's working</h3>
+          <h2>What's working</h2>
           <div id="positive-list"><p class="tool-no-warnings">-</p></div>
         </div>
         <div class="tool-results-cta">
