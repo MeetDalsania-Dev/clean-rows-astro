@@ -1,0 +1,39 @@
+---
+// A section with a kicker, H2, intro, an optional H3, one table and closing
+// lines. The first column is the row header; other cells carry data labels so
+// the table stacks into cards on phones.
+import InlineLinks from "./InlineLinks.astro";
+const { id, kicker, heading, intro, subheading, columns, rows, close = [], tint = false } = Astro.props;
+const closeLines = Array.isArray(close) ? close : [close];
+---
+
+<section class:list={["ed-section", { "ed-tint": tint }]} aria-labelledby={id}>
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">{kicker}</p>
+        <h2 id={id}>{heading}</h2>
+      </div>
+      {intro && <p><InlineLinks text={intro} /></p>}
+    </div>
+    {subheading && <h3 class="ed-subhead">{subheading}</h3>}
+    <div class:list={["ed-table-scroll ed-table-light", { "ed-table-gap": closeLines.length > 0 }]} role="region" aria-label={subheading || heading} tabindex="0">
+      <table class="ed-table ed-table-wrap ed-table-stack">
+        <thead>
+          <tr>{columns.map((c: string) => <th scope="col">{c}</th>)}</tr>
+        </thead>
+        <tbody>
+          {rows.map((row: string[]) => (
+            <tr>
+              <th scope="row">{row[0]}</th>
+              {row.slice(1).map((cell, i) => (
+                <td data-label={columns[i + 1]}><InlineLinks text={cell} /></td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    {closeLines.map((line: string) => <p><InlineLinks text={line} /></p>)}
+  </div>
+</section>

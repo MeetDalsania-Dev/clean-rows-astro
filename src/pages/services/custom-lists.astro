@@ -5,6 +5,8 @@ import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 import InlineLinks from "../../components/editorial/InlineLinks.astro";
+import MaskedRows from "../../components/editorial/MaskedRows.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 
 const faqs = [
   [
@@ -42,6 +44,18 @@ const faqs = [
   [
     "What if the list misses my brief?",
     "The brief you agree before payment is the acceptance standard. Rows outside it, excluded companies, duplicates or missing columns get a free rebuild or a refund if you report them within 7 days of delivery.",
+  ],
+  [
+    "What should I include in a list building brief?",
+    "Include the roles, seniority, industries, company sizes and locations you want. Add named accounts, exclusions, the fields you need and any file splits. Say where the list will be used so the file suits that job.",
+  ],
+  [
+    "How should I check a prospect list before outreach?",
+    "Compare a set of rows with your brief before you send anything. Open company websites and LinkedIn profiles to check titles, industries and company size, then ask how the emails were verified. Look for duplicates, current customers and any domains you asked to leave out.",
+  ],
+  [
+    "Where does the data come from?",
+    "It comes from public B2B sources: public professional profiles, company websites, public directories and public filings. We do not use personal emails or consumer data. If someone asks to be removed, they are removed from future lists.",
   ],
 ];
 
@@ -112,7 +126,7 @@ const packageRows: [string, string, string, string, string][] = [
     label="Custom lists"
     title="Prospect list building service. Built to your ICP."
     accent="Scoped before you pay."
-    description="Clean Rows sells B2B lead lists one price per list with no subscription and no seats: 10,000 leads for $199 or 1,000 for $25, paid once and delivered as CSV or Google Sheet, with a free sample in 24 hours. A prospect list building service replaces searching a database: we research a fresh prospect list to your brief and deliver the finished file. [10,000 verified contacts arrive in 24 hours](/buy-b2b-leads), every email checked with two tools and the whole list reviewed by a person. Start with a free sample: no card, no call, no signup."
+    description="Clean Rows is a list building service that researches a B2B lead list to your written brief and delivers the finished file, so your team does not search a database. 10,000 contacts cost $199, paid once, with business emails checked by two verification tools and a person reviewing the list. You get a CSV or Google Sheet file and you can check a free sample within 24 hours, with no card, no call and no signup."
     cta="Scope your list"
     href="#contact"
     secondary="See the process"
@@ -249,8 +263,7 @@ const packageRows: [string, string, string, string, string][] = [
           </li>
         </ol>
         <p class="ls-brief-note">
-          Want a role that is already mapped? See the <a class="ed-inline" href="/lists/ceo-email-list">CEO email list</a> and the <a class="ed-inline" href="/lists/hr-director-email-list">HR directors email list</a>,
-          or compare packages on the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a>.
+          Want a role that is already mapped? See the <a class="ed-inline" href="/lists/ceo-email-list">CEO email list</a> and the <a class="ed-inline" href="/lists/hr-director-email-list">HR directors email list</a> or compare packages on the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a>.
           The free sample is built to your brief within 24 hours.
         </p>
       </div>
@@ -309,6 +322,8 @@ const packageRows: [string, string, string, string, string][] = [
   </section>
 
   <!-- 2. Process -->
+  <TableSection {...{"id": "ls-brief-copy", "kicker": "COPY THIS BRIEF", "heading": "A list building brief you can copy", "intro": "Copy these lines into an email and fill in each one.", "columns": ["Brief line", "What to write"], "rows": [["Roles and seniority", "The titles you want and the levels to leave out"], ["Industries", "Sectors to include and sectors to leave out"], ["Company size", "Employee bands"], ["Locations", "Where the companies or people should be"], ["Named accounts", "Company names or domains to build from"], ["Exclusions", "Current customers, open deals and domains to leave out"], ["Fields", "The fields you need. Mobiles appear on roughly 50 to 60 percent of rows"], ["File splits", "By client, territory or campaign"], ["Use", "Your CRM or outreach tool and your channels"]], "close": ["Send it to sales@cleanrowsdata.com. We send a free sample within 24 hours so you can check the fit before you pay. 10,000 contacts cost $199, paid once."]}} />
+
   <section class="ed-section" id="process" aria-labelledby="ls-process">
     <div class="ed-wrap">
       <div class="ed-section-head">
@@ -423,6 +438,8 @@ const packageRows: [string, string, string, string, string][] = [
   </section>
 
   <!-- 4. Packages -->
+  <MaskedRows id="ls-preview" heading="How a custom list row is laid out" fileName="b2b_list.csv" rows={[["UM", "U•••• M•••••", "Head of Demand Generation · Software", "u•••••@••••••.com"], ["ZA", "Z•••• A•••••", "VP of Sales · IT services", "z•••••@••••••.com"], ["PK", "P•••• K•••••", "Operations Director · Logistics", "p•••••@••••••.com"], ["SD", "S•••• D•••••", "IT Director · Healthcare services", "s•••••@••••••.com"], ["MR", "M•••• R•••••", "Talent Acquisition Lead · Recruitment", "m•••••@••••••.com"]]} />
+
   <section class="ed-section" id="packages" aria-labelledby="ls-packages">
     <div class="ed-wrap">
       <div class="ed-section-head">

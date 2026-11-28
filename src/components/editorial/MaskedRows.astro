@@ -1,0 +1,108 @@
+---
+// Masked row layout card (homepage hero file card style). Dots are typed into
+// the data, so no real name or email is ever in the source. A real table, kept
+// out of the schema. inline renders an H3 block inside an existing section.
+const { id, heading, fileName, rows, inline = false } = Astro.props;
+const intro =
+  "Here is how rows are laid out in the file, using the kinds of titles and industries a brief can ask for. Names and emails are masked. Ask for a free sample built to your ICP to review full rows from your own audience.";
+const avatarClasses = ["a0", "a1", "a2"];
+---
+
+{inline ? (
+  <>
+    <h3 class="ed-subhead" id={id}>{heading}</h3>
+    <p>{intro}</p>
+    <div class="ed-filecard ed-maskcard ed-maskcard-inline">
+      <div class="ed-filecard-bar">
+        <span class="ed-file-symbol" aria-hidden="true">▤</span>
+        <div>
+          <strong>{fileName}</strong>
+          <span>Row layout preview</span>
+        </div>
+        <span class="ed-file-menu" aria-hidden="true">•••</span>
+      </div>
+      <div class="ed-maskcard-scroll" role="region" aria-label={`${fileName} row layout preview`} tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Name and title</th>
+              <th scope="col">Email</th>
+            </tr>
+          </thead>
+          <tbody class="ed-filecard-rows">
+            {rows.map(([initials, name, detail, email], i) => (
+              <tr>
+                <td>
+                  <div class="ed-mask-person">
+                    <span class={`avatar ${avatarClasses[i % 3]}`} aria-hidden="true">{initials}</span>
+                    <div>
+                      <strong>{name}</strong>
+                      <small>{detail}</small>
+                    </div>
+                  </div>
+                </td>
+                <td class="ed-mask-email">{email}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="ed-filecard-chips">
+        <span>LinkedIn URLs</span>
+        <span>Business email field</span>
+      </div>
+    </div>
+  </>
+) : (
+  <section class="ed-section" aria-labelledby={id}>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FILE PREVIEW</p>
+          <h2 id={id}>{heading}</h2>
+        </div>
+        <p>{intro}</p>
+      </div>
+      <div class="ed-filecard ed-maskcard">
+        <div class="ed-filecard-bar">
+          <span class="ed-file-symbol" aria-hidden="true">▤</span>
+          <div>
+            <strong>{fileName}</strong>
+            <span>Row layout preview</span>
+          </div>
+          <span class="ed-file-menu" aria-hidden="true">•••</span>
+        </div>
+        <div class="ed-maskcard-scroll" role="region" aria-label={`${fileName} row layout preview`} tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Name and title</th>
+                <th scope="col">Email</th>
+              </tr>
+            </thead>
+            <tbody class="ed-filecard-rows">
+              {rows.map(([initials, name, detail, email], i) => (
+                <tr>
+                  <td>
+                    <div class="ed-mask-person">
+                      <span class={`avatar ${avatarClasses[i % 3]}`} aria-hidden="true">{initials}</span>
+                      <div>
+                        <strong>{name}</strong>
+                        <small>{detail}</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="ed-mask-email">{email}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div class="ed-filecard-chips">
+          <span>LinkedIn URLs</span>
+          <span>Business email field</span>
+        </div>
+      </div>
+    </div>
+  </section>
+)}

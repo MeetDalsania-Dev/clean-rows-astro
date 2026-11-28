@@ -55,6 +55,20 @@ export interface RolePage {
   costPerContact?: { heading: string; lead: string; rows: [string, string, string, string][]; close: string };
   /** Optional where to buy section, shown after the prebuilt comparison. */
   whereToGet?: { heading: string; paragraphs: string[] };
+  /** Optional table sections placed after the title map, the extra section or the use cases. */
+  tableSections?: {
+    at: "afterTitles" | "afterExtra" | "afterUseCases";
+    id: string;
+    kicker: string;
+    heading: string;
+    intro?: string;
+    subheading?: string;
+    columns: string[];
+    rows: string[][];
+    close?: string[];
+  }[];
+  /** Optional wider buyer table that replaces the two column use case table. */
+  useCasesTable?: { intro: string; columns: string[]; rows: string[][]; notes: string[] };
   serviceSchema: Record<string, unknown>;
   related: [string, string, string][];
 }
@@ -287,6 +301,9 @@ rolePages.push({
     ["Do you include tech stack data?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Every row has the standard contact and company fields listed above."],
     ["What is a VP email list?", "A VP email list is a file of vice presidents in one or more functions, such as sales, marketing or finance, with verified business emails and company details. We build it to your brief, so you choose the functions, seniority and company filters. Sales tool vendors usually start with VPs of Sales because they own the number."],
     ["Can you include chief sales officers?", "Yes. Chief sales officers, Chief Revenue Officers and SVPs of Sales can sit in the same file as VPs of Sales. You choose the titles in the brief and we agree the title map before research starts."],
+    ["What is the difference between a chief sales officer and a VP of Sales?", "A chief sales officer is usually the top sales executive, while a VP of Sales leads the sales team or a large part of it. Where a company has no chief sales officer or CRO, the VP of Sales is often the senior sales leader. Include both titles if you want to cover the most senior sales roles."],
+    ["Can I get a sales director email list?", "Yes. Put Sales Director in your title map, either alone or alongside VPs and Heads of Sales. Say whether regional and segment directors count, because the title can mean a team lead or a department head."],
+    ["Which channel works for reaching a VP of Sales?", "Email is a practical first channel, with LinkedIn and a phone call as follow ups. Your list has fields for business email, company phone and LinkedIn. A mobile appears on roughly 50 to 60 percent of rows and each one is marked. Test your channel order on a small batch before you contact everyone."],
   ],
   closing: {
     heading: "Get a VP of Sales sample built to your brief",
@@ -302,6 +319,81 @@ rolePages.push({
     ]
   },
 
+  preview: {
+    "heading": "How a VP of Sales list row is laid out",
+    "fileName": "vp_of_sales_email_list.csv",
+    "rows": [
+      [
+        "HV",
+        "H•••• V•••••",
+        "VP of Sales · Software",
+        "h•••••@••••••.com"
+      ],
+      [
+        "CA",
+        "C•••• A•••••",
+        "Head of Sales · Logistics",
+        "c•••••@••••••.com"
+      ],
+      [
+        "BF",
+        "B•••• F•••••",
+        "Chief Revenue Officer · Financial services",
+        "b•••••@••••••.com"
+      ],
+      [
+        "YM",
+        "Y•••• M•••••",
+        "SVP Sales · Industrial machinery",
+        "y•••••@••••••.com"
+      ],
+      [
+        "GO",
+        "G•••• O•••••",
+        "Chief Sales Officer · Healthcare services",
+        "g•••••@••••••.com"
+      ]
+    ]
+  },
+  tableSections: [
+    {
+      "at": "afterUseCases",
+      "id": "role-signals",
+      "kicker": "BUYING SIGNALS",
+      "heading": "Buying signals to check before you email a VP of Sales",
+      "intro": "A recent public change can give your first line a clear reason. Check these before you send.",
+      "columns": [
+        "Signal",
+        "Where to check",
+        "Question to open with"
+      ],
+      "rows": [
+        [
+          "A new sales leader",
+          "LinkedIn or the company news page",
+          "What are they changing first?"
+        ],
+        [
+          "Open sales roles",
+          "The careers page",
+          "How will new reps get up to speed?"
+        ],
+        [
+          "Funding or expansion news",
+          "Press releases or the company news page",
+          "What pipeline target comes with the growth?"
+        ],
+        [
+          "A new product or market",
+          "The company website",
+          "How will the team build pipeline for it?"
+        ]
+      ],
+      "close": [
+        "The file has no signal column. Use these signals to order your sends or to pick target accounts, which you can send us in your brief."
+      ]
+    }
+  ],
   serviceSchema: serviceSchema(
     "VP of Sales email list",
     "VP of Sales email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -1083,12 +1175,90 @@ rolePages.push({
     ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
     ["Can I get a free sample first?", "Yes. Send your brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
     ["Can I filter CTOs by the technology their company uses?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Filter by industry, company size, location and title instead, then read each company's engineering blog or job posts before you write."],
+    ["Should I email the CTO or the VP of Engineering?", "Email the VP of Engineering when your offer changes how the engineering team works day to day. Email the CTO for decisions on architecture, security or large budgets. At a small company the CTO may also run the team, so you can put both titles in one brief."],
+    ["What is the difference between a CTO email list and an IT decision makers email list?", "A CTO email list centers on technology and engineering leaders, while an IT decision makers list covers the wider group that buys IT. That group includes roles such as CIOs, IT Directors, IT Managers and heads of infrastructure. Choose the CTO list for developer tools or engineering services and the wider list when several IT roles shape the purchase."],
+    ["How often should I verify a CTO email list?", "Verify it again if time has passed between delivery and your send, because people change jobs. Run the addresses through a verification tool before a large campaign and remove the ones that fail. Clean Rows checks every business email with two verification tools before delivery."],
   ],
   closing: {
     heading: "Get a CTO sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the whole IT buying group? See the [IT decision makers email list](/lists/it-decision-makers-email-list). Selling to the engineers on their team? See the [software engineers email list](/lists/software-engineers-email-list). Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
   },
+  preview: {
+    "heading": "How a CTO list row is laid out",
+    "fileName": "cto_email_list.csv",
+    "rows": [
+      [
+        "JM",
+        "J•••• M•••••",
+        "Chief Technology Officer · Software",
+        "j•••••@••••••.com"
+      ],
+      [
+        "AR",
+        "A•••• R•••••",
+        "Cofounder and CTO · Financial technology",
+        "a•••••@••••••.com"
+      ],
+      [
+        "KS",
+        "K•••• S•••••",
+        "VP of Engineering · Healthcare software",
+        "k•••••@••••••.com"
+      ],
+      [
+        "TN",
+        "T•••• N•••••",
+        "Head of Engineering · Logistics software",
+        "t•••••@••••••.com"
+      ],
+      [
+        "LP",
+        "L•••• P•••••",
+        "Engineering Director · Marketing software",
+        "l•••••@••••••.com"
+      ]
+    ]
+  },
+  tableSections: [
+    {
+      "at": "afterTitles",
+      "id": "role-cto-cio",
+      "kicker": "CTO OR CIO",
+      "heading": "CTO vs CIO: which to put on your list",
+      "intro": "Pick the CTO if you sell to the people who build a product and the CIO if you sell to the people who run internal IT. Titles vary by company, so check the role as well as the title.",
+      "columns": [
+        "Question",
+        "CTO",
+        "CIO"
+      ],
+      "rows": [
+        [
+          "Main focus",
+          "Product technology and engineering",
+          "Internal systems and IT"
+        ],
+        [
+          "Often found at",
+          "Software and technology companies",
+          "Companies where technology supports the wider business"
+        ],
+        [
+          "Typical purchases",
+          "Developer tools, cloud or engineering services",
+          "Business systems, infrastructure or IT services"
+        ],
+        [
+          "Nearby titles",
+          "VP of Engineering, Head of Engineering",
+          "VP of IT, IT Director"
+        ]
+      ],
+      "close": [
+        "Selling to both? Put both titles in one brief and split the file by title. See the [CIO email list](/lists/cio-email-list) or the [IT decision makers email list](/lists/it-decision-makers-email-list)."
+      ]
+    }
+  ],
   serviceSchema: serviceSchema(
     "CTO email list",
     "CTO email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -1397,11 +1567,170 @@ rolePages.push({
     ["How do you check the emails?", "Each business email is checked with two separate verification tools. A person then reviews firm names, practice areas and titles against your brief before delivery."],
     ["Can I get a free sample of a law firm list?", "Yes. Send your practice areas, firm size and locations and we deliver a free sample within 24 hours. No card, no call and no signup."],
     ["Is it legal to send cold emails to lawyers?", "Business outreach to lawyers at their work address is allowed in most places when you follow the email rules. Use honest sender details, include a working opt out and remove anyone who asks; in the UK and EU, GDPR also applies. This is general information, not legal advice."],
+    ["Where can I buy a lawyers email list?", "You can buy a lawyers email list from Clean Rows, a list building service, as well as from list sellers and data platforms. Clean Rows builds yours to your practice areas, firm sizes, locations and roles. 10,000 contacts cost $199, paid once. You can check a free sample built to your brief before you pay."],
+    ["What data is included in a lawyers email list?", "Each list has fields for first and last name, exact job title, firm name, domain and verified business email. They also cover company phone, personal and firm LinkedIn URLs, firm size, industry and location. A mobile appears on roughly 50 to 60 percent of rows and each one is marked. Tech stack data is not included."],
+    ["How can I check the quality of a lawyer email list before I buy?", "Check a free sample built to your own brief. Open some firm websites to see whether the practice areas, titles and firm sizes match, then ask how the emails were checked. Clean Rows checks every business email with two verification tools and a person reviews the list before delivery."],
   ],
   closing: {
     heading: "Get a lawyers email list sample built to your brief",
     body: "Send the practice areas, firm sizes, locations and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
     crossLink: "Selling to accounting firms too? See the [accountants email list](/lists/accountants-email-list). Selling to the owners of small firms in any field? See the [small business email list](/lists/business-owners-email-list).",
+  },
+  preview: {
+    "heading": "How a law firm list row is laid out",
+    "fileName": "lawyers_email_list.csv",
+    "rows": [
+      [
+        "RK",
+        "R•••• K•••••",
+        "Managing Partner · Personal injury",
+        "r•••••@••••••.com"
+      ],
+      [
+        "SL",
+        "S•••• L•••••",
+        "Litigation Partner · Litigation",
+        "s•••••@••••••.com"
+      ],
+      [
+        "MT",
+        "M•••• T•••••",
+        "Founding Attorney · Estate planning",
+        "m•••••@••••••.com"
+      ],
+      [
+        "PD",
+        "P•••• D•••••",
+        "Firm Administrator · Family law",
+        "p•••••@••••••.com"
+      ],
+      [
+        "NB",
+        "N•••• B•••••",
+        "Director of Legal Operations · Real estate law",
+        "n•••••@••••••.com"
+      ]
+    ]
+  },
+  tableSections: [
+    {
+      "at": "afterTitles",
+      "id": "role-firm-size",
+      "kicker": "BY FIRM SIZE",
+      "heading": "Which roles to ask for by law firm size",
+      "intro": "Match the role to the size of the firm, because the person who decides can change as a firm grows. Use this as a starting title map and adjust it to your offer.",
+      "columns": [
+        "Firm size",
+        "Roles to start with"
+      ],
+      "rows": [
+        [
+          "Solo and small firms",
+          "Solo practitioners, Principal Attorneys and Founding Partners"
+        ],
+        [
+          "Mid sized firms",
+          "Managing Partners and Firm Administrators"
+        ],
+        [
+          "Large firms",
+          "Partners who lead a practice group and Directors of Legal Operations"
+        ]
+      ]
+    },
+    {
+      "at": "afterExtra",
+      "id": "role-practice-areas",
+      "kicker": "BY PRACTICE AREA",
+      "heading": "Lawyers email lists by practice area",
+      "intro": "Clean Rows builds lawyers email lists by practice area, including personal injury, litigation, estate planning, family law, real estate and bankruptcy. We check each firm’s own website for the areas you name. 10,000 contacts cost $199, paid once.",
+      "subheading": "Legal practice areas you can brief",
+      "columns": [
+        "Practice area",
+        "What these firms handle",
+        "What to say in your brief"
+      ],
+      "rows": [
+        [
+          "Personal injury",
+          "Claims for people hurt by accidents or negligence",
+          "Whether you want only firms that act for injured people"
+        ],
+        [
+          "Litigation",
+          "Disputes that go to court or settle before trial",
+          "The type, such as commercial or employment litigation"
+        ],
+        [
+          "Estate planning",
+          "Wills, trusts and plans for passing on assets",
+          "Whether probate firms count"
+        ],
+        [
+          "Family law",
+          "Divorce, child custody and support matters",
+          "Whether divorce work is your focus"
+        ],
+        [
+          "Real estate",
+          "Property sales, leases, title and closing work",
+          "Whether you want transaction firms, dispute firms or both"
+        ],
+        [
+          "Bankruptcy",
+          "Insolvency and debt relief work for people or businesses",
+          "Whether the firms should act for debtors, creditors or both"
+        ]
+      ],
+      "close": [
+        "One firm can list several areas, so tell us how to treat those firms. You can add firm size, location and roles to any area."
+      ]
+    }
+  ],
+  useCasesTable: {
+    "intro": "Legal tech companies, legal process outsourcing providers, law firm marketing agencies and legal recruiters can all brief the same kind of list with different roles and filters.",
+    "columns": [
+      "Buyer type",
+      "What you offer law firms",
+      "Roles to put in your brief",
+      "Filters that matter"
+    ],
+    "rows": [
+      [
+        "Legal tech companies",
+        "Practice management, billing, intake or document software",
+        "Managing partners, firm administrators and legal operations leaders",
+        "Firm size and practice area"
+      ],
+      [
+        "Legal process outsourcing providers",
+        "Document review, research, drafting or back office support",
+        "Managing partners, litigation partners and legal operations leaders",
+        "The practice areas whose work you take on, plus firm size"
+      ],
+      [
+        "Law firm marketing and lead generation agencies",
+        "Websites, search, ads, intake or lead generation",
+        "Managing partners, founding attorneys and marketing leads where a firm has one",
+        "Practice area, location and current clients to leave out"
+      ],
+      [
+        "Legal recruiters",
+        "Hiring help for firms or career moves for attorneys",
+        "Hiring partners and managing partners, plus attorneys if you approach them as candidates",
+        "Practice area, firm size and location"
+      ],
+      [
+        "Expert witness, court reporting and record retrieval firms",
+        "Outside experts and case services",
+        "Litigation partners and attorneys",
+        "Practice area and location"
+      ]
+    ],
+    "notes": [
+      "Recruiters who approach attorneys as candidates should note that outreach goes to business emails. The list holds no personal emails.",
+      "See [B2B lead lists for agencies](/for/agencies), [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment)."
+    ]
   },
   serviceSchema: serviceSchema(
     "Lawyers email list",
@@ -2143,11 +2472,75 @@ rolePages.push({
     ["Can you leave out franchise stores?", "Yes. Ask for independent and corporate stores only and we leave franchise locations out. Franchise owners can come as a separate group if you want them."],
     ["How do you verify retail contacts?", "We check every business email with two separate verification tools. A person then reviews titles, categories and store counts against your brief before delivery."],
     ["Can I get a free sample of a retail list?", "Yes. Send your categories, store counts, locations and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
+    ["Who should I contact at a retail business?", "Contact the owner at an independent shop, where one person often covers buying, stores and online sales. At larger chains match the role to your offer: buyers for products, store operations for shop floor services and ecommerce leaders for online tools. You can include several roles in one brief."],
+    ["How current is the retail contact data?", "Your list is researched to your brief after you order it. We research every row fresh from public B2B sources. Business emails pass two verification tools and a person reviews the list before delivery."],
+    ["Is it legal to send cold email to retailers?", "In most places business email outreach is allowed when you follow the local rules. Check the rules where your recipients are, use honest sender details and include a working opt out. Remove anyone who asks. This is general information, not legal advice."],
   ],
   closing: {
     heading: "Get a retail industry email list sample built to your brief",
     body: "Send the categories, store counts, channels and roles you want. A free sample arrives within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to online stores on Shopify? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to local shop owners? See the [small business email list](/lists/business-owners-email-list).",
+  },
+  preview: {
+    "heading": "How a retail list row is laid out",
+    "fileName": "retail_industry_email_list.csv",
+    "rows": [
+      [
+        "DH",
+        "D•••• H•••••",
+        "Owner · Specialty food",
+        "d•••••@••••••.com"
+      ],
+      [
+        "MC",
+        "M•••• C•••••",
+        "Director of Stores · Apparel",
+        "m•••••@••••••.com"
+      ],
+      [
+        "SW",
+        "S•••• W•••••",
+        "Head of Buying · Home and furniture",
+        "s•••••@••••••.com"
+      ],
+      [
+        "RG",
+        "R•••• G•••••",
+        "Head of Ecommerce · Beauty",
+        "r•••••@••••••.com"
+      ],
+      [
+        "EJ",
+        "E•••• J•••••",
+        "Regional Manager · Sporting goods",
+        "e•••••@••••••.com"
+      ]
+    ]
+  },
+  costPerContact: {
+    "heading": "What a retail email list costs per contact",
+    "lead": "10,000 retail contacts cost $199, paid once, which is about 2 cents a contact. The 50,000 package costs less per contact.",
+    "rows": [
+      [
+        "10,000 contacts",
+        "$199",
+        "$19.90",
+        "About 2 cents"
+      ],
+      [
+        "50,000 contacts",
+        "$799",
+        "$15.98",
+        "About 1.6 cents"
+      ],
+      [
+        "100,000 or more",
+        "Custom quote",
+        "Quoted",
+        "Quoted"
+      ]
+    ],
+    "close": "There are no seats and no credits. To weigh this against a plan, see [B2B data subscription or pay per list](/compare/b2b-data-subscriptions)."
   },
   serviceSchema: serviceSchema(
     "Retail industry email list",
@@ -2720,12 +3113,89 @@ rolePages.push({
     ["Is Clean Rows connected to Shopify?", "No. Clean Rows is not affiliated with Shopify. We research store owners from public B2B sources such as store websites, LinkedIn and public directories."],
     ["How do you verify store owner emails?", "Each store owner email passes two separate verification tools. A person then checks owners, categories and store URLs against your brief before delivery."],
     ["Can I get a free sample of a Shopify store list?", "Yes. Send your product categories, store sizes, locations and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
+    ["How do I find the email of a specific Shopify store owner?", "Start with the store’s contact and about pages, then look up the founder on LinkedIn. Verify any address before you send, since a general inbox may not reach the owner. If you have many stores, send us the store URLs as target stores in your brief."],
+    ["Does a verified email prove the person owns the store?", "No. Email verification checks the address, not who owns the business. That is why a person also checks owners, categories and store URLs against your brief before delivery."],
+    ["Is it legal to cold email Shopify store owners?", "In most places business email outreach is allowed when you follow the local rules. Check the rules where your recipients are, use honest sender details and include a working opt out. Remove anyone who asks. This is general information, not legal advice."],
   ],
   closing: {
     heading: "Get a Shopify store owners email list sample built to your brief",
     body: "Send the product categories, store sizes, locations and roles you want. You get a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to retailers with physical stores? See the [retail industry email list](/lists/retail-email-list). Selling to owners of local businesses? See the [small business email list](/lists/business-owners-email-list).",
   },
+  preview: {
+    "heading": "How a Shopify store list row is laid out",
+    "fileName": "shopify_store_owners_email_list.csv",
+    "rows": [
+      [
+        "WE",
+        "W•••• E•••••",
+        "Store Owner · Apparel",
+        "w•••••@••••••.com"
+      ],
+      [
+        "FS",
+        "F•••• S•••••",
+        "Founder · Beauty",
+        "f•••••@••••••.com"
+      ],
+      [
+        "OT",
+        "O•••• T•••••",
+        "Ecommerce Manager · Home goods",
+        "o•••••@••••••.com"
+      ],
+      [
+        "VK",
+        "V•••• K•••••",
+        "Head of Growth · Pet supplies",
+        "v•••••@••••••.com"
+      ],
+      [
+        "IR",
+        "I•••• R•••••",
+        "Operations Manager · Fitness",
+        "i•••••@••••••.com"
+      ]
+    ]
+  },
+  tableSections: [
+    {
+      "at": "afterExtra",
+      "id": "role-find-owners",
+      "kicker": "BY HAND OR BUILT",
+      "heading": "How to find Shopify store owners",
+      "intro": "You can research owners by hand or order a list built to your brief. By hand, follow these steps.",
+      "columns": [
+        "Step",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "1. Pick a niche",
+          "Choose the product category and the kind of store you sell to"
+        ],
+        [
+          "2. Check the platform",
+          "View the source of a store page and look for cdn.shopify.com, a common sign of a Shopify store"
+        ],
+        [
+          "3. Find the person",
+          "Look for the owner or founder on the about page, contact page or LinkedIn"
+        ],
+        [
+          "4. Check the email",
+          "Test each address with a verification tool before you send"
+        ],
+        [
+          "5. Clean the file",
+          "Remove duplicate stores and anyone who has opted out"
+        ]
+      ],
+      "close": [
+        "Research by hand suits a short target list. For a campaign, Clean Rows builds the list to your brief: 10,000 Shopify store contacts for $199, paid once."
+      ]
+    }
+  ],
   serviceSchema: serviceSchema(
     "Shopify store owners email list",
     "Shopify store owner email lists built fresh to the buyer's brief by product category, store size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",

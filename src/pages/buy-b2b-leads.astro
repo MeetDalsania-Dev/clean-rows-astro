@@ -4,6 +4,8 @@ import Hero from "../components/editorial/Hero.astro";
 import FAQ from "../components/editorial/FAQ.astro";
 import Contact from "../components/Contact.astro";
 import InlineLinks from "../components/editorial/InlineLinks.astro";
+import MaskedRows from "../components/editorial/MaskedRows.astro";
+import TableSection from "../components/editorial/TableSection.astro";
 
 // Page 02 "Buy B2B leads" (v2 doc): the hub with 301 from /lists. Browse table
 // and ItemList carry all six new role pages plus the existing list rows.
@@ -24,6 +26,9 @@ const faqs = [
   ["Does every lead include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. Every row has the company HQ phone field as a second route."],
   ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you agree before payment is the standard we check the list against."],
   ["How fast is delivery?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. 1,000 contacts take about 3 hours and 100,000 or more take 5 to 7 business days."],
+  ["What do I need to send to order a B2B email list?", "Send a short brief with the roles, seniority, industries, company sizes and locations you want. Add target accounts and exclusions if you have them. A short form or an email to sales@cleanrowsdata.com is enough."],
+  ["How quickly does B2B contact data go out of date?", "It starts aging as soon as it is collected, because people change jobs and companies change names or domains. The pace differs by role and industry, so do not rely on one figure. Verify an older file again before you send."],
+  ["How do I verify an email list before I send?", "Run every address through an email verification tool and remove the ones that fail. Check for duplicates and spot check that titles and companies still match. Then send a small batch first and watch bounces before you send the rest."],
 ];
 
 const browseRows: [string, string, string, string][] = [
@@ -205,7 +210,7 @@ const packageRows: [string, string, string, string, string][] = [
             <tr><th scope="row">3. Verification</th><td>How are emails verified and when?</td><td>Two verification tools before delivery, then a human review</td></tr>
             <tr><th scope="row">4. ICP fit</th><td>Can I set titles, seniority, industries, company size and locations?</td><td>Yes, plus target accounts and exclusions</td></tr>
             <tr><th scope="row">5. Fields</th><td>Which fields do I get and how complete is each one?</td><td>Standard fields on every row; mobile on roughly 50 to 60 percent, marked</td></tr>
-            <tr><th scope="row">6. Count</th><td>How many contacts match my ICP? Will I know before I pay?</td><td>Every list is built fresh to your ICP</td></tr>
+            <tr><th scope="row">6. Count</th><td>How many contacts match my ICP? Will I know before I pay?</td><td>The count is known after the build runs. Check a free sample before you pay</td></tr>
             <tr><th scope="row">7. Price model</th><td>Am I paying per list, per seat or per credit?</td><td>Per list, one time: 10,000 contacts for $199</td></tr>
             <tr><th scope="row">8. Guarantee</th><td>What happens if the list misses what I asked for?</td><td>Free rebuild or refund</td></tr>
           </tbody>
@@ -222,6 +227,8 @@ const packageRows: [string, string, string, string, string][] = [
   </section>
 
   <!-- 2. Provider types -->
+  <TableSection {...{"id": "bl-routes", "kicker": "WHERE ROWS COME FROM", "heading": "Where the contacts in a B2B list can come from", "intro": "Ask any seller where the rows come from before you pay. These are common routes and a question to ask about each.", "columns": ["Route", "Question to ask"], "rows": [["Research on public web sources", "When was each record gathered?"], ["A stored database", "When was it last refreshed?"], ["Email addresses worked out from a company pattern", "Was each address verified?"], ["Data shared by users of a tool", "Did people agree to share it and how old is it?"]], "close": ["Clean Rows researches rows from public B2B sources after you send your brief, checks business emails with two verification tools and has a person review the list. 10,000 contacts cost $199, paid once."]}} />
+
   <section class="ed-section" aria-labelledby="bl-providers">
     <div class="ed-wrap">
       <div class="ed-section-head">
@@ -296,6 +303,8 @@ const packageRows: [string, string, string, string, string][] = [
         </table>
       </div>
       <p class="ed-note">No tech stack data: its accuracy is not good enough to sell.</p>
+
+      <MaskedRows inline id="bl-preview" heading="How a B2B lead list row is laid out" fileName="b2b_leads.csv" rows={[["NP", "N•••• P•••••", "VP of Sales · Software", "n•••••@••••••.com"], ["QS", "Q•••• S•••••", "Chief Executive Officer · Marketing services", "q•••••@••••••.com"], ["TV", "T•••• V•••••", "HR Director · Healthcare services", "t•••••@••••••.com"], ["WB", "W•••• B•••••", "Chief Financial Officer · Logistics", "w•••••@••••••.com"], ["ED", "E•••• D•••••", "Plant Manager · Food and beverage", "e•••••@••••••.com"]]} />
 
       <h3 class="ed-subhead">How many B2B leads do you need?</h3>
       <p>Work backward from the meetings you want. Contacts needed equals your meeting target divided by the share of contacts that become meetings.</p>

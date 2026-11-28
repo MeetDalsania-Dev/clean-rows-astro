@@ -2004,6 +2004,9 @@ html:has(body.editorial) {
 .editorial .ed-maskcard {
   max-width: 760px;
 }
+.editorial .ed-maskcard-inline {
+  margin: 24px 0 8px;
+}
 .editorial .ed-maskcard-scroll {
   overflow-x: auto;
 }

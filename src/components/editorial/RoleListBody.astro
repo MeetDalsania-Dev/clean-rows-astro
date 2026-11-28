@@ -8,12 +8,12 @@ import FAQ from "./FAQ.astro";
 import Related from "./Related.astro";
 import Contact from "../Contact.astro";
 import InlineLinks from "./InlineLinks.astro";
+import MaskedRows from "./MaskedRows.astro";
+import TableSection from "./TableSection.astro";
 
 const { role } = Astro.props;
 const sampleVisible = role.sample.rows.length > 0;
-const PREVIEW_INTRO =
-  "Here is how rows are laid out in the file, using the kinds of titles and industries a brief can ask for. Names and emails are masked. Ask for a free sample built to your ICP to review full rows from your own audience.";
-const avatarClasses = ["a0", "a1", "a2"];
+const tablesAt = (at: string) => (role.tableSections || []).filter((t) => t.at === at);
 ---
 
 <Hero
@@ -126,57 +126,7 @@ const avatarClasses = ["a0", "a1", "a2"];
 </section>
 
 {role.preview && (
-  <section class="ed-section" aria-labelledby="role-preview">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">FILE PREVIEW</p>
-          <h2 id="role-preview">{role.preview.heading}</h2>
-        </div>
-        <p>{PREVIEW_INTRO}</p>
-      </div>
-      <div class="ed-filecard ed-maskcard">
-        <div class="ed-filecard-bar">
-          <span class="ed-file-symbol" aria-hidden="true">▤</span>
-          <div>
-            <strong>{role.preview.fileName}</strong>
-            <span>Row layout preview</span>
-          </div>
-          <span class="ed-file-menu" aria-hidden="true">•••</span>
-        </div>
-        <div class="ed-maskcard-scroll" role="region" aria-label={`${role.preview.fileName} row layout preview`} tabindex="0">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">Name and title</th>
-                <th scope="col">Email</th>
-              </tr>
-            </thead>
-            <tbody class="ed-filecard-rows">
-              {role.preview.rows.map(([initials, name, detail, email], i) => (
-                <tr>
-                  <td>
-                    <div class="ed-mask-person">
-                      <span class={`avatar ${avatarClasses[i % 3]}`} aria-hidden="true">{initials}</span>
-                      <div>
-                        <strong>{name}</strong>
-                        <small>{detail}</small>
-                      </div>
-                    </div>
-                  </td>
-                  <td class="ed-mask-email">{email}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <div class="ed-filecard-chips">
-          <span>LinkedIn URLs</span>
-          <span>Business email field</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <MaskedRows id="role-preview" heading={role.preview.heading} fileName={role.preview.fileName} rows={role.preview.rows} />
 )}
 
 <section class="ed-section ed-tint" aria-labelledby="role-titles">
@@ -219,6 +169,8 @@ const avatarClasses = ["a0", "a1", "a2"];
   </div>
 </section>
 
+{tablesAt("afterTitles").map((t) => <TableSection {...t} />)}
+
 <section class="ed-section" aria-labelledby="role-count">
   <div class="ed-wrap ed-split">
     <div>
@@ -247,6 +199,8 @@ const avatarClasses = ["a0", "a1", "a2"];
     </div>
   </section>
 )}
+
+{tablesAt("afterExtra").map((t) => <TableSection {...t} />)}
 
 {role.briefProblems && (
   <section class="ed-section" aria-labelledby="role-brief-problems">
@@ -483,6 +437,29 @@ const avatarClasses = ["a0", "a1", "a2"];
         <h2 id="role-buyers">{role.useCases.heading}</h2>
       </div>
     </div>
+    {role.useCasesTable ? (
+      <>
+        <p><InlineLinks text={role.useCasesTable.intro} /></p>
+        <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label={role.useCases.heading} tabindex="0">
+          <table class="ed-table ed-table-wrap ed-table-stack">
+            <thead>
+              <tr>{role.useCasesTable.columns.map((c) => <th scope="col">{c}</th>)}</tr>
+            </thead>
+            <tbody>
+              {role.useCasesTable.rows.map((row) => (
+                <tr>
+                  <th scope="row">{row[0]}</th>
+                  {row.slice(1).map((cell, i) => (
+                    <td data-label={role.useCasesTable.columns[i + 1]}><InlineLinks text={cell} /></td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        {role.useCasesTable.notes.map((note) => <p><InlineLinks text={note} /></p>)}
+      </>
+    ) : (
     <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label={role.useCases.heading} tabindex="0">
       <table class="ed-table ed-table-wrap ed-table-stack">
         <thead>
@@ -501,6 +478,7 @@ const avatarClasses = ["a0", "a1", "a2"];
         </tbody>
       </table>
     </div>
+    )}
     <h3 class="ed-subhead">{role.useCases.tipsHeading}</h3>
     <ul class="ed-two-lists" role="list">
       {role.useCases.tips.map((tip) => (
@@ -515,6 +493,8 @@ const avatarClasses = ["a0", "a1", "a2"];
     </div>
   </div>
 </section>
+
+{tablesAt("afterUseCases").map((t) => <TableSection {...t} />)}
 
 <section class="ed-section" aria-labelledby="role-sources">
   <div class="ed-wrap ed-split">
