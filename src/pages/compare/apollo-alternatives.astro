@@ -47,14 +47,6 @@ const itemSchema = {
   ],
 };
 
-const pricingSources = [
-  ["https://www.apollo.io/pricing", "Apollo pricing page", "November 2026"],
-  ["https://www.zoominfo.com/pricing", "ZoomInfo pricing page", "October 2026"],
-  ["https://www.lusha.com/pricing", "Lusha pricing page", "October 2026"],
-  ["https://uplead.com/pricing", "UpLead pricing page", "October 2026"],
-  ["https://www.cognism.com/pricing", "Cognism pricing page", "October 2026"],
-  ["https://seamless.ai/pricing", "Seamless.AI pricing page", "October 2026"],
-];
 ---
 
 <Layout
@@ -445,6 +437,7 @@ const pricingSources = [
           </tbody>
         </table>
       </div>
+      <p class="ed-note">Prices from each provider's own pricing page, linked in the tool sections above. Apollo checked November 2026, others October 2026.</p>
       <div class="section-cta">
         <div class="cta-pair">
           <a class="button cta-primary" data-sample href="#contact">Test us with a free sample</a>
@@ -538,27 +531,6 @@ const pricingSources = [
     title="Apollo alternatives, answered"
     items={faqs}
   />
-
-  <!-- Sources -->
-  <section class="ed-section ed-sources" aria-labelledby="apollo-sources">
-    <div class="ed-wrap">
-      <p id="apollo-sources" class="ed-kicker">SOURCES</p>
-      <ul>
-        {pricingSources.map(([url, label, checked]) => (
-          <li>
-            <a class="ed-inline" href={url} rel="noopener">{label}</a>
-            <span>Provider published pricing, checked {checked}. Where no
-              figure is published, the comparison says "pricing on
-              request".</span>
-          </li>
-        ))}
-        <li>
-          <a class="ed-inline" href="/pricing">Clean Rows pricing</a>
-          <span>Standard packages, one time, no seat fees.</span>
-        </li>
-      </ul>
-    </div>
-  </section>
 
   <Contact
     sampleOnly
