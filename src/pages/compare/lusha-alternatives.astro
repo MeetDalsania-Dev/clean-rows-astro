@@ -1,0 +1,280 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs = [
+  [
+    "Is there a Lusha alternative you pay for per list?",
+    "Yes. Clean Rows charges once per list with no seats or subscription: 10,000 contacts for $199. We research the list to your brief and deliver a CSV or Google Sheet."
+  ],
+  [
+    "Is there a free alternative to Lusha?",
+    "Yes. Apollo publishes a free plan with a limited credit allowance (checked November 2026). UpLead offers a 7 day free trial and Seamless.AI offers a free sign up. Clean Rows offers a free sample in 24 hours with no card, call or signup."
+  ],
+  [
+    "How much does Lusha cost?",
+    "Lusha has a free plan with 40 credits a month, then Starter at $49.90 a month billed monthly or $37.45 a month billed yearly. Pro is $69.90 a month billed monthly (checked November 2026). Each email uses 1 credit and each phone number uses 5."
+  ],
+  [
+    "What is the cheapest Lusha alternative?",
+    "It depends on how many contacts you need and how often. A free plan costs nothing and comes with a limited allowance. For one campaign list, compare the total price: Clean Rows charges $199 for 10,000 contacts, one time."
+  ],
+  [
+    "Which is better, Apollo or Lusha?",
+    "They suit different buyers. Apollo publishes per seat prices, has a free plan and includes sequences and a dialer. Lusha has a free plan and prices its data in credits, with a browser extension and email sequences. Pick by how many contacts you need, your budget and the tools you want around the data."
+  ],
+  [
+    "Can I use a Clean Rows list with Lusha or my CRM?",
+    "Yes. Clean Rows delivers a standard CSV or Google Sheet that imports into a CRM or outreach tool. You can keep a lookup tool for single contacts and buy the campaign list separately."
+  ]
+];
+
+const itemSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Lusha alternatives compared on this page",
+  itemListElement: [{"@type": "ListItem", "position": 1, "name": "Apollo", "url": "https://www.apollo.io/pricing"}, {"@type": "ListItem", "position": 2, "name": "UpLead", "url": "https://uplead.com/pricing"}, {"@type": "ListItem", "position": 3, "name": "Seamless.AI", "url": "https://seamless.ai/pricing"}, {"@type": "ListItem", "position": 4, "name": "Cognism", "url": "https://www.cognism.com/pricing"}, {"@type": "ListItem", "position": 5, "name": "Clean Rows", "url": "https://www.cleanrowsdata.com/pricing"}],
+};
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Lusha Alternatives: Pay Per List or Per Credit | Clean Rows"
+  description="Compare each Lusha alternative: Apollo, UpLead, Seamless.AI, Cognism and Clean Rows, a pay per list option. Price models, linked prices and who each fits."
+  modified="2026-11-28"
+  label="Lusha alternatives"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[itemSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Lusha alternatives"
+    title="Lusha alternatives, including one you pay for per list"
+    description="The main Lusha alternatives are Apollo, UpLead, Seamless.AI, Cognism and Clean Rows. Clean Rows is the one you pay for per list instead of per seat or per credit: 10,000 contacts for $199, one time, built fresh to your ICP."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the comparison table"
+    secondaryHref="#table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "CI", title: "CIO" },
+      ],
+      chips: ["Verified emails", "LinkedIn profiles"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="lu-short">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHEN EACH ONE FITS</p>
+        <h2 id="lu-short">The short answer</h2>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A one time list beats a Lusha plan when</h3>
+          <ul>
+            <li>You need one defined audience for a campaign, a few times a year</li>
+            <li>One person briefs the list and nobody needs to look up contacts daily</li>
+            <li>You want a fixed price per list with no credits or renewal</li>
+            <li>You run campaigns for clients and want one file per client</li>
+          </ul>
+        </article>
+        <article>
+          <h3>A Lusha plan fits better when</h3>
+          <ul>
+            <li>Reps look up contacts one at a time while they prospect</li>
+            <li>A small monthly credit allowance covers what you need</li>
+            <li>You want buying intent topics, signals or an API alongside the data, depending on the plan</li>
+            <li>You want email sequences and a browser extension with your contact data</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" id="table" aria-labelledby="lu-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SIDE BY SIDE</p>
+          <h2 id="lu-table">Lusha alternatives compared</h2>
+        </div>
+        <p>Lusha and four alternative platforms in the same columns, with Clean Rows as the pay per list option. Every price links to the provider's own pricing page, checked November 2026. Where no price is published, the table says “Quote on request”.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="lu-table-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Lusha alternatives compared" aria-describedby="lu-table-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>Lusha and its main alternatives in the same columns. Prices as published on each provider's own pricing page, checked November 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Model</th>
+              <th scope="col">Pricing (checked November 2026)</th>
+              <th scope="col">Who it fits</th>
+              <th scope="col">Limits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Lusha</th>
+              <td data-label="Model">Contact lookup with a B2B database</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Free plan with 40 credits a month; Starter $49.90 a month billed monthly or $37.45 a month billed yearly</a></td>
+              <td data-label="Who it fits">Reps who look up one contact at a time</td>
+              <td data-label="Limits">1 credit per email and 5 per phone number</td>
+            </tr>
+            <tr>
+              <th scope="row">Apollo</th>
+              <td data-label="Model">Database subscription with sequences and a dialer</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Free plan; Basic $49 a seat a month billed annually or $65 billed monthly</a></td>
+              <td data-label="Who it fits">Teams that prospect daily and want data and outreach in one tool</td>
+              <td data-label="Limits">Credit allowance set by plan; your team does the searching</td>
+            </tr>
+            <tr>
+              <th scope="row">UpLead</th>
+              <td data-label="Model">Database subscription for list building</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://uplead.com/pricing" rel="noopener">Essentials $99 a month billed monthly or $74 a month billed annually</a>; 7 day free trial</td>
+              <td data-label="Who it fits">Teams that build lists themselves with a published price</td>
+              <td data-label="Limits">No free plan; 170 credits a month on Essentials billed monthly</td>
+            </tr>
+            <tr>
+              <th scope="row">Seamless.AI</th>
+              <td data-label="Model">Database platform with enrichment, job change tracking and buyer intent</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://seamless.ai/pricing" rel="noopener">Quote on request</a>; free sign up offered</td>
+              <td data-label="Who it fits">Teams that want contact data and enrichment priced by a sales team</td>
+              <td data-label="Limits">No paid plan prices published</td>
+            </tr>
+            <tr>
+              <th scope="row">Cognism</th>
+              <td data-label="Model">Database subscription with intent data</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">Quote on request</a>; Standard and Pro include 5 seats</td>
+              <td data-label="Who it fits">Teams that want a compliance focused data platform</td>
+              <td data-label="Limits">No published prices; no free plan or trial listed on the pricing page</td>
+            </tr>
+            <tr>
+              <th scope="row">Clean Rows</th>
+              <td data-label="Model">List building service: one file per order</td>
+              <td data-label="Pricing"><a class="ed-inline" href="/pricing">10,000 contacts for $199, one time</a>; free sample first</td>
+              <td data-label="Who it fits">A defined list for a campaign without a seat or subscription</td>
+              <td data-label="Limits">No database, intent data, tech stack data or outreach tools; research starts when you order</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Prices from each provider's own pricing page, linked in the table. Checked November 2026.</p>
+      <p class="ed-note">For more platforms in the same format, see the <a class="ed-inline" href="/compare/apollo-alternatives">Apollo alternatives</a> and <a class="ed-inline" href="/compare/zoominfo-alternatives">ZoomInfo alternatives</a> comparisons.</p>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="/pricing">See packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="lu-models">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE PRICE MODELS</p>
+          <h2 id="lu-models">Three ways these tools charge you</h2>
+        </div>
+      </div>
+      <div class="ed-cards">
+        <article>
+          <span class="ed-index">01</span>
+          <h3>Per seat</h3>
+          <p>A plan priced or sized by the number of people who use it, usually with credits on top. Apollo prices its paid self serve plans by the seat. Cognism Standard and Pro include 5 seats, priced by quote. Seamless.AI also prices by quote and its pricing page mentions unlimited users and bulk credits.</p>
+        </article>
+        <article>
+          <span class="ed-index">02</span>
+          <h3>Per credit</h3>
+          <p>Your plan includes credits and you spend them to get contact details. Lusha uses 1 credit per email and 5 per phone number. On UpLead, one credit covers one contact with its email and mobile direct dial.</p>
+        </article>
+        <article>
+          <span class="ed-index">03</span>
+          <h3>Per list</h3>
+          <p>One price for a finished file and nothing to renew. Clean Rows charges $199 for 10,000 contacts and $799 for 50,000; lists from 100,000 are quoted. For the cost math, read <a class="ed-inline" href="/compare/b2b-data-subscriptions">per list vs per seat</a>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="lu-us">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CLEAN ROWS IN THE SAME FORMAT</p>
+        <h2 id="lu-us">Who Clean Rows suits and who it does not</h2>
+        <p>Clean Rows researches a list to your brief when you order: roles, seniority, industries, company size and locations. Two email verification tools check every business email and a person reviews every list before it ships as a CSV or Google Sheet. See <a class="ed-inline" href="/whats-in-the-file">the fields in every file</a>.</p>
+      </div>
+      <div>
+        <div class="ed-two-lists">
+          <article>
+            <h3>Clean Rows suits</h3>
+            <ul>
+              <li>Founders and small sales teams who need one list for a campaign</li>
+              <li>Agencies that run outbound for clients, one file per client</li>
+              <li>Teams that would rather pay once per list than manage seats and credits</li>
+              <li>Anyone who wants to check the fit with a free sample before paying</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Clean Rows does not suit</h3>
+            <ul>
+              <li>Reps who need one contact right now while they browse a profile</li>
+              <li>Teams that need intent data, job change alerts or live CRM enrichment</li>
+              <li>Buyers who need a mobile number for every contact; mobiles appear on roughly 50 to 60 percent of rows and are marked</li>
+              <li>Buyers who need technology stack data</li>
+              <li>Anyone who wants an instant export; research starts when you order</li>
+            </ul>
+          </article>
+        </div>
+        <p class="ed-note">If a list misses the brief you agreed, we rebuild it free or refund it.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="Lusha alternatives, answered" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="lu-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="lu-try">Try it on your own audience</h2>
+      </div>
+      <div>
+        <p>Send your ICP and get a <a class="ed-inline" href="/free-sample">free sample</a> in 24 hours with no card, call or signup. When it fits, choose a package on the <a class="ed-inline" href="/pricing">pricing page</a>.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/apollo-alternatives", "Apollo alternatives", "Six platforms plus Clean Rows, side by side."], ["/compare/zoominfo-alternatives", "ZoomInfo alternatives", "Pay per list or per seat, compared."], ["/compare/uplead-alternatives", "UpLead alternatives", "Credit plans and a pay per list option."], ["/compare/seamless-ai-alternatives", "Seamless AI alternatives", "Quoted and published prices, side by side."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/whats-in-the-file", "See what's in the file", "The standard fields and a CSV preview."]]} />
+</Layout>

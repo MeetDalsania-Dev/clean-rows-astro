@@ -63,6 +63,9 @@ Key facts:
 - [B2B data subscription or pay per list](https://www.cleanrowsdata.com/compare/b2b-data-subscriptions): Do you need a B2B data subscription? A delivered list priced per list versus a database subscription priced per seat.
 - [Apollo alternatives](https://www.cleanrowsdata.com/compare/apollo-alternatives): Apollo compared with ZoomInfo, Lusha, UpLead, Cognism, Seamless.AI and Clean Rows on pricing model, published starting price, fit and limits.
 - [ZoomInfo alternatives](https://www.cleanrowsdata.com/compare/zoominfo-alternatives): ZoomInfo compared with Apollo, Cognism, Lusha, UpLead and Clean Rows, a pay per list option, with linked prices checked November 2026.
+- [Lusha alternatives](https://www.cleanrowsdata.com/compare/lusha-alternatives): Lusha compared with Apollo, UpLead, Seamless.AI, Cognism and Clean Rows, a pay per list option, with linked prices checked November 2026.
+- [UpLead alternatives](https://www.cleanrowsdata.com/compare/uplead-alternatives): UpLead compared with Apollo, Lusha, Seamless.AI, Cognism and Clean Rows, with linked prices checked November 2026.
+- [Seamless AI alternatives](https://www.cleanrowsdata.com/compare/seamless-ai-alternatives): Seamless.AI compared with Apollo, UpLead, Lusha, Cognism and Clean Rows: who publishes prices and how each one charges.
 
 ## Company and policies
 

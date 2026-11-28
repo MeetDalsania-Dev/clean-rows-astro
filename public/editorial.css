@@ -225,6 +225,10 @@
   grid-template-columns: 1fr 1fr;
   gap: 32px;
 }
+.editorial .ed-one-list {
+  grid-template-columns: 1fr;
+  margin-top: 20px;
+}
 .editorial .ed-two-lists h3 {
   margin-bottom: 23px;
 }
