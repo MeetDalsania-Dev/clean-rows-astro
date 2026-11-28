@@ -1021,7 +1021,7 @@ rolePages.push({
   closing: {
     heading: "Get a CTO sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours, then confirm the count and price for your full list. No card, no call and no signup.",
-    crossLink: "Selling to the engineers on their team? See the [software engineers email list](/lists/software-engineers-email-list). Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
+    crossLink: "Selling to the whole IT buying group? See the [IT decision makers email list](/lists/it-decision-makers-email-list). Selling to the engineers on their team? See the [software engineers email list](/lists/software-engineers-email-list). Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
   },
   serviceSchema: serviceSchema(
     "CTO email list",
@@ -1099,7 +1099,7 @@ rolePages.push({
     kicker: "IT BUYERS",
     heading: "IT decision makers email list and IT directors email list",
     paragraphs: [
-      "An IT decision makers email list covers everyone who can approve or shape an IT purchase: the CIO, the VP of IT and the IT Director, plus security and infrastructure heads where you need them. An IT directors email list is a narrower order that stays with the people who run IT day to day.",
+      "An [IT decision makers email list](/lists/it-decision-makers-email-list) covers everyone who can approve or shape an IT purchase: the CIO, the VP of IT and the IT Director, plus security and infrastructure heads where you need them. An IT directors email list is a narrower order that stays with the people who run IT day to day.",
       "Both come from the same brief. Choose the titles, then set industry, company size and location so the file only holds companies that buy what you sell. If your buyer leads engineering at a software company instead, see the [CTO email list](/lists/cto-email-list). If finance signs off the budget, add the [CFO email list](/lists/cfo-email-list).",
       "Prices are on the [B2B lead list pricing page](/pricing): 10,000 contacts cost $199, paid once. Or start with a free sample built to your IT brief.",
     ],
@@ -2619,6 +2619,149 @@ rolePages.push({
   related: [
     ["/lists/retail-email-list", "Retailers", "Store, buying and ecommerce leaders."],
     ["/lists/business-owners-email-list", "Small business owners", "Owners of local and small businesses."],
+    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 19 IT decision makers
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "it-decision-makers",
+  slug: "it-decision-makers-email-list",
+  meta: {
+    title: "IT Decision Makers Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "An IT decision makers email list built to your ICP: CIOs, CTOs, VPs of IT, IT Directors and heads of infrastructure and security. $199 per 10,000.",
+    label: "IT decision makers email list",
+    serviceName: "IT decision makers email list",
+    audience: "B2B teams selling software, security and IT services to IT buying groups",
+  },
+  hero: {
+    title: "IT decision makers email list",
+    accent: "the whole IT buying group",
+    intro:
+      "An IT decision makers email list from Clean Rows gives you the CIOs, CTOs, VPs of IT, IT Directors, IT Managers and the heads of infrastructure and security at the companies you target, with verified business emails, phone numbers and company details. We research it to your industries, company sizes and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 IT decision maker contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "it_decision_makers_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["CI", "CIO, CTO"],
+      ["ID", "IT Director"],
+      ["HS", "Head of Security"],
+    ],
+    chips: ["Verified emails", "LinkedIn profiles"],
+  },
+  sample: { heading: "Sample rows from an IT decision makers email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every IT decision maker contact list",
+    intro: fieldsIntro,
+    titleExample: "Director, IT Infrastructure",
+    titleNote: "Every row, checked against your IT buying group",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which IT roles an IT decision makers email list can cover",
+    intro:
+      "An IT purchase rarely has one buyer. The CIO or CTO approves the budget, the VP of IT or IT Director runs the evaluation and the heads of infrastructure and security check that the product fits and is safe. At smaller companies the IT Manager does all of this alone. Choose the roles you need and we fix the title map with you before research begins.",
+    rows: [
+      ["CIO, Chief Information Officer", "Owns IT strategy, budget and vendors across the company", "You sell to larger companies or need budget sign off"],
+      ["CTO, Chief Technology Officer", "Leads technology and engineering, often the top tech buyer at software firms", "You sell to software companies or product led businesses"],
+      ["VP of IT", "Runs IT operations and leads vendor evaluations", "Your deal needs an executive sponsor below the CIO"],
+      ["IT Director", "Manages systems, support and suppliers day to day", "You sell to mid sized companies or need the person who runs the trial"],
+      ["IT Manager", "The senior IT person at many smaller companies", "You sell to companies under a few hundred staff"],
+      ["Head of Infrastructure", "Owns networks, cloud, servers and uptime", "You sell cloud, networking, backup or managed services"],
+      ["Head of Security, CISO", "Owns security tools, risk and audits", "You sell security software, audits or compliance services"],
+    ],
+    closing:
+      "Tell us which roles to include and how many people per company you want. Help desk staff, developers and technicians stay out unless you ask for them. One brief can ask for the IT Director at mid sized companies and the CIO at larger ones.",
+  },
+  count: {
+    heading: "How many IT decision maker contacts can you get?",
+    p1: "We build each list to your brief, so there is no fixed file size. The roles you include change the count most: a list with every role on this page can hold several people per company, while a CIO only list holds one at most.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "BY INDUSTRY",
+    heading: "IT decision makers by industry",
+    paragraphs: [
+      "Common industry choices for an IT brief are healthcare, financial services and insurance, manufacturing, retail and ecommerce, logistics, education and professional services such as law and accounting firms. Name the industries you sell into and leave out the ones you do not.",
+      "Industry changes who decides. In healthcare and financial services, security and compliance leaders often hold a veto, so add the Head of Security to the brief. In manufacturing and logistics, infrastructure and operations systems matter more, so the Head of Infrastructure and the IT Director are the usual first contacts.",
+      "Selling only to the top IT executive? See the [CIO email list](/lists/cio-email-list). Selling developer tools or engineering services? See the [CTO email list](/lists/cto-email-list). Package details and prices are on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "IT buying group filters you set",
+    rows: [
+      ["Roles", "CIO, CTO, VP of IT, IT Director, IT Manager, Head of Infrastructure or Head of Security"],
+      ["Industry", "Healthcare, financial services, manufacturing, retail, logistics, education or any industry you name"],
+      ["Company size", "Employee bands, for example 50 to 500 or 1,000 to 5,000"],
+      ["Location", "The locations of the companies or IT leaders you sell to"],
+      ["People per company", "One decision maker per company or the whole IT buying group"],
+      ["Target accounts and exclusions", "Your own account list to build from, plus customers or domains to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each IT decision makers list is built",
+    steps: builtSteps(["Brief", "You send the IT roles, industries, company size and locations, plus any accounts to include or leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "IT decision makers email list pricing",
+    lead: "10,000 IT decision maker contacts cost $199, so you pay $19.90 per 1,000 once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 IT contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt IT database or a list built to your brief",
+    intro: "IT contacts are sold as prebuilt technology databases and as lists researched for your order. Here is how the two compare.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when every company in a category is a fit. When your product needs a specific buying group, such as the Head of Security and the IT Director at healthcare companies with 200 to 2,000 staff, a list built to your brief keeps everyone else out. Comparing with a data platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an IT decision makers email list",
+    rows: [
+      ["Managed service providers and IT consultancies", "Reach the IT Directors and IT Managers who choose outside support, migration and managed services."],
+      ["Cybersecurity vendors", "Reach the heads of security and CIOs who own risk, audits and security budgets."],
+      ["Cloud, infrastructure and networking companies", "Reach the heads of infrastructure who run servers, networks and cloud spend. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Agencies running IT outbound for clients", "Build one IT buying group list per client. See [B2B lead lists for agencies](/for/agencies)."],
+    ],
+    tipsHeading: "How to get replies from IT decision makers",
+    tips: [
+      "Write to each role on its own terms: risk and cost for the CIO, workload for the IT Director, uptime for infrastructure and threats for security.",
+      "Send the technical detail to the people who run the evaluation, not only the executive who signs.",
+      "Mention a real trigger, such as a new office, a merger or an IT job post, instead of a generic opening.",
+      "Offer your security documents early. IT purchases often pass a security review before a contract.",
+      "Ask for one small next step in the first email, like a 15 minute demo.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is an IT decision makers email list?", "An IT decision makers email list is a file of the people who approve and shape IT purchases, such as CIOs, CTOs, VPs of IT, IT Directors and heads of infrastructure and security, with verified business emails and company details. Vendors of software, security and IT services use it to reach the whole buying group. Clean Rows builds each list fresh to your brief."],
+    ["Which roles count as IT decision makers?", "The roles that approve, evaluate or can block an IT purchase: CIO, CTO, VP of IT, IT Director, IT Manager, Head of Infrastructure and Head of Security. You choose which ones go in your file and we agree the title map before research starts."],
+    ["Is this different from the CIO email list?", "Yes. The CIO email list focuses on the top IT executive, while this list covers the whole IT buying group at each company. Use the CIO list for executive outreach and this list when several people take part in the decision."],
+    ["Can I target IT decision makers in one industry?", "Yes. Name the industry (such as healthcare or financial services) and we only include companies in it. You can add company size, location and roles to narrow it further."],
+    ["How much does an IT decision makers email list cost?", "At Clean Rows, 10,000 IT decision maker contacts cost $199, one time. Larger lists cost $799 for 50,000; 100,000 or more get a custom quote. You pay once, with no seats and no subscription."],
+    ["Can I get a free sample first?", "Yes. Send the roles, industries and company sizes you want and a free sample built to that brief arrives within 24 hours, with no card, call or signup."],
+  ],
+  closing: {
+    heading: "Get an IT decision makers sample built to your brief",
+    body: "Send the IT roles, industries, company size and locations you want. A free sample built to that brief arrives within 24 hours, then we confirm the count and price for the full list. No card, no call and no signup.",
+    crossLink: "Need only the most senior IT leader at each company? See the [CIO email list](/lists/cio-email-list). Selling to product and engineering teams? See the [CTO email list](/lists/cto-email-list).",
+  },
+  serviceSchema: serviceSchema(
+    "IT decision makers email list",
+    "IT decision maker email lists built fresh to the buyer's brief by role, industry, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/it-decision-makers-email-list`,
+    "Growth: 10,000 IT decision maker contacts"
+  ),
+  related: [
+    ["/lists/cio-email-list", "CIOs and IT leaders", "The top IT executive at each company."],
+    ["/lists/cto-email-list", "CTOs and engineering leaders", "CTO, VP and Head of Engineering titles."],
     ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
   ],
 });

@@ -9,7 +9,7 @@ interface PanelProps {
 interface Props {
   label: string;
   title: string;
-  accent: string;
+  accent?: string;
   description: string;
   cta?: string;
   href?: string;
@@ -74,7 +74,7 @@ const avatarClasses = ["a0", "a1", "a2"];
           {label}
         </p>
         <h1>{title}</h1>
-        <p class="ed-accent">{accent}</p>
+        {accent && <p class="ed-accent">{accent}</p>}
         <p class="ed-intro"><InlineLinks text={description} /></p>
         {answer && answer.length > 0 && !answerBelow && (
         <div class="ed-answer">

@@ -45,6 +45,7 @@ Key facts:
 - [CFO email list](https://www.cleanrowsdata.com/lists/cfo-email-list): Finance leadership title map, including hospital and healthcare CFOs.
 - [CTO lists](https://www.cleanrowsdata.com/lists/cto-email-list): Technology leadership title map.
 - [CIO email list](https://www.cleanrowsdata.com/lists/cio-email-list): IT decision makers: CIOs, VPs of IT, IT Directors and Heads of IT.
+- [IT decision makers email list](https://www.cleanrowsdata.com/lists/it-decision-makers-email-list): The whole IT buying group: CIOs, CTOs, VPs of IT, IT Directors, IT Managers and heads of infrastructure and security.
 - [Lawyers email list](https://www.cleanrowsdata.com/lists/law-firms-email-list): Attorneys and law firm decision makers by practice area, firm size and location.
 - [Manufacturing industry email list](https://www.cleanrowsdata.com/lists/manufacturing-email-list): Plant, operations, procurement and supply chain leaders by sub sector.
 - [Accountants email list](https://www.cleanrowsdata.com/lists/accountants-email-list): CPAs, partners and accounting firm owners by services offered and firm size.
@@ -61,6 +62,7 @@ Key facts:
 
 - [B2B data subscription or pay per list](https://www.cleanrowsdata.com/compare/b2b-data-subscriptions): Do you need a B2B data subscription? A delivered list priced per list versus a database subscription priced per seat.
 - [Apollo alternatives](https://www.cleanrowsdata.com/compare/apollo-alternatives): Apollo compared with ZoomInfo, Lusha, UpLead, Cognism, Seamless.AI and Clean Rows on pricing model, published starting price, fit and limits.
+- [ZoomInfo alternatives](https://www.cleanrowsdata.com/compare/zoominfo-alternatives): ZoomInfo compared with Apollo, Cognism, Lusha, UpLead and Clean Rows, a pay per list option, with linked prices checked November 2026.
 
 ## Company and policies
 

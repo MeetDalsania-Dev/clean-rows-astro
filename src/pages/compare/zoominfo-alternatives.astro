@@ -1,0 +1,358 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs = [
+  [
+    "Is there a ZoomInfo alternative you pay for per list?",
+    "Yes. Clean Rows charges once per list with no seats or subscription: 10,000 contacts for $199. We research the list to your brief and deliver a CSV or Google Sheet.",
+  ],
+  [
+    "Is there a free alternative to ZoomInfo?",
+    "Apollo and Lusha both publish free plans with a small monthly allowance (checked November 2026). ZoomInfo offers a free trial for prospecting but no free plan. Clean Rows offers a free sample in 24 hours with no card, call or signup.",
+  ],
+  [
+    "How much does ZoomInfo cost?",
+    "ZoomInfo does not publish prices. Its pricing page offers custom packages based on your data use cases, quoted by its sales team (checked November 2026). Ask for a quote and compare it with the published prices in the table above.",
+  ],
+  [
+    "What is the cheapest ZoomInfo alternative?",
+    "It depends on how many contacts you need and how often. A free plan costs nothing, but its monthly credits are small next to a full campaign list. For one campaign list, a per list price is often lower than a month of seats: Clean Rows charges $199 for 10,000 contacts.",
+  ],
+  [
+    "Which is better, Apollo or ZoomInfo?",
+    "They suit different buyers. Apollo publishes per seat prices, has a free plan and includes sequences and a dialer. ZoomInfo sells custom packages with prospecting, account based marketing and enrichment tools. Pick by team size, budget and the tools you need around the data.",
+  ],
+  [
+    "Can I use a Clean Rows list with ZoomInfo or my CRM?",
+    "Yes. Clean Rows delivers a standard CSV or Google Sheet that imports into a CRM or outreach tool. You can keep a platform for outreach and buy the list separately.",
+  ],
+];
+
+const pricingSources = [
+  ["https://www.zoominfo.com/pricing", "ZoomInfo pricing page"],
+  ["https://www.apollo.io/pricing", "Apollo pricing page"],
+  ["https://www.cognism.com/pricing", "Cognism pricing page"],
+  ["https://www.lusha.com/pricing", "Lusha pricing page"],
+  ["https://uplead.com/pricing", "UpLead pricing page"],
+];
+
+const itemSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "ZoomInfo alternatives compared on this page",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Apollo", url: "https://www.apollo.io/pricing" },
+    { "@type": "ListItem", position: 2, name: "Cognism", url: "https://www.cognism.com/pricing" },
+    { "@type": "ListItem", position: 3, name: "Lusha", url: "https://www.lusha.com/pricing" },
+    { "@type": "ListItem", position: 4, name: "UpLead", url: "https://uplead.com/pricing" },
+    { "@type": "ListItem", position: 5, name: "Clean Rows", url: "https://www.cleanrowsdata.com/pricing" },
+  ],
+};
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="ZoomInfo Alternatives: Pay Per List or Per Seat | Clean Rows"
+  description="Compare ZoomInfo alternatives: Apollo, Cognism, Lusha, UpLead and Clean Rows, a pay per list option. Price models, linked prices and who each one fits."
+  modified="2026-11-28"
+  label="ZoomInfo alternatives"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[itemSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="ZoomInfo alternatives"
+    title="ZoomInfo alternatives, including one you pay for per list"
+    description="The main ZoomInfo alternatives are Apollo, Cognism, Lusha, UpLead and Clean Rows. Clean Rows is the one you pay for per list instead of per seat: 10,000 contacts for $199, one time, built fresh to your ICP."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the comparison table"
+    secondaryHref="#table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "CI", title: "CIO" },
+      ],
+      chips: ["Verified emails", "LinkedIn profiles"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <!-- 1. The short answer -->
+  <section class="ed-section ed-tint" aria-labelledby="zi-short">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHEN EACH ONE FITS</p>
+        <h2 id="zi-short">The short answer</h2>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A one time list beats a ZoomInfo subscription when</h3>
+          <ul>
+            <li>You need one defined audience for a campaign, a few times a year</li>
+            <li>One person briefs the list and nobody needs to search a database daily</li>
+            <li>You want a fixed price per list with no seat or renewal</li>
+            <li>You run campaigns for clients and want one file per client</li>
+          </ul>
+        </article>
+        <article>
+          <h3>A ZoomInfo subscription fits better when</h3>
+          <ul>
+            <li>Several reps search for new contacts every day</li>
+            <li>You use intent data, website visitor data or live CRM enrichment</li>
+            <li>You want data, sequences and account workflows in one platform</li>
+            <li>You need technology stack data, which Clean Rows does not provide</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Comparison table -->
+  <section class="ed-section" id="table" aria-labelledby="zi-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SIDE BY SIDE</p>
+          <h2 id="zi-table">ZoomInfo alternatives compared</h2>
+        </div>
+        <p>
+          ZoomInfo and four alternatives in the same columns, with Clean Rows
+          as the pay per list option. Every price links to the provider's own
+          pricing page, checked November 2026. Where no price is published, the
+          table says “Quote on request”.
+        </p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="zi-table-hint">
+        Scroll sideways to see every column.
+      </p>
+      <div
+        class="ed-table-scroll ed-table-light"
+        role="region"
+        aria-label="ZoomInfo alternatives compared"
+        aria-describedby="zi-table-hint"
+        tabindex="0"
+      >
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>
+            ZoomInfo and its main alternatives in the same columns. Prices as
+            published on each provider's own pricing page, checked November 2026.
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Model</th>
+              <th scope="col">Pricing (checked November 2026)</th>
+              <th scope="col">Who it fits</th>
+              <th scope="col">Limits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">ZoomInfo</th>
+              <td data-label="Model">Data platform with prospecting, ABM and enrichment tools</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">Quote on request</a>: custom packages; free trial for prospecting</td>
+              <td data-label="Who it fits">Larger sales and marketing teams that want data and workflows in one platform</td>
+              <td data-label="Limits">No published prices; packages are scoped with its sales team</td>
+            </tr>
+            <tr>
+              <th scope="row">Apollo</th>
+              <td data-label="Model">Database subscription with sequences and a dialer</td>
+              <td data-label="Pricing">Free plan; <a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Basic $49 a seat a month billed annually</a></td>
+              <td data-label="Who it fits">Teams that prospect daily and want data and outreach in one tool</td>
+              <td data-label="Limits">Credits per seat cap reveals and exports each cycle; your team does the searching</td>
+            </tr>
+            <tr>
+              <th scope="row">Cognism</th>
+              <td data-label="Model">Database subscription with intent data</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">Quote on request</a>; Standard and Pro include 5 seats</td>
+              <td data-label="Who it fits">Teams that want a compliance focused data platform</td>
+              <td data-label="Limits">No published prices; no free plan or trial listed</td>
+            </tr>
+            <tr>
+              <th scope="row">Lusha</th>
+              <td data-label="Model">Contact lookup with a B2B database</td>
+              <td data-label="Pricing">Free plan with 40 credits a month; <a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Starter $49.90 a month billed monthly</a></td>
+              <td data-label="Who it fits">Reps who look up one contact at a time</td>
+              <td data-label="Limits">1 credit per email and 5 per phone, so a large list needs a large credit plan</td>
+            </tr>
+            <tr>
+              <th scope="row">UpLead</th>
+              <td data-label="Model">Database subscription for list building</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://uplead.com/pricing" rel="noopener">Essentials $99 a month; $74 a month billed annually</a>; 7 day trial</td>
+              <td data-label="Who it fits">Teams that build lists themselves with a published price</td>
+              <td data-label="Limits">No free plan; 170 credits a month on Essentials</td>
+            </tr>
+            <tr>
+              <th scope="row">Clean Rows</th>
+              <td data-label="Model">List building service: one file per order</td>
+              <td data-label="Pricing"><a class="ed-inline" href="/pricing">10,000 contacts for $199, one time</a>; free sample first</td>
+              <td data-label="Who it fits">A defined list for a campaign without a seat or subscription</td>
+              <td data-label="Limits">No database, intent data, tech stack data or outreach tools; research starts when you order</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">For a deeper look at the platforms above, see the <a class="ed-inline" href="/compare/apollo-alternatives">Apollo alternatives comparison</a>.</p>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="/pricing">See packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Price models -->
+  <section class="ed-section ed-tint" aria-labelledby="zi-models">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE PRICE MODELS</p>
+          <h2 id="zi-models">Three ways these tools charge you</h2>
+        </div>
+      </div>
+      <div class="ed-cards">
+        <article>
+          <span class="ed-index">01</span>
+          <h3>Per seat</h3>
+          <p>
+            A monthly or annual price for each person, usually with credits on
+            top. The cost grows with the team and renews while you use the
+            tool. ZoomInfo, Apollo, Cognism and UpLead sell this way, with
+            ZoomInfo and Cognism priced by quote.
+          </p>
+        </article>
+        <article>
+          <span class="ed-index">02</span>
+          <h3>Per credit</h3>
+          <p>
+            You pay for each email or phone you reveal. It suits single
+            lookups. Lusha is the example, with a free plan of 40 credits a
+            month.
+          </p>
+        </article>
+        <article>
+          <span class="ed-index">03</span>
+          <h3>Per list</h3>
+          <p>
+            One price for a finished file and nothing to renew. Clean Rows
+            charges $199 for 10,000 contacts, $799 for 50,000 and $25 for
+            1,000; lists from 100,000 are quoted. For the cost math, read <a class="ed-inline" href="/compare/b2b-data-subscriptions">per list vs per seat</a>.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Who Clean Rows suits -->
+  <section class="ed-section" aria-labelledby="zi-us">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CLEAN ROWS IN THE SAME FORMAT</p>
+        <h2 id="zi-us">Who Clean Rows suits and who it does not</h2>
+        <p>
+          Clean Rows researches a list to your brief when you order: roles,
+          seniority, industries, company size and locations. Two email
+          verification tools check every business email and a person reviews
+          every list before it ships as a CSV or Google Sheet. <a class="ed-inline" href="/whats-in-the-file">See the fields in every file.</a>
+        </p>
+      </div>
+      <div>
+        <div class="ed-two-lists">
+          <article>
+            <h3>Clean Rows suits</h3>
+            <ul>
+              <li>Founders and small sales teams who need one list for a campaign</li>
+              <li>Agencies that run outbound for clients, one file per client</li>
+              <li>Teams that would rather pay once per list than per seat each month</li>
+              <li>Anyone who wants to check the fit with a free sample before paying</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Clean Rows does not suit</h3>
+            <ul>
+              <li>Teams that search a database every day; a platform fits better</li>
+              <li>Teams that need intent data, job change alerts or live CRM enrichment</li>
+              <li>Buyers who need technology stack data</li>
+              <li>Anyone who wants an instant export; research starts when you order</li>
+            </ul>
+          </article>
+        </div>
+        <p class="ed-note">If a list misses the brief you agreed, we rebuild it free or refund it.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="ZoomInfo alternatives, answered" items={faqs} />
+
+  <!-- 5. Try it -->
+  <section class="ed-section ed-tint" aria-labelledby="zi-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="zi-try">Try it on your own audience</h2>
+      </div>
+      <div>
+        <p>
+          Send your ICP and get a <a class="ed-inline" href="/free-sample">free sample</a> in 24 hours with no card, call or signup. When it fits, choose a package on the <a class="ed-inline" href="/pricing">pricing page</a>.
+        </p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sources -->
+  <section class="ed-section ed-sources" aria-labelledby="zi-sources">
+    <div class="ed-wrap">
+      <h2 id="zi-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        {pricingSources.map(([url, label]) => (
+          <li>
+            <a class="ed-inline" href={url} rel="noopener">{label}</a>
+            <span>Provider published pricing, checked November 2026.</span>
+          </li>
+        ))}
+        <li>
+          <a class="ed-inline" href="/pricing">Clean Rows pricing</a>
+          <span>Standard packages, one time, no seat fees.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related
+    items={[
+      ["/compare/apollo-alternatives", "Apollo alternatives", "Six platforms plus Clean Rows, side by side."],
+      ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."],
+      ["/whats-in-the-file", "See what's in the file", "The standard fields and a CSV preview."],
+    ]}
+  />
+</Layout>
