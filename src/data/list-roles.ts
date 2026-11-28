@@ -1045,7 +1045,7 @@ rolePages.push({
   meta: {
     title: "CIO Email List: 10,000 IT Leaders for $199 | Clean Rows",
     description:
-      "A CIO email list built to your ICP: CIOs, VPs of IT, IT Directors and Heads of IT with verified emails. An IT decision makers email list, $199 per 10,000.",
+      "A CIO email list built to your ICP: CIOs, VPs of IT, IT Directors and Heads of IT with verified emails. 10,000 CIO contacts for $199, paid once.",
     label: "CIO email list",
     serviceName: "CIO email list",
     audience: "B2B teams selling infrastructure, security and software to IT buyers",
@@ -1097,7 +1097,7 @@ rolePages.push({
   },
   extra: {
     kicker: "IT BUYERS",
-    heading: "IT decision makers email list and IT directors email list",
+    heading: "A CIO email list or the wider IT buying group",
     paragraphs: [
       "An [IT decision makers email list](/lists/it-decision-makers-email-list) covers everyone who can approve or shape an IT purchase: the CIO, the VP of IT and the IT Director, plus security and infrastructure heads where you need them. An IT directors email list is a narrower order that stays with the people who run IT day to day.",
       "Both come from the same brief. Choose the titles, then set industry, company size and location so the file only holds companies that buy what you sell. If your buyer leads engineering at a software company instead, see the [CTO email list](/lists/cto-email-list). If finance signs off the budget, add the [CFO email list](/lists/cfo-email-list).",

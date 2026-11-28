@@ -48,19 +48,19 @@ const itemSchema = {
 };
 
 const pricingSources = [
-  ["https://www.apollo.io/pricing", "Apollo pricing page"],
-  ["https://www.zoominfo.com/pricing", "ZoomInfo pricing page"],
-  ["https://www.lusha.com/pricing", "Lusha pricing page"],
-  ["https://uplead.com/pricing", "UpLead pricing page"],
-  ["https://www.cognism.com/pricing", "Cognism pricing page"],
-  ["https://seamless.ai/pricing", "Seamless.AI pricing page"],
+  ["https://www.apollo.io/pricing", "Apollo pricing page", "November 2026"],
+  ["https://www.zoominfo.com/pricing", "ZoomInfo pricing page", "October 2026"],
+  ["https://www.lusha.com/pricing", "Lusha pricing page", "October 2026"],
+  ["https://uplead.com/pricing", "UpLead pricing page", "October 2026"],
+  ["https://www.cognism.com/pricing", "Cognism pricing page", "October 2026"],
+  ["https://seamless.ai/pricing", "Seamless.AI pricing page", "October 2026"],
 ];
 ---
 
 <Layout
   title="Apollo Alternatives: 6 Options Compared | Clean Rows"
   description="Compare Apollo alternatives: ZoomInfo, Lusha, UpLead, Cognism, Seamless.AI and Clean Rows. Pricing models, published prices and who each one fits."
-  modified="2026-10-31"
+  modified="2026-11-28"
   label="Apollo alternatives"
   faqs={faqs}
   extraSchema={[itemSchema]}
@@ -166,9 +166,9 @@ const pricingSources = [
         B2B data platform: a searchable contact and company database with
         credits for email and phone lookups, plus outreach tools such as
         sequences and a dialer. Free plan with credit limits; Basic and
-        Professional are self serve paid plans and Custom is quoted by
-        sales. <a class="ed-inline" href="https://www.apollo.io/pricing">On the Apollo pricing page</a> the Basic plan is $49 a user a month and the Professional plan is
-        $99 a user a month (checked October 2026). Fits teams that prospect
+        Professional are self serve paid plans and Organization has custom
+        pricing, annual only. <a class="ed-inline" href="https://www.apollo.io/pricing">On the Apollo pricing page</a>, billed annually, the Basic plan is $49 a seat a month and the
+        Professional plan is $79 a seat a month (checked November 2026). Fits teams that prospect
         every day and want the search, the sequences and the dialer in one
         place. The line it draws: the research is still your team's job and
         credits cap how much anyone can pull each cycle.
@@ -355,7 +355,8 @@ const pricingSources = [
         <p>
           The same six questions for each option. Where a provider does not
           publish a figure, the table says so. Prices are from each provider's
-          own pricing page, checked October 2026.
+          own pricing page, checked October 2026; Apollo was checked November
+          2026.
         </p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="apollo-table-hint">
@@ -372,7 +373,7 @@ const pricingSources = [
           <caption>
             Apollo and its main alternatives, compared on the same six
             questions. Prices as published on each provider's own pricing
-            page, checked October 2026.
+            page, checked October 2026; Apollo checked November 2026.
           </caption>
           <thead>
             <tr>
@@ -388,8 +389,8 @@ const pricingSources = [
             <tr>
               <th scope="row">Apollo</th>
               <td data-label="What it is">Database plus outreach tools</td>
-              <td data-label="How you pay">Per seat, monthly; credits per cycle</td>
-              <td data-label="Published starting price">Free tier; Basic $49 a user a month, Professional $99 a user a month; Custom quoted by sales</td>
+              <td data-label="How you pay">Per seat; credits per cycle</td>
+              <td data-label="Published starting price">Free plan; <a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">billed annually, Basic $49 a seat a month and Professional $79 a seat a month</a>; Organization: Custom pricing, annual only (checked November 2026)</td>
               <td data-label="What your team still does">Search, filter, export, clean</td>
               <td data-label="Where it fits">Daily prospecting with sequences and a dialer</td>
             </tr>
@@ -543,10 +544,10 @@ const pricingSources = [
     <div class="ed-wrap">
       <p id="apollo-sources" class="ed-kicker">SOURCES</p>
       <ul>
-        {pricingSources.map(([url, label]) => (
+        {pricingSources.map(([url, label, checked]) => (
           <li>
             <a class="ed-inline" href={url} rel="noopener">{label}</a>
-            <span>Provider published pricing, checked October 2026. Where no
+            <span>Provider published pricing, checked {checked}. Where no
               figure is published, the comparison says "pricing on
               request".</span>
           </li>
