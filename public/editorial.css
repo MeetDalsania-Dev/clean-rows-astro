@@ -1408,7 +1408,7 @@ html:has(body.editorial) {
   font-size: 0.85rem;
 }
 .editorial .ed-feature-chart td.no span[aria-hidden] {
-  color: #8a9a8f;
+  color: var(--ed-muted);
 }
 .editorial .ed-feature-chart tbody tr:last-child > * {
   border-bottom: 0;
