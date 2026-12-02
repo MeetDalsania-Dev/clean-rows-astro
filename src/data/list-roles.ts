@@ -405,7 +405,7 @@ rolePages.push({
   related: [
     ["/lists/ceo-email-list", "The top of the company", "CEO and founder title rules."],
     ["/lists/cto-email-list", "Technology leaders", "CTO and CIO title map."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/pharmaceutical-sales-reps-email-list", "Pharmaceutical sales reps", "Pharma and biotech sales teams."],
   ],
 });
 
@@ -713,8 +713,8 @@ rolePages.push({
   ),
   related: [
     ["/lists/recruiters-email-list", "Recruiters", "Agency, search and in house talent teams."],
-    ["/lists/vp-of-sales-email-list", "Selling to sales leaders", "VP of Sales and CRO title map."],
     ["/lists/dentists-email-list", "Dentists", "Practice owners, office managers and DSO leaders."],
+    ["/lists/nurses-email-list", "Nurses", "Nurse managers and nurse practitioners."],
   ],
 });
 
@@ -887,7 +887,7 @@ rolePages.push({
   related: [
     ["/lists/vp-of-sales-email-list", "Selling to sales leaders", "VP of Sales and CRO title map."],
     ["/lists/cto-email-list", "Selling to tech leaders", "CTO, CIO and VP of Engineering titles."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/pharmaceutical-sales-reps-email-list", "Pharmaceutical sales reps", "Pharma and biotech sales teams."],
   ],
 });
 
@@ -1054,9 +1054,9 @@ rolePages.push({
     "Growth: 10,000 CFO contacts"
   ),
   related: [
-    ["/lists/accountants-email-list", "Accounting firms", "CPAs, partners and firm owners."],
     ["/lists/insurance-agents-email-list", "Insurance agents", "Independent agents, producers and agency owners."],
     ["/lists/construction-companies-email-list", "Construction companies", "Owners, project managers and estimators."],
+    ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
   ],
 });
 
@@ -1880,11 +1880,11 @@ rolePages.push({
     heading: "How a recruiters list row is laid out",
     fileName: "recruiters_email_list.csv",
     rows: [
-      ["JM", "J•••• M•••••", "Senior Recruitment Consultant · Harborline Staffing", "j•••••@••••••.com"],
-      ["AR", "A•••• R•••••", "Staffing Director · Ridgeway Workforce Group", "a•••••@••••••.com"],
-      ["DW", "D•••• W•••••", "Executive Search Partner · Calder Search Partners", "d•••••@••••••.com"],
-      ["SP", "S•••• P•••••", "Head of Talent Acquisition · Brightwell Logistics", "s•••••@••••••.com"],
-      ["KT", "K•••• T•••••", "Technical Recruiter · Northgate Tech Staffing", "k•••••@••••••.com"],
+      ["JM", "J•••• M•••••", "Senior Recruitment Consultant · IT staffing", "j•••••@••••••.com"],
+      ["AR", "A•••• R•••••", "Staffing Director · Light industrial staffing", "a•••••@••••••.com"],
+      ["DW", "D•••• W•••••", "Executive Search Partner · Executive search", "d•••••@••••••.com"],
+      ["SP", "S•••• P•••••", "Head of Talent Acquisition · In house talent team", "s•••••@••••••.com"],
+      ["KT", "K•••• T•••••", "Technical Recruiter · Engineering staffing", "k•••••@••••••.com"],
     ],
   },
   tableSections: [
@@ -1944,8 +1944,8 @@ rolePages.push({
   ),
   related: [
     ["/lists/hr-director-email-list", "HR directors", "HR Directors and CHROs, for HR tech, benefits and hiring services."],
-    ["/for/recruitment", "Lists for recruiters", "Employer lists to win new clients."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/nurses-email-list", "Nurses", "Nurse managers and nurse practitioners."],
+    ["/lists/pharmaceutical-sales-reps-email-list", "Pharmaceutical sales reps", "Pharma and biotech sales teams."],
   ],
 });
 
@@ -2541,8 +2541,8 @@ rolePages.push({
   ),
   related: [
     ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."],
-    ["/lists/accountants-email-list", "Accounting firms", "CPAs, partners and firm owners."],
-    ["/lists/banking-email-list", "Banks and lenders", "Bank and credit union decision makers."],
+    ["/lists/chiropractors-email-list", "Chiropractors", "Clinic owners and chiropractors."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
   ],
 });
 
@@ -2739,9 +2739,9 @@ rolePages.push({
     "Growth: 10,000 dental practice contacts"
   ),
   related: [
-    ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
-    ["/lists/accountants-email-list", "Accounting firms", "CPAs, partners and firm owners."],
-    ["/lists/hr-director-email-list", "HR directors", "HR Directors and CHROs, for HR tech, benefits and hiring services."],
+    ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
+    ["/lists/nurses-email-list", "Nurses", "Nurse managers and nurse practitioners."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
   ],
 });
 
@@ -2942,6 +2942,1000 @@ rolePages.push({
     ["/lists/manufacturing-email-list", "Manufacturing", "Plant, operations and procurement leaders."],
     ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."],
     ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 09h Healthcare (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "healthcare",
+  slug: "healthcare-email-list",
+  meta: {
+    title: "Healthcare Email List: 10,000 Contacts for $199 | Clean Rows",
+    description:
+      "A healthcare email list built to your brief: practice owners, administrators, operations and purchasing leaders at clinics and hospitals. 10,000 for $199.",
+    label: "Healthcare email list",
+    serviceName: "Healthcare email list",
+    audience: "Medical suppliers, health software, staffing and services companies selling to care providers",
+  },
+  hero: {
+    title: "Healthcare email list",
+    accent: "clinics, hospitals and care providers",
+    intro:
+      "A healthcare email list from Clean Rows gives you practice owners, administrators and operations and purchasing leaders at the clinics, hospitals and care providers you choose, with verified business emails, LinkedIn URLs and organization details. We build it to the roles, care settings, organization size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 healthcare contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "healthcare_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["PA", "Practice Administrator"],
+      ["DO", "Director of Operations"],
+      ["PM", "Purchasing Manager"],
+    ],
+    chips: ["Verified emails", "Care settings"],
+  },
+  sample: { heading: "Sample rows from a healthcare email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every healthcare contact list",
+    intro: fieldsIntro,
+    titleExample: "Practice Administrator",
+    titleNote: "Every row, checked against your healthcare title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which healthcare roles a healthcare email list can cover",
+    intro:
+      "Who buys at a care provider depends on what you sell and how large the organization is. Owners decide at small practices, while administrators, operations leaders and purchasing teams run software, supplies and services at larger groups and hospitals. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Practice Owner, Managing Partner", "Owns a clinic or group practice and signs off spend", "You sell to independent practices"],
+      ["Practice Administrator, Practice Manager", "Runs staff, billing and suppliers", "You sell practice software, billing or supplies"],
+      ["Director of Operations, COO", "Runs operations across sites", "You sell operations, scheduling or facility services"],
+      ["Purchasing Manager, Supply Chain Director", "Chooses suppliers and contracts", "You sell medical supplies or equipment"],
+      ["Hospital Administrator, Department Director", "Runs a hospital or a department", "You sell to hospitals and departments"],
+      ["Clinical Director, Medical Director", "Leads clinical standards and care programs", "You sell clinical programs or training"],
+    ],
+    closing:
+      "Tell us which rows you want and which care settings count. Clinicians can be added as a separate rule; see the physicians and nurses lists for those roles. An administrator list and a purchasing list can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many healthcare contacts can you get?",
+    p1: "We do not sell a fixed file of healthcare contacts, so there is no standard size. Care setting and role change the count most: purchasing leaders at hospitals in a few areas return far fewer rows than all practice administrators at outpatient clinics across a large region.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "HEALTHCARE LISTS",
+    heading: "A healthcare email list for medical suppliers, health software and staffing companies",
+    paragraphs: [
+      "Medical supply and equipment companies use the list to reach purchasing leaders and practice owners. Health software and billing companies use it to reach administrators and operations leaders who run the systems every day.",
+      "Healthcare staffing firms, facility services companies and training providers use the same list to reach the leaders who hire and buy for care sites. The list holds business contact data from public B2B sources only. It holds no patient data and we honor removal requests.",
+      "Selling to the doctors inside these organizations? See the [physicians email list](/lists/physicians-email-list). Selling to nursing leaders? See the [nurses email list](/lists/nurses-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Healthcare filters you set",
+    rows: [
+      ["Role", "Practice owners, administrators, operations leaders, purchasing leaders or department directors"],
+      ["Care setting", "Clinics, group practices, hospitals, home care, senior care or outpatient centers"],
+      ["Organization size", "Single site practices or larger groups, set by employee band"],
+      ["Location", "The areas the organizations serve"],
+      ["Target organizations", "Your own list of organization names or domains to build from"],
+      ["Exclusions", "Current customers, open deals or any organizations to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each healthcare list is built",
+    steps: builtSteps(["Brief", "You send the roles, care settings, organization sizes, locations and any organizations to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Healthcare email list pricing",
+    lead: "10,000 healthcare contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 healthcare contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt healthcare database or a list built to your brief",
+    intro: "Healthcare contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every provider in a broad category. When your offer only suits one care setting or role, such as supply contracts for outpatient centers, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a healthcare email list",
+    rows: [
+      ["Medical supply and equipment companies", "Reach purchasing leaders and practice owners."],
+      ["Health software and billing companies", "Reach administrators and operations leaders. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Healthcare staffing firms", "Reach the leaders who hire for care sites. See [B2B lead lists for recruiters](/for/recruitment)."],
+      ["Facility services and training providers", "Reach operations and department leaders."],
+    ],
+    tipsHeading: "How to get replies from healthcare leaders",
+    tips: [
+      "Name the care setting and the problem in the first line.",
+      "Lead with staff time, supply costs or patient flow.",
+      "Write to purchasing about contracts and to administrators about daily work.",
+      "Keep it short and make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a healthcare email list?", "A healthcare email list is a file of practice owners, administrators and operations and purchasing leaders at care providers with names, titles, verified business emails and organization details. Medical suppliers, health software and staffing companies use it for outreach. Clean Rows builds each list fresh to the roles and care settings you choose."],
+    ["Which care settings can I choose?", "You can choose clinics, group practices, hospitals, home care, senior care or outpatient centers. We check each organization's own website for the settings you name."],
+    ["Does the list include patient data?", "No. The list holds business contact data from public B2B sources only, such as names, titles, work emails and organization details. It never includes patient data or personal emails."],
+    ["Do you verify medical licenses?", "No. We match each person by the title and organization they list in public sources. We do not check medical licenses or credentials."],
+    ["Can someone ask to be removed?", "Yes. We honor every removal request and leave that person out of future lists. Your outreach should also include a clear opt out."],
+    ["How much does a healthcare email list cost?", "10,000 healthcare contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a healthcare email list sample built to your brief",
+    body: "Send the roles, care settings, organization sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Selling to nursing leaders? See the [nurses email list](/lists/nurses-email-list).",
+  },
+  preview: {
+    heading: "How a healthcare list row is laid out",
+    fileName: "healthcare_email_list.csv",
+    rows: [
+      ["RA", "R•••• A•••••", "Practice Administrator · Outpatient clinic", "r•••••@••••••.com"],
+      ["DM", "D•••• M•••••", "Director of Operations · Group practice", "d•••••@••••••.com"],
+      ["LP", "L•••• P•••••", "Purchasing Manager · Hospital", "l•••••@••••••.com"],
+      ["SC", "S•••• C•••••", "Practice Owner · Physical therapy", "s•••••@••••••.com"],
+      ["GH", "G•••• H•••••", "Administrator · Senior care", "g•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-health-size",
+      kicker: "BY ORGANIZATION SIZE",
+      heading: "Which roles to ask for by organization size",
+      intro: "Match the role to the size of the organization, because the person who buys changes as it grows. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Organization size", "Roles to start with"],
+      rows: [
+        ["Single site practices", "Practice Owners and Practice Managers"],
+        ["Group practices", "Practice Administrators and Directors of Operations"],
+        ["Hospitals and health systems", "Department Directors, Purchasing and Supply Chain leaders"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-care-setting",
+      kicker: "BY CARE SETTING",
+      heading: "Healthcare email lists by care setting",
+      intro: "Clean Rows builds healthcare email lists by care setting, including clinics, group practices, hospitals, home care, senior care and outpatient centers. We check each organization's own website for the settings you name. 10,000 contacts cost $199, paid once.",
+      subheading: "Care settings you can brief",
+      columns: ["Care setting", "What these providers do", "What to say in your brief"],
+      rows: [
+        ["Clinics and group practices", "Outpatient visits and everyday care", "The specialties that count"],
+        ["Hospitals", "Inpatient and emergency care", "The departments you sell to"],
+        ["Home care", "Care in the patient's home", "Whether hospice providers count"],
+        ["Senior care", "Assisted living and nursing homes", "Which types of facility count"],
+        ["Outpatient centers", "Surgery, imaging or urgent care", "The center types you mean"],
+      ],
+      close: ["One organization can run several settings, so tell us how to treat it. You can add organization size, location and roles to any setting."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Medical suppliers, health software companies, staffing firms and service providers can all brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer providers", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Medical supply and equipment companies", "Supplies, devices or equipment", "Purchasing Managers and Practice Owners", "Care setting and size"],
+      ["Health software and billing companies", "Scheduling, billing or records software", "Practice Administrators and Directors of Operations", "Care setting and size"],
+      ["Healthcare staffing firms", "Clinical and admin staffing", "Administrators and Department Directors", "Care setting and location"],
+      ["Facility services and training providers", "Cleaning, maintenance or staff training", "Directors of Operations", "Organization size and location"],
+    ],
+    notes: [
+      "The list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
+      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
+    ],
+  },
+  serviceSchema: serviceSchema(
+    "Healthcare email list",
+    "Healthcare email lists of practice owners, administrators and operations and purchasing leaders at care providers, built fresh to the buyer's brief by role, care setting, organization size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/healthcare-email-list`,
+    "Growth: 10,000 healthcare contacts"
+  ),
+  related: [
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+    ["/lists/nurses-email-list", "Nurses", "Nurse managers and nurse practitioners."],
+    ["/lists/dentists-email-list", "Dentists", "Practice owners, office managers and DSO leaders."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 09i Chiropractors (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "chiropractors",
+  slug: "chiropractors-email-list",
+  meta: {
+    title: "Chiropractor Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "A chiropractor email list built to your brief: clinic owners and chiropractors by care focus, clinic size and area, with verified emails. 10,000 for $199.",
+    label: "Chiropractor email list",
+    serviceName: "Chiropractor email list",
+    audience: "Clinic software, equipment, marketing and billing companies selling to chiropractic clinics",
+  },
+  hero: {
+    title: "Chiropractor email list",
+    accent: "clinic owners and chiropractors",
+    intro:
+      "A chiropractor email list from Clean Rows gives you chiropractic clinic owners, chiropractors and clinic managers at the clinics you choose, with verified business emails, LinkedIn URLs and clinic details. We build it to the roles, clinic size, care focus and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 chiropractic clinic contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "chiropractor_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["CO", "Clinic Owner, Chiropractor"],
+      ["DC", "Associate Chiropractor"],
+      ["CM", "Clinic Manager"],
+    ],
+    chips: ["Verified emails", "Clinic details"],
+  },
+  sample: { heading: "Sample rows from a chiropractor email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every chiropractic clinic contact list",
+    intro: fieldsIntro,
+    titleExample: "Clinic Owner",
+    titleNote: "Every row, checked against your chiropractic title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which chiropractic roles a chiropractor email list can cover",
+    intro:
+      "Most chiropractic clinics are small, so the owner is usually the buyer. Larger clinics and groups add clinic managers who run billing, scheduling and suppliers. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Clinic Owner, Owner Chiropractor", "Owns the clinic and signs off spend", "Always, for anything that changes how the clinic runs"],
+      ["Chiropractor, Associate Chiropractor", "Treats patients and often influences purchases", "You sell equipment, products or continuing education"],
+      ["Clinic Manager, Office Manager", "Runs billing, scheduling and suppliers", "You sell clinic software, billing or supplies"],
+      ["Multi Clinic Owner, Group Director", "Runs several clinics", "You sell to groups that buy for many sites"],
+      ["Sports Chiropractor", "Focuses on athletes and sports injuries", "You sell sports care products or programs"],
+      ["Chiropractic Marketing Lead", "Runs patient growth at larger clinics", "You sell marketing or patient communication tools"],
+    ],
+    closing:
+      "Tell us which rows you want and whether associate chiropractors count. We match each clinic by its own website. An owner list and a clinic manager list can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many chiropractor contacts can you get?",
+    p1: "We do not sell a fixed file of chiropractors, so there is no standard size. Location and clinic size change the count most: multi clinic owners in a few cities return far fewer rows than all clinic owners across a large region.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "CHIROPRACTOR LISTS",
+    heading: "A chiropractor email list for clinic software, equipment and marketing companies",
+    paragraphs: [
+      "Clinic software and billing companies use the list to reach clinic owners and the managers who run the front office. Equipment and supplement companies use it to reach owners and chiropractors who choose the products they use with patients.",
+      "Marketing agencies, continuing education providers and practice coaches use the same list to reach owners who want to grow a clinic. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to medical practices too? See the [physicians email list](/lists/physicians-email-list). Selling to other care providers? See the [healthcare email list](/lists/healthcare-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Chiropractic clinic filters you set",
+    rows: [
+      ["Role", "Clinic owners, chiropractors, clinic managers or group directors"],
+      ["Care focus", "Family care, sports care, rehabilitation or wellness, as each clinic lists it"],
+      ["Clinic size", "Single chiropractor clinics or larger clinics, set by employee band"],
+      ["Clinic type", "Independent clinics or multi clinic groups"],
+      ["Location", "The areas the clinics serve"],
+      ["Exclusions", "Current customers, open deals or any clinics to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each chiropractor list is built",
+    steps: builtSteps(["Brief", "You send the roles, care focus, clinic sizes, locations and any clinics to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Chiropractor email list pricing",
+    lead: "10,000 chiropractic clinic contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 chiropractic contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt chiropractor database or a list built to your brief",
+    intro: "Chiropractic clinic contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every clinic in a broad region. When your offer only suits multi clinic groups or one care focus, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a chiropractor email list",
+    rows: [
+      ["Clinic software and billing companies", "Reach clinic owners and managers. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Equipment and supplement companies", "Reach owners and chiropractors who choose products."],
+      ["Marketing agencies and practice coaches", "Find clinics that want more patients. See [B2B lead lists for agencies](/for/agencies)."],
+      ["Continuing education providers", "Reach chiropractors by care focus."],
+    ],
+    tipsHeading: "How to get replies from chiropractors",
+    tips: [
+      "Name the care focus or the clinic size in the first line.",
+      "Lead with patient visits, time saved or simpler billing.",
+      "Write to owners about the clinic and to managers about the front office.",
+      "Keep it short and make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a chiropractor email list?", "A chiropractor email list is a file of clinic owners, chiropractors and clinic managers with names, titles, verified business emails and clinic details. Clinic software, equipment and marketing companies use it for outreach. Clean Rows builds each list fresh to the roles and locations you choose."],
+    ["Can I target clinic owners only?", "Yes. Ask for clinic owners and we only include the owner at each clinic. Associate chiropractors and managers are left out unless you add them."],
+    ["Can I filter by care focus?", "Yes. Choose family care, sports care, rehabilitation or wellness and we check each clinic's own website for that focus. Clinics that list several can be included or left out."],
+    ["Does the list include patient data?", "No. The list holds business contact data from public B2B sources only. It never includes patient data or personal emails. We do not verify licenses."],
+    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
+    ["How much does a chiropractor email list cost?", "10,000 chiropractic clinic contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a chiropractor email list sample built to your brief",
+    body: "Send the roles, care focus, clinic sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to doctors too? See the [physicians email list](/lists/physicians-email-list). Selling to other care providers? See the [healthcare email list](/lists/healthcare-email-list).",
+  },
+  preview: {
+    heading: "How a chiropractor list row is laid out",
+    fileName: "chiropractor_email_list.csv",
+    rows: [
+      ["BF", "B•••• F•••••", "Clinic Owner · Family chiropractic", "b•••••@••••••.com"],
+      ["NW", "N•••• W•••••", "Chiropractor · Sports care", "n•••••@••••••.com"],
+      ["AT", "A•••• T•••••", "Clinic Manager · Rehabilitation clinic", "a•••••@••••••.com"],
+      ["KO", "K•••• O•••••", "Multi Clinic Owner · Wellness clinics", "k•••••@••••••.com"],
+      ["MS", "M•••• S•••••", "Associate Chiropractor · Family chiropractic", "m•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-clinic-size",
+      kicker: "BY CLINIC SIZE",
+      heading: "Which roles to ask for by clinic size",
+      intro: "Match the role to the size of the clinic, because the person who buys changes as a clinic grows. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Clinic size", "Roles to start with"],
+      rows: [
+        ["Single chiropractor clinics", "Clinic Owners"],
+        ["Larger clinics", "Clinic Owners and Clinic Managers"],
+        ["Multi clinic groups", "Group Directors and Multi Clinic Owners"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-chiro-focus",
+      kicker: "BY CARE FOCUS",
+      heading: "Chiropractor email lists by care focus",
+      intro: "Clean Rows builds chiropractor email lists by care focus, including family care, sports care, rehabilitation and wellness. We check each clinic's own website for the focus you name. 10,000 contacts cost $199, paid once.",
+      subheading: "Care focus areas you can brief",
+      columns: ["Care focus", "What these clinics do", "What to say in your brief"],
+      rows: [
+        ["Family care", "Everyday care for all ages", "Whether pediatric care matters"],
+        ["Sports care", "Care for athletes and sports injuries", "Whether team or event work counts"],
+        ["Rehabilitation", "Recovery after injury or surgery", "Whether clinics with physical therapy count"],
+        ["Wellness", "Ongoing care and prevention", "Whether clinics that sell memberships count"],
+      ],
+      close: ["One clinic can list several of these, so tell us how to treat it. You can add clinic size, location and roles to any focus."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Clinic software companies, equipment sellers, marketing agencies and education providers can all brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer clinics", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Clinic software and billing companies", "Scheduling, notes or billing software", "Clinic Owners and Clinic Managers", "Clinic size"],
+      ["Equipment and supplement companies", "Tables, devices or supplements", "Clinic Owners and Chiropractors", "Care focus"],
+      ["Marketing agencies and practice coaches", "Patient growth and clinic coaching", "Clinic Owners", "Location and clinic size"],
+      ["Continuing education providers", "Courses and seminars", "Chiropractors and Clinic Owners", "Care focus"],
+    ],
+    notes: [
+      "The list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
+      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
+    ],
+  },
+  serviceSchema: serviceSchema(
+    "Chiropractor email list",
+    "Chiropractor and chiropractic clinic owner email lists built fresh to the buyer's brief by role, care focus, clinic size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/chiropractors-email-list`,
+    "Growth: 10,000 chiropractic clinic contacts"
+  ),
+  related: [
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+    ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
+    ["/lists/dentists-email-list", "Dentists", "Practice owners, office managers and DSO leaders."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 09j Nurses (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "nurses",
+  slug: "nurses-email-list",
+  meta: {
+    title: "Nurses Email List with Verified Business Emails | Clean Rows",
+    description:
+      "Nurses email list built to your brief: nurse managers, directors of nursing, nurse practitioners and charge nurses. Business emails only. 10,000 for $199.",
+    label: "Nurses email list",
+    serviceName: "Nurses email list",
+    audience: "Healthcare staffing, education, software and supply companies selling to nursing leaders",
+  },
+  hero: {
+    title: "Nurses email list",
+    accent: "nursing leaders and nurse practitioners",
+    intro:
+      "A nurses email list from Clean Rows gives you nurse managers, directors of nursing, nurse practitioners and charge nurses at the hospitals, clinics and care providers you choose, with verified business emails, LinkedIn URLs and employer details. We build it to the roles, care settings, organization size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 nursing contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "nurses_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["DN", "Director of Nursing"],
+      ["NM", "Nurse Manager"],
+      ["NP", "Nurse Practitioner"],
+    ],
+    chips: ["Business emails only", "Care settings"],
+  },
+  sample: { heading: "Sample rows from a nurses email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every nursing contact list",
+    intro: fieldsIntro,
+    titleExample: "Director of Nursing",
+    titleNote: "Every row, checked against your nursing title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which nursing roles a nurses email list can cover",
+    intro:
+      "Nursing leaders run units, staff schedules and the products their teams use every day. Directors of nursing buy for a whole site, nurse managers for a unit and nurse practitioners often run their own patient panels. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Chief Nursing Officer, Director of Nursing", "Leads nursing across a site", "You sell staffing, training or nursing programs"],
+      ["Nurse Manager, Unit Manager", "Runs a unit and its staff", "You sell scheduling, supplies or unit tools"],
+      ["Nurse Practitioner", "Diagnoses and treats patients, often with prescribing rights", "You sell clinical products, education or practice services"],
+      ["Charge Nurse, Clinical Nurse Lead", "Leads a shift on a unit", "You sell training or workflow tools for nursing teams"],
+      ["Nurse Educator", "Trains and onboards nursing staff", "You sell courses, simulation or certification programs"],
+      ["Home Health or Senior Care Nursing Director", "Leads nursing at home care or senior care providers", "You sell to home and senior care"],
+    ],
+    closing:
+      "Tell us which rows you want and which care settings count. Every contact is reached at a business email; we never include personal emails. A director list and a nurse practitioner list can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many nursing contacts can you get?",
+    p1: "We do not sell a fixed file of nurses, so there is no standard size. Business emails are found for fewer clinical staff than for managers, so role and care setting change the count most. Directors of nursing in a few areas return far fewer rows than nurse managers across a large region.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "NURSING LISTS",
+    heading: "A nurses email list for healthcare staffing, education and software companies",
+    paragraphs: [
+      "Healthcare staffing firms use the list to reach directors of nursing and nurse managers who need to fill shifts. Nursing education and certification providers use it to reach educators and nurse leaders who choose training for their teams.",
+      "Software and supply companies use the same list to reach nurse managers who run units. Practice services firms use it to reach nurse practitioners. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to the wider care provider? See the [healthcare email list](/lists/healthcare-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Nursing filters you set",
+    rows: [
+      ["Role", "Chief nursing officers, directors of nursing, nurse managers, nurse practitioners, charge nurses or nurse educators"],
+      ["Care setting", "Hospitals, clinics, home care, senior care or outpatient centers"],
+      ["Specialty", "Units or specialties people list in their title, such as ICU, pediatrics or oncology"],
+      ["Organization size", "Small clinics or larger hospitals, set by employee band"],
+      ["Location", "The areas the employers serve"],
+      ["Exclusions", "Current customers, open deals or any organizations to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each nurses list is built",
+    steps: builtSteps(["Brief", "You send the roles, care settings, specialties, organization sizes, locations and any organizations to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Nurses email list pricing",
+    lead: "10,000 nursing contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 nursing contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt nurse database or a list built to your brief",
+    intro: "Nursing contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every nurse in a broad category. When your offer only suits nursing leaders in one care setting, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a nurses email list",
+    rows: [
+      ["Healthcare staffing firms", "Reach directors of nursing and nurse managers. See [B2B lead lists for recruiters](/for/recruitment)."],
+      ["Nursing education providers", "Reach nurse educators and nursing leaders."],
+      ["Software and supply companies", "Reach nurse managers who run units. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Practice services firms", "Reach nurse practitioners."],
+    ],
+    tipsHeading: "How to get replies from nursing leaders",
+    tips: [
+      "Name the unit or care setting in the first line.",
+      "Lead with staff time, shift coverage or patient care.",
+      "Keep it short. Nursing leaders read email between shifts.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a nurses email list?", "A nurses email list is a file of nurse managers, directors of nursing, nurse practitioners and charge nurses with names, titles, verified business emails and employer details. Healthcare staffing, education and software companies use it for outreach. Clean Rows builds each list fresh to the roles and care settings you choose."],
+    ["Do you include nurse practitioners?", "Yes. Ask for nurse practitioners and we include people who list that title at a clinic, hospital or practice. You can order them alone or with nursing leaders, using two title rules in one order."],
+    ["Do you include personal emails?", "No. Every contact is reached at a business email from public B2B sources. We never include personal emails, so some clinical staff without a public business email are not on the list."],
+    ["Can I filter by specialty?", "Yes, where people name it in their title, such as ICU, pediatrics or oncology. You can also filter by care setting and organization size."],
+    ["Do you verify nursing licenses?", "No. We match each person by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
+    ["How much does a nurses email list cost?", "10,000 nursing contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a nurses email list sample built to your brief",
+    body: "Send the roles, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the wider care provider? See the [healthcare email list](/lists/healthcare-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list).",
+  },
+  preview: {
+    heading: "How a nursing list row is laid out",
+    fileName: "nurses_email_list.csv",
+    rows: [
+      ["CJ", "C•••• J•••••", "Director of Nursing · Senior care", "c•••••@••••••.com"],
+      ["RE", "R•••• E•••••", "Nurse Manager · ICU", "r•••••@••••••.com"],
+      ["AM", "A•••• M•••••", "Nurse Practitioner · Family practice", "a•••••@••••••.com"],
+      ["TK", "T•••• K•••••", "Charge Nurse · Emergency department", "t•••••@••••••.com"],
+      ["PL", "P•••• L•••••", "Nurse Educator · Hospital", "p•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-nursing-setting",
+      kicker: "BY CARE SETTING",
+      heading: "Which nursing roles to ask for by care setting",
+      intro: "Match the role to the care setting, because the person who decides changes with it. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Care setting", "Roles to start with"],
+      rows: [
+        ["Hospitals", "Chief Nursing Officers, Directors of Nursing and Nurse Managers"],
+        ["Clinics and practices", "Nurse Practitioners and Nurse Managers"],
+        ["Home care and senior care", "Directors of Nursing"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-nursing-roles",
+      kicker: "BY ROLE",
+      heading: "Nurses email lists by role",
+      intro: "Clean Rows builds nurses email lists by role, including directors of nursing, nurse managers, nurse practitioners, charge nurses and nurse educators. We match each person by the title they list. 10,000 contacts cost $199, paid once.",
+      subheading: "Nursing roles you can brief",
+      columns: ["Role", "What they do", "What to say in your brief"],
+      rows: [
+        ["Directors of nursing", "Lead nursing across a site", "The care settings that count"],
+        ["Nurse managers", "Run a unit and its staff", "The units or specialties you want"],
+        ["Nurse practitioners", "Treat patients, often with prescribing rights", "The practice types you want"],
+        ["Charge nurses", "Lead a shift on a unit", "Whether clinical nurse leads count"],
+        ["Nurse educators", "Train and onboard staff", "Whether clinical educators count"],
+      ],
+      close: ["People can hold more than one of these titles, so tell us how to treat them. You can add care setting, location and organization size to any role."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Staffing firms, education providers, software companies and practice services firms can all brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer nurses", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Healthcare staffing firms", "Shift and contract staffing", "Directors of Nursing and Nurse Managers", "Care setting and location"],
+      ["Nursing education providers", "Courses and certifications", "Nurse Educators and Directors of Nursing", "Care setting"],
+      ["Software and supply companies", "Unit tools, scheduling or supplies", "Nurse Managers", "Specialty and organization size"],
+      ["Practice services firms", "Billing, marketing or practice support", "Nurse Practitioners", "Practice type and location"],
+    ],
+    notes: [
+      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
+      "See [B2B lead lists for recruiters](/for/recruitment) or [lead lists for SaaS sales teams](/for/saas).",
+    ],
+  },
+  serviceSchema: serviceSchema(
+    "Nurses email list",
+    "Nurse manager, director of nursing, nurse practitioner and charge nurse email lists built fresh to the buyer's brief by role, care setting, organization size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/nurses-email-list`,
+    "Growth: 10,000 nursing contacts"
+  ),
+  related: [
+    ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+    ["/lists/recruiters-email-list", "Recruiters", "Agency, search and in house talent teams."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 09k Physicians (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "physicians",
+  slug: "physicians-email-list",
+  meta: {
+    title: "Physicians Email List: Doctors by Specialty | Clean Rows",
+    description:
+      "A physicians email list built to your brief: doctors, practice owners and medical directors by specialty, practice size and location. 10,000 for $199.",
+    label: "Physicians email list",
+    serviceName: "Physicians email list",
+    audience: "Medical device, health software, pharma and practice services companies selling to doctors",
+  },
+  hero: {
+    title: "Physicians email list",
+    accent: "doctors, practice owners and medical directors",
+    intro:
+      "A physicians email list from Clean Rows gives you doctors, physician practice owners and medical directors at the practices, clinics and hospitals you choose, with verified business emails, LinkedIn URLs and practice details. We build it to the specialties, roles, practice size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 physician contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "physicians_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["PO", "Physician Practice Owner"],
+      ["MD", "Medical Director"],
+      ["FP", "Family Physician"],
+    ],
+    chips: ["Verified emails", "Specialties"],
+  },
+  sample: { heading: "Sample rows from a physicians email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every physician contact list",
+    intro: fieldsIntro,
+    titleExample: "Medical Director",
+    titleNote: "Every row, checked against your physician title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which physician roles a physicians email list can cover",
+    intro:
+      "Who buys depends on where the doctor works. Practice owners decide at independent practices, medical directors set clinical programs at groups and facilities and employed physicians often influence the products their teams use. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Physician Practice Owner, Managing Partner", "Owns the practice and signs off spend", "You sell practice services, software or equipment"],
+      ["Medical Director, Chief Medical Officer", "Leads clinical programs for a group or facility", "You sell clinical programs, devices or services"],
+      ["Physician, Doctor", "Treats patients in a practice or hospital", "You sell clinical products, education or research"],
+      ["Specialist, such as Cardiologist or Dermatologist", "Treats patients in one specialty", "You sell to one specialty"],
+      ["Department Chair, Section Chief", "Leads a department at a hospital", "You sell to hospital departments"],
+      ["Hospitalist, Urgent Care Physician", "Works in hospital or urgent care settings", "You sell to acute care settings"],
+    ],
+    closing:
+      "Tell us which rows you want and which specialties count. Many buyers search for a doctors email list; the roles above are the same list. A practice owner list and a medical director list can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many physician contacts can you get?",
+    p1: "We do not sell a fixed file of doctors, so there is no standard size. Specialty and role change the count most: practice owners in one specialty in a few areas return far fewer rows than all employed physicians across a large region.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "DOCTOR LISTS",
+    heading: "A physicians email list and doctors email list for device, software and pharma companies",
+    paragraphs: [
+      "A physicians email list and a doctors email list are the same order. Medical device companies use it to reach the specialists who use their products. Health software companies use it to reach practice owners and medical directors who choose systems.",
+      "Pharma and biotech teams use the same list for medical education outreach. Practice services firms use it to reach owners of independent practices. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to the wider care provider? See the [healthcare email list](/lists/healthcare-email-list). Selling to nursing leaders? See the [nurses email list](/lists/nurses-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Physician filters you set",
+    rows: [
+      ["Specialty", "Family medicine, internal medicine, cardiology, dermatology, orthopedics, pediatrics or any specialty the doctor lists"],
+      ["Role", "Practice owners, medical directors, physicians or department chairs"],
+      ["Practice type", "Independent practices, group practices or hospitals"],
+      ["Practice size", "Solo practices or larger groups, set by employee band"],
+      ["Location", "The areas the practices serve"],
+      ["Exclusions", "Current customers, open deals or any practices to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each physicians list is built",
+    steps: builtSteps(["Brief", "You send the specialties, roles, practice types and sizes, locations and any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Physicians email list pricing",
+    lead: "10,000 physician contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 physician contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt doctor database or a list built to your brief",
+    intro: "Physician contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every doctor in a broad category. When your offer only suits one specialty or practice owners, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a physicians email list",
+    rows: [
+      ["Medical device companies", "Reach the specialists who use your products."],
+      ["Health software companies", "Reach practice owners and medical directors. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Pharma and biotech teams", "Reach doctors for medical education outreach."],
+      ["Practice services firms", "Reach owners of independent practices."],
+    ],
+    tipsHeading: "How to get replies from physicians",
+    tips: [
+      "Name the specialty in the first line.",
+      "Lead with patient outcomes, time saved or simpler work.",
+      "Write to owners about the practice and to medical directors about programs.",
+      "Keep it short and make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a physicians email list?", "A physicians email list is a file of doctors, practice owners and medical directors with names, titles, verified business emails and practice details. Medical device, health software and pharma teams use it for outreach. Clean Rows builds each list fresh to the specialties and roles you choose."],
+    ["Is a doctors email list the same thing?", "Yes. A doctors email list and a physicians email list are the same order. Tell us the specialties and roles you need and we build around them."],
+    ["Can I filter by specialty?", "Yes. Choose any specialty the doctor lists (such as family medicine, cardiology or dermatology) and we check each practice's own website or the doctor's title. You can add role, practice size and location."],
+    ["Do you verify medical licenses?", "No. We match each doctor by the title and practice they list in public sources. We do not check licenses or credentials and the list holds business contact data only."],
+    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
+    ["How much does a physicians email list cost?", "10,000 physician contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a physicians email list sample built to your brief",
+    body: "Send the specialties, roles, practice sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the wider care provider? See the [healthcare email list](/lists/healthcare-email-list). Selling to nursing leaders? See the [nurses email list](/lists/nurses-email-list).",
+  },
+  preview: {
+    heading: "How a physician list row is laid out",
+    fileName: "physicians_email_list.csv",
+    rows: [
+      ["EB", "E•••• B•••••", "Physician Practice Owner · Family medicine", "e•••••@••••••.com"],
+      ["HR", "H•••• R•••••", "Medical Director · Urgent care", "h•••••@••••••.com"],
+      ["VS", "V•••• S•••••", "Cardiologist · Cardiology group", "v•••••@••••••.com"],
+      ["OD", "O•••• D•••••", "Dermatologist · Independent practice", "o•••••@••••••.com"],
+      ["WN", "W•••• N•••••", "Department Chair · Orthopedics", "w•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-practice-setting",
+      kicker: "BY PRACTICE TYPE",
+      heading: "Which physician roles to ask for by practice type",
+      intro: "Match the role to the type of practice, because the person who decides changes with it. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Practice type", "Roles to start with"],
+      rows: [
+        ["Independent practices", "Physician Practice Owners"],
+        ["Group practices", "Managing Partners and Medical Directors"],
+        ["Hospitals", "Department Chairs and Medical Directors"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-physician-specialty",
+      kicker: "BY SPECIALTY",
+      heading: "Physician email lists by specialty",
+      intro: "Clean Rows builds physician email lists by specialty, including family medicine, internal medicine, cardiology, dermatology, orthopedics and pediatrics. We check each practice's own website or the doctor's title for the specialties you name. 10,000 contacts cost $199, paid once.",
+      subheading: "Specialties you can brief",
+      columns: ["Specialty", "What these doctors treat", "What to say in your brief"],
+      rows: [
+        ["Family and internal medicine", "Everyday care for adults and families", "Whether urgent care doctors count"],
+        ["Cardiology", "Heart conditions", "Whether hospital based doctors count"],
+        ["Dermatology", "Skin conditions", "Whether cosmetic practices count"],
+        ["Orthopedics", "Bones, joints and injuries", "Whether sports medicine counts"],
+        ["Pediatrics", "Care for children", "Whether group practices only"],
+      ],
+      close: ["A practice can list several specialties, so tell us how to treat it. You can add role, practice size and location to any specialty."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Device makers, software companies, pharma teams and practice services firms can all brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer doctors", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Medical device companies", "Devices and equipment", "Specialists and Department Chairs", "Specialty"],
+      ["Health software companies", "Records, scheduling or billing software", "Practice Owners and Medical Directors", "Practice type and size"],
+      ["Pharma and biotech teams", "Medical education programs", "Physicians and Specialists", "Specialty and location"],
+      ["Practice services firms", "Billing, marketing or practice support", "Physician Practice Owners", "Practice size and location"],
+    ],
+    notes: [
+      "The list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
+      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
+    ],
+  },
+  serviceSchema: serviceSchema(
+    "Physicians email list",
+    "Physician, doctor, practice owner and medical director email lists built fresh to the buyer's brief by specialty, role, practice size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/physicians-email-list`,
+    "Growth: 10,000 physician contacts"
+  ),
+  related: [
+    ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
+    ["/lists/nurses-email-list", "Nurses", "Nurse managers and nurse practitioners."],
+    ["/lists/pharmaceutical-sales-reps-email-list", "Pharmaceutical sales reps", "Pharma and biotech sales teams."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 09l Pharmaceutical sales representatives (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "pharmaceutical-sales-reps",
+  slug: "pharmaceutical-sales-reps-email-list",
+  meta: {
+    title: "Pharmaceutical Sales Representatives Email List | Clean Rows",
+    description:
+      "A pharmaceutical sales representatives email list built to your brief: pharma and biotech reps, territory and district managers. 10,000 for $199, one time.",
+    label: "Pharmaceutical sales representatives email list",
+    serviceName: "Pharmaceutical sales representatives email list",
+    audience: "Sales training, recruiting, CRM and sales enablement companies selling to pharma sales teams",
+  },
+  hero: {
+    title: "Pharmaceutical sales representatives email list",
+    accent: "pharma and biotech sales teams",
+    intro:
+      "A pharmaceutical sales representatives email list from Clean Rows gives you pharma and biotech sales reps, territory managers and district managers at the companies you choose, with verified business emails, LinkedIn URLs and company details. We build it to the roles, therapy areas, company size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 pharma sales contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "pharma_sales_reps_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["PS", "Pharma Sales Representative"],
+      ["TM", "Territory Manager"],
+      ["DM", "District Sales Manager"],
+    ],
+    chips: ["Verified emails", "Therapy areas"],
+  },
+  sample: { heading: "Sample rows from a pharmaceutical sales representatives email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every pharma sales contact list",
+    intro: fieldsIntro,
+    titleExample: "Oncology Territory Manager",
+    titleNote: "Every row, checked against your pharma sales title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which pharma sales roles a pharmaceutical sales representatives email list can cover",
+    intro:
+      "Pharma sales teams have clear levels. Reps and territory managers sell in the field, district and regional managers lead those reps and sales training and operations leaders choose the tools and programs. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Pharmaceutical Sales Representative, Specialty Sales Rep", "Calls on doctors and clinics in a territory", "You sell field tools, training or recruiting services"],
+      ["Territory Manager, Account Manager", "Owns a territory or key accounts", "You sell account planning or field tools"],
+      ["District Sales Manager, Regional Sales Manager", "Leads a team of reps", "You sell coaching, training or team tools"],
+      ["Sales Training Manager", "Trains and certifies the field team", "You sell training programs or learning tools"],
+      ["Sales Operations Manager, Commercial Operations", "Runs CRM, data and territory planning", "You sell CRM, data or analytics"],
+      ["Biotech Sales Representative", "Sells specialty or biotech products", "You sell to biotech field teams"],
+    ],
+    closing:
+      "Tell us which rows you want and which therapy areas count. Medical science liaisons can be added as a separate rule. A rep list and a district manager list can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many pharma sales contacts can you get?",
+    p1: "We do not sell a fixed file of pharma reps, so there is no standard size. Role and therapy area change the count most: district managers in one therapy area return far fewer rows than all field reps across a large region.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "PHARMA SALES LISTS",
+    heading: "A pharmaceutical sales representatives email list for training, recruiting and CRM companies",
+    paragraphs: [
+      "Sales training and coaching companies use the list to reach district managers and training leaders who choose programs for the field team. Recruiters use it to approach reps and managers at their work address about a new role.",
+      "CRM, data and sales enablement companies use the same list to reach sales operations leaders and the managers who run territories. Every contact is reached at a business email from public B2B sources and we honor removal requests.",
+      "Selling to the doctors these reps call on? See the [physicians email list](/lists/physicians-email-list). Selling to sales leaders in other industries? See the [VP of Sales email list](/lists/vp-of-sales-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Pharma sales filters you set",
+    rows: [
+      ["Role", "Sales reps, territory managers, district and regional managers, sales training or sales operations"],
+      ["Therapy area", "Oncology, cardiology, neurology, immunology or any area people list in their title"],
+      ["Company type", "Pharma, biotech or medical device companies"],
+      ["Company size", "Small biotechs or larger companies, set by employee band"],
+      ["Location", "The territories or regions people cover"],
+      ["Exclusions", "Current customers, open deals or any companies to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each pharma sales list is built",
+    steps: builtSteps(["Brief", "You send the roles, therapy areas, company types and sizes, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Pharmaceutical sales representatives email list pricing",
+    lead: "10,000 pharma sales contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 pharma sales contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt pharma rep database or a list built to your brief",
+    intro: "Pharma sales contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every rep in a broad category. When your offer only suits district managers in one therapy area, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a pharmaceutical sales representatives email list",
+    rows: [
+      ["Sales training and coaching companies", "Reach district managers and training leaders."],
+      ["Recruiters", "Approach reps and managers about new roles. See [B2B lead lists for recruiters](/for/recruitment)."],
+      ["CRM and sales enablement companies", "Reach sales operations leaders. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Data and analytics providers", "Reach commercial operations teams."],
+    ],
+    tipsHeading: "How to get replies from pharma sales teams",
+    tips: [
+      "Name the therapy area or territory in the first line.",
+      "Lead with time in the field, call quality or quota.",
+      "Write to managers about the team and to reps about their own territory.",
+      "Keep it short and make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a pharmaceutical sales representatives email list?", "A pharmaceutical sales representatives email list is a file of pharma and biotech sales reps, territory managers and district managers with names, titles, verified business emails and company details. Sales training, recruiting and CRM companies use it for outreach. Clean Rows builds each list fresh to the roles and therapy areas you choose."],
+    ["Can I target district managers only?", "Yes. Ask for district and regional sales managers and we leave reps out. You can narrow further by therapy area and company size."],
+    ["Can I filter by therapy area?", "Yes, where people name it in their title, such as oncology or neurology. You can also filter by company type and size."],
+    ["Do you include biotech and medical device reps?", "Yes, when you ask for them. We add biotech and medical device sales titles as a separate rule in the same order."],
+    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery. Reps move between companies, so plan to use the list soon after it arrives."],
+    ["How much does a pharmaceutical sales representatives email list cost?", "10,000 pharma sales contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a pharmaceutical sales representatives email list sample built to your brief",
+    body: "Send the roles, therapy areas, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the doctors these reps call on? See the [physicians email list](/lists/physicians-email-list). Selling to sales leaders in other industries? See the [VP of Sales email list](/lists/vp-of-sales-email-list).",
+  },
+  preview: {
+    heading: "How a pharma sales list row is laid out",
+    fileName: "pharma_sales_reps_email_list.csv",
+    rows: [
+      ["JR", "J•••• R•••••", "Pharmaceutical Sales Representative · Primary care", "j•••••@••••••.com"],
+      ["ML", "M•••• L•••••", "Territory Manager · Oncology", "m•••••@••••••.com"],
+      ["SG", "S•••• G•••••", "District Sales Manager · Cardiology", "s•••••@••••••.com"],
+      ["DH", "D•••• H•••••", "Specialty Sales Rep · Neurology", "d•••••@••••••.com"],
+      ["AY", "A•••• Y•••••", "Sales Training Manager · Biotech", "a•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-pharma-level",
+      kicker: "BY WHAT YOU SELL",
+      heading: "Which pharma sales roles to ask for by what you sell",
+      intro: "Match the role to your offer, because reps, managers and operations teams buy different things. Use this as a starting title map and adjust it to your brief.",
+      columns: ["What you sell", "Roles to start with"],
+      rows: [
+        ["Field tools and apps", "Sales Representatives and Territory Managers"],
+        ["Training and coaching", "District Sales Managers and Sales Training Managers"],
+        ["CRM, data and analytics", "Sales Operations and Commercial Operations leaders"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-therapy-area",
+      kicker: "BY THERAPY AREA",
+      heading: "Pharma sales email lists by therapy area",
+      intro: "Clean Rows builds pharma sales email lists by therapy area, including oncology, cardiology, neurology, immunology and primary care. We match each person by the title they list. 10,000 contacts cost $199, paid once.",
+      subheading: "Therapy areas you can brief",
+      columns: ["Therapy area", "What these reps sell", "What to say in your brief"],
+      rows: [
+        ["Oncology", "Cancer treatments", "Whether specialty reps only"],
+        ["Cardiology", "Heart and vascular treatments", "Whether device reps count"],
+        ["Neurology", "Brain and nerve treatments", "Whether psychiatry counts"],
+        ["Immunology", "Immune system treatments", "Whether dermatology counts"],
+        ["Primary care", "Everyday prescription treatments", "Whether vaccine reps count"],
+      ],
+      close: ["Some people cover several areas, so tell us how to treat them. You can add role, company type and location to any area."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Training companies, recruiters, CRM companies and data providers can all brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer pharma sales teams", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Sales training and coaching companies", "Field training and certification", "District Sales Managers and Sales Training Managers", "Therapy area and company size"],
+      ["Recruiters", "New roles for reps and managers", "Sales Representatives and District Sales Managers", "Therapy area and location"],
+      ["CRM and sales enablement companies", "CRM, content or call planning tools", "Sales Operations Managers", "Company size"],
+      ["Data and analytics providers", "Prescriber and territory data", "Commercial Operations leaders", "Company type and size"],
+    ],
+    notes: [
+      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails.",
+      "See [B2B lead lists for recruiters](/for/recruitment) or [lead lists for SaaS sales teams](/for/saas).",
+    ],
+  },
+  serviceSchema: serviceSchema(
+    "Pharmaceutical sales representatives email list",
+    "Pharmaceutical and biotech sales rep, territory manager and district manager email lists built fresh to the buyer's brief by role, therapy area, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/pharmaceutical-sales-reps-email-list`,
+    "Growth: 10,000 pharma sales contacts"
+  ),
+  related: [
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+    ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
+    ["/lists/vp-of-sales-email-list", "Sales leaders", "VP of Sales and CRO title map."],
   ],
 });
 
@@ -3253,9 +4247,9 @@ rolePages.push({
     "Growth: 10,000 accountant contacts"
   ),
   related: [
-    ["/lists/law-firms-email-list", "Law firms", "Partners, attorneys and firm administrators."],
     ["/lists/insurance-agents-email-list", "Insurance agents", "Independent agents, producers and agency owners."],
     ["/lists/dentists-email-list", "Dentists", "Practice owners, office managers and DSO leaders."],
+    ["/lists/chiropractors-email-list", "Chiropractors", "Clinic owners and chiropractors."],
   ],
 });
 
@@ -3398,8 +4392,8 @@ rolePages.push({
   ),
   related: [
     ["/lists/recruiters-email-list", "Recruiters", "Agency, search and in house talent teams."],
-    ["/lists/notary-signing-agents-email-list", "Notary signing agents", "Mobile notaries and loan signing agents."],
     ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."],
+    ["/lists/chiropractors-email-list", "Chiropractors", "Clinic owners and chiropractors."],
   ],
 });
 
@@ -4732,8 +5726,8 @@ rolePages.push({
   ),
   related: [
     ["/lists/cio-email-list", "CIOs and IT leaders", "The top IT executive at each company."],
-    ["/lists/cto-email-list", "CTOs and engineering leaders", "CTO, VP and Head of Engineering titles."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
   ],
 });
 
