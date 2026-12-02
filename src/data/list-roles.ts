@@ -714,6 +714,7 @@ rolePages.push({
   related: [
     ["/lists/vp-of-sales-email-list", "Selling to sales leaders", "VP of Sales and CRO title map."],
     ["/lists/marketing-director-email-list", "Selling to marketing leaders", "CMO, VP and Head of Marketing titles."],
+    ["/lists/recruiters-email-list", "Recruiters", "Agency, search and in house talent teams."],
     ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
   ],
 });
@@ -1743,6 +1744,209 @@ rolePages.push({
   related: [
     ["/lists/accountants-email-list", "Accounting firms", "CPAs, partners and firm owners."],
     ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
+    ["/lists/recruiters-email-list", "Recruiters", "Agency, search and in house talent teams."],
+    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 09b Recruiters (same structure as 09 Lawyers and law firms)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "recruiters",
+  slug: "recruiters-email-list",
+  meta: {
+    title: "Recruiters Email List with Verified Emails | Clean Rows",
+    description:
+      "A recruiters email list built to your brief: agency recruiters, staffing owners, search partners and talent teams by role and focus. 10,000 for $199.",
+    label: "Recruiters email list",
+    serviceName: "Recruiters email list",
+    audience: "HR tech, job board, staffing service and freelance platform companies selling to recruiters",
+  },
+  hero: {
+    title: "Recruiters email list",
+    accent: "agency, search and in house talent teams",
+    intro:
+      "A recruiters email list from Clean Rows gives you agency recruiters, recruitment consultants, staffing firm owners, executive search partners and in house talent acquisition leaders at the companies you choose, with verified business emails, LinkedIn URLs and company details. We build it to the roles, seniority, staffing focus and company sizes you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 recruiter contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "recruiters_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["RC", "Recruitment Consultant"],
+      ["SD", "Staffing Firm Director"],
+      ["TA", "Head of Talent Acquisition"],
+    ],
+    chips: ["Verified emails", "Staffing focus"],
+  },
+  sample: { heading: "Sample rows from a recruiters email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every recruiter contact list",
+    intro: fieldsIntro,
+    titleExample: "Senior Recruitment Consultant",
+    titleNote: "Every row, checked against your recruiter title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which recruiter roles a recruiters email list can cover",
+    intro:
+      "Who buys depends on where the recruiter works and what you sell. Agency owners sign off tools and services for the whole firm, while consultants and in house recruiters pick the tools they use every day. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Recruiter, Recruitment Consultant, Senior Consultant", "Fills roles for clients at an agency", "You sell sourcing tools, job ads or candidate search tools"],
+      ["Staffing Firm Owner, Managing Director, Branch Director", "Runs the agency and signs off spend", "You sell an ATS, payroll, back office services or contractor funding"],
+      ["Executive Search Partner, Principal", "Leads senior searches for clients", "You sell research, assessment or background check services"],
+      ["Head of Talent, Talent Acquisition Manager", "Runs hiring inside a company", "You sell job boards, assessments or HR tech to employers"],
+      ["Technical Recruiter, Talent Sourcer", "Hires engineers and specialists in house or at an agency", "You sell sourcing, coding test or developer job board tools"],
+      ["Recruitment Operations Manager, RPO Lead", "Owns recruiting systems and process", "You sell ATS, CRM or automation for recruiting teams"],
+    ],
+    closing:
+      "Tell us which rows you want and whether you need agency recruiters, in house talent teams or both. HR generalists and HR directors are left out unless you ask, since they own the wider people function. An agency owner list and an in house talent list can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many recruiter contacts can you get?",
+    p1: "We do not sell a fixed file of recruiters, so there is no standard size. Role and staffing focus change the count most: executive search partners in one niche return far fewer rows than all agency recruiters at staffing firms of every size.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "RECRUITER LISTS",
+    heading: "A recruiters email list for agencies, search firms and in house teams",
+    paragraphs: [
+      "Recruiters work in three kinds of team and each needs its own brief. Agency recruiters and staffing firm owners fill roles for clients. Executive search partners run senior searches. In house talent acquisition managers, heads of talent and technical recruiters hire for their own company. Tell us which group you sell to and we build the title map around it.",
+      "Companies that sell ATS and sourcing tools, job boards, background checks, payroll and EOR services use the list to reach the recruiters who run hiring day to day. Freelance and contractor platforms use it for partnership outreach to staffing and search firms.",
+      "Selling to the HR leader who owns the people budget? See the [HR director email list](/lists/hr-director-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing). The free sample comes first.",
+    ],
+  },
+  filters: {
+    heading: "Recruiter filters you set",
+    rows: [
+      ["Role", "Agency recruiters, staffing firm owners and directors, executive search partners or in house talent acquisition"],
+      ["Seniority", "Recruiters and consultants, team leads and managers or owners, directors and heads of talent"],
+      ["Staffing or industry focus", "The sectors a staffing firm recruits for (such as IT, healthcare or light industrial) or the industry of an in house team"],
+      ["Company size", "Employee bands, for example 1 to 10, 11 to 50 or 51 to 200"],
+      ["Location", "The locations of the recruiters or firms you sell to"],
+      ["Exclusions", "Current customers, open deals or any firms to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each recruiters list is built",
+    steps: builtSteps(["Brief", "You send the roles, seniority, staffing or industry focus, company sizes, locations and any firms to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Recruiters email list pricing",
+    lead: "10,000 recruiter contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 recruiter contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt recruiter database or a list built to your brief",
+    intro: "Recruiter contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every recruiter in a broad category. When your offer only suits one kind of team, such as payroll for contract staffing firms with 10 to 50 staff, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a recruiters email list",
+    rows: [
+      ["ATS and sourcing tool companies", "Reach staffing firm owners and recruitment operations managers. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Job boards", "Reach agency recruiters and talent acquisition managers who post roles."],
+      ["Background check, payroll and EOR providers", "Reach staffing firm owners and heads of talent who buy these services."],
+      ["Freelance and contractor platforms", "Reach staffing and search firms for partnership outreach."],
+    ],
+    tipsHeading: "How to get replies from recruiters",
+    tips: [
+      "Talk about placements and time to hire. Recruiters judge tools by what they do for open roles.",
+      "Write to agency and in house recruiters differently. Agencies sell to clients, while in house teams hire for one employer.",
+      "Keep it short and make one clear ask.",
+      "Show the product in one image or a short clip instead of a long description.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["Can I target agency recruiters only?", "Yes. Ask for agency recruiters and we only include people at staffing firms, recruitment agencies and search firms. In house talent teams are left out unless you add them. You can narrow further by role, seniority and staffing focus."],
+    ["Do you include in house talent teams?", "Yes, when you ask for them. We add talent acquisition managers, heads of talent and technical recruiters who hire for their own company. You can order them alone or with agency recruiters, using two title rules in one order."],
+    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery. Recruiters change jobs, so plan to use the list soon after it arrives."],
+    ["Is a recruiters email list GDPR friendly?", "We build lists from public B2B sources only, with work contact details and no personal emails. We honor removal requests. Under GDPR, B2B outreach usually relies on legitimate interest, so include a clear opt out and remove anyone who asks. This is general information, not legal advice."],
+    ["Can I get mobile numbers for recruiters?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the company HQ phone as a second route."],
+    ["How much does a recruiters email list cost?", "10,000 recruiter contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a recruiters email list sample built to your brief",
+    body: "Send the roles, staffing or industry focus, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to HR leaders too? See the [HR director email list](/lists/hr-director-email-list). Selling to the owners of small firms in any field? See the [small business email list](/lists/business-owners-email-list).",
+  },
+  preview: {
+    heading: "How a recruiters list row is laid out",
+    fileName: "recruiters_email_list.csv",
+    rows: [
+      ["JM", "J•••• M•••••", "Senior Recruitment Consultant · Harborline Staffing", "j•••••@••••••.com"],
+      ["AR", "A•••• R•••••", "Staffing Director · Ridgeway Workforce Group", "a•••••@••••••.com"],
+      ["DW", "D•••• W•••••", "Executive Search Partner · Calder Search Partners", "d•••••@••••••.com"],
+      ["SP", "S•••• P•••••", "Head of Talent Acquisition · Brightwell Logistics", "s•••••@••••••.com"],
+      ["KT", "K•••• T•••••", "Technical Recruiter · Northgate Tech Staffing", "k•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-team-type",
+      kicker: "BY TEAM TYPE",
+      heading: "Which roles to ask for by recruiting team type",
+      intro: "Match the role to the kind of recruiting team, because the person who buys changes with it. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Team type", "Roles to start with"],
+      rows: [
+        ["Small agencies", "Owners, Managing Directors and Senior Recruitment Consultants"],
+        ["Larger staffing firms", "Branch Directors, Recruitment Operations Managers and Team Leads"],
+        ["Executive search firms", "Partners and Principals"],
+        ["In house talent teams", "Heads of Talent, Talent Acquisition Managers and Technical Recruiters"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-staffing-focus",
+      kicker: "BY STAFFING FOCUS",
+      heading: "Recruiter email lists by staffing focus",
+      intro: "Clean Rows builds recruiter email lists by staffing focus, including IT, healthcare, finance and accounting, light industrial, executive search and contract staffing. We check each firm’s own website for the focus you name. 10,000 contacts cost $199, paid once.",
+      subheading: "Staffing focus areas you can brief",
+      columns: ["Staffing focus", "What these firms place", "What to say in your brief"],
+      rows: [
+        ["IT and technical", "Developers, engineers and IT specialists", "Whether contract or permanent placement matters"],
+        ["Healthcare", "Nurses, allied health and care staff", "Whether travel and locum staffing firms count"],
+        ["Finance and accounting", "Accountants, analysts and finance leaders", "Interim roles, permanent roles or both"],
+        ["Light industrial", "Warehouse, logistics and production workers", "High volume temp staffing or skilled trades"],
+        ["Executive search", "Senior leaders and board members", "Retained search only or contingency firms too"],
+        ["Contract and temp staffing", "Short term and project workers in any field", "The sectors you want covered"],
+      ],
+      close: ["One firm can recruit in several areas, so tell us how to treat those firms. You can add company size, location and roles to any focus."],
+    },
+  ],
+  useCasesTable: {
+    intro: "HR tech companies, job boards, background check and payroll providers and freelance platforms can all brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer recruiters", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["ATS and sourcing tool companies", "Applicant tracking, sourcing, CRM or interview software", "Staffing firm owners, recruitment operations managers and heads of talent", "Role, company size and agency or in house"],
+      ["Job boards", "Job ads, featured listings or candidate search access", "Agency recruiters, talent acquisition managers and technical recruiters", "Staffing or industry focus and location"],
+      ["Background check and assessment providers", "Screening, reference checks or skills tests", "Talent acquisition managers, executive search partners and agency owners", "Company size and industry focus"],
+      ["Payroll and EOR providers", "Contractor payroll, employer of record or back office services", "Staffing firm owners and directors", "Staffing focus, company size and location"],
+      ["Freelance and contractor platforms", "Partnerships for contractor supply or referrals", "Staffing firm owners, directors and executive search partners", "Staffing focus and location"],
+    ],
+    notes: [
+      "Every row is a recruiter at their work address. The list holds no personal emails and no candidate profiles.",
+      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies). Recruiting yourself? See [B2B lead lists for recruiters](/for/recruitment).",
+    ],
+  },
+  serviceSchema: serviceSchema(
+    "Recruiters email list",
+    "Recruiter, staffing firm, executive search and talent acquisition email lists built fresh to the buyer's brief by role, seniority, staffing focus, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/recruiters-email-list`,
+    "Growth: 10,000 recruiter contacts"
+  ),
+  related: [
+    ["/lists/hr-director-email-list", "HR directors", "HR Directors and CHROs, for HR tech, benefits and hiring services."],
+    ["/for/recruitment", "Lists for recruiters", "Employer lists to win new clients."],
     ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
   ],
 });
@@ -2201,6 +2405,7 @@ rolePages.push({
   related: [
     ["/lists/ceo-email-list", "CEOs of larger companies", "CEO, founder and owner title rules."],
     ["/lists/accountants-email-list", "Accounting practices", "CPAs, partners and firm owners."],
+    ["/lists/recruiters-email-list", "Recruiters", "Agency, search and in house talent teams."],
     ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
   ],
 });

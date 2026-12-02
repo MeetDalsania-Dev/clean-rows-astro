@@ -47,6 +47,7 @@ Key facts:
 - [CIO email list](https://www.cleanrowsdata.com/lists/cio-email-list): IT decision makers: CIOs, VPs of IT, IT Directors and Heads of IT.
 - [IT decision makers email list](https://www.cleanrowsdata.com/lists/it-decision-makers-email-list): The whole IT buying group: CIOs, CTOs, VPs of IT, IT Directors, IT Managers and heads of infrastructure and security.
 - [Lawyers email list](https://www.cleanrowsdata.com/lists/law-firms-email-list): Attorneys and law firm decision makers by practice area, firm size and location.
+- [Recruiters email list](https://www.cleanrowsdata.com/lists/recruiters-email-list): Agency recruiters, recruitment consultants, staffing firm owners, executive search partners and in house talent acquisition leaders by role, seniority, staffing focus, company size and location. 10,000 contacts for $199, one time.
 - [Manufacturing industry email list](https://www.cleanrowsdata.com/lists/manufacturing-email-list): Plant, operations, procurement and supply chain leaders by sub sector.
 - [Accountants email list](https://www.cleanrowsdata.com/lists/accountants-email-list): CPAs, partners and accounting firm owners by services offered and firm size.
 - [Small business email list](https://www.cleanrowsdata.com/lists/business-owners-email-list): Owners and founders of small companies and local service businesses.
