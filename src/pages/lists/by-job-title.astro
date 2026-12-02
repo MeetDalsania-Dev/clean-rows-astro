@@ -1,0 +1,111 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+import { jobTitleLists } from "../../data/list-hubs";
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs = [
+  [
+    "What are B2B email lists by job title?",
+    "They are lists of business contacts chosen by the role people hold, such as CEO, CFO or VP of Sales. Each row has the name, exact title, company, verified business email and company details. Clean Rows builds each one fresh to your brief.",
+  ],
+  [
+    "Can I combine several job titles in one list?",
+    "Yes. One order can hold several title rules, such as CFOs and controllers or CTOs and CIOs. The C level executives list puts six leadership titles in one file.",
+  ],
+  [
+    "Can I filter a role list by industry and company size?",
+    "Yes. Every role list takes industry, company size, location and exclusion filters. You set them in the brief before research starts.",
+  ],
+  [
+    "What if my role is not on this page?",
+    "Send the role in your brief and we build it the same way. The custom lead list page shows how a brief works.",
+  ],
+  [
+    "How much does a list by job title cost?",
+    "10,000 contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
+  ]
+];
+const listSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "B2B email lists by job title",
+  itemListElement: jobTitleLists.map(([href, name], i) => ({ "@type": "ListItem", position: i + 1, name, url: `https://www.cleanrowsdata.com${href}` })),
+};
+---
+
+<Layout
+  title="B2B Email Lists by Job Title: Every Role List | Clean Rows"
+  description="B2B email lists by job title: CEO, CFO, COO, CMO, CTO and CIO lists plus sales, marketing, HR and IT leaders. Each built to your brief. 10,000 for $199."
+  modified="2026-12-03"
+  label="Lists by job title"
+  faqs={faqs}
+  extraSchema={[listSchema]}
+>
+  <Hero
+    label="Lists by job title"
+    title="B2B email lists by job title"
+    description="B2B email lists by job title from Clean Rows, one page per role: from the CEO and the rest of the C level to sales, marketing, HR and IT leaders. Each list is researched to your brief when you order and 10,000 contacts cost $199, paid once."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the lists"
+    secondaryHref="#hub-lists"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "CE", title: "CEO" },
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn profiles"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="hub-lists" aria-labelledby="hub-heading">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">EVERY ROLE LIST</p>
+          <h2 id="hub-heading">Pick the role you sell to</h2>
+        </div>
+        <p>Each page shows the title map, the filters you can set and sample row layouts for that role. Selling to one industry instead? See the B2B email lists by industry.</p>
+      </div>
+      <div class="ed-related-grid">
+        {jobTitleLists.map(([href, title, line]) => (
+          <a href={href}>
+            <span aria-hidden="true">↗</span>
+            <h3>{title}</h3>
+            <p>{line}</p>
+          </a>
+        ))}
+      </div>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="/pricing">See packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="B2B email lists by job title, answered" items={faqs} />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/lists/by-industry", "Lists by industry", "Every industry list in one place."], ["/buy-b2b-leads", "Buy B2B leads", "Packages and an eight point buyer checklist."], ["/services/custom-lists", "Any other role", "A list built to your brief."]]} />
+</Layout>

@@ -58,6 +58,16 @@ Key facts:
 - [Nurses email list](https://www.cleanrowsdata.com/lists/nurses-email-list): Nurse managers, directors of nursing, nurse practitioners and charge nurses, with business emails only. 10,000 contacts for $199, one time.
 - [Physicians email list](https://www.cleanrowsdata.com/lists/physicians-email-list): Doctors, physician practice owners and medical directors by specialty, practice size and location. 10,000 contacts for $199, one time.
 - [Pharmaceutical sales representatives email list](https://www.cleanrowsdata.com/lists/pharmaceutical-sales-reps-email-list): Pharma and biotech sales reps, territory managers and district managers by role, therapy area and company size. 10,000 contacts for $199, one time.
+- [B2B email lists by job title](https://www.cleanrowsdata.com/lists/by-job-title): A hub of every role list, from CEO, CFO and CMO lists to recruiters and software engineers.
+- [B2B email lists by industry](https://www.cleanrowsdata.com/lists/by-industry): A hub of every industry list, from law firms and banking to healthcare, real estate and oil and gas.
+- [CMO email list](https://www.cleanrowsdata.com/lists/cmo-email-list): CMOs, VPs of marketing and heads of marketing by industry and company size. 10,000 contacts for $199, one time.
+- [COO email list](https://www.cleanrowsdata.com/lists/coo-email-list): COOs, VPs of operations and operations directors by industry and company size. 10,000 contacts for $199, one time.
+- [C level executives email list](https://www.cleanrowsdata.com/lists/c-level-executives-email-list): CEOs, CFOs, COOs, CMOs, CTOs and CIOs in one file, by industry and company size. 10,000 contacts for $199, one time.
+- [Mortgage brokers email list](https://www.cleanrowsdata.com/lists/mortgage-brokers-email-list): Mortgage brokers, loan officers and brokerage owners by loan focus and firm size. 10,000 contacts for $199, one time.
+- [Oil and gas industry email list](https://www.cleanrowsdata.com/lists/oil-and-gas-email-list): Operations, procurement, HSE and engineering leaders at oil and gas companies and service firms. 10,000 contacts for $199, one time.
+- [Hospital CEO email list](https://www.cleanrowsdata.com/lists/hospital-ceo-email-list): Hospital CEOs, presidents and administrators by hospital type and size. Business contact data only. 10,000 contacts for $199, one time.
+- [Medical device manufacturers email list](https://www.cleanrowsdata.com/lists/medical-device-manufacturers-email-list): Owners and operations, quality, regulatory and sales leaders at device makers. 10,000 contacts for $199, one time.
+- [Ambulatory surgery centers email list](https://www.cleanrowsdata.com/lists/ambulatory-surgery-centers-email-list): ASC administrators, medical directors and owners by specialty and location. Business contact data only. 10,000 contacts for $199, one time.
 - [Manufacturing industry email list](https://www.cleanrowsdata.com/lists/manufacturing-email-list): Plant, operations, procurement and supply chain leaders by sub sector.
 - [Accountants email list](https://www.cleanrowsdata.com/lists/accountants-email-list): CPAs, partners and accounting firm owners by services offered and firm size.
 - [Small business email list](https://www.cleanrowsdata.com/lists/business-owners-email-list): Owners and founders of small companies and local service businesses.

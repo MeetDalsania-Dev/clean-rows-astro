@@ -1,6 +1,7 @@
 ---
 import Layout from "../../layouts/EditorialLayout.astro";
 import Hero from "../../components/editorial/Hero.astro";
+import { INDUSTRY_HUB } from "../../data/list-hubs";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
@@ -72,6 +73,7 @@ const faqs = [
   title="Fintech Companies Email List, Built by Subsector | Clean Rows"
   description="Buy a fintech companies email list built to your brief: payments, lending, insurtech and more. Founders, partnerships and sales leaders. One time price, a free sample first."
   label="Fintech lists"
+  crumb={INDUSTRY_HUB}
   serviceName="Fintech company prospect lists"
   audience="B2B teams selling to financial technology companies"
   serviceOffers={false}
@@ -79,6 +81,7 @@ const faqs = [
   service
 >
   <Hero
+    crumb={INDUSTRY_HUB}
     label="Fintech lists"
     title="Fintech companies email list, built by subsector"
     accent="Companies first. Then contacts."

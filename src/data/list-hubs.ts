@@ -1,0 +1,59 @@
+// The two list hubs (/lists/by-job-title and /lists/by-industry): one card per list
+// page, with one line on who is in the list. Every list page links back to its hub
+// through the breadcrumb (see hubCrumb).
+export type HubCard = [href: string, title: string, line: string];
+
+export const JOB_TITLE_HUB: [string, string] = ["/lists/by-job-title", "Lists by job title"];
+export const INDUSTRY_HUB: [string, string] = ["/lists/by-industry", "Lists by industry"];
+
+export const jobTitleLists: HubCard[] = [
+  ["/lists/ceo-email-list", "CEO email list", "CEOs, founders, presidents and owners."],
+  ["/lists/cfo-email-list", "CFO email list", "CFOs, VPs of finance and finance directors."],
+  ["/lists/coo-email-list", "COO email list", "COOs, VPs of operations and operations directors."],
+  ["/lists/cmo-email-list", "CMO email list", "CMOs, VPs of marketing and heads of marketing."],
+  ["/lists/cto-email-list", "CTO email list", "CTOs, VPs of engineering and heads of engineering."],
+  ["/lists/cio-email-list", "CIO email list", "CIOs, VPs of IT and IT directors."],
+  ["/lists/c-level-executives-email-list", "C level executives email list", "CEO, CFO, COO, CMO, CTO and CIO in one file."],
+  ["/lists/vp-of-sales-email-list", "VP of Sales email list", "VPs of sales, heads of sales and CROs."],
+  ["/lists/marketing-director-email-list", "Marketing directors email list", "Marketing directors, heads of marketing and CMOs."],
+  ["/lists/hr-director-email-list", "HR directors email list", "HR directors, heads of people and CHROs."],
+  ["/lists/it-decision-makers-email-list", "IT decision makers email list", "CIOs, CTOs, IT directors and security heads."],
+  ["/lists/general-managers-email-list", "General managers email list", "General managers and operations directors."],
+  ["/lists/recruiters-email-list", "Recruiters email list", "Agency recruiters, search partners and talent teams."],
+  ["/lists/software-engineers-email-list", "Software engineers email list", "Engineers and engineering managers by specialty."],
+  ["/lists/ai-machine-learning-professionals-email-list", "AI and machine learning email list", "AI and ML engineers, consultants and AI leaders."],
+  ["/lists/business-owners-email-list", "Small business email list", "Owners and founders of small companies."],
+  ["/lists/hospital-ceo-email-list", "Hospital CEO email list", "Hospital CEOs, presidents and administrators."],
+  ["/lists/pharmaceutical-sales-reps-email-list", "Pharmaceutical sales representatives email list", "Pharma and biotech reps, territory and district managers."],
+];
+
+export const industryLists: HubCard[] = [
+  ["/lists/law-firms-email-list", "Lawyers email list", "Partners, attorneys and firm administrators."],
+  ["/lists/accountants-email-list", "Accountants email list", "CPAs, partners and accounting firm owners."],
+  ["/lists/banking-email-list", "Banking industry email list", "Bank and credit union executives and branch leaders."],
+  ["/lists/fintech", "Fintech companies email list", "Leaders at fintech companies by subsector."],
+  ["/lists/insurance-agents-email-list", "Insurance agents email list", "Independent agents, producers and agency owners."],
+  ["/lists/mortgage-brokers-email-list", "Mortgage brokers email list", "Mortgage brokers, loan officers and brokerage owners."],
+  ["/lists/real-estate-agents-email-list", "Real estate agents email list", "Agents, brokers, team leads and brokerage owners."],
+  ["/lists/notary-signing-agents-email-list", "Notary signing agents email list", "Mobile notaries and loan signing agents."],
+  ["/lists/manufacturing-email-list", "Manufacturing industry email list", "Plant, operations and procurement leaders."],
+  ["/lists/medical-device-manufacturers-email-list", "Medical device manufacturers email list", "Operations, quality, regulatory and sales leaders."],
+  ["/lists/oil-and-gas-email-list", "Oil and gas industry email list", "Operations, procurement, HSE and engineering leaders."],
+  ["/lists/construction-companies-email-list", "Construction companies email list", "Owners, project managers and estimators."],
+  ["/lists/retail-email-list", "Retail industry email list", "Store, buying and ecommerce leaders."],
+  ["/lists/shopify-store-owners-email-list", "Shopify store owners email list", "Owners and ecommerce managers of Shopify stores."],
+  ["/lists/hotel-email-list", "Hotel email list", "General managers, sales and revenue leaders at hotels."],
+  ["/lists/healthcare-email-list", "Healthcare email list", "Administrators and purchasing leaders at care providers."],
+  ["/lists/physicians-email-list", "Physicians email list", "Doctors, practice owners and medical directors."],
+  ["/lists/nurses-email-list", "Nurses email list", "Nurse managers, directors of nursing and nurse practitioners."],
+  ["/lists/dentists-email-list", "Dentists email list", "Practice owners, office managers and DSO leaders."],
+  ["/lists/chiropractors-email-list", "Chiropractor email list", "Clinic owners and chiropractors."],
+  ["/lists/ambulatory-surgery-centers-email-list", "Ambulatory surgery centers email list", "ASC administrators, medical directors and owners."],
+];
+
+/** The hub a list page belongs to, for its breadcrumb. */
+export function hubCrumb(href: string): [string, string] | undefined {
+  if (jobTitleLists.some(([h]) => h === href)) return JOB_TITLE_HUB;
+  if (industryLists.some(([h]) => h === href)) return INDUSTRY_HUB;
+  return undefined;
+}
