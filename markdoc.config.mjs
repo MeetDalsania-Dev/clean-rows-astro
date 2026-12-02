@@ -6,4 +6,18 @@ export default defineMarkdocConfig({
     document: { ...nodes.document, render: null },
     table: { ...nodes.table, render: component('./src/components/blog/Table.astro') },
   },
+  // Post building blocks, see src/components/blog.
+  tags: {
+    takeaways: { render: component('./src/components/blog/Takeaways.astro') },
+    callout: {
+      render: component('./src/components/blog/Callout.astro'),
+      attributes: {
+        type: { type: String, default: 'note', matches: ['tip', 'note', 'warning'] },
+        title: { type: String },
+      },
+    },
+    steps: { render: component('./src/components/blog/Steps.astro') },
+    checklist: { render: component('./src/components/blog/Checklist.astro') },
+    cta: { render: component('./src/components/blog/Cta.astro') },
+  },
 });

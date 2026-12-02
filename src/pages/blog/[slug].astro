@@ -14,7 +14,8 @@ export async function getStaticPaths() {
 
 const { post, posts } = Astro.props as { post: Post; posts: Post[] };
 const { data } = post;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
+const toc = headings.filter((h) => h.depth === 2);
 const author = await getAuthor(post);
 const origin = Astro.site || new URL('https://www.cleanrowsdata.com');
 const url = new URL(`/blog/${post.id}`, origin).href;
@@ -96,7 +97,7 @@ const related = [
   </Fragment>
   <article class="blog-post">
     <header class="ed-hero blog-post-hero">
-      <div class="ed-wrap blog-narrow">
+      <div class="ed-wrap blog-shell blog-head">
         <nav class="ed-breadcrumb" aria-label="Breadcrumb">
           <a href="/">Home</a>
           <span aria-hidden="true">/</span>
@@ -130,10 +131,31 @@ const related = [
         <Image src={data.coverImage} alt={data.coverAlt || ''} widths={[640, 960, 1280]} sizes="(max-width: 900px) 100vw, 900px" loading="eager" fetchpriority="high" />
       </figure>
     )}
-    <div class="ed-wrap blog-narrow blog-prose">
-      <Content />
+    <div class="ed-wrap blog-shell">
+      {toc.length > 1 && (
+        <details class="blog-toc-mobile">
+          <summary>On this page</summary>
+          <ol>
+            {toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+          </ol>
+        </details>
+      )}
+      <div class="blog-body">
+        <div class="blog-prose">
+          <Content />
+        </div>
+        {toc.length > 1 && (
+          <nav class="blog-toc" aria-label="On this page">
+            <p class="blog-toc-title">On this page</p>
+            <ol>
+              {toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+            </ol>
+          </nav>
+        )}
+      </div>
     </div>
-    <aside class="ed-wrap blog-narrow blog-author" aria-label="About the author">
+    <div class="ed-wrap blog-shell">
+    <aside class="blog-author" aria-label="About the author">
       {author?.data.photo ? (
         <Image src={author.data.photo} alt="" width={64} height={64} class="blog-author-photo" />
       ) : (
@@ -153,15 +175,39 @@ const related = [
         )}
       </div>
     </aside>
+    </div>
   </article>
   {faqs.length > 0 && <FAQ title="Frequently asked questions" items={faqs} />}
+  <Related items={related} />
   <Contact
     sampleOnly
     team="Other"
     heading="Test us with"
     emphasis="a free sample."
     closing="Costs you nothing."
-    description="Send your ICP and we’ll build a free 100 lead sample, so you can check the fit before you buy."
+    description="Send your ICP and we’ll build a free sample to it, so you can check the fit before you buy."
   />
-  <Related items={related} />
+  <script is:inline>
+    (() => {
+      const links = [...document.querySelectorAll('.blog-toc a')];
+      if (!links.length || !('IntersectionObserver' in window)) return;
+      const byId = new Map(links.map((a) => [decodeURIComponent(a.hash.slice(1)), a]));
+      const heads = [...byId.keys()].map((id) => document.getElementById(id)).filter(Boolean);
+      const visible = new Set();
+      const set = (id) => links.forEach((a) => (a === byId.get(id) ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => (e.isIntersecting ? visible.add(e.target.id) : visible.delete(e.target.id)));
+          const first = heads.find((h) => visible.has(h.id));
+          if (first) set(first.id);
+          else {
+            const above = heads.filter((h) => h.getBoundingClientRect().top < 120).pop();
+            if (above) set(above.id);
+          }
+        },
+        { rootMargin: '-100px 0px -55% 0px' }
+      );
+      heads.forEach((h) => io.observe(h));
+    })();
+  </script>
 </BaseLayout>

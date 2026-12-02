@@ -1,0 +1,178 @@
+---
+title: How to verify and clean a B2B email list
+draft: false
+seoTitle: 'How to Verify and Clean a B2B Email List | Clean Rows'
+description: >-
+  How to verify and clean a B2B email list: syntax, domain and MX, mailbox
+  checks, catch all domains, role addresses, duplicates and bounce thresholds.
+publishedDate: 2026-12-02
+author: meet-dalsania
+category: data-quality
+faqs:
+  - question: How do I verify a B2B email list?
+    answer: >-
+      Run each address through layered checks: syntax, domain and MX records,
+      then a mailbox check with the receiving server. Flag catch all domains and
+      role addresses, then remove duplicates. Send first to the addresses that
+      passed every check.
+  - question: What is a catch all email domain?
+    answer: >-
+      A catch all domain accepts mail for any address, even ones that do not exist. It routes all of it to one mailbox. Google Workspace describes this as a
+      catch all address for mail sent to wrong or missing addresses. A mailbox
+      check on such a domain cannot tell whether a person’s address is real.
+  - question: How do I calculate my bounce rate?
+    answer: >-
+      Divide the number of bounced emails by the number you sent, then multiply
+      by 100. For example, 30 bounces from 1,000 sends is a 3% bounce rate. Track
+      hard bounces separately, since those addresses should never be emailed
+      again.
+  - question: How often should I clean my B2B email list?
+    answer: >-
+      Verify again before any send if the list is more than a few weeks old.
+      HubSpot estimates that B2B data decays by about 2.1% a month, so an
+      untouched list keeps losing accuracy. Remove hard bounces after every
+      campaign.
+  - question: Should I remove role addresses like info@ from a B2B list?
+    answer: >-
+      For cold outreach to named people, usually yes. Role addresses such as
+      info@ or sales@ reach a shared inbox, not the person in your ICP. Keep them
+      in a separate segment if you want to contact the company in general.
+---
+To verify and clean a B2B email list, check every address in layers: syntax, then the domain and its MX records, then the mailbox itself. Flag catch all domains and role addresses, remove duplicates and keep your bounce rate low by sending first to the addresses that passed every check. Then re clean the list before each campaign, because B2B contact data goes out of date every month.
+
+This guide explains what each check does, where it stops working and how often to run it again. Every technical point links to the standard or provider page it comes from.
+
+{% takeaways %}
+- Verification is layered: syntax, domain and MX, then a mailbox check.
+- A mailbox pass on a catch all domain does not prove the person exists.
+- Role addresses and duplicates should be removed or set aside before a cold send.
+- Bounce rate is bounces divided by sends times 100. Remove hard bounces at once.
+- Re verify any list that is more than a few weeks old before you send.
+{% /takeaways %}
+
+## How to verify a B2B email list: the checks in order
+
+Each check removes a different kind of bad address. Run them in this order, since each one is cheaper and faster than the next.
+
+{% steps %}
+1. **Syntax.** Is the address written in a valid format?
+2. **Domain and MX.** Does the domain exist and can it receive mail?
+3. **Mailbox.** Does the receiving server accept this address?
+4. **Catch all.** Does the domain accept every address, real or not?
+5. **Role addresses.** Is it a shared inbox rather than a person?
+6. **Duplicates.** Is the same person or address in the list twice?
+{% /steps %}
+
+## Syntax checks
+
+The mail standard defines an address as a local part, an @ sign and a domain ([RFC 5321, section 2.3.11](https://www.rfc-editor.org/rfc/rfc5321.html)). The same standard sets a maximum of 64 octets for the local part and 255 for the domain ([RFC 5321, section 4.5.3.1](https://www.rfc-editor.org/rfc/rfc5321.html)).
+
+A syntax check catches the obvious errors:
+
+- A missing or doubled @ sign.
+- Spaces, commas or other stray characters left over from a copy and paste.
+- A missing domain ending, such as jane@acme.
+- Common typing errors in well known domains.
+
+Syntax checks are fast and free in most tools, but they only prove the address is written correctly, not that anyone receives mail there.
+
+## Domain and MX record checks
+
+Next, check that the domain can receive mail. A sending server looks up the domain’s MX records to find its mail servers. If there are none, the standard treats the domain itself as the mail host and uses its address record ([RFC 5321, section 5.1](https://www.rfc-editor.org/rfc/rfc5321.html)).
+
+A domain can also say plainly that it accepts no mail by publishing a null MX record ([RFC 7505](https://www.rfc-editor.org/rfc/rfc7505.html)). Any address at such a domain will fail, so remove it.
+
+This check catches companies that closed, rebranded or moved to a new domain. In B2B lists, that happens more often than most people expect, which is one reason data decays over time.
+
+## Mailbox checks
+
+A mailbox check asks the receiving server whether it will accept mail for the address, without sending a message. SMTP, the protocol mail servers use, lets the sending side name each recipient and the receiving server reply ([RFC 5321, section 3.3](https://www.rfc-editor.org/rfc/rfc5321.html)).
+
+The first digit of the reply code tells you the result ([RFC 5321, section 4.2.1](https://www.rfc-editor.org/rfc/rfc5321.html)):
+
+| Reply code starts with | Meaning | What to do |
+| --- | --- | --- |
+| 2 | The server accepted the address | Keep it, unless the domain is catch all |
+| 4 | A temporary problem | Try again later before you decide |
+| 5 | A permanent failure | Remove the address |
+
+The check has limits. Some servers only check recipients after the message text arrives, so they accept every address at this stage ([RFC 5321, section 3.3](https://www.rfc-editor.org/rfc/rfc5321.html)). The standard also allows server operators to disable the VRFY command that would confirm an address directly ([RFC 5321, section 3.5.2](https://www.rfc-editor.org/rfc/rfc5321.html)). This is why good verification tools combine several signals and why Clean Rows checks every email with two verification tools.
+
+{% callout type="tip" title="Check your copy too" %}
+Clean data is half of deliverability. Run your message through our free [cold email checker](/tools/cold-email-checker) for a spam score and specific fixes before you send.
+{% /callout %}
+
+## Catch all domains
+
+A catch all domain accepts mail for any address at the domain and routes it to one mailbox. Google Workspace describes a catch all address as one that collects mail sent to wrong or missing addresses at a domain ([Google Workspace Admin Help](https://support.google.com/a/answer/12943537)).
+
+On a catch all domain, a mailbox check returns a pass for every address, real or not. So the result is unknown, not valid. Handle these addresses with care:
+
+- Mark them as catch all in a separate column.
+- Send to them after your fully verified addresses, in smaller batches.
+- Watch bounces closely and remove any address that bounces.
+
+## Role addresses
+
+Role addresses reach a function rather than a person. Common examples such as info@, sales@ and support@ are listed in the standard for common mailbox names ([RFC 2142](https://www.rfc-editor.org/rfc/rfc2142.html)).
+
+They can be perfectly valid, but they are rarely right for cold outreach to a named buyer. A shared inbox may be read by several people or by nobody in your ICP. For a person to person campaign, remove role addresses or move them to a separate segment for company level messages.
+
+## Remove duplicates
+
+Duplicates make you email the same person twice, which looks careless and adds complaints. Clean them in two passes:
+
+1. **Exact duplicates.** Lowercase every address, trim spaces and remove repeats.
+2. **Same person, different address.** Match on first name, last name and company domain. Keep the verified address and drop the other.
+
+Then check the list against your CRM and suppression list, so you do not email current customers by mistake or anyone who opted out.
+
+{% cta %}
+Get a list where every email has already passed two verification tools and a human review.
+{% /cta %}
+
+## Turn results into a send order
+
+Verification gives each address a status, not just a pass or a fail. Use those statuses to decide who you email first, so any problems show up in a small batch rather than across the whole list.
+
+| Status | What it means | Send order |
+| --- | --- | --- |
+| Valid | Passed syntax, domain and mailbox checks | First |
+| Catch all | The domain accepts every address | Second, in smaller batches |
+| Unknown | The server did not give a clear answer | Retry the check, then decide |
+| Role address | A shared inbox such as info@ | Separate segment or remove |
+| Invalid | Failed syntax, domain or mailbox checks | Never |
+
+Keep the status in its own column next to each email. When you import the list into your sending tool, you can then filter by status and build each batch in a few clicks. After the first batch goes out, compare its bounces with the statuses you assigned. If catch all addresses bounce far more than valid ones, slow down that segment or drop it.
+
+## Bounce rate and thresholds to watch
+
+Your bounce rate is the number of bounced emails divided by the number you sent, multiplied by 100. If you send 1,000 emails and 30 bounce, your bounce rate is 3%.
+
+There are two kinds of bounce:
+
+- **Hard bounces** come from a permanent failure, such as an address that does not exist. Remove them at once and never retry them.
+- **Soft bounces** come from a temporary problem, such as a full mailbox. Retry later and remove the address if it keeps failing.
+
+Mailbox providers watch how your mail performs. Gmail’s [email sender guidelines](https://support.google.com/mail/answer/81126?hl=en-EN) ask senders to keep the spam rate reported in Postmaster Tools below 0.3%. They also advise lowering your sending volume if messages start to bounce or get deferred, until the error rate falls. Verified lists and quick bounce removal help you stay inside those limits.
+
+## How often to re clean your list
+
+People change jobs, get promoted and leave companies. Companies merge and change domains. [HubSpot’s database decay simulation](https://www.hubspot.com/database-decay), based on MarketingSherpa research, estimates that B2B contact data decays by about 2.1% a month. Our post on [B2B data decay](/blog/b2b-data-decay) shows what that means for a list after three, six and twelve months.
+
+Use this routine:
+
+{% checklist %}
+- Verify the list again before any send if it is more than a few weeks old.
+- Remove hard bounces after every campaign.
+- Retry soft bounces once, then remove repeat failures.
+- Update records from replies such as job change and out of office notes.
+- Suppress every opt out at once across all lists.
+- Recheck catch all addresses that never get opens or replies.
+{% /checklist %}
+
+## How Clean Rows verifies every list
+
+Clean Rows builds each list fresh to your ICP from public B2B sources, so the data starts close to the day you send. Every business email is checked with two verification tools, duplicates are removed and a person reviews the list before delivery as a CSV or Google Sheet. 10,000 contacts cost $199, paid once. See [pricing](/pricing) or browse [lists by job title](/lists/by-job-title) and [lists by industry](/lists/by-industry). For the full method, read our [guide to verifying a B2B email list](/guides/verify-b2b-email-list).
+
+Want to check the quality yourself? Send your ICP through the [free sample form](/free-sample) and run your own verification on the sample before you buy.

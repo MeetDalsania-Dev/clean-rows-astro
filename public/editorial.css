@@ -2334,3 +2334,310 @@ html:has(body.editorial) {
 .editorial .ed-answer-below {
   margin-top: 24px;
 }
+/* Blog post v2: TOC rail, reading width and the Markdoc building blocks
+   (takeaways, callout, steps, checklist, cta). Existing tokens only. */
+.editorial .blog-shell {
+  max-width: 1040px;
+}
+.editorial .blog-body {
+  display: block;
+}
+.editorial .blog-body .blog-prose {
+  max-width: 70ch;
+  margin: 0 auto;
+}
+.editorial .blog-prose h2 {
+  margin-top: 2.8em;
+  padding-top: 0.2em;
+}
+.editorial .blog-prose > h2:first-child {
+  margin-top: 0;
+}
+.editorial .blog-toc {
+  display: none;
+}
+.editorial .blog-head > *,
+.editorial .blog-shell > .blog-author {
+  max-width: 748px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.editorial .blog-head .ed-intro {
+  max-width: 640px;
+  margin-left: 0;
+}
+.editorial .blog-toc-mobile {
+  max-width: 70ch;
+  margin: 32px auto 0;
+  border: 1px solid var(--ed-line);
+  border-radius: 10px;
+  background: #f7faf6;
+}
+.editorial .blog-toc-mobile summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: 0 18px;
+  cursor: pointer;
+  list-style: none;
+  font: 600 0.75rem/1 "JetBrains Mono","JetBrains Mono Fallback",monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ed-ink);
+}
+.editorial .blog-toc-mobile summary::-webkit-details-marker {
+  display: none;
+}
+.editorial .blog-toc-mobile summary::after {
+  content: "+";
+  font-size: 1.1rem;
+  color: #145d41;
+}
+.editorial .blog-toc-mobile[open] summary::after {
+  content: "−";
+}
+.editorial :is(.blog-toc, .blog-toc-mobile) ol {
+  list-style: none;
+  margin: 0;
+  padding: 0 8px 10px;
+}
+.editorial :is(.blog-toc, .blog-toc-mobile) a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  color: var(--ed-muted);
+  text-decoration: none;
+}
+.editorial :is(.blog-toc, .blog-toc-mobile) a:hover {
+  color: var(--ed-ink);
+  background: #e0f8e9;
+}
+@media (min-width: 1100px) {
+  .editorial .blog-toc-mobile {
+    display: none;
+  }
+  .editorial .blog-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 236px;
+    gap: 56px;
+    align-items: start;
+  }
+  .editorial .blog-body .blog-prose,
+  .editorial .blog-head > *,
+  .editorial .blog-shell > .blog-author {
+    margin-left: 0;
+  }
+  .editorial .blog-toc {
+    display: block;
+    position: sticky;
+    top: 112px;
+    margin-top: 56px;
+    max-height: calc(100vh - 140px);
+    overflow-y: auto;
+    padding-left: 18px;
+    border-left: 1px solid var(--ed-line);
+  }
+  .editorial .blog-toc ol {
+    padding: 0;
+  }
+  .editorial .blog-toc a {
+    min-height: 40px;
+    font-size: 0.85rem;
+  }
+  .editorial .blog-toc a[aria-current="true"] {
+    color: #145d41;
+    background: #e0f8e9;
+    font-weight: 600;
+  }
+}
+.editorial .blog-toc-title {
+  margin: 0 0 8px 10px;
+  font: 600 0.7rem/1 "JetBrains Mono","JetBrains Mono Fallback",monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ed-muted);
+}
+/* Zebra rows on post tables (beats the plain td rule above). */
+.editorial .blog-prose .blog-table tbody tr:nth-child(even) td {
+  background: #f7faf6;
+}
+/* Cards inside posts */
+.editorial .blog-prose .blog-box {
+  margin-top: 1.6em;
+  margin-bottom: 0.4em;
+  padding: 20px 22px;
+  border: 1px solid #d8e5db;
+  border-radius: 10px;
+  background: white;
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+.editorial .blog-prose .blog-box-title {
+  margin: 0 0 8px;
+  font: 600 0.72rem/1.2 "JetBrains Mono","JetBrains Mono Fallback",monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #145d41;
+}
+.editorial .blog-prose .blog-box > :last-child,
+.editorial .blog-prose .blog-box > div > :last-child {
+  margin-bottom: 0;
+}
+.editorial .blog-prose .blog-box :is(ul, ol) {
+  margin-top: 0;
+}
+.editorial .blog-prose .blog-takeaways {
+  background: #f7faf6;
+  border-left: 3px solid #34a26f;
+}
+.editorial .blog-prose .blog-callout {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 14px;
+  align-items: start;
+}
+.editorial .blog-prose .blog-callout p {
+  margin: 0;
+}
+.editorial .blog-prose .blog-callout p + p {
+  margin-top: 0.6em;
+}
+.editorial .blog-callout-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e0f8e9;
+  color: #145d41;
+}
+.editorial .blog-prose .blog-callout-tip {
+  background: #f7faf6;
+}
+.editorial .blog-prose .blog-callout-note {
+  background: white;
+}
+.editorial .blog-prose .blog-callout-warning {
+  background: #f7faf6;
+  border-color: #34a26f;
+}
+.editorial .blog-callout-warning .blog-callout-icon {
+  background: #173c2e;
+  color: #a0eaba;
+}
+/* Steps reuse the step card look. */
+.editorial .blog-prose .blog-steps ol {
+  list-style: none;
+  counter-reset: blog-step;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+.editorial .blog-prose .blog-steps li {
+  counter-increment: blog-step;
+  position: relative;
+  margin: 0;
+  padding: 16px 18px 16px 66px;
+  background: white;
+  border: 1px solid #d8e5db;
+  border-radius: 10px;
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+.editorial .blog-prose .blog-steps li::before {
+  content: counter(blog-step, decimal-leading-zero);
+  position: absolute;
+  left: 18px;
+  top: 16px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e0f8e9;
+  color: #145d41;
+  font: 600 0.75rem/1 "JetBrains Mono","JetBrains Mono Fallback",monospace;
+}
+.editorial .blog-prose .blog-checklist ul {
+  list-style: none;
+  padding: 0;
+}
+.editorial .blog-prose .blog-checklist li {
+  position: relative;
+  padding-left: 32px;
+}
+.editorial .blog-prose .blog-checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #e0f8e9;
+}
+.editorial .blog-prose .blog-checklist li::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: calc(0.3em + 4px);
+  width: 5px;
+  height: 9px;
+  border: solid #145d41;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.editorial .blog-prose .blog-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  margin-top: 1.8em;
+  padding: 22px 24px;
+  border-radius: 12px;
+  background: #173c2e;
+  color: #f3fff7;
+}
+.editorial .blog-prose .blog-cta-text {
+  flex: 1 1 260px;
+}
+.editorial .blog-prose .blog-cta-text p {
+  margin: 0;
+  color: #f3fff7;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.editorial .blog-prose .blog-cta .ed-button {
+  text-decoration: none;
+  color: #163c2c;
+  background: #c4f5d2;
+  border-color: #c4f5d2;
+}
+.editorial .blog-prose .blog-cta .ed-button:hover {
+  background: #a0eaba;
+}
+.editorial .blog-prose .blog-cta .ed-button:focus-visible {
+  outline: 3px solid #a0eaba;
+  outline-offset: 3px;
+}
+@media (max-width: 560px) {
+  .editorial .blog-prose .blog-box,
+  .editorial .blog-prose .blog-cta {
+    padding: 18px;
+  }
+  .editorial .blog-prose .blog-steps li {
+    padding-left: 60px;
+  }
+  .editorial .blog-prose .blog-cta .ed-button {
+    width: 100%;
+  }
+}
+.editorial .blog-prose .ed-scroll-hint {
+  margin-top: 1.6em;
+}
