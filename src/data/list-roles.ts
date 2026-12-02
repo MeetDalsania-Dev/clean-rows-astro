@@ -564,7 +564,7 @@ rolePages.push({
   related: [
     ["/lists/vp-of-sales-email-list", "Selling to sales leaders", "VP of Sales and CRO title map."],
     ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/insurance-agents-email-list", "Insurance agents", "Independent agents, producers and agency owners."],
   ],
 });
 
@@ -712,10 +712,9 @@ rolePages.push({
     "Growth: 10,000 HR Director contacts"
   ),
   related: [
-    ["/lists/vp-of-sales-email-list", "Selling to sales leaders", "VP of Sales and CRO title map."],
-    ["/lists/marketing-director-email-list", "Selling to marketing leaders", "CMO, VP and Head of Marketing titles."],
     ["/lists/recruiters-email-list", "Recruiters", "Agency, search and in house talent teams."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/vp-of-sales-email-list", "Selling to sales leaders", "VP of Sales and CRO title map."],
+    ["/lists/dentists-email-list", "Dentists", "Practice owners, office managers and DSO leaders."],
   ],
 });
 
@@ -1055,9 +1054,9 @@ rolePages.push({
     "Growth: 10,000 CFO contacts"
   ),
   related: [
-    ["/lists/ceo-email-list", "The top of the company", "CEO and founder title rules."],
     ["/lists/accountants-email-list", "Accounting firms", "CPAs, partners and firm owners."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/insurance-agents-email-list", "Insurance agents", "Independent agents, producers and agency owners."],
+    ["/lists/construction-companies-email-list", "Construction companies", "Owners, project managers and estimators."],
   ],
 });
 
@@ -1743,9 +1742,8 @@ rolePages.push({
   ),
   related: [
     ["/lists/accountants-email-list", "Accounting firms", "CPAs, partners and firm owners."],
-    ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
     ["/lists/recruiters-email-list", "Recruiters", "Agency, search and in house talent teams."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/notary-signing-agents-email-list", "Notary signing agents", "Mobile notaries and loan signing agents."],
   ],
 });
 
@@ -1952,6 +1950,1002 @@ rolePages.push({
 });
 
 // ---------------------------------------------------------------------------
+// 09c Notary signing agents (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "notary-signing-agents",
+  slug: "notary-signing-agents-email-list",
+  meta: {
+    title: "Notary Signing Agents Email List to Your Brief | Clean Rows",
+    description:
+      "A notary signing agents email list built to your brief: mobile notaries, loan signing agents and notary business owners by focus and area. 10,000 for $199.",
+    label: "Notary signing agents email list",
+    serviceName: "Notary signing agents email list",
+    audience: "Title companies, signing services, lenders and notary training and software sellers",
+  },
+  hero: {
+    title: "Notary signing agents email list",
+    accent: "mobile notaries and loan signing agents",
+    intro:
+      "A notary signing agents email list from Clean Rows gives you mobile notaries, loan signing agents and the owners of notary and apostille businesses, with verified business emails, LinkedIn URLs and business details. We build it to the roles, signing focus, business size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 notary and signing agent contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "notary_signing_agents_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["LS", "Loan Signing Agent"],
+      ["MN", "Mobile Notary"],
+      ["NO", "Notary Business Owner"],
+    ],
+    chips: ["Verified emails", "Signing focus"],
+  },
+  sample: { heading: "Sample rows from a notary signing agents email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every notary contact list",
+    intro: fieldsIntro,
+    titleExample: "Certified Loan Signing Agent",
+    titleNote: "Every row, checked against your notary title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which notary roles a notary signing agents email list can cover",
+    intro:
+      "Most notaries work alone or run a small business, so the person you email is usually the person who decides. What changes is the work they do: loan signings, general mobile work or apostille and document services. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Loan Signing Agent, Certified Signing Agent", "Handles mortgage and refinance signings for title and escrow", "You sell signing assignments, training or signing software"],
+      ["Mobile Notary, Traveling Notary", "Meets clients on site for general notary work", "You sell scheduling, payment or marketing tools"],
+      ["Notary Business Owner, Founder", "Runs a notary business with one or more notaries", "You sell insurance, software or business services"],
+      ["Apostille Agent, Document Services Owner", "Handles apostilles and document authentication", "You sell courier, translation or document services"],
+      ["Remote Online Notary", "Notarizes documents online", "You sell online notarization platforms or training"],
+      ["Signing Service Coordinator", "Assigns signings to notaries for a signing service", "You recruit notaries or partner with signing services"],
+    ],
+    closing:
+      "Tell us which rows you want and whether general notaries without signing work count. Many notaries hold more than one of these titles, so we match on the title and the services each business lists. A loan signing agent list and an apostille business list can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many notary contacts can you get?",
+    p1: "We do not sell a fixed file of notaries, so there is no standard size. Signing focus and location change the count most: loan signing agents in a few nearby areas return far fewer rows than all mobile notaries across a large region.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "NOTARY LISTS",
+    heading: "A notary signing agents email list for title companies, signing services and lenders",
+    paragraphs: [
+      "Title and escrow companies use the list to grow their pool of signing agents in the areas where they close loans. Signing services use it to recruit notaries and to reach notary business owners who take overflow work. Lenders use it to find agents for their own closings.",
+      "Notary training providers, insurance sellers and software companies use the same list to reach notaries who run their own business. Each row carries the business name, domain and location next to the verified email, so you can sort by area before you send.",
+      "Selling to law firms that use notaries? See the [lawyers email list](/lists/law-firms-email-list). Selling to the agents at the other side of the closing? See the [real estate agents email list](/lists/real-estate-agents-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Notary filters you set",
+    rows: [
+      ["Role", "Loan signing agents, mobile notaries, notary business owners, apostille agents or remote online notaries"],
+      ["Signing focus", "Loan and refinance signings, general mobile work or apostille and document services"],
+      ["Business size", "Solo notaries or notary businesses with staff, set by employee band"],
+      ["Location", "The areas the notaries live in or serve"],
+      ["Target businesses", "Your own list of business names or domains to build from"],
+      ["Exclusions", "Notaries already on your roster or any businesses to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each notary list is built",
+    steps: builtSteps(["Brief", "You send the roles, signing focus, business sizes, locations and any notaries to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Notary signing agents email list pricing",
+    lead: "10,000 notary and signing agent contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 notary contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt notary database or a list built to your brief",
+    intro: "Notary contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every notary in a broad area. When your offer only suits loan signing agents in the places you close loans, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a notary signing agents email list",
+    rows: [
+      ["Title and escrow companies", "Add signing agents in the areas where you close loans."],
+      ["Signing services", "Recruit notaries and reach notary business owners for overflow work."],
+      ["Lenders", "Find signing agents for your own closings."],
+      ["Notary training, insurance and software sellers", "Reach notaries who run their own business. See [lead lists for SaaS sales teams](/for/saas)."],
+    ],
+    tipsHeading: "How to get replies from notaries",
+    tips: [
+      "Name the area and the type of signing in the first line.",
+      "State the fee or the offer plainly. Notaries compare offers quickly.",
+      "Keep it short and make one clear ask, such as joining your signer list.",
+      "Send from a real person with a phone number they can call back.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a notary signing agents email list?", "A notary signing agents email list is a file of mobile notaries, loan signing agents and notary business owners with names, titles, verified business emails and business details. Title companies, signing services and notary software sellers use it for outreach. Clean Rows builds each list fresh to the roles and areas you choose."],
+    ["Can I target loan signing agents only?", "Yes. Ask for loan signing agents and we only include notaries whose title or business lists loan or mortgage signings. General notaries are left out unless you add them."],
+    ["Can I choose the areas the notaries serve?", "Yes. Set the locations you need and we match each notary by where they live or the area their business lists. You can add business size and role to narrow it further."],
+    ["Do you include phone numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the business phone where one is listed."],
+    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
+    ["How much does a notary signing agents email list cost?", "10,000 notary and signing agent contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a notary signing agents email list sample built to your brief",
+    body: "Send the roles, signing focus and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to law firms too? See the [lawyers email list](/lists/law-firms-email-list). Selling to agents and brokers? See the [real estate agents email list](/lists/real-estate-agents-email-list).",
+  },
+  preview: {
+    heading: "How a notary list row is laid out",
+    fileName: "notary_signing_agents_email_list.csv",
+    rows: [
+      ["DL", "D•••• L•••••", "Loan Signing Agent · Refinance signings", "d•••••@••••••.com"],
+      ["MR", "M•••• R•••••", "Mobile Notary · General notary work", "m•••••@••••••.com"],
+      ["KB", "K•••• B•••••", "Notary Business Owner · Signing services", "k•••••@••••••.com"],
+      ["TS", "T•••• S•••••", "Apostille Agent · Document authentication", "t•••••@••••••.com"],
+      ["JA", "J•••• A•••••", "Remote Online Notary · Online notarization", "j•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-notary-type",
+      kicker: "BY NOTARY TYPE",
+      heading: "Which roles to ask for by what you sell",
+      intro: "Match the role to your offer, because notaries who do different work buy different things. Use this as a starting title map and adjust it to your brief.",
+      columns: ["What you sell", "Roles to start with"],
+      rows: [
+        ["Signing assignments", "Loan Signing Agents and Certified Signing Agents"],
+        ["Training and certification", "Mobile Notaries and new Loan Signing Agents"],
+        ["Software and insurance", "Notary Business Owners and Mobile Notaries"],
+        ["Document and courier services", "Apostille Agents and Document Services Owners"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-signing-focus",
+      kicker: "BY SIGNING FOCUS",
+      heading: "Notary email lists by signing focus",
+      intro: "Clean Rows builds notary email lists by signing focus, including loan signings, general mobile work, apostilles and remote online notarization. We check each business's own website for the services you name. 10,000 contacts cost $199, paid once.",
+      subheading: "Signing focus areas you can brief",
+      columns: ["Signing focus", "What these notaries do", "What to say in your brief"],
+      rows: [
+        ["Loan signings", "Mortgage, refinance and home equity signings", "Whether certified signing agents only"],
+        ["General mobile work", "Affidavits, powers of attorney and other documents on site", "Whether solo notaries count"],
+        ["Apostille services", "Apostilles and document authentication", "Whether courier or translation work matters"],
+        ["Remote online notarization", "Notarizing documents online", "Whether they must also offer in person work"],
+      ],
+      close: ["One notary can offer several of these, so tell us how to treat them. You can add business size, location and role to any focus."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Title companies, signing services, lenders and notary training and software sellers can all brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer notaries", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Title and escrow companies", "Signing assignments in your closing areas", "Loan Signing Agents and Certified Signing Agents", "Location and signing focus"],
+      ["Signing services", "Overflow work and a place on your roster", "Loan Signing Agents and Notary Business Owners", "Location and business size"],
+      ["Lenders", "Closings for your own loans", "Loan Signing Agents", "Location"],
+      ["Notary training and software sellers", "Courses, scheduling or journal software", "Mobile Notaries and Notary Business Owners", "Signing focus and business size"],
+    ],
+    notes: [
+      "Every row is a notary at their business address. The list holds no personal emails.",
+      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
+    ],
+  },
+  serviceSchema: serviceSchema(
+    "Notary signing agents email list",
+    "Notary signing agent, mobile notary and notary business email lists built fresh to the buyer's brief by role, signing focus, business size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/notary-signing-agents-email-list`,
+    "Growth: 10,000 notary contacts"
+  ),
+  related: [
+    ["/lists/law-firms-email-list", "Law firms", "Partners, attorneys and firm administrators."],
+    ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."],
+    ["/lists/banking-email-list", "Banks and lenders", "Bank and credit union decision makers."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 09d Real estate agents (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "real-estate-agents",
+  slug: "real-estate-agents-email-list",
+  meta: {
+    title: "Real Estate Agents Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "A real estate agents email list built to your brief: agents, brokers, team leads and brokerage owners by market, focus and brokerage size. 10,000 for $199.",
+    label: "Real estate agents email list",
+    serviceName: "Real estate agents email list",
+    audience: "Proptech, mortgage, title, insurance and marketing companies selling to real estate agents",
+  },
+  hero: {
+    title: "Real estate agents email list",
+    accent: "agents, brokers and brokerage owners",
+    intro:
+      "A real estate agents email list from Clean Rows gives you agents, brokers, team leads and brokerage owners at the brokerages you choose, with verified business emails, LinkedIn URLs and brokerage details. We build it to the roles, residential or commercial focus, brokerage size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 real estate agent contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "real_estate_agents_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["RA", "Real Estate Agent"],
+      ["BR", "Managing Broker"],
+      ["TL", "Team Lead"],
+    ],
+    chips: ["Verified emails", "Brokerage details"],
+  },
+  sample: { heading: "Sample rows from a real estate agents email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every real estate agent contact list",
+    intro: fieldsIntro,
+    titleExample: "Managing Broker",
+    titleNote: "Every row, checked against your real estate title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which real estate roles a real estate agents email list can cover",
+    intro:
+      "Who buys depends on what you sell. Agents pick their own tools and services, team leads buy for a small group and brokers and brokerage owners sign off anything the whole office uses. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Real Estate Agent, Realtor, Sales Associate", "Lists and sells homes for clients", "You sell lead generation, marketing or transaction tools"],
+      ["Team Lead, Team Owner", "Runs a team of agents inside a brokerage", "You sell CRM, coaching or tools bought for a team"],
+      ["Managing Broker, Principal Broker", "Supervises agents and runs the office", "You sell compliance, training or office software"],
+      ["Brokerage Owner, Founder", "Owns the brokerage and signs off spend", "You sell recruiting, franchise or back office services"],
+      ["Commercial Real Estate Broker", "Leases and sells commercial property", "You sell commercial data, marketing or financing services"],
+      ["Property Manager, Leasing Agent", "Manages rentals for owners", "You sell property management or tenant screening tools"],
+    ],
+    closing:
+      "Tell us which rows you want and whether new agents or property managers count. A brokerage owner list and an agent list can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many real estate agent contacts can you get?",
+    p1: "We do not sell a fixed file of agents, so there is no standard size. Role and market change the count most: brokerage owners in a few cities return far fewer rows than every agent across a large region.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "REAL ESTATE LISTS",
+    heading: "A real estate agents email list for proptech, mortgage and title companies",
+    paragraphs: [
+      "Proptech and CRM companies use the list to reach agents who pick their own tools and the brokers who buy for a whole office. Mortgage lenders and title companies use it to build referral relationships with agents in the markets they serve.",
+      "Insurance, home warranty and moving companies use the same list for partnership outreach. Marketing agencies use it to find agents and teams that want more listings. Each row carries the brokerage name, domain and location next to the verified email.",
+      "Selling to the notaries at the closing table? See the [notary signing agents email list](/lists/notary-signing-agents-email-list). Selling insurance products alongside agents? See the [insurance agents email list](/lists/insurance-agents-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Real estate filters you set",
+    rows: [
+      ["Role", "Agents, team leads, managing brokers, brokerage owners or property managers"],
+      ["Focus", "Residential sales, commercial property, rentals or new construction"],
+      ["Brokerage size", "Small independent brokerages or larger offices, set by employee band"],
+      ["Location", "The markets the agents and brokerages serve"],
+      ["Target brokerages", "Your own list of brokerage names or domains to build from"],
+      ["Exclusions", "Current customers, open deals or any brokerages to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each real estate agents list is built",
+    steps: builtSteps(["Brief", "You send the roles, focus, brokerage sizes, markets and any brokerages to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Real estate agents email list pricing",
+    lead: "10,000 real estate agent contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 real estate contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt realtor database or a list built to your brief",
+    intro: "Real estate agent contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every agent in a broad region. When your offer only suits brokerage owners or commercial brokers in certain markets, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a real estate agents email list",
+    rows: [
+      ["Proptech and CRM companies", "Reach agents and the brokers who buy for an office. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Mortgage lenders and title companies", "Build referral relationships with agents in your markets."],
+      ["Insurance and home warranty companies", "Set up partnerships with agents who advise buyers."],
+      ["Marketing agencies", "Find agents and teams that want more listings. See [B2B lead lists for agencies](/for/agencies)."],
+    ],
+    tipsHeading: "How to get replies from real estate agents",
+    tips: [
+      "Name the market and the kind of deals they do in the first line.",
+      "Lead with listings, closings or time saved.",
+      "Write to brokers about the office and to agents about their own business.",
+      "Keep it short and make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a real estate agents email list?", "A real estate agents email list is a file of agents, brokers, team leads and brokerage owners with names, titles, verified business emails and brokerage details. Proptech, mortgage and title companies use it for outreach. Clean Rows builds each list fresh to the roles and markets you choose."],
+    ["Can I target brokers and brokerage owners only?", "Yes. Ask for managing brokers and brokerage owners and we leave individual agents out. You can narrow further by brokerage size and market."],
+    ["Can I get commercial real estate brokers?", "Yes. Choose commercial as the focus and we only include brokers whose title or brokerage lists commercial property. Residential agents are left out unless you add them."],
+    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the brokerage phone where one is listed."],
+    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery. Agents move between brokerages, so plan to use the list soon after it arrives."],
+    ["How much does a real estate agents email list cost?", "10,000 real estate agent contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a real estate agents email list sample built to your brief",
+    body: "Send the roles, focus, brokerage sizes and markets you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the notaries who handle closings? See the [notary signing agents email list](/lists/notary-signing-agents-email-list). Selling insurance products? See the [insurance agents email list](/lists/insurance-agents-email-list).",
+  },
+  preview: {
+    heading: "How a real estate list row is laid out",
+    fileName: "real_estate_agents_email_list.csv",
+    rows: [
+      ["AH", "A•••• H•••••", "Real Estate Agent · Residential sales", "a•••••@••••••.com"],
+      ["CM", "C•••• M•••••", "Managing Broker · Residential brokerage", "c•••••@••••••.com"],
+      ["RP", "R•••• P•••••", "Team Lead · Luxury homes", "r•••••@••••••.com"],
+      ["SN", "S•••• N•••••", "Commercial Broker · Office and retail leasing", "s•••••@••••••.com"],
+      ["EV", "E•••• V•••••", "Brokerage Owner · New construction sales", "e•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-brokerage-size",
+      kicker: "BY BROKERAGE SIZE",
+      heading: "Which roles to ask for by brokerage size",
+      intro: "Match the role to the size of the brokerage, because the person who buys changes as a brokerage grows. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Brokerage size", "Roles to start with"],
+      rows: [
+        ["Solo agents and small teams", "Agents, Team Leads and Team Owners"],
+        ["Independent brokerages", "Brokerage Owners and Managing Brokers"],
+        ["Larger brokerages", "Managing Brokers and office operations leaders"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-real-estate-focus",
+      kicker: "BY FOCUS",
+      heading: "Real estate agent email lists by focus",
+      intro: "Clean Rows builds real estate agent email lists by focus, including residential sales, luxury homes, commercial property, rentals and new construction. We check each brokerage's own website for the focus you name. 10,000 contacts cost $199, paid once.",
+      subheading: "Real estate focus areas you can brief",
+      columns: ["Focus", "What these agents handle", "What to say in your brief"],
+      rows: [
+        ["Residential sales", "Homes bought and sold by families", "Whether buyer agents, listing agents or both"],
+        ["Luxury homes", "High value homes", "The price band you mean"],
+        ["Commercial property", "Office, retail and industrial space", "Leasing, sales or both"],
+        ["Rentals and property management", "Rental homes and apartments", "Whether property managers count"],
+        ["New construction", "New homes sold for builders", "Whether builder sales staff count"],
+      ],
+      close: ["One brokerage can cover several of these, so tell us how to treat those offices. You can add brokerage size, location and roles to any focus."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Proptech companies, lenders, title companies, insurers and marketing agencies can all brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer agents", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Proptech and CRM companies", "CRM, showing, transaction or marketing software", "Agents, Team Leads and Managing Brokers", "Brokerage size and focus"],
+      ["Mortgage lenders", "Referral partnerships for buyers", "Agents and Team Leads", "Market and focus"],
+      ["Title and escrow companies", "Closing services", "Agents, Managing Brokers and Brokerage Owners", "Market"],
+      ["Insurance and home warranty companies", "Partnerships for buyer referrals", "Agents and Team Leads", "Market and focus"],
+      ["Marketing agencies", "Listing marketing, ads or websites", "Team Leads and Brokerage Owners", "Market and brokerage size"],
+    ],
+    notes: [
+      "Every row is an agent or broker at their work address. The list holds no personal emails.",
+      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
+    ],
+  },
+  serviceSchema: serviceSchema(
+    "Real estate agents email list",
+    "Real estate agent, broker and brokerage owner email lists built fresh to the buyer's brief by role, focus, brokerage size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/real-estate-agents-email-list`,
+    "Growth: 10,000 real estate agent contacts"
+  ),
+  related: [
+    ["/lists/notary-signing-agents-email-list", "Notary signing agents", "Mobile notaries and loan signing agents."],
+    ["/lists/insurance-agents-email-list", "Insurance agents", "Independent agents, producers and agency owners."],
+    ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 09e Insurance agents (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "insurance-agents",
+  slug: "insurance-agents-email-list",
+  meta: {
+    title: "Insurance Agents Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "An insurance agents email list built to your brief: independent agents, agency owners and producers by line of business and agency size. 10,000 for $199.",
+    label: "Insurance agents email list",
+    serviceName: "Insurance agents email list",
+    audience: "Carriers, wholesalers, insurtech and marketing companies selling to insurance agents",
+  },
+  hero: {
+    title: "Insurance agents email list",
+    accent: "independent agents, producers and agency owners",
+    intro:
+      "An insurance agents email list from Clean Rows gives you independent agents, agency owners, principals and producers at the agencies you choose, with verified business emails, LinkedIn URLs and agency details. We build it to the roles, lines of business, agency size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 insurance agent contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "insurance_agents_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["IA", "Independent Insurance Agent"],
+      ["AO", "Agency Owner"],
+      ["PR", "Commercial Lines Producer"],
+    ],
+    chips: ["Verified emails", "Lines of business"],
+  },
+  sample: { heading: "Sample rows from an insurance agents email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every insurance agent contact list",
+    intro: fieldsIntro,
+    titleExample: "Commercial Lines Producer",
+    titleNote: "Every row, checked against your insurance title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which insurance roles an insurance agents email list can cover",
+    intro:
+      "Who buys depends on the size of the agency and what you sell. At a small agency the owner decides everything, while larger agencies have producers who sell and managers who run systems and carrier relationships. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Independent Insurance Agent", "Sells policies from several carriers", "You offer carrier appointments, quoting tools or leads"],
+      ["Agency Owner, Principal, President", "Owns the agency and signs off spend", "You sell agency software, marketing or acquisition services"],
+      ["Producer, Account Executive", "Brings in new business for the agency", "You sell prospecting, quoting or sales tools"],
+      ["Commercial Lines Producer", "Sells business insurance", "You offer commercial markets or risk services"],
+      ["Personal Lines Agent", "Sells home, auto and personal policies", "You offer personal lines markets or leads"],
+      ["Agency Operations Manager, Office Manager", "Runs systems, staff and carrier paperwork", "You sell agency management or service tools"],
+    ],
+    closing:
+      "Tell us which rows you want and whether captive agents count. We include independent agencies by default and add captive agents when you ask. An agency owner list and a producer list can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many insurance agent contacts can you get?",
+    p1: "We do not sell a fixed file of agents, so there is no standard size. Line of business and agency size change the count most: commercial lines agency owners in a few areas return far fewer rows than every personal lines agent across a large region.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "INSURANCE LISTS",
+    heading: "An insurance agents email list for carriers, wholesalers and insurtech",
+    paragraphs: [
+      "Carriers and wholesalers use the list to recruit independent agencies and to reach producers in the lines they write. Insurtech companies use it to reach agency owners who choose software and the operations managers who run it.",
+      "Marketing agencies and lead sellers use the same list to find agencies that want more clients. Acquirers use it to reach owners of agencies in the areas they buy in. Each row carries the agency name, domain and location next to the verified email.",
+      "Selling to the agents who refer home buyers? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to other financial firms? See the [accountants email list](/lists/accountants-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Insurance agency filters you set",
+    rows: [
+      ["Role", "Independent agents, agency owners, producers or operations managers"],
+      ["Lines of business", "Commercial lines, personal lines, life and health or benefits"],
+      ["Agency type", "Independent agencies, with captive agents added on request"],
+      ["Agency size", "Solo agents or agencies with staff, set by employee band"],
+      ["Location", "The areas the agencies serve"],
+      ["Exclusions", "Current customers, appointed agencies or any agencies to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each insurance agents list is built",
+    steps: builtSteps(["Brief", "You send the roles, lines of business, agency type and size, locations and any agencies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Insurance agents email list pricing",
+    lead: "10,000 insurance agent contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 insurance agent contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt insurance agent database or a list built to your brief",
+    intro: "Insurance agent contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every agent in a broad region. When your offer only suits commercial lines agencies of a certain size, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an insurance agents email list",
+    rows: [
+      ["Carriers and wholesalers", "Recruit independent agencies in the lines you write."],
+      ["Insurtech and agency software companies", "Reach agency owners and operations managers. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Marketing agencies and lead sellers", "Find agencies that want more clients. See [B2B lead lists for agencies](/for/agencies)."],
+      ["Agency acquirers", "Reach owners of agencies in the areas you buy in."],
+    ],
+    tipsHeading: "How to get replies from insurance agents",
+    tips: [
+      "Name the line of business in the first line.",
+      "Lead with commission, new markets or time saved on quoting.",
+      "Write to owners about the agency and to producers about their book.",
+      "Keep it short and make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is an insurance agents email list?", "An insurance agents email list is a file of independent agents, agency owners and producers with names, titles, verified business emails and agency details. Carriers, wholesalers and insurtech companies use it for outreach. Clean Rows builds each list fresh to the roles and lines of business you choose."],
+    ["Can I target independent agents only?", "Yes. We include independent agencies by default and leave captive agents out unless you ask for them. You can narrow further by line of business and agency size."],
+    ["Can I filter by line of business?", "Yes. Choose commercial lines, personal lines, life and health or benefits and we check each agency's own website for that work. Agencies that write several lines can be included or left out."],
+    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the agency phone where one is listed."],
+    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
+    ["How much does an insurance agents email list cost?", "10,000 insurance agent contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get an insurance agents email list sample built to your brief",
+    body: "Send the roles, lines of business, agency sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to real estate agents too? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to accounting firms? See the [accountants email list](/lists/accountants-email-list).",
+  },
+  preview: {
+    heading: "How an insurance list row is laid out",
+    fileName: "insurance_agents_email_list.csv",
+    rows: [
+      ["GW", "G•••• W•••••", "Agency Owner · Commercial lines", "g•••••@••••••.com"],
+      ["LF", "L•••• F•••••", "Independent Insurance Agent · Personal lines", "l•••••@••••••.com"],
+      ["BK", "B•••• K•••••", "Producer · Employee benefits", "b•••••@••••••.com"],
+      ["NC", "N•••• C•••••", "Principal · Life and health", "n•••••@••••••.com"],
+      ["OT", "O•••• T•••••", "Agency Operations Manager · Commercial and personal lines", "o•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-agency-size",
+      kicker: "BY AGENCY SIZE",
+      heading: "Which roles to ask for by agency size",
+      intro: "Match the role to the size of the agency, because the person who buys changes as an agency grows. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Agency size", "Roles to start with"],
+      rows: [
+        ["Solo agents", "Independent Insurance Agents"],
+        ["Small agencies", "Agency Owners, Principals and Producers"],
+        ["Larger agencies", "Principals, Producers and Agency Operations Managers"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-insurance-lines",
+      kicker: "BY LINE OF BUSINESS",
+      heading: "Insurance agent email lists by line of business",
+      intro: "Clean Rows builds insurance agent email lists by line of business, including commercial lines, personal lines, life and health and employee benefits. We check each agency's own website for the lines you name. 10,000 contacts cost $199, paid once.",
+      subheading: "Lines of business you can brief",
+      columns: ["Line of business", "What these agents sell", "What to say in your brief"],
+      rows: [
+        ["Commercial lines", "Property, liability and other business policies", "Any industries the agency should serve"],
+        ["Personal lines", "Home, auto and personal policies", "Whether solo agents count"],
+        ["Life and health", "Life, health and Medicare policies", "Whether brokers who only sell health count"],
+        ["Employee benefits", "Group health and benefits for employers", "The size of employer clients you mean"],
+      ],
+      close: ["One agency can write several lines, so tell us how to treat those agencies. You can add agency size, location and roles to any line."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Carriers, wholesalers, insurtech companies, marketing agencies and acquirers can all brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer agents", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Carriers and wholesalers", "Appointments and markets for the lines you write", "Agency Owners and Producers", "Line of business and location"],
+      ["Insurtech companies", "Agency management, quoting or service software", "Agency Owners and Agency Operations Managers", "Agency size"],
+      ["Marketing agencies and lead sellers", "Websites, ads or leads", "Agency Owners and Producers", "Line of business and location"],
+      ["Agency acquirers", "Acquisition or partnership offers", "Agency Owners and Principals", "Agency size and location"],
+    ],
+    notes: [
+      "Every row is an agent at their work address. The list holds no personal emails.",
+      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
+    ],
+  },
+  serviceSchema: serviceSchema(
+    "Insurance agents email list",
+    "Insurance agent, producer and agency owner email lists built fresh to the buyer's brief by role, line of business, agency size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/insurance-agents-email-list`,
+    "Growth: 10,000 insurance agent contacts"
+  ),
+  related: [
+    ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."],
+    ["/lists/accountants-email-list", "Accounting firms", "CPAs, partners and firm owners."],
+    ["/lists/banking-email-list", "Banks and lenders", "Bank and credit union decision makers."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 09f Dentists (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "dentists",
+  slug: "dentists-email-list",
+  meta: {
+    title: "Dentists Email List with Verified Emails | Clean Rows",
+    description:
+      "A dentists email list built to your brief: practice owners, dentists, office managers and DSO leaders by specialty and practice size. 10,000 for $199.",
+    label: "Dentists email list",
+    serviceName: "Dentists email list",
+    audience: "Dental suppliers, software, marketing and financing companies selling to dental practices",
+  },
+  hero: {
+    title: "Dentists email list",
+    accent: "practice owners, office managers and DSO leaders",
+    intro:
+      "A dentists email list from Clean Rows gives you practice owners, dentists, office managers and DSO leaders at the dental practices you choose, with verified business emails, LinkedIn URLs and practice details. We build it to the roles, specialties, practice size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 dental practice contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "dentists_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["PO", "Practice Owner, Dentist"],
+      ["OM", "Dental Office Manager"],
+      ["DS", "DSO Operations Director"],
+    ],
+    chips: ["Verified emails", "Specialties"],
+  },
+  sample: { heading: "Sample rows from a dentists email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every dental practice contact list",
+    intro: fieldsIntro,
+    titleExample: "Practice Owner",
+    titleNote: "Every row, checked against your dental title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which dental roles a dentists email list can cover",
+    intro:
+      "Who buys at a dental practice depends on what you sell. Owners decide on equipment, financing and anything clinical, while office managers run software, billing and suppliers. At a DSO, regional and operations leaders buy for many offices. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Practice Owner, Owner Dentist", "Owns the practice and signs off spend", "You sell equipment, financing or practice services"],
+      ["Dentist, Associate Dentist", "Treats patients and often influences purchases", "You sell clinical products, training or continuing education"],
+      ["Dental Office Manager, Practice Manager", "Runs the front office, billing and suppliers", "You sell practice software, billing or supplies"],
+      ["Specialist, such as Orthodontist or Oral Surgeon", "Runs a specialty practice", "You sell to one specialty"],
+      ["DSO Regional Director, Operations Director", "Runs many offices for a dental support organization", "You sell to groups that buy for many offices"],
+      ["DSO Procurement, Clinical Director", "Chooses suppliers and clinical standards across offices", "You sell supplies or clinical programs at scale"],
+    ],
+    closing:
+      "Tell us which rows you want and whether hygienists or front desk staff count. We leave them out by default. An owner list for equipment and an office manager list for software can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many dental practice contacts can you get?",
+    p1: "We do not sell a fixed file of dentists, so there is no standard size. Specialty and location change the count most: orthodontists in a few cities return far fewer rows than every general dentistry practice across a large region.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "DENTAL LISTS",
+    heading: "A dentists email list for dental suppliers, software and marketing companies",
+    paragraphs: [
+      "Dental suppliers and equipment companies use the list to reach practice owners who approve purchases. Practice software and billing companies use it to reach office managers who run the systems every day. They also reach DSO leaders who buy for many offices.",
+      "Dental marketing agencies, financing companies and continuing education providers use the same list to reach owners and dentists in the specialties they serve. Each row carries the practice name, domain and location next to the verified email.",
+      "Selling to the owners of small businesses in any field? See the [small business email list](/lists/business-owners-email-list). Selling to the accountants who advise practices? See the [accountants email list](/lists/accountants-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Dental practice filters you set",
+    rows: [
+      ["Role", "Practice owners, dentists, office managers or DSO leaders"],
+      ["Specialty", "General dentistry, orthodontics, pediatric dentistry, oral surgery, periodontics or endodontics"],
+      ["Practice type", "Independent practices, group practices or DSO offices"],
+      ["Practice size", "Single dentist offices or larger practices, set by employee band"],
+      ["Location", "The areas the practices serve"],
+      ["Exclusions", "Current customers, open deals or any practices to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each dentists list is built",
+    steps: builtSteps(["Brief", "You send the roles, specialties, practice type and size, locations and any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Dentists email list pricing",
+    lead: "10,000 dental practice contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 dental contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt dentist database or a list built to your brief",
+    intro: "Dental practice contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every practice in a broad region. When your offer only suits one specialty or practice size, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a dentists email list",
+    rows: [
+      ["Dental suppliers and equipment companies", "Reach practice owners who approve purchases."],
+      ["Practice software and billing companies", "Reach office managers and DSO leaders. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Dental marketing agencies", "Find practices that want more patients. See [B2B lead lists for agencies](/for/agencies)."],
+      ["Financing and continuing education providers", "Reach owners and dentists in the specialties you serve."],
+    ],
+    tipsHeading: "How to get replies from dental practices",
+    tips: [
+      "Name the specialty or the practice size in the first line.",
+      "Write to owners about the practice and to office managers about the daily work.",
+      "Lead with chair time, patient numbers or hours saved.",
+      "Keep it short and make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a dentists email list?", "A dentists email list is a file of practice owners, dentists, office managers and DSO leaders with names, titles, verified business emails and practice details. Dental suppliers, software and marketing companies use it for outreach. Clean Rows builds each list fresh to the roles and specialties you choose."],
+    ["Can I target practice owners only?", "Yes. Ask for practice owners and we only include the owner dentist at each practice. Associate dentists and office managers are left out unless you add them."],
+    ["Do you include DSO leaders?", "Yes, when you ask for them. We add regional, operations and procurement leaders at dental support organizations as a separate title rule."],
+    ["Can I filter by specialty?", "Yes. Choose general dentistry, orthodontics, pediatric dentistry, oral surgery, periodontics or endodontics and we check each practice's own website for that work."],
+    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
+    ["How much does a dentists email list cost?", "10,000 dental practice contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a dentists email list sample built to your brief",
+    body: "Send the roles, specialties, practice sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to small business owners too? See the [small business email list](/lists/business-owners-email-list). Selling to the people who hire for practices? See the [HR director email list](/lists/hr-director-email-list).",
+  },
+  preview: {
+    heading: "How a dental list row is laid out",
+    fileName: "dentists_email_list.csv",
+    rows: [
+      ["PJ", "P•••• J•••••", "Practice Owner · General dentistry", "p•••••@••••••.com"],
+      ["WG", "W•••• G•••••", "Office Manager · Family dentistry", "w•••••@••••••.com"],
+      ["HL", "H•••• L•••••", "Orthodontist · Orthodontics", "h•••••@••••••.com"],
+      ["IR", "I•••• R•••••", "DSO Regional Director · Multi office group", "i•••••@••••••.com"],
+      ["EK", "E•••• K•••••", "Associate Dentist · Pediatric dentistry", "e•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-practice-type",
+      kicker: "BY PRACTICE TYPE",
+      heading: "Which roles to ask for by practice type",
+      intro: "Match the role to the type of practice, because the person who buys changes with it. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Practice type", "Roles to start with"],
+      rows: [
+        ["Single dentist practices", "Practice Owners"],
+        ["Group practices", "Practice Owners and Office Managers"],
+        ["Dental support organizations", "Regional Directors, Operations Directors and Procurement leaders"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-dental-specialty",
+      kicker: "BY SPECIALTY",
+      heading: "Dentist email lists by specialty",
+      intro: "Clean Rows builds dentist email lists by specialty, including general dentistry, orthodontics, pediatric dentistry, oral surgery, periodontics and endodontics. We check each practice's own website for the specialties you name. 10,000 contacts cost $199, paid once.",
+      subheading: "Dental specialties you can brief",
+      columns: ["Specialty", "What these practices do", "What to say in your brief"],
+      rows: [
+        ["General dentistry", "Checkups, fillings and everyday care", "Whether family practices count"],
+        ["Orthodontics", "Braces and aligners", "Whether general dentists who offer aligners count"],
+        ["Pediatric dentistry", "Care for children", "Whether family practices count"],
+        ["Oral surgery", "Extractions, implants and surgery", "Whether implant focused general practices count"],
+        ["Periodontics and endodontics", "Gum care and root canal work", "One or both"],
+      ],
+      close: ["One practice can offer several specialties, so tell us how to treat those practices. You can add practice size, location and roles to any specialty."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Dental suppliers, software companies, marketing agencies and financing providers can all brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer practices", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Dental suppliers and equipment companies", "Supplies, imaging or chairs", "Practice Owners and DSO Procurement", "Specialty and practice size"],
+      ["Practice software and billing companies", "Scheduling, billing or patient communication software", "Office Managers and Practice Owners", "Practice type and size"],
+      ["Dental marketing agencies", "Websites, ads or patient growth", "Practice Owners", "Specialty and location"],
+      ["Financing and continuing education providers", "Patient financing or courses", "Practice Owners and Dentists", "Specialty"],
+    ],
+    notes: [
+      "Every row is a practice contact at their work address. The list holds no personal emails and no patient data.",
+      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
+    ],
+  },
+  serviceSchema: serviceSchema(
+    "Dentists email list",
+    "Dentist, dental practice owner, office manager and DSO leader email lists built fresh to the buyer's brief by role, specialty, practice size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/dentists-email-list`,
+    "Growth: 10,000 dental practice contacts"
+  ),
+  related: [
+    ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
+    ["/lists/accountants-email-list", "Accounting firms", "CPAs, partners and firm owners."],
+    ["/lists/hr-director-email-list", "HR directors", "HR Directors and CHROs, for HR tech, benefits and hiring services."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 09g Construction companies (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "construction-companies",
+  slug: "construction-companies-email-list",
+  meta: {
+    title: "Construction Companies Email List to Your Brief | Clean Rows",
+    description:
+      "A construction companies email list built to your brief: owners, project managers, estimators and operations leaders at contractors. 10,000 for $199.",
+    label: "Construction companies email list",
+    serviceName: "Construction companies email list",
+    audience: "Construction software, equipment, materials and services companies selling to contractors",
+  },
+  hero: {
+    title: "Construction companies email list",
+    accent: "owners, project managers and estimators",
+    intro:
+      "A construction companies email list from Clean Rows gives you owners, project managers, estimators and operations leaders at the contractors you choose, with verified business emails, LinkedIn URLs and company details. We build it to the roles, trades, company size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 construction company contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "construction_companies_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["OW", "Owner, General Contractor"],
+      ["PM", "Project Manager"],
+      ["ES", "Chief Estimator"],
+    ],
+    chips: ["Verified emails", "Trades"],
+  },
+  sample: { heading: "Sample rows from a construction companies email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every construction company contact list",
+    intro: fieldsIntro,
+    titleExample: "Senior Project Manager",
+    titleNote: "Every row, checked against your construction title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which construction roles a construction companies email list can cover",
+    intro:
+      "Who buys at a contractor depends on what you sell. Owners sign off large purchases, estimators choose suppliers at bid time, project managers run the job and operations leaders own equipment, safety and systems. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Owner, President, Principal", "Owns the company and signs off spend", "Always, for anything that changes how the company runs"],
+      ["Project Manager, Senior Project Manager", "Runs jobs from start to handover", "You sell project software, materials or site services"],
+      ["Estimator, Chief Estimator", "Prices bids and picks suppliers at bid time", "You sell materials, takeoff or estimating tools"],
+      ["Operations Manager, VP of Operations", "Owns equipment, crews and systems", "You sell equipment, fleet or operations software"],
+      ["Superintendent, Site Manager", "Runs the site day to day", "You sell site tools, safety gear or rentals"],
+      ["Safety Manager, Procurement Manager", "Owns safety programs or buying", "You sell safety training, PPE or supply contracts"],
+    ],
+    closing:
+      "Tell us which rows you want and whether field roles such as foremen count. We leave them out by default. An owner list and an estimator list can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many construction company contacts can you get?",
+    p1: "We do not sell a fixed file of contractors, so there is no standard size. Trade and company size change the count most: commercial general contractors with 50 to 200 staff in a few areas return far fewer rows than every residential trade contractor across a large region.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "CONSTRUCTION LISTS",
+    heading: "A construction companies email list for software, equipment and materials sellers",
+    paragraphs: [
+      "Construction software companies use the list to reach the project managers and operations leaders who run jobs and the owners who sign off. Equipment dealers and rental companies use it to reach operations managers and superintendents.",
+      "Materials suppliers use the same list to reach estimators at bid time. Insurance, staffing and financing companies use it to reach owners. Each row carries the company name, domain and location next to the verified email.",
+      "Selling to manufacturers too? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to the agents who sell new homes? See the [real estate agents email list](/lists/real-estate-agents-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Construction company filters you set",
+    rows: [
+      ["Role", "Owners, project managers, estimators, operations leaders or superintendents"],
+      ["Trade", "General contractors, electrical, plumbing, HVAC, roofing, concrete or any trade the company lists"],
+      ["Sector", "Residential, commercial, industrial or civil work"],
+      ["Company size", "Small contractors or larger firms, set by employee band"],
+      ["Location", "The areas the contractors work in"],
+      ["Exclusions", "Current customers, open deals or any contractors to leave out"],
+    ],
+    calc: CALC_LINE,
+  },
+  built: {
+    heading: "How each construction companies list is built",
+    steps: builtSteps(["Brief", "You send the roles, trades, sectors, company sizes, locations and any contractors to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Construction companies email list pricing",
+    lead: "10,000 construction company contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 construction contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt contractor database or a list built to your brief",
+    intro: "Construction company contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every contractor in a broad region. When your offer only suits one trade or company size, such as estimating software for commercial electrical contractors, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a construction companies email list",
+    rows: [
+      ["Construction software companies", "Reach project managers, operations leaders and owners. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Equipment dealers and rental companies", "Reach operations managers and superintendents."],
+      ["Materials suppliers", "Reach estimators and procurement managers at bid time."],
+      ["Insurance, staffing and financing companies", "Reach owners who buy these services."],
+    ],
+    tipsHeading: "How to get replies from contractors",
+    tips: [
+      "Name the trade and the type of work in the first line.",
+      "Lead with time on site, bid wins or cost per job.",
+      "Write to estimators before bids and to project managers during jobs.",
+      "Keep it short and make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a construction companies email list?", "A construction companies email list is a file of owners, project managers, estimators and operations leaders at contractors with names, titles, verified business emails and company details. Construction software, equipment and materials sellers use it for outreach. Clean Rows builds each list fresh to the roles and trades you choose."],
+    ["Can I target one trade?", "Yes. Choose the trade (such as electrical, plumbing, HVAC or roofing) and we check each company's own website for that work. You can add sector, company size and location to narrow it further."],
+    ["Can I target estimators only?", "Yes. Ask for estimators and chief estimators and we leave other roles out. Many buyers add project managers as a second title rule in the same order."],
+    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the company HQ phone as a second route."],
+    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
+    ["How much does a construction companies email list cost?", "10,000 construction company contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a construction companies email list sample built to your brief",
+    body: "Send the roles, trades, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to manufacturers too? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to real estate agents? See the [real estate agents email list](/lists/real-estate-agents-email-list).",
+  },
+  preview: {
+    heading: "How a construction list row is laid out",
+    fileName: "construction_companies_email_list.csv",
+    rows: [
+      ["TB", "T•••• B•••••", "Owner · Commercial general contractor", "t•••••@••••••.com"],
+      ["MV", "M•••• V•••••", "Senior Project Manager · Commercial interiors", "m•••••@••••••.com"],
+      ["RO", "R•••• O•••••", "Chief Estimator · Electrical contractor", "r•••••@••••••.com"],
+      ["AD", "A•••• D•••••", "Operations Manager · Civil and site work", "a•••••@••••••.com"],
+      ["JC", "J•••• C•••••", "Superintendent · Residential builder", "j•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-company-size",
+      kicker: "BY COMPANY SIZE",
+      heading: "Which roles to ask for by contractor size",
+      intro: "Match the role to the size of the contractor, because the person who buys changes as a company grows. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Contractor size", "Roles to start with"],
+      rows: [
+        ["Small contractors", "Owners and Presidents"],
+        ["Mid sized contractors", "Owners, Project Managers and Estimators"],
+        ["Larger contractors", "Operations leaders, Chief Estimators and Procurement Managers"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-construction-trades",
+      kicker: "BY TRADE",
+      heading: "Construction company email lists by trade",
+      intro: "Clean Rows builds construction company email lists by trade, including general contractors, electrical, plumbing, HVAC, roofing and concrete. We check each company's own website for the trades you name. 10,000 contacts cost $199, paid once.",
+      subheading: "Construction trades you can brief",
+      columns: ["Trade", "What these contractors do", "What to say in your brief"],
+      rows: [
+        ["General contractors", "Run whole projects and hire trade contractors", "Residential, commercial or both"],
+        ["Electrical", "Wiring, power and lighting work", "Whether low voltage firms count"],
+        ["Plumbing", "Water, drainage and gas work", "Service work, new build or both"],
+        ["HVAC", "Heating, cooling and ventilation", "Service work, new build or both"],
+        ["Roofing", "New roofs and repairs", "Residential, commercial or both"],
+        ["Concrete and site work", "Foundations, paving and earthworks", "Whether civil contractors count"],
+      ],
+      close: ["One contractor can list several trades, so tell us how to treat those companies. You can add sector, company size, location and roles to any trade."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Construction software companies, equipment dealers, materials suppliers and service providers can all brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer contractors", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Construction software companies", "Project, estimating or field software", "Project Managers, Operations leaders and Owners", "Trade and company size"],
+      ["Equipment dealers and rental companies", "Machines, tools and rentals", "Operations Managers and Superintendents", "Sector and location"],
+      ["Materials suppliers", "Materials and supply contracts", "Estimators and Procurement Managers", "Trade and location"],
+      ["Insurance, staffing and financing companies", "Policies, crews or equipment finance", "Owners and Presidents", "Company size and location"],
+    ],
+    notes: [
+      "Every row is a contractor contact at their work address. The list holds no personal emails.",
+      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
+    ],
+  },
+  serviceSchema: serviceSchema(
+    "Construction companies email list",
+    "Construction company owner, project manager, estimator and operations leader email lists built fresh to the buyer's brief by role, trade, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/construction-companies-email-list`,
+    "Growth: 10,000 construction company contacts"
+  ),
+  related: [
+    ["/lists/manufacturing-email-list", "Manufacturing", "Plant, operations and procurement leaders."],
+    ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."],
+    ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
 // 10 Manufacturing
 // ---------------------------------------------------------------------------
 rolePages.push({
@@ -2117,7 +3111,7 @@ rolePages.push({
   related: [
     ["/lists/ceo-email-list", "Owners and CEOs", "CEO, founder and owner title rules."],
     ["/lists/cfo-email-list", "Finance sign off", "CFO and finance title map."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/construction-companies-email-list", "Construction companies", "Owners, project managers and estimators."],
   ],
 });
 
@@ -2259,9 +3253,9 @@ rolePages.push({
     "Growth: 10,000 accountant contacts"
   ),
   related: [
-    ["/lists/cfo-email-list", "Finance leaders", "CFO, VP of Finance and controller titles."],
     ["/lists/law-firms-email-list", "Law firms", "Partners, attorneys and firm administrators."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/insurance-agents-email-list", "Insurance agents", "Independent agents, producers and agency owners."],
+    ["/lists/dentists-email-list", "Dentists", "Practice owners, office managers and DSO leaders."],
   ],
 });
 
@@ -2403,10 +3397,9 @@ rolePages.push({
     "Growth: 10,000 small business owner contacts"
   ),
   related: [
-    ["/lists/ceo-email-list", "CEOs of larger companies", "CEO, founder and owner title rules."],
-    ["/lists/accountants-email-list", "Accounting practices", "CPAs, partners and firm owners."],
     ["/lists/recruiters-email-list", "Recruiters", "Agency, search and in house talent teams."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/notary-signing-agents-email-list", "Notary signing agents", "Mobile notaries and loan signing agents."],
+    ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."],
   ],
 });
 
@@ -2550,7 +3543,7 @@ rolePages.push({
   related: [
     ["/lists/business-owners-email-list", "Small business owners", "Owners of small and local businesses."],
     ["/lists/marketing-director-email-list", "Marketing leaders", "CMO, VP and Head of Marketing titles."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."],
   ],
 });
 
@@ -2902,8 +3895,8 @@ rolePages.push({
   ),
   related: [
     ["/lists/fintech", "Fintech companies", "Fintech leaders, split by subsector."],
-    ["/lists/cfo-email-list", "Finance leaders", "CFO, VP of Finance and controller titles."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/notary-signing-agents-email-list", "Notary signing agents", "Mobile notaries and loan signing agents."],
+    ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."],
   ],
 });
 
@@ -3045,9 +4038,9 @@ rolePages.push({
     "Growth: 10,000 general manager contacts"
   ),
   related: [
-    ["/lists/ceo-email-list", "CEOs and founders", "CEO, founder and owner title rules."],
     ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
-    ["/buy-b2b-leads", "Browse all lists", "Every role and industry list."],
+    ["/lists/dentists-email-list", "Dentists", "Practice owners, office managers and DSO leaders."],
+    ["/lists/construction-companies-email-list", "Construction companies", "Owners, project managers and estimators."],
   ],
 });
 
