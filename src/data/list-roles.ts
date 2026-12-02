@@ -1816,7 +1816,7 @@ rolePages.push({
     paragraphs: [
       "Recruiters work in three kinds of team and each needs its own brief. Agency recruiters and staffing firm owners fill roles for clients. Executive search partners run senior searches. In house talent acquisition managers, heads of talent and technical recruiters hire for their own company. Tell us which group you sell to and we build the title map around it.",
       "Companies that sell ATS and sourcing tools, job boards, background checks, payroll and EOR services use the list to reach the recruiters who run hiring day to day. Freelance and contractor platforms use it for partnership outreach to staffing and search firms.",
-      "Selling to the HR leader who owns the people budget? See the [HR director email list](/lists/hr-director-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing). The free sample comes first.",
+      "Selling to the HR leader who owns the people budget? See the [HR director email list](/lists/hr-director-email-list). Run a staffing agency? Read [how to find leads for a staffing agency](/blog/how-to-find-leads-for-staffing-agency). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing). The free sample comes first.",
     ],
   },
   filters: {
