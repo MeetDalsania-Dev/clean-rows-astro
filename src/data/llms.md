@@ -55,6 +55,7 @@ Key facts:
 - [Banking industry email list](https://www.cleanrowsdata.com/lists/banking-email-list): Bank and credit union executives, branch managers and compliance, risk and IT leaders.
 - [General managers email list](https://www.cleanrowsdata.com/lists/general-managers-email-list): General managers, COOs and operations directors.
 - [Software engineers email list](https://www.cleanrowsdata.com/lists/software-engineers-email-list): Engineers and engineering managers by specialty and seniority; work contacts only, not a candidate database.
+- [AI and machine learning professionals email list](https://www.cleanrowsdata.com/lists/ai-machine-learning-professionals-email-list): AI and machine learning engineers, generative AI specialists, AI consultants, architects and AI leaders by title family and seniority, built to your brief. 10,000 contacts for $199, one time.
 - [Shopify store owners email list](https://www.cleanrowsdata.com/lists/shopify-store-owners-email-list): Owners, founders and ecommerce managers of Shopify stores; the domain field is the store URL.
 - [Fintech lists](https://www.cleanrowsdata.com/lists/fintech): Subsector definitions before contacts.
 

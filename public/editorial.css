@@ -971,6 +971,7 @@ html:has(body.editorial) {
   display: none;
 }
 @media (max-width: 800px) {
+  .editorial .blog-prose .ed-scroll-hint,
   .editorial .ed-section .ed-scroll-hint {
     display: block;
     font-size: 0.8rem;

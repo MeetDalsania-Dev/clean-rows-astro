@@ -23,10 +23,12 @@ export interface RolePage {
     titleExample: string;
     titleNote: string;
     notIncluded: string;
+    /** Optional full field table that replaces the standard rows. */
+    rows?: [string, string, string][];
   };
-  titleMap: { heading: string; intro: string; rows: [string, string, string][]; closing: string };
+  titleMap: { heading: string; intro: string; rows: [string, string, string][]; closing: string; columns?: [string, string, string] };
   count: { heading: string; p1: string; p2: string };
-  filters: { heading: string; rows: [string, string][]; calc: string };
+  filters: { heading: string; rows: [string, string][]; calc: string; kicker?: string };
   built: { heading: string; steps: [string, string][]; delivery: [string, string][] };
   packages: {
     heading: string;
@@ -2893,7 +2895,7 @@ rolePages.push({
       ["Staff Engineer, Principal Engineer", "Sets technical direction across teams", "You sell architecture, platform or developer experience tools"],
       ["Engineering Manager", "Runs a team of engineers and hires for it", "You sell team tools or recruit through the hiring manager"],
       ["Backend, Frontend, Full Stack or Mobile Engineer", "Engineers named by specialty in their title", "You need one specialty for a role or a product"],
-      ["DevOps, Platform, Data or Machine Learning Engineer", "Engineers who run infrastructure, data or models", "You sell infrastructure, data or machine learning tools"],
+      ["DevOps, Platform, Data or [Machine Learning Engineer](/lists/ai-machine-learning-professionals-email-list)", "Engineers who run infrastructure, data or models", "You sell infrastructure, data or machine learning tools"],
     ],
     closing:
       "Tell us which rows you want and how senior the engineers should be. We leave out interns, students and non engineering roles unless you ask. A staff engineer list for platform tools and an engineering manager list for recruiters can come from one order with two title rules.",
@@ -2985,6 +2987,191 @@ rolePages.push({
     ["/lists/cto-email-list", "Engineering leaders", "CTO, VP and Head of Engineering titles."],
     ["/lists/cio-email-list", "IT leaders", "CIO and IT Director title map."],
     ["/for/recruitment", "Lists for recruiters", "Employer lists to win new clients."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 17b AI and machine learning professionals (doc 2026-12-02)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "ai-machine-learning-professionals",
+  slug: "ai-machine-learning-professionals-email-list",
+  meta: {
+    title: "AI and Machine Learning Professionals Email List",
+    description:
+      "AI and machine learning professionals email list built to your brief: AI and ML engineers, consultants and architects. 10,000 contacts for $199, one time.",
+    label: "AI and machine learning email list",
+    serviceName: "AI and machine learning email list",
+    audience: "AI tool companies, recruiters and AI events",
+  },
+  hero: {
+    title: "AI and machine learning professionals email list",
+    accent: "for AI tool companies, recruiters and AI events",
+    intro:
+      "An AI and machine learning professionals email list from Clean Rows gives you AI engineers, machine learning engineers, AI consultants, generative AI specialists and AI solutions architects at the companies you target, with exact titles, verified work emails, LinkedIn URLs and company details. We build it fresh to the roles, seniority, company types and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet file.",
+    proof: "10,000 AI and machine learning contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "ai_machine_learning_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["AE", "AI Engineer"],
+      ["ML", "Machine Learning Engineer"],
+      ["HA", "Head of AI"],
+    ],
+    chips: ["Verified work emails", "LinkedIn profiles"],
+  },
+  sample: { heading: "Sample rows from an AI and machine learning email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every AI and machine learning contact list",
+    intro: "Every row carries the same standard fields, so you know what you are buying before you pay. See the [full field specification](/whats-in-the-file) for column formats.",
+    titleExample: "Senior Machine Learning Engineer",
+    titleNote: "Every row, checked against your AI title map",
+    notIncluded: "Not included: tech stack data, so we cannot filter by the models, frameworks or cloud a team uses. We never include personal emails or consumer data.",
+    rows: [
+      ["First name and last name", "The name as the person writes it on their professional profile", "Every row"],
+      ["Exact job title", "The title they use today, for example Senior Machine Learning Engineer", "Every row, checked against your AI title map"],
+      ["Company", "Company name", "Every row"],
+      ["Domain", "The company website domain", "Every row, useful for CRM matching"],
+      ["Verified business email", "Work email checked with two verification tools", "Every row. No personal emails"],
+      ["Mobile number", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows, marked per row"],
+      ["Company phone", "The main company number", "A second route when no mobile is found"],
+      ["Personal LinkedIn URL", "Link to the person’s own profile", "For research and LinkedIn outreach"],
+      ["Company LinkedIn URL", "Link to the company page", "For a quick read on the company"],
+      ["Company size", "Employee range", "Every row, matched to your brief"],
+      ["Industry", "The company’s industry", "Every row, matched to your brief"],
+      ["Location", "Location for each row", "Every row, filtered to your brief"],
+    ],
+  },
+  titleMap: {
+    heading: "Which AI and machine learning titles the list can cover",
+    intro:
+      "AI work goes by many titles and the same job can carry several names. A company selling model evaluation tools and a recruiter filling a research role need very different slices. You choose the title families and we agree the title map before research starts.",
+    columns: ["Title family", "Who it usually is", "Include when"],
+    rows: [
+      ["AI Engineer, Applied AI Engineer", "Builds AI features into products, often on models from other providers", "You sell model APIs, evaluation tools or AI developer tools"],
+      ["Machine Learning Engineer, MLOps Engineer", "Trains, deploys and runs models in production", "You sell training, serving, monitoring or data tools"],
+      ["Generative AI Engineer, LLM Engineer", "Builds applications on large language models", "You sell retrieval, agent, prompt or model tools"],
+      ["Applied Scientist, Research Scientist", "Designs and tests new models and methods", "You sell compute or datasets or you recruit for research roles"],
+      ["AI Solutions Architect, Machine Learning Architect", "Designs how AI systems fit a company’s stack, in presales or delivery", "You sell platforms that need an architect’s approval or you partner on delivery"],
+      ["AI Consultant, AI Strategy Consultant", "Advises clients on AI projects at a consultancy or as an independent", "You want delivery partners, referral partners or event speakers"],
+      ["Head of AI, Director of Machine Learning", "Leads the AI team and its budget", "You need the person who approves the purchase"],
+    ],
+    closing:
+      "Tell us which families you want and how senior people should be. We leave out students, interns and people who only list AI as a skill unless you ask. Data scientists and data engineers can be added as a separate rule. An engineer list for a product launch and a leader list for the sales team can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many AI and machine learning contacts can you get?",
+    p1: "There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the titles, seniority, company types and locations you set. Heads of AI at mid sized banks return far fewer rows than all machine learning engineers at software companies. The count is known only after the build runs.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHO IT IS FOR",
+    heading: "An AI and machine learning professionals email list for tool companies and recruiters",
+    paragraphs: [
+      "AI tool and infrastructure companies use the list to reach the engineers who try a product first, then the [CTO email list](/lists/cto-email-list) or the Head of AI rows to reach the person who signs. An engineer who likes a tool is often the one who brings it to the budget holder.",
+      "Technical recruiters use it to reach AI leaders who are hiring and to approach engineers at their work address about a new role. The file holds work contacts only: no CVs, no candidate profiles and no personal emails. For lists of employers to win as clients, see [B2B lead lists for recruiters](/for/recruitment).",
+      "Need every engineer and not only AI roles? See the [software engineers email list](/lists/software-engineers-email-list). Selling to the team that runs internal IT? See the [IT decision makers email list](/lists/it-decision-makers-email-list).",
+    ],
+  },
+  filters: {
+    heading: "AI and machine learning filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Title family", "AI engineering, machine learning, generative AI, research, architecture, consulting or AI leadership"],
+      ["Seniority", "Engineers, senior and staff level, leads, heads and directors"],
+      ["Words in the title", "For example LLM, NLP or computer vision, where people name them in their job title"],
+      ["Company type and size", "AI companies, software companies or AI teams inside other industries, by employee band"],
+      ["Consulting firms", "AI consultants and AI leads at consultancies, matched by title"],
+      ["Location", "The locations of the people or companies you want"],
+      ["Exclusions", "Your clients, current customers or any companies to leave out"],
+    ],
+    calc: "[Estimate the size of your list](/calculator) with our calculator, then send us the brief.",
+  },
+  built: {
+    heading: "How each AI and machine learning list is built",
+    steps: [
+      ["Brief", "You send title families, seniority, company types, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."],
+      ["Research", "We research every row fresh from public B2B sources when you order."],
+      ["Email verification", "Each business email passes two verification tools."],
+      ["Deduplication", "Duplicate people and rows are removed."],
+      ["Human review", "A person checks titles, companies and fit against your brief."],
+      ["Delivery", "You get a CSV or Google Sheet file, ready for your CRM or sequencing tool."],
+    ],
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "AI and machine learning email list pricing",
+    lead: "10,000 AI and machine learning contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 AI and machine learning contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt AI contact database or a list built to your brief",
+    intro: "AI and machine learning contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.",
+    rows: [
+      ["When is the data gathered?", "Before you buy, on the seller’s own refresh schedule", "For your order, after you brief us"],
+      ["Who decides which titles count?", "The seller’s title rules", "You, agreed with us before research"],
+      ["How many contacts?", "A fixed total for the whole file", "Researched for your brief, so the number follows your filters"],
+      ["How do you filter?", "By the seller’s categories", "Title family, seniority, company type, company size, location and exclusions"],
+      ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
+      ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
+    ],
+    close: "AI titles are new and people move between them, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the titles you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an AI and machine learning contact list",
+    rows: [
+      ["AI tool and infrastructure companies", "Reach the engineers who try tools first, then the leaders who approve the spend. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Technical recruiters and agencies", "Reach AI leaders who are hiring and engineers who match an open role. See [B2B lead lists for recruiters](/for/recruitment)."],
+      ["AI events, courses and certification providers", "Invite engineers and scientists by title family to events, courses and programs."],
+      ["Consultancies and systems integrators", "Find AI consultants and architects for delivery partnerships and referrals."],
+      ["Developer relations teams", "Reach AI engineers at target accounts before a sales conversation starts."],
+    ],
+    tipsHeading: "How to get replies from AI and machine learning engineers",
+    tips: [
+      "Name the model, task or problem in the first line.",
+      "Show a short demo, a notebook or the docs instead of claims.",
+      "For roles, share the team, the problem and the pay range up front.",
+      "Offer a free tier or a repo link before asking for a call.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: {
+    heading: "Data sources and compliance",
+    p1: "We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read [where our B2B data comes from](/data-sources) and [how we handle GDPR and data rights](/gdpr).",
+    p2: "Before you send, read our guides on [how to verify a B2B email list](/guides/verify-b2b-email-list) and [whether it is legal to buy a B2B email list](/guides/buying-email-lists-legal).",
+  },
+  faqs: [
+    ["What is an AI and machine learning email list?", "An AI and machine learning email list is a file of AI engineers, machine learning engineers, AI consultants and related roles with names, exact titles, verified work emails, LinkedIn URLs and company details. AI tool companies, recruiters and event teams use it for outreach. Clean Rows builds each list fresh to the titles and seniority you choose."],
+    ["Which AI and machine learning roles can you include?", "You can include AI engineers, machine learning and MLOps engineers, generative AI and LLM engineers, applied and research scientists, AI solutions architects, AI consultants and AI leaders. We agree the title map with you before research starts. Data scientists and data engineers can be added as a separate rule."],
+    ["Can I filter by model, framework or cloud provider?", "Only where people name it in their job title, such as LLM Engineer or NLP Engineer. We do not sell tech stack data, so there is no field for the models, frameworks or cloud providers a team uses."],
+    ["How much does an AI and machine learning email list cost?", "10,000 AI and machine learning contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Is this a candidate database for AI hiring?", "No. The file holds work contacts for outreach: names, titles, work emails and company details. It has no CVs, candidate profiles or personal emails."],
+    ["Can I get a free sample first?", "Yes. Send the AI titles, seniority, company types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup."],
+  ],
+  closing: {
+    heading: "Get an AI and machine learning list sample built to your brief",
+    body: "Send the titles, seniority, company types and locations you want through the [free sample form](/free-sample). We deliver a free sample within 24 hours. No card, no call and no signup.",
+    crossLink: "Selling to the person who signs for AI tools? See the [CTO email list](/lists/cto-email-list). Need every engineer? See the [software engineers email list](/lists/software-engineers-email-list).",
+  },
+  serviceSchema: (() => {
+    const s = serviceSchema(
+      "AI and machine learning email list",
+      "AI engineers, machine learning engineers, AI consultants, generative AI specialists and AI solutions architects with verified work emails, built to your brief.",
+      `${site}/lists/ai-machine-learning-professionals-email-list`,
+      "Growth: 10,000 AI and machine learning contacts"
+    );
+    // The doc lists the 10,000 and 50,000 packages only.
+    const offers = (s.offers as Record<string, unknown>[]).slice(0, 2);
+    offers[1] = { ...offers[1], name: "Scale: 50,000 AI and machine learning contacts" };
+    return { ...s, offers };
+  })(),
+  related: [
+    ["/lists/software-engineers-email-list", "Software engineers", "Engineers and engineering managers, for tech recruiters and developer tools."],
+    ["/lists/cto-email-list", "Engineering leaders", "CTO, VP and Head of Engineering titles."],
+    ["/lists/it-decision-makers-email-list", "IT decision makers", "CIOs, CTOs, IT Directors and security and infrastructure heads in one brief."],
   ],
 });
 

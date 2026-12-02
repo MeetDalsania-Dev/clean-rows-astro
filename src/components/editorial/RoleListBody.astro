@@ -98,6 +98,10 @@ const tablesAt = (at: string) => (role.tableSections || []).filter((t) => t.at =
           </tr>
         </thead>
         <tbody>
+          {role.fields.rows ? role.fields.rows.map(([field, what, note]) => (
+            <tr><th scope="row">{field}</th><td>{what}</td><td>{note}</td></tr>
+          )) : (
+          <>
           <tr>
             <th scope="row">First name and last name</th>
             <td>The name as the person writes it on their professional profile</td>
@@ -118,6 +122,8 @@ const tablesAt = (at: string) => (role.tableSections || []).filter((t) => t.at =
           <tr><th scope="row">Company size</th><td>Employee range</td><td>Every row, matched to your brief</td></tr>
           <tr><th scope="row">Industry</th><td>The company's industry</td><td>Every row, matched to your brief</td></tr>
           <tr><th scope="row">Location</th><td>Location for each row</td><td>Every row, filtered to your brief</td></tr>
+          </>
+          )}
         </tbody>
       </table>
     </div>
@@ -149,15 +155,15 @@ const tablesAt = (at: string) => (role.tableSections || []).filter((t) => t.at =
       <table class="ed-table ed-table-wrap">
         <thead>
           <tr>
-            <th scope="col">Title</th>
-            <th scope="col">Who it usually is</th>
-            <th scope="col">Include when</th>
+            <th scope="col">{role.titleMap.columns?.[0] ?? "Title"}</th>
+            <th scope="col">{role.titleMap.columns?.[1] ?? "Who it usually is"}</th>
+            <th scope="col">{role.titleMap.columns?.[2] ?? "Include when"}</th>
           </tr>
         </thead>
         <tbody>
           {role.titleMap.rows.map(([title, who, when]) => (
             <tr>
-              <th scope="row">{title}</th>
+              <th scope="row"><InlineLinks text={title} /></th>
               <td>{who}</td>
               <td>{when}</td>
             </tr>
@@ -239,7 +245,7 @@ const tablesAt = (at: string) => (role.tableSections || []).filter((t) => t.at =
   <div class="ed-wrap">
     <div class="ed-section-head">
       <div>
-        <p class="ed-kicker">COMPANY FILTERS YOU SET</p>
+        <p class="ed-kicker">{role.filters.kicker ?? "COMPANY FILTERS YOU SET"}</p>
         <h2 id="role-filters">{role.filters.heading}</h2>
       </div>
       <p><InlineLinks text={role.filters.calc} /></p>
@@ -518,7 +524,7 @@ const tablesAt = (at: string) => (role.tableSections || []).filter((t) => t.at =
         <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
         <h2 id="role-close">{role.closing.heading}</h2>
       </div>
-      <p>{role.closing.body}</p>
+      <p><InlineLinks text={role.closing.body} /></p>
     </div>
     <div class="section-cta">
       <div class="cta-pair">
