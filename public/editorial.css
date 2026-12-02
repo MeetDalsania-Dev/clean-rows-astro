@@ -225,6 +225,12 @@
   grid-template-columns: 1fr 1fr;
   gap: 32px;
 }
+@media (min-width: 801px) {
+  .editorial .ed-two-lists.ed-three-lists {
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 40px;
+  }
+}
 .editorial .ed-one-list {
   grid-template-columns: 1fr;
   margin-top: 20px;
@@ -1140,6 +1146,16 @@ html:has(body.editorial) {
 }
 .editorial .ed-compare td {
   width: 40%;
+}
+/* Six column compare tables: let the columns share the width evenly. */
+@media (min-width: 801px) {
+  .editorial .ed-compare.ed-compare-even thead th:first-child,
+  .editorial .ed-compare.ed-compare-even tbody th {
+    width: 14%;
+  }
+  .editorial .ed-compare.ed-compare-even td {
+    width: auto;
+  }
 }
 .editorial .ed-sources {
   padding: 48px 0;

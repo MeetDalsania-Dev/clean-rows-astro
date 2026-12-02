@@ -1,0 +1,478 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs = [
+  [
+    "What is a B2B data provider?",
+    "A B2B data provider sells business contact and company data to sales and marketing teams. The data can come as a searchable database, credits for lookups, an API or a delivered list. Most providers charge per seat, per credit or per list.",
+  ],
+  [
+    "Who are the main B2B data providers?",
+    "The comparison guides we checked in November 2026 all name ZoomInfo, Apollo, Lusha and Cognism. Data APIs such as People Data Labs and list services such as Clean Rows cover different jobs. The table above compares all eight by price model.",
+  ],
+  [
+    "Is there a free B2B contact database?",
+    "Several providers have free plans with a small monthly allowance: Apollo, Lusha and People Data Labs publish one. Free plans suit testing and single lookups, not a full campaign. Clean Rows offers a free sample built to your brief instead.",
+  ],
+  [
+    "How much does B2B data cost?",
+    "Entry paid plans in the table run from about $50 to $99 a month on monthly billing; several platforms price by quote only (checked November 2026). A delivered list is priced once: Clean Rows charges $199 for 10,000 contacts. Compare the total for your team size and how often you need new contacts.",
+  ],
+  [
+    "What is the difference between a B2B data provider and a list building service?",
+    "Most B2B data providers sell access to data your team searches and exports. A list building service is a provider that does the research for you and delivers a finished file. You pay once per list instead of per seat.",
+  ],
+  [
+    "Do I need a B2B data subscription?",
+    "You need one if several people prospect every day and want to search for themselves. If you run defined campaigns a few times a year, paying per list usually costs less and needs no contract. Our [subscription vs pay per list guide](/compare/b2b-data-subscriptions) covers the decision.",
+  ],
+  [
+    "Where does Clean Rows get its data?",
+    "From public B2B sources only: professional profiles, company websites, public directories and public filings. Each list is researched when you order, then every business email is checked with two verification tools. We do not sell personal emails.",
+  ],
+];
+
+const itemSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "B2B data providers",
+  itemListElement: ["ZoomInfo", "Apollo", "Cognism", "Lusha", "Seamless.AI", "UpLead", "People Data Labs", "Clean Rows"].map((name, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name,
+  })),
+};
+
+// Compare links to the subscriptions page until a /compare hub exists.
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="B2B Data Providers: 8 Compared by Price Model | Clean Rows"
+  description="Compare B2B data providers: ZoomInfo, Apollo, Cognism, Lusha, Seamless.AI, UpLead, People Data Labs and Clean Rows by price model and published price."
+  modified="2026-12-02"
+  label="B2B data providers"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[itemSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="B2B data providers"
+    title="B2B data providers compared: 8 options by price model"
+    accent="Databases, lookups, APIs and delivered lists"
+    description="The main B2B data providers are ZoomInfo, Apollo, Cognism, Lusha, Seamless.AI, UpLead, People Data Labs and Clean Rows. A B2B data provider sells business contact and company data, such as names, job titles, work emails, phone numbers and company details, to sales and marketing teams. The providers differ most in how you get the data: a database you search, credits you spend, an API you call or a list delivered to you. Clean Rows is the delivered list: 10,000 contacts for $199, one time, in about 24 hours."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the comparison table"
+    secondaryHref="#table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn profiles"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <!-- 1. Four kinds of provider -->
+  <section class="ed-section ed-tint" aria-labelledby="bdp-kinds">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <h2 id="bdp-kinds">Four kinds of B2B data provider</h2>
+        </div>
+        <p>
+          Before comparing names, decide how you want the data to reach you.
+          That choice sets the price model, the work left to your team and
+          which providers are worth a call.
+        </p>
+      </div>
+      <div class="ed-cards ed-cards-two">
+        <article>
+          <span class="ed-index">01</span>
+          <h3>Database platforms</h3>
+          <p>
+            Software with a searchable database of people and companies. Your
+            team filters, reveals and exports contacts, usually on a per seat
+            plan with credits. ZoomInfo, Apollo, Cognism, Seamless.AI and
+            UpLead work this way; several add outreach, intent or enrichment
+            tools.
+          </p>
+        </article>
+        <article>
+          <span class="ed-index">02</span>
+          <h3>Lookup tools</h3>
+          <p>
+            A browser extension or search that reveals one contact at a time
+            for a credit. Built for reps who already know who they want to
+            reach. Lusha is the example on this page.
+          </p>
+        </article>
+        <article>
+          <span class="ed-index">03</span>
+          <h3>Data APIs</h3>
+          <p>
+            Person and company records delivered through an API for developers
+            to build into products or pipelines. Priced by credits or records.
+            People Data Labs is the example on this page.
+          </p>
+        </article>
+        <article>
+          <span class="ed-index">04</span>
+          <h3>List building services</h3>
+          <p>
+            A team researches a list to your brief and delivers a file. There
+            is no software to learn and no seat to keep; you pay per list.
+            Clean Rows works this way. See <a class="ed-inline" href="/services/custom-lists">how the service works</a>.
+          </p>
+        </article>
+      </div>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="/pricing">See packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. The providers, one by one -->
+  <section class="ed-section" id="providers" aria-labelledby="bdp-providers">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <h2 id="bdp-providers">The providers, one by one</h2>
+        </div>
+        <p>
+          Eight providers in the same format: what it is, the price model, the
+          published starting price, the free option and who it fits. Every
+          price links to the provider's own pricing page, checked November
+          2026. Where no price is published, the page says “Quote on request”.
+        </p>
+      </div>
+
+      <h3 class="ed-subhead">ZoomInfo</h3>
+      <p>
+        Database platform with company and contact data plus engagement and
+        account based marketing tools. Price: <a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">quote on request</a>; its pricing page says the price depends on features, licenses and credit usage (checked November 2026). Free option: a free trial on its sales plans. Fits larger teams that want data and workflows in one platform. More detail in our <a class="ed-inline" href="/compare/zoominfo-alternatives">ZoomInfo alternatives</a> comparison.
+      </p>
+
+      <h3 class="ed-subhead">Apollo</h3>
+      <p>
+        Database platform with sequences, a dialer and CRM features. Per seat with credits: a free plan, then <a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Basic at $49 a seat a month billed annually</a> or $65 billed monthly (checked November 2026). Fits teams that prospect daily and want data and outreach in one tool. See also <a class="ed-inline" href="/compare/apollo-alternatives">Apollo alternatives</a>.
+      </p>
+
+      <h3 class="ed-subhead">Cognism</h3>
+      <p>
+        Database platform with contact data, CRM enrichment and intent data, positioned around data compliance. Standard and Pro plans include 5 seats; <a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">quote on request</a> (checked November 2026). No free plan or trial listed; the site links a free data sample. Fits teams that want a compliance focused platform.
+      </p>
+
+      <h3 class="ed-subhead">Lusha</h3>
+      <p>
+        Lookup tool with a B2B database and a browser extension. Credits: one per email, five per phone. A free plan with 40 credits a month, then <a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Starter at $49.90 a month billed monthly</a> with 400 credits a month (checked November 2026). Fits single lookups and small batches.
+      </p>
+
+      <h3 class="ed-subhead">Seamless.AI</h3>
+      <p>
+        Database platform with enrichment, job change tracking and buyer intent. <a class="ed-inline" href="https://seamless.ai/pricing" rel="noopener">Quote on request</a> with a free sign up (checked November 2026). Fits teams that want contact data and enrichment priced by its sales team.
+      </p>
+
+      <h3 class="ed-subhead">UpLead</h3>
+      <p>
+        Database platform for self serve list building. <a class="ed-inline" href="https://uplead.com/pricing" rel="noopener">Essentials at $74 a month billed annually</a> or $99 billed monthly, with 170 credits a month (checked November 2026). A 7 day free trial with 5 credits; no free plan. Fits teams that build lists themselves with a published monthly price.
+      </p>
+
+      <h3 class="ed-subhead">People Data Labs</h3>
+      <p>
+        Data API with person and company records for developers. A free plan with up to 100 credits a month that hides contact fields, then <a class="ed-inline" href="https://www.peopledatalabs.com/pricing" rel="noopener">Pro from $98 a month</a> (checked November 2026). Fits product and data teams that build data into their own software.
+      </p>
+
+      <h3 class="ed-subhead">Clean Rows: a list built to your brief</h3>
+      <p>
+        List building service. We research a fresh list to your ICP when you order: roles, seniority, industries, company size and locations. Every business email is checked with two verification tools, duplicates are removed and a person reviews the list before it ships as a CSV or Google Sheet. <a class="ed-inline" href="/pricing">10,000 contacts for $199</a>; 50,000 for $799; custom quotes from 100,000. If the list misses the brief you agreed, we rebuild it free or refund it.
+      </p>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="/buy-b2b-leads">Browse the lists</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Comparison table -->
+  <section class="ed-section ed-tint" id="table" aria-labelledby="bdp-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <h2 id="bdp-table">B2B data providers side by side</h2>
+        </div>
+        <p>
+          One row per provider, the same columns for each. Prices are from
+          each provider's own pricing page, checked November 2026.
+        </p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="bdp-table-hint">
+        Scroll sideways to see every column.
+      </p>
+      <div
+        class="ed-table-scroll ed-table-light"
+        role="region"
+        aria-label="B2B data providers compared"
+        aria-describedby="bdp-table-hint"
+        tabindex="0"
+      >
+        <table class="ed-table ed-table-wrap ed-compare ed-compare-even ed-table-stack">
+          <caption>
+            B2B data providers compared on the same columns. Prices as
+            published on each provider's own pricing page, checked November
+            2026.
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Provider</th>
+              <th scope="col">Model</th>
+              <th scope="col">Pricing model</th>
+              <th scope="col">Starting price (checked November 2026)</th>
+              <th scope="col">Free plan or trial</th>
+              <th scope="col">Who it fits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">ZoomInfo</th>
+              <td data-label="Model">Database subscription</td>
+              <td data-label="Pricing model">Quoted by sales; based on features, licenses and credit usage</td>
+              <td data-label="Starting price"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">Quote on request</a></td>
+              <td data-label="Free plan or trial">Free trial on sales plans; no free plan</td>
+              <td data-label="Who it fits">Larger teams that want data, engagement and account workflows in one platform</td>
+            </tr>
+            <tr>
+              <th scope="row">Apollo</th>
+              <td data-label="Model">Database subscription with outreach tools</td>
+              <td data-label="Pricing model">Per seat, monthly or annual, with credits</td>
+              <td data-label="Starting price"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Free plan; Basic $49 a seat a month billed annually ($65 billed monthly)</a></td>
+              <td data-label="Free plan or trial">Yes, free plan and free trial</td>
+              <td data-label="Who it fits">Teams that prospect daily and want data and outreach in one tool</td>
+            </tr>
+            <tr>
+              <th scope="row">Cognism</th>
+              <td data-label="Model">Database subscription</td>
+              <td data-label="Pricing model">Quoted by sales; Standard and Pro plans include 5 seats</td>
+              <td data-label="Starting price"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">Quote on request</a></td>
+              <td data-label="Free plan or trial">No free plan or trial listed</td>
+              <td data-label="Who it fits">Teams that want a compliance focused data platform with intent data</td>
+            </tr>
+            <tr>
+              <th scope="row">Lusha</th>
+              <td data-label="Model">Contact lookup with a database</td>
+              <td data-label="Pricing model">Credits per month or year; 1 credit per email, 5 per phone</td>
+              <td data-label="Starting price"><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Free plan; Starter $49.90 a month billed monthly (400 credits)</a></td>
+              <td data-label="Free plan or trial">Yes, free plan (40 credits a month)</td>
+              <td data-label="Who it fits">Single lookups and small batches from a browser extension</td>
+            </tr>
+            <tr>
+              <th scope="row">Seamless.AI</th>
+              <td data-label="Model">Database subscription</td>
+              <td data-label="Pricing model">Quoted by sales</td>
+              <td data-label="Starting price"><a class="ed-inline" href="https://seamless.ai/pricing" rel="noopener">Quote on request</a></td>
+              <td data-label="Free plan or trial">Free sign up offered</td>
+              <td data-label="Who it fits">Teams that want contact data, enrichment and intent priced by sales</td>
+            </tr>
+            <tr>
+              <th scope="row">UpLead</th>
+              <td data-label="Model">Database subscription</td>
+              <td data-label="Pricing model">Monthly or annual plans with credits</td>
+              <td data-label="Starting price"><a class="ed-inline" href="https://uplead.com/pricing" rel="noopener">Essentials $74 a month billed annually ($99 billed monthly)</a></td>
+              <td data-label="Free plan or trial">7 day free trial (5 credits); no free plan</td>
+              <td data-label="Who it fits">Self serve list building with a published monthly price</td>
+            </tr>
+            <tr>
+              <th scope="row">People Data Labs</th>
+              <td data-label="Model">Data API</td>
+              <td data-label="Pricing model">Monthly or annual credits through an API</td>
+              <td data-label="Starting price"><a class="ed-inline" href="https://www.peopledatalabs.com/pricing" rel="noopener">Free plan; Pro from $98 a month</a></td>
+              <td data-label="Free plan or trial">Yes, free plan (100 credits a month, contact fields hidden)</td>
+              <td data-label="Who it fits">Product and data teams that need person and company data through an API</td>
+            </tr>
+            <tr>
+              <th scope="row">Clean Rows</th>
+              <td data-label="Model">List building service</td>
+              <td data-label="Pricing model">Per list, one time; no seats or subscription</td>
+              <td data-label="Starting price"><a class="ed-inline" href="/pricing">$199 for 10,000 contacts</a></td>
+              <td data-label="Free plan or trial">Free sample before you pay</td>
+              <td data-label="Who it fits">A defined list for a campaign without a seat or subscription</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Test us with a free sample</a>
+          <a class="button cta-secondary" href="/calculator">Compare list cost vs a seat</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Five questions -->
+  <section class="ed-section" aria-labelledby="bdp-choose">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <h2 id="bdp-choose">How to choose a B2B data provider: five questions</h2>
+        </div>
+        <p>
+          Ask every provider the same five questions, including us. The
+          answers sort the list faster than any feature grid.
+        </p>
+      </div>
+      <div class="ed-cards">
+        <article>
+          <span class="ed-index">01</span>
+          <h3>Who does the research?</h3>
+          <p>
+            On a platform, your team searches and cleans. With a list service,
+            the provider does it and you check the result. Count the hours as
+            part of the price.
+          </p>
+        </article>
+        <article>
+          <span class="ed-index">02</span>
+          <h3>How do you pay?</h3>
+          <p>
+            Per seat, per credit, per API call or per list. Match the model to
+            how often you need new contacts: daily needs suit a seat, one
+            campaign suits a list. Our <a class="ed-inline" href="/compare/b2b-data-subscriptions">per list vs per seat comparison</a> works through the numbers.
+          </p>
+        </article>
+        <article>
+          <span class="ed-index">03</span>
+          <h3>When is the data gathered?</h3>
+          <p>
+            A database serves records it already holds and refreshes them on
+            its own schedule. A list service researches when you order. Ask
+            when each record was last checked.
+          </p>
+        </article>
+        <article>
+          <span class="ed-index">04</span>
+          <h3>Which fields do you get?</h3>
+          <p>
+            Ask for the column list before you buy. Ask which fields can be
+            empty too. Mobile numbers, for example, are not found for every
+            person. See <a class="ed-inline" href="/whats-in-the-file">the fields in every Clean Rows file</a>.
+          </p>
+        </article>
+        <article>
+          <span class="ed-index">05</span>
+          <h3>What happens if the data misses?</h3>
+          <p>
+            Ask what the provider does if the data does not match what you
+            asked for: credits back, a rebuild or a refund. Clean Rows rebuilds
+            free or refunds if the list misses the agreed brief.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Fit -->
+  <section class="ed-section ed-tint" aria-labelledby="bdp-fit">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <h2 id="bdp-fit">When Clean Rows fits and when a database tool fits better</h2>
+        </div>
+        <p>
+          Most teams that prospect every day are better served by a database
+          tool. A delivered list fits a narrower set of jobs. It helps to know
+          which one you have.
+        </p>
+      </div>
+      <div class="ed-two-lists ed-three-lists">
+        <article>
+          <h3>A database tool fits better if</h3>
+          <ul>
+            <li>Several people search for new contacts every day</li>
+            <li>You want data, sequences and a dialer in one place</li>
+            <li>You need intent data, job change alerts or live CRM enrichment</li>
+            <li>You need technology stack data, which Clean Rows does not provide</li>
+            <li>You want to build data into your own product through an API</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Clean Rows fits if</h3>
+          <ul>
+            <li>You need one defined list for a campaign</li>
+            <li>Nobody has time to search, filter and clean exports</li>
+            <li>You would rather pay once per list than per seat each month</li>
+            <li>You run campaigns for clients and want one file per client</li>
+          </ul>
+        </article>
+        <article>
+          <h3>What Clean Rows does not offer</h3>
+          <ul>
+            <li>A searchable database or an API</li>
+            <li>Technology stack data or intent signals</li>
+            <li>Sequences, a dialer or a native CRM sync</li>
+            <li>Instant export: research starts when you order</li>
+          </ul>
+        </article>
+      </div>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="/services/custom-lists">How the service works</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <FAQ
+    title="B2B data providers, answered"
+    items={faqs}
+  />
+
+  <section class="ed-section ed-sources" aria-labelledby="bdp-sources">
+    <div class="ed-wrap">
+      <h2 id="bdp-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">ZoomInfo pricing</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">Cognism pricing</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Lusha pricing</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://seamless.ai/pricing" rel="noopener">Seamless.AI pricing</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://uplead.com/pricing" rel="noopener">UpLead pricing</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="https://www.peopledatalabs.com/pricing" rel="noopener">People Data Labs pricing</a><span>Checked November 2026.</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+        <li><a class="ed-inline" href="/buy-b2b-leads">Buy B2B leads</a><span>Ready to buy a list? It has the packages and an eight point buyer checklist.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+    description="Describe the audience a platform would otherwise be searching for."
+  />
+  <Related items={[["/compare/zoominfo-alternatives", "ZoomInfo alternatives", "Pay per list or per seat, compared."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/whats-in-the-file", "See what's in the file", "The standard fields and a CSV preview."]]} />
+</Layout>
