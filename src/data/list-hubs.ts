@@ -48,6 +48,14 @@ export const industryLists: HubCard[] = [
   ["/lists/nurses-email-list", "Nurses email list", "Nurse managers, directors of nursing and nurse practitioners."],
   ["/lists/dentists-email-list", "Dentists email list", "Practice owners, office managers and DSO leaders."],
   ["/lists/chiropractors-email-list", "Chiropractor email list", "Clinic owners and chiropractors."],
+  ["/lists/nurse-practitioners-email-list", "Nurse practitioners email list", "NPs by focus area and practice type."],
+  ["/lists/general-practitioners-email-list", "General practitioners email list", "Family doctors, primary care physicians and practice owners."],
+  ["/lists/surgeons-email-list", "Surgeons email list", "Surgeons, chiefs of surgery and surgical practice owners."],
+  ["/lists/orthopedic-surgeons-email-list", "Orthopedic surgeons email list", "Surgeons by subspecialty, practice owners and medical directors."],
+  ["/lists/plastic-surgeons-email-list", "Plastic surgeons email list", "Plastic and cosmetic surgeons and practice owners."],
+  ["/lists/ophthalmologists-email-list", "Ophthalmologist email list", "Eye surgeons, practice owners and medical directors."],
+  ["/lists/pharmacists-email-list", "Pharmacist email list", "Pharmacy owners, managers and clinical pharmacists."],
+  ["/lists/physical-therapists-email-list", "Physical therapist email list", "PT clinic owners, clinic directors and therapists."],
   ["/lists/ambulatory-surgery-centers-email-list", "Ambulatory surgery centers email list", "ASC administrators, medical directors and owners."],
 ];
 
