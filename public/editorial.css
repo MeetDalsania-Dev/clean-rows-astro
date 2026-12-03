@@ -17,7 +17,7 @@
 .editorial .ed-breadcrumb {
   display: flex;
   gap: 12px;
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
   color: var(--ed-muted);
   margin-bottom: 44px;
 }
@@ -102,7 +102,7 @@
   text-decoration-color: #92ab9c;
 }
 .editorial .ed-note {
-  font-size: 0.78rem;
+  font-size: 0.8125rem;
   color: var(--ed-muted);
   margin: 20px 0 0;
 }
@@ -169,7 +169,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: #397354;
 }
 .editorial .ed-status {
@@ -473,7 +473,7 @@
     gap: 12px;
   }
   .editorial .ed-note {
-    font-size: 0.72rem;
+    font-size: 0.8125rem;
   }
   .editorial .ed-brief-body {
     padding: 24px;
@@ -481,7 +481,7 @@
   .editorial .ed-brief-bar {
     padding: 15px 20px;
     gap: 12px;
-    font-size: 0.6rem;
+    font-size: 0.8125rem;
   }
   .editorial .ed-two-lists,
   .editorial .ed-cards,
@@ -571,7 +571,7 @@ html:has(body.editorial) {
   font-weight: 600;
 }
 .editorial .ed-sample-path p {
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
   margin: 4px 0 0;
   color: var(--ed-muted);
 }
@@ -615,7 +615,7 @@ html:has(body.editorial) {
 .editorial .ed-table caption {
   caption-side: bottom;
   padding: 14px 24px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   text-align: left;
   color: var(--ed-muted);
 }
@@ -654,7 +654,7 @@ html:has(body.editorial) {
   background: #edf5ee;
 }
 .editorial .ed-file-disclaimer {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   margin: 18px 0 0;
 }
 .editorial .ed-field-grid {
@@ -718,7 +718,7 @@ html:has(body.editorial) {
   padding: 4px 7px;
   border: 1px solid #e1e8e0;
   border-radius: 4px;
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   color: #55735f;
   overflow-wrap: anywhere;
 }
@@ -805,7 +805,7 @@ html:has(body.editorial) {
     gap: 12px;
   }
   .editorial .ed-download {
-    font-size: 0.8rem;
+    font-size: 0.8125rem;
   }
 }
 /* The example file is a neutral data preview, not a provider comparison. */
@@ -851,7 +851,8 @@ html:has(body.editorial) {
 .editorial .ed-plan-strip li:last-child {
   border-bottom: 0;
 }
-.editorial .ed-plan-strip li.featured {
+.editorial .ed-plan-strip li.featured,
+.editorial .ed-plan-cards .ed-plan-growth {
   background: #f1f7f0;
   box-shadow: inset 3px 0 0 #39855f;
 }
@@ -872,7 +873,7 @@ html:has(body.editorial) {
   line-height: 1.2;
 }
 .editorial .ed-plan-price span {
-  font-size: 0.78rem;
+  font-size: 0.8125rem;
   color: var(--ed-muted);
 }
 .editorial .ed-plan-choice {
@@ -886,7 +887,7 @@ html:has(body.editorial) {
   background: #edf5ee;
 }
 .editorial .ed-plan-note {
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
   margin: 16px 0 0;
 }
 .editorial .ed-brief-pair {
@@ -974,7 +975,7 @@ html:has(body.editorial) {
   .editorial .blog-prose .ed-scroll-hint,
   .editorial .ed-section .ed-scroll-hint {
     display: block;
-    font-size: 0.8rem;
+    font-size: 0.8125rem;
     margin: 0 0 12px;
   }
 }
@@ -1375,7 +1376,7 @@ html:has(body.editorial) {
   caption-side: bottom;
   text-align: left;
   padding: 14px 22px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--ed-muted);
   border-top: 1px solid #e2e9e1;
 }
@@ -1387,7 +1388,7 @@ html:has(body.editorial) {
 }
 .editorial .ed-feature-chart thead th {
   background: #fafbf8;
-  font-size: 0.78rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: #234d36;
 }
@@ -1401,7 +1402,7 @@ html:has(body.editorial) {
 }
 .editorial .ed-feature-chart tbody th small {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 400;
   color: var(--ed-muted);
   margin-top: 2px;
@@ -1466,7 +1467,7 @@ html:has(body.editorial) {
   fill: #45604f;
 }
 .editorial .ed-figure figcaption {
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
   color: var(--ed-muted);
   margin-top: 14px;
 }
@@ -1950,7 +1951,7 @@ html:has(body.editorial) {
 }
 .editorial .ed-filecard-bar span {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: #5c7264;
   margin-top: 3px;
 }
@@ -1958,7 +1959,7 @@ html:has(body.editorial) {
   margin-left: auto;
   color: #9aa9a1;
   letter-spacing: 2px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .editorial .ed-filecard-rows {
   padding: 6px 0;
@@ -1979,7 +1980,7 @@ html:has(body.editorial) {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font-size: 0.7rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   flex-shrink: 0;
   background: #e0f8e9;
@@ -2005,7 +2006,7 @@ html:has(body.editorial) {
   border-radius: 50%;
   background: #e5f8ec;
   color: #00815b;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .editorial .ed-filecard-chips {
   display: flex;
@@ -2016,7 +2017,7 @@ html:has(body.editorial) {
   background: #fcfdfc;
 }
 .editorial .ed-filecard-chips span {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: #145d41;
   background: #e5f8ec;
@@ -2049,7 +2050,7 @@ html:has(body.editorial) {
 .editorial .ed-maskcard thead th {
   text-align: left;
   padding: 14px 20px 6px;
-  font: 600 0.68rem/1.3 "JetBrains Mono", "JetBrains Mono Fallback", monospace;
+  font: 600 0.8125rem/1.3 "JetBrains Mono", "JetBrains Mono Fallback", monospace;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #5c7264;
@@ -2080,7 +2081,7 @@ html:has(body.editorial) {
 .editorial .ed-mask-person small {
   display: block;
   margin-top: 3px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: #5c7264;
 }
 .editorial .ed-mask-email {
@@ -2147,7 +2148,7 @@ html:has(body.editorial) {
 }
 .editorial .ed-strip p {
   margin: 3px 0 0;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: #5c7264;
   line-height: 1.5;
 }
@@ -2184,7 +2185,7 @@ html:has(body.editorial) {
   border-radius: 50%;
   background: #e0f8e9;
   color: #145d41;
-  font: 600 0.75rem/1 "JetBrains Mono","JetBrains Mono Fallback",monospace;
+  font: 600 0.8125rem/1 "JetBrains Mono","JetBrains Mono Fallback",monospace;
 }
 .editorial .ed-step-cards h3 {
   font-size: 0.9375rem;
@@ -2301,7 +2302,7 @@ html:has(body.editorial) {
     content: attr(data-label);
     display: block;
     margin-top: 8px;
-    font-size: 0.72rem;
+    font-size: 0.8125rem;
     font-weight: 600;
     color: #234d36;
   }
@@ -2381,7 +2382,7 @@ html:has(body.editorial) {
   padding: 0 18px;
   cursor: pointer;
   list-style: none;
-  font: 600 0.75rem/1 "JetBrains Mono","JetBrains Mono Fallback",monospace;
+  font: 600 0.8125rem/1 "JetBrains Mono","JetBrains Mono Fallback",monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ed-ink);
@@ -2457,7 +2458,7 @@ html:has(body.editorial) {
 }
 .editorial .blog-toc-title {
   margin: 0 0 8px 10px;
-  font: 600 0.7rem/1 "JetBrains Mono","JetBrains Mono Fallback",monospace;
+  font: 600 0.8125rem/1 "JetBrains Mono","JetBrains Mono Fallback",monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ed-muted);
@@ -2479,7 +2480,7 @@ html:has(body.editorial) {
 }
 .editorial .blog-prose .blog-box-title {
   margin: 0 0 8px;
-  font: 600 0.72rem/1.2 "JetBrains Mono","JetBrains Mono Fallback",monospace;
+  font: 600 0.8125rem/1.2 "JetBrains Mono","JetBrains Mono Fallback",monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #145d41;
@@ -2561,7 +2562,7 @@ html:has(body.editorial) {
   border-radius: 50%;
   background: #e0f8e9;
   color: #145d41;
-  font: 600 0.75rem/1 "JetBrains Mono","JetBrains Mono Fallback",monospace;
+  font: 600 0.8125rem/1 "JetBrains Mono","JetBrains Mono Fallback",monospace;
 }
 .editorial .blog-prose .blog-checklist ul {
   list-style: none;
@@ -2640,4 +2641,34 @@ html:has(body.editorial) {
 }
 .editorial .blog-prose .ed-scroll-hint {
   margin-top: 1.6em;
+}
+
+/* Mobile legibility: labels, table heads and captions at least 13px. */
+.editorial :is(.ed-kicker, .ed-step-num, .blog-box-title, .blog-toc-title, .blog-toc-mobile summary, .eyebrow, .eyebrow span, .micro, .slack-invite-help, .form-title span, .ed-selection, .form-progress-number, .field-help, .footer-bottom, .footer-bottom a, .cookie-settings),
+.editorial :is(.ed-table, .blog-table, .ed-maskcard-scroll) th,
+.editorial caption {
+  font-size: 0.8125rem !important;
+}
+/* Tap targets: at least 44px through padding, text size unchanged. */
+.editorial .ed-breadcrumb {
+  align-items: center;
+  margin-bottom: 30px;
+}
+.editorial .ed-breadcrumb a,
+.editorial .footer-bottom a,
+.editorial .footer-bottom .cookie-settings,
+.editorial .footer-brand .logo {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.editorial .micro a {
+  display: inline-block;
+  padding-block: 12px;
+  margin-block: -12px;
+}
+@media (max-width: 1000px) {
+  .editorial .ed-breadcrumb {
+    margin-bottom: 16px;
+  }
 }

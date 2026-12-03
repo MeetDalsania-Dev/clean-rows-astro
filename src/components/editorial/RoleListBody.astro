@@ -14,11 +14,19 @@ import TableSection from "./TableSection.astro";
 const { role } = Astro.props;
 const sampleVisible = role.sample.rows.length > 0;
 const tablesAt = (at: string) => (role.tableSections || []).filter((t) => t.at === at);
+// Say "no card, no call and no signup" once per page: the FAQ comes first, so the closing drops it.
+const NO_CARD = /no card, no call and no signup/i;
+const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
+  ? role.closing.body
+      .replace(/,? with no card, no call and no signup\./i, ".")
+      .replace(/\s*No card, no call and no signup\./, "")
+  : role.closing.body;
 ---
 
 <Hero
   crumb={role.crumb}
   label={role.meta.label}
+  kicker={role.crumb ? role.crumb[1] : role.meta.label}
   title={role.hero.title}
   accent={role.hero.accent}
   description={role.hero.intro}
@@ -249,7 +257,7 @@ const tablesAt = (at: string) => (role.tableSections || []).filter((t) => t.at =
         <p class="ed-kicker">{role.filters.kicker ?? "COMPANY FILTERS YOU SET"}</p>
         <h2 id="role-filters">{role.filters.heading}</h2>
       </div>
-      <p><InlineLinks text={role.filters.calc} /></p>
+      {role.filters.calc && <p><InlineLinks text={role.filters.calc} /></p>}
     </div>
     <div class="ed-table-scroll ed-table-light" role="region" aria-label={role.filters.heading} tabindex="0">
       <table class="ed-table">
@@ -525,7 +533,7 @@ const tablesAt = (at: string) => (role.tableSections || []).filter((t) => t.at =
         <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
         <h2 id="role-close">{role.closing.heading}</h2>
       </div>
-      <p><InlineLinks text={role.closing.body} /></p>
+      <p><InlineLinks text={closingBody} /></p>
     </div>
     <div class="section-cta">
       <div class="cta-pair">

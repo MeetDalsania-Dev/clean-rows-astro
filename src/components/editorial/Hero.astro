@@ -8,6 +8,8 @@ interface PanelProps {
 }
 interface Props {
   label: string;
+  /** Optional eyebrow above the H1; defaults to label. */
+  kicker?: string;
   title: string;
   accent?: string;
   description: string;
@@ -31,6 +33,7 @@ interface Props {
 }
 const {
   label,
+  kicker,
   title,
   accent,
   description,
@@ -71,7 +74,7 @@ const avatarClasses = ["a0", "a1", "a2"];
       <div>
         <p class="ed-kicker">
           <span></span>
-          {label}
+          {kicker ?? label}
         </p>
         <h1>{title}</h1>
         {accent && <p class="ed-accent">{accent}</p>}

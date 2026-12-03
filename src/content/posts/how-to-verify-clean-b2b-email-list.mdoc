@@ -29,8 +29,8 @@ faqs:
   - question: How often should I clean my B2B email list?
     answer: >-
       Verify again before any send if the list is more than a few weeks old.
-      HubSpot estimates that B2B data decays by about 2.1% a month, so an
-      untouched list keeps losing accuracy. Remove hard bounces after every
+      Contact data goes out of date as people change jobs, so an untouched
+      list keeps losing accuracy. Remove hard bounces after every
       campaign.
   - question: Should I remove role addresses like info@ from a B2B list?
     answer: >-
@@ -47,7 +47,6 @@ This guide explains what each check does, where it stops working and how often t
 - A mailbox pass on a catch all domain does not prove the person exists.
 - Role addresses and duplicates should be removed or set aside before a cold send.
 - Bounce rate is bounces divided by sends times 100. Remove hard bounces at once.
-- Re verify any list that is more than a few weeks old before you send.
 {% /takeaways %}
 
 ## How to verify a B2B email list: the checks in order
@@ -154,16 +153,16 @@ There are two kinds of bounce:
 - **Hard bounces** come from a permanent failure, such as an address that does not exist. Remove them at once and never retry them.
 - **Soft bounces** come from a temporary problem, such as a full mailbox. Retry later and remove the address if it keeps failing.
 
-Mailbox providers watch how your mail performs. Google's [email sender guidelines](https://support.google.com/a/answer/14229414) ask senders to keep the spam rate reported in Postmaster Tools below 0.1% and to avoid ever reaching 0.3% or higher. Gmail’s [sender guidelines](https://support.google.com/mail/answer/81126?hl=en-EN) also advise lowering your sending volume if messages start to bounce or get deferred, until the error rate falls. Verified lists and quick bounce removal help you stay inside those limits.
+Mailbox providers watch how your mail performs. Google's [email sender guidelines](https://support.google.com/a/answer/14229414) ask senders to keep the spam rate reported in Postmaster Tools below 0.1% and to avoid ever reaching 0.3% or higher. Gmail’s [sender guidelines](https://support.google.com/mail/answer/81126?hl=en) also advise lowering your sending volume if messages start to bounce or get deferred, until the error rate falls. Verified lists and quick bounce removal help you stay inside those limits.
 
 ## How often to re clean your list
 
-People change jobs, get promoted and leave companies. Companies merge and change domains. [HubSpot’s database decay simulation](https://www.hubspot.com/database-decay), based on MarketingSherpa research, estimates that B2B contact data decays by about 2.1% a month. Our post on [B2B data decay](/blog/b2b-data-decay) shows what that means for a list after three, six and twelve months.
+People change jobs, get promoted and leave companies. Companies merge and change domains. [HubSpot](https://www.hubspot.com/database-decay) cites older MarketingSherpa research that puts B2B data decay at about 2.1% a month, so treat it as a rough guide. Our post on [B2B data decay](/blog/b2b-data-decay) shows what that means for a list after three, six and twelve months.
 
 Use this routine:
 
 {% checklist %}
-- Verify the list again before any send if it is more than a few weeks old.
+- Run the checks again on the day of the send.
 - Remove hard bounces after every campaign.
 - Retry soft bounces once, then remove repeat failures.
 - Update records from replies such as job change and out of office notes.
