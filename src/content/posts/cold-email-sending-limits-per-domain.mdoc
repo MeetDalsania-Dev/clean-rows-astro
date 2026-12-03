@@ -1,0 +1,167 @@
+---
+title: How many emails per day per domain for cold outreach
+draft: false
+seoTitle: 'How Many Emails Per Day Per Domain? Cold Outreach Limits'
+description: >-
+  How many emails per day per domain for cold outreach: what Gmail and Google
+  publish, what practitioners use and how to set a safe daily volume.
+publishedDate: 2026-12-03
+author: meet-dalsania
+category: outbound
+faqs:
+  - question: How many cold emails can I send per day from one domain?
+    answer: >-
+      No provider publishes a cold email limit per domain. Many practitioners
+      keep each mailbox to a few dozen cold emails a day and spread volume
+      over two or three mailboxes per domain. Treat that as practitioner
+      guidance and watch your bounce and spam rates before you raise it.
+  - question: What is the Gmail daily sending limit?
+    answer: >-
+      Google's Gmail help page says you may hit a sending limit if you send to
+      more than 500 recipients in one email or more than 500 emails in a day
+      from a personal account. Google Workspace accounts have their own
+      limits, so check the current figure in Google's admin help.
+  - question: What happens if I send more than 5,000 emails a day to Gmail?
+    answer: >-
+      Google's sender guidelines say senders of more than 5,000 messages a day
+      to Gmail accounts must meet extra rules. These include SPF, DKIM and
+      DMARC, an aligned From domain and one click unsubscribe for marketing
+      messages.
+  - question: Should I use a separate domain for cold email?
+    answer: >-
+      Many teams send cold email from a second domain so their main domain
+      stays clear of any reputation damage. The second domain still needs
+      SPF, DKIM and DMARC and a slow warm up. It does not make poor targeting
+      or unverified lists safe.
+  - question: How do I know if I am sending too much?
+    answer: >-
+      Rising bounces, deferrals and spam complaints are the signs. Google asks
+      senders to keep the spam rate in Postmaster Tools below 0.1% and never
+      reach 0.3%. Cut volume as soon as those numbers climb.
+---
+How many emails per day per domain is safe for cold outreach? No mailbox provider publishes a cold email limit per domain. What they publish are account sending limits and rules for bulk senders. Most practitioners stay well under those limits: a few dozen cold emails per mailbox per day, spread across two or three mailboxes on each sending domain. That is practitioner guidance, not a provider rule, so set your own number from your bounce and spam rates.
+
+{% takeaways %}
+- Providers publish account limits and bulk sender rules, not a cold email limit per domain.
+- A personal Gmail account may hit a limit above 500 emails sent in a day.
+- Senders of more than 5,000 messages a day to Gmail accounts must meet extra rules.
+- Practitioners usually send far less than any limit: a few dozen cold emails per mailbox per day.
+- Your bounce and spam rates decide your real ceiling.
+{% /takeaways %}
+
+## What the providers actually publish
+
+There are two kinds of published numbers and neither one is a cold email quota.
+
+**Account sending limits.** These cap how much one account can send in a day. They exist to stop abuse and hitting one blocks sending for a while. Google's Gmail help page on [sending limits](https://support.google.com/mail/answer/22839?hl=en) says a personal Gmail account may see a limit message if you send to more than 500 recipients in a single email or send more than 500 emails in a day. It adds that you should be able to send again within 1 to 24 hours.
+
+Google Workspace and Microsoft 365 accounts have their own per user limits. Both companies publish them in their admin documentation and update them from time to time. Check the current figure for your plan in your admin console before you plan a campaign around it. We do not quote those numbers here because we could not confirm the current versions for this post.
+
+**Bulk sender rules.** These set the standards a sender must meet to keep reaching the inbox. Google's [email sender guidelines](https://support.google.com/mail/answer/81126?hl=en) say that starting February 1, 2024, senders who send more than 5,000 messages per day to Gmail accounts must meet an extra set of requirements.
+
+{% callout type="note" title="An account limit is not a safe volume" %}
+An account limit tells you when the provider stops you. It says nothing about how many cold emails you can send before replies drop and complaints rise. Cold outreach goes wrong long before most accounts hit their cap.
+{% /callout %}
+
+## What Google asks of every sender
+
+Google's sender guidelines apply to everyone who sends to Gmail, with stricter rules above 5,000 messages a day. The parts that matter most for cold email:
+
+| Requirement | All senders | More than 5,000 a day to Gmail |
+| --- | --- | --- |
+| Authentication | SPF or DKIM | SPF, DKIM and DMARC |
+| From domain | | Aligned with the SPF or DKIM domain |
+| Spam rate in Postmaster Tools | Below 0.3% | Below 0.1%, never 0.3% or higher |
+| Unsubscribe | | One click unsubscribe for marketing messages, plus a visible link |
+
+The guidelines say to keep spam rates reported in Postmaster Tools below 0.10% and to avoid ever reaching 0.30%. A cold campaign to the wrong people can pass that line fast, because people who never asked for your email are the most likely to mark it as spam.
+
+Most cold outreach teams send well below 5,000 a day. Meet the stricter rules anyway. SPF, DKIM and DMARC cost little to set up and they protect the domain you send from.
+
+## How many emails per day per domain practitioners use for cold outreach
+
+Because no provider sets a cold email number, teams rely on habits that have worked for them. The ranges below are practitioner guidance gathered from how outbound teams describe their setups. They are not provider rules or measured results and your numbers may be different.
+
+| Setting | Common practitioner range | Why |
+| --- | --- | --- |
+| Cold emails per mailbox per day | A few dozen, often 30 to 50 | Keeps each mailbox looking like a person |
+| Mailboxes per sending domain | Two or three | Spreads volume without crowding one domain |
+| Cold emails per domain per day | Roughly 60 to 150 | The result of the two rows above |
+| Warm up for a new mailbox | Two to four weeks, volume raised slowly | Builds a sending history first |
+| Gap between sends | Minutes, not seconds | Avoids bursts that look automated |
+
+Google's guidelines back the slow approach. For large senders they recommend sending at a consistent rate, avoiding bursts and starting with a low volume that rises slowly over time.
+
+{% callout type="warning" title="Treat these as a starting point" %}
+These ranges come from practice, not from Google or Microsoft. Start at the low end, watch your bounce and spam rates for a week and only then raise volume.
+{% /callout %}
+
+## Why volume per domain matters more than volume per mailbox
+
+Mailbox providers judge reputation at several levels: the sending IP, the domain and the account. When you add mailboxes on one domain, the domain carries all of their sending. Three mailboxes at 50 a day each put 150 cold emails a day on one domain. If one mailbox sends to a poor list, the complaints land on the domain the other two share.
+
+That is why teams think in emails per domain. It is also why many send cold email from a second domain rather than their main one. If the second domain picks up a poor reputation, invoices and support replies from the main domain keep landing.
+
+A second domain is not a shortcut. It still needs SPF, DKIM and DMARC, a warm up and the same care over who you email.
+
+## How to work out your own daily number
+
+Work from the domain down rather than from the tool's maximum.
+
+{% steps %}
+1. **Set up authentication.** Add SPF, DKIM and DMARC for each sending domain and check the From domain aligns.
+2. **Pick a starting volume.** Begin at the low end of the practitioner range for each mailbox.
+3. **Warm up new mailboxes.** Raise volume in small steps over a few weeks.
+4. **Send to verified addresses only.** Remove anything that failed verification before the send.
+5. **Watch bounces and complaints daily.** Check your sending tool and Postmaster Tools.
+6. **Raise volume slowly.** Add a little more only after a clean week.
+7. **Add domains, not pressure.** If you need more reach, add a domain and mailboxes rather than pushing one domain harder.
+{% /steps %}
+
+## What uses up your daily volume fastest
+
+Bad data burns sending capacity. Every bounce counts against you and every send to someone outside your ICP risks a spam complaint. Three problems do most of the damage:
+
+- **Unverified addresses.** Hard bounces tell providers you do not know who you are emailing. Our guide on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) covers the checks.
+- **Old data.** People change jobs and an address that worked last year bounces today. See [B2B data decay](/blog/b2b-data-decay).
+- **Poor fit.** A list that misses your ICP brings few replies and more complaints, so each send costs more reputation.
+
+{% cta %}
+Spend your daily volume on people who fit your ICP. See a list built to your brief first.
+{% /cta %}
+
+## Follow ups count toward the limit
+
+A sequence of three emails to 50 new people a day does not mean 50 sends a day. Once the sequence is running, each mailbox sends the first step to new people plus follow ups to people from earlier days. Plan your new contacts per day so the total, follow ups included, stays inside your chosen volume.
+
+A simple way to plan it:
+
+- Decide the total sends per mailbox per day.
+- Count the steps in your sequence.
+- Divide the total by the number of steps to get new contacts per day.
+
+A mailbox at 45 sends a day with a three step sequence can start about 15 new contacts a day once the sequence is full.
+
+## Signs you are sending too much
+
+Cut volume as soon as you see any of these:
+
+{% checklist %}
+- Bounce rate climbing above what you normally see.
+- Messages deferred or rejected by the receiving server.
+- Spam rate in Postmaster Tools moving toward 0.1%.
+- Open or reply rates falling across every campaign at once.
+- Replies telling you the message went to spam.
+{% /checklist %}
+
+Google's sender guidelines say that if messages start bouncing or being deferred, you should reduce sending volume until the error rate falls, then increase slowly again.
+
+## Compliance still applies
+
+Sending volume is only half of it. Cold B2B email also has to follow the law where you send it. The FTC's [CAN SPAM compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) says the law makes no exception for business to business email and opt out requests must be honored within 10 business days. Our post on [whether B2B cold email is legal](/blog/is-b2b-cold-email-legal) covers the rules in more detail.
+
+## Where the list fits in
+
+Sending limits decide how many people you can reach each day. The list decides whether those sends are worth making. Clean Rows builds B2B lead lists fresh to your ICP from public B2B sources. Every business email is checked with two verification tools, duplicates are removed and a person reviews the list before delivery. 10,000 contacts cost $199, paid once, with no seats. See [pricing](/pricing) or browse [lists by job title](/lists/by-job-title).
+
+Want to test a list before you plan your volume? Send your ICP through the [free sample form](/free-sample). Your sample arrives within 24 hours, with no card, no call and no signup.

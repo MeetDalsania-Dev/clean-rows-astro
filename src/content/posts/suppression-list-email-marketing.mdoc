@@ -1,0 +1,180 @@
+---
+title: What is a suppression list in email marketing?
+draft: false
+seoTitle: 'What Is a Suppression List in Email Marketing? | Clean Rows'
+description: >-
+  What is a suppression list in email marketing? A list of addresses you must
+  never email again: opt outs, bounces and complaints. How to build and use one.
+publishedDate: 2026-12-03
+author: meet-dalsania
+category: data-quality
+faqs:
+  - question: What is a suppression list in email marketing?
+    answer: >-
+      A suppression list is a list of email addresses you must not send to,
+      whatever other list they appear on. It usually holds opt outs, hard
+      bounces, spam complaints and removal requests. You check every send
+      against it before the email goes out.
+  - question: What is the difference between unsubscribing and suppressing?
+    answer: >-
+      Unsubscribing removes someone from one list or campaign. Suppressing
+      blocks the address from every send across all lists. For opt outs from
+      marketing email, suppression is the safer choice because the same
+      person can reappear on a new list.
+  - question: How quickly must I add an opt out to my suppression list?
+    answer: >-
+      The FTC's CAN SPAM guide says you must honor an opt out request within
+      10 business days. Adding the address to your suppression list as soon
+      as the request arrives is the simplest way to meet that.
+  - question: Can I share my suppression list with a list provider?
+    answer: >-
+      The FTC guide says you cannot sell or transfer the addresses of people
+      who opted out. The only exception is a company you hired to help you
+      comply with CAN SPAM. Share it only for that purpose and only with a
+      provider bound to use it that way.
+  - question: Should I ever remove an address from a suppression list?
+    answer: >-
+      Remove an opt out only if the person clearly asks to hear from you again,
+      such as by subscribing through your form. Hard bounces can be retested
+      after a long time, but keep complaints suppressed.
+---
+What is a suppression list in email marketing? It is a list of email addresses you must not send to, whatever other list they appear on. A suppression list usually holds four kinds of address: people who opted out, addresses that hard bounced, people who reported your email as spam and anyone who asked for their data to be removed. Before every send, you check the send list against the suppression list and remove any match. It is the one list in email marketing that only ever grows.
+
+{% takeaways %}
+- A suppression list blocks addresses from every send, not just one campaign.
+- It holds opt outs, hard bounces, complaints and removal requests.
+- Check every new list against it before the first send.
+- The FTC says opt outs must be honored within 10 business days.
+- Keep it in one place that every sending tool can use.
+{% /takeaways %}
+
+## Why every sender needs one
+
+Without a suppression list, opt outs leak. A person unsubscribes from one campaign, then lands on a new list next month and gets emailed again. To them it looks like you ignored the request. To a mailbox provider it looks like a sender who does not manage its lists.
+
+A suppression list closes that gap. It sits above every list you own and every list you buy and it wins every time.
+
+It protects you in three ways:
+
+- **Legal.** It is how you make sure opt outs are honored across all sends.
+- **Deliverability.** It stops you mailing addresses that bounce or complain, which hurts sender reputation.
+- **Trust.** People who asked you to stop never hear from you again.
+
+## What a suppression list in email marketing holds
+
+| Type | How it gets there | Keep it for |
+| --- | --- | --- |
+| Opt outs | Unsubscribe link, reply asking to stop | Until they clearly opt back in |
+| Hard bounces | Address does not exist or domain is gone | Long term; retest only after a long gap |
+| Spam complaints | Recipient marked your email as spam | Permanently |
+| Removal requests | Person asked for their data to be removed | Permanently |
+| Do not contact | Customers, partners or competitors you choose to exclude | As long as the reason holds |
+
+Soft bounces, such as a full mailbox, usually do not belong on the list straight away. Retry them and suppress the address only if it keeps failing.
+
+{% callout type="note" title="Suppress the address, not just the contact" %}
+Store the email address itself, in lowercase, rather than a contact record ID. A person can appear in different tools with different IDs, but the address is the same everywhere.
+{% /callout %}
+
+## What the law says about opt outs
+
+In the US, the FTC's [CAN SPAM compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) sets out the rules for commercial email. Several of them point straight at a suppression list:
+
+- The law makes no exception for business to business email.
+- You must honor an opt out request within 10 business days.
+- Any opt out mechanism you offer must be able to process requests for at least 30 days after you send the message.
+- Once someone opts out, you cannot sell or transfer their address, even as part of a mailing list. The only exception is transferring it to a company you hired to help you comply with the law.
+
+The guide also says each separate email in violation can bring penalties of up to $53,088. A suppression list checked before every send is the simplest way to make sure an opt out stays an opt out.
+
+Rules outside the US vary and many are stricter. Our post on [whether B2B cold email is legal](/blog/is-b2b-cold-email-legal) covers the main ones.
+
+## What mailbox providers expect
+
+Mailbox providers watch how people react to your email. Google's [email sender guidelines](https://support.google.com/mail/answer/81126?hl=en) ask senders to keep the spam rate reported in Postmaster Tools below 0.1% and avoid ever reaching 0.3%. They also tell senders to automatically unsubscribe recipients who have multiple bounced messages.
+
+For senders of more than 5,000 messages a day to Gmail accounts, the guidelines require one click unsubscribe for marketing and subscribed messages, plus a clearly visible unsubscribe link in the message body. Every one of those unsubscribes needs to reach your suppression list.
+
+## How to build a suppression list
+
+{% steps %}
+1. **Collect what you already have.** Export unsubscribes, bounces and complaints from every tool you have ever sent from.
+2. **Normalize the addresses.** Lowercase them and trim spaces so matches are exact.
+3. **Remove duplicates.** One address should appear once, with the reason and date.
+4. **Store it in one place.** Use a single source that every sending tool can read, such as your CRM or a shared file.
+5. **Connect every tool.** Make sure each sending tool checks the list or imports it before each campaign.
+6. **Add new entries straight away.** Opt outs, bounces and complaints should flow in automatically where possible.
+{% /steps %}
+
+Record the reason and the date for each entry. You will need them if someone asks why they stopped getting your email or if you ever review hard bounces.
+
+## How to use it before every send
+
+The rule is simple: no list goes out until it has been checked against the suppression list.
+
+{% checklist %}
+- Match the send list against the suppression list by email address.
+- Remove every match before the send.
+- Check new lists, bought lists and imported lists the same way.
+- Check after merging lists, since merges can bring back old addresses.
+- Keep a log of how many addresses were suppressed per send.
+{% /checklist %}
+
+If a sending tool keeps its own unsubscribe list, export it regularly and add it to the central list. Otherwise an opt out in one tool will not stop a send from another.
+
+{% cta %}
+Got a fresh list to check? See one built to your ICP first and run it against your suppression list.
+{% /cta %}
+
+## Suppression lists and bought lists
+
+When you buy or build a new list, some of its contacts may already be on your suppression list. That is normal. People who opted out of your email still appear in public sources and in data providers' files.
+
+Always run a new list through your suppression list before the first send. Do not assume the provider has done it for you, because they cannot see your opt outs.
+
+You can ask a provider to exclude your current customers or open deals when they build the list. For opt outs, the FTC guide limits transfers to a company you hired to help you comply. The safer habit is to keep the opt out check on your side and run it yourself before every send.
+
+## Suppression list or unsubscribe list?
+
+The two terms are often used as if they were one. The difference matters.
+
+| | Unsubscribe list | Suppression list |
+| --- | --- | --- |
+| Scope | One list, newsletter or campaign | Every send across all lists |
+| What it holds | People who left that list | Opt outs, bounces, complaints and removals |
+| Who controls it | Often each sending tool separately | One central list |
+| Risk if used alone | Opt outs reappear on other lists | Low, if every tool checks it |
+
+Use unsubscribe preferences to let people choose which emails they get. Use the suppression list to make sure "stop" means stop everywhere.
+
+## Who should own the suppression list
+
+A suppression list fails quietly when nobody owns it. New tools get added, a sales rep sends from a personal sequence and opt outs stop flowing to the central list. Give it one owner, often marketing operations or sales operations, with a short set of duties.
+
+{% checklist %}
+- Keep the central list and its format.
+- Connect every new sending tool before its first campaign.
+- Export unsubscribes from each tool on a regular schedule.
+- Answer questions from people asking why they were removed or emailed.
+- Review hard bounce entries once or twice a year.
+{% /checklist %}
+
+The owner does not need to send every campaign. They need to make sure no campaign can go out without the check. A quick monthly audit helps: pick a few recent opt outs and confirm they appear in the central list and in each tool.
+
+If you work with an agency or a contractor that sends for you, make the suppression check part of the agreement. They should run your list before every send and pass back any new opt outs straight away.
+
+## Common mistakes
+
+- **One list per tool.** Opt outs in one tool never reach another.
+- **Suppressing contacts, not addresses.** The same person comes back under a new record.
+- **Cleaning the list too hard.** Removing old opt outs to make the list look smaller.
+- **Skipping the check on bought lists.** Assuming new data cannot contain old opt outs.
+- **No reason recorded.** You cannot tell a complaint from a bounce when you review it.
+
+## Clean data plus a clean suppression list
+
+A suppression list stops you emailing people who said no. Verification stops you emailing addresses that do not work. Our guide on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) covers the second half.
+
+Clean Rows builds B2B lead lists fresh to your ICP from public B2B sources. Every business email is checked with two verification tools, duplicates are removed, a person reviews the list and we honor removal requests. 10,000 contacts cost $199, paid once, delivered as a CSV or Google Sheet so you can run your suppression check before you import. See [pricing](/pricing).
+
+Want to test a list against your own suppression list first? Send your ICP through the [free sample form](/free-sample). Your sample arrives within 24 hours, with no card, no call and no signup.
