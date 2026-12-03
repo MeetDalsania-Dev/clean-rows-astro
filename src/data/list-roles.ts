@@ -1,3 +1,4 @@
+import { orgRef } from "./entity";
 // Role list page content, transcribed verbatim from the approved v3 page docs
 // (content/pages/page-01-vp-sales.md through page-07-cto.md). Links are written
 // in [anchor](/path) markdown and rendered as inline editorial links by the
@@ -92,13 +93,7 @@ const serviceSchema = (name: string, description: string, url: string, firstOffe
     serviceType: "B2B lead list building",
     description,
     url,
-    provider: {
-      "@type": "Organization",
-      name: "Clean Rows",
-      url: "https://www.cleanrowsdata.com/",
-      email: "sales@cleanrowsdata.com",
-      founder: { "@type": "Person", name: "Meet Dalsania" },
-    },
+    provider: orgRef,
     offers: [
       { "@type": "Offer", name: firstOffer, priceCurrency: "USD", url: anchor, availability: "https://schema.org/InStock", eligibleQuantity: { "@type": "QuantitativeValue", value: 10000, unitText: "contacts" }, price: "199" },
       { "@type": "Offer", name: "Scale: 50,000 contacts", priceCurrency: "USD", url: anchor, availability: "https://schema.org/InStock", eligibleQuantity: { "@type": "QuantitativeValue", value: 50000, unitText: "contacts" }, price: "799" },

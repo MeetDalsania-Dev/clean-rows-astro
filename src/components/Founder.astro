@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { founder } from "../data/founder";
 const hasPhoto = fs.existsSync(path.join(process.cwd(), "public", founder.photo));
-const hasLinkedIn = /^https:\/\/(www\.)?linkedin\.com\//.test(founder.linkedin);
+import { FOUNDER_PHOTO, AUTHOR_PATH } from "../data/entity";
 ---
 
 <section class="fb" id="founder" aria-labelledby="founder-heading">
@@ -17,26 +17,26 @@ const hasLinkedIn = /^https:\/\/(www\.)?linkedin\.com\//.test(founder.linkedin);
     <figure class="fb-card">
       <figcaption class="fb-person">
         {hasPhoto ? (
-          <img
-            class="fb-photo"
-            src={founder.photo}
-            width="96"
-            height="96"
-            alt={`${founder.name}, ${founder.role}`}
-            loading="lazy"
-            decoding="async"
-          />
+          <picture>
+            <source type="image/avif" srcset={`${FOUNDER_PHOTO.base}-400.avif 400w, ${FOUNDER_PHOTO.base}-800.avif 800w`} sizes="72px" />
+            <source type="image/webp" srcset={`${FOUNDER_PHOTO.base}-400.webp 400w, ${FOUNDER_PHOTO.base}-800.webp 800w`} sizes="72px" />
+            <img
+              class="fb-photo"
+              src={founder.photo}
+              width="96"
+              height="96"
+              alt={`${founder.name}, ${founder.role}`}
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
         ) : (
           <span class="fb-photo fb-initials" aria-hidden="true">{founder.initials}</span>
         )}
         <div class="fb-name">
           <strong>{founder.name}</strong>
           <span>{founder.role}</span>
-          {hasLinkedIn && (
-            <a href={founder.linkedin} rel="noopener me" target="_blank">
-              Connect on LinkedIn <span aria-hidden="true">↗</span>
-            </a>
-          )}
+          <a href={AUTHOR_PATH}>About {founder.name} <span aria-hidden="true">→</span></a>
         </div>
       </figcaption>
       <blockquote>
@@ -138,7 +138,7 @@ const hasLinkedIn = /^https:\/\/(www\.)?linkedin\.com\//.test(founder.linkedin);
     color: #176a48;
     text-decoration: underline;
     text-underline-offset: 4px;
-    min-height: 32px;
+    min-height: 44px;
     display: inline-flex;
     align-items: center;
     gap: 8px;

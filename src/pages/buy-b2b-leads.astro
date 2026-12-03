@@ -1,4 +1,5 @@
 ---
+import { orgRef } from "../data/entity";
 import Layout from "../layouts/EditorialLayout.astro";
 import Hero from "../components/editorial/Hero.astro";
 import FAQ from "../components/editorial/FAQ.astro";
@@ -79,13 +80,7 @@ const serviceSchema = {
   description:
     "B2B lead lists built fresh to the buyer's ICP for any role or industry, from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
   url: "https://www.cleanrowsdata.com/buy-b2b-leads",
-  provider: {
-    "@type": "Organization",
-    name: "Clean Rows",
-    url: "https://www.cleanrowsdata.com/",
-    email: "sales@cleanrowsdata.com",
-    founder: { "@type": "Person", name: "Meet Dalsania" },
-  },
+  provider: orgRef,
   offers: [
     { "@type": "Offer", name: "Growth: 10,000 B2B leads", priceCurrency: "USD", url: "https://www.cleanrowsdata.com/buy-b2b-leads#packages", availability: "https://schema.org/InStock", eligibleQuantity: { "@type": "QuantitativeValue", value: 10000, unitText: "contacts" }, price: "199" },
     { "@type": "Offer", name: "Scale: 50,000 contacts", priceCurrency: "USD", url: "https://www.cleanrowsdata.com/buy-b2b-leads#packages", availability: "https://schema.org/InStock", eligibleQuantity: { "@type": "QuantitativeValue", value: 50000, unitText: "contacts" }, price: "799" },

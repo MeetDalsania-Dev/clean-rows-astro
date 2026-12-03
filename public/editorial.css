@@ -1606,21 +1606,21 @@ html:has(body.editorial) {
 .editorial .blog-card .ed-kicker {
   margin: 0;
 }
-.editorial .blog-card h2 {
+.editorial .blog-card :is(h2, h3) {
   font-size: 1.45rem;
   line-height: 1.25;
   letter-spacing: -0.03em;
 }
-.editorial .blog-card h2 a::after {
+.editorial .blog-card :is(h2, h3) a::after {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: 12px;
 }
-.editorial .blog-card h2 a:focus-visible {
+.editorial .blog-card :is(h2, h3) a:focus-visible {
   outline: none;
 }
-.editorial .blog-card:has(h2 a:focus-visible) {
+.editorial .blog-card:has(:is(h2, h3) a:focus-visible) {
   outline: 3px solid #16825b;
   outline-offset: 3px;
 }
@@ -2670,5 +2670,35 @@ html:has(body.editorial) {
 @media (max-width: 1000px) {
   .editorial .ed-breadcrumb {
     margin-bottom: 16px;
+  }
+}
+
+/* Author page and author links. */
+.editorial .author-photo {
+  display: block;
+  width: min(320px, 100%);
+  height: auto;
+  aspect-ratio: 1;
+  margin-top: 28px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid var(--ed-line);
+}
+.editorial .blog-meta a,
+.editorial .blog-author-name a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.editorial .blog-meta a,
+.editorial .blog-author-name a,
+.editorial .blog-author .ed-inline {
+  display: inline-block;
+  padding-block: 12px;
+  margin-block: -12px;
+}
+@media (max-width: 700px) {
+  .editorial .author-photo {
+    width: 240px;
   }
 }

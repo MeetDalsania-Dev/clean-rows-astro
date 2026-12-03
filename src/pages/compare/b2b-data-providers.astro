@@ -1,4 +1,5 @@
 ---
+import { orgRef } from "../../data/entity";
 import Layout from "../../layouts/EditorialLayout.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
@@ -39,8 +40,8 @@ const articleSchema = {
   "@type": "Article",
   headline: "B2B data providers compared: 8 options by price model",
   mainEntityOfPage: "https://www.cleanrowsdata.com/compare/b2b-data-providers",
-  author: { "@type": "Organization", name: "Clean Rows", url: "https://www.cleanrowsdata.com/" },
-  publisher: { "@type": "Organization", name: "Clean Rows", url: "https://www.cleanrowsdata.com/" },
+  author: orgRef,
+  publisher: orgRef,
   datePublished: "2026-12-02",
   dateModified: "2026-12-02",
 };

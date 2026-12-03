@@ -1,0 +1,108 @@
+---
+import { Image } from "astro:assets";
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+import { getPosts, categories, readingMinutes, formatDate, isoDate } from "../../lib/blog";
+import { AUTHOR_BIO, FOUNDER_PHOTO, personRef } from "../../data/entity";
+
+// Every published post credited to Meet, newest first.
+const posts = (await getPosts()).filter((post) => post.data.author?.id === "meet-dalsania");
+---
+
+<Layout
+  title="Meet Dalsania, Founder of Clean Rows | Clean Rows"
+  description="Meet Dalsania is the founder of Clean Rows. He builds ICP based B2B lead lists for agencies and sales teams. Read his bio and every guide he has written."
+  label="Meet Dalsania"
+  pageType="ProfilePage"
+  mainEntity={personRef}
+>
+  <Hero
+    label="Meet Dalsania"
+    kicker="Author"
+    title="Meet Dalsania"
+    accent="Founder, Clean Rows"
+    description="Meet Dalsania founded Clean Rows to build B2B lead lists to order. His background is in business development and B2B lead generation. He builds ICP based lead lists for agencies and sales teams and writes the guides on this site."
+    cta="Get a free sample"
+    href="/free-sample"
+    secondary="Read his guides"
+    secondaryHref="#author-posts"
+    panelLabel="AUTHOR FACTS"
+    panelTitle="Founder of Clean Rows."
+    items={[
+      ["Role", "Founder, Clean Rows"],
+      ["Background", "Business development and B2B lead generation"],
+      ["Builds", "ICP based B2B lead lists"],
+      ["Works with", "Agencies and sales teams"],
+    ]}
+  />
+
+  <section class="ed-section" aria-labelledby="author-bio">
+    <div class="ed-wrap ed-split author-split">
+      <div>
+        <p class="ed-kicker">ABOUT THE AUTHOR</p>
+        <h2 id="author-bio">About Meet Dalsania</h2>
+        <picture>
+          <source type="image/avif" srcset={`${FOUNDER_PHOTO.base}-400.avif 400w, ${FOUNDER_PHOTO.base}-800.avif 800w`} sizes="(max-width: 700px) 240px, 320px" />
+          <source type="image/webp" srcset={`${FOUNDER_PHOTO.base}-400.webp 400w, ${FOUNDER_PHOTO.base}-800.webp 800w`} sizes="(max-width: 700px) 240px, 320px" />
+          <img class="author-photo" src={`${FOUNDER_PHOTO.base}-400.jpg`} srcset={`${FOUNDER_PHOTO.base}-400.jpg 400w, ${FOUNDER_PHOTO.base}-800.jpg 800w`} sizes="(max-width: 700px) 240px, 320px" width="400" height="400" alt={FOUNDER_PHOTO.alt} loading="lazy" decoding="async" />
+        </picture>
+      </div>
+      <div>
+        <p>{AUTHOR_BIO}</p>
+        <p>
+          See how a list is built on the <a class="ed-inline" href="/services/custom-lists">custom lists page</a>, where the data comes
+          from on the <a class="ed-inline" href="/data-sources">data sources page</a> and the company story on the <a class="ed-inline" href="/about">about page</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint blog-list" id="author-posts" aria-labelledby="author-posts-heading">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">GUIDES</p>
+          <h2 id="author-posts-heading">Articles by Meet Dalsania</h2>
+        </div>
+        <p>{posts.length} guides on building prospect lists, buying B2B data and keeping a list clean before a send.</p>
+      </div>
+      <div class="blog-grid">
+        {posts.map((post) => (
+          <article class="blog-card">
+            {post.data.coverImage && (
+              <a href={`/blog/${post.id}`} tabindex="-1" aria-hidden="true" class="blog-card-media">
+                <Image src={post.data.coverImage} alt="" widths={[480, 800]} sizes="(max-width: 700px) 100vw, 400px" loading="lazy" />
+              </a>
+            )}
+            <p class="ed-kicker">{categories[post.data.category].toUpperCase()}</p>
+            <h3><a href={`/blog/${post.id}`}>{post.data.title}</a></h3>
+            <p>{post.data.description}</p>
+            <p class="blog-meta">
+              <time datetime={isoDate(post.data.publishedDate)}>{formatDate(post.data.publishedDate)}</time>
+              <span aria-hidden="true">·</span>
+              {readingMinutes(post)} min read
+            </p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Related
+    items={[
+      ["/about", "About Clean Rows", "Who we are and how we work."],
+      ["/data-sources", "Where the data comes from", "Sources, checks and their limits."],
+      ["/services/custom-lists", "How custom lists work", "Briefs, feasibility and scope."],
+    ]}
+  />
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+    description="Send your ICP and we’ll build a free sample to it, so you can check the fit before you buy."
+  />
+</Layout>

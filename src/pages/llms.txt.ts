@@ -1,17 +1,73 @@
 import type { APIRoute } from "astro";
 import base from "../data/llms.md?raw";
 import { getPosts } from "../lib/blog";
+import { industryLists, jobTitleLists, INDUSTRY_HUB, JOB_TITLE_HUB } from "../data/list-hubs";
 
-// llms.txt: the hand-written site summary, plus every published blog post.
+// llms.txt: the hand written About block (src/data/llms.md), then every live URL
+// in groups. List pages come from the hub data and posts from the blog collection,
+// so new pages appear here without editing this file.
+type Link = [path: string, title: string, note?: string];
+
+const compare: Link[] = [
+  ["/compare/b2b-data-providers", "B2B data providers compared", "Providers compared by price model, with each published price linked to its own pricing page."],
+  ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "A delivered list priced per list versus a database priced per seat."],
+  ["/compare/apollo-alternatives", "Apollo alternatives", "Apollo and other providers compared on pricing model, starting price and fit."],
+  ["/compare/zoominfo-alternatives", "ZoomInfo alternatives", "ZoomInfo and other providers compared on pricing model and fit."],
+  ["/compare/lusha-alternatives", "Lusha alternatives", "Lusha and other providers compared on pricing model and fit."],
+  ["/compare/uplead-alternatives", "UpLead alternatives", "UpLead and other providers compared on pricing model and fit."],
+  ["/compare/seamless-ai-alternatives", "Seamless.AI alternatives", "Seamless.AI and other providers compared on how each one charges."],
+];
+
+const company: Link[] = [
+  ["/about", "About Clean Rows", "What the company does, who it serves and how to reach the team."],
+  ["/authors/meet-dalsania", "Meet Dalsania, founder", "Author page with bio and every guide he has written."],
+  ["/data-sources", "Data sources", "Where the data comes from and what verified means."],
+  ["/pricing", "Pricing", "One time packages, led by 10,000 contacts for $199."],
+  ["/free-sample", "Free sample", "Request a sample built to your ICP within 24 hours."],
+  ["/services/custom-lists", "Custom list building service", "How a list is briefed, built, verified and delivered."],
+  ["/buy-b2b-leads", "Buy B2B leads", "How to buy B2B leads and every list by role and industry."],
+  ["/whats-in-the-file", "What's in the file", "The CSV field specification and column formats."],
+];
+
+const more: Link[] = [
+  ["/", "Home"],
+  ["/for/agencies", "For agencies", "One brief and file per client campaign."],
+  ["/for/saas", "For B2B SaaS", "Market tests, territories and target accounts."],
+  ["/for/recruitment", "For recruitment agencies", "Employer business development lists, not candidate data."],
+  ["/b2b-data/usa", "USA business email list"],
+  ["/b2b-data/uk", "UK business email list"],
+  ["/calculator", "Lead list cost calculator", "Compare the cost of a list with subscription models."],
+  ["/tools/cold-email-checker", "Cold email spam checker", "A free checker for cold email copy."],
+  ["/terms", "Terms of Service"],
+  ["/refund", "Refund Policy"],
+  ["/privacy", "Privacy Policy"],
+  ["/gdpr", "GDPR and your data rights"],
+];
+
 export const GET: APIRoute = async ({ site }) => {
   const origin = site ?? new URL("https://www.cleanrowsdata.com");
+  const abs = (path: string) => new URL(path, origin).href;
+  const line = ([path, title, note]: Link) => `- [${title}](${abs(path)})${note ? `: ${note}` : ""}`;
+  const group = (heading: string, links: Link[]) => `## ${heading}\n\n${links.map(line).join("\n")}\n`;
   const posts = await getPosts();
-  const blog = posts.length
-    ? `\n## Blog\n\n${posts
-        .map((post) => `- [${post.data.title}](${new URL(`/blog/${post.id}`, origin).href}): ${post.data.description}`)
-        .join("\n")}\n`
-    : "";
-  return new Response(base.trimEnd() + "\n" + blog, {
+
+  const sections = [
+    group("Lists by industry", [[INDUSTRY_HUB[0], "All lists by industry", "Hub of every industry list."], ...industryLists]),
+    group("Lists by job title", [[JOB_TITLE_HUB[0], "All lists by job title", "Hub of every role list."], ...jobTitleLists]),
+    group("Guides", [
+      ...posts.map((post): Link => [`/blog/${post.id}`, post.data.title, post.data.description]),
+      ["/blog", "Blog", "Index of every Clean Rows guide."],
+      ["/guides", "Guides index", "Longer reference guides."],
+      ["/guides/b2b-lead-list-cost", "How much does a B2B lead list cost?", "Per seat, per credit and per list pricing with worked sums."],
+      ["/guides/verify-b2b-email-list", "How to verify a B2B email list", "Syntax, domain and mailbox checks before you send."],
+      ["/guides/buying-email-lists-legal", "Is it legal to buy a B2B email list?", "The main rules with links to official sources. General information, not legal advice."],
+    ]),
+    group("Compare", compare),
+    group("Company", company),
+    group("More pages", more),
+  ];
+
+  return new Response(`${base.trimEnd()}\n\n${sections.join("\n")}`, {
     headers: { "Content-Type": "text/plain; charset=utf-8" },
   });
 };

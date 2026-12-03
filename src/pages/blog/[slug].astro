@@ -5,6 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import FAQ from '../../components/editorial/FAQ.astro';
 import Related from '../../components/editorial/Related.astro';
 import Contact from '../../components/Contact.astro';
+import { personRef, orgRef, AUTHOR_PATH } from '../../data/entity';
 import { getPosts, getAuthor, categories, readingMinutes, formatDate, isoDate, type Post } from '../../lib/blog';
 
 export async function getStaticPaths() {
@@ -24,15 +25,13 @@ const minutes = readingMinutes(post);
 const cover = data.coverImage ? await getImage({ src: data.coverImage, width: 1200, format: 'jpg' }) : null;
 const faqs = data.faqs.map(({ question, answer }) => [question, answer]);
 
+// Posts by Meet point at the site wide Person node; any other author is described inline.
+const authorHref = author?.id === 'meet-dalsania' ? AUTHOR_PATH : null;
 const authorNode = author
-  ? {
-      '@type': 'Person',
-      name: author.data.name,
-      ...(author.data.role ? { jobTitle: author.data.role } : {}),
-      ...(author.data.linkedin ? { url: author.data.linkedin, sameAs: [author.data.linkedin] } : {}),
-      worksFor: { '@id': new URL('/#organization', origin).href },
-    }
-  : { '@id': new URL('/#organization', origin).href };
+  ? authorHref
+    ? personRef
+    : { '@type': 'Person', name: author.data.name, ...(author.data.role ? { jobTitle: author.data.role } : {}), worksFor: orgRef }
+  : orgRef;
 
 const schema = [
   {
@@ -48,7 +47,7 @@ const schema = [
     articleSection: categories[data.category],
     wordCount: (post.body ?? '').split(/\s+/).filter(Boolean).length,
     author: authorNode,
-    publisher: { '@id': new URL('/#organization', origin).href },
+    publisher: orgRef,
     image: cover ? new URL(cover.src, origin).href : new URL('/og-image.png', origin).href,
     isPartOf: { '@id': new URL('/blog', origin).href },
   },
@@ -112,7 +111,7 @@ const related = [
         <h1>{data.title}</h1>
         <p class="ed-intro">{data.description}</p>
         <p class="blog-meta">
-          <span>By {author ? author.data.name : 'the Clean Rows team'}</span>
+          <span>By {authorHref ? <a href={authorHref} rel="author">{author!.data.name}</a> : author ? author.data.name : 'the Clean Rows team'}</span>
           <span aria-hidden="true">·</span>
           <time datetime={isoDate(data.publishedDate)}>{formatDate(data.publishedDate)}</time>
           {data.updatedDate && (
@@ -157,22 +156,20 @@ const related = [
     <div class="ed-wrap blog-shell">
     <aside class="blog-author" aria-label="About the author">
       {author?.data.photo ? (
-        <Image src={author.data.photo} alt="" width={64} height={64} class="blog-author-photo" />
+        <Image src={author.data.photo} alt={author.data.name} widths={[64, 128]} sizes="56px" width={64} height={64} class="blog-author-photo" />
       ) : (
         <span class="blog-author-photo blog-author-mark" aria-hidden="true">CR</span>
       )}
       <div>
         <p class="blog-author-name">
-          {author ? author.data.name : 'Clean Rows'}
+          {authorHref ? <a href={authorHref} rel="author">{author!.data.name}</a> : author ? author.data.name : 'Clean Rows'}
           {author?.data.role && <span>{author.data.role}</span>}
         </p>
         <p>
           {author?.data.bio ||
             'Clean Rows researches custom B2B prospect lists to each customer’s ICP and checks every file before delivery.'}
         </p>
-        {author?.data.linkedin && (
-          <a class="ed-inline" href={author.data.linkedin} rel="noopener me" target="_blank">Connect on LinkedIn</a>
-        )}
+        {authorHref && <a class="ed-inline" href={authorHref}>More about {author!.data.name}</a>}
       </div>
     </aside>
     </div>

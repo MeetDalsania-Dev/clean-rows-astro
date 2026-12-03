@@ -8,7 +8,7 @@ export const founder = {
   name: "Meet Dalsania",
   initials: "MD",
   role: "Founder, Clean Rows",
-  photo: "/founder.jpg",
+  photo: "/images/meet-dalsania-400.jpg",
   linkedin: "",
   quote:
     "Outbound teams were signing annual database contracts, paying for every seat, then spending their week cleaning exports that were never built for them. I started Clean Rows to flip that: tell us who you sell to, check a free sample and pay once for a list made for your campaign.",
