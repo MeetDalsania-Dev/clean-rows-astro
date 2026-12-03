@@ -10,25 +10,14 @@ import TableSection from "../components/editorial/TableSection.astro";
 // Page 02 "Buy B2B leads" (v2 doc): the hub with 301 from /lists. Browse table
 // and ItemList carry all six new role pages plus the existing list rows.
 const faqs = [
+  ["Where can I buy B2B leads?", "You can buy B2B leads from database platforms that sell seat or credit access, from ready made list sellers and marketplaces, from freelancers or from a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. 10,000 contacts cost $199 and arrive within 24 hours."],
   ["What is a B2B email list?", "A B2B email list is a file of people at the companies you sell to, with exact job titles, verified business emails and company details. Clean Rows builds each one to your ICP and delivers it as a CSV or Google Sheet."],
-  ["Is a B2B mailing list the same as a B2B email list?", "Not always. A B2B mailing list can mean postal addresses, while a B2B email list is built for email and LinkedIn outreach. Our lists carry business emails, LinkedIn URLs and company details, with company HQ phones on every row."],
   ["Should I buy email lists or build them myself?", "Build it yourself when you need a few dozen contacts and have the time. Buy when you need thousands: 10,000 contacts cost $199 with Clean Rows, researched to your brief and checked with two verification tools."],
-  ["What is a B2B lead list?", "A B2B lead list is a file of people at companies you want to sell to, with their job titles, business emails, phone numbers and company details. Sales teams and agencies load it into a CRM or outreach tool to run cold email, calls and LinkedIn outreach. A good list matches your ideal customer profile on both the person and the company."],
-  ["What is a B2B lead?", "A B2B lead is a person at a business who could buy what you sell, usually because their role, company size and industry fit your ideal customer profile. A lead becomes qualified once they show interest, for example by replying or booking a call."],
-  ["Where can I buy B2B leads?", "You can buy B2B leads from ready made list sellers, from data platforms that sell seat or credit access or from a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. 10,000 contacts cost $199 and arrive within 24 hours."],
-  ["Is it legal to buy B2B leads?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you contact people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
   ["How much does B2B data cost?", "It depends on the model. List sellers charge per file or record, data platforms charge per seat or by credits and list building services charge per list. At Clean Rows, 10,000 verified contacts cost $199 one time, which is $19.90 per 1,000."],
-  ["What is a B2B data provider?", "A B2B data provider is a company that supplies business contact and company data for sales and marketing. Some sell files, some sell access to a searchable platform and some, like Clean Rows, build a list to your brief."],
-  ["How do I build a B2B lead list myself?", "Define your ICP, list the target companies, find the right person at each one on LinkedIn or the company website, then find and verify their business email. It works for a few dozen accounts but takes days at scale. For thousands of contacts, a list built to your brief saves that time."],
-  ["Can I get B2B leads for free?", "You can collect leads free from company websites, LinkedIn and the free tiers of data tools, but you pay in research time. Clean Rows offers a free sample built to your own brief within 24 hours, so you can judge the data before you spend anything."],
-  ["How many leads should I buy?", "Divide the meetings you want by the share of contacts that become meetings. For example, 100 meetings at 1 in 100 needs about 10,000 contacts. Use your own past rates where you have them."],
+  ["Is it legal to buy B2B leads?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you contact people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
   ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before delivery."],
-  ["Does every lead include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. Every row has the company HQ phone field as a second route."],
   ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you agree before payment is the standard we check the list against."],
   ["How fast is delivery?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. 1,000 contacts take about 3 hours and 100,000 or more take 5 to 7 business days."],
-  ["What do I need to send to order a B2B email list?", "Send a short brief with the roles, seniority, industries, company sizes and locations you want. Add target accounts and exclusions if you have them. A short form or an email to sales@cleanrowsdata.com is enough."],
-  ["How quickly does B2B contact data go out of date?", "It starts aging as soon as it is collected, because people change jobs and companies change names or domains. The pace differs by role and industry, so do not rely on one figure. Verify an older file again before you send."],
-  ["How do I verify an email list before I send?", "Run every address through an email verification tool and remove the ones that fail. Check for duplicates and spot check that titles and companies still match. Then send a small batch first and watch bounces before you send the rest."],
 ];
 
 const browseRows: [string, string, string, string][] = [
@@ -113,7 +102,7 @@ const packageRows: [string, string, string, string, string][] = [
     label="Buy B2B leads"
     title="Buy B2B email lists"
     accent="built fresh to your ICP"
-    description="A B2B email list is a file of decision makers with verified business emails, exact job titles and company details, built to your ICP. To buy B2B leads safely, check the source, age, verification, ICP fit, fields, count, price model and guarantee before you pay, whoever you buy from. Clean Rows builds [B2B lead lists](https://www.cleanrowsdata.com/) fresh to your ICP and delivers them as a CSV or Google Sheet, with 10,000 contacts ready in 24 hours."
+    description="To buy B2B leads, choose a seller whose data fits your ICP, then check its sources, record age, email verification and guarantee before you pay. Clean Rows builds [B2B lead lists](https://www.cleanrowsdata.com/) fresh to your ICP: decision makers with exact job titles, verified business emails and company details. When you buy a B2B email list from us, 10,000 contacts cost $199, paid once, delivered as a CSV or Google Sheet in 24 hours."
     cta="Get a free sample"
     href="#contact"
     secondary="See packages"
@@ -136,22 +125,23 @@ const packageRows: [string, string, string, string, string][] = [
     ]}
   />
 
-  <!-- 0. Hub: every B2B email list -->
+  <!-- 0. Hub: lists by job title and by industry -->
   <section class="ed-section" aria-labelledby="bl-hub">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">B2B EMAIL LISTS BY ROLE AND INDUSTRY</p>
-          <h2 id="bl-hub">B2B email lists for every buyer you sell to</h2>
+          <h2 id="bl-hub">Buy a B2B email list by job title or industry</h2>
         </div>
         <p>
           When you buy email lists from Clean Rows, each B2B email list is
           researched to your brief, not pulled from a fixed B2B mailing list.
-          Pick the role or industry you sell to. For any other role, <a class="ed-inline" href="/services/custom-lists">send us a brief</a>.
+          Start from the role or industry you sell to. For any other audience, <a class="ed-inline" href="/services/custom-lists">send us a brief</a>.
           Prices for every package are on the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a>.
-          Browse every list in one place: <a class="ed-inline" href="/lists/by-job-title">B2B email lists by job title</a> or <a class="ed-inline" href="/lists/by-industry">B2B email lists by industry</a>.
         </p>
       </div>
+      <h3 class="ed-subhead" id="bl-by-title">Lists by job title</h3>
+      <p>The six roles B2B teams order most often from this page. See every role in <a class="ed-inline" href="/lists/by-job-title">B2B email lists by job title</a>.</p>
       <div class="ed-related-grid">
         <a href="/lists/ceo-email-list"><span aria-hidden="true">↗</span><h3>CEO email list</h3><p>CEOs, founders and owners, for anything the top of the company signs off.</p></a>
         <a href="/lists/vp-of-sales-email-list"><span aria-hidden="true">↗</span><h3>VP of Sales email list</h3><p>Sales leaders and CROs, for sales tools, training and hiring services.</p></a>
@@ -159,22 +149,16 @@ const packageRows: [string, string, string, string, string][] = [
         <a href="/lists/hr-director-email-list"><span aria-hidden="true">↗</span><h3>HR directors email list</h3><p>HR Directors and CHROs, for HR tech, benefits and hiring services.</p></a>
         <a href="/lists/cfo-email-list"><span aria-hidden="true">↗</span><h3>CFO email list</h3><p>CFOs and finance leaders, for finance software and advisory teams.</p></a>
         <a href="/lists/cto-email-list"><span aria-hidden="true">↗</span><h3>CTO email list</h3><p>CTOs and IT leaders, for dev tools, security and IT services.</p></a>
-        <a href="/lists/cio-email-list"><span aria-hidden="true">↗</span><h3>CIO email list</h3><p>CIOs, VPs of IT and IT Directors, for infrastructure, security and business software.</p></a>
-        <a href="/lists/it-decision-makers-email-list"><span aria-hidden="true">↗</span><h3>IT decision makers email list</h3><p>CIOs, CTOs, IT Directors and security and infrastructure heads in one brief.</p></a>
+      </div>
+      <h3 class="ed-subhead" id="bl-by-industry">Lists by industry</h3>
+      <p>Six sectors with their own list pages. See every sector in <a class="ed-inline" href="/lists/by-industry">B2B email lists by industry</a>.</p>
+      <div class="ed-related-grid">
+        <a href="/lists/healthcare-email-list"><span aria-hidden="true">↗</span><h3>Healthcare email list</h3><p>Administrators and purchasing leaders at care providers.</p></a>
         <a href="/lists/law-firms-email-list"><span aria-hidden="true">↗</span><h3>Lawyers email list</h3><p>Partners, attorneys and firm administrators, by practice area and firm size.</p></a>
         <a href="/lists/accountants-email-list"><span aria-hidden="true">↗</span><h3>Accountants email list</h3><p>CPAs, partners and firm owners, by services offered and firm size.</p></a>
         <a href="/lists/manufacturing-email-list"><span aria-hidden="true">↗</span><h3>Manufacturing industry email list</h3><p>Plant, operations and procurement leaders, split by sub sector.</p></a>
-        <a href="/lists/hotel-email-list"><span aria-hidden="true">↗</span><h3>Hotel email list</h3><p>General managers, sales and revenue leaders at independent or chain hotels.</p></a>
-        <a href="/lists/business-owners-email-list"><span aria-hidden="true">↗</span><h3>Small business email list</h3><p>Owners and founders of small companies and local service businesses.</p></a>
+        <a href="/lists/real-estate-agents-email-list"><span aria-hidden="true">↗</span><h3>Real estate agents email list</h3><p>Agents, brokers, team leads and brokerage owners.</p></a>
         <a href="/lists/retail-email-list"><span aria-hidden="true">↗</span><h3>Retail industry email list</h3><p>Store, buying and ecommerce leaders, by category and store count.</p></a>
-        <a href="/lists/banking-email-list"><span aria-hidden="true">↗</span><h3>Banking industry email list</h3><p>Bank and credit union executives, branch, compliance and IT leaders.</p></a>
-        <a href="/lists/general-managers-email-list"><span aria-hidden="true">↗</span><h3>General managers email list</h3><p>General managers, COOs and operations directors who run the day to day.</p></a>
-        <a href="/lists/software-engineers-email-list"><span aria-hidden="true">↗</span><h3>Software engineers email list</h3><p>Engineers and engineering managers, for tech recruiters and developer tools.</p></a>
-        <a href="/lists/shopify-store-owners-email-list"><span aria-hidden="true">↗</span><h3>Shopify store owners email list</h3><p>Owners and ecommerce managers of Shopify stores, by product category.</p></a>
-        <a href="/b2b-data/usa"><span aria-hidden="true">↗</span><h3>USA business email list</h3><p>Decision makers at US companies, by state, metro area and NAICS code.</p></a>
-        <a href="/b2b-data/uk"><span aria-hidden="true">↗</span><h3>UK business email list</h3><p>Decision makers at UK companies, by SIC code, postcode and city.</p></a>
-        <a href="/lists/fintech"><span aria-hidden="true">↗</span><h3>Fintech companies email list</h3><p>Leaders at fintech companies, split by subsector.</p></a>
-        <a href="/services/custom-lists"><span aria-hidden="true">↗</span><h3>Any other role</h3><p>A list built to your brief, such as VP of Operations or logistics companies.</p></a>
       </div>
       <div class="section-cta">
         <div class="cta-pair">
@@ -235,9 +219,9 @@ const packageRows: [string, string, string, string, string][] = [
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">THREE WAYS TO BUY</p>
-          <h2 id="bl-providers">Where to buy B2B leads: list sellers, data platforms or list building services</h2>
+          <h2 id="bl-providers">Where to buy B2B leads</h2>
         </div>
-        <p>There are three ways to buy a B2B list. Each fits a different team, so choose by how you work, not by the size of the database.</p>
+        <p>There are three main ways to buy a B2B list: ready made list sellers, data platforms and list building services. Each fits a different team, so choose by how you work, not by the size of the database. Our guide on <a class="ed-inline" href="/blog/where-to-buy-b2b-leads">where to buy B2B leads</a> also covers marketplaces and freelancers.</p>
       </div>
       <p class="ed-scroll-hint" id="bl-providers-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Where to buy B2B leads" aria-describedby="bl-providers-hint" tabindex="0">
@@ -259,6 +243,7 @@ const packageRows: [string, string, string, string, string][] = [
           </tbody>
         </table>
       </div>
+      <p>Before you pay anyone, compare price models in <a class="ed-inline" href="/blog/b2b-lead-list-cost">how much a B2B lead list costs</a> and check the rules in <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">is it legal to buy a B2B email list</a>.</p>
       <p>Weighing a seat based tool? See the <a class="ed-inline" href="/compare/b2b-data-subscriptions">per list vs per seat pricing compared</a>. Comparing named platforms? The <a class="ed-inline" href="/compare/apollo-alternatives">Apollo alternatives page</a> lines up ZoomInfo, Lusha, UpLead, Cognism, Seamless.AI and Clean Rows on the same questions.</p>
     </div>
   </section>
@@ -318,8 +303,8 @@ const packageRows: [string, string, string, string, string][] = [
             </tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Meetings you want from the campaign</th><td>100</td></tr>
-            <tr><th scope="row">Share of contacts that turn into a meeting</th><td>1 in 100</td></tr>
+            <tr><th scope="row">Meetings you want from the campaign</th><td>50</td></tr>
+            <tr><th scope="row">Share of contacts that turn into a meeting</th><td>1 in 200</td></tr>
             <tr><th scope="row">Contacts needed</th><td>10,000</td></tr>
           </tbody>
         </table>

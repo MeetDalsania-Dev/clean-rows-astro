@@ -10,48 +10,24 @@ import TableSection from "../../components/editorial/TableSection.astro";
 
 const faqs = [
   [
-    "What does a prospect list building service include?",
+    "What is a list building service?",
+    "A list building service researches a B2B lead list for you against a written brief and delivers the finished file. You set the roles, seniority, industries, company sizes, locations, named accounts and exclusions. We do the research, the email checks and the review, then send a CSV or Google Sheet. 10,000 contacts cost $199, paid once.",
+  ],
+  [
+    "What does custom B2B list building include?",
     "A finished list built to your brief: name, exact job title, company, domain, verified business email, LinkedIn URLs, company details and mobiles where found, in 10 standard field groups. Every email passes two verification tools and a person reviews the list before delivery.",
   ],
   [
-    "Are custom list building services better than buying a ready made list?",
-    "They fit different jobs. A ready made list is quicker when your market matches the seller's categories exactly. Custom list building fits when you sell to a specific slice, because every row is researched against your titles, industries, company size and locations.",
-  ],
-  [
-    "Do your email list building services include phone numbers?",
-    "Yes, where we find them. Mobiles are found for roughly 50 to 60 percent of rows and marked. Every row also has the company HQ phone.",
-  ],
-  [
-    "What is a list building service?",
-    "A list building service researches a B2B lead list for you against a written brief and delivers the finished file. You set the roles, seniority, industries, company sizes, locations, named accounts and exclusions. We do the research, the email checks and the review, then send a CSV or Google Sheet. No database to search and no subscription to sit on.",
+    "How is a built list different from a database export?",
+    "A database export is what your team pulls from a shared platform, usually priced per seat or per credit, then filters and cleans. A built list is researched for your order and arrives checked and reviewed. You pay once per list and nobody on your team has to search.",
   ],
   [
     "How long does a list take?",
-    "Delivery depends on the volume and how tight the brief is. About 3 hours for 1,000 contacts, 24 hours for 10,000 and 48 hours for 50,000. Orders of 100,000 or more take 5 to 7 business days. The exact date is agreed before you pay.",
-  ],
-  [
-    "How is a list building service different from a data platform?",
-    "A data platform gives your team a shared database to search, filter and export, usually priced per seat. A list building service hands you the finished file and the work is done when it arrives. You pay once per list, not monthly per person and nobody on your team has to search.",
-  ],
-  [
-    "What does 10,000 contacts for $199 include?",
-    "The 10,000 contact package is one time, $19.90 per 1,000 contacts, delivered in 24 hours. Every row carries the standard fields: name, exact job title, company, domain, verified business email, mobile where public sources show one, company phone, personal and company LinkedIn, company size, industry and location. If the list misses the agreed brief, we rebuild it free or refund you.",
-  ],
-  [
-    "Do I need to buy every month?",
-    "No. Each package is a one time price for one list, with no seats and no renewal. Order the next list whenever the next campaign needs it. Recurring delivery is available on request for teams that refresh lists on a schedule.",
+    "About 3 hours for 1,000 contacts, 24 hours for 10,000 and 48 hours for 50,000. Orders of 100,000 or more take 5 to 7 business days. The exact date is agreed before you pay.",
   ],
   [
     "What if the list misses my brief?",
     "The brief you agree before payment is the acceptance standard. Rows outside it, excluded companies, duplicates or missing columns get a free rebuild or a refund if you report them within 7 days of delivery.",
-  ],
-  [
-    "What should I include in a list building brief?",
-    "Include the roles, seniority, industries, company sizes and locations you want. Add named accounts, exclusions, the fields you need and any file splits. Say where the list will be used so the file suits that job.",
-  ],
-  [
-    "How should I check a prospect list before outreach?",
-    "Compare a set of rows with your brief before you send anything. Open company websites and LinkedIn profiles to check titles, industries and company size, then ask how the emails were verified. Look for duplicates, current customers and any domains you asked to leave out.",
   ],
   [
     "Where does the data come from?",
@@ -329,7 +305,7 @@ const packageRows: [string, string, string, string, string][] = [
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FIVE STEPS FROM BRIEF TO FILE</p>
-          <h2 id="ls-process">How the list building service works</h2>
+          <h2 id="ls-process">How custom B2B list building works</h2>
         </div>
         <p>
           Five steps, none of them inside a portal. The delivery date is set
@@ -464,7 +440,7 @@ const packageRows: [string, string, string, string, string][] = [
         ))}
       </div>
       <p class="ed-note">
-        [Standard packages and full details live on the pricing page](/pricing).
+        <a class="ed-inline" href="/pricing">Standard packages and full details live on the pricing page</a>.
         Orders of 100,000 or more, specialist research and recurring delivery
         are quoted for your brief, agreed in writing before payment.
       </p>
@@ -694,8 +670,61 @@ const packageRows: [string, string, string, string, string][] = [
     </div>
   </section>
 
+  <!-- 6b. Built list vs database export -->
+  <section class="ed-section ed-tint" aria-labelledby="ls-export">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BUILT LIST OR EXPORT</p>
+          <h2 id="ls-export">A built list vs a database export</h2>
+        </div>
+        <p>
+          Both end with a file. The difference is who does the work between
+          the search and the send and how fresh each row is when it arrives.
+        </p>
+      </div>
+      <p class="ed-scroll-hint" id="ls-export-hint">
+        Scroll sideways to see every column.
+      </p>
+      <div
+        class="ed-table-scroll ed-table-light"
+        role="region"
+        aria-label="A built list compared with a database export"
+        aria-describedby="ls-export-hint"
+        tabindex="0"
+      >
+        <table class="ed-table ed-table-wrap ed-compare">
+          <caption>
+            A list built to your brief compared with a file exported from a
+            data platform. Platform plans and data policies vary by provider.
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Step</th>
+              <th scope="col">Built list</th>
+              <th scope="col">Database export</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Where rows come from</th><td>Researched from public B2B sources for your order</td><td>Pulled from records the platform already stores</td></tr>
+            <tr><th scope="row">Title matching</th><td>Checked against the title rules in your brief</td><td>Matched by the platform's filters and categories</td></tr>
+            <tr><th scope="row">Email checks</th><td>Two verification tools on every address before delivery</td><td>Depends on the platform and when the record was last checked</td></tr>
+            <tr><th scope="row">Duplicates and exclusions</th><td>Removed before delivery, including your named exclusions</td><td>Your team removes them after export</td></tr>
+            <tr><th scope="row">Human review</th><td>A person reviews the list against the brief</td><td>Your team reviews the rows it exports</td></tr>
+            <tr><th scope="row">How you pay</th><td>Once per list: 10,000 contacts for $199</td><td>Usually per seat or per credit, monthly or annually</td></tr>
+            <tr><th scope="row">If it misses the brief</th><td>Free rebuild or refund</td><td>Depends on the provider's data policy</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Building the list yourself instead? Our guides on <a class="ed-inline" href="/blog/how-to-build-b2b-email-list">how to build a B2B email list</a> and <a class="ed-inline" href="/blog/how-to-create-prospect-list">how to create a prospect list</a> walk through
+        each step, with the columns to use and the checks to run before you send.
+      </p>
+    </div>
+  </section>
+
   <!-- 7. What to check -->
-  <section class="ed-section ed-tint" aria-labelledby="ls-check">
+  <section class="ed-section" aria-labelledby="ls-check">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>

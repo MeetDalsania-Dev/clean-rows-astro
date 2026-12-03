@@ -429,9 +429,9 @@ rolePages.push({
   },
   hero: {
     title: "CEO email list",
-    accent: "built fresh to your ICP",
+    accent: "CEOs, founders and owners",
     intro:
-      "A CEO email list is a file of company leaders, such as CEOs, founders, managing directors and owners, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
+      "A CEO email list is a file of company leaders, such as CEOs, founders, managing directors and owners, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds your CEO email list fresh to your ICP by company size, industry and location and delivers it as a CSV or Google Sheet in 24 hours. 10,000 contacts cost $199, paid once.",
     proof: "10,000 CEO contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -453,7 +453,7 @@ rolePages.push({
     notIncluded: NOT_INCLUDED,
   },
   titleMap: {
-    heading: "Which titles count in a CEO and founder list",
+    heading: "Which titles count in a CEO email list",
     intro:
       "The person running a company might call themselves CEO, Founder, Managing Director, Owner or President. Size and sector change which title is used, so you choose the titles and we agree the title rules with you before research starts.",
     rows: [
@@ -513,37 +513,25 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a CEO email list?", "A CEO email list is a file of company leaders, such as CEOs, founders and managing directors, with verified business emails, titles and company details. Sales teams and agencies use it to reach the person who runs each company they want to sell to. Clean Rows builds each list fresh to the buyer's ICP."],
-    ["How do I find a CEO's email address?", "For one company, check the website, press releases and the CEO's LinkedIn profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of CEOs, a list built to your ICP saves days of research. Clean Rows delivers 10,000 verified contacts in 24 hours."],
-    ["Can I get a free list of CEO email addresses?", "Free sources such as company websites, LinkedIn and the free tiers of email finders work for a few names but take time at scale. Clean Rows offers a free sample built to your own brief within 24 hours, with no card, no call and no signup."],
-    ["How can I contact the CEO of a company?", "Email works when you have a verified business address and a short, specific reason to write. LinkedIn and the company's main phone line are second routes. If you have a customer complaint, use the company's support channels first; our lists are for B2B outreach."],
-    ["What format do CEO email addresses use?", "Most business addresses follow the company's pattern, such as first name at domain or first name dot last name at domain. Small companies often use the first name only. Always verify a guessed address before you send to protect your sender reputation."],
+    ["What is a CEO email list?", "A CEO email list is a file of company leaders, such as CEOs, founders and managing directors, with verified business emails, titles and company details. Sales teams and agencies use it to reach the person who runs each company they sell to. Clean Rows builds each list fresh to the buyer's ICP."],
+    ["How do I find a CEO's email address?", "For one company, check the website, press releases and the CEO's LinkedIn profile, then work out the address from the company's email pattern and verify it before you send. For thousands of CEOs, a list built to your ICP saves days of research. Clean Rows delivers 10,000 verified contacts in 24 hours."],
+    ["Can I filter a CEO email list by company size?", "Yes. Company size is part of every brief, set by employee band such as 10 to 50 or 200 to 1,000. At small companies we include owners and founders who run the business if you ask for them. At larger companies we can add other C level leaders as separate title rules."],
+    ["Should I target CEOs, founders or owners?", "Target the title the leader actually uses at the companies you sell to. Startups often use Founder or Cofounder, small and family businesses often use Owner or President and larger companies use CEO. You choose the titles and whether you want one leader or every founder per company."],
     ["Is it legal to buy a CEO email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
     ["How much does a CEO email list cost?", "At Clean Rows, 10,000 CEO contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["How many CEOs will my list have?", "That depends on your ICP. Most companies have one CEO, so the count follows the number of matching companies plus any founders you add."],
-    ["Can I get more than one leader per company?", "Yes. Choose the most senior leader only or every founder still in the business. The rule is set in your brief, not assumed."],
-    ["Can former or fractional CEOs be left out?", "Yes. Former, fractional, interim and advisory titles are left out unless you ask for them. The human review checks that the rule held before delivery."],
-    ["Can I get a CEO email list as a PDF?", "We deliver a CSV or Google Sheet, not a PDF. Both import straight into a CRM or outreach tool, which a PDF cannot do."],
-    ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
-    ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
-    ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you agree before payment is the standard we check against, so titles, industries, company size and locations must match it."],
-    ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
-    ["Is a CEO mailing list the same as a CEO email list?", "Mostly yes. Both are files of company leaders with contact details, but a mailing list can also mean postal addresses. Our CEO email list has verified business emails, LinkedIn URLs and company details, with mobiles marked where we find them."],
-    ["Can I get chief executive officer emails for one industry only?", "Yes. Industry is part of the brief, along with company size and locations."],
-    ["How do I find out who the CEO of a company is?", "Check the company’s own website first, usually the about, leadership or press page. Public company filings and the leader’s LinkedIn profile can also show who holds the role today. At small companies the title may be Founder, Owner or Managing Director instead of CEO, so include those titles in your brief."],
-    ["What subject line works for emailing a CEO?", "A short subject line that names one concrete topic from the CEO’s own business works well. Refer to something real, such as a new market, a hiring push or a product launch. Avoid hype and fake reply prefixes. Test two versions on a small batch before you send to everyone."],
-    ["Can I import a CEO email list into my CRM?", "Yes. Your list arrives as a CSV or Google Sheet file with names, titles, emails and company details in columns. A CSV imports into most CRMs and outreach tools, so map each column to the matching field before you upload."],
   ],
+
   closing: {
     heading: "Get a CEO sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the person who runs daily operations? See the [general managers email list](/lists/general-managers-email-list). Need a role that is not here? We build it as a [custom lead list to your brief](/services/custom-lists).",
+    crossLink: "Selling to the whole leadership team? See the [C level executives email list](/lists/c-level-executives-email-list). Browse every list [by job title](/lists/by-job-title) or [by industry](/lists/by-industry).",
   },  extra: {
     "kicker": "CEO EMAIL DATABASE",
     "heading": "CEO email database, CEO mailing list or a list built to your brief",
     "paragraphs": [
       "A CEO email database is a platform you search and export yourself, usually on a subscription. A CEO mailing list from a list seller is a fixed file that someone else defined. Clean Rows does neither: we research chief executive officer email addresses for your brief and deliver the finished file.",
       "The CEOs, founders and managing directors in your file match your industries, company size and locations. Every address is checked with two verification tools. If the CEO is not your buyer, the [VP of Sales email list](/lists/vp-of-sales-email-list) and the [CFO email list](/lists/cfo-email-list) cover the leaders who often own the budget.",
+      "Want the CEO plus the CFO, COO and CTO at each company? The [C level executives email list](/lists/c-level-executives-email-list) covers the whole leadership team. Browse other roles in [lists by job title](/lists/by-job-title) and sectors in [lists by industry](/lists/by-industry).",
       "Package prices are on the [B2B lead list pricing page](/pricing): 10,000 contacts cost $199, paid once. Or start with a free sample built to your brief."
     ]
   },
@@ -559,6 +547,40 @@ rolePages.push({
       ["NB", "N•••• B•••••", "Cofounder and CEO · Healthcare services", "n•••••@••••••.com"],
     ],
   },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "ceo-size",
+      kicker: "BY COMPANY SIZE",
+      heading: "CEO email lists by company size",
+      intro: "The title the top leader uses changes with company size, so set size and titles together in your brief. Use this as a starting point and adjust it to your offer.",
+      columns: ["Company size", "Titles to include", "What to say in your brief"],
+      rows: [
+        ["1 to 10 employees", "Owner, Founder, President", "Whether sole owners count"],
+        ["10 to 50 employees", "Founder and CEO, Owner, Managing Director", "One leader or every founder"],
+        ["50 to 200 employees", "CEO, Founder, President", "Whether cofounders still in the business count"],
+        ["200 to 1,000 employees", "CEO, President, Managing Director", "Whether division heads count"],
+        ["1,000+ employees", "CEO, President", "Whether to add other C level leaders"],
+      ],
+      close: ["At larger companies the CEO rarely owns a single purchase, so many teams add the budget holder as a second title rule. The [C level executives email list](/lists/c-level-executives-email-list) covers the whole leadership team in one order."],
+    },
+    {
+      at: "afterExtra",
+      id: "ceo-founder-owner",
+      kicker: "WHO TO TARGET",
+      heading: "CEO vs founder vs owner targeting",
+      intro: "CEO, founder and owner can describe the same person or three different people. Pick the title rule that matches who decides at the companies you sell to.",
+      columns: ["Title rule", "Who it reaches", "When to pick it"],
+      rows: [
+        ["CEO only", "The person running the company today", "You sell to companies of any size and want one leader each"],
+        ["Founder and cofounder", "People who started the company and still work there", "You sell to startups and founder led companies"],
+        ["Owner and President", "Leaders of small and family owned businesses", "You sell services to local and small companies"],
+        ["All three, one per company", "The most senior leader at each company", "You want clean coverage with one contact per account"],
+        ["All three, every leader", "Every founder or owner still in the business", "You want a second route in when the first does not reply"],
+      ],
+      close: ["Former, fractional, interim and advisory titles are left out unless you ask for them. A person reviews the list to check the rule held before delivery."],
+    },
+  ],
   serviceSchema: serviceSchema(
     "CEO email list",
     "CEO and founder email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
