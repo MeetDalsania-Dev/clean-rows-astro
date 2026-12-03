@@ -5,11 +5,11 @@
 /* "Follow an order": the finished route is the default CSS state; the script only adds motion. */
 .glance{--gm:"JetBrains Mono","JetBrains Mono Fallback",ui-monospace,monospace;--gh:Manrope,"Manrope Fallback",Inter,"Inter Fallback",sans-serif;grid-column:1/-1;position:relative;margin-top:72px;padding:40px 44px 44px;background:var(--ink);border-radius:14px;box-shadow:0 30px 60px -32px rgba(21,43,38,.45);color:#a9bdb1}
 .glance h3{font:550 1.5rem/1.2 var(--gh);letter-spacing:-.035em;color:#f4f8f5;margin:0}
-.glance-hint,.glance-tag{font:600 .6875rem/18px var(--gm);letter-spacing:.14em;text-transform:uppercase;color:#9fc2ae}
+.glance-hint,.glance-tag{font:600 .75rem/18px var(--gm);letter-spacing:.14em;text-transform:uppercase;color:#9fc2ae}
 .glance-hint{display:flex;align-items:center;margin:10px 0 0}
 .glance-range[hidden],.glance-hint[hidden],.hint-scroll{display:none}
 .glance-keys{display:inline-flex;margin-left:8px}
-.glance kbd{display:inline-grid;place-items:center;width:18px;height:18px;margin-left:4px;border:1px solid #4a6a5f;border-radius:4px;color:#dfe8e2;font:600 10px/1 var(--gm)}
+.glance kbd{display:inline-grid;place-items:center;width:18px;height:18px;margin-left:4px;border:1px solid #4a6a5f;border-radius:4px;color:#dfe8e2;font:600 .75rem/1 var(--gm)}
 .glance-path{position:relative;container-type:inline-size;margin-top:46px}
 .glance-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
 .glance li{--f:1;--on:1;--c:1;--nd:calc(var(--k,0)*70ms + 70ms);position:relative;padding:64px 28px 0 0}
@@ -80,7 +80,7 @@
 .glance-puck{left:-6px;width:40px;height:40px;border-radius:11px;transform:translateY(calc(var(--y,0px) - 6px))}
 .glance-stamp{top:auto;bottom:22px;right:20px;transform-origin:right center}
 }
-@media (max-width:360px){.glance-hint{font-size:.625rem;letter-spacing:.1em}}
+@media (max-width:360px){.glance-hint{font-size:.75rem;letter-spacing:.08em}}
 .glance--instant *,.glance--instant *::before,.glance--instant *::after{transition:none!important;animation:none!important}
 @media (prefers-reduced-motion:reduce){.glance *,.glance *::before,.glance *::after{transition:none!important;animation:none!important}}
 @media print{.glance{background:none;border:1px solid var(--line);box-shadow:none;color:#4a5a54}.glance h3,.glance-copy strong{color:var(--ink)}.glance-tag{color:#4c6358}.glance-stamp{color:var(--green);box-shadow:none}.glance-node::after,.glance li::after{-webkit-print-color-adjust:exact;print-color-adjust:exact}.glance-puck,.glance-spot,.glance-range,.glance-hint{display:none!important}}

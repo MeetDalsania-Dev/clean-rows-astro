@@ -137,17 +137,17 @@ const PREBUILT_ROWS: [string, string, string][] = [
 ];
 
 const PACKAGE_ROWS: [string, string, string, string, string][] = [
-  ["Starter", "1,000", "$25", "$25.00", "About 3 hours"],
-  ["Growth", "10,000", "$199", "$19.90", "24 hours"],
-  ["Scale", "50,000", "$799", "$15.98", "48 hours"],
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "About 3 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "24 hours"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "48 hours"],
   ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
 ];
 
 const DELIVERY_ROWS: [string, string][] = [
+  ["1,000 contacts", "About 3 hours"],
   ["10,000 contacts", "24 hours"],
   ["50,000 contacts", "48 hours"],
   ["100,000+ contacts", "5 to 7 business days"],
-  ["1,000 contacts", "About 3 hours"],
 ];
 
 const filterRows = (seniority: string, size: string): [string, string][] => [
@@ -11549,6 +11549,8 @@ rolePages.push({
     ["What is an aviation industry email list?", "An aviation industry email list is a file of leaders at airlines, airports, maintenance shops and aviation suppliers with names, titles, verified business emails and company details. Parts, software and services companies use it for outreach. Clean Rows builds each list fresh to the company types and roles you choose."],
     ["Can I target maintenance shops only?", "Yes. Set the company type to MRO shops and the roles to maintenance and quality leaders. We leave airlines and airports out unless you add them."],
     ["Do you include pilots and crew?", "Only when they hold a leadership title, such as chief pilot or director of flight operations. The list is built for B2B outreach to people who buy or approve purchases."],
+    ["Can I split the file by airline, airport and supplier?", "Yes. Each row carries a company type label, so you can split the file in a spreadsheet or your CRM. Tell us the labels you want in the brief and we use them throughout."],
+    ["Do you include business aviation and charter operators?", "Yes, if you ask. Charter operators, fractional owners and business aviation service companies can be added as their own group. We check each company's own website for what it flies before adding contacts."],
     ["How much does an aviation industry email list cost?", "10,000 aviation contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
@@ -11743,6 +11745,8 @@ rolePages.push({
     ["What is a food and beverage industry email list?", "A food and beverage industry email list is a file of leaders at food makers, beverage brands and distributors with names, titles, verified business emails and company details. Packaging, ingredient and equipment companies use it for outreach. Clean Rows builds each list fresh to the company types and roles you choose."],
     ["Can I target one category, such as beverages?", "Yes. Name the categories in your brief. We check each company's own website for what it makes before adding contacts."],
     ["Do you include grocery stores?", "Only if you ask. Grocery and retail chains sit in a separate segment. The [retail email list](/lists/retail-email-list) covers store and buying leaders."],
+    ["Can I reach co packers and private label makers?", "Yes. Name co packers or private label makers as a company type in your brief. We check each company's website for the services it offers before adding contacts."],
+    ["Can the list cover product development teams?", "Yes. Add titles such as product development manager or R&D director to your title map. These roles often choose new ingredients and packaging formats."],
     ["How much does a food and beverage industry email list cost?", "10,000 food and beverage contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
@@ -11937,6 +11941,8 @@ rolePages.push({
     ["What is a mining industry email list?", "A mining industry email list is a file of leaders at mining companies and mining suppliers with names, titles, verified business emails and company details. Equipment, safety and services companies use it for outreach. Clean Rows builds each list fresh to the commodities and roles you choose."],
     ["Can I target one commodity?", "Yes. Name the commodities in your brief. We check each company's own website or reports for what it mines before adding contacts."],
     ["Do you include mining contractors?", "Yes, if you ask. Contractors that run drilling, blasting or haulage can be added as their own labeled group."],
+    ["Can I target site leaders rather than head office?", "Yes. Ask for site roles such as mine manager and maintenance superintendent. Where a company lists both a site and a head office, we label each row so you can tell them apart."],
+    ["Do you include quarries and aggregates producers?", "Yes, if you ask. Quarries can be added as their own labeled group alongside metal and coal producers."],
     ["How much does a mining industry email list cost?", "10,000 mining contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
@@ -12131,6 +12137,8 @@ rolePages.push({
     ["What is a restaurant email list?", "A restaurant email list is a file of restaurant owners, operators and managers with names, titles, verified business emails and restaurant details. Suppliers, software vendors and services companies use it for outreach. Clean Rows builds each list fresh to the restaurant types and roles you choose."],
     ["Does the list include diners or customer emails?", "No. The list holds business contacts at restaurants only. It never holds diners, guests or other consumer emails."],
     ["Can I target franchise operators only?", "Yes. Set ownership to franchise operators and name the brands if you want. We find the operators who run those locations."],
+    ["Can I target restaurants that offer catering or delivery?", "Yes, where the restaurant says so on its own website or listing. Add the service you care about to your brief and we check for it before adding contacts."],
+    ["Can I reach restaurant groups by number of locations?", "Yes. Set a group size by employee band or by the number of locations the group lists. Each row shows the group so you can write one message per group."],
     ["How much does a restaurant email list cost?", "10,000 restaurant contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
@@ -12325,6 +12333,8 @@ rolePages.push({
     ["What is a travel and tourism email list?", "A travel and tourism email list is a file of leaders at travel agencies, tour operators and tourism companies with names, titles, verified business emails and company details. Software, marketing and payments companies use it for outreach. Clean Rows builds each list fresh to the company types and roles you choose."],
     ["Can I target tour operators only?", "Yes. Set the company type to tour operators and add a travel focus if you want. We check each company's own website for what it sells before adding contacts."],
     ["Does the list include travelers?", "No. The list holds business contacts at travel companies only. It never holds travelers or other consumer emails."],
+    ["Can I reach corporate travel management companies?", "Yes. Set the travel focus to corporate and the company type to travel agencies or travel management companies. We check each company's website for its focus before adding contacts."],
+    ["Do you include hotels in a travel list?", "Only if you ask. Hotels are usually a separate segment. The hotel email list covers owners and general managers. You can add them to one order as their own labeled group."],
     ["How much does a travel and tourism email list cost?", "10,000 travel and tourism contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
@@ -12519,6 +12529,8 @@ rolePages.push({
     ["What is an agriculture industry email list?", "An agriculture industry email list is a file of leaders at farms, agribusinesses and ag suppliers with names, titles, verified business emails and company details. Equipment, input and software companies use it for outreach. Clean Rows builds each list fresh to the farm types and roles you choose."],
     ["Can I target one farm type, such as dairy?", "Yes. Name the farm types in your brief. We check each farm's own website or listing for what it produces before adding contacts."],
     ["Do small family farms have business emails?", "Many do, often on the farm's own domain or listed on its website. Where we cannot find a business email for a farm, we leave it out rather than add a personal address."],
+    ["Can I reach agronomists at ag retailers?", "Yes. Set the company type to ag suppliers and the role to agronomists. Many retailers list agronomy staff on their own websites."],
+    ["Can I target cooperatives only?", "Yes. Set the company type to cooperatives and grain handlers. We focus on general managers and procurement leaders unless you name other roles."],
     ["How much does an agriculture industry email list cost?", "10,000 agriculture contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
@@ -12713,6 +12725,8 @@ rolePages.push({
     ["What is an architects email list?", "An architects email list is a file of principals, project architects and specifiers at architecture firms with names, titles, verified business emails and firm details. Building product and software companies use it for outreach. Clean Rows builds each list fresh to the firm sectors and titles you choose."],
     ["Can I reach specification writers only?", "Yes. Ask for specification writers and technical directors as your title rule. Where a firm lists no specifier, we can add the project architect instead if you say so."],
     ["Do you include interior designers?", "Yes, if you ask. Interior design firms and interior teams inside architecture firms can be added as their own labeled group."],
+    ["Can I reach architects who work on one project type?", "Yes. Name the project type, such as schools or healthcare buildings. We check each firm's own website for the projects it shows before adding contacts."],
+    ["Can I split principals from project architects?", "Yes. Each row carries its exact job title and a label for the title group. You can write one message for principals and another for project staff."],
     ["How much does an architects email list cost?", "10,000 architect contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
@@ -12907,6 +12921,8 @@ rolePages.push({
     ["What does CSO mean on this list?", "CSO can mean chief sales officer or chief security officer. You pick which one in your brief. Both can also come as two labeled groups in one order. We match each row to the meaning you chose."],
     ["What is a CSO email list?", "A CSO email list is a file of chief sales officers or chief security officers with names, titles, verified business emails and company details. Sales tech and security companies use it for outreach. Clean Rows builds each list fresh to the meaning and filters you choose."],
     ["Can I add chief revenue officers or CISOs?", "Yes. Add them as close titles in your brief. Each row is labeled so you can tell the exact title apart from the close ones."],
+    ["Which CSO meaning fits a cyber security product?", "Choose chief security officer and add CISO as a close title. At many companies the CISO owns cyber security tools while the chief security officer also covers physical security."],
+    ["Can I order chief sales officers at software companies only?", "Yes. Choose the chief sales meaning and set the industry to software. Add company size if you only sell to one band."],
     ["How much does a CSO email list cost?", "10,000 CSO contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
@@ -13101,6 +13117,8 @@ rolePages.push({
     ["What does CDO mean on this list?", "CDO can mean chief data officer or chief digital officer. You pick which one in your brief. Both can also come as two labeled groups in one order. We match each row to the meaning you chose."],
     ["What is a CDO email list?", "A CDO email list is a file of chief data officers or chief digital officers with names, titles, verified business emails and company details. Data, AI and digital companies use it for outreach. Clean Rows builds each list fresh to the meaning and filters you choose."],
     ["Can I add chief analytics or chief AI officers?", "Yes. Add them as close titles in your brief. Each row is labeled so you can tell the exact title apart from the close ones."],
+    ["Which CDO meaning fits a data platform?", "Choose chief data officer and add close titles such as chief data and analytics officer. Chief digital officers rarely own the data stack."],
+    ["Can I reach CDOs at regulated companies only?", "Yes. Set the industries to banking, insurance or healthcare, for example. We check each company's industry before adding contacts."],
     ["How much does a CDO email list cost?", "10,000 CDO contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
@@ -13296,6 +13314,8 @@ rolePages.push({
     ["Can I reach revenue cycle leaders only?", "Yes. Ask for revenue cycle and patient financial services titles as your title rule. We leave CFOs and controllers out unless you add them."],
     ["Can I target health system CFOs only?", "Yes. Set ownership to health systems and the level to CFOs. We focus on system finance leaders and leave single hospitals out."],
     ["Do you include patient data?", "No. The list holds business contact data for hospital finance leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
+    ["Can I reach finance leaders at health systems and their hospitals together?", "Yes. Order both levels as two labeled groups. System finance leaders and hospital finance leaders often buy for different budgets."],
+    ["Do you include revenue cycle outsourcing firms?", "No, unless you ask. The list covers finance leaders inside hospitals and health systems. Firms that serve hospitals can be added as their own group."],
     ["How much does a hospital CFO email list cost?", "10,000 hospital CFO contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {

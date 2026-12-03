@@ -122,7 +122,7 @@
   background: #eef3ed;
   color: #557061;
   font:
-    500 0.63rem/1.5 "JetBrains Mono","JetBrains Mono Fallback",
+    500 0.75rem/1.5 "JetBrains Mono","JetBrains Mono Fallback",
     monospace;
 }
 .editorial .ed-dots {
@@ -597,7 +597,7 @@ html:has(body.editorial) {
   border: 1px solid #d2dfd4;
   border-radius: 10px 10px 0 0;
   font:
-    500 0.72rem/1.6 "JetBrains Mono","JetBrains Mono Fallback",
+    500 0.75rem/1.6 "JetBrains Mono","JetBrains Mono Fallback",
     monospace;
   color: #405c4a;
 }
@@ -694,7 +694,7 @@ html:has(body.editorial) {
 .editorial .ed-field-example > span {
   display: block;
   font:
-    500 0.65rem/1.5 "JetBrains Mono","JetBrains Mono Fallback",
+    500 0.75rem/1.5 "JetBrains Mono","JetBrains Mono Fallback",
     monospace;
   color: #54725c;
   margin-bottom: 7px;
@@ -2701,4 +2701,11 @@ html:has(body.editorial) {
   .editorial .author-photo {
     width: 240px;
   }
+}
+/* Source links on country pages: 44px tap area through padding */
+.editorial .ed-source-grid .ed-inline {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 0;
 }
