@@ -27,6 +27,9 @@ export const jobTitleLists: HubCard[] = [
   ["/lists/pharmaceutical-sales-reps-email-list", "Pharmaceutical sales representatives email list", "Pharma and biotech reps, territory and district managers."],
   ["/lists/healthcare-executives-email-list", "Healthcare executives email list", "Hospital and health system executives across the C suite."],
   ["/lists/chief-medical-officer-email-list", "Chief medical officer email list", "Chief medical officers, VPs of medical affairs and medical directors."],
+  ["/lists/cso-email-list", "CSO email list", "Chief sales officers or chief security officers, you pick which."],
+  ["/lists/cdo-email-list", "CDO email list", "Chief data officers or chief digital officers, you pick which."],
+  ["/lists/hospital-cfo-email-list", "Hospital CFO email list", "Hospital CFOs, VPs of finance and revenue cycle leaders."],
 ];
 
 export const industryLists: HubCard[] = [
@@ -70,6 +73,13 @@ export const industryLists: HubCard[] = [
   ["/lists/pediatricians-email-list", "Pediatrician email list", "Pediatricians, pediatric subspecialists and children's practice owners."],
   ["/lists/radiologists-email-list", "Radiologist email list", "Diagnostic and interventional radiologists and imaging center leaders."],
   ["/lists/cardiologists-email-list", "Cardiologist email list", "General, interventional and subspecialty cardiologists and heart program leaders."],
+  ["/lists/aviation-industry-email-list", "Aviation industry email list", "Leaders at airlines, airports, MRO shops and aviation suppliers."],
+  ["/lists/food-and-beverage-email-list", "Food and beverage industry email list", "Leaders at food makers, beverage brands, bottlers and distributors."],
+  ["/lists/mining-industry-email-list", "Mining industry email list", "Mine managers, operations, procurement and safety leaders."],
+  ["/lists/restaurant-email-list", "Restaurant email list", "Restaurant owners, operators and general managers."],
+  ["/lists/travel-and-tourism-email-list", "Travel and tourism email list", "Leaders at travel agencies, tour operators and tourism companies."],
+  ["/lists/agriculture-email-list", "Agriculture industry email list", "Leaders at farms, agribusinesses, co ops and ag suppliers."],
+  ["/lists/architects-email-list", "Architects email list", "Principals, project architects and specifiers at architecture firms."],
 ];
 
 /** The hub a list page belongs to, for its breadcrumb. */

@@ -1045,7 +1045,7 @@ rolePages.push({
   closing: {
     heading: "Get a CFO sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
+    crossLink: "Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Selling to hospital finance teams? See the [hospital CFO email list](/lists/hospital-cfo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
   },  extra: {
     "kicker": "HOSPITAL AND HEALTHCARE CFOS",
     "heading": "Hospital CFO email list and healthcare finance leaders",
@@ -1082,7 +1082,7 @@ rolePages.push({
     "Growth: 10,000 CFO contacts"
   ),
   related: [
-    ["/lists/insurance-agents-email-list", "Insurance agents", "Independent agents, producers and agency owners."],
+    ["/lists/hospital-cfo-email-list", "Hospital CFOs", "Hospital CFOs, VPs of finance and revenue cycle leaders."],
     ["/lists/coo-email-list", "COOs", "COOs, VPs and directors of operations."],
     ["/lists/c-level-executives-email-list", "C level executives", "CEO, CFO, COO, CMO, CTO and CIO in one list."],
   ],
@@ -8919,7 +8919,7 @@ rolePages.push({
     audience: "Pharma, device, diagnostics and software companies selling to cancer care teams",
   },
   hero: {
-    title: "oncologist email list",
+    title: "Oncologist email list",
     accent: "medical, radiation and surgical oncology",
     intro:
       "An oncologist email list from Clean Rows gives you medical oncologists, radiation oncologists, surgical oncologists and cancer center leaders at the practices, hospitals and cancer centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, care settings and locations you set and deliver it as a CSV or Google Sheet.",
@@ -9114,7 +9114,7 @@ rolePages.push({
     audience: "Lab equipment, diagnostics, digital pathology and lab services companies selling to pathology teams",
   },
   hero: {
-    title: "pathologist email list",
+    title: "Pathologist email list",
     accent: "anatomic, clinical and lab leadership",
     intro:
       "A pathologist email list from Clean Rows gives you anatomic pathologists, clinical pathologists, laboratory medical directors and lab managers at the hospital labs, reference labs and pathology groups you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the roles, lab types and locations you set and deliver it as a CSV or Google Sheet.",
@@ -9308,7 +9308,7 @@ rolePages.push({
     audience: "Hearing aid makers, device distributors, software and marketing companies selling to hearing care clinics",
   },
   hero: {
-    title: "audiologist email list",
+    title: "Audiologist email list",
     accent: "clinic owners and hearing care teams",
     intro:
       "An audiologist email list from Clean Rows gives you audiologists, hearing clinic owners and hearing care managers at the private clinics, ENT practices and hospital audiology departments you choose. Each row has a verified business email, LinkedIn URLs and clinic details. We build it to the roles, clinic types and locations you set and deliver it as a CSV or Google Sheet.",
@@ -9696,7 +9696,7 @@ rolePages.push({
     audience: "Device, software, staffing, facilities and services companies selling to hospitals and health systems",
   },
   hero: {
-    title: "hospitals email list",
+    title: "Hospitals email list",
     accent: "executives, department heads and buyers",
     intro:
       "A hospitals email list from Clean Rows gives you the executives, department heads and purchasing leaders at the hospitals and health systems you choose. If you searched for a hospital email list for one department, the brief works the same way: name the roles and we build the file around them. Each row has a verified business email, LinkedIn URLs and hospital details, delivered as a CSV or Google Sheet.",
@@ -9891,7 +9891,7 @@ rolePages.push({
     audience: "Medical supply, device, distribution and services companies selling through hospital purchasing",
   },
   hero: {
-    title: "hospital procurement email list",
+    title: "Hospital procurement email list",
     accent: "purchasing, supply chain and materials",
     intro:
       "A hospital procurement email list from Clean Rows gives you the purchasing directors, supply chain leaders, materials managers and value analysis leads at the hospitals and health systems you choose. These are the people who run the buying process for products and services. Each row has a verified business email, LinkedIn URLs and hospital details, delivered as a CSV or Google Sheet.",
@@ -10086,7 +10086,7 @@ rolePages.push({
     audience: "Software, consulting, staffing and services companies selling to hospital and health system leadership",
   },
   hero: {
-    title: "healthcare executives email list",
+    title: "Healthcare executives email list",
     accent: "the hospital and health system C suite",
     intro:
       "A healthcare executives email list from Clean Rows gives you the CEOs, CFOs, chief nursing officers, chief medical officers and CIOs at the hospitals, health systems and care groups you choose. It also works as a hospital executives email list when you limit the brief to hospitals. Each row has a verified business email, LinkedIn URLs and employer details, delivered as a CSV or Google Sheet.",
@@ -10280,7 +10280,7 @@ rolePages.push({
     audience: "Clinical software, quality, staffing and life sciences companies selling to medical leadership",
   },
   hero: {
-    title: "chief medical officer email list",
+    title: "Chief medical officer email list",
     accent: "medical leaders at providers and health companies",
     intro:
       "A chief medical officer email list from Clean Rows gives you chief medical officers, VPs of medical affairs and medical directors at the hospitals, health systems, physician groups and health companies you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the roles, organization types and locations you set and deliver it as a CSV or Google Sheet.",
@@ -10475,7 +10475,7 @@ rolePages.push({
     audience: "Skincare, aesthetics, device, pharma and practice services companies selling to dermatology practices",
   },
   hero: {
-    title: "dermatologist email list",
+    title: "Dermatologist email list",
     accent: "medical, surgical and cosmetic dermatology",
     intro:
       "A dermatologist email list from Clean Rows gives you medical dermatologists, Mohs surgeons, cosmetic dermatologists and dermatology practice owners at the private practices, groups and hospital clinics you choose. Each row has a verified business email, LinkedIn URLs and practice details. We build it to the focus areas, roles and locations you set and deliver it as a CSV or Google Sheet.",
@@ -10669,7 +10669,7 @@ rolePages.push({
     audience: "Pharma, device, diagnostics and software companies selling to neurology practices and departments",
   },
   hero: {
-    title: "neurologist email list",
+    title: "Neurologist email list",
     accent: "general and subspecialty neurology",
     intro:
       "A neurologist email list from Clean Rows gives you general neurologists, subspecialists such as epilepsy and stroke neurologists and neurology practice leaders at the practices, hospitals and neuroscience centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
@@ -10863,7 +10863,7 @@ rolePages.push({
     audience: "Pharma, vaccine, device, software and services companies selling to pediatric practices and children's hospitals",
   },
   hero: {
-    title: "pediatrician email list",
+    title: "Pediatrician email list",
     accent: "general pediatrics and subspecialists",
     intro:
       "A pediatrician email list from Clean Rows gives you general pediatricians, pediatric subspecialists and pediatric practice owners at the practices, children's hospitals and clinics you choose. Teams that need a pediatricians email list for one subspecialty brief it the same way. Each row has a verified business email, LinkedIn URLs and practice details, delivered as a CSV or Google Sheet.",
@@ -11056,7 +11056,7 @@ rolePages.push({
     audience: "Imaging equipment, AI software, teleradiology and services companies selling to radiology groups and imaging centers",
   },
   hero: {
-    title: "radiologist email list",
+    title: "Radiologist email list",
     accent: "diagnostic, interventional and imaging leaders",
     intro:
       "A radiologist email list from Clean Rows gives you diagnostic radiologists, interventional radiologists, radiology group leaders and imaging center directors at the groups, hospitals and imaging centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
@@ -11251,7 +11251,7 @@ rolePages.push({
     audience: "Cardiac device, pharma, diagnostics and software companies selling to cardiology practices and heart programs",
   },
   hero: {
-    title: "cardiologist email list",
+    title: "Cardiologist email list",
     accent: "general, interventional and electrophysiology",
     intro:
       "A cardiologist email list from Clean Rows gives you general cardiologists, interventional cardiologists, electrophysiologists and heart program leaders at the practices, hospitals and heart centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
@@ -11427,5 +11427,1946 @@ rolePages.push({
     ["/lists/radiologists-email-list", "Radiologists", "Diagnostic and interventional radiologists."],
     ["/lists/surgeons-email-list", "Surgeons", "Surgeons by specialty and setting."],
     ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Aviation industry email list (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "aviation",
+  slug: "aviation-industry-email-list",
+  meta: {
+    title: "Aviation Industry Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Aviation industry email list built to your brief: leaders at airlines, airports, MRO shops and aviation suppliers, with verified emails and LinkedIn URLs.",
+    label: "Aviation industry email list",
+    serviceName: "Aviation industry email list",
+    audience: "Software, parts, services and staffing companies selling to airlines, airports and aviation suppliers",
+  },
+  hero: {
+    title: "Aviation industry email list",
+    accent: "airlines, airports and MRO shops",
+    intro:
+      "An aviation industry email list from Clean Rows gives you the operations, maintenance, procurement and executive leaders at the airlines, airports, maintenance shops and aviation suppliers you choose. You set the company types and roles. We research each contact fresh for your order. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 aviation contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "aviation_industry_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["DM", "Director of Maintenance"],
+      ["AM", "Airport Manager"],
+      ["VO", "VP of Flight Operations"],
+    ],
+    chips: ["Company types", "Role filters"],
+  },
+  sample: { heading: "Sample rows from an aviation industry email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every aviation contact list",
+    intro: fieldsIntro,
+    titleExample: "Director of Maintenance",
+    titleNote: "Every row, checked against your aviation title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which roles an aviation industry email list can cover",
+    intro:
+      "Aviation companies split buying across operations, maintenance and procurement. A maintenance director chooses parts and tooling, a flight operations leader owns crew and scheduling. Airport managers run terminals and ground services. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["CEO, President, Accountable Manager", "Runs the airline, operator or supplier", "You sell partnerships or large contracts"],
+      ["VP of Flight Operations, Chief Pilot", "Owns crews, schedules and flight standards", "You sell crew, training or scheduling tools"],
+      ["Director of Maintenance, MRO Manager", "Runs aircraft maintenance and repair", "You sell parts, tooling or maintenance software"],
+      ["Airport Manager, Director of Airport Operations", "Runs terminals, ground handling and facilities", "You sell airport equipment or services"],
+      ["Procurement Manager, Purchasing Director", "Buys parts, fuel and services", "You sell products on contract"],
+      ["Director of Safety, Quality Manager", "Owns safety and quality programs", "You sell compliance, audit or training tools"],
+    ],
+    closing:
+      "Tell us which roles count. One order can hold maintenance and procurement leaders together, each labeled, so you can send each group its own message.",
+  },
+  count: {
+    heading: "How many aviation contacts can you get?",
+    p1: "We do not sell a fixed aviation file, so there is no standard size. The company types and roles you choose change the count most. Adding maintenance shops and parts suppliers to an airline brief widens the file more than adding locations.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "AVIATION SEGMENTS",
+    heading: "Aviation contacts for parts, software, training and services sellers",
+    paragraphs: [
+      "Parts and tooling suppliers reach maintenance directors and purchasing teams. Maintenance software vendors reach MRO managers and quality leads.",
+      "Training providers reach chief pilots and flight operations leaders. Ground equipment and services firms reach airport managers. Every contact is a business contact from public B2B sources.",
+      "Selling to aircraft parts makers as a supplier? The [manufacturing email list](/lists/manufacturing-email-list) covers plant and procurement leaders across manufacturing.",
+    ],
+  },
+  filters: {
+    heading: "Aviation filters you set",
+    rows: [
+      ["Company type", "Airlines, charter operators, airports, MRO shops, parts suppliers or flight schools"],
+      ["Role", "Executives, flight operations, maintenance, procurement or safety"],
+      ["Fleet focus", "Commercial, cargo, business aviation or general aviation, where the company states it"],
+      ["Company size", "Set by employee band"],
+      ["Location", "The areas where the companies are based"],
+      ["Exclusions", "Current customers, open deals or companies to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each aviation list is built",
+    steps: builtSteps(["Brief", "You send the company types, roles, sizes and locations you want, plus any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Aviation industry email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 aviation contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt aviation database or a list built to your brief",
+    intro: "Aviation contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every aviation contact in a broad category. When your offer only fits maintenance leaders at charter operators, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an aviation industry email list",
+    rows: [
+      ["Parts and tooling suppliers", "Reach maintenance directors and buyers."],
+      ["Aviation software vendors", "Reach operations and maintenance leaders. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Training providers", "Reach chief pilots and safety managers."],
+      ["Staffing firms", "Reach maintenance and operations leaders who hire technicians. See [recruitment lead lists](/for/recruitment)."],
+    ],
+    tipsHeading: "How to get replies from aviation leaders",
+    tips: [
+      "Name their operation type in the first line.",
+      "Lead with one result they track, such as aircraft downtime or turnaround time.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is an aviation industry email list?", "An aviation industry email list is a file of leaders at airlines, airports, maintenance shops and aviation suppliers with names, titles, verified business emails and company details. Parts, software and services companies use it for outreach. Clean Rows builds each list fresh to the company types and roles you choose."],
+    ["Can I target maintenance shops only?", "Yes. Set the company type to MRO shops and the roles to maintenance and quality leaders. We leave airlines and airports out unless you add them."],
+    ["Do you include pilots and crew?", "Only when they hold a leadership title, such as chief pilot or director of flight operations. The list is built for B2B outreach to people who buy or approve purchases."],
+    ["How much does an aviation industry email list cost?", "10,000 aviation contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get an aviation industry email list sample built to your brief",
+    body: "Send the company types, roles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to travel companies as well? Try the [travel and tourism email list](/lists/travel-and-tourism-email-list).",
+  },
+  preview: {
+    heading: "How an aviation list row is laid out",
+    fileName: "aviation_industry_email_list.csv",
+    rows: [
+      ["NY", "N•••• Y•••••", "Director of Maintenance · Regional airline", "n•••••@••••••.com"],
+      ["AA", "A•••• A•••••", "Airport Manager · Regional airport", "a•••••@••••••.com"],
+      ["CP", "C•••• P•••••", "VP of Flight Operations · Charter operator", "c•••••@••••••.com"],
+      ["YK", "Y•••• K•••••", "Purchasing Manager · Parts supplier", "y•••••@••••••.com"],
+      ["ND", "N•••• D•••••", "Quality Manager · MRO shop", "n•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-aviation-offer",
+      kicker: "BY OFFER",
+      heading: "Which aviation roles to ask for by what you sell",
+      intro: "Match the role to your offer. Use this as a starting title map and adjust it.",
+      columns: ["What you sell", "Roles to start with"],
+      rows: [
+        ["Aircraft parts and tooling", "Maintenance directors and purchasing managers"],
+        ["Maintenance software", "MRO managers and quality leaders"],
+        ["Pilot and crew training", "Chief pilots and flight operations leaders"],
+        ["Ground equipment and services", "Airport managers and operations directors"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-aviation-type",
+      kicker: "BY COMPANY TYPE",
+      heading: "Aviation email lists by company type",
+      intro: "We check each company's own website for its type before adding contacts.",
+      subheading: "Company types you can brief",
+      columns: ["Company type", "Who usually buys", "What to say in your brief"],
+      rows: [
+        ["Airlines", "Operations, maintenance and procurement", "Passenger, cargo or both"],
+        ["Airports", "Airport managers and operations directors", "Airport size band"],
+        ["MRO shops", "Maintenance and quality leaders", "Which services they offer"],
+        ["Parts suppliers", "Sales, purchasing and operations leaders", "Which parts they supply"],
+        ["Flight schools", "Owners and chief flight instructors", "Whether to include them"],
+      ],
+      close: ["One order can mix company types. Tell us how to label each one so you can split the file later."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Parts suppliers, software vendors, training providers and staffing firms can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Parts suppliers", "Parts and tooling", "Maintenance and purchasing", "Company type"],
+      ["Software vendors", "Maintenance or operations software", "MRO and operations leaders", "Fleet focus"],
+      ["Training providers", "Pilot and technician training", "Chief pilots and safety", "Company size"],
+      ["Staffing firms", "Technicians and engineers", "Maintenance leaders", "Location"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See [lead lists for SaaS sales teams](/for/saas) or the [C level executives email list](/lists/c-level-executives-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Aviation industry email list",
+    "Aviation industry email lists built fresh to the buyer's brief by company type, role, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/aviation-industry-email-list`,
+    "Growth: 10,000 aviation contacts"
+  ),
+  related: [
+    ["/lists/manufacturing-email-list", "Manufacturing", "Plant, operations and procurement leaders."],
+    ["/lists/travel-and-tourism-email-list", "Travel and tourism", "Leaders at travel, tour and hospitality companies."],
+    ["/lists/c-level-executives-email-list", "C level executives", "CEO, CFO, COO, CMO, CTO and CIO in one list."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Food and beverage industry email list (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "food-and-beverage",
+  slug: "food-and-beverage-email-list",
+  meta: {
+    title: "Food and Beverage Industry Email List: 10,000 for $199",
+    description:
+      "Food and beverage industry email list built to your brief: plant, buying and brand leaders at food makers, beverage brands and distributors.",
+    label: "Food and beverage industry email list",
+    serviceName: "Food and beverage industry email list",
+    audience: "Packaging, ingredient, equipment, logistics and software companies selling to food and beverage makers",
+  },
+  hero: {
+    title: "Food and beverage industry email list",
+    accent: "food makers, beverage brands and distributors",
+    intro:
+      "A food and beverage industry email list from Clean Rows gives you the owners, operations leaders, procurement managers and brand leaders at the food makers, beverage brands, bottlers and distributors you choose. You set the company types and roles. We research each contact fresh for your order. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 food and beverage contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "food_and_beverage_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["PM", "Plant Manager"],
+      ["PD", "Procurement Director"],
+      ["BM", "Brand Manager"],
+    ],
+    chips: ["Company types", "Role filters"],
+  },
+  sample: { heading: "Sample rows from a food and beverage industry email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every food and beverage contact list",
+    intro: fieldsIntro,
+    titleExample: "Director of Food Safety",
+    titleNote: "Every row, checked against your food and beverage title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which roles a food and beverage industry email list can cover",
+    intro:
+      "Food and beverage companies buy through several teams. Plant managers choose equipment, procurement buys ingredients and packaging, quality teams own food safety and brand teams run marketing. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Owner, CEO, Founder", "Runs the brand or plant", "You sell to small and growing brands"],
+      ["Plant Manager, VP of Operations", "Runs production lines", "You sell equipment or plant services"],
+      ["Procurement Director, Purchasing Manager", "Buys ingredients and packaging", "You sell ingredients or packaging"],
+      ["Director of Food Safety, Quality Assurance Manager", "Owns food safety and quality", "You sell testing, audit or compliance tools"],
+      ["Brand Manager, VP of Marketing", "Runs brands and launches", "You sell marketing or retail services"],
+      ["Supply Chain Director, Logistics Manager", "Moves product to customers", "You sell freight, cold chain or warehousing"],
+    ],
+    closing:
+      "Tell us which roles count. Plant and procurement leaders can come from one order, each labeled, so each group gets its own message.",
+  },
+  count: {
+    heading: "How many food and beverage contacts can you get?",
+    p1: "We do not sell a fixed food and beverage file, so there is no standard size. The company types and roles you choose change the count most. Adding distributors to a brief for makers widens the file more than adding locations.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "FOOD AND BEVERAGE SEGMENTS",
+    heading: "Food and beverage contacts for packaging, ingredient and equipment sellers",
+    paragraphs: [
+      "Packaging and ingredient suppliers reach procurement directors and plant managers. Equipment makers reach operations and maintenance leaders.",
+      "Logistics firms reach supply chain directors. Marketing agencies reach brand managers and founders at growing brands. Every contact is a business contact from public B2B sources.",
+      "Selling to restaurants rather than the brands that supply them? The [restaurant email list](/lists/restaurant-email-list) covers owners and managers.",
+    ],
+  },
+  filters: {
+    heading: "Food and beverage filters you set",
+    rows: [
+      ["Company type", "Food makers, beverage brands, bottlers, breweries, co packers or distributors"],
+      ["Category", "Snacks, dairy, bakery, meat, beverages or other categories the company states"],
+      ["Role", "Owners, operations, procurement, quality, brand or supply chain"],
+      ["Company size", "Set by employee band"],
+      ["Location", "The areas where the companies are based"],
+      ["Exclusions", "Current customers, open deals or companies to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each food and beverage list is built",
+    steps: builtSteps(["Brief", "You send the company types, categories, roles and locations you want, plus any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Food and beverage industry email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 food and beverage contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt food and beverage database or a list built to your brief",
+    intro: "Food and beverage contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can work when you want every food and beverage contact in a broad category. When your offer only fits quality leaders at dairy makers, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a food and beverage industry email list",
+    rows: [
+      ["Packaging suppliers", "Reach procurement and plant leaders."],
+      ["Ingredient suppliers", "Reach procurement and product development leaders."],
+      ["Equipment makers", "Reach plant managers and operations leaders."],
+      ["Marketing agencies", "Reach founders and brand managers. See [lead lists for agencies](/for/agencies)."],
+    ],
+    tipsHeading: "How to get replies from food and beverage leaders",
+    tips: [
+      "Name their product category in the first line.",
+      "Lead with one result they track, such as line uptime or cost per unit.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a food and beverage industry email list?", "A food and beverage industry email list is a file of leaders at food makers, beverage brands and distributors with names, titles, verified business emails and company details. Packaging, ingredient and equipment companies use it for outreach. Clean Rows builds each list fresh to the company types and roles you choose."],
+    ["Can I target one category, such as beverages?", "Yes. Name the categories in your brief. We check each company's own website for what it makes before adding contacts."],
+    ["Do you include grocery stores?", "Only if you ask. Grocery and retail chains sit in a separate segment. The [retail email list](/lists/retail-email-list) covers store and buying leaders."],
+    ["How much does a food and beverage industry email list cost?", "10,000 food and beverage contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a food and beverage industry email list sample built to your brief",
+    body: "Send the company types, categories and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to farms and growers too? Try the [agriculture industry email list](/lists/agriculture-email-list).",
+  },
+  preview: {
+    heading: "How a food and beverage list row is laid out",
+    fileName: "food_and_beverage_email_list.csv",
+    rows: [
+      ["ET", "E•••• T•••••", "Plant Manager · Snack maker", "e•••••@••••••.com"],
+      ["ND", "N•••• D•••••", "Procurement Director · Beverage brand", "n•••••@••••••.com"],
+      ["RY", "R•••• Y•••••", "Quality Assurance Manager · Dairy processor", "r•••••@••••••.com"],
+      ["ME", "M•••• E•••••", "Brand Manager · Growing food brand", "m•••••@••••••.com"],
+      ["NT", "N•••• T•••••", "Supply Chain Director · Food distributor", "n•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-fnb-offer",
+      kicker: "BY OFFER",
+      heading: "Which food and beverage roles to ask for by what you sell",
+      intro: "Match the role to your offer. Use this as a starting title map and adjust it.",
+      columns: ["What you sell", "Roles to start with"],
+      rows: [
+        ["Packaging", "Procurement directors and plant managers"],
+        ["Ingredients", "Procurement and product development leaders"],
+        ["Processing equipment", "Plant managers and maintenance leaders"],
+        ["Food safety tools", "Quality assurance and food safety leaders"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-fnb-type",
+      kicker: "BY COMPANY TYPE",
+      heading: "Food and beverage email lists by company type",
+      intro: "We check each company's own website for its type before adding contacts.",
+      subheading: "Company types you can brief",
+      columns: ["Company type", "Who usually buys", "What to say in your brief"],
+      rows: [
+        ["Food makers", "Plant, procurement and quality leaders", "Which categories count"],
+        ["Beverage brands", "Founders, brand and operations leaders", "Alcoholic, non alcoholic or both"],
+        ["Breweries and distilleries", "Owners and production leaders", "Size band"],
+        ["Co packers", "Operations and sales leaders", "Which categories they pack"],
+        ["Distributors", "Purchasing and logistics leaders", "Whether to include them"],
+      ],
+      close: ["One order can mix company types. Tell us how to label each one so you can split the file later."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Packaging suppliers, ingredient suppliers, equipment makers and agencies can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Packaging suppliers", "Boxes, bottles and labels", "Procurement and plant", "Category"],
+      ["Ingredient suppliers", "Ingredients and flavors", "Procurement and product development", "Category"],
+      ["Equipment makers", "Processing and packing lines", "Plant and maintenance", "Company size"],
+      ["Agencies", "Marketing and design", "Founders and brand managers", "Company size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See [lead lists for agencies](/for/agencies) or the [manufacturing email list](/lists/manufacturing-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Food and beverage industry email list",
+    "Food and beverage industry email lists built fresh to the buyer's brief by company type, category, role, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/food-and-beverage-email-list`,
+    "Growth: 10,000 food and beverage contacts"
+  ),
+  related: [
+    ["/lists/manufacturing-email-list", "Manufacturing", "Plant, operations and procurement leaders."],
+    ["/lists/restaurant-email-list", "Restaurants", "Restaurant owners, operators and managers."],
+    ["/lists/retail-email-list", "Retail", "Store owners, buyers and retail leaders."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Mining industry email list (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "mining",
+  slug: "mining-industry-email-list",
+  meta: {
+    title: "Mining Industry Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Mining industry email list built to your brief: mine managers, operations, procurement and safety leaders at mining companies, with verified emails.",
+    label: "Mining industry email list",
+    serviceName: "Mining industry email list",
+    audience: "Equipment, parts, safety, software and services companies selling to mining companies",
+  },
+  hero: {
+    title: "Mining industry email list",
+    accent: "mine managers, procurement and safety leaders",
+    intro:
+      "A mining industry email list from Clean Rows gives you the mine managers, operations leaders, procurement managers and safety leaders at the mining companies and mining suppliers you choose. You set the commodities, company types and roles. Each contact is researched fresh for your order. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 mining contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "mining_industry_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["MM", "Mine Manager"],
+      ["HS", "Health and Safety Manager"],
+      ["PM", "Procurement Manager"],
+    ],
+    chips: ["Commodity filters", "Role filters"],
+  },
+  sample: { heading: "Sample rows from a mining industry email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every mining contact list",
+    intro: fieldsIntro,
+    titleExample: "Maintenance Superintendent",
+    titleNote: "Every row, checked against your mining title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which roles a mining industry email list can cover",
+    intro:
+      "Mining companies buy through site and head office teams. Mine managers run the site, maintenance leaders keep equipment running, procurement buys parts and services and safety leaders own training and compliance. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["CEO, President, Managing Director", "Runs the mining company", "You sell partnerships or large contracts"],
+      ["Mine Manager, General Manager of Operations", "Runs one mine or a group of sites", "You sell site services or equipment"],
+      ["Maintenance Superintendent, Maintenance Manager", "Keeps fleet and plant running", "You sell parts, tooling or maintenance software"],
+      ["Procurement Manager, Supply Chain Manager", "Buys parts, fuel and services", "You sell products on contract"],
+      ["Health and Safety Manager, Safety Director", "Owns safety programs and training", "You sell safety gear, training or compliance tools"],
+      ["Chief Geologist, Exploration Manager", "Leads exploration programs", "You sell drilling, survey or geology services"],
+    ],
+    closing:
+      "Tell us which roles count. Site leaders and head office buyers can come from one order, each labeled, so each group gets its own message.",
+  },
+  count: {
+    heading: "How many mining contacts can you get?",
+    p1: "We do not sell a fixed mining file, so there is no standard size. The commodities and roles you choose change the count most. Adding exploration companies to a brief for producing mines widens the file more than adding locations.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "MINING SEGMENTS",
+    heading: "Mining contacts for equipment, safety and services sellers",
+    paragraphs: [
+      "Equipment and parts suppliers reach maintenance superintendents and procurement managers. Safety companies reach health and safety leaders at each site.",
+      "Drilling and survey firms reach exploration managers and geologists. Software vendors reach operations and maintenance leaders. Every contact is a business contact from public B2B sources.",
+      "Selling to energy producers as well? The [oil and gas email list](/lists/oil-and-gas-email-list) covers operations and procurement leaders in that sector.",
+    ],
+  },
+  filters: {
+    heading: "Mining filters you set",
+    rows: [
+      ["Commodity", "Coal, gold, copper, iron ore, aggregates or other commodities the company states"],
+      ["Company type", "Producers, exploration companies, contractors or mining suppliers"],
+      ["Role", "Executives, site operations, maintenance, procurement, safety or exploration"],
+      ["Company size", "Set by employee band"],
+      ["Location", "The areas where the companies or sites are based"],
+      ["Exclusions", "Current customers, open deals or companies to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each mining list is built",
+    steps: builtSteps(["Brief", "You send the commodities, company types, roles and locations you want, plus any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Mining industry email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 mining contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt mining database or a list built to your brief",
+    intro: "Mining contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every mining contact in a broad category. When your offer only fits maintenance leaders at copper mines, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a mining industry email list",
+    rows: [
+      ["Equipment and parts suppliers", "Reach maintenance and procurement leaders."],
+      ["Safety companies", "Reach health and safety managers."],
+      ["Drilling and survey firms", "Reach exploration managers and geologists."],
+      ["Staffing firms", "Reach site leaders who hire operators and technicians. See [recruitment lead lists](/for/recruitment)."],
+    ],
+    tipsHeading: "How to get replies from mining leaders",
+    tips: [
+      "Name their commodity or site type in the first line.",
+      "Lead with one result they track, such as equipment uptime or safety incidents.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a mining industry email list?", "A mining industry email list is a file of leaders at mining companies and mining suppliers with names, titles, verified business emails and company details. Equipment, safety and services companies use it for outreach. Clean Rows builds each list fresh to the commodities and roles you choose."],
+    ["Can I target one commodity?", "Yes. Name the commodities in your brief. We check each company's own website or reports for what it mines before adding contacts."],
+    ["Do you include mining contractors?", "Yes, if you ask. Contractors that run drilling, blasting or haulage can be added as their own labeled group."],
+    ["How much does a mining industry email list cost?", "10,000 mining contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a mining industry email list sample built to your brief",
+    body: "Send the commodities, company types and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to plants that process what mines produce? Try the [manufacturing email list](/lists/manufacturing-email-list).",
+  },
+  preview: {
+    heading: "How a mining list row is laid out",
+    fileName: "mining_industry_email_list.csv",
+    rows: [
+      ["DG", "D•••• G•••••", "Mine Manager · Gold producer", "d•••••@••••••.com"],
+      ["ET", "E•••• T•••••", "Maintenance Superintendent · Copper mine", "e•••••@••••••.com"],
+      ["HK", "H•••• K•••••", "Procurement Manager · Coal producer", "h•••••@••••••.com"],
+      ["RJ", "R•••• J•••••", "Health and Safety Manager · Aggregates quarry", "r•••••@••••••.com"],
+      ["MN", "M•••• N•••••", "Exploration Manager · Junior explorer", "m•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-mining-offer",
+      kicker: "BY OFFER",
+      heading: "Which mining roles to ask for by what you sell",
+      intro: "Match the role to your offer. Use this as a starting title map and adjust it.",
+      columns: ["What you sell", "Roles to start with"],
+      rows: [
+        ["Heavy equipment and parts", "Maintenance superintendents and procurement managers"],
+        ["Safety gear and training", "Health and safety managers"],
+        ["Drilling and survey services", "Exploration managers and chief geologists"],
+        ["Mine software", "Mine managers and maintenance leaders"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-mining-type",
+      kicker: "BY COMPANY TYPE",
+      heading: "Mining email lists by company type",
+      intro: "We check each company's own website for its type before adding contacts.",
+      subheading: "Company types you can brief",
+      columns: ["Company type", "Who usually buys", "What to say in your brief"],
+      rows: [
+        ["Producing mines", "Site, maintenance and procurement leaders", "Which commodities count"],
+        ["Exploration companies", "Exploration managers and geologists", "Whether to include them"],
+        ["Quarries", "Quarry managers and operations leaders", "Aggregates or stone"],
+        ["Mining contractors", "Operations and project managers", "Which services they run"],
+        ["Mining suppliers", "Sales and operations leaders", "What they supply"],
+      ],
+      close: ["One order can mix company types. Tell us how to label each one so you can split the file later."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Equipment suppliers, safety companies, survey firms and staffing firms can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Equipment suppliers", "Machines and parts", "Maintenance and procurement", "Commodity"],
+      ["Safety companies", "Gear and training", "Health and safety", "Company size"],
+      ["Survey firms", "Drilling and survey", "Exploration", "Company type"],
+      ["Staffing firms", "Operators and technicians", "Site leaders", "Location"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See [recruitment lead lists](/for/recruitment) or the [construction companies email list](/lists/construction-companies-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Mining industry email list",
+    "Mining industry email lists built fresh to the buyer's brief by commodity, company type, role, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/mining-industry-email-list`,
+    "Growth: 10,000 mining contacts"
+  ),
+  related: [
+    ["/lists/oil-and-gas-email-list", "Oil and gas", "Operations, engineering and procurement leaders."],
+    ["/lists/construction-companies-email-list", "Construction", "Owners, project managers and estimators."],
+    ["/lists/manufacturing-email-list", "Manufacturing", "Plant, operations and procurement leaders."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Restaurant email list (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "restaurant",
+  slug: "restaurant-email-list",
+  meta: {
+    title: "Restaurant Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Restaurant email list built to your brief: owners, operators and managers at restaurants and restaurant groups, with verified business emails. No diners.",
+    label: "Restaurant email list",
+    serviceName: "Restaurant email list",
+    audience: "Food suppliers, POS and software vendors, equipment makers and services companies selling to restaurants",
+  },
+  hero: {
+    title: "Restaurant email list",
+    accent: "owners, operators and managers",
+    intro:
+      "A restaurant email list from Clean Rows gives you the owners, operators, general managers and chefs who run the restaurants and restaurant groups you choose. It is a business list for companies that sell to restaurants. It holds no diners or consumer emails. Each row has a verified business email, LinkedIn URLs and restaurant details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 restaurant contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "restaurant_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["RO", "Restaurant Owner"],
+      ["GM", "General Manager"],
+      ["EC", "Executive Chef"],
+    ],
+    chips: ["Owners and managers", "No consumer emails"],
+  },
+  sample: { heading: "Sample rows from a restaurant email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every restaurant contact list",
+    intro: fieldsIntro,
+    titleExample: "Director of Operations",
+    titleNote: "Every row, checked against your restaurant title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which roles a restaurant email list can cover",
+    intro:
+      "Who buys depends on the size of the restaurant. At an independent restaurant the owner decides most things. At a restaurant group, operations leaders choose systems, chefs choose food and equipment and purchasing teams run supplier contracts. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Owner, Founder, Partner", "Owns one or more restaurants", "You sell to independent restaurants"],
+      ["General Manager, Restaurant Manager", "Runs one location day to day", "You sell staffing, scheduling or local services"],
+      ["Director of Operations, VP of Operations", "Runs several locations", "You sell POS, software or multi site services"],
+      ["Executive Chef, Culinary Director", "Owns the menu and kitchen", "You sell food, ingredients or kitchen equipment"],
+      ["Purchasing Manager, Director of Procurement", "Buys food and supplies for a group", "You sell on supplier contracts"],
+      ["Marketing Manager, Director of Marketing", "Runs promotions and online ordering", "You sell marketing or delivery services"],
+    ],
+    closing:
+      "Tell us which roles count. Owners of independent restaurants and operations leaders at groups can come from one order, each labeled.",
+  },
+  count: {
+    heading: "How many restaurant contacts can you get?",
+    p1: "We do not sell a fixed restaurant file, so there is no standard size. The restaurant types and roles you choose change the count most. Adding independent restaurants to a brief for restaurant groups widens the file more than adding locations.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "RESTAURANT SEGMENTS",
+    heading: "Restaurant owner contacts for suppliers, software and services sellers",
+    paragraphs: [
+      "Food and drink suppliers reach chefs and purchasing managers. POS and ordering software vendors reach owners and operations directors.",
+      "Equipment makers reach chefs and owners. Marketing and delivery services reach owners and marketing managers. The file holds business contacts only and never diners.",
+      "Selling to hotels with restaurants inside? The [hotel email list](/lists/hotel-email-list) covers hotel owners and managers.",
+    ],
+  },
+  filters: {
+    heading: "Restaurant filters you set",
+    rows: [
+      ["Restaurant type", "Fine dining, casual dining, quick service, cafes, bars or catering"],
+      ["Ownership", "Independent restaurants, restaurant groups or franchise operators"],
+      ["Role", "Owners, general managers, operations, chefs, purchasing or marketing"],
+      ["Group size", "Set by employee band or number of locations the group lists"],
+      ["Location", "The areas where the restaurants are based"],
+      ["Exclusions", "Current customers, open deals or restaurants to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each restaurant list is built",
+    steps: builtSteps(["Brief", "You send the restaurant types, ownership, roles and locations you want, plus any restaurants to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Restaurant email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 restaurant contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt restaurant database or a list built to your brief",
+    intro: "Restaurant contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can work when you want every restaurant contact in a broad category. When your offer only fits operations leaders at franchise groups, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a restaurant email list",
+    rows: [
+      ["Food and drink suppliers", "Reach chefs and purchasing managers."],
+      ["POS and software vendors", "Reach owners and operations directors. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Equipment makers", "Reach chefs and owners."],
+      ["Marketing agencies", "Reach owners and marketing managers. See [lead lists for agencies](/for/agencies)."],
+    ],
+    tipsHeading: "How to get replies from restaurant owners",
+    tips: [
+      "Name their restaurant type in the first line.",
+      "Lead with one result they track, such as food cost or table turns.",
+      "Keep it short and avoid busy service hours.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a restaurant email list?", "A restaurant email list is a file of restaurant owners, operators and managers with names, titles, verified business emails and restaurant details. Suppliers, software vendors and services companies use it for outreach. Clean Rows builds each list fresh to the restaurant types and roles you choose."],
+    ["Does the list include diners or customer emails?", "No. The list holds business contacts at restaurants only. It never holds diners, guests or other consumer emails."],
+    ["Can I target franchise operators only?", "Yes. Set ownership to franchise operators and name the brands if you want. We find the operators who run those locations."],
+    ["How much does a restaurant email list cost?", "10,000 restaurant contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a restaurant email list sample built to your brief",
+    body: "Send the restaurant types, ownership and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the brands that supply restaurants? Try the [food and beverage industry email list](/lists/food-and-beverage-email-list).",
+  },
+  preview: {
+    heading: "How a restaurant list row is laid out",
+    fileName: "restaurant_email_list.csv",
+    rows: [
+      ["SV", "S•••• V•••••", "Restaurant Owner · Independent bistro", "s•••••@••••••.com"],
+      ["WA", "W•••• A•••••", "Director of Operations · Restaurant group", "w•••••@••••••.com"],
+      ["KS", "K•••• S•••••", "Executive Chef · Fine dining", "k•••••@••••••.com"],
+      ["YN", "Y•••• N•••••", "General Manager · Casual dining", "y•••••@••••••.com"],
+      ["TY", "T•••• Y•••••", "Franchise Owner · Quick service", "t•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-rest-offer",
+      kicker: "BY OFFER",
+      heading: "Which restaurant roles to ask for by what you sell",
+      intro: "Match the role to your offer. Use this as a starting title map and adjust it.",
+      columns: ["What you sell", "Roles to start with"],
+      rows: [
+        ["Food and drink", "Executive chefs and purchasing managers"],
+        ["POS and ordering software", "Owners and operations directors"],
+        ["Kitchen equipment", "Chefs and owners"],
+        ["Staffing and scheduling", "General managers and operations directors"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-rest-type",
+      kicker: "BY RESTAURANT TYPE",
+      heading: "Restaurant email lists by restaurant type",
+      intro: "We check each restaurant's own website or listing for its type before adding contacts.",
+      subheading: "Restaurant types you can brief",
+      columns: ["Restaurant type", "Who usually buys", "What to say in your brief"],
+      rows: [
+        ["Independent restaurants", "Owners", "Restaurant types to include"],
+        ["Restaurant groups", "Operations, chefs and purchasing", "Group size"],
+        ["Franchise operators", "Franchise owners and operations leaders", "Which brands count"],
+        ["Cafes and bakeries", "Owners and managers", "Whether to include them"],
+        ["Bars and pubs", "Owners and general managers", "Whether to include them"],
+      ],
+      close: ["One order can mix restaurant types. Tell us how to label each one so you can split the file later."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Suppliers, software vendors, equipment makers and agencies can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Food suppliers", "Food and drink", "Chefs and purchasing", "Restaurant type"],
+      ["Software vendors", "POS and ordering", "Owners and operations", "Ownership"],
+      ["Equipment makers", "Kitchen equipment", "Chefs and owners", "Restaurant type"],
+      ["Agencies", "Marketing and delivery", "Owners and marketing", "Group size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no consumer emails.", "See [lead lists for agencies](/for/agencies) or the [business owners email list](/lists/business-owners-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Restaurant email list",
+    "Restaurant email lists of owners, operators and managers built fresh to the buyer's brief by restaurant type, ownership, role and location from public B2B sources. No consumer emails. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/restaurant-email-list`,
+    "Growth: 10,000 restaurant contacts"
+  ),
+  related: [
+    ["/lists/hotel-email-list", "Hotels", "Hotel owners, general managers and buyers."],
+    ["/lists/food-and-beverage-email-list", "Food and beverage", "Leaders at food makers and beverage brands."],
+    ["/lists/business-owners-email-list", "Business owners", "Owners and founders of small businesses."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Travel and tourism email list (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "travel-and-tourism",
+  slug: "travel-and-tourism-email-list",
+  meta: {
+    title: "Travel and Tourism Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Travel and tourism email list built to your brief: owners and leaders at travel agencies, tour operators and tourism companies, with verified emails.",
+    label: "Travel and tourism email list",
+    serviceName: "Travel and tourism email list",
+    audience: "Software, marketing, payments and services companies selling to travel and tourism businesses",
+  },
+  hero: {
+    title: "Travel and tourism email list",
+    accent: "travel agencies, tour operators and attractions",
+    intro:
+      "A travel and tourism email list from Clean Rows gives you the owners, executives, sales leaders and marketing leaders at the travel agencies, tour operators, attractions and tourism companies you choose. You set the company types and roles. Every contact is researched fresh for your order. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 travel and tourism contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "travel_and_tourism_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["AO", "Agency Owner"],
+      ["TO", "Director of Tour Operations"],
+      ["MD", "Marketing Director"],
+    ],
+    chips: ["Company types", "Role filters"],
+  },
+  sample: { heading: "Sample rows from a travel and tourism email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every travel and tourism contact list",
+    intro: fieldsIntro,
+    titleExample: "Director of Product",
+    titleNote: "Every row, checked against your travel title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which roles a travel and tourism email list can cover",
+    intro:
+      "Travel companies are often small, so owners decide many purchases. Larger tour operators and travel groups split buying across product, operations, sales and marketing teams. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Owner, Founder, Managing Director", "Runs the agency or operator", "You sell to small travel businesses"],
+      ["Director of Product, Product Manager", "Builds tours and packages", "You sell inventory, booking or supplier services"],
+      ["Director of Operations, Operations Manager", "Runs bookings and tour delivery", "You sell booking or operations software"],
+      ["Sales Director, Head of Partnerships", "Sells to groups, agents and partners", "You sell distribution or partnership programs"],
+      ["Marketing Director, Head of Digital", "Runs campaigns and the website", "You sell marketing or advertising"],
+      ["General Manager, Attraction Manager", "Runs an attraction or venue", "You sell ticketing or visitor services"],
+    ],
+    closing:
+      "Tell us which roles count. Owners of small agencies and product leaders at tour operators can come from one order, each labeled.",
+  },
+  count: {
+    heading: "How many travel and tourism contacts can you get?",
+    p1: "We do not sell a fixed travel file, so there is no standard size. The company types and roles you choose change the count most. Adding attractions to a brief for tour operators widens the file more than adding locations.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "TRAVEL SEGMENTS",
+    heading: "Travel company contacts for software, marketing and payments sellers",
+    paragraphs: [
+      "Booking software vendors reach owners and operations directors. Marketing agencies reach marketing directors and founders.",
+      "Payments providers reach owners and finance leaders. Hotels and attractions reach product and partnership leaders at tour operators. Every contact is a business contact from public B2B sources.",
+      "Selling to hotels and accommodation instead? The [hotel email list](/lists/hotel-email-list) covers hotel owners, general managers and buyers.",
+    ],
+  },
+  filters: {
+    heading: "Travel and tourism filters you set",
+    rows: [
+      ["Company type", "Travel agencies, tour operators, destination management companies, attractions or cruise and rail operators"],
+      ["Travel focus", "Leisure, corporate, group, adventure or luxury, where the company states it"],
+      ["Role", "Owners, product, operations, sales, marketing or general managers"],
+      ["Company size", "Set by employee band"],
+      ["Location", "The areas where the companies are based"],
+      ["Exclusions", "Current customers, open deals or companies to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each travel and tourism list is built",
+    steps: builtSteps(["Brief", "You send the company types, travel focus, roles and locations you want, plus any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Travel and tourism email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 travel and tourism contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt travel and tourism database or a list built to your brief",
+    intro: "Travel and tourism contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every travel contact in a broad category. When your offer only fits product leaders at adventure tour operators, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a travel and tourism email list",
+    rows: [
+      ["Booking software vendors", "Reach owners and operations directors. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Marketing agencies", "Reach founders and marketing directors. See [lead lists for agencies](/for/agencies)."],
+      ["Hotels and attractions", "Reach product and partnership leaders at tour operators."],
+      ["Payments providers", "Reach owners and finance leaders."],
+    ],
+    tipsHeading: "How to get replies from travel company leaders",
+    tips: [
+      "Name their travel focus in the first line.",
+      "Lead with one result they track, such as bookings or margin per trip.",
+      "Keep it short and avoid peak season launches.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a travel and tourism email list?", "A travel and tourism email list is a file of leaders at travel agencies, tour operators and tourism companies with names, titles, verified business emails and company details. Software, marketing and payments companies use it for outreach. Clean Rows builds each list fresh to the company types and roles you choose."],
+    ["Can I target tour operators only?", "Yes. Set the company type to tour operators and add a travel focus if you want. We check each company's own website for what it sells before adding contacts."],
+    ["Does the list include travelers?", "No. The list holds business contacts at travel companies only. It never holds travelers or other consumer emails."],
+    ["How much does a travel and tourism email list cost?", "10,000 travel and tourism contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a travel and tourism email list sample built to your brief",
+    body: "Send the company types, travel focus and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to airlines and airports too? Try the [aviation industry email list](/lists/aviation-industry-email-list).",
+  },
+  preview: {
+    heading: "How a travel and tourism list row is laid out",
+    fileName: "travel_and_tourism_email_list.csv",
+    rows: [
+      ["NL", "N•••• L•••••", "Agency Owner · Leisure travel agency", "n•••••@••••••.com"],
+      ["WD", "W•••• D•••••", "Director of Product · Tour operator", "w•••••@••••••.com"],
+      ["CE", "C•••• E•••••", "Operations Manager · Destination management company", "c•••••@••••••.com"],
+      ["DY", "D•••• Y•••••", "Marketing Director · Adventure travel company", "d•••••@••••••.com"],
+      ["KV", "K•••• V•••••", "General Manager · Visitor attraction", "k•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-travel-offer",
+      kicker: "BY OFFER",
+      heading: "Which travel roles to ask for by what you sell",
+      intro: "Match the role to your offer. Use this as a starting title map and adjust it.",
+      columns: ["What you sell", "Roles to start with"],
+      rows: [
+        ["Booking and tour software", "Owners and operations directors"],
+        ["Marketing services", "Marketing directors and founders"],
+        ["Rooms, venues and activities", "Product directors and partnership leaders"],
+        ["Payments", "Owners and finance leaders"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-travel-type",
+      kicker: "BY COMPANY TYPE",
+      heading: "Travel and tourism email lists by company type",
+      intro: "We check each company's own website for its type before adding contacts.",
+      subheading: "Company types you can brief",
+      columns: ["Company type", "Who usually buys", "What to say in your brief"],
+      rows: [
+        ["Travel agencies", "Owners and managers", "Leisure, corporate or both"],
+        ["Tour operators", "Product, operations and marketing leaders", "Travel focus"],
+        ["Destination management companies", "Owners and operations leaders", "Whether to include them"],
+        ["Attractions", "General managers and marketing leaders", "Attraction types"],
+        ["Cruise and rail operators", "Sales and partnership leaders", "Whether to include them"],
+      ],
+      close: ["One order can mix company types. Tell us how to label each one so you can split the file later."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Software vendors, agencies, hotels and payments providers can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Software vendors", "Booking and operations tools", "Owners and operations", "Company type"],
+      ["Agencies", "Marketing and ads", "Founders and marketing", "Company size"],
+      ["Hotels and attractions", "Rooms and activities", "Product and partnerships", "Travel focus"],
+      ["Payments providers", "Payments and currency", "Owners and finance", "Company size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no consumer emails.", "See [lead lists for agencies](/for/agencies) or the [business owners email list](/lists/business-owners-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Travel and tourism email list",
+    "Travel and tourism email lists built fresh to the buyer's brief by company type, travel focus, role, company size and location from public B2B sources. No consumer emails. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/travel-and-tourism-email-list`,
+    "Growth: 10,000 travel and tourism contacts"
+  ),
+  related: [
+    ["/lists/hotel-email-list", "Hotels", "Hotel owners, general managers and buyers."],
+    ["/lists/aviation-industry-email-list", "Aviation", "Leaders at airlines, airports and MRO shops."],
+    ["/lists/restaurant-email-list", "Restaurants", "Restaurant owners, operators and managers."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Agriculture industry email list (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "agriculture",
+  slug: "agriculture-email-list",
+  meta: {
+    title: "Agriculture Industry Email List: 10,000 for $199",
+    description:
+      "Agriculture industry email list built to your brief: owners and leaders at farms, agribusinesses, cooperatives and ag suppliers, with verified emails.",
+    label: "Agriculture industry email list",
+    serviceName: "Agriculture industry email list",
+    audience: "Equipment, seed, crop input, software and finance companies selling to farms and agribusinesses",
+  },
+  hero: {
+    title: "Agriculture industry email list",
+    accent: "farms, agribusinesses and ag suppliers",
+    intro:
+      "An agriculture industry email list from Clean Rows gives you the owners, operations managers, agronomists and procurement leaders at the farms, agribusinesses, cooperatives and agricultural suppliers you choose. You set the farm types, company types and roles. We research each contact fresh for your order. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 agriculture contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "agriculture_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["FO", "Farm Owner"],
+      ["AG", "Agronomist"],
+      ["OM", "Operations Manager"],
+    ],
+    chips: ["Farm types", "Role filters"],
+  },
+  sample: { heading: "Sample rows from an agriculture industry email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every agriculture contact list",
+    intro: fieldsIntro,
+    titleExample: "Director of Agronomy",
+    titleNote: "Every row, checked against your agriculture title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which roles an agriculture industry email list can cover",
+    intro:
+      "Most family farms are run by the owner, who decides most purchases. Larger agribusinesses and cooperatives split buying across operations, agronomy and procurement teams. You choose the roles and we agree the title map before research starts.",
+    rows: [
+      ["Owner, President, Managing Partner", "Owns or runs the farm or agribusiness", "You sell equipment, land services or finance"],
+      ["Farm Manager, Operations Manager", "Runs daily field or livestock work", "You sell farm software or services"],
+      ["Agronomist, Director of Agronomy", "Advises on crops, soil and inputs", "You sell seed, crop inputs or soil testing"],
+      ["Procurement Manager, Purchasing Manager", "Buys inputs, feed and supplies", "You sell on supplier contracts"],
+      ["General Manager, CEO", "Runs a cooperative or grain handler", "You sell storage, logistics or software"],
+      ["Herd Manager, Livestock Manager", "Runs animal health and feeding", "You sell feed, animal health or equipment"],
+    ],
+    closing:
+      "Tell us which roles count. Farm owners and cooperative leaders can come from one order, each labeled, so each group gets its own message.",
+  },
+  count: {
+    heading: "How many agriculture contacts can you get?",
+    p1: "We do not sell a fixed agriculture file, so there is no standard size. The farm types and roles you choose change the count most. Adding ag suppliers and cooperatives to a farm brief widens the file more than adding locations.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "AGRICULTURE SEGMENTS",
+    heading: "Farm and agribusiness contacts for equipment, input and software sellers",
+    paragraphs: [
+      "Equipment dealers reach farm owners and operations managers. Seed and crop input suppliers reach agronomists and purchasing leaders.",
+      "Farm software vendors reach farm managers at larger operations. Lenders and insurers reach owners. Every contact is a business contact from public B2B sources and we honor removal requests.",
+      "Selling to the companies that process crops and livestock? The [food and beverage industry email list](/lists/food-and-beverage-email-list) covers plant and procurement leaders.",
+    ],
+  },
+  filters: {
+    heading: "Agriculture filters you set",
+    rows: [
+      ["Farm type", "Row crops, livestock, dairy, specialty crops, orchards or greenhouses"],
+      ["Company type", "Farms, agribusinesses, cooperatives, grain handlers or ag suppliers"],
+      ["Role", "Owners, farm managers, agronomists, procurement or general managers"],
+      ["Company size", "Set by employee band"],
+      ["Location", "The areas where the farms or companies are based"],
+      ["Exclusions", "Current customers, open deals or companies to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each agriculture list is built",
+    steps: builtSteps(["Brief", "You send the farm types, company types, roles and locations you want, plus any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Agriculture industry email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 agriculture contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt agriculture database or a list built to your brief",
+    intro: "Agriculture contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can work when you want every agriculture contact in a broad category. When your offer only fits agronomists at specialty crop growers, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an agriculture industry email list",
+    rows: [
+      ["Equipment dealers", "Reach farm owners and operations managers."],
+      ["Seed and input suppliers", "Reach agronomists and purchasing managers."],
+      ["Farm software vendors", "Reach farm managers. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Lenders and insurers", "Reach farm owners and cooperative leaders."],
+    ],
+    tipsHeading: "How to get replies from farm and agribusiness leaders",
+    tips: [
+      "Name their farm type in the first line.",
+      "Lead with one result they track, such as yield or input cost.",
+      "Keep it short and avoid planting and harvest weeks.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is an agriculture industry email list?", "An agriculture industry email list is a file of leaders at farms, agribusinesses and ag suppliers with names, titles, verified business emails and company details. Equipment, input and software companies use it for outreach. Clean Rows builds each list fresh to the farm types and roles you choose."],
+    ["Can I target one farm type, such as dairy?", "Yes. Name the farm types in your brief. We check each farm's own website or listing for what it produces before adding contacts."],
+    ["Do small family farms have business emails?", "Many do, often on the farm's own domain or listed on its website. Where we cannot find a business email for a farm, we leave it out rather than add a personal address."],
+    ["How much does an agriculture industry email list cost?", "10,000 agriculture contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get an agriculture industry email list sample built to your brief",
+    body: "Send the farm types, company types and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling farm equipment through manufacturers? Try the [manufacturing email list](/lists/manufacturing-email-list).",
+  },
+  preview: {
+    heading: "How an agriculture list row is laid out",
+    fileName: "agriculture_email_list.csv",
+    rows: [
+      ["TN", "T•••• N•••••", "Farm Owner · Row crop farm", "t•••••@••••••.com"],
+      ["GD", "G•••• D•••••", "Agronomist · Ag retailer", "g•••••@••••••.com"],
+      ["KJ", "K•••• J•••••", "General Manager · Grain cooperative", "k•••••@••••••.com"],
+      ["HE", "H•••• E•••••", "Herd Manager · Dairy farm", "h•••••@••••••.com"],
+      ["NW", "N•••• W•••••", "Operations Manager · Greenhouse grower", "n•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-ag-offer",
+      kicker: "BY OFFER",
+      heading: "Which agriculture roles to ask for by what you sell",
+      intro: "Match the role to your offer. Use this as a starting title map and adjust it.",
+      columns: ["What you sell", "Roles to start with"],
+      rows: [
+        ["Tractors and equipment", "Farm owners and operations managers"],
+        ["Seed and crop inputs", "Agronomists and purchasing managers"],
+        ["Farm software", "Farm managers and owners"],
+        ["Feed and animal health", "Herd managers and livestock owners"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-ag-type",
+      kicker: "BY FARM TYPE",
+      heading: "Agriculture email lists by farm and company type",
+      intro: "We check each company's own website or listing for its type before adding contacts.",
+      subheading: "Types you can brief",
+      columns: ["Type", "Who usually buys", "What to say in your brief"],
+      rows: [
+        ["Row crop farms", "Owners and farm managers", "Which crops count"],
+        ["Livestock and dairy", "Owners and herd managers", "Which animals count"],
+        ["Specialty crops and orchards", "Owners and operations managers", "Which crops count"],
+        ["Cooperatives and grain handlers", "General managers and procurement", "Whether to include them"],
+        ["Ag suppliers", "Sales and agronomy leaders", "What they supply"],
+      ],
+      close: ["One order can mix types. Tell us how to label each one so you can split the file later."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Equipment dealers, input suppliers, software vendors and lenders can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Equipment dealers", "Machines and parts", "Owners and operations", "Farm type"],
+      ["Input suppliers", "Seed and crop inputs", "Agronomists and purchasing", "Farm type"],
+      ["Software vendors", "Farm software", "Farm managers", "Company size"],
+      ["Lenders and insurers", "Finance and cover", "Owners", "Location"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See [lead lists for SaaS sales teams](/for/saas) or the [business owners email list](/lists/business-owners-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Agriculture industry email list",
+    "Agriculture industry email lists built fresh to the buyer's brief by farm type, company type, role, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/agriculture-email-list`,
+    "Growth: 10,000 agriculture contacts"
+  ),
+  related: [
+    ["/lists/food-and-beverage-email-list", "Food and beverage", "Leaders at food makers and beverage brands."],
+    ["/lists/manufacturing-email-list", "Manufacturing", "Plant, operations and procurement leaders."],
+    ["/lists/business-owners-email-list", "Business owners", "Owners and founders of small businesses."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Architects email list (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "architects",
+  slug: "architects-email-list",
+  meta: {
+    title: "Architects Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Architects email list built to your brief: principals, project architects and specifiers at architecture and design firms, with verified business emails.",
+    label: "Architects email list",
+    serviceName: "Architects email list",
+    audience: "Building product makers, software vendors and services companies selling to architecture firms",
+  },
+  hero: {
+    title: "Architects email list",
+    accent: "principals, project architects and specifiers",
+    intro:
+      "An architects email list from Clean Rows gives you the principals, project architects, specification writers and design directors at the architecture firms you choose. If you searched for an architect email list for one sector, such as healthcare or residential design, the brief works the same way. Each row has a verified business email, LinkedIn URLs and firm details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 architect contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "architects_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["PR", "Principal"],
+      ["PA", "Project Architect"],
+      ["SW", "Specification Writer"],
+    ],
+    chips: ["Firm sectors", "Role filters"],
+  },
+  sample: { heading: "Sample rows from an architects email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every architect contact list",
+    intro: fieldsIntro,
+    titleExample: "Specification Writer",
+    titleNote: "Every row, checked against your architect title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which titles an architects email list can cover",
+    intro:
+      "At small firms the principal decides most things. At larger firms, specification writers and project architects choose the products named in drawings, while principals and operations leaders buy software and services. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Principal, Partner, Founder", "Owns or leads the firm", "You sell software, services or partnerships"],
+      ["Project Architect, Project Manager", "Leads design on a project", "You sell building products or design tools"],
+      ["Specification Writer, Technical Director", "Writes the product specs in drawings", "You sell products that need to be specified"],
+      ["Design Director, Studio Director", "Leads a design studio or sector", "You sell finishes, furniture or lighting"],
+      ["BIM Manager, Design Technology Manager", "Runs design software and standards", "You sell BIM content or design software"],
+      ["Operations Director, Practice Manager", "Runs the business side of the firm", "You sell finance, HR or office services"],
+    ],
+    closing:
+      "Tell us which titles count. Principals and specifiers can come from one order, each labeled, so each group gets its own message.",
+  },
+  count: {
+    heading: "How many architect contacts can you get?",
+    p1: "We do not sell a fixed architect file, so there is no standard size. The firm sectors and titles you choose change the count most. Adding project architects to a principals brief widens the file more than adding locations.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "ARCHITECT LISTS",
+    heading: "An architect email list for building product and software sellers",
+    paragraphs: [
+      "Building product makers reach specification writers and project architects who name products in drawings. Lighting, furniture and finish brands reach design directors.",
+      "Design software vendors reach BIM managers and principals. Services firms reach operations directors and practice managers. Every contact is a business contact from public B2B sources.",
+      "Selling to the firms that build what architects design? The [construction companies email list](/lists/construction-companies-email-list) covers owners, estimators and project managers.",
+    ],
+  },
+  filters: {
+    heading: "Architect filters you set",
+    rows: [
+      ["Firm sector", "Residential, commercial, healthcare, education, hospitality or interiors"],
+      ["Firm type", "Architecture firms, interior design firms or multi discipline design firms"],
+      ["Title", "Principals, project architects, specifiers, design directors or BIM managers"],
+      ["Firm size", "Set by employee band"],
+      ["Location", "The areas where the firms are based"],
+      ["Exclusions", "Current customers, open deals or firms to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each architect list is built",
+    steps: builtSteps(["Brief", "You send the firm sectors, titles, sizes and locations you want, plus any firms to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Architects email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 architect contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt architect database or a list built to your brief",
+    intro: "Architect contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every architect in a broad category. When your product only fits specifiers at healthcare design firms, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an architects email list",
+    rows: [
+      ["Building product makers", "Reach specification writers and project architects."],
+      ["Lighting and furniture brands", "Reach design directors and interior designers."],
+      ["Design software vendors", "Reach BIM managers and principals. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Staffing firms", "Reach principals who hire designers. See [recruitment lead lists](/for/recruitment)."],
+    ],
+    tipsHeading: "How to get replies from architects",
+    tips: [
+      "Name the project type they design in the first line.",
+      "Lead with one thing they need for specs, such as test data or a detail drawing.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is an architects email list?", "An architects email list is a file of principals, project architects and specifiers at architecture firms with names, titles, verified business emails and firm details. Building product and software companies use it for outreach. Clean Rows builds each list fresh to the firm sectors and titles you choose."],
+    ["Can I reach specification writers only?", "Yes. Ask for specification writers and technical directors as your title rule. Where a firm lists no specifier, we can add the project architect instead if you say so."],
+    ["Do you include interior designers?", "Yes, if you ask. Interior design firms and interior teams inside architecture firms can be added as their own labeled group."],
+    ["How much does an architects email list cost?", "10,000 architect contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get an architects email list sample built to your brief",
+    body: "Send the firm sectors, titles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the property side as well? Try the [real estate agents email list](/lists/real-estate-agents-email-list).",
+  },
+  preview: {
+    heading: "How an architect list row is laid out",
+    fileName: "architects_email_list.csv",
+    rows: [
+      ["YP", "Y•••• P•••••", "Principal · Residential architecture firm", "y•••••@••••••.com"],
+      ["HM", "H•••• M•••••", "Project Architect · Healthcare design firm", "h•••••@••••••.com"],
+      ["VP", "V•••• P•••••", "Specification Writer · Commercial architecture firm", "v•••••@••••••.com"],
+      ["DV", "D•••• V•••••", "Design Director · Hospitality interiors", "d•••••@••••••.com"],
+      ["SB", "S•••• B•••••", "BIM Manager · Multi discipline design firm", "s•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-arch-offer",
+      kicker: "BY OFFER",
+      heading: "Which architect titles to ask for by what you sell",
+      intro: "Match the title to your offer. Use this as a starting title map and adjust it.",
+      columns: ["What you sell", "Titles to start with"],
+      rows: [
+        ["Building products", "Specification writers and project architects"],
+        ["Lighting, furniture and finishes", "Design directors and interior designers"],
+        ["Design software", "BIM managers and principals"],
+        ["Business services", "Principals and practice managers"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-arch-sector",
+      kicker: "BY SECTOR",
+      heading: "Architects email lists by firm sector",
+      intro: "We check each firm's own website for the projects it shows before adding contacts.",
+      subheading: "Sectors you can brief",
+      columns: ["Sector", "What the firm designs", "What to say in your brief"],
+      rows: [
+        ["Residential", "Homes and multi family buildings", "Custom homes, multi family or both"],
+        ["Commercial", "Offices, retail and mixed use", "Project types that count"],
+        ["Healthcare", "Hospitals and clinics", "Whether to include planners"],
+        ["Education", "Schools and campuses", "Which levels count"],
+        ["Interiors", "Fit outs and interiors", "Whether to include interior designers"],
+      ],
+      close: ["One order can mix sectors. Tell us how to label each one so you can split the file later."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Building product makers, design brands, software vendors and staffing firms can brief the same kind of list with different titles and filters.",
+    columns: ["Buyer type", "What you offer", "Titles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Building product makers", "Products to specify", "Specifiers and project architects", "Firm sector"],
+      ["Design brands", "Lighting and furniture", "Design directors", "Firm sector"],
+      ["Software vendors", "Design and BIM tools", "BIM managers and principals", "Firm size"],
+      ["Staffing firms", "Designers and architects", "Principals", "Location"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See [lead lists for SaaS sales teams](/for/saas) or the [construction companies email list](/lists/construction-companies-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Architects email list",
+    "Architects email lists built fresh to the buyer's brief by firm sector, title, firm size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/architects-email-list`,
+    "Growth: 10,000 architect contacts"
+  ),
+  related: [
+    ["/lists/construction-companies-email-list", "Construction", "Owners, project managers and estimators."],
+    ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and team leads."],
+    ["/lists/business-owners-email-list", "Business owners", "Owners and founders of small businesses."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// CSO email list (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "cso",
+  slug: "cso-email-list",
+  meta: {
+    title: "CSO Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "CSO email list built to your brief: chief sales officers or chief security officers, you pick which, with verified business emails and LinkedIn URLs.",
+    label: "CSO email list",
+    serviceName: "CSO email list",
+    audience: "Sales tech, security, training and services companies selling to chief sales or chief security officers",
+  },
+  hero: {
+    title: "CSO email list",
+    accent: "chief sales or chief security officers",
+    intro:
+      "A CSO email list from Clean Rows gives you chief sales officers or chief security officers at the companies you choose. CSO stands for both titles, so you pick which one you want in the brief. You can also order both as two labeled groups. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 CSO contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "cso_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["CS", "Chief Sales Officer"],
+      ["SO", "Chief Security Officer"],
+      ["VS", "SVP of Sales"],
+    ],
+    chips: ["Sales or security", "Labeled groups"],
+  },
+  sample: { heading: "Sample rows from a CSO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every CSO contact list",
+    intro: fieldsIntro,
+    titleExample: "Chief Security Officer",
+    titleNote: "Every row, checked against the CSO meaning you chose",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which titles a CSO email list can cover",
+    intro:
+      "The CSO title means different jobs at different companies. A chief sales officer leads revenue and the sales team. A chief security officer leads security, sometimes physical and cyber together. Many companies use other titles for the same job, so the title map matters more than usual. You choose the meaning and we agree the title map before research starts.",
+    rows: [
+      ["Chief Sales Officer, Chief Revenue Officer", "Leads sales and revenue", "You sell sales tech, training or data"],
+      ["SVP of Sales, EVP of Sales", "Runs the sales team below the CEO", "You sell to sales leaders at larger companies"],
+      ["Chief Security Officer", "Leads physical and cyber security", "You sell security products or services"],
+      ["CISO, Chief Information Security Officer", "Leads information security", "You sell cyber security tools"],
+      ["VP of Security, Head of Security", "Runs security where there is no chief", "You sell to mid sized companies"],
+      ["Director of Corporate Security", "Runs physical security and investigations", "You sell guarding, access control or risk services"],
+    ],
+    closing:
+      "Tell us which meaning counts and whether close titles should be added. Each row is labeled with the group it belongs to.",
+  },
+  count: {
+    heading: "How many CSO contacts can you get?",
+    p1: "We do not sell a fixed CSO file, so there is no standard size. Which meaning you choose changes the count most, then whether close titles count. Adding chief revenue officers or CISOs widens the file more than adding locations.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "TWO MEANINGS",
+    heading: "Chief sales officer or chief security officer: one brief, your choice",
+    paragraphs: [
+      "Sales tech vendors, sales trainers and data companies reach chief sales officers and chief revenue officers. They own the sales budget and the tools the team uses.",
+      "Security vendors, guarding firms and risk consultants reach chief security officers and CISOs. They own security programs and the budget behind them.",
+      "Selling to the sales leaders who report to the CSO? The [VP of Sales email list](/lists/vp-of-sales-email-list) covers VPs and heads of sales.",
+    ],
+  },
+  filters: {
+    heading: "CSO filters you set",
+    rows: [
+      ["CSO meaning", "Chief sales officer, chief security officer or both as labeled groups"],
+      ["Close titles", "Chief revenue officer, SVP of Sales, CISO or VP of Security"],
+      ["Industry", "The industries your offer fits"],
+      ["Company size", "Set by employee band"],
+      ["Location", "The areas where the companies are based"],
+      ["Exclusions", "Current customers, open deals or companies to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each CSO list is built",
+    steps: builtSteps(["Brief", "You send the CSO meaning, close titles, industries, sizes and locations you want, plus any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "CSO email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 CSO contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt CSO database or a list built to your brief",
+    intro: "CSO contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can work when any title with CSO in it will do. When your offer only fits chief security officers at banks, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a CSO email list",
+    rows: [
+      ["Sales tech vendors", "Reach chief sales and revenue officers. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Sales training firms", "Reach chief sales officers and SVPs of Sales."],
+      ["Cyber security vendors", "Reach chief security officers and CISOs."],
+      ["Physical security firms", "Reach chief security officers and corporate security directors."],
+    ],
+    tipsHeading: "How to get replies from CSOs",
+    tips: [
+      "Write a different message for sales and security leaders.",
+      "Lead with one result they report on, such as win rate or incidents.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What does CSO mean on this list?", "CSO can mean chief sales officer or chief security officer. You pick which one in your brief. Both can also come as two labeled groups in one order. We match each row to the meaning you chose."],
+    ["What is a CSO email list?", "A CSO email list is a file of chief sales officers or chief security officers with names, titles, verified business emails and company details. Sales tech and security companies use it for outreach. Clean Rows builds each list fresh to the meaning and filters you choose."],
+    ["Can I add chief revenue officers or CISOs?", "Yes. Add them as close titles in your brief. Each row is labeled so you can tell the exact title apart from the close ones."],
+    ["How much does a CSO email list cost?", "10,000 CSO contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a CSO email list sample built to your brief",
+    body: "Send the CSO meaning, industries and company sizes you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to IT security buyers below the CSO? Try the [IT decision makers email list](/lists/it-decision-makers-email-list).",
+  },
+  preview: {
+    heading: "How a CSO list row is laid out",
+    fileName: "cso_email_list.csv",
+    rows: [
+      ["PV", "P•••• V•••••", "Chief Sales Officer · Software company", "p•••••@••••••.com"],
+      ["TP", "T•••• P•••••", "Chief Revenue Officer · Logistics firm", "t•••••@••••••.com"],
+      ["NG", "N•••• G•••••", "Chief Security Officer · Regional bank", "n•••••@••••••.com"],
+      ["YE", "Y•••• E•••••", "CISO · Healthcare network", "y•••••@••••••.com"],
+      ["EH", "E•••• H•••••", "Director of Corporate Security · Retail chain", "e•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-cso-meaning",
+      kicker: "SALES OR SECURITY",
+      heading: "How the two CSO roles differ",
+      intro: "Pick the meaning that matches what you sell. Use this as a starting title map and adjust it.",
+      columns: ["", "Chief sales officer", "Chief security officer"],
+      rows: [
+        ["Owns", "Revenue and the sales team", "Physical and cyber security"],
+        ["Close titles", "Chief revenue officer, SVP of Sales", "CISO, VP of Security"],
+        ["Buys", "Sales tech, training and data", "Security tools, guarding and risk services"],
+        ["Reports to", "Usually the CEO", "Usually the CEO or another C level leader"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-cso-offer",
+      kicker: "BY OFFER",
+      heading: "Which CSO titles to ask for by what you sell",
+      intro: "Match the meaning and titles to your offer.",
+      subheading: "Starting title maps",
+      columns: ["What you sell", "CSO meaning", "Titles to start with"],
+      rows: [
+        ["Sales engagement or CRM tools", "Chief sales officer", "CSO, CRO and SVP of Sales"],
+        ["Sales training", "Chief sales officer", "CSO and SVP of Sales"],
+        ["Cyber security tools", "Chief security officer", "CSO and CISO"],
+        ["Guarding and access control", "Chief security officer", "CSO and corporate security directors"],
+        ["Risk consulting", "Chief security officer", "CSO and VP of Security"],
+      ],
+      close: ["One order can hold both meanings. Tell us how to label each group so you can split the file later."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Sales tech vendors, trainers and security companies can brief the same kind of list with a different CSO meaning and filters.",
+    columns: ["Buyer type", "What you offer", "Titles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Sales tech vendors", "Sales software and data", "Chief sales and revenue officers", "Company size"],
+      ["Sales trainers", "Training and coaching", "Chief sales officers", "Industry"],
+      ["Cyber security vendors", "Security tools", "Chief security officers and CISOs", "Industry"],
+      ["Physical security firms", "Guarding and access", "Chief security officers", "Location"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See the [C level executives email list](/lists/c-level-executives-email-list) or the [CIO email list](/lists/cio-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "CSO email list",
+    "CSO email lists of chief sales officers or chief security officers built fresh to the buyer's brief by meaning, close titles, industry, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/cso-email-list`,
+    "Growth: 10,000 CSO contacts"
+  ),
+  related: [
+    ["/lists/vp-of-sales-email-list", "VPs of Sales", "VPs of Sales, sales directors and heads of sales."],
+    ["/lists/it-decision-makers-email-list", "IT decision makers", "CIOs, CTOs, IT directors and security heads."],
+    ["/lists/c-level-executives-email-list", "C level executives", "CEO, CFO, COO, CMO, CTO and CIO in one list."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// CDO email list (recruiters template)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "cdo",
+  slug: "cdo-email-list",
+  meta: {
+    title: "CDO Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "CDO email list built to your brief: chief data officers or chief digital officers, you pick which, with verified business emails and LinkedIn URLs.",
+    label: "CDO email list",
+    serviceName: "CDO email list",
+    audience: "Data, analytics, AI, software and consulting companies selling to chief data or chief digital officers",
+  },
+  hero: {
+    title: "CDO email list",
+    accent: "chief data or chief digital officers",
+    intro:
+      "A CDO email list from Clean Rows gives you chief data officers or chief digital officers at the companies you choose. CDO stands for both titles, so you pick which one you want in the brief. You can also order both as two labeled groups. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 CDO contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "cdo_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["DO", "Chief Data Officer"],
+      ["CD", "Chief Digital Officer"],
+      ["VA", "VP of Data and Analytics"],
+    ],
+    chips: ["Data or digital", "Labeled groups"],
+  },
+  sample: { heading: "Sample rows from a CDO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every CDO contact list",
+    intro: fieldsIntro,
+    titleExample: "Chief Data and Analytics Officer",
+    titleNote: "Every row, checked against the CDO meaning you chose",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which titles a CDO email list can cover",
+    intro:
+      "The CDO title covers two different jobs. A chief data officer owns data strategy, governance and analytics. A chief digital officer owns digital products, channels and transformation. Some companies merge data with analytics or AI in one title, so the title map matters. You choose the meaning and we agree the title map before research starts.",
+    rows: [
+      ["Chief Data Officer", "Owns data strategy and governance", "You sell data platforms or governance tools"],
+      ["Chief Data and Analytics Officer", "Owns data plus analytics teams", "You sell analytics or BI tools"],
+      ["Chief AI Officer, VP of Data Science", "Leads AI and machine learning work", "You sell AI platforms or services"],
+      ["Chief Digital Officer", "Leads digital products and channels", "You sell digital platforms or agencies"],
+      ["Chief Digital and Technology Officer", "Owns digital plus technology", "You sell transformation services"],
+      ["VP of Digital, Head of Digital Transformation", "Runs digital programs where there is no chief", "You sell to mid sized companies"],
+    ],
+    closing:
+      "Tell us which meaning counts and whether close titles should be added. Each row is labeled with the group it belongs to.",
+  },
+  count: {
+    heading: "How many CDO contacts can you get?",
+    p1: "We do not sell a fixed CDO file, so there is no standard size. Which meaning you choose changes the count most, then whether close titles count. Adding analytics or digital VPs widens the file more than adding locations.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "TWO MEANINGS",
+    heading: "Chief data officer or chief digital officer: one brief, your choice",
+    paragraphs: [
+      "Data platform, governance and analytics vendors reach chief data officers. They own the data stack and the rules for how data is used.",
+      "Digital agencies, ecommerce platforms and transformation consultants reach chief digital officers. They own digital products, channels and change programs.",
+      "Selling to the technology leaders who work beside the CDO? The [CTO email list](/lists/cto-email-list) covers CTOs and heads of engineering.",
+    ],
+  },
+  filters: {
+    heading: "CDO filters you set",
+    rows: [
+      ["CDO meaning", "Chief data officer, chief digital officer or both as labeled groups"],
+      ["Close titles", "Chief analytics officer, chief AI officer, VP of Data or VP of Digital"],
+      ["Industry", "The industries your offer fits"],
+      ["Company size", "Set by employee band"],
+      ["Location", "The areas where the companies are based"],
+      ["Exclusions", "Current customers, open deals or companies to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each CDO list is built",
+    steps: builtSteps(["Brief", "You send the CDO meaning, close titles, industries, sizes and locations you want, plus any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "CDO email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 CDO contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt CDO database or a list built to your brief",
+    intro: "CDO contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when any title with CDO in it will do. When your offer only fits chief data officers at insurers, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a CDO email list",
+    rows: [
+      ["Data platform vendors", "Reach chief data officers. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["AI and analytics vendors", "Reach chief data and analytics officers."],
+      ["Digital agencies", "Reach chief digital officers. See [lead lists for agencies](/for/agencies)."],
+      ["Transformation consultants", "Reach chief digital officers and digital VPs."],
+    ],
+    tipsHeading: "How to get replies from CDOs",
+    tips: [
+      "Write a different message for data and digital leaders.",
+      "Lead with one result they report on, such as data quality or digital revenue.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What does CDO mean on this list?", "CDO can mean chief data officer or chief digital officer. You pick which one in your brief. Both can also come as two labeled groups in one order. We match each row to the meaning you chose."],
+    ["What is a CDO email list?", "A CDO email list is a file of chief data officers or chief digital officers with names, titles, verified business emails and company details. Data, AI and digital companies use it for outreach. Clean Rows builds each list fresh to the meaning and filters you choose."],
+    ["Can I add chief analytics or chief AI officers?", "Yes. Add them as close titles in your brief. Each row is labeled so you can tell the exact title apart from the close ones."],
+    ["How much does a CDO email list cost?", "10,000 CDO contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a CDO email list sample built to your brief",
+    body: "Send the CDO meaning, industries and company sizes you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the data teams below the CDO? Try the [AI and machine learning professionals email list](/lists/ai-machine-learning-professionals-email-list).",
+  },
+  preview: {
+    heading: "How a CDO list row is laid out",
+    fileName: "cdo_email_list.csv",
+    rows: [
+      ["JL", "J•••• L•••••", "Chief Data Officer · Insurance carrier", "j•••••@••••••.com"],
+      ["TN", "T•••• N•••••", "Chief Data and Analytics Officer · Retail chain", "t•••••@••••••.com"],
+      ["CJ", "C•••• J•••••", "Chief Digital Officer · Consumer brand", "c•••••@••••••.com"],
+      ["WC", "W•••• C•••••", "Chief AI Officer · Software company", "w•••••@••••••.com"],
+      ["RT", "R•••• T•••••", "VP of Digital · Regional bank", "r•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-cdo-meaning",
+      kicker: "DATA OR DIGITAL",
+      heading: "How the two CDO roles differ",
+      intro: "Pick the meaning that matches what you sell. Use this as a starting title map and adjust it.",
+      columns: ["", "Chief data officer", "Chief digital officer"],
+      rows: [
+        ["Owns", "Data strategy, governance and analytics", "Digital products, channels and change"],
+        ["Close titles", "Chief analytics officer, chief AI officer", "Chief digital and technology officer, VP of Digital"],
+        ["Buys", "Data platforms, governance and AI tools", "Digital platforms, agencies and consulting"],
+        ["Works with", "CIO, CTO and analytics teams", "CMO, CTO and product teams"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-cdo-offer",
+      kicker: "BY OFFER",
+      heading: "Which CDO titles to ask for by what you sell",
+      intro: "Match the meaning and titles to your offer.",
+      subheading: "Starting title maps",
+      columns: ["What you sell", "CDO meaning", "Titles to start with"],
+      rows: [
+        ["Data platforms", "Chief data officer", "CDO and VP of Data"],
+        ["Data governance tools", "Chief data officer", "CDO and chief data and analytics officer"],
+        ["AI platforms", "Chief data officer", "CDO and chief AI officer"],
+        ["Ecommerce and digital platforms", "Chief digital officer", "CDO and VP of Digital"],
+        ["Transformation consulting", "Chief digital officer", "CDO and chief digital and technology officer"],
+      ],
+      close: ["One order can hold both meanings. Tell us how to label each group so you can split the file later."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Data vendors, AI vendors, agencies and consultants can brief the same kind of list with a different CDO meaning and filters.",
+    columns: ["Buyer type", "What you offer", "Titles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Data platform vendors", "Data stack tools", "Chief data officers", "Company size"],
+      ["AI vendors", "AI and analytics", "Chief data and AI officers", "Industry"],
+      ["Digital agencies", "Digital builds", "Chief digital officers", "Industry"],
+      ["Consultants", "Transformation programs", "Chief digital officers", "Company size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See the [C level executives email list](/lists/c-level-executives-email-list) or the [CIO email list](/lists/cio-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "CDO email list",
+    "CDO email lists of chief data officers or chief digital officers built fresh to the buyer's brief by meaning, close titles, industry, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/cdo-email-list`,
+    "Growth: 10,000 CDO contacts"
+  ),
+  related: [
+    ["/lists/cto-email-list", "CTOs", "CTOs, VPs of engineering and heads of engineering."],
+    ["/lists/cio-email-list", "CIOs", "CIOs, VPs of IT and IT directors."],
+    ["/lists/c-level-executives-email-list", "C level executives", "CEO, CFO, COO, CMO, CTO and CIO in one list."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Hospital CFO email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "hospital-cfo",
+  slug: "hospital-cfo-email-list",
+  meta: {
+    title: "Hospital CFO Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Hospital CFO email list built to your brief: CFOs, VPs of finance and revenue cycle leaders at hospitals and health systems, with verified business emails.",
+    label: "Hospital CFO email list",
+    serviceName: "Hospital CFO email list",
+    audience: "Revenue cycle, finance software, consulting and payments companies selling to hospital finance leaders",
+  },
+  hero: {
+    title: "Hospital CFO email list",
+    accent: "CFOs, VPs of finance and revenue cycle leaders",
+    intro:
+      "A hospital CFO email list from Clean Rows gives you the chief financial officers, VPs of finance, controllers and revenue cycle leaders at the hospitals and health systems you choose. You set the hospital types, sizes and finance roles. Each contact is researched fresh for your order. Each row has a verified business email, LinkedIn URLs and hospital details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 hospital CFO contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "hospital_cfo_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["CF", "Chief Financial Officer"],
+      ["RC", "VP of Revenue Cycle"],
+      ["CT", "Controller"],
+    ],
+    chips: ["Business emails only", "Finance roles"],
+  },
+  sample: { heading: "Sample rows from a hospital CFO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every hospital CFO contact list",
+    intro: fieldsIntro,
+    titleExample: "VP of Revenue Cycle",
+    titleNote: "Every row, checked against your hospital finance title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which finance titles a hospital CFO email list can cover",
+    intro:
+      "Hospital finance runs through a few connected roles. The CFO owns the budget and reports to the CEO and board. Revenue cycle leaders own billing and collections, controllers run accounting and reimbursement leads handle payer contracts. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Chief Financial Officer, SVP of Finance", "Owns the hospital or system budget", "You sell large finance programs or consulting"],
+      ["VP of Finance, Director of Finance", "Runs finance below the CFO", "You sell finance software or services"],
+      ["VP of Revenue Cycle, Director of Revenue Cycle", "Owns billing and collections", "You sell revenue cycle tools or services"],
+      ["Controller, Director of Accounting", "Runs accounting and reporting", "You sell accounting or audit services"],
+      ["Director of Reimbursement, Payer Contracting Director", "Handles payer contracts and reimbursement", "You sell contract or pricing tools"],
+      ["Director of Patient Financial Services", "Runs patient billing teams", "You sell billing or payment tools"],
+    ],
+    closing:
+      "Tell us which finance levels count. CFOs and revenue cycle leaders can come from one order with two title rules. Each row is labeled.",
+  },
+  count: {
+    heading: "How many hospital CFO contacts can you get?",
+    p1: "We do not sell a fixed file of hospital finance leaders, so there is no standard size. The finance levels and hospital types you choose change the count most. Health systems often run finance centrally, so one system can hold several finance leaders while a small hospital may have one CFO.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "HOSPITAL FINANCE",
+    heading: "Hospital finance contacts for revenue cycle, software and consulting sellers",
+    paragraphs: [
+      "Revenue cycle companies reach VPs of revenue cycle and patient financial services directors. Finance software vendors reach CFOs and controllers.",
+      "Consulting firms reach CFOs at hospitals and systems. Payments companies reach patient financial services leaders. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to finance leaders outside healthcare as well? The [CFO email list](/lists/cfo-email-list) covers CFOs and finance directors in every industry.",
+    ],
+  },
+  filters: {
+    heading: "Hospital finance filters you set",
+    rows: [
+      ["Finance level", "CFOs, VPs of finance, revenue cycle leaders, controllers or reimbursement leaders"],
+      ["Hospital type", "General, teaching, children's, specialty or critical access hospitals"],
+      ["Ownership", "Health systems, independent hospitals or both"],
+      ["Hospital size", "Small community hospitals or large systems, set by employee band"],
+      ["Location", "The areas the hospitals serve"],
+      ["Exclusions", "Current customers, open deals or systems to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each hospital CFO list is built",
+    steps: builtSteps(["Brief", "You send the finance roles, hospital types, sizes and locations you want, plus any systems to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Hospital CFO email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 hospital CFO contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt hospital CFO database or a list built to your brief",
+    intro: "Hospital CFO contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can work when you want every hospital finance contact in a broad category. When your offer only fits revenue cycle leaders at critical access hospitals, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a hospital CFO email list",
+    rows: [
+      ["Revenue cycle companies", "Reach revenue cycle and patient financial services leaders."],
+      ["Finance software vendors", "Reach CFOs and controllers. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Consulting firms", "Reach CFOs at hospitals and health systems."],
+      ["Payments companies", "Reach patient financial services leaders."],
+    ],
+    tipsHeading: "How to get replies from hospital CFOs",
+    tips: [
+      "Name their hospital type in the first line.",
+      "Lead with one finance result, such as days in accounts receivable or denial rate.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a hospital CFO email list?", "A hospital CFO email list is a file of hospital CFOs, VPs of finance and revenue cycle leaders with names, titles, verified business emails and hospital details. Revenue cycle, software and consulting companies use it for outreach. Clean Rows builds each list fresh to the roles and hospital types you choose."],
+    ["Can I reach revenue cycle leaders only?", "Yes. Ask for revenue cycle and patient financial services titles as your title rule. We leave CFOs and controllers out unless you add them."],
+    ["Can I target health system CFOs only?", "Yes. Set ownership to health systems and the level to CFOs. We focus on system finance leaders and leave single hospitals out."],
+    ["Do you include patient data?", "No. The list holds business contact data for hospital finance leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
+    ["How much does a hospital CFO email list cost?", "10,000 hospital CFO contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a hospital CFO email list sample built to your brief",
+    body: "Send the finance roles, hospital types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the rest of the hospital leadership team? Try the [healthcare executives email list](/lists/healthcare-executives-email-list).",
+  },
+  preview: {
+    heading: "How a hospital CFO list row is laid out",
+    fileName: "hospital_cfo_email_list.csv",
+    rows: [
+      ["MV", "M•••• V•••••", "Chief Financial Officer · Community hospital", "m•••••@••••••.com"],
+      ["RA", "R•••• A•••••", "VP of Revenue Cycle · Health system", "r•••••@••••••.com"],
+      ["MW", "M•••• W•••••", "Controller · Teaching hospital", "m•••••@••••••.com"],
+      ["ED", "E•••• D•••••", "Director of Reimbursement · Regional health system", "e•••••@••••••.com"],
+      ["PG", "P•••• G•••••", "Director of Patient Financial Services · Children's hospital", "p•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-hcfo-offer",
+      kicker: "BY OFFER",
+      heading: "Which hospital finance titles to ask for by what you sell",
+      intro: "Match the title to your offer. Use this as a starting title map and adjust it.",
+      columns: ["What you sell", "Titles to start with"],
+      rows: [
+        ["Revenue cycle services", "VPs of revenue cycle and patient financial services directors"],
+        ["Finance and planning software", "CFOs, VPs of finance and controllers"],
+        ["Payer contract tools", "Reimbursement and payer contracting directors"],
+        ["Finance consulting", "CFOs and VPs of finance"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-hcfo-type",
+      kicker: "BY HOSPITAL TYPE",
+      heading: "Hospital CFO lists by hospital type",
+      intro: "We check each hospital's own website for its type before adding contacts.",
+      subheading: "Hospital types you can brief",
+      columns: ["Hospital type", "How finance is set up", "What to say in your brief"],
+      rows: [
+        ["Health systems", "Central finance team over many hospitals", "System level, hospital level or both"],
+        ["Teaching hospitals", "Large finance teams with research budgets", "Which finance levels count"],
+        ["Community hospitals", "Small team led by the CFO", "Size band"],
+        ["Critical access hospitals", "Often a CFO and a small team", "Whether to include them"],
+        ["Children's hospitals", "Finance teams with their own payer mix", "Which finance levels count"],
+      ],
+      close: ["One order can mix hospital types. Tell us how to label each one so you can split the file later."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Revenue cycle companies, software vendors, consultants and payments companies can brief the same kind of list with different finance titles and filters.",
+    columns: ["Buyer type", "What you offer hospitals", "Titles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Revenue cycle companies", "Billing and collections", "Revenue cycle leaders", "Hospital size"],
+      ["Software vendors", "Finance and planning tools", "CFOs and controllers", "Ownership"],
+      ["Consultants", "Cost and margin programs", "CFOs", "Hospital type"],
+      ["Payments companies", "Patient payments", "Patient financial services", "Hospital size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See the [hospitals email list](/lists/hospitals-email-list) or the [hospital CEO email list](/lists/hospital-ceo-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Hospital CFO email list",
+    "Hospital CFO email lists built fresh to the buyer's brief by finance role, hospital type, ownership and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/hospital-cfo-email-list`,
+    "Growth: 10,000 hospital CFO contacts"
+  ),
+  related: [
+    ["/lists/cfo-email-list", "CFOs", "CFOs, VPs of finance and finance directors."],
+    ["/lists/healthcare-executives-email-list", "Healthcare executives", "Hospital and health system executives."],
+    ["/lists/hospital-procurement-email-list", "Hospital procurement", "Purchasing, supply chain and materials leaders."],
   ],
 });
