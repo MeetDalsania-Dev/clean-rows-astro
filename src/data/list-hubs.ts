@@ -25,6 +25,8 @@ export const jobTitleLists: HubCard[] = [
   ["/lists/business-owners-email-list", "Small business email list", "Owners and founders of small companies."],
   ["/lists/hospital-ceo-email-list", "Hospital CEO email list", "Hospital CEOs, presidents and administrators."],
   ["/lists/pharmaceutical-sales-reps-email-list", "Pharmaceutical sales representatives email list", "Pharma and biotech reps, territory and district managers."],
+  ["/lists/healthcare-executives-email-list", "Healthcare executives email list", "Hospital and health system executives across the C suite."],
+  ["/lists/chief-medical-officer-email-list", "Chief medical officer email list", "Chief medical officers, VPs of medical affairs and medical directors."],
 ];
 
 export const industryLists: HubCard[] = [
@@ -57,6 +59,17 @@ export const industryLists: HubCard[] = [
   ["/lists/pharmacists-email-list", "Pharmacist email list", "Pharmacy owners, managers and clinical pharmacists."],
   ["/lists/physical-therapists-email-list", "Physical therapist email list", "PT clinic owners, clinic directors and therapists."],
   ["/lists/ambulatory-surgery-centers-email-list", "Ambulatory surgery centers email list", "ASC administrators, medical directors and owners."],
+  ["/lists/oncologists-email-list", "Oncologist email list", "Medical, radiation and surgical oncologists and cancer center leaders."],
+  ["/lists/pathologists-email-list", "Pathologist email list", "Anatomic and clinical pathologists and laboratory directors."],
+  ["/lists/audiologists-email-list", "Audiologist email list", "Audiologists, hearing clinic owners and hearing care managers."],
+  ["/lists/ent-specialists-email-list", "ENT specialist email list", "Ear, nose and throat doctors, head and neck surgeons and practice owners."],
+  ["/lists/hospitals-email-list", "Hospitals email list", "Leaders, department heads and buyers at hospitals and health systems."],
+  ["/lists/hospital-procurement-email-list", "Hospital procurement email list", "Purchasing, supply chain and materials management leaders at hospitals."],
+  ["/lists/dermatologists-email-list", "Dermatologist email list", "Medical and cosmetic dermatologists and practice owners."],
+  ["/lists/neurologists-email-list", "Neurologist email list", "General and subspecialty neurologists and neurology leaders."],
+  ["/lists/pediatricians-email-list", "Pediatrician email list", "Pediatricians, pediatric subspecialists and children's practice owners."],
+  ["/lists/radiologists-email-list", "Radiologist email list", "Diagnostic and interventional radiologists and imaging center leaders."],
+  ["/lists/cardiologists-email-list", "Cardiologist email list", "General, interventional and subspecialty cardiologists and heart program leaders."],
 ];
 
 /** The hub a list page belongs to, for its breadcrumb. */

@@ -5066,7 +5066,7 @@ rolePages.push({
   closing: {
     heading: "Get a hospital CEO email list sample built to your brief",
     body: "Send the titles, hospital types, sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to the wider care provider? See the [healthcare email list](/lists/healthcare-email-list). Selling to surgery centers? See the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list).",
+    crossLink: "Selling to the whole leadership team? See the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to surgery centers? Try the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list) instead.",
   },
   preview: {
     heading: "How a hospital leader list row is laid out",
@@ -5133,7 +5133,7 @@ rolePages.push({
   ),
   related: [
     ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
-    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+    ["/lists/healthcare-executives-email-list", "Healthcare executives", "Hospital and health system executives."],
     ["/lists/ambulatory-surgery-centers-email-list", "Surgery centers", "ASC administrators, medical directors and owners."],
   ],
 });
@@ -7545,7 +7545,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Subspecialties"],
   },
-  sample: { heading: "Sample rows from a ophthalmologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an ophthalmologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every ophthalmologist contact list",
     intro: fieldsIntro,
@@ -7612,7 +7612,7 @@ rolePages.push({
     close: "A prebuilt database can be enough when you want every eye doctor in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
-    heading: "Who uses a ophthalmologist email list",
+    heading: "Who uses an ophthalmologist email list",
     rows: [
       ["Ophthalmic device makers", "Reach surgeons who choose equipment and implants."],
       ["Pharma teams", "Reach retina and glaucoma specialists."],
@@ -7635,10 +7635,10 @@ rolePages.push({
     ["Do you include optometrists?", "Only if you ask. Optometrists are a different profession, so we add them as a separate title rule and keep them apart from ophthalmologists in the file."],
     ["Do you verify medical licenses?", "No. We match each ophthalmologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
     ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a ophthalmologist email list cost?", "10,000 ophthalmologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does an ophthalmologist email list cost?", "10,000 ophthalmologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
-    heading: "Get a ophthalmologist email list sample built to your brief",
+    heading: "Get an ophthalmologist email list sample built to your brief",
     body: "Send the subspecialties, roles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
     crossLink: "Selling to surgeons in other specialties? See the [surgeons email list](/lists/surgeons-email-list). Selling to doctors in general? See the [physicians email list](/lists/physicians-email-list).",
   },
@@ -7743,7 +7743,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Subspecialties"],
   },
-  sample: { heading: "Sample rows from a orthopedic surgeons email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an orthopedic surgeons email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every orthopedic surgeon contact list",
     intro: fieldsIntro,
@@ -7810,7 +7810,7 @@ rolePages.push({
     close: "A prebuilt database can be enough when you want every orthopedic surgeon in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
-    heading: "Who uses a orthopedic surgeons email list",
+    heading: "Who uses an orthopedic surgeons email list",
     rows: [
       ["Implant and device makers", "Reach surgeons who choose operating room products. See the [medical device manufacturers email list](/lists/medical-device-manufacturers-email-list)."],
       ["Biologics and rehab companies", "Reach sports medicine and spine surgeons."],
@@ -7833,10 +7833,10 @@ rolePages.push({
     ["Do you include surgeons at surgery centers?", "Yes. Ask for surgeons who list an ambulatory surgery center as their employer or practice location and we include them. You can also add the center's administrator as a separate title rule."],
     ["Do you verify medical licenses?", "No. We match each surgeon by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
     ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a orthopedic surgeons email list cost?", "10,000 orthopedic surgeon contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does an orthopedic surgeons email list cost?", "10,000 orthopedic surgeon contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
-    heading: "Get a orthopedic surgeons email list sample built to your brief",
+    heading: "Get an orthopedic surgeons email list sample built to your brief",
     body: "Send the subspecialties, roles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
     crossLink: "Selling to surgeons in every specialty? See the [surgeons email list](/lists/surgeons-email-list). Selling to rehab after surgery? See the [physical therapist email list](/lists/physical-therapists-email-list).",
   },
@@ -8903,3 +8903,2529 @@ rolePages.push({
 for (const r of rolePages) r.crumb = hubCrumb(`/lists/${r.slug}`);
 
 export const roleKeys = rolePages.map((r) => r.key);
+
+// ---------------------------------------------------------------------------
+// Oncologist email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "oncologists",
+  slug: "oncologists-email-list",
+  meta: {
+    title: "Oncologist Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Oncologist email list built to your brief: medical, radiation and surgical oncologists plus cancer center leaders, with verified business emails.",
+    label: "Oncologist email list",
+    serviceName: "Oncologist email list",
+    audience: "Pharma, device, diagnostics and software companies selling to cancer care teams",
+  },
+  hero: {
+    title: "oncologist email list",
+    accent: "medical, radiation and surgical oncology",
+    intro:
+      "An oncologist email list from Clean Rows gives you medical oncologists, radiation oncologists, surgical oncologists and cancer center leaders at the practices, hospitals and cancer centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, care settings and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 oncologist contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "oncologists_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["MO", "Medical Oncologist"],
+      ["RO", "Radiation Oncologist"],
+      ["CD", "Cancer Center Director"],
+    ],
+    chips: ["Business emails only", "Oncology subspecialties"],
+  },
+  sample: { heading: "Sample rows from an oncologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every oncologist contact list",
+    intro: fieldsIntro,
+    titleExample: "Hematologist Oncologist",
+    titleNote: "Every row, checked against your oncology title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which oncology titles an oncologist email list can cover",
+    intro:
+      "Oncology splits by how cancer is treated: with drugs, with radiation or with surgery. Many doctors also list a focus such as breast, thoracic or pediatric oncology. Buying decisions often sit with a cancer center director or an oncology service line leader rather than with each doctor. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Medical Oncologist, Hematologist Oncologist", "Treats cancer with drug therapy", "You sell therapies, infusion products or patient support"],
+      ["Radiation Oncologist", "Plans and leads radiation treatment", "You sell treatment planning or radiation equipment"],
+      ["Surgical Oncologist", "Removes tumors in surgery", "You sell surgical devices or navigation tools"],
+      ["Gynecologic or Pediatric Oncologist", "Treats cancer in one patient group", "Your offer suits one patient group"],
+      ["Cancer Center Director, Oncology Service Line Director", "Runs a cancer center or program", "You sell software, staffing or services to the program"],
+      ["Oncology Practice Administrator", "Runs operations at an oncology practice", "You sell billing, scheduling or supplies"],
+    ],
+    closing:
+      "Tell us which oncology roles count and whether administrators belong in the file. Doctors and program leaders can come from one order with two title rules. We keep them labeled apart.",
+  },
+  count: {
+    heading: "How many oncologist contacts can you get?",
+    p1: "We do not sell a fixed file of oncologists, so there is no standard size. Subspecialty and setting change the count most. Radiation oncologists are a smaller group than medical oncologists. Community practices also list staff more openly than some academic centers.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "ONCOLOGY LISTS",
+    heading: "An oncology email list for pharma, device and cancer care software teams",
+    paragraphs: [
+      "Oncology drug and diagnostics teams use the list to reach medical oncologists and hematologist oncologists. Radiation equipment and planning software vendors reach radiation oncologists and radiation oncology department leaders.",
+      "Practice software, revenue cycle and staffing firms reach oncology practice administrators and cancer center directors. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to the doctors who read the scans? See the [radiologist email list](/lists/radiologists-email-list). Selling to pathology labs that confirm the diagnosis? See the [pathologist email list](/lists/pathologists-email-list). Packages are in the [pricing section](#packages) below.",
+    ],
+  },
+  filters: {
+    heading: "Oncology filters you set",
+    rows: [
+      ["Subspecialty", "Medical, radiation, surgical, gynecologic or pediatric oncology"],
+      ["Care setting", "Private oncology practices, hospital cancer programs or dedicated cancer centers"],
+      ["Role", "Oncologists, cancer center directors or practice administrators"],
+      ["Organization size", "Single practices or larger networks, set by employee band"],
+      ["Location", "The areas the practices and centers serve"],
+      ["Exclusions", "Current customers, open deals or systems to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each oncologist list is built",
+    steps: builtSteps(["Brief", "You send the oncology subspecialties, care settings, roles and locations you want, plus any centers to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Oncologist email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 oncologist contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt oncologist database or a list built to your brief",
+    intro: "Oncologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can work when you want every oncologist in a wide area. When your product only fits radiation oncology or community practices, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an oncologist email list",
+    rows: [
+      ["Oncology pharma and diagnostics teams", "Reach medical oncologists and hematologist oncologists."],
+      ["Radiation equipment vendors", "Reach radiation oncologists and department leaders."],
+      ["Practice software and billing firms", "Reach practice administrators. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Staffing and services firms", "Reach cancer center directors."],
+    ],
+    tipsHeading: "How to get replies from oncologists",
+    tips: [
+      "Name their subspecialty in the first line.",
+      "Lead with clinic time, patient flow or a treatment workflow you improve.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is an oncologist email list?", "An oncologist email list is a file of cancer doctors and cancer center leaders with names, titles, verified business emails and employer details. Pharma, device and software companies use it for outreach. Clean Rows builds each list fresh to the subspecialties and settings you choose."],
+    ["Can I order radiation oncologists only?", "Yes. Set radiation oncology as the only subspecialty and we leave medical and surgical oncologists out. You can add care setting and location to narrow it further."],
+    ["Do you include cancer center administrators?", "Only if you ask. We add them as a separate title rule, so doctors and administrators stay labeled apart in the file."],
+    ["Do you verify medical licenses?", "No. We match each oncologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
+    ["Do you include personal emails?", "No. Every contact is reached at a business email from public B2B sources. Some oncologists without a public business email are left out for that reason."],
+    ["How much does an oncologist email list cost?", "10,000 oncologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get an oncologist email list sample built to your brief",
+    body: "Send the subspecialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to imaging teams? See the [radiologist email list](/lists/radiologists-email-list). Selling to doctors across specialties? See the [physicians email list](/lists/physicians-email-list).",
+  },
+  preview: {
+    heading: "How an oncologist list row is laid out",
+    fileName: "oncologists_email_list.csv",
+    rows: [
+      ["DV", "D•••• V•••••", "Medical Oncologist · Community practice", "d•••••@••••••.com"],
+      ["WW", "W•••• W•••••", "Radiation Oncologist · Cancer center", "w•••••@••••••.com"],
+      ["JW", "J•••• W•••••", "Surgical Oncologist · Hospital", "j•••••@••••••.com"],
+      ["HN", "H•••• N•••••", "Cancer Center Director · Health system", "h•••••@••••••.com"],
+      ["KH", "K•••• H•••••", "Oncology Practice Administrator · Private practice", "k•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-onc-setting",
+      kicker: "BY CARE SETTING",
+      heading: "Which oncology roles to ask for by care setting",
+      intro: "The person who signs off on a purchase changes with the setting. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Care setting", "Roles to start with"],
+      rows: [
+        ["Private oncology practices", "Practice owners, Medical Oncologists and Practice Administrators"],
+        ["Hospital cancer programs", "Oncology Service Line Directors and department chairs"],
+        ["Dedicated cancer centers", "Cancer Center Directors and Radiation Oncologists"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-onc-sub",
+      kicker: "BY SUBSPECIALTY",
+      heading: "Oncologist email lists by subspecialty",
+      intro: "We match each oncologist by the subspecialty in their title or on their employer's website.",
+      subheading: "Oncology subspecialties you can brief",
+      columns: ["Subspecialty", "What they do", "What to say in your brief"],
+      rows: [
+        ["Medical oncology", "Drug therapy for cancer", "Whether hematologist oncologists count"],
+        ["Radiation oncology", "Radiation treatment", "Whether department heads count"],
+        ["Surgical oncology", "Tumor surgery", "Which organ focus you want"],
+        ["Gynecologic oncology", "Cancers of the reproductive system", "Practice or hospital setting"],
+        ["Pediatric oncology", "Cancer care for children", "Children's hospitals only or all settings"],
+      ],
+      close: ["Some doctors list two subspecialties, so tell us how to treat them. You can add setting, location and size to any subspecialty."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Pharma, device, software and staffing firms can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer oncologists", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Oncology pharma and diagnostics", "Therapies and tests", "Medical Oncologists", "Subspecialty and location"],
+      ["Radiation equipment vendors", "Planning and delivery systems", "Radiation Oncologists", "Cancer centers"],
+      ["Practice software firms", "Scheduling and billing tools", "Practice Administrators", "Practice size"],
+      ["Staffing firms", "Locum and nurse staffing", "Cancer Center Directors", "Health system size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare email list](/lists/healthcare-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Oncologist email list",
+    "Oncologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/oncologists-email-list`,
+    "Growth: 10,000 oncologist contacts"
+  ),
+  related: [
+    ["/lists/radiologists-email-list", "Radiologists", "Diagnostic and interventional radiologists."],
+    ["/lists/pathologists-email-list", "Pathologists", "Anatomic and clinical pathologists and lab directors."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Pathologist email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "pathologists",
+  slug: "pathologists-email-list",
+  meta: {
+    title: "Pathologist Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Pathologist email list built to your brief: anatomic and clinical pathologists, lab medical directors and lab managers, with verified business emails.",
+    label: "Pathologist email list",
+    serviceName: "Pathologist email list",
+    audience: "Lab equipment, diagnostics, digital pathology and lab services companies selling to pathology teams",
+  },
+  hero: {
+    title: "pathologist email list",
+    accent: "anatomic, clinical and lab leadership",
+    intro:
+      "A pathologist email list from Clean Rows gives you anatomic pathologists, clinical pathologists, laboratory medical directors and lab managers at the hospital labs, reference labs and pathology groups you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the roles, lab types and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 pathologist contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "pathologists_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["AP", "Anatomic Pathologist"],
+      ["LD", "Laboratory Medical Director"],
+      ["LM", "Laboratory Manager"],
+    ],
+    chips: ["Business emails only", "Lab types"],
+  },
+  sample: { heading: "Sample rows from a pathologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every pathologist contact list",
+    intro: fieldsIntro,
+    titleExample: "Dermatopathologist",
+    titleNote: "Every row, checked against your pathology title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which lab titles a pathologist email list can cover",
+    intro:
+      "Pathologists diagnose disease from tissue, blood and other samples, so they work where the samples go: hospital labs, independent reference labs and pathology groups. Lab equipment and test menus are often chosen by a laboratory medical director or a lab manager, so those roles matter as much as the doctors. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Anatomic Pathologist, Surgical Pathologist", "Diagnoses disease from tissue samples", "You sell slide scanners, stains or digital pathology"],
+      ["Clinical Pathologist", "Oversees testing of blood and body fluids", "You sell analyzers or test menus"],
+      ["Dermatopathologist, Hematopathologist", "Reads samples in one specialty area", "Your offer fits one specialty"],
+      ["Laboratory Medical Director", "Holds medical responsibility for a lab", "You sell to the person who signs off on lab changes"],
+      ["Laboratory Manager, Lab Director", "Runs lab operations and staff", "You sell supplies, software or service contracts"],
+      ["Pathology Group Practice Manager", "Runs a pathology group's business", "You sell billing or practice services"],
+    ],
+    closing:
+      "Tell us whether you want doctors, lab leaders or both. We keep each group labeled so you can write one message for pathologists and another for lab managers.",
+  },
+  count: {
+    heading: "How many pathologist contacts can you get?",
+    p1: "We do not sell a fixed file of pathologists, so there is no standard size. Lab type changes the count most. Hospital labs and reference labs name their medical directors more often than small groups name every pathologist.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "PATHOLOGY LISTS",
+    heading: "A pathologist email list for lab equipment, diagnostics and digital pathology teams",
+    paragraphs: [
+      "Digital pathology and slide scanner vendors reach anatomic pathologists and the medical directors who approve a new workflow. Analyzer and reagent suppliers reach clinical pathologists and lab managers.",
+      "Lab software, billing and courier services reach pathology group managers and reference lab leaders. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to the doctors who order the tests? See the [oncologist email list](/lists/oncologists-email-list). Selling to hospital buyers? See the [hospital procurement email list](/lists/hospital-procurement-email-list). Packages are in the [pricing section](#packages) below.",
+    ],
+  },
+  filters: {
+    heading: "Pathology filters you set",
+    rows: [
+      ["Lab type", "Hospital labs, independent reference labs or private pathology groups"],
+      ["Role", "Pathologists, laboratory medical directors, lab managers or practice managers"],
+      ["Specialty", "Anatomic, clinical, dermatopathology, hematopathology or molecular pathology"],
+      ["Organization size", "Small groups or large lab networks, set by employee band"],
+      ["Location", "The areas the labs serve"],
+      ["Exclusions", "Current customers, open deals or networks to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each pathologist list is built",
+    steps: builtSteps(["Brief", "You send the roles, lab types, specialties and locations you want, plus any labs to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Pathologist email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 pathologist contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt pathologist database or a list built to your brief",
+    intro: "Pathologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every pathologist in a broad area. When your offer only suits reference labs or lab managers, a list built to your brief keeps the file relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a pathologist email list",
+    rows: [
+      ["Digital pathology vendors", "Reach anatomic pathologists and medical directors."],
+      ["Analyzer and reagent suppliers", "Reach clinical pathologists and lab managers."],
+      ["Lab software and billing firms", "Reach practice and lab managers. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Courier and lab services", "Reach reference lab leaders."],
+    ],
+    tipsHeading: "How to get replies from pathologists",
+    tips: [
+      "Name their lab type in the first line.",
+      "Lead with turnaround time, case volume or a step you remove from the workflow.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a pathologist email list?", "A pathologist email list is a file of pathologists and lab leaders with names, titles, verified business emails and employer details. Lab equipment, diagnostics and software companies use it for outreach. Clean Rows builds each list fresh to the roles and lab types you choose."],
+    ["Can I reach lab managers as well as pathologists?", "Yes. Lab managers and laboratory medical directors are separate title rules in the brief. We label each row so you can split the file by role."],
+    ["Can I target reference labs only?", "Yes. Set independent reference labs as the lab type and we leave hospital labs and private groups out."],
+    ["Do you verify medical licenses?", "No. We match each pathologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
+    ["How much does a pathologist email list cost?", "10,000 pathologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a pathologist email list sample built to your brief",
+    body: "Send the roles, lab types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to cancer care teams? Try the [oncologist email list](/lists/oncologists-email-list) instead. Selling to hospital purchasing? Try the [hospital procurement email list](/lists/hospital-procurement-email-list) instead.",
+  },
+  preview: {
+    heading: "How a pathologist list row is laid out",
+    fileName: "pathologists_email_list.csv",
+    rows: [
+      ["GM", "G•••• M•••••", "Anatomic Pathologist · Hospital lab", "g•••••@••••••.com"],
+      ["GM", "G•••• M•••••", "Laboratory Medical Director · Reference lab", "g•••••@••••••.com"],
+      ["NL", "N•••• L•••••", "Clinical Pathologist · Health system", "n•••••@••••••.com"],
+      ["YB", "Y•••• B•••••", "Laboratory Manager · Hospital lab", "y•••••@••••••.com"],
+      ["KS", "K•••• S•••••", "Dermatopathologist · Pathology group", "k•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-path-lab",
+      kicker: "BY LAB TYPE",
+      heading: "Which pathology roles to ask for by lab type",
+      intro: "Each lab type has a different decision maker. Start from this map and adjust it to what you sell.",
+      columns: ["Lab type", "Roles to start with"],
+      rows: [
+        ["Hospital labs", "Laboratory Medical Directors and Lab Managers"],
+        ["Independent reference labs", "Lab Directors and Clinical Pathologists"],
+        ["Pathology groups", "Practice Managers and Anatomic Pathologists"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-path-spec",
+      kicker: "BY SPECIALTY",
+      heading: "Pathologist email lists by specialty",
+      intro: "We match each pathologist by the specialty in their title or on their lab's website.",
+      subheading: "Pathology specialties you can brief",
+      columns: ["Specialty", "What they read", "What to say in your brief"],
+      rows: [
+        ["Anatomic pathology", "Tissue and surgical samples", "Whether surgical pathologists count"],
+        ["Clinical pathology", "Blood and fluid tests", "Whether lab directors count"],
+        ["Dermatopathology", "Skin samples", "Practice or lab setting"],
+        ["Hematopathology", "Blood and bone marrow", "Hospital or reference lab"],
+        ["Molecular pathology", "Genetic and molecular tests", "Which test areas you want"],
+      ],
+      close: ["Pathologists often cover more than one area, so tell us how to treat them. You can add lab type, location and size to any specialty."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Equipment, reagent, software and services firms can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer pathology teams", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Digital pathology vendors", "Slide scanning and viewing", "Anatomic Pathologists and Medical Directors", "Lab type"],
+      ["Analyzer and reagent suppliers", "Instruments and consumables", "Lab Managers", "Lab size"],
+      ["Lab software firms", "Lab information systems", "Lab Directors", "Lab type and location"],
+      ["Courier and services firms", "Sample transport", "Reference lab leaders", "Location"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare email list](/lists/healthcare-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Pathologist email list",
+    "Pathologist email lists built fresh to the buyer's brief by role, lab type, specialty and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/pathologists-email-list`,
+    "Growth: 10,000 pathologist contacts"
+  ),
+  related: [
+    ["/lists/oncologists-email-list", "Oncologists", "Medical, radiation and surgical oncologists."],
+    ["/lists/hospital-procurement-email-list", "Hospital procurement", "Purchasing, supply chain and materials leaders."],
+    ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Audiologist email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "audiologists",
+  slug: "audiologists-email-list",
+  meta: {
+    title: "Audiologist Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Audiologist email list built to your brief: audiologists, hearing clinic owners and hearing care managers, with verified business emails. Paid once.",
+    label: "Audiologist email list",
+    serviceName: "Audiologist email list",
+    audience: "Hearing aid makers, device distributors, software and marketing companies selling to hearing care clinics",
+  },
+  hero: {
+    title: "audiologist email list",
+    accent: "clinic owners and hearing care teams",
+    intro:
+      "An audiologist email list from Clean Rows gives you audiologists, hearing clinic owners and hearing care managers at the private clinics, ENT practices and hospital audiology departments you choose. Each row has a verified business email, LinkedIn URLs and clinic details. We build it to the roles, clinic types and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 audiologist contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "audiologists_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["AU", "Audiologist"],
+      ["CO", "Hearing Clinic Owner"],
+      ["AM", "Audiology Manager"],
+    ],
+    chips: ["Business emails only", "Clinic types"],
+  },
+  sample: { heading: "Sample rows from an audiologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every audiologist contact list",
+    intro: fieldsIntro,
+    titleExample: "Doctor of Audiology",
+    titleNote: "Every row, checked against your hearing care title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which hearing care titles an audiologist email list can cover",
+    intro:
+      "Audiologists test hearing and balance and fit hearing devices. Many run their own clinic, while others work inside ENT practices or hospitals. The owner usually decides on equipment, software and marketing at a private clinic, so ownership is often the most useful filter. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Audiologist, Doctor of Audiology", "Tests hearing and fits devices", "You sell hearing aids, diagnostics or accessories"],
+      ["Hearing Clinic Owner, Practice Owner", "Owns a private hearing clinic", "You sell software, marketing or financing"],
+      ["Clinical Director of Audiology", "Leads audiology at a group or hospital", "You sell equipment across several sites"],
+      ["Pediatric Audiologist", "Works with children's hearing", "Your offer suits pediatric care"],
+      ["Hearing Instrument Specialist", "Fits and services hearing aids", "You sell devices or service tools"],
+      ["Audiology Practice Manager", "Runs clinic operations", "You sell scheduling, billing or supplies"],
+    ],
+    closing:
+      "Tell us whether hearing instrument specialists count, because they are a separate role from audiologists. Clinic owners and audiologists can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many audiologist contacts can you get?",
+    p1: "We do not sell a fixed file of audiologists, so there is no standard size. Clinic type changes the count most. Private clinics name their owners openly, while hospital departments may list only a department lead.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "HEARING CARE LISTS",
+    heading: "An audiologist email list for hearing aid, diagnostics and clinic software teams",
+    paragraphs: [
+      "Hearing aid makers and distributors reach audiologists and clinic owners who choose which devices to fit. Diagnostics vendors reach clinical directors at groups and hospital departments.",
+      "Clinic software, marketing agencies and patient financing firms reach owners and practice managers. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to ear, nose and throat doctors as well? See the [ENT specialist email list](/lists/ent-specialists-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Hearing clinic filters you set",
+    rows: [
+      ["Clinic type", "Private hearing clinics, ENT practices or hospital audiology departments"],
+      ["Role", "Audiologists, clinic owners, clinical directors or practice managers"],
+      ["Patient focus", "Adult or pediatric hearing care"],
+      ["Organization size", "Single clinics or multi site groups, set by employee band"],
+      ["Location", "The areas the clinics serve"],
+      ["Exclusions", "Current customers, open deals or groups to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each audiologist list is built",
+    steps: builtSteps(["Brief", "You send the roles, clinic types, patient focus and locations you want, plus any clinics to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Audiologist email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 audiologist contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt audiologist database or a list built to your brief",
+    intro: "Audiologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every hearing care contact in a broad area. When your offer only fits private clinic owners or pediatric audiology, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an audiologist email list",
+    rows: [
+      ["Hearing aid makers and distributors", "Reach audiologists and clinic owners."],
+      ["Diagnostics vendors", "Reach clinical directors and hospital departments."],
+      ["Clinic software firms", "Reach owners and practice managers. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Marketing agencies", "Reach owners of private clinics. See [lead lists for agencies](/for/agencies)."],
+    ],
+    tipsHeading: "How to get replies from audiologists",
+    tips: [
+      "Name their clinic type in the first line.",
+      "Lead with booked appointments, fitting time or patient follow up.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is an audiologist email list?", "An audiologist email list is a file of audiologists, hearing clinic owners and hearing care managers with names, titles, verified business emails and clinic details. Hearing aid, diagnostics and software companies use it for outreach. Clean Rows builds each list fresh to the roles and clinic types you choose."],
+    ["Can I target private clinic owners only?", "Yes. Ask for owners of private hearing clinics and we leave hospital departments and ENT practices out. You can add location and clinic size."],
+    ["Do you include hearing instrument specialists?", "Only if you ask. They are a different role from audiologists, so we add them as a separate title rule and label them in the file."],
+    ["Do you verify audiology licenses?", "No. We match each audiologist by the title and clinic they list in public sources. We do not check licenses or credentials and we honor every removal request."],
+    ["How much does an audiologist email list cost?", "10,000 audiologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get an audiologist email list sample built to your brief",
+    body: "Send the roles, clinic types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to ear, nose and throat doctors? Try the [ENT specialist email list](/lists/ent-specialists-email-list) instead. Selling to pediatric care? See the [pediatrician email list](/lists/pediatricians-email-list).",
+  },
+  preview: {
+    heading: "How an audiologist list row is laid out",
+    fileName: "audiologists_email_list.csv",
+    rows: [
+      ["VC", "V•••• C•••••", "Audiologist · Private hearing clinic", "v•••••@••••••.com"],
+      ["KC", "K•••• C•••••", "Hearing Clinic Owner · Multi site group", "k•••••@••••••.com"],
+      ["WA", "W•••• A•••••", "Clinical Director of Audiology · Hospital", "w•••••@••••••.com"],
+      ["BE", "B•••• E•••••", "Pediatric Audiologist · Children's hospital", "b•••••@••••••.com"],
+      ["LR", "L•••• R•••••", "Audiology Practice Manager · ENT practice", "l•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-aud-clinic",
+      kicker: "BY CLINIC TYPE",
+      heading: "Which hearing care roles to ask for by clinic type",
+      intro: "The decision maker depends on who owns the clinic. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Clinic type", "Roles to start with"],
+      rows: [
+        ["Private hearing clinics", "Clinic Owners and Audiologists"],
+        ["ENT practices", "Audiology leads and Practice Managers"],
+        ["Hospital departments", "Clinical Directors of Audiology"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-aud-roles",
+      kicker: "BY ROLE",
+      heading: "Audiologist email lists by role",
+      intro: "We match each person by the title they list on their clinic website or profile.",
+      subheading: "Hearing care roles you can brief",
+      columns: ["Role", "What they do", "What to say in your brief"],
+      rows: [
+        ["Audiologists", "Test hearing and fit devices", "Adult or pediatric focus"],
+        ["Clinic owners", "Own a private clinic", "Whether owners who are not audiologists count"],
+        ["Clinical directors", "Lead audiology across sites", "Group or hospital setting"],
+        ["Hearing instrument specialists", "Fit and service devices", "Whether to include them"],
+        ["Practice managers", "Run clinic operations", "Clinic size"],
+      ],
+      close: ["Many owners are also practicing audiologists, so tell us how to label them. You can add clinic type, location and size to any role."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Device makers, diagnostics vendors, software firms and agencies can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer clinics", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Hearing aid makers", "Devices and accessories", "Audiologists and Clinic Owners", "Clinic type"],
+      ["Diagnostics vendors", "Hearing and balance testing", "Clinical Directors", "Group size"],
+      ["Clinic software firms", "Scheduling and patient records", "Practice Managers", "Clinic size"],
+      ["Marketing agencies", "Patient acquisition", "Clinic Owners", "Location"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for agencies](/for/agencies) or the [healthcare email list](/lists/healthcare-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Audiologist email list",
+    "Audiologist email lists built fresh to the buyer's brief by role, clinic type, patient focus and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/audiologists-email-list`,
+    "Growth: 10,000 audiologist contacts"
+  ),
+  related: [
+    ["/lists/ent-specialists-email-list", "ENT specialists", "Ear, nose and throat doctors and practice owners."],
+    ["/lists/pediatricians-email-list", "Pediatricians", "Pediatricians and children's practice owners."],
+    ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// ENT specialist email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "ent-specialists",
+  slug: "ent-specialists-email-list",
+  meta: {
+    title: "ENT Specialist Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "ENT specialist email list built to your brief: otolaryngologists, head and neck surgeons and ENT practice owners, with verified business emails.",
+    label: "ENT specialist email list",
+    serviceName: "ENT specialist email list",
+    audience: "Device, pharma, hearing care and practice services companies selling to ear, nose and throat practices",
+  },
+  hero: {
+    title: "ENT specialist email list",
+    accent: "otolaryngologists and practice owners",
+    intro:
+      "An ENT specialist email list from Clean Rows gives you otolaryngologists, head and neck surgeons and ENT practice owners at the private practices, hospitals and surgery centers you choose. ENT doctors treat the ear, nose and throat. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the roles, focus areas and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 ENT specialist contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "ent_specialists_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["OT", "Otolaryngologist"],
+      ["HN", "Head and Neck Surgeon"],
+      ["PO", "ENT Practice Owner"],
+    ],
+    chips: ["Business emails only", "ENT focus areas"],
+  },
+  sample: { heading: "Sample rows from an eNT specialist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every ENT specialist contact list",
+    intro: fieldsIntro,
+    titleExample: "Rhinologist",
+    titleNote: "Every row, checked against your ENT title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which ENT titles an ENT specialist email list can cover",
+    intro:
+      "Otolaryngology is the formal name for ear, nose and throat medicine. ENT doctors treat sinus, hearing, voice and swallowing problems and many operate. Some focus on one area such as head and neck surgery, facial plastic surgery or sleep surgery. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Otolaryngologist, ENT Physician", "Treats ear, nose and throat conditions", "You sell devices, drugs or diagnostics for ENT care"],
+      ["Head and Neck Surgeon", "Operates on tumors of the head and neck", "You sell surgical devices or navigation"],
+      ["Rhinologist, Sinus Surgeon", "Treats sinus disease", "You sell sinus devices or treatments"],
+      ["Otologist, Neurotologist", "Treats ear and hearing disorders", "You sell hearing implants or ear devices"],
+      ["Pediatric ENT", "Treats children's ear, nose and throat problems", "Your offer suits pediatric care"],
+      ["ENT Practice Owner, Practice Administrator", "Owns or runs an ENT practice", "You sell software, billing or marketing"],
+    ],
+    closing:
+      "Tell us which focus areas count and whether practice administrators belong in the file. Surgeons and owners can come from one order with two title rules.",
+  },
+  count: {
+    heading: "How many ENT specialist contacts can you get?",
+    p1: "We do not sell a fixed file of ENT specialists, so there is no standard size. Focus area changes the count most. Neurotologists and facial plastic surgeons are small groups, while general otolaryngologists make up most of the field.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "ENT LISTS",
+    heading: "An ear, nose and throat doctor list for device, pharma and practice services teams",
+    paragraphs: [
+      "Sinus device and surgical navigation makers reach rhinologists and head and neck surgeons. Hearing implant makers reach otologists and the audiologists who work beside them.",
+      "Allergy and sleep medicine vendors reach general ENT practices. Practice software and billing firms reach owners and administrators. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to hearing clinics too? See the [audiologist email list](/lists/audiologists-email-list). Selling to surgeons across specialties? See the [surgeons email list](/lists/surgeons-email-list). Packages are in the [pricing section](#packages) below.",
+    ],
+  },
+  filters: {
+    heading: "ENT practice filters you set",
+    rows: [
+      ["Focus area", "General ENT, head and neck, rhinology, otology, pediatric, facial plastics or sleep surgery"],
+      ["Care setting", "Private practices, hospitals or surgery centers"],
+      ["Role", "ENT doctors, practice owners or practice administrators"],
+      ["Organization size", "Solo practices or larger groups, set by employee band"],
+      ["Location", "The areas the practices serve"],
+      ["Exclusions", "Current customers, open deals or groups to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each ENT specialist list is built",
+    steps: builtSteps(["Brief", "You send the focus areas, care settings, roles and locations you want, plus any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "ENT specialist email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 ENT specialist contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt ENT specialist database or a list built to your brief",
+    intro: "ENT specialist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can work when you want every ENT doctor in a wide area. When your device only fits sinus surgeons or private practices, a list built to your brief keeps the file on target. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an eNT specialist email list",
+    rows: [
+      ["Sinus and surgical device makers", "Reach rhinologists and head and neck surgeons."],
+      ["Hearing implant makers", "Reach otologists and neurotologists."],
+      ["Allergy and sleep vendors", "Reach general ENT practices."],
+      ["Practice software and billing firms", "Reach owners and administrators. See [lead lists for SaaS sales teams](/for/saas)."],
+    ],
+    tipsHeading: "How to get replies from ENT doctors",
+    tips: [
+      "Name their focus area in the first line.",
+      "Lead with clinic throughput, operating time or one procedure you support.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is an ENT specialist email list?", "An ENT specialist email list is a file of ear, nose and throat doctors and ENT practice leaders with names, titles, verified business emails and employer details. Device, pharma and practice services companies use it for outreach. Clean Rows builds each list fresh to the focus areas and roles you choose."],
+    ["What does ENT stand for?", "ENT stands for ear, nose and throat. The formal name of the specialty is otolaryngology, so many doctors list the title Otolaryngologist rather than ENT."],
+    ["Can I filter by ENT focus area?", "Yes, where the doctor names it in their title or on the practice website, such as rhinology, otology or head and neck surgery. You can add setting and location."],
+    ["Do you verify medical licenses?", "No. We match each ENT specialist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
+    ["How much does an eNT specialist email list cost?", "10,000 ENT specialist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get an eNT specialist email list sample built to your brief",
+    body: "Send the focus areas, roles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to hearing care clinics? See the [audiologist email list](/lists/audiologists-email-list). Selling to children's doctors? See the [pediatrician email list](/lists/pediatricians-email-list).",
+  },
+  preview: {
+    heading: "How an ENT specialist list row is laid out",
+    fileName: "ent_specialists_email_list.csv",
+    rows: [
+      ["YG", "Y•••• G•••••", "Otolaryngologist · Private practice", "y•••••@••••••.com"],
+      ["EV", "E•••• V•••••", "Head and Neck Surgeon · Hospital", "e•••••@••••••.com"],
+      ["WS", "W•••• S•••••", "Rhinologist · Surgery center", "w•••••@••••••.com"],
+      ["HD", "H•••• D•••••", "Pediatric ENT · Children's hospital", "h•••••@••••••.com"],
+      ["MK", "M•••• K•••••", "ENT Practice Administrator · Group practice", "m•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-ent-setting",
+      kicker: "BY CARE SETTING",
+      heading: "Which ENT roles to ask for by care setting",
+      intro: "Who decides changes with the setting. Start from this map and adjust it to what you sell.",
+      columns: ["Care setting", "Roles to start with"],
+      rows: [
+        ["Private ENT practices", "Practice Owners and Otolaryngologists"],
+        ["Hospitals", "Head and Neck Surgeons and department chairs"],
+        ["Surgery centers", "ENT surgeons and center administrators"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-ent-focus",
+      kicker: "BY FOCUS AREA",
+      heading: "ENT specialist email lists by focus area",
+      intro: "We match each doctor by the focus area in their title or on their practice website.",
+      subheading: "ENT focus areas you can brief",
+      columns: ["Focus area", "What they treat", "What to say in your brief"],
+      rows: [
+        ["General ENT", "Common ear, nose and throat problems", "Practice size and location"],
+        ["Head and neck", "Tumors of the head and neck", "Hospital or practice setting"],
+        ["Rhinology", "Sinus disease", "Whether allergy care counts"],
+        ["Otology", "Ear and hearing disorders", "Whether neurotologists count"],
+        ["Facial plastics", "Facial plastic and reconstructive surgery", "Cosmetic or reconstructive focus"],
+      ],
+      close: ["Many ENT doctors cover several areas, so tell us how to treat them. You can add setting, location and size to any focus area."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Device makers, implant makers, specialty vendors and software firms can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer ENT practices", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Sinus device makers", "Balloon and navigation tools", "Rhinologists", "Care setting"],
+      ["Hearing implant makers", "Implants and hearing devices", "Otologists", "Hospital setting"],
+      ["Allergy and sleep vendors", "Testing and treatment", "General ENT doctors", "Practice size"],
+      ["Practice software firms", "Scheduling and billing", "Practice Administrators", "Group size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [surgeons email list](/lists/surgeons-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "ENT specialist email list",
+    "ENT specialist email lists built fresh to the buyer's brief by focus area, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/ent-specialists-email-list`,
+    "Growth: 10,000 ENT specialist contacts"
+  ),
+  related: [
+    ["/lists/audiologists-email-list", "Audiologists", "Audiologists and hearing clinic owners."],
+    ["/lists/surgeons-email-list", "Surgeons", "Surgeons by specialty and setting."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Hospitals email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "hospitals",
+  slug: "hospitals-email-list",
+  meta: {
+    title: "Hospitals Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Hospitals email list built to your brief: executives, department heads and purchasing leaders at hospitals and health systems, with verified emails.",
+    label: "Hospitals email list",
+    serviceName: "Hospitals email list",
+    audience: "Device, software, staffing, facilities and services companies selling to hospitals and health systems",
+  },
+  hero: {
+    title: "hospitals email list",
+    accent: "executives, department heads and buyers",
+    intro:
+      "A hospitals email list from Clean Rows gives you the executives, department heads and purchasing leaders at the hospitals and health systems you choose. If you searched for a hospital email list for one department, the brief works the same way: name the roles and we build the file around them. Each row has a verified business email, LinkedIn URLs and hospital details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 hospital contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "hospitals_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["CE", "Hospital CEO"],
+      ["DN", "Chief Nursing Officer"],
+      ["SC", "Director of Supply Chain"],
+    ],
+    chips: ["Business emails only", "Hospital types"],
+  },
+  sample: { heading: "Sample rows from a hospitals email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every hospital contact list",
+    intro: fieldsIntro,
+    titleExample: "Director of Facilities",
+    titleNote: "Every row, checked against your hospital title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which departments a hospitals email list can cover",
+    intro:
+      "A hospital has many buyers. Executives sign off on large contracts, department heads choose what their teams use and supply chain leaders run the purchase. The right roles depend on what you sell, so the title map is the most important part of the brief. You choose the departments and we agree the title map before research starts.",
+    rows: [
+      ["CEO, President, Administrator", "Runs the hospital", "You sell large contracts or partnerships"],
+      ["Chief Nursing Officer, Director of Nursing", "Leads nursing staff", "You sell staffing, education or nursing tools"],
+      ["CFO, Director of Revenue Cycle", "Owns finance and billing", "You sell revenue cycle or financial services"],
+      ["CIO, Director of IT", "Owns hospital technology", "You sell software or infrastructure"],
+      ["Director of Supply Chain, Materials Manager", "Runs purchasing and stock", "You sell products or supplies"],
+      ["Director of Facilities, Plant Operations Manager", "Runs buildings and equipment", "You sell maintenance, energy or building services"],
+    ],
+    closing:
+      "Tell us which departments count. One order can hold several departments, each labeled, so you can write one message per department.",
+  },
+  count: {
+    heading: "How many hospital contacts can you get?",
+    p1: "We do not sell a fixed file of hospitals, so there is no standard size. The number of departments and the hospital types you choose change the count most. Adding facilities and IT leaders to an executive brief widens the file more than adding locations.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "HOSPITAL LISTS",
+    heading: "A hospital email list for device, software, staffing and facilities teams",
+    paragraphs: [
+      "Device and supply companies reach supply chain and clinical department leaders. Software vendors reach CIOs and the department heads who use the product.",
+      "Staffing firms reach chief nursing officers and HR leaders. Facilities and energy firms reach plant operations managers. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to the top team only? See the [hospital CEO email list](/lists/hospital-ceo-email-list) or the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to purchasing? See the [hospital procurement email list](/lists/hospital-procurement-email-list).",
+    ],
+  },
+  filters: {
+    heading: "Hospital filters you set",
+    rows: [
+      ["Hospital type", "General, children's, teaching, specialty, critical access or rehabilitation hospitals"],
+      ["Department", "Executive, nursing, finance, IT, supply chain, facilities or clinical departments"],
+      ["Ownership", "Health systems, independent hospitals or both"],
+      ["Hospital size", "Small community hospitals or large systems, set by employee band"],
+      ["Location", "The areas the hospitals serve"],
+      ["Exclusions", "Current customers, open deals or systems to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each hospital list is built",
+    steps: builtSteps(["Brief", "You send the departments, roles, hospital types and locations you want, plus any hospitals to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Hospitals email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 hospital contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt hospital database or a list built to your brief",
+    intro: "Hospital contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every hospital contact in a broad category. When your offer only fits supply chain at teaching hospitals, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a hospitals email list",
+    rows: [
+      ["Device and supply companies", "Reach supply chain and clinical department leaders."],
+      ["Software vendors", "Reach CIOs and department heads. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Staffing firms", "Reach nursing and HR leaders. See [recruitment lead lists](/for/recruitment)."],
+      ["Facilities and energy firms", "Reach plant operations and facilities managers."],
+    ],
+    tipsHeading: "How to get replies from hospital leaders",
+    tips: [
+      "Name their department in the first line.",
+      "Lead with one operational result: staff time, cost or patient flow.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a hospitals email list?", "A hospitals email list is a file of hospital executives, department heads and buyers with names, titles, verified business emails and hospital details. Device, software and services companies use it for outreach. Clean Rows builds each list fresh to the departments and hospital types you choose."],
+    ["Can I order one hospital department only?", "Yes. Name the department, such as nursing or facilities. We build the file around those roles only. You can add hospital type and location."],
+    ["Can I target health systems rather than single hospitals?", "Yes. Set ownership to health systems and we focus on system level leaders or on the hospitals inside the systems you name."],
+    ["Do you include patient data?", "No. The list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
+    ["How much does a hospitals email list cost?", "10,000 hospital contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a hospitals email list sample built to your brief",
+    body: "Send the departments, hospital types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to hospital leadership? See the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to hospital buyers? Try the [hospital procurement email list](/lists/hospital-procurement-email-list) instead.",
+  },
+  preview: {
+    heading: "How a hospital list row is laid out",
+    fileName: "hospitals_email_list.csv",
+    rows: [
+      ["SH", "S•••• H•••••", "Hospital CEO · Community hospital", "s•••••@••••••.com"],
+      ["RA", "R•••• A•••••", "Chief Nursing Officer · Teaching hospital", "r•••••@••••••.com"],
+      ["RC", "R•••• C•••••", "Director of Supply Chain · Health system", "r•••••@••••••.com"],
+      ["PK", "P•••• K•••••", "Director of Facilities · Children's hospital", "p•••••@••••••.com"],
+      ["DA", "D•••• A•••••", "CIO · Regional health system", "d•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-hosp-offer",
+      kicker: "BY OFFER",
+      heading: "Which hospital departments to ask for by what you sell",
+      intro: "Match the department to your offer. Use this as a starting title map and adjust it.",
+      columns: ["What you sell", "Departments to start with"],
+      rows: [
+        ["Medical devices and supplies", "Supply chain and the clinical department that uses them"],
+        ["Software", "IT plus the department head who owns the workflow"],
+        ["Staffing", "Nursing and human resources"],
+        ["Building and energy services", "Facilities and plant operations"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-hosp-type",
+      kicker: "BY HOSPITAL TYPE",
+      heading: "Hospital email lists by hospital type",
+      intro: "We check each hospital's own website for its type before adding contacts.",
+      subheading: "Hospital types you can brief",
+      columns: ["Hospital type", "What sets it apart", "What to say in your brief"],
+      rows: [
+        ["General hospitals", "Broad acute care", "Size band and location"],
+        ["Teaching hospitals", "Train doctors and run research", "Whether academic leaders count"],
+        ["Children's hospitals", "Care for children", "Which departments you want"],
+        ["Critical access hospitals", "Small rural hospitals", "Whether to include them"],
+        ["Specialty hospitals", "Focus on one area of care", "Which specialties count"],
+      ],
+      close: ["One order can mix hospital types. Tell us how to label each one so you can split the file later."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Device makers, software vendors, staffing firms and facilities companies can brief the same kind of list with different departments and filters.",
+    columns: ["Buyer type", "What you offer hospitals", "Departments to put in your brief", "Filters that matter"],
+    rows: [
+      ["Device and supply companies", "Products and consumables", "Supply chain and clinical leads", "Hospital type"],
+      ["Software vendors", "Clinical or business software", "IT and department heads", "Hospital size"],
+      ["Staffing firms", "Nurses and allied staff", "Nursing and HR", "Location"],
+      ["Facilities firms", "Maintenance and energy", "Facilities", "Hospital size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare email list](/lists/healthcare-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Hospitals email list",
+    "Hospitals email lists built fresh to the buyer's brief by department, role, hospital type and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/hospitals-email-list`,
+    "Growth: 10,000 hospital contacts"
+  ),
+  related: [
+    ["/lists/healthcare-executives-email-list", "Healthcare executives", "Hospital and health system executives."],
+    ["/lists/hospital-procurement-email-list", "Hospital procurement", "Purchasing, supply chain and materials leaders."],
+    ["/lists/hospital-ceo-email-list", "Hospital CEOs", "Hospital CEOs, presidents and administrators."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Hospital procurement email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "hospital-procurement",
+  slug: "hospital-procurement-email-list",
+  meta: {
+    title: "Hospital Procurement Email List: 10,000 for $199",
+    description:
+      "Hospital procurement email list built to your brief: purchasing, supply chain and materials management leaders at hospitals, with verified emails.",
+    label: "Hospital procurement email list",
+    serviceName: "Hospital procurement email list",
+    audience: "Medical supply, device, distribution and services companies selling through hospital purchasing",
+  },
+  hero: {
+    title: "hospital procurement email list",
+    accent: "purchasing, supply chain and materials",
+    intro:
+      "A hospital procurement email list from Clean Rows gives you the purchasing directors, supply chain leaders, materials managers and value analysis leads at the hospitals and health systems you choose. These are the people who run the buying process for products and services. Each row has a verified business email, LinkedIn URLs and hospital details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 hospital procurement contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "hospital_procurement_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["VS", "VP of Supply Chain"],
+      ["MM", "Materials Manager"],
+      ["PD", "Purchasing Director"],
+    ],
+    chips: ["Business emails only", "Supply chain roles"],
+  },
+  sample: { heading: "Sample rows from a hospital procurement email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every hospital procurement contact list",
+    intro: fieldsIntro,
+    titleExample: "Value Analysis Coordinator",
+    titleNote: "Every row, checked against your procurement title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which purchasing titles a hospital procurement email list can cover",
+    intro:
+      "Hospital purchasing runs through a few connected roles. Supply chain executives set strategy, purchasing directors manage contracts and materials managers keep stock on the shelves. Many hospitals also run value analysis committees that review new products before purchase. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["VP of Supply Chain, Chief Supply Chain Officer", "Sets purchasing strategy for a hospital or system", "You sell large contracts or system wide programs"],
+      ["Director of Purchasing, Procurement Director", "Manages contracts and suppliers", "You sell products that need a contract"],
+      ["Materials Manager, Director of Materials Management", "Keeps supplies stocked and moving", "You sell inventory tools or consumables"],
+      ["Value Analysis Coordinator, Value Analysis Manager", "Reviews new products for approval", "You sell a new product that needs review"],
+      ["Buyer, Purchasing Agent", "Places orders", "You sell items bought on repeat"],
+      ["Contract Manager, Sourcing Manager", "Negotiates and tracks supplier contracts", "You sell services under contract"],
+    ],
+    closing:
+      "Tell us which purchasing levels count. Executives and buyers can come from one order with two title rules. Each row is labeled.",
+  },
+  count: {
+    heading: "How many hospital procurement contacts can you get?",
+    p1: "We do not sell a fixed file of hospital buyers, so there is no standard size. The purchasing levels you choose change the count most. Large systems often run purchasing centrally, so one system can hold several supply chain leaders while small hospitals may have one materials manager.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "PROCUREMENT LISTS",
+    heading: "A hospital purchasing contact list for supply, device and services sellers",
+    paragraphs: [
+      "Medical supply and device makers reach materials managers and value analysis leads who review new products. Distributors reach purchasing directors who manage supplier contracts.",
+      "Services firms reach contract and sourcing managers. Inventory software vendors reach supply chain executives. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to the clinical department as well? See the [hospitals email list](/lists/hospitals-email-list). Selling to the finance team who approves budgets? See the [hospital CFO email list](/lists/hospital-cfo-email-list).",
+    ],
+  },
+  filters: {
+    heading: "Procurement filters you set",
+    rows: [
+      ["Purchasing level", "Supply chain executives, purchasing directors, materials managers or buyers"],
+      ["Hospital type", "General, teaching, children's, specialty or critical access hospitals"],
+      ["Ownership", "Health systems, independent hospitals or both"],
+      ["Hospital size", "Small community hospitals or large systems, set by employee band"],
+      ["Location", "The areas the hospitals serve"],
+      ["Exclusions", "Current customers, open deals or systems to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each hospital procurement list is built",
+    steps: builtSteps(["Brief", "You send the purchasing roles, hospital types, sizes and locations you want, plus any systems to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Hospital procurement email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 hospital procurement contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt hospital procurement database or a list built to your brief",
+    intro: "Hospital procurement contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can work when you want every hospital buyer in a broad category. When your product goes through value analysis at teaching hospitals only, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a hospital procurement email list",
+    rows: [
+      ["Medical supply makers", "Reach materials managers and value analysis leads."],
+      ["Device makers", "Reach purchasing directors and value analysis committees."],
+      ["Distributors", "Reach purchasing directors and buyers."],
+      ["Inventory software vendors", "Reach supply chain executives. See [lead lists for SaaS sales teams](/for/saas)."],
+    ],
+    tipsHeading: "How to get replies from hospital buyers",
+    tips: [
+      "Name the product category in the first line.",
+      "Lead with cost, supply reliability or a contract they can use.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a hospital procurement email list?", "A hospital procurement email list is a file of hospital purchasing, supply chain and materials management leaders with names, titles, verified business emails and hospital details. Supply, device and services companies use it for outreach. Clean Rows builds each list fresh to the roles and hospital types you choose."],
+    ["Do you include value analysis committee members?", "Yes, where a hospital lists a value analysis role in public sources. Ask for value analysis coordinators and managers as their own title rule."],
+    ["Can I reach health system supply chain leaders only?", "Yes. Set ownership to health systems and the level to supply chain executives. We leave single hospital buyers out."],
+    ["Do you include patient data?", "No. The list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
+    ["How much does a hospital procurement email list cost?", "10,000 hospital procurement contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a hospital procurement email list sample built to your brief",
+    body: "Send the purchasing roles, hospital types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to every hospital department? Try the [hospitals email list](/lists/hospitals-email-list) instead. Selling to finance leaders? Try the [hospital CFO email list](/lists/hospital-cfo-email-list) instead.",
+  },
+  preview: {
+    heading: "How a hospital procurement list row is laid out",
+    fileName: "hospital_procurement_email_list.csv",
+    rows: [
+      ["PD", "P•••• D•••••", "VP of Supply Chain · Health system", "p•••••@••••••.com"],
+      ["PM", "P•••• M•••••", "Director of Purchasing · Teaching hospital", "p•••••@••••••.com"],
+      ["BJ", "B•••• J•••••", "Materials Manager · Community hospital", "b•••••@••••••.com"],
+      ["SW", "S•••• W•••••", "Value Analysis Coordinator · Health system", "s•••••@••••••.com"],
+      ["CW", "C•••• W•••••", "Contract Manager · Children's hospital", "c•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-proc-offer",
+      kicker: "BY OFFER",
+      heading: "Which purchasing roles to ask for by what you sell",
+      intro: "The right level depends on the size of the sale. Start from this map and adjust it.",
+      columns: ["What you sell", "Roles to start with"],
+      rows: [
+        ["Consumables bought on repeat", "Materials Managers and Buyers"],
+        ["New devices or products", "Value Analysis leads and Purchasing Directors"],
+        ["System wide contracts", "VPs of Supply Chain"],
+        ["Services under contract", "Contract and Sourcing Managers"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-proc-levels",
+      kicker: "BY LEVEL",
+      heading: "Hospital procurement email lists by purchasing level",
+      intro: "We match each person by the title they list and check their hospital's own website.",
+      subheading: "Purchasing levels you can brief",
+      columns: ["Level", "What they own", "What to say in your brief"],
+      rows: [
+        ["Supply chain executives", "Purchasing strategy", "System or hospital level"],
+        ["Purchasing directors", "Supplier contracts", "Hospital types"],
+        ["Materials managers", "Stock and distribution", "Hospital size"],
+        ["Value analysis", "New product review", "Whether coordinators count"],
+        ["Buyers", "Day to day orders", "Product categories"],
+      ],
+      close: ["Titles vary between hospitals, so tell us which ones count. You can add hospital type, location and size to any level."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Supply makers, device makers, distributors and software firms can brief the same kind of list with different levels and filters.",
+    columns: ["Buyer type", "What you offer hospital buyers", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Supply makers", "Consumables", "Materials Managers", "Hospital size"],
+      ["Device makers", "New devices", "Value Analysis leads", "Hospital type"],
+      ["Distributors", "Distribution contracts", "Purchasing Directors", "Ownership"],
+      ["Inventory software vendors", "Supply chain tools", "VPs of Supply Chain", "System size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [hospitals email list](/lists/hospitals-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Hospital procurement email list",
+    "Hospital procurement email lists built fresh to the buyer's brief by purchasing level, hospital type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/hospital-procurement-email-list`,
+    "Growth: 10,000 hospital procurement contacts"
+  ),
+  related: [
+    ["/lists/hospitals-email-list", "Hospitals", "Leaders and department heads at hospitals."],
+    ["/lists/hospital-cfo-email-list", "Hospital CFOs", "Finance leaders at hospitals and health systems."],
+    ["/lists/medical-device-manufacturers-email-list", "Medical device makers", "Leaders at device manufacturers."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Healthcare executives email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "healthcare-executives",
+  slug: "healthcare-executives-email-list",
+  meta: {
+    title: "Healthcare Executives Email List: 10,000 for $199",
+    description:
+      "Healthcare executives email list built to your brief: CEOs, CFOs, CNOs, CMOs and CIOs at hospitals and health systems, with verified business emails.",
+    label: "Healthcare executives email list",
+    serviceName: "Healthcare executives email list",
+    audience: "Software, consulting, staffing and services companies selling to hospital and health system leadership",
+  },
+  hero: {
+    title: "healthcare executives email list",
+    accent: "the hospital and health system C suite",
+    intro:
+      "A healthcare executives email list from Clean Rows gives you the CEOs, CFOs, chief nursing officers, chief medical officers and CIOs at the hospitals, health systems and care groups you choose. It also works as a hospital executives email list when you limit the brief to hospitals. Each row has a verified business email, LinkedIn URLs and employer details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 healthcare executive contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "healthcare_executives_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["CE", "Health System CEO"],
+      ["CN", "Chief Nursing Officer"],
+      ["CI", "Chief Information Officer"],
+    ],
+    chips: ["Business emails only", "C suite roles"],
+  },
+  sample: { heading: "Sample rows from a healthcare executives email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every healthcare executive contact list",
+    intro: fieldsIntro,
+    titleExample: "Chief Operating Officer",
+    titleNote: "Every row, checked against your executive title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which C suite titles a healthcare executives email list can cover",
+    intro:
+      "Healthcare leadership teams look like other C suites with a few roles of their own. A chief nursing officer leads nursing, a chief medical officer leads the medical staff and many systems now have a chief quality or chief experience officer. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["CEO, President", "Leads the hospital or system", "You sell partnerships or large programs"],
+      ["CFO", "Owns finance and revenue", "You sell financial, revenue cycle or cost programs"],
+      ["COO", "Runs operations", "You sell operational services or tools"],
+      ["Chief Nursing Officer", "Leads nursing", "You sell staffing, education or nursing tools"],
+      ["Chief Medical Officer", "Leads the medical staff", "You sell clinical programs or quality tools"],
+      ["CIO, Chief Digital Officer", "Owns technology", "You sell software or infrastructure"],
+    ],
+    closing:
+      "Tell us which executive roles count. Each row is labeled by role, so you can send one message to CFOs and another to chief nursing officers from the same file.",
+  },
+  count: {
+    heading: "How many healthcare executive contacts can you get?",
+    p1: "We do not sell a fixed file of healthcare executives, so there is no standard size. The roles and organization types you choose change the count most. Health systems name more executives publicly than small independent hospitals.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "EXECUTIVE LISTS",
+    heading: "A hospital executives email list for software, consulting and staffing teams",
+    paragraphs: [
+      "Software vendors reach CIOs and the executive who owns the workflow. Consulting firms reach CEOs and COOs. Staffing firms reach chief nursing officers.",
+      "Revenue cycle and financial services firms reach CFOs. Quality and clinical programs reach chief medical officers. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Need the CEO only? See the [hospital CEO email list](/lists/hospital-ceo-email-list). Need one role? See the [chief medical officer email list](/lists/chief-medical-officer-email-list) or the [hospital CFO email list](/lists/hospital-cfo-email-list).",
+    ],
+  },
+  filters: {
+    heading: "Executive filters you set",
+    rows: [
+      ["Role", "CEO, CFO, COO, chief nursing officer, chief medical officer, CIO or others you name"],
+      ["Organization type", "Hospitals, health systems, physician groups or post acute providers"],
+      ["Ownership", "Health systems, independent hospitals or both"],
+      ["Organization size", "Small providers or large systems, set by employee band"],
+      ["Location", "The areas the organizations serve"],
+      ["Exclusions", "Current customers, open deals or systems to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each healthcare executive list is built",
+    steps: builtSteps(["Brief", "You send the executive roles, organization types, sizes and locations you want, plus any systems to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Healthcare executives email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 healthcare executive contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt healthcare executive database or a list built to your brief",
+    intro: "Healthcare executive contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every healthcare executive in a broad category. When your offer only suits chief nursing officers at health systems, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a healthcare executives email list",
+    rows: [
+      ["Software vendors", "Reach CIOs and workflow owners. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Consulting firms", "Reach CEOs and COOs."],
+      ["Staffing firms", "Reach chief nursing officers. See [recruitment lead lists](/for/recruitment)."],
+      ["Revenue cycle firms", "Reach CFOs."],
+    ],
+    tipsHeading: "How to get replies from healthcare executives",
+    tips: [
+      "Name their organization type in the first line.",
+      "Lead with one board level result: cost, staffing or quality.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a healthcare executives email list?", "A healthcare executives email list is a file of hospital and health system leaders with names, titles, verified business emails and employer details. Software, consulting and staffing companies use it for outreach. Clean Rows builds each list fresh to the roles and organization types you choose."],
+    ["Can I limit the list to hospital executives?", "Yes. Set the organization type to hospitals and we leave physician groups and post acute providers out. You can also pick health systems only."],
+    ["Can I mix roles in one order?", "Yes. One order can hold CEOs, CFOs and chief nursing officers. Each row is labeled by role so you can split the file."],
+    ["Do you include patient data?", "No. The list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
+    ["How much does a healthcare executives email list cost?", "10,000 healthcare executive contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a healthcare executives email list sample built to your brief",
+    body: "Send the executive roles, organization types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Need the top role only? Try the [hospital CEO email list](/lists/hospital-ceo-email-list) instead. Selling to finance? See the [hospital CFO email list](/lists/hospital-cfo-email-list).",
+  },
+  preview: {
+    heading: "How a healthcare executive list row is laid out",
+    fileName: "healthcare_executives_email_list.csv",
+    rows: [
+      ["SJ", "S•••• J•••••", "Health System CEO · Regional health system", "s•••••@••••••.com"],
+      ["BE", "B•••• E•••••", "Chief Nursing Officer · Teaching hospital", "b•••••@••••••.com"],
+      ["KB", "K•••• B•••••", "CFO · Community hospital", "k•••••@••••••.com"],
+      ["HL", "H•••• L•••••", "Chief Medical Officer · Health system", "h•••••@••••••.com"],
+      ["VW", "V•••• W•••••", "CIO · Children's hospital", "v•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-hcx-offer",
+      kicker: "BY OFFER",
+      heading: "Which executives to ask for by what you sell",
+      intro: "Pick the executive who owns the budget for your offer. Use this as a starting title map.",
+      columns: ["What you sell", "Executives to start with"],
+      rows: [
+        ["Clinical software", "CIO and Chief Medical Officer"],
+        ["Nurse staffing", "Chief Nursing Officer"],
+        ["Revenue cycle services", "CFO"],
+        ["Operations consulting", "CEO and COO"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-hcx-org",
+      kicker: "BY ORGANIZATION",
+      heading: "Healthcare executives email lists by organization type",
+      intro: "We check each organization's own website for its type before adding executives.",
+      subheading: "Organization types you can brief",
+      columns: ["Organization type", "Who leads it", "What to say in your brief"],
+      rows: [
+        ["Health systems", "System executives plus hospital presidents", "System or hospital level"],
+        ["Independent hospitals", "CEO or administrator", "Size band"],
+        ["Physician groups", "CEO and medical leaders", "Group size"],
+        ["Post acute providers", "Executive directors", "Which care types count"],
+      ],
+      close: ["Executives at large systems often hold system and hospital titles at once. Tell us which level you want."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Software vendors, consultants, staffing firms and revenue cycle firms can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer executives", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Software vendors", "Clinical and business software", "CIO and CMO", "System size"],
+      ["Consulting firms", "Strategy and operations", "CEO and COO", "Organization type"],
+      ["Staffing firms", "Nurse and allied staffing", "Chief Nursing Officer", "Location"],
+      ["Revenue cycle firms", "Billing and collections", "CFO", "Hospital size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [hospitals email list](/lists/hospitals-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Healthcare executives email list",
+    "Healthcare executives email lists built fresh to the buyer's brief by role, organization type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/healthcare-executives-email-list`,
+    "Growth: 10,000 healthcare executive contacts"
+  ),
+  related: [
+    ["/lists/hospital-ceo-email-list", "Hospital CEOs", "Hospital CEOs, presidents and administrators."],
+    ["/lists/chief-medical-officer-email-list", "Chief medical officers", "CMOs and medical directors at providers."],
+    ["/lists/hospital-cfo-email-list", "Hospital CFOs", "Finance leaders at hospitals and health systems."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Chief medical officer email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "chief-medical-officer",
+  slug: "chief-medical-officer-email-list",
+  meta: {
+    title: "Chief Medical Officer Email List: 10,000 for $199",
+    description:
+      "Chief medical officer email list built to your brief: CMOs, VPs of medical affairs and medical directors at providers and health companies. Paid once.",
+    label: "Chief medical officer email list",
+    serviceName: "Chief medical officer email list",
+    audience: "Clinical software, quality, staffing and life sciences companies selling to medical leadership",
+  },
+  hero: {
+    title: "chief medical officer email list",
+    accent: "medical leaders at providers and health companies",
+    intro:
+      "A chief medical officer email list from Clean Rows gives you chief medical officers, VPs of medical affairs and medical directors at the hospitals, health systems, physician groups and health companies you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the roles, organization types and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 chief medical officer contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "chief_medical_officer_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["CM", "Chief Medical Officer"],
+      ["VM", "VP of Medical Affairs"],
+      ["MD", "Medical Director"],
+    ],
+    chips: ["Business emails only", "Provider and industry"],
+  },
+  sample: { heading: "Sample rows from a chief medical officer email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every chief medical officer contact list",
+    intro: fieldsIntro,
+    titleExample: "Chief Medical Information Officer",
+    titleNote: "Every row, checked against your medical leadership title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which medical leadership titles a chief medical officer email list can cover",
+    intro:
+      "A chief medical officer is a physician executive. At a hospital the CMO leads the medical staff and clinical quality. At a pharma, device or digital health company the CMO leads medical strategy and safety. The two jobs buy different things, so the organization type is the first choice in the brief. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Chief Medical Officer", "Leads medical staff or medical strategy", "You sell clinical quality or medical programs"],
+      ["VP of Medical Affairs", "Leads medical affairs at a provider or company", "You sell to the medical affairs function"],
+      ["Chief Medical Information Officer", "Links clinicians and technology", "You sell clinical software"],
+      ["Chief Quality Officer, VP of Quality", "Leads quality and patient safety", "You sell quality or safety tools"],
+      ["Medical Director", "Leads clinical care at a site or program", "You sell to a single site or service line"],
+      ["Chief Clinical Officer", "Leads clinical operations", "You sell clinical operations programs"],
+    ],
+    closing:
+      "Tell us which medical leadership roles count and whether you want providers, health companies or both. Each row is labeled by role and organization type.",
+  },
+  count: {
+    heading: "How many chief medical officer contacts can you get?",
+    p1: "We do not sell a fixed file of chief medical officers, so there is no standard size. Organization type changes the count most. Every hospital system has medical leaders, while many small health companies do not name a CMO publicly.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "MEDICAL LEADERSHIP LISTS",
+    heading: "A CMO contact list for clinical software, quality and life sciences teams",
+    paragraphs: [
+      "Clinical software vendors reach chief medical information officers and CMOs who sponsor new tools. Quality and patient safety vendors reach chief quality officers.",
+      "Life sciences service firms reach CMOs and medical affairs leaders at pharma and device companies. Physician staffing firms reach medical directors. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to the rest of the C suite? See the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to marketing chiefs instead? The [CMO email list](/lists/cmo-email-list) covers chief marketing officers.",
+    ],
+  },
+  filters: {
+    heading: "Medical leadership filters you set",
+    rows: [
+      ["Organization type", "Hospitals, health systems, physician groups, pharma, device or digital health companies"],
+      ["Role", "CMOs, VPs of medical affairs, CMIOs, quality leaders or medical directors"],
+      ["Specialty", "Medical directors of one service line, where they list it"],
+      ["Organization size", "Small providers or large systems and companies, set by employee band"],
+      ["Location", "The areas the organizations serve"],
+      ["Exclusions", "Current customers, open deals or organizations to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each chief medical officer list is built",
+    steps: builtSteps(["Brief", "You send the roles, organization types, sizes and locations you want, plus any organizations to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Chief medical officer email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 chief medical officer contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt chief medical officer database or a list built to your brief",
+    intro: "Chief medical officer contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can work when you want every medical leader in a broad category. When your offer only fits CMIOs at health systems, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a chief medical officer email list",
+    rows: [
+      ["Clinical software vendors", "Reach CMIOs and CMOs. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Quality and safety vendors", "Reach chief quality officers."],
+      ["Life sciences service firms", "Reach CMOs at pharma and device companies."],
+      ["Physician staffing firms", "Reach medical directors."],
+    ],
+    tipsHeading: "How to get replies from chief medical officers",
+    tips: [
+      "Name their organization type in the first line.",
+      "Lead with a clinical result such as quality, safety or physician time.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a chief medical officer email list?", "A chief medical officer email list is a file of physician executives and medical leaders with names, titles, verified business emails and employer details. Clinical software, quality and life sciences firms use it for outreach. Clean Rows builds each list fresh to the roles and organization types you choose."],
+    ["Is this the same audience as a CMO email list for marketing?", "No. CMO can mean chief medical officer or chief marketing officer. This page covers chief medical officers. For marketing chiefs, see the CMO email list for marketing leaders."],
+    ["Can I reach CMOs at pharma and device companies?", "Yes. Set the organization type to pharma or device companies and we leave providers out. You can add company size and location."],
+    ["Do you include patient data?", "No. The list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
+    ["How much does a chief medical officer email list cost?", "10,000 chief medical officer contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a chief medical officer email list sample built to your brief",
+    body: "Send the roles, organization types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the whole leadership team? Try the [healthcare executives email list](/lists/healthcare-executives-email-list) instead. Selling to doctors? See the [physicians email list](/lists/physicians-email-list).",
+  },
+  preview: {
+    heading: "How a chief medical officer list row is laid out",
+    fileName: "chief_medical_officer_email_list.csv",
+    rows: [
+      ["PP", "P•••• P•••••", "Chief Medical Officer · Health system", "p•••••@••••••.com"],
+      ["WL", "W•••• L•••••", "VP of Medical Affairs · Teaching hospital", "w•••••@••••••.com"],
+      ["LC", "L•••• C•••••", "Chief Medical Information Officer · Health system", "l•••••@••••••.com"],
+      ["LP", "L•••• P•••••", "Medical Director · Physician group", "l•••••@••••••.com"],
+      ["AP", "A•••• P•••••", "Chief Medical Officer · Device company", "a•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-cmo-org",
+      kicker: "BY ORGANIZATION",
+      heading: "Which medical leaders to ask for by organization type",
+      intro: "The CMO role differs between providers and companies. Start from this map and adjust it.",
+      columns: ["Organization type", "Roles to start with"],
+      rows: [
+        ["Hospitals and health systems", "Chief Medical Officers and CMIOs"],
+        ["Physician groups", "Chief Medical Officers and Medical Directors"],
+        ["Pharma and device companies", "Chief Medical Officers and VPs of Medical Affairs"],
+        ["Digital health companies", "Chief Medical Officers and Chief Clinical Officers"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-cmo-roles",
+      kicker: "BY ROLE",
+      heading: "Chief medical officer email lists by role",
+      intro: "We match each leader by the title they list and check their employer's own website.",
+      subheading: "Medical leadership roles you can brief",
+      columns: ["Role", "What they own", "What to say in your brief"],
+      rows: [
+        ["Chief medical officers", "Medical staff or medical strategy", "Provider or company"],
+        ["VPs of medical affairs", "Medical affairs", "Whether directors count"],
+        ["CMIOs", "Clinical technology", "System size"],
+        ["Quality leaders", "Quality and safety", "Hospital or system level"],
+        ["Medical directors", "One site or program", "Which service lines count"],
+      ],
+      close: ["Some leaders hold two of these titles, so tell us how to label them. You can add organization type, location and size to any role."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Software vendors, quality vendors, life sciences firms and staffing firms can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer medical leaders", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Clinical software vendors", "Clinical decision and workflow tools", "CMIOs and CMOs", "System size"],
+      ["Quality vendors", "Quality and safety programs", "Chief Quality Officers", "Hospital type"],
+      ["Life sciences firms", "Medical affairs services", "CMOs and VPs of Medical Affairs", "Company type"],
+      ["Staffing firms", "Physician staffing", "Medical Directors", "Location"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare executives email list](/lists/healthcare-executives-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Chief medical officer email list",
+    "Chief medical officer email lists built fresh to the buyer's brief by role, organization type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/chief-medical-officer-email-list`,
+    "Growth: 10,000 chief medical officer contacts"
+  ),
+  related: [
+    ["/lists/healthcare-executives-email-list", "Healthcare executives", "Hospital and health system executives."],
+    ["/lists/hospital-ceo-email-list", "Hospital CEOs", "Hospital CEOs, presidents and administrators."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Dermatologist email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "dermatologists",
+  slug: "dermatologists-email-list",
+  meta: {
+    title: "Dermatologist Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Dermatologist email list built to your brief: medical, surgical and cosmetic dermatologists plus practice owners, with verified business emails.",
+    label: "Dermatologist email list",
+    serviceName: "Dermatologist email list",
+    audience: "Skincare, aesthetics, device, pharma and practice services companies selling to dermatology practices",
+  },
+  hero: {
+    title: "dermatologist email list",
+    accent: "medical, surgical and cosmetic dermatology",
+    intro:
+      "A dermatologist email list from Clean Rows gives you medical dermatologists, Mohs surgeons, cosmetic dermatologists and dermatology practice owners at the private practices, groups and hospital clinics you choose. Each row has a verified business email, LinkedIn URLs and practice details. We build it to the focus areas, roles and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 dermatologist contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "dermatologists_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["DE", "Dermatologist"],
+      ["MS", "Mohs Surgeon"],
+      ["PO", "Dermatology Practice Owner"],
+    ],
+    chips: ["Business emails only", "Medical or cosmetic"],
+  },
+  sample: { heading: "Sample rows from a dermatologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every dermatologist contact list",
+    intro: fieldsIntro,
+    titleExample: "Mohs Surgeon",
+    titleNote: "Every row, checked against your dermatology title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which dermatology titles a dermatologist email list can cover",
+    intro:
+      "Dermatology splits into medical care for skin disease, skin cancer surgery and cosmetic work. Many practices do all three, while some focus on aesthetics only. Practice owners and administrators often choose equipment, software and suppliers. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Dermatologist, Medical Dermatologist", "Treats skin, hair and nail conditions", "You sell treatments, diagnostics or skincare"],
+      ["Mohs Surgeon, Dermatologic Surgeon", "Removes skin cancers in surgery", "You sell surgical tools or lab services"],
+      ["Cosmetic Dermatologist", "Performs aesthetic treatments", "You sell lasers, injectables or aesthetic devices"],
+      ["Pediatric Dermatologist", "Treats children's skin conditions", "Your offer suits pediatric care"],
+      ["Practice Owner, Managing Partner", "Owns or runs a dermatology practice", "You sell software, marketing or financing"],
+      ["Practice Administrator", "Runs operations at a practice or group", "You sell scheduling, billing or supplies"],
+    ],
+    closing:
+      "Tell us whether you want medical, surgical or cosmetic focus and whether owners count as their own group. Each row is labeled by role.",
+  },
+  count: {
+    heading: "How many dermatologist contacts can you get?",
+    p1: "We do not sell a fixed file of dermatologists, so there is no standard size. Focus area changes the count most. Mohs surgeons and pediatric dermatologists are small groups, while general dermatologists make up most of the field.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "DERMATOLOGY LISTS",
+    heading: "A dermatology email list for aesthetics, device and practice services teams",
+    paragraphs: [
+      "Laser and aesthetic device makers reach cosmetic dermatologists and the owners who approve equipment. Skincare and pharma teams reach medical dermatologists.",
+      "Practice software, marketing agencies and patient financing firms reach owners and administrators. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to cosmetic surgeons as well? See the [plastic surgeons email list](/lists/plastic-surgeons-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Dermatology filters you set",
+    rows: [
+      ["Focus", "Medical, surgical, cosmetic or pediatric dermatology"],
+      ["Practice type", "Solo practices, dermatology groups or hospital clinics"],
+      ["Role", "Dermatologists, Mohs surgeons, practice owners or administrators"],
+      ["Organization size", "Single offices or multi site groups, set by employee band"],
+      ["Location", "The areas the practices serve"],
+      ["Exclusions", "Current customers, open deals or groups to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each dermatologist list is built",
+    steps: builtSteps(["Brief", "You send the focus areas, practice types, roles and locations you want, plus any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Dermatologist email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 dermatologist contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt dermatologist database or a list built to your brief",
+    intro: "Dermatologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every dermatologist in a broad area. When your device only fits cosmetic practices, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a dermatologist email list",
+    rows: [
+      ["Aesthetic device makers", "Reach cosmetic dermatologists and owners."],
+      ["Skincare and pharma teams", "Reach medical dermatologists."],
+      ["Practice software firms", "Reach administrators. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Marketing agencies", "Reach practice owners. See [lead lists for agencies](/for/agencies)."],
+    ],
+    tipsHeading: "How to get replies from dermatologists",
+    tips: [
+      "Name their focus in the first line: medical or cosmetic.",
+      "Lead with patient bookings, chair time or one procedure you support.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a dermatologist email list?", "A dermatologist email list is a file of dermatologists and dermatology practice leaders with names, titles, verified business emails and practice details. Aesthetic, pharma and practice services companies use it for outreach. Clean Rows builds each list fresh to the focus areas and roles you choose."],
+    ["Can I target cosmetic dermatology practices only?", "Yes, where the practice lists cosmetic services on its own website. Set cosmetic as the focus and we leave medical only practices out."],
+    ["Do you include med spa owners?", "Only if you ask. Med spas are a different business from dermatology practices, so we add them as a separate rule and label them in the file."],
+    ["Do you verify medical licenses?", "No. We match each dermatologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
+    ["How much does a dermatologist email list cost?", "10,000 dermatologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a dermatologist email list sample built to your brief",
+    body: "Send the focus areas, roles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to cosmetic surgeons? Try the [plastic surgeons email list](/lists/plastic-surgeons-email-list) instead. Selling to doctors across specialties? See the [physicians email list](/lists/physicians-email-list).",
+  },
+  preview: {
+    heading: "How a dermatologist list row is laid out",
+    fileName: "dermatologists_email_list.csv",
+    rows: [
+      ["GG", "G•••• G•••••", "Dermatologist · Group practice", "g•••••@••••••.com"],
+      ["VM", "V•••• M•••••", "Mohs Surgeon · Private practice", "v•••••@••••••.com"],
+      ["ER", "E•••• R•••••", "Cosmetic Dermatologist · Aesthetic practice", "e•••••@••••••.com"],
+      ["CP", "C•••• P•••••", "Pediatric Dermatologist · Children's hospital", "c•••••@••••••.com"],
+      ["NT", "N•••• T•••••", "Practice Administrator · Dermatology group", "n•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-derm-type",
+      kicker: "BY PRACTICE TYPE",
+      heading: "Which dermatology roles to ask for by practice type",
+      intro: "The buyer changes with the practice type. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Practice type", "Roles to start with"],
+      rows: [
+        ["Solo practices", "Practice Owners who see patients"],
+        ["Dermatology groups", "Managing Partners and Practice Administrators"],
+        ["Cosmetic practices", "Cosmetic Dermatologists and Owners"],
+        ["Hospital clinics", "Department chairs and Dermatologists"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-derm-focus",
+      kicker: "BY FOCUS",
+      heading: "Dermatologist email lists by focus",
+      intro: "We match each dermatologist by the focus in their title or on their practice website.",
+      subheading: "Dermatology focus areas you can brief",
+      columns: ["Focus", "What they do", "What to say in your brief"],
+      rows: [
+        ["Medical dermatology", "Treats skin disease", "Practice size and location"],
+        ["Mohs surgery", "Skin cancer surgery", "Whether all surgeons count"],
+        ["Cosmetic dermatology", "Aesthetic treatments", "Whether med spas count"],
+        ["Pediatric dermatology", "Children's skin care", "Hospital or practice setting"],
+      ],
+      close: ["Many dermatologists cover more than one focus, so tell us how to treat them. You can add practice type, location and size to any focus."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Device makers, skincare firms, software vendors and agencies can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer dermatologists", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Aesthetic device makers", "Lasers and energy devices", "Cosmetic Dermatologists", "Practice type"],
+      ["Skincare and pharma", "Treatments and products", "Medical Dermatologists", "Location"],
+      ["Practice software firms", "Scheduling and records", "Practice Administrators", "Group size"],
+      ["Marketing agencies", "Patient acquisition", "Practice Owners", "Location"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for agencies](/for/agencies) or the [healthcare email list](/lists/healthcare-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Dermatologist email list",
+    "Dermatologist email lists built fresh to the buyer's brief by focus, practice type, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/dermatologists-email-list`,
+    "Growth: 10,000 dermatologist contacts"
+  ),
+  related: [
+    ["/lists/plastic-surgeons-email-list", "Plastic surgeons", "Plastic and cosmetic surgeons and practice owners."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+    ["/lists/pediatricians-email-list", "Pediatricians", "Pediatricians and children's practice owners."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Neurologist email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "neurologists",
+  slug: "neurologists-email-list",
+  meta: {
+    title: "Neurologist Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Neurologist email list built to your brief: general and subspecialty neurologists plus neurology practice leaders, with verified business emails.",
+    label: "Neurologist email list",
+    serviceName: "Neurologist email list",
+    audience: "Pharma, device, diagnostics and software companies selling to neurology practices and departments",
+  },
+  hero: {
+    title: "neurologist email list",
+    accent: "general and subspecialty neurology",
+    intro:
+      "A neurologist email list from Clean Rows gives you general neurologists, subspecialists such as epilepsy and stroke neurologists and neurology practice leaders at the practices, hospitals and neuroscience centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 neurologist contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "neurologists_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["NE", "Neurologist"],
+      ["EP", "Epileptologist"],
+      ["ND", "Neuroscience Center Director"],
+    ],
+    chips: ["Business emails only", "Neurology subspecialties"],
+  },
+  sample: { heading: "Sample rows from a neurologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every neurologist contact list",
+    intro: fieldsIntro,
+    titleExample: "Movement Disorders Neurologist",
+    titleNote: "Every row, checked against your neurology title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which neurology titles a neurologist email list can cover",
+    intro:
+      "Neurologists treat disorders of the brain, spinal cord and nerves. Many list a subspecialty such as epilepsy, stroke, headache, movement disorders or multiple sclerosis, which makes subspecialty the most useful filter for pharma and device teams. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Neurologist, General Neurologist", "Treats a wide range of nervous system disorders", "You sell broad neurology products or services"],
+      ["Epileptologist, Epilepsy Specialist", "Treats epilepsy and seizures", "You sell seizure treatments or monitoring"],
+      ["Stroke Neurologist, Vascular Neurologist", "Treats stroke", "You sell stroke care tools or programs"],
+      ["Movement Disorders Neurologist", "Treats Parkinson's disease and tremor", "You sell movement disorder treatments"],
+      ["Headache Specialist", "Treats migraine and headache", "You sell headache treatments"],
+      ["Neuroscience Center Director, Neurology Chair", "Leads a neurology program", "You sell to the program as a whole"],
+    ],
+    closing:
+      "Tell us which subspecialties count and whether program leaders belong in the file. Each row is labeled by subspecialty where the doctor names one.",
+  },
+  count: {
+    heading: "How many neurologist contacts can you get?",
+    p1: "We do not sell a fixed file of neurologists, so there is no standard size. Subspecialty changes the count most. Epileptologists and movement disorders neurologists are much smaller groups than general neurologists.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "NEUROLOGY LISTS",
+    heading: "A neurology email list for pharma, device and diagnostics teams",
+    paragraphs: [
+      "Pharma teams reach the subspecialists who treat the conditions their products address. Monitoring and diagnostics vendors reach epilepsy and sleep programs.",
+      "Stroke care software vendors reach vascular neurologists and neuroscience center directors. Practice services firms reach owners of private neurology practices. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to imaging teams who read brain scans? See the [radiologist email list](/lists/radiologists-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Neurology filters you set",
+    rows: [
+      ["Subspecialty", "General, epilepsy, stroke, movement disorders, headache, multiple sclerosis or neuromuscular"],
+      ["Care setting", "Private practices, hospitals or neuroscience centers"],
+      ["Role", "Neurologists, program directors or practice administrators"],
+      ["Organization size", "Solo practices or large systems, set by employee band"],
+      ["Location", "The areas the practices and centers serve"],
+      ["Exclusions", "Current customers, open deals or systems to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each neurologist list is built",
+    steps: builtSteps(["Brief", "You send the subspecialties, care settings, roles and locations you want, plus any centers to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Neurologist email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 neurologist contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt neurologist database or a list built to your brief",
+    intro: "Neurologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can work when you want every neurologist in a wide area. When your product only fits epilepsy programs, a list built to your brief keeps the file on target. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a neurologist email list",
+    rows: [
+      ["Neurology pharma teams", "Reach subspecialists by condition."],
+      ["Monitoring and diagnostics vendors", "Reach epilepsy and sleep programs."],
+      ["Stroke care software vendors", "Reach stroke neurologists. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Practice services firms", "Reach owners of private neurology practices."],
+    ],
+    tipsHeading: "How to get replies from neurologists",
+    tips: [
+      "Name their subspecialty in the first line.",
+      "Lead with diagnosis time, patient monitoring or one condition you help with.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a neurologist email list?", "A neurologist email list is a file of neurologists and neurology program leaders with names, titles, verified business emails and employer details. Pharma, device and diagnostics companies use it for outreach. Clean Rows builds each list fresh to the subspecialties and settings you choose."],
+    ["Can I filter by neurology subspecialty?", "Yes, where the doctor names it in their title or on their employer's website, such as epilepsy, stroke or movement disorders. You can add setting and location."],
+    ["Do you include neurosurgeons?", "Only if you ask. Neurosurgeons are surgeons rather than neurologists, so we add them as a separate title rule and label them in the file."],
+    ["Do you verify medical licenses?", "No. We match each neurologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
+    ["How much does a neurologist email list cost?", "10,000 neurologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a neurologist email list sample built to your brief",
+    body: "Send the subspecialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to imaging teams? See the [radiologist email list](/lists/radiologists-email-list). Selling to surgeons? See the [surgeons email list](/lists/surgeons-email-list).",
+  },
+  preview: {
+    heading: "How a neurologist list row is laid out",
+    fileName: "neurologists_email_list.csv",
+    rows: [
+      ["GE", "G•••• E•••••", "Neurologist · Private practice", "g•••••@••••••.com"],
+      ["DA", "D•••• A•••••", "Epileptologist · Epilepsy center", "d•••••@••••••.com"],
+      ["KV", "K•••• V•••••", "Stroke Neurologist · Hospital", "k•••••@••••••.com"],
+      ["KT", "K•••• T•••••", "Movement Disorders Neurologist · Academic center", "k•••••@••••••.com"],
+      ["MS", "M•••• S•••••", "Neuroscience Center Director · Health system", "m•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-neuro-setting",
+      kicker: "BY CARE SETTING",
+      heading: "Which neurology roles to ask for by care setting",
+      intro: "The buyer changes with the setting. Start from this map and adjust it to what you sell.",
+      columns: ["Care setting", "Roles to start with"],
+      rows: [
+        ["Private neurology practices", "Practice Owners and Neurologists"],
+        ["Hospitals", "Stroke Neurologists and department chairs"],
+        ["Neuroscience centers", "Center Directors and subspecialists"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-neuro-sub",
+      kicker: "BY SUBSPECIALTY",
+      heading: "Neurologist email lists by subspecialty",
+      intro: "We match each neurologist by the subspecialty in their title or on their employer's website.",
+      subheading: "Neurology subspecialties you can brief",
+      columns: ["Subspecialty", "What they treat", "What to say in your brief"],
+      rows: [
+        ["Epilepsy", "Seizure disorders", "Whether monitoring units count"],
+        ["Stroke", "Stroke and vascular disease", "Hospital settings"],
+        ["Movement disorders", "Parkinson's disease and tremor", "Practice or academic setting"],
+        ["Headache", "Migraine and headache", "Practice size"],
+        ["Multiple sclerosis", "MS and related conditions", "Whether MS centers count"],
+      ],
+      close: ["Some neurologists list two subspecialties, so tell us how to treat them. You can add setting, location and size to any subspecialty."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Pharma teams, diagnostics vendors, software firms and services firms can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer neurologists", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Neurology pharma", "Treatments by condition", "Subspecialists", "Subspecialty"],
+      ["Diagnostics vendors", "EEG and monitoring", "Epileptologists", "Care setting"],
+      ["Stroke software vendors", "Stroke workflow tools", "Stroke Neurologists", "Hospital type"],
+      ["Practice services firms", "Billing and staffing", "Practice Owners", "Practice size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Neurologist email list",
+    "Neurologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/neurologists-email-list`,
+    "Growth: 10,000 neurologist contacts"
+  ),
+  related: [
+    ["/lists/radiologists-email-list", "Radiologists", "Diagnostic and interventional radiologists."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+    ["/lists/surgeons-email-list", "Surgeons", "Surgeons by specialty and setting."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Pediatrician email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "pediatricians",
+  slug: "pediatricians-email-list",
+  meta: {
+    title: "Pediatrician Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Pediatrician email list built to your brief: general pediatricians, pediatric subspecialists and practice owners, with verified business emails.",
+    label: "Pediatrician email list",
+    serviceName: "Pediatrician email list",
+    audience: "Pharma, vaccine, device, software and services companies selling to pediatric practices and children's hospitals",
+  },
+  hero: {
+    title: "pediatrician email list",
+    accent: "general pediatrics and subspecialists",
+    intro:
+      "A pediatrician email list from Clean Rows gives you general pediatricians, pediatric subspecialists and pediatric practice owners at the practices, children's hospitals and clinics you choose. Teams that need a pediatricians email list for one subspecialty brief it the same way. Each row has a verified business email, LinkedIn URLs and practice details, delivered as a CSV or Google Sheet.",
+    proof: "10,000 pediatrician contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "pediatricians_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["PE", "Pediatrician"],
+      ["PC", "Pediatric Cardiologist"],
+      ["PO", "Pediatric Practice Owner"],
+    ],
+    chips: ["Business emails only", "Pediatric subspecialties"],
+  },
+  sample: { heading: "Sample rows from a pediatrician email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every pediatrician contact list",
+    intro: fieldsIntro,
+    titleExample: "Pediatric Hospitalist",
+    titleNote: "Every row, checked against your pediatrics title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which pediatric titles a pediatrician email list can cover",
+    intro:
+      "Pediatricians care for infants, children and teens. Most work in general pediatrics at private or group practices, while subspecialists such as pediatric cardiologists or neonatologists often work at children's hospitals. Practice owners and administrators usually choose software and suppliers. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Pediatrician, General Pediatrician", "Provides primary care for children", "You sell vaccines, devices or practice tools"],
+      ["Neonatologist", "Cares for newborns in intensive care", "You sell neonatal products"],
+      ["Pediatric Cardiologist, Pediatric Neurologist", "Treats children in one specialty", "Your offer fits one specialty"],
+      ["Pediatric Hospitalist", "Cares for children admitted to hospital", "You sell inpatient tools or programs"],
+      ["Pediatric Practice Owner, Managing Partner", "Owns or runs a pediatric practice", "You sell software, marketing or services"],
+      ["Practice Administrator", "Runs practice operations", "You sell scheduling, billing or supplies"],
+    ],
+    closing:
+      "Tell us whether you want general pediatrics, subspecialists or both. Each row is labeled by role and setting.",
+  },
+  count: {
+    heading: "How many pediatrician contacts can you get?",
+    p1: "We do not sell a fixed file of pediatricians, so there is no standard size. Specialty and setting change the count most. General pediatricians make up most of the field, while neonatologists and other subspecialists are smaller groups.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "PEDIATRIC LISTS",
+    heading: "A pediatricians email list for pharma, device and practice services teams",
+    paragraphs: [
+      "Vaccine and pharma teams reach general pediatricians. Neonatal device makers reach neonatologists and children's hospital leaders.",
+      "Practice software, telehealth and billing firms reach owners and administrators of pediatric practices. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to family doctors as well? See the [general practitioners email list](/lists/general-practitioners-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+    ],
+  },
+  filters: {
+    heading: "Pediatric practice filters you set",
+    rows: [
+      ["Specialty", "General pediatrics, neonatology or a pediatric subspecialty"],
+      ["Care setting", "Private practices, group practices or children's hospitals"],
+      ["Role", "Pediatricians, practice owners or administrators"],
+      ["Organization size", "Solo practices or large groups, set by employee band"],
+      ["Location", "The areas the practices serve"],
+      ["Exclusions", "Current customers, open deals or groups to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each pediatrician list is built",
+    steps: builtSteps(["Brief", "You send the specialties, care settings, roles and locations you want, plus any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Pediatrician email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 pediatrician contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt pediatrician database or a list built to your brief",
+    intro: "Pediatrician contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every pediatrician in a broad area. When your product only fits neonatal units, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a pediatrician email list",
+    rows: [
+      ["Vaccine and pharma teams", "Reach general pediatricians."],
+      ["Neonatal device makers", "Reach neonatologists and children's hospitals."],
+      ["Practice software firms", "Reach owners and administrators. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Telehealth providers", "Reach pediatric group leaders."],
+    ],
+    tipsHeading: "How to get replies from pediatricians",
+    tips: [
+      "Name their practice type in the first line.",
+      "Lead with visit time, parent follow up or one workflow you simplify.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a pediatrician email list?", "A pediatrician email list is a file of pediatricians and pediatric practice leaders with names, titles, verified business emails and practice details. Pharma, device and practice services companies use it for outreach. Clean Rows builds each list fresh to the specialties and settings you choose."],
+    ["Can I order pediatric subspecialists only?", "Yes. Name the subspecialties, such as pediatric cardiology or neonatology. We leave general pediatricians out."],
+    ["Can I target independent pediatric practices?", "Yes. Set the care setting to private and group practices and we leave children's hospitals out. You can name groups to exclude as well."],
+    ["Do you verify medical licenses?", "No. We match each pediatrician by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
+    ["How much does a pediatrician email list cost?", "10,000 pediatrician contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a pediatrician email list sample built to your brief",
+    body: "Send the specialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to family doctors? Try the [general practitioners email list](/lists/general-practitioners-email-list) instead. Selling to children's hearing care? See the [audiologist email list](/lists/audiologists-email-list).",
+  },
+  preview: {
+    heading: "How a pediatrician list row is laid out",
+    fileName: "pediatricians_email_list.csv",
+    rows: [
+      ["VA", "V•••• A•••••", "Pediatrician · Group practice", "v•••••@••••••.com"],
+      ["DY", "D•••• Y•••••", "Neonatologist · Children's hospital", "d•••••@••••••.com"],
+      ["KH", "K•••• H•••••", "Pediatric Cardiologist · Academic center", "k•••••@••••••.com"],
+      ["YN", "Y•••• N•••••", "Pediatric Practice Owner · Private practice", "y•••••@••••••.com"],
+      ["MP", "M•••• P•••••", "Practice Administrator · Pediatric group", "m•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-peds-setting",
+      kicker: "BY CARE SETTING",
+      heading: "Which pediatric roles to ask for by care setting",
+      intro: "The buyer depends on the setting. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Care setting", "Roles to start with"],
+      rows: [
+        ["Private practices", "Practice Owners and Pediatricians"],
+        ["Pediatric groups", "Managing Partners and Practice Administrators"],
+        ["Children's hospitals", "Department chairs, Hospitalists and subspecialists"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-peds-spec",
+      kicker: "BY SPECIALTY",
+      heading: "Pediatrician email lists by specialty",
+      intro: "We match each doctor by the specialty in their title or on their employer's website.",
+      subheading: "Pediatric specialties you can brief",
+      columns: ["Specialty", "What they do", "What to say in your brief"],
+      rows: [
+        ["General pediatrics", "Primary care for children", "Practice size and location"],
+        ["Neonatology", "Newborn intensive care", "Hospital types"],
+        ["Pediatric cardiology", "Children's heart care", "Hospital or practice setting"],
+        ["Pediatric hospital medicine", "Inpatient care", "Hospital types"],
+      ],
+      close: ["Tell us how to treat doctors who list two specialties. You can add setting, location and size to any specialty."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Pharma teams, device makers, software firms and telehealth providers can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer pediatricians", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Vaccine and pharma teams", "Vaccines and treatments", "General Pediatricians", "Location"],
+      ["Neonatal device makers", "Newborn care devices", "Neonatologists", "Hospital type"],
+      ["Practice software firms", "Records and scheduling", "Practice Administrators", "Group size"],
+      ["Telehealth providers", "Virtual visits", "Practice Owners", "Practice size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Pediatrician email list",
+    "Pediatrician email lists built fresh to the buyer's brief by specialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/pediatricians-email-list`,
+    "Growth: 10,000 pediatrician contacts"
+  ),
+  related: [
+    ["/lists/general-practitioners-email-list", "General practitioners", "Family doctors and primary care physicians."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+    ["/lists/dermatologists-email-list", "Dermatologists", "Medical and cosmetic dermatologists."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Radiologist email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "radiologists",
+  slug: "radiologists-email-list",
+  meta: {
+    title: "Radiologist Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Radiologist email list built to your brief: diagnostic and interventional radiologists plus imaging center leaders, with verified business emails.",
+    label: "Radiologist email list",
+    serviceName: "Radiologist email list",
+    audience: "Imaging equipment, AI software, teleradiology and services companies selling to radiology groups and imaging centers",
+  },
+  hero: {
+    title: "radiologist email list",
+    accent: "diagnostic, interventional and imaging leaders",
+    intro:
+      "A radiologist email list from Clean Rows gives you diagnostic radiologists, interventional radiologists, radiology group leaders and imaging center directors at the groups, hospitals and imaging centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 radiologist contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "radiologists_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["DR", "Diagnostic Radiologist"],
+      ["IR", "Interventional Radiologist"],
+      ["IC", "Imaging Center Director"],
+    ],
+    chips: ["Business emails only", "Imaging settings"],
+  },
+  sample: { heading: "Sample rows from a radiologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every radiologist contact list",
+    intro: fieldsIntro,
+    titleExample: "Neuroradiologist",
+    titleNote: "Every row, checked against your radiology title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which imaging titles a radiologist email list can cover",
+    intro:
+      "Radiologists read medical images and many work for radiology groups that serve several hospitals. Interventional radiologists also treat patients with image guided procedures. Equipment and software decisions often sit with a group leader, a chair of radiology or an imaging center director. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Diagnostic Radiologist", "Reads imaging studies", "You sell reading software or AI tools"],
+      ["Interventional Radiologist", "Performs image guided procedures", "You sell devices for procedures"],
+      ["Neuroradiologist, Breast Imaging Radiologist", "Reads images in one area", "Your offer fits one subspecialty"],
+      ["Chair of Radiology, Radiology Group President", "Leads a department or group", "You sell to the group as a whole"],
+      ["Imaging Center Director, Imaging Administrator", "Runs an imaging center or department", "You sell equipment, service or scheduling"],
+      ["Teleradiologist", "Reads images remotely", "You sell remote reading tools"],
+    ],
+    closing:
+      "Tell us whether you want reading radiologists, leaders or both. Each row is labeled by role and setting.",
+  },
+  count: {
+    heading: "How many radiologist contacts can you get?",
+    p1: "We do not sell a fixed file of radiologists, so there is no standard size. Setting and subspecialty change the count most. Radiology groups list their radiologists openly, while hospital departments may only name the chair.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "RADIOLOGY LISTS",
+    heading: "A radiology email list for imaging equipment, AI software and teleradiology teams",
+    paragraphs: [
+      "Imaging AI and reading software vendors reach diagnostic radiologists and group leaders. Equipment makers and service firms reach imaging center directors and administrators.",
+      "Interventional device makers reach interventional radiologists. Teleradiology firms reach groups that need reading capacity. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to cancer care teams who order scans? See the [oncologist email list](/lists/oncologists-email-list). Selling to heart imaging? See the [cardiologist email list](/lists/cardiologists-email-list).",
+    ],
+  },
+  filters: {
+    heading: "Radiology filters you set",
+    rows: [
+      ["Subspecialty", "Diagnostic, interventional, neuro, breast, musculoskeletal or pediatric radiology"],
+      ["Care setting", "Radiology groups, hospital departments, imaging centers or teleradiology firms"],
+      ["Role", "Radiologists, group leaders or imaging center directors"],
+      ["Organization size", "Small groups or large networks, set by employee band"],
+      ["Location", "The areas the groups and centers serve"],
+      ["Exclusions", "Current customers, open deals or networks to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each radiologist list is built",
+    steps: builtSteps(["Brief", "You send the subspecialties, care settings, roles and locations you want, plus any groups to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Radiologist email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 radiologist contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt radiologist database or a list built to your brief",
+    intro: "Radiologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can work when you want every radiologist in a wide area. When your product only fits imaging center directors, a list built to your brief keeps the file on target. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a radiologist email list",
+    rows: [
+      ["Imaging AI and software vendors", "Reach diagnostic radiologists and group leaders. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Equipment makers and service firms", "Reach imaging center directors."],
+      ["Interventional device makers", "Reach interventional radiologists."],
+      ["Teleradiology firms", "Reach radiology group presidents."],
+    ],
+    tipsHeading: "How to get replies from radiologists",
+    tips: [
+      "Name their setting in the first line: group, hospital or imaging center.",
+      "Lead with reading time, report turnaround or scanner uptime.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a radiologist email list?", "A radiologist email list is a file of radiologists and imaging leaders with names, titles, verified business emails and employer details. Imaging equipment, software and teleradiology companies use it for outreach. Clean Rows builds each list fresh to the subspecialties and settings you choose."],
+    ["Can I target interventional radiologists only?", "Yes. Set interventional radiology as the only subspecialty and we leave diagnostic radiologists out. You can add setting and location."],
+    ["Do you include radiologic technologists?", "Only if you ask. Technologists run the scanners rather than read the images, so we add them as a separate title rule and label them in the file."],
+    ["Do you verify medical licenses?", "No. We match each radiologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
+    ["How much does a radiologist email list cost?", "10,000 radiologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a radiologist email list sample built to your brief",
+    body: "Send the subspecialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to cancer care? See the [oncologist email list](/lists/oncologists-email-list). Selling to hospital buyers? See the [hospital procurement email list](/lists/hospital-procurement-email-list).",
+  },
+  preview: {
+    heading: "How a radiologist list row is laid out",
+    fileName: "radiologists_email_list.csv",
+    rows: [
+      ["NT", "N•••• T•••••", "Diagnostic Radiologist · Radiology group", "n•••••@••••••.com"],
+      ["CK", "C•••• K•••••", "Interventional Radiologist · Hospital", "c•••••@••••••.com"],
+      ["WJ", "W•••• J•••••", "Neuroradiologist · Academic center", "w•••••@••••••.com"],
+      ["KN", "K•••• N•••••", "Imaging Center Director · Outpatient imaging", "k•••••@••••••.com"],
+      ["JJ", "J•••• J•••••", "Radiology Group President · Multi site group", "j•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-rad-setting",
+      kicker: "BY CARE SETTING",
+      heading: "Which radiology roles to ask for by care setting",
+      intro: "The decision maker changes with the setting. Start from this map and adjust it to what you sell.",
+      columns: ["Care setting", "Roles to start with"],
+      rows: [
+        ["Radiology groups", "Group Presidents and Diagnostic Radiologists"],
+        ["Hospital departments", "Chairs of Radiology and Imaging Administrators"],
+        ["Imaging centers", "Imaging Center Directors"],
+        ["Teleradiology firms", "Medical Directors and Teleradiologists"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-rad-sub",
+      kicker: "BY SUBSPECIALTY",
+      heading: "Radiologist email lists by subspecialty",
+      intro: "We match each radiologist by the subspecialty in their title or on their group's website.",
+      subheading: "Radiology subspecialties you can brief",
+      columns: ["Subspecialty", "What they read or do", "What to say in your brief"],
+      rows: [
+        ["Neuroradiology", "Brain and spine imaging", "Group or hospital setting"],
+        ["Breast imaging", "Mammography and breast imaging", "Imaging center focus"],
+        ["Musculoskeletal", "Bone and joint imaging", "Practice size"],
+        ["Interventional", "Image guided procedures", "Hospital types"],
+        ["Pediatric radiology", "Children's imaging", "Children's hospitals only or all"],
+      ],
+      close: ["Many radiologists read across several areas, so tell us how to treat them. You can add setting, location and size to any subspecialty."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Software vendors, equipment makers, device makers and teleradiology firms can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer radiologists", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Imaging AI vendors", "Reading and triage tools", "Diagnostic Radiologists", "Group size"],
+      ["Equipment makers", "Scanners and service", "Imaging Center Directors", "Care setting"],
+      ["Interventional device makers", "Procedure devices", "Interventional Radiologists", "Hospital type"],
+      ["Teleradiology firms", "Reading capacity", "Group Presidents", "Location"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Radiologist email list",
+    "Radiologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/radiologists-email-list`,
+    "Growth: 10,000 radiologist contacts"
+  ),
+  related: [
+    ["/lists/oncologists-email-list", "Oncologists", "Medical, radiation and surgical oncologists."],
+    ["/lists/cardiologists-email-list", "Cardiologists", "General and subspecialty cardiologists."],
+    ["/lists/hospital-procurement-email-list", "Hospital procurement", "Purchasing, supply chain and materials leaders."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Cardiologist email list (recruiters template, healthcare copy rules)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "cardiologists",
+  slug: "cardiologists-email-list",
+  meta: {
+    title: "Cardiologist Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Cardiologist email list built to your brief: general, interventional and electrophysiology cardiologists plus heart program leaders. Paid once.",
+    label: "Cardiologist email list",
+    serviceName: "Cardiologist email list",
+    audience: "Cardiac device, pharma, diagnostics and software companies selling to cardiology practices and heart programs",
+  },
+  hero: {
+    title: "cardiologist email list",
+    accent: "general, interventional and electrophysiology",
+    intro:
+      "A cardiologist email list from Clean Rows gives you general cardiologists, interventional cardiologists, electrophysiologists and heart program leaders at the practices, hospitals and heart centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 cardiologist contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "cardiologists_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["IC", "Interventional Cardiologist"],
+      ["EP", "Electrophysiologist"],
+      ["HD", "Heart Center Director"],
+    ],
+    chips: ["Business emails only", "Cardiology subspecialties"],
+  },
+  sample: { heading: "Sample rows from a cardiologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every cardiologist contact list",
+    intro: fieldsIntro,
+    titleExample: "Cardiac Electrophysiologist",
+    titleNote: "Every row, checked against your cardiology title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which cardiology titles a cardiologist email list can cover",
+    intro:
+      "Cardiologists treat the heart and blood vessels. General cardiologists see patients in clinic, interventional cardiologists perform catheter procedures and electrophysiologists treat heart rhythm problems. Heart centers often have a program director who decides on equipment and software. You choose the titles and we agree the title map before research starts.",
+    rows: [
+      ["Cardiologist, General Cardiologist", "Diagnoses and treats heart disease", "You sell diagnostics, drugs or monitoring"],
+      ["Interventional Cardiologist", "Performs catheter procedures", "You sell stents, catheters or lab equipment"],
+      ["Cardiac Electrophysiologist", "Treats heart rhythm problems", "You sell rhythm devices or mapping systems"],
+      ["Heart Failure Cardiologist", "Treats advanced heart failure", "You sell heart failure therapies or monitoring"],
+      ["Heart Center Director, Chief of Cardiology", "Leads a heart program", "You sell to the program as a whole"],
+      ["Cardiology Practice Administrator", "Runs a cardiology practice", "You sell billing, scheduling or staffing"],
+    ],
+    closing:
+      "Tell us which subspecialties count and whether program leaders belong in the file. Each row is labeled by subspecialty where the doctor names one.",
+  },
+  count: {
+    heading: "How many cardiologist contacts can you get?",
+    p1: "We do not sell a fixed file of cardiologists, so there is no standard size. Subspecialty changes the count most. Electrophysiologists and heart failure specialists are smaller groups than general cardiologists.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "CARDIOLOGY LISTS",
+    heading: "A cardiology email list for device, pharma and remote monitoring teams",
+    paragraphs: [
+      "Cardiac device makers reach interventional cardiologists and electrophysiologists. Remote monitoring and diagnostics vendors reach general cardiologists and heart failure programs.",
+      "Pharma teams reach the cardiologists who treat the conditions their products address. Practice services firms reach administrators of private cardiology groups. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to imaging teams who read heart scans? See the [radiologist email list](/lists/radiologists-email-list). Selling to surgeons? See the [surgeons email list](/lists/surgeons-email-list).",
+    ],
+  },
+  filters: {
+    heading: "Cardiology filters you set",
+    rows: [
+      ["Subspecialty", "General, interventional, electrophysiology, heart failure or imaging cardiology"],
+      ["Care setting", "Private practices, hospital programs or heart centers"],
+      ["Role", "Cardiologists, program directors or practice administrators"],
+      ["Organization size", "Small groups or large systems, set by employee band"],
+      ["Location", "The areas the practices and centers serve"],
+      ["Exclusions", "Current customers, open deals or systems to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each cardiologist list is built",
+    steps: builtSteps(["Brief", "You send the subspecialties, care settings, roles and locations you want, plus any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Cardiologist email list pricing",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order 10,000 cardiologist contacts",
+  },
+  prebuilt: {
+    heading: "Prebuilt cardiologist database or a list built to your brief",
+    intro: "Cardiologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt database can be enough when you want every cardiologist in a broad area. When your device only fits electrophysiology labs, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a cardiologist email list",
+    rows: [
+      ["Cardiac device makers", "Reach interventional cardiologists and electrophysiologists."],
+      ["Remote monitoring vendors", "Reach general cardiologists and heart failure programs."],
+      ["Cardiology pharma teams", "Reach cardiologists by condition."],
+      ["Practice services firms", "Reach practice administrators. See [lead lists for SaaS sales teams](/for/saas)."],
+    ],
+    tipsHeading: "How to get replies from cardiologists",
+    tips: [
+      "Name their subspecialty in the first line.",
+      "Lead with procedure time, patient monitoring or one result you improve.",
+      "Keep it short.",
+      "Make one clear ask.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a cardiologist email list?", "A cardiologist email list is a file of cardiologists and heart program leaders with names, titles, verified business emails and employer details. Device, pharma and diagnostics companies use it for outreach. Clean Rows builds each list fresh to the subspecialties and settings you choose."],
+    ["Can I target electrophysiologists only?", "Yes. Set electrophysiology as the only subspecialty and we leave other cardiologists out. You can add setting and location."],
+    ["Do you include cardiac surgeons?", "Only if you ask. Cardiac surgeons are surgeons rather than cardiologists, so we add them as a separate title rule and label them in the file."],
+    ["Do you verify medical licenses?", "No. We match each cardiologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
+    ["How much does a cardiologist email list cost?", "10,000 cardiologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+  ],
+  closing: {
+    heading: "Get a cardiologist email list sample built to your brief",
+    body: "Send the subspecialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to imaging teams? See the [radiologist email list](/lists/radiologists-email-list). Selling to surgeons? See the [surgeons email list](/lists/surgeons-email-list).",
+  },
+  preview: {
+    heading: "How a cardiologist list row is laid out",
+    fileName: "cardiologists_email_list.csv",
+    rows: [
+      ["LV", "L•••• V•••••", "Interventional Cardiologist · Hospital", "l•••••@••••••.com"],
+      ["CT", "C•••• T•••••", "Cardiac Electrophysiologist · Heart center", "c•••••@••••••.com"],
+      ["CT", "C•••• T•••••", "Cardiologist · Private practice", "c•••••@••••••.com"],
+      ["CB", "C•••• B•••••", "Heart Center Director · Health system", "c•••••@••••••.com"],
+      ["KT", "K•••• T•••••", "Cardiology Practice Administrator · Cardiology group", "k•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-card-setting",
+      kicker: "BY CARE SETTING",
+      heading: "Which cardiology roles to ask for by care setting",
+      intro: "The buyer changes with the setting. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Care setting", "Roles to start with"],
+      rows: [
+        ["Private cardiology groups", "Practice Owners and Practice Administrators"],
+        ["Hospital programs", "Chiefs of Cardiology and Interventional Cardiologists"],
+        ["Heart centers", "Heart Center Directors and Electrophysiologists"],
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-card-sub",
+      kicker: "BY SUBSPECIALTY",
+      heading: "Cardiologist email lists by subspecialty",
+      intro: "We match each cardiologist by the subspecialty in their title or on their employer's website.",
+      subheading: "Cardiology subspecialties you can brief",
+      columns: ["Subspecialty", "What they do", "What to say in your brief"],
+      rows: [
+        ["General cardiology", "Clinic based heart care", "Practice size and location"],
+        ["Interventional", "Catheter procedures", "Hospital types"],
+        ["Electrophysiology", "Heart rhythm care", "Whether lab directors count"],
+        ["Heart failure", "Advanced heart failure care", "Program types"],
+        ["Cardiac imaging", "Echo and cardiac imaging", "Setting"],
+      ],
+      close: ["Some cardiologists list two subspecialties, so tell us how to treat them. You can add setting, location and size to any subspecialty."],
+    },
+  ],
+  useCasesTable: {
+    intro: "Device makers, monitoring vendors, pharma teams and services firms can brief the same kind of list with different roles and filters.",
+    columns: ["Buyer type", "What you offer cardiologists", "Roles to put in your brief", "Filters that matter"],
+    rows: [
+      ["Cardiac device makers", "Stents, rhythm devices and mapping", "Interventional Cardiologists and Electrophysiologists", "Hospital type"],
+      ["Remote monitoring vendors", "Monitoring programs", "General Cardiologists", "Practice size"],
+      ["Cardiology pharma", "Treatments by condition", "Cardiologists by subspecialty", "Subspecialty"],
+      ["Practice services firms", "Billing and staffing", "Practice Administrators", "Group size"],
+    ],
+    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
+  },
+  serviceSchema: serviceSchema(
+    "Cardiologist email list",
+    "Cardiologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/cardiologists-email-list`,
+    "Growth: 10,000 cardiologist contacts"
+  ),
+  related: [
+    ["/lists/radiologists-email-list", "Radiologists", "Diagnostic and interventional radiologists."],
+    ["/lists/surgeons-email-list", "Surgeons", "Surgeons by specialty and setting."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+  ],
+});
