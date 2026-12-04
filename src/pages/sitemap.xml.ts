@@ -1,5 +1,11 @@
 import type { APIRoute } from "astro";
 import { getPosts, isoDate } from "../lib/blog";
+// Last content change per route, from git. Regenerate with
+// `node scripts/lastmod.mjs` (the build runs it when full history exists).
+import lastmod from "../data/lastmod.json";
+
+const contentDate = (route: string) => (lastmod as Record<string, string | null>)[route] ?? undefined;
+const newest = (...dates: (string | undefined)[]) => dates.filter(Boolean).sort().at(-1);
 
 // Every static .astro page becomes a sitemap entry, so new pages are listed
 // automatically. Blog posts come from the content collection (drafts excluded).
@@ -13,12 +19,12 @@ export const GET: APIRoute = async ({ site }) => {
     .map((file) => file.replace(/^\.\//, "/").replace(/\.astro$/, "").replace(/\/?index$/, "") || "/")
     .filter((route) => route !== "/blog" || posts.length > 0)
     .sort()
-    .map((route) => ({ loc: new URL(route, origin).href, lastmod: undefined as string | undefined }));
+    .map((route) => ({ loc: new URL(route, origin).href, lastmod: contentDate(route) }));
   const entries = [
     ...routes,
     ...posts.map((post) => ({
       loc: new URL(`/blog/${post.id}`, origin).href,
-      lastmod: isoDate(post.data.updatedDate ?? post.data.publishedDate),
+      lastmod: newest(isoDate(post.data.updatedDate ?? post.data.publishedDate), contentDate(`/blog/${post.id}`)),
     })),
   ]
     .map(({ loc, lastmod }) => `  <url><loc>${loc}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ""}</url>`)

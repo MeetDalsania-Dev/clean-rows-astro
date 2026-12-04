@@ -7,8 +7,9 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/build-markdown.mjs && node scripts/minify-output.mjs",
+    "build": "node scripts/lastmod.mjs && astro build && node scripts/build-markdown.mjs && node scripts/minify-output.mjs",
     "preview": "astro preview",
+    "lastmod": "node scripts/lastmod.mjs",
     "indexnow": "node indexnow.mjs",
     "astro": "astro"
   },
