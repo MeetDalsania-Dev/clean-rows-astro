@@ -15,7 +15,7 @@ const faqs = [
   ],
   [
     "What does custom B2B list building include?",
-    "A finished list built to your brief: name, exact job title, company, domain, verified business email, LinkedIn URLs, company details and mobiles where found, in 10 standard field groups. Every email passes two verification tools and a person reviews the list before delivery.",
+    "A finished list built to your brief: name, exact job title, company, domain, verified business email, company details, plus LinkedIn URLs and mobiles where found, in 10 standard field groups. Every email passes two verification tools and a person reviews the list before delivery.",
   ],
   [
     "How is a built list different from a database export?",
@@ -27,7 +27,7 @@ const faqs = [
   ],
   [
     "What does 10,000 contacts for $199 include?",
-    "The 10,000 contact package is one time, $19.90 per 1,000 contacts, delivered in 24 hours. Every row carries the standard fields: name, exact job title, company, domain, verified business email, mobile where public sources show one, company phone, personal and company LinkedIn, company size, industry and location. If the list misses the agreed brief, we rebuild it free or refund you.",
+    "The 10,000 contact package is one time, $19.90 per 1,000 contacts, delivered in 24 hours. Every row carries the standard fields: name, exact job title, company, domain, verified business email, mobile where public sources show one, company phone, personal and company LinkedIn where found, company size, industry and location. If the list misses the agreed brief, we rebuild it free or refund you.",
   ],
   [
     "How long does a list take?",
@@ -101,8 +101,8 @@ const fieldRows: [string, string, string][] = [
   ["Verified business email", "Work email checked with two verification tools. No personal emails", "Every row"],
   ["Mobile", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows, marked per row"],
   ["Company HQ phone", "The main company number, a second route when no mobile is found", "Every row"],
-  ["Personal LinkedIn URL", "The leader's own profile, for research and LinkedIn outreach", "Where public"],
-  ["Company LinkedIn URL", "The company page, for a quick read on headcount and hiring", "Where public"],
+  ["Personal LinkedIn URL", "The person's own profile, for research and LinkedIn outreach", "Where found in public sources"],
+  ["Company LinkedIn URL", "The company page, for a quick read on headcount and hiring", "Where found in public sources"],
   ["Company size", "Employee range, matched to your brief", "Every row"],
   ["Industry", "The company's industry, matched to your brief", "Every row"],
   ["Location", "Location for each row, filtered to your brief", "Every row"],
@@ -144,7 +144,7 @@ const packageRows: [string, string, string, string, string][] = [
         { initials: "CE", title: "CEO" },
         { initials: "HR", title: "HR Director" },
       ],
-      chips: ["Verified emails", "LinkedIn profiles"],
+      chips: ["Verified emails", "LinkedIn where found"],
     }}
     strip={[
       { strong: "Two email checks", sub: "Every address passes two verification tools" },
@@ -172,7 +172,7 @@ const packageRows: [string, string, string, string, string][] = [
         <div>
           <h3 class="ed-subhead">The job, in one paragraph</h3>
           <p>
-            Most teams that need a list have three options: search a
+            A team that needs a list has three options: search a
             subscription database, build it in house or hand the work to a
             service. A data platform is software your team works inside every
             day. Building it yourself is real work, one person at a time,
@@ -513,7 +513,7 @@ const packageRows: [string, string, string, string, string][] = [
           <ul>
             <li>Hiring manager and employer lists, not candidate data</li>
             <li>Titles and seniority mapped to the roles you are hiring</li>
-            <li>LinkedIn profiles for every row, so outreach starts from a real profile</li>
+            <li>LinkedIn profiles where found in public sources, so outreach starts from a real profile</li>
           </ul>
         </article>
         <article>

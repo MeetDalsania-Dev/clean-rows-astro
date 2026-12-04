@@ -18,8 +18,7 @@ faqs:
   - question: What is the Gmail daily sending limit?
     answer: >-
       Google's Gmail help page says you may hit a sending limit if you send to
-      more than 500 recipients in one email or more than 500 emails in a day
-      from a personal account. Google Workspace accounts have their own
+      more than 500 recipients in one email or more than 500 emails in a day. Google Workspace accounts have their own
       limits, so check the current figure in Google's admin help.
   - question: What happens if I send more than 5,000 emails a day to Gmail?
     answer: >-
@@ -39,13 +38,13 @@ faqs:
       senders to keep the spam rate in Postmaster Tools below 0.1% and never
       reach 0.3%. Cut volume as soon as those numbers climb.
 ---
-How many emails per day per domain is safe for cold outreach? No mailbox provider publishes a cold email limit per domain. What they publish are account sending limits and rules for bulk senders. Most practitioners stay well under those limits: a few dozen cold emails per mailbox per day, spread across two or three mailboxes on each sending domain. That is practitioner guidance, not a provider rule, so set your own number from your bounce and spam rates.
+How many emails per day per domain is safe for cold outreach? No mailbox provider publishes a cold email limit per domain. What they publish are account sending limits and rules for bulk senders. Practitioner guidance often suggests a few dozen cold emails per mailbox per day, spread across two or three mailboxes on each sending domain. That is practitioner guidance, not a provider rule, so set your own number from your bounce and spam rates.
 
 {% takeaways %}
 - Providers publish account limits and bulk sender rules, not a cold email limit per domain.
-- A personal Gmail account may hit a limit above 500 emails sent in a day.
+- Gmail may limit you above 500 emails sent in a day.
 - Senders of more than 5,000 messages a day to Gmail accounts must meet extra rules.
-- Practitioners usually send far less than any limit: a few dozen cold emails per mailbox per day.
+- Practitioner guidance often suggests a few dozen cold emails per mailbox per day, far below any provider limit.
 - Your bounce and spam rates decide your real ceiling.
 {% /takeaways %}
 
@@ -53,9 +52,9 @@ How many emails per day per domain is safe for cold outreach? No mailbox provide
 
 There are two kinds of published numbers and neither one is a cold email quota.
 
-**Account sending limits.** These cap how much one account can send in a day. They exist to stop abuse and hitting one blocks sending for a while. Google's Gmail help page on [sending limits](https://support.google.com/mail/answer/22839?hl=en) says a personal Gmail account may see a limit message if you send to more than 500 recipients in a single email or send more than 500 emails in a day. It adds that you should be able to send again within 1 to 24 hours.
+**Account sending limits.** These cap how much one account can send in a day. They exist to stop abuse and hitting one blocks sending for a while. Google's Gmail help page on [sending limits](https://support.google.com/mail/answer/22839?hl=en) says Gmail may limit you if you send to more than 500 recipients in a single email or send more than 500 emails in a day. It adds that you should be able to send again within 1 to 24 hours.
 
-Google Workspace and Microsoft 365 accounts have their own per user limits. Both companies publish them in their admin documentation and update them from time to time. Check the current figure for your plan in your admin console before you plan a campaign around it. We do not quote those numbers here because we could not confirm the current versions for this post.
+Google Workspace and Microsoft 365 accounts have their own per user limits. Both companies publish them in their admin documentation and update them from time to time. Check the current figure for your plan in your admin console before you plan a campaign around it.
 
 **Bulk sender rules.** These set the standards a sender must meet to keep reaching the inbox. Google's [email sender guidelines](https://support.google.com/mail/answer/81126?hl=en) say that starting February 1, 2024, senders who send more than 5,000 messages per day to Gmail accounts must meet an extra set of requirements.
 
@@ -71,7 +70,8 @@ Google's sender guidelines apply to everyone who sends to Gmail, with stricter r
 | --- | --- | --- |
 | Authentication | SPF or DKIM | SPF, DKIM and DMARC |
 | From domain | | Aligned with the SPF or DKIM domain |
-| Spam rate in Postmaster Tools | Below 0.3% | Below 0.1%, never 0.3% or higher |
+| Spam rate in Postmaster Tools | Below 0.3% (requirement) | Below 0.3% (requirement) |
+| Spam rate guidance | Google recommends below 0.1% | Google recommends below 0.1% |
 | Unsubscribe | | One click unsubscribe for marketing messages, plus a visible link |
 
 The guidelines say to keep spam rates reported in Postmaster Tools below 0.10% and to avoid ever reaching 0.30%. A cold campaign to the wrong people can pass that line fast, because people who never asked for your email are the most likely to mark it as spam.
@@ -80,7 +80,7 @@ Most cold outreach teams send well below 5,000 a day. Meet the stricter rules an
 
 ## How many emails per day per domain practitioners use for cold outreach
 
-Because no provider sets a cold email number, teams rely on habits that have worked for them. The ranges below are practitioner guidance gathered from how outbound teams describe their setups. They are not provider rules or measured results and your numbers may be different.
+Because no provider sets a cold email number, teams rely on habits that have worked for them. The ranges below are practitioner guidance. They are not provider rules or measured results and your numbers may be different.
 
 | Setting | Common practitioner range | Why |
 | --- | --- | --- |
@@ -164,4 +164,4 @@ Sending volume is only half of it. Cold B2B email also has to follow the law whe
 
 Sending limits decide how many people you can reach each day. The list decides whether those sends are worth making. Clean Rows builds B2B lead lists fresh to your ICP from public B2B sources. Every business email is checked with two verification tools, duplicates are removed and a person reviews the list before delivery. 10,000 contacts cost $199, paid once, with no seats. See [pricing](/pricing) or browse [lists by job title](/lists/by-job-title).
 
-Want to test a list before you plan your volume? Send your ICP through the [free sample form](/free-sample). Your sample arrives within 24 hours, with no card, no call and no signup.
+Want to test a list before you plan your volume? Send your ICP through the [free sample form](/free-sample).

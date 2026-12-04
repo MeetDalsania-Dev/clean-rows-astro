@@ -2709,3 +2709,10 @@ html:has(body.editorial) {
   min-height: 44px;
   padding: 10px 0;
 }
+/* List pages: table text at 15px on phones, the same size as the blog post tables. */
+@media (max-width: 479px) {
+  .editorial:has(#role-fields) .ed-table th,
+  .editorial:has(#role-fields) .ed-table td {
+    font-size: 15px;
+  }
+}

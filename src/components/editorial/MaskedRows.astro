@@ -2,8 +2,8 @@
 // Masked row layout card (homepage hero file card style). Dots are typed into
 // the data, so no real name or email is ever in the source. A real table, kept
 // out of the schema. inline renders an H3 block inside an existing section.
-const { id, heading, fileName, rows, inline = false } = Astro.props;
-const intro =
+const { id, heading, fileName, rows, inline = false, intro: introProp } = Astro.props;
+const intro = introProp ??
   "Here is how rows are laid out in the file, using the kinds of titles and industries a brief can ask for. Names and emails are masked. Ask for a free sample built to your ICP to review full rows from your own audience.";
 const avatarClasses = ["a0", "a1", "a2"];
 ---

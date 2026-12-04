@@ -112,9 +112,9 @@ const fieldRows = (titleExample: string, titleNote: string): [string, string, st
   ["Company", "Company name", "Every row"],
   ["Domain", "The company website domain", "Every row, useful for CRM matching"],
   ["Verified business email", "Work email checked with two verification tools", "Every row. No personal emails"],
-  ["Mobile number", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows, marked per row"],
+  ["Mobile number", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows across our lists, marked per row"],
   ["Company HQ phone", "The main company number", "A second route when no mobile is found"],
-  ["Personal LinkedIn URL", "Link to the leader's own profile", "For research and LinkedIn outreach"],
+  ["Personal LinkedIn URL", "Link to the person's own profile", "Where found in public sources, for research and LinkedIn outreach"],
   ["Company LinkedIn URL", "Link to the company page", "For a quick read on headcount and hiring"],
   ["Company size", "Employee range", "Every row, matched to your brief"],
   ["Industry", "The company's industry", "Every row, matched to your brief"],
@@ -129,7 +129,7 @@ const fieldsIntro =
 
 const PREBUILT_ROWS: [string, string, string][] = [
   ["When is the data gathered?", "Before you buy, on the seller's own refresh schedule", "For your order, after you brief us"],
-  ["Who decides which titles count?", "The seller's title rules", "You, agreed with us before research"],
+  ["Who decides which titles count?", "The seller's title rules", "You, set in your brief"],
   ["How many contacts?", "A fixed total for the whole file", "Every list is built fresh to your ICP"],
   ["How do you filter?", "By the seller's categories", "Industry, company size, location, seniority, target accounts and exclusions"],
   ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
@@ -190,7 +190,7 @@ rolePages.push({
   meta: {
     title: "VP of Sales Email List: 10,000 for $199 | Clean Rows",
     description:
-      "Buy a VP of Sales email list built to your ICP: sales VPs, CROs and chief sales officers. 10,000 verified contacts for $199, one time, CSV in 24 hours.",
+      "Buy a VP of Sales email list built to your ICP: sales VPs, CROs and chief sales officers. 10,000 contacts for $199, one time, CSV in 24 hours.",
     label: "VP of Sales email list",
     serviceName: "VP of Sales email list",
     audience: "B2B teams selling to sales leadership",
@@ -200,7 +200,7 @@ rolePages.push({
     accent: "built fresh to your ICP",
     intro:
       "A VP of Sales email list is a file of sales leaders with their exact job titles, verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 VP of Sales contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "vp_of_sales_email_list.csv",
@@ -210,9 +210,9 @@ rolePages.push({
       ["HS", "Head of Sales"],
       ["CR", "Chief Revenue Officer (CRO)"],
     ],
-    chips: ["Verified emails", "LinkedIn profiles"],
+    chips: ["Verified emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from a VP of Sales email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a VP of Sales email list", intro: "Real rows with emails and phone numbers masked. Every VP of Sales email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every VP of Sales contact list",
     intro: fieldsIntro,
@@ -223,7 +223,7 @@ rolePages.push({
   titleMap: {
     heading: "Which sales leadership titles a VP of Sales list can cover",
     intro:
-      "Sales leadership titles vary more than almost any other function. A Head of Sales at a 60 person company often owns the same number as a VP of Sales at a company ten times its size. So you choose the titles and we agree the title map with you before research starts.",
+      "Sales leadership titles vary more than almost any other function. A Head of Sales at a 60 person company often owns the same number as a VP of Sales at a company ten times its size. So you choose the titles and we match the titles to your brief before research starts.",
     rows: [
       ["VP of Sales, SVP Sales, EVP Sales", "The leader who owns the sales number and the sales team", "Always, unless you only want a narrower slice"],
       ["Head of Sales", "The top sales role at many smaller and fast growing companies", "You sell to companies under a few hundred staff"],
@@ -251,10 +251,10 @@ rolePages.push({
   },
   packages: {
     heading: "VP of Sales email list pricing",
-    lead: "10,000 VP of Sales contacts cost $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
+    lead: "The 10,000 contact package costs $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 VP of Sales contacts",
+    note: "Every package has the same standard fields. If the VP of Sales email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a VP of Sales list",
   },
   prebuilt: {
     heading: "Prebuilt list or a list built to your ICP",
@@ -281,26 +281,19 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a VP of Sales email list?", "A VP of Sales email list is a file of sales leaders with names, exact titles, verified business emails and company details. Sales teams and agencies use it for cold email, calls and LinkedIn outreach to the people who own the sales number. Clean Rows builds each list fresh to the buyer's ICP."],
-    ["Where can I buy a VP of Sales email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. A 10,000 contact list arrives within 24 hours."],
-    ["How much does a VP of Sales email list cost?", "At Clean Rows, 10,000 VP of Sales contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["What is a VP of Sales email list?", "A VP of Sales email list is a file of sales leaders with names, exact titles, verified business emails and company details. Sales teams and agencies use it for cold email, calls and LinkedIn outreach to the people who own the sales number. Clean Rows builds each VP of Sales email list fresh to the buyer's ICP."],
+    ["How much does a VP of Sales email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time, which is $19.90 per 1,000. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["Is it legal to buy a VP of Sales email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
-    ["How many VPs of Sales will my list have?", "That depends on your ICP. We build every list fresh rather than selling one fixed file."],
-    ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
+    ["How many VPs of Sales will my list have?", "That depends on your ICP. We build every VP of Sales email list fresh rather than selling one fixed file."],
     ["How do you verify the emails?", "Every email is checked with two separate verification tools, then a person reviews the whole list before delivery. Duplicates are removed before the file reaches you."],
-    ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
-    ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you agree before payment is the standard we check against, so titles, industries, company size and locations must match it."],
     ["Should I contact the VP of Sales or the VP of Sales Operations?", "Contact the VP of Sales when you sell an outcome they own, such as more pipeline, better win rates or faster hiring. Contact Sales or Revenue Operations when you sell a tool they would run day to day, like a CRM add on. You can include both in one brief."],
     ["Who reports to the VP of Sales?", "Usually regional sales directors and sales managers, with account executives and SDRs below them. In many companies Sales Operations and Sales Enablement report to the VP of Sales too. That makes the VP the right first contact for anything that changes how the whole team sells."],
-    ["How do I find a VP of Sales email address?", "For one or two people, check the company website, their LinkedIn profile and the company's email pattern, then verify the address before you send. For hundreds or thousands of sales leaders, a list built to your ICP saves days of research. Clean Rows delivers 10,000 verified contacts in 24 hours."],
-    ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
-    ["Can I get a free sample first?", "Yes. Send your brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
-    ["Do you include tech stack data?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Every row has the standard contact and company fields listed above."],
+    ["How do I find a VP of Sales email address?", "For one or two people, check the company website, their LinkedIn profile and the company's email pattern, then verify the address before you send. For hundreds or thousands of sales leaders, a list built to your ICP saves days of research. Clean Rows delivers the 10,000 contact package in 24 hours."],
     ["What is a VP email list?", "A VP email list is a file of vice presidents in one or more functions, such as sales, marketing or finance, with verified business emails and company details. We build it to your brief, so you choose the functions, seniority and company filters. Sales tool vendors usually start with VPs of Sales because they own the number."],
-    ["Can you include chief sales officers?", "Yes. Chief sales officers, Chief Revenue Officers and SVPs of Sales can sit in the same file as VPs of Sales. You choose the titles in the brief and we agree the title map before research starts."],
+    ["Can you include chief sales officers?", "Yes. Chief sales officers, Chief Revenue Officers and SVPs of Sales can sit in the same file as VPs of Sales. You choose the titles in the brief and we match the titles to your brief before research starts."],
     ["What is the difference between a chief sales officer and a VP of Sales?", "A chief sales officer is usually the top sales executive, while a VP of Sales leads the sales team or a large part of it. Where a company has no chief sales officer or CRO, the VP of Sales is often the senior sales leader. Include both titles if you want to cover the most senior sales roles."],
     ["Can I get a sales director email list?", "Yes. Put Sales Director in your title map, either alone or alongside VPs and Heads of Sales. Say whether regional and segment directors count, because the title can mean a team lead or a department head."],
-    ["Which channel works for reaching a VP of Sales?", "Email is a practical first channel, with LinkedIn and a phone call as follow ups. Your list has fields for business email, company phone and LinkedIn. A mobile appears on roughly 50 to 60 percent of rows and each one is marked. Test your channel order on a small batch before you contact everyone."],
+    ["Which channel works for reaching a VP of Sales?", "Email is a practical first channel, with LinkedIn and a phone call as follow ups. Your list has fields for business email, company phone and LinkedIn. A mobile appears on roughly 50 to 60 percent of rows across our lists and each one is marked. Test your channel order on a small batch before you contact everyone."],
   ],
   closing: {
     heading: "Get a VP of Sales sample built to your brief",
@@ -393,9 +386,9 @@ rolePages.push({
   ],
   serviceSchema: serviceSchema(
     "VP of Sales email list",
-    "VP of Sales email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "VP of Sales email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every VP of Sales email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/vp-of-sales-email-list`,
-    "Growth: 10,000 VP of Sales contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/ceo-email-list", "The top of the company", "CEO and founder title rules."],
@@ -423,7 +416,7 @@ rolePages.push({
     accent: "CEOs, founders and owners",
     intro:
       "A CEO email list is a file of company leaders, such as CEOs, founders, managing directors and owners, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds your CEO email list fresh to your ICP by company size, industry and location and delivers it as a CSV or Google Sheet in 24 hours. 10,000 contacts cost $199, paid once.",
-    proof: "10,000 CEO contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "ceo_email_list.csv",
@@ -433,9 +426,9 @@ rolePages.push({
       ["FO", "Founder, Cofounder"],
       ["MD", "Managing Director"],
     ],
-    chips: ["Verified emails", "LinkedIn profiles"],
+    chips: ["Verified emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from a CEO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a CEO email list", intro: "Real rows with emails and phone numbers masked. Every CEO email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every CEO contact list",
     intro: fieldsIntro,
@@ -446,7 +439,7 @@ rolePages.push({
   titleMap: {
     heading: "Which titles count in a CEO email list",
     intro:
-      "The person running a company might call themselves CEO, Founder, Managing Director, Owner or President. Size and sector change which title is used, so you choose the titles and we agree the title rules with you before research starts.",
+      "The person running a company might call themselves CEO, Founder, Managing Director, Owner or President. Size and sector change which title is used, so you choose the titles and we match the titles to your brief before research starts.",
     rows: [
       ["CEO, Chief Executive Officer", "The most senior executive running the company", "Always"],
       ["Founder, Cofounder", "Started the business; may or may not still run it", "You want founders still in an operating role"],
@@ -475,8 +468,8 @@ rolePages.push({
     heading: "CEO email list pricing",
     lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 CEO contacts",
+    note: "Every package has the same standard fields. If the CEO email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a CEO list",
   },
   prebuilt: {
     heading: "Prebuilt CEO database or a list built to your ICP",
@@ -503,12 +496,11 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a CEO email list?", "A CEO email list is a file of company leaders, such as CEOs, founders and managing directors, with verified business emails, titles and company details. Sales teams and agencies use it to reach the person who runs each company they sell to. Clean Rows builds each list fresh to the buyer's ICP."],
-    ["How do I find a CEO's email address?", "For one company, check the website, press releases and the CEO's LinkedIn profile, then work out the address from the company's email pattern and verify it before you send. For thousands of CEOs, a list built to your ICP saves days of research. Clean Rows delivers 10,000 verified contacts in 24 hours."],
-    ["How much does a CEO email list cost?", "At Clean Rows, 10,000 CEO contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["What is a CEO email list?", "A CEO email list is a file of company leaders, such as CEOs, founders and managing directors, with verified business emails, titles and company details. Sales teams and agencies use it to reach the person who runs each company they sell to. Clean Rows builds each CEO email list fresh to the buyer's ICP."],
+    ["How do I find a CEO's email address?", "For one company, check the website, press releases and the CEO's LinkedIn profile, then work out the address from the company's email pattern and verify it before you send. For thousands of CEOs, a list built to your ICP saves days of research. Clean Rows delivers the 10,000 contact package in 24 hours."],
+    ["How much does a CEO email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time, which is $19.90 per 1,000. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["Should I target CEOs, founders or owners?", "Target the title the leader actually uses at the companies you sell to. Startups often use Founder or Cofounder, small and family businesses often use Owner or President and larger companies use CEO. You choose the titles and whether you want one leader or every founder per company."],
     ["Can I filter a CEO email list by company size?", "Yes. Company size is part of every brief, set by employee band such as 10 to 50 or 200 to 1,000. At small companies we include owners and founders who run the business if you ask for them. At larger companies we can add other C level leaders as separate title rules."],
-    ["Is it legal to buy a CEO email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
     ["How many CEOs will my list have?", "That depends on your ICP. Most companies have one CEO, so the count follows the number of matching companies plus any founders you add."],
     ["Can I get more than one leader per company?", "Yes. Choose the most senior leader only or every founder still in the business. The rule is set in your brief, not assumed."],
     ["Can I get a free list of CEO email addresses?", "Free sources such as company websites, LinkedIn and the free tiers of email finders work for a few names but take time at scale. Clean Rows offers a free sample built to your own brief within 24 hours, with no card, no call and no signup."],
@@ -517,9 +509,6 @@ rolePages.push({
     ["Can former or fractional CEOs be left out?", "Yes. Former, fractional, interim and advisory titles are left out unless you ask for them. The human review checks that the rule held before delivery."],
     ["Can I get a CEO email list as a PDF?", "We deliver a CSV or Google Sheet, not a PDF. Both import straight into a CRM or outreach tool, which a PDF cannot do."],
     ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
-    ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
-    ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you agree before payment is the standard we check against, so titles, industries, company size and locations must match it."],
-    ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
     ["Can I get chief executive officer emails for one industry only?", "Yes. Industry is part of the brief, along with company size and locations."],
     ["How do I find out who the CEO of a company is?", "Check the company’s own website first, usually the about, leadership or press page. Public company filings and the leader’s LinkedIn profile can also show who holds the role today. At small companies the title may be Founder, Owner or Managing Director instead of CEO, so include those titles in your brief."],
     ["What subject line works for emailing a CEO?", "A short subject line that names one concrete topic from the CEO’s own business works well. Refer to something real, such as a new market, a hiring push or a product launch. Avoid hype and fake reply prefixes. Test two versions on a small batch before you send to everyone."],
@@ -588,9 +577,9 @@ rolePages.push({
   ],
   serviceSchema: serviceSchema(
     "CEO email list",
-    "CEO and founder email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "CEO and founder email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every CEO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/ceo-email-list`,
-    "Growth: 10,000 CEO contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/cmo-email-list", "CMOs", "CMOs, VPs and heads of marketing."],
@@ -618,7 +607,7 @@ rolePages.push({
     accent: "built fresh to your ICP",
     intro:
       "An HR directors email list is a file of HR leaders, such as HR Directors, Heads of People and CHROs, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 HR Director contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "hr_director_email_list.csv",
@@ -628,9 +617,9 @@ rolePages.push({
       ["VP", "VP of HR, VP People"],
       ["HR", "HR Director, Director of People"],
     ],
-    chips: ["Verified emails", "LinkedIn profiles"],
+    chips: ["Verified emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from an HR Director email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an HR Director email list", intro: "Real rows with emails and phone numbers masked. Every HR Director email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every HR contact list",
     intro: fieldsIntro,
@@ -641,7 +630,7 @@ rolePages.push({
   titleMap: {
     heading: "Which HR leadership titles an HR Director list can cover",
     intro:
-      "HR leaders go by many titles: HR Director, Head of People, VP People or Chief People Officer. Company size changes who owns the decision, so you choose the titles and we agree the title map with you before research starts.",
+      "HR leaders go by many titles: HR Director, Head of People, VP People or Chief People Officer. Company size changes who owns the decision, so you choose the titles and we match the titles to your brief before research starts.",
     rows: [
       ["CHRO, Chief People Officer", "The most senior HR executive at larger companies", "You sell something the whole people function signs off on"],
       ["VP of HR, VP People", "Runs HR across the company or a large division", "Always, unless you only want a narrower slice"],
@@ -655,7 +644,7 @@ rolePages.push({
   },
   count: {
     heading: "How many HR Director contacts can you get?",
-    p1: "We do not sell a fixed file, so there is no standard size. Most companies with a dedicated HR team have one senior HR leader, so the count follows the number of matching companies plus any Talent Acquisition or HR Manager titles you add.",
+    p1: "For the HR Director email list, we do not sell a fixed file, so there is no standard size. Most companies with a dedicated HR team have one senior HR leader, so the count follows the number of matching companies plus any Talent Acquisition or HR Manager titles you add.",
     p2: COUNT_P2,
   },
   filters: {
@@ -669,16 +658,16 @@ rolePages.push({
   },
   packages: {
     heading: "HR Director email list pricing",
-    lead: "10,000 HR Director contacts cost $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
+    lead: "The 10,000 contact package costs $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 HR Director contacts",
+    note: "Every package has the same standard fields. If the HR Director email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an HR Director list",
   },
   prebuilt: {
     heading: "Prebuilt HR email list or a list built to your ICP",
     intro: "There are two ways to buy an HR Director email list. Here is how they differ, so you can pick the one that fits your campaign.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt file can be quicker when your ICP matches the seller's categories exactly. If you sell to a specific slice, such as HR leaders at manufacturers with 200 to 1,000 staff, a list built to your brief means fewer wasted sends. Weighing a seat based data tool instead? See [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
+    close: "For the HR Director email list, a prebuilt file can be quicker when your ICP matches the seller's categories exactly. If you sell to a specific slice, such as HR leaders at manufacturers with 200 to 1,000 staff, a list built to your brief means fewer wasted sends. Weighing a seat based data tool instead? See [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses HR Director email lists",
@@ -699,26 +688,19 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is an HR Director email list?", "An HR Director email list is a file of HR leaders, such as HR Directors, Heads of People and CHROs, with verified business emails, titles and company details. Recruiters, HR tech companies and agencies use it to reach the people who own hiring and people budgets. Clean Rows builds each list fresh to the buyer's ICP."],
-    ["Where can I buy an HR Director email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. A 10,000 contact list arrives within 24 hours."],
-    ["How much does an HR Director email list cost?", "At Clean Rows, 10,000 HR Director contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Is it legal to buy an HR Director email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
-    ["How many HR Directors will my list have?", "That depends on your ICP. We build every list fresh rather than selling one fixed file."],
-    ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
-    ["How do you verify the emails?", "Every email is checked with two separate verification tools, then a person reviews the whole list before delivery. Duplicates are removed before the file reaches you."],
-    ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
-    ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you agree before payment is the standard we check against, so titles, industries, company size and locations must match it."],
+    ["What is an HR Director email list?", "An HR Director email list is a file of HR leaders, such as HR Directors, Heads of People and CHROs, with verified business emails, titles and company details. Recruiters, HR tech companies and agencies use it to reach the people who own hiring and people budgets. Clean Rows builds each HR Director email list fresh to the buyer's ICP."],
+    ["How much does an HR Director email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time, which is $19.90 per 1,000. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
+    ["How many HR Directors will my list have?", "That depends on your ICP. We build every HR Director email list fresh rather than selling one fixed file."],
+    ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows across our lists and mark clearly which rows have one. The company HQ phone field gives you a second route."],
     ["Should I contact the HR Director or Talent Acquisition?", "Contact Talent Acquisition when you sell recruiting services or hiring tools, since they own the hiring process. Contact the HR Director for HR software, benefits, training or policy work. You can include both in one brief."],
     ["Who reports to the HR Director?", "Usually HR Managers and HR Business Partners, plus teams for Talent Acquisition, Learning and Development, Payroll and Benefits. At larger companies the HR Director reports to a CHRO or Chief People Officer. That makes the HR Director the right first contact for anything that changes how the whole HR team works."],
-    ["How do I find an HR Director's email address?", "For one company, check the website, the careers page and the person's LinkedIn profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of HR leaders, a list built to your ICP saves days of research. Clean Rows delivers 10,000 verified contacts in 24 hours."],
+    ["How do I find an HR Director's email address?", "For one company, check the website, the careers page and the person's LinkedIn profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of HR leaders, a list built to your ICP saves days of research. Clean Rows delivers the 10,000 contact package in 24 hours."],
     ["Where can I find an HR email list?", "You can buy an HR email list from a list seller or a data platform. You can also have one built to your ICP by a list building service like Clean Rows."],
     ["How do I contact HR through email?", "Write to a named HR leader with a short subject line that says why you are writing and one clear ask. If you are a job seeker or an employee, use the company's careers page or internal HR channels instead; our lists are for B2B outreach to HR teams as buyers."],
     ["Can I get a list of companies with HR contact details?", "Yes. Every row pairs the company name, domain and HQ phone with a named HR leader's verified business email and LinkedIn profile. Mobile numbers are added where found and marked per row."],
-    ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
-    ["Can I get a free sample first?", "Yes. Send your brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
     ["Do you include tech stack data?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Every row has the standard contact and company fields listed above."],
     ["Can I get a CHRO email list?", "Yes. Add CHRO, Chief People Officer and VP of HR to the titles in your brief. We can deliver them on their own or alongside HR Directors."],
-    ["What is in an HR email database from Clean Rows?", "Each row has the name, exact job title, company, domain, verified business email, company HQ phone, LinkedIn URLs, company size, industry and location. Mobiles are found for roughly 50 to 60 percent of rows and marked."],
+    ["What is in an HR email database from Clean Rows?", "Each row has the name, exact job title, company, domain, verified business email, company HQ phone, LinkedIn URLs where found, company size, industry and location. Mobiles are found for roughly 50 to 60 percent of rows across our lists and marked."],
   ],
   closing: {
     heading: "Get an HR Director sample built to your brief",
@@ -729,7 +711,7 @@ rolePages.push({
     "heading": "CHRO email list and HR executives email list",
     "paragraphs": [
       "At larger companies the Chief Human Resources Officer (CHRO) owns people strategy and the budget for HR software, benefits and training. A CHRO email list reaches that person directly. HR Directors and Heads of People run the work day to day.",
-      "Most briefs combine both levels into one human resources email list: CHROs and VPs of HR for enterprise accounts, HR Directors and Heads of People for mid market companies. An HR executives email list is the same file with the senior titles only. You choose the titles and we agree the title map before research starts.",
+      "Most briefs combine both levels into one human resources email list: CHROs and VPs of HR for enterprise accounts, HR Directors and Heads of People for mid market companies. An HR executives email list is the same file with the senior titles only. Your brief sets the titles and we match each one before research starts.",
       "Use the file as your HR email database for outreach and CRM import. Selling to other leaders as well? See the [marketing directors email list](/lists/marketing-director-email-list) and the [CFO email list](/lists/cfo-email-list).",
       "Package prices are on the [B2B lead list pricing page](/pricing). Or start with a free sample built to your brief."
     ]
@@ -737,9 +719,9 @@ rolePages.push({
 
   serviceSchema: serviceSchema(
     "HR Director email list",
-    "HR Director email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "HR Director email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every HR Director email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/hr-director-email-list`,
-    "Growth: 10,000 HR Director contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/recruiters-email-list", "Recruiters", "Agency, search and in house talent teams."],
@@ -767,7 +749,7 @@ rolePages.push({
     accent: "built fresh to your ICP",
     intro:
       "A marketing directors email list, also called a Marketing Director email list, is a file of marketing leaders, such as CMOs, VPs of Marketing and Marketing Directors, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 Marketing Director contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "marketing_director_email_list.csv",
@@ -777,9 +759,9 @@ rolePages.push({
       ["VM", "VP of Marketing"],
       ["MK", "Marketing Director"],
     ],
-    chips: ["Verified emails", "LinkedIn profiles"],
+    chips: ["Verified emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from a Marketing Director email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a Marketing Director email list", intro: "Real rows with emails and phone numbers masked. Every Marketing Director email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every Marketing Director contact list",
     intro: fieldsIntro,
@@ -790,7 +772,7 @@ rolePages.push({
   titleMap: {
     heading: "Which marketing titles a Marketing Director list can cover",
     intro:
-      "Marketing leaders use more titles than most functions: CMO, VP Marketing, Head of Growth or Director of Demand Generation. Company size changes who owns the budget, so you choose the titles and we agree the title map with you before research starts.",
+      "Marketing leaders use more titles than most functions: CMO, VP Marketing, Head of Growth or Director of Demand Generation. Company size changes who owns the budget, so you choose the titles and we match the titles to your brief before research starts.",
     rows: [
       ["CMO, Chief Marketing Officer", "The most senior marketing executive; owns brand, demand and the marketing budget", "You sell agency retainers, brand work or anything the whole marketing team uses"],
       ["VP of Marketing", "Runs marketing across the company or a large division", "Always, unless you only want a narrower slice"],
@@ -804,7 +786,7 @@ rolePages.push({
   },
   count: {
     heading: "How many Marketing Director contacts can you get?",
-    p1: "We do not sell a fixed file, so there is no standard size. Most companies with a marketing team have one senior marketing leader, so the count follows the number of matching companies plus any Growth, Demand Generation or Marketing Manager titles you add.",
+    p1: "For the Marketing Director email list, we do not sell a fixed file, so there is no standard size. Most companies with a marketing team have one senior marketing leader, so the count follows the number of matching companies plus any Growth, Demand Generation or Marketing Manager titles you add.",
     p2: COUNT_P2,
   },
   filters: {
@@ -818,16 +800,16 @@ rolePages.push({
   },
   packages: {
     heading: "Marketing Director email list pricing",
-    lead: "10,000 Marketing Director contacts cost $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
+    lead: "The 10,000 contact package costs $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 Marketing Director contacts",
+    note: "Every package has the same standard fields. If the Marketing Director email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a Marketing Director list",
   },
   prebuilt: {
     heading: "Prebuilt marketing email list or a list built to your ICP",
     intro: "There are two ways to buy a Marketing Director email list. Here is how they differ, so you can pick the one that fits your campaign.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt file can be quicker when your ICP matches the seller's categories exactly. If you sell to a specific slice, such as marketing leaders at B2B software companies with 50 to 500 staff, a list built to your brief means fewer wasted sends. Weighing a seat based data tool instead? See [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
+    close: "For the Marketing Director email list, a prebuilt file can be quicker when your ICP matches the seller's categories exactly. If you sell to a specific slice, such as marketing leaders at B2B software companies with 50 to 500 staff, a list built to your brief means fewer wasted sends. Weighing a seat based data tool instead? See [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses Marketing Director email lists",
@@ -848,25 +830,17 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a Marketing Director email list?", "A Marketing Director email list is a file of marketing leaders, such as CMOs, VPs of Marketing and Marketing Directors, with verified business emails, titles and company details. Agencies, martech companies and media sellers use it to reach the people who own marketing budgets. Clean Rows builds each list fresh to the buyer's ICP."],
-    ["Where can I buy a Marketing Director email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. A 10,000 contact list arrives within 24 hours."],
-    ["How much does a Marketing Director email list cost?", "At Clean Rows, 10,000 Marketing Director contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Is it legal to buy a Marketing Director email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
-    ["How many Marketing Directors will my list have?", "That depends on your ICP. We build every list fresh rather than selling one fixed file."],
-    ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
-    ["How do you verify the emails?", "Every email is checked with two separate verification tools, then a person reviews the whole list before delivery. Duplicates are removed before the file reaches you."],
-    ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
-    ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you agree before payment is the standard we check against, so titles, industries, company size and locations must match it."],
+    ["What is a Marketing Director email list?", "A Marketing Director email list is a file of marketing leaders, such as CMOs, VPs of Marketing and Marketing Directors, with verified business emails, titles and company details. Agencies, martech companies and media sellers use it to reach the people who own marketing budgets. Clean Rows builds each Marketing Director email list fresh to the buyer's ICP."],
+    ["How much does a Marketing Director email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time, which is $19.90 per 1,000. For the Marketing Director email list, the 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
+    ["How many Marketing Directors will my list have?", "That depends on your ICP. We build every Marketing Director email list fresh rather than selling one fixed file."],
+    ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you send before payment is the standard we check against, so titles, industries, company size and locations must match it."],
     ["Should I contact the CMO or the Marketing Director?", "Contact the CMO when you sell something strategic, such as a brand project or an agency retainer at a larger company. Contact the Marketing Director or Head of Marketing for campaigns, channels and tools. Add Marketing Operations when you sell martech."],
     ["Who reports to the Marketing Director?", "Usually managers for demand generation, content, brand, product marketing and marketing operations. At larger companies the Marketing Director reports to a VP of Marketing or CMO. That makes the Marketing Director the right first contact for anything that changes how campaigns run."],
-    ["How do I find a Marketing Director's email address?", "For one company, check the website, press pages and the person's LinkedIn profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of marketing leaders, a list built to your ICP saves days of research. Clean Rows delivers 10,000 verified contacts in 24 hours."],
+    ["How do I find a Marketing Director's email address?", "For one company, check the website, press pages and the person's LinkedIn profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of marketing leaders, a list built to your ICP saves days of research. Clean Rows delivers the 10,000 contact package in 24 hours."],
     ["Can I include Marketing Managers?", "Yes. Add Marketing Managers to your title map and we include them alongside directors and above. You can ask for them in a separate file to run a different sequence."],
     ["Is a CMO email list the same as a Marketing Director list?", "Not quite. A CMO list holds only chief marketing officers, who sit mostly at larger companies. A Marketing Director list can include CMOs, VPs, Directors and Heads of Marketing, which covers smaller companies too."],
-    ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
-    ["Can I get a free sample first?", "Yes. Send your brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
-    ["Do you include tech stack data?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Every row has the standard contact and company fields listed above."],
     ["Is there a CMO email database I can search myself?", "Not with Clean Rows. We do not sell database access; we research a CMO list to your brief and deliver the finished file."],
-    ["Can one list mix CMOs, Marketing Directors and Marketing Managers?", "Yes. You choose which titles count in the brief and we agree the title map before research starts. Each row shows the exact job title, so you can split the file by level in your outreach tool."],
+    ["Can one list mix CMOs, Marketing Directors and Marketing Managers?", "Yes. You choose which titles count in the brief and we match the titles to your brief before research starts. Each row shows the exact job title, so you can split the file by level in your outreach tool."],
     ["Can I filter a marketing directors email list by industry and company size?", "Yes. Set industries, employee bands, locations and marketing titles in your brief, along with any companies to leave out. The list is researched to those filters."],
     ["Does the list include marketing agencies?", "That is your choice. Tell us in the brief whether you sell to in house marketing teams, to marketing agencies or to both. Name the agency industries to include or leave out. The list is researched to that rule."],
     ["How do I use a marketing directors email list?", "Import it into your CRM or outreach tool, then split it by title and company type before you send. Give CMOs, Directors and Managers their own message if they sit in the same file. Start with a small batch and watch bounces and replies. Remove anyone who opts out."],
@@ -880,7 +854,7 @@ rolePages.push({
     "heading": "Marketing managers email list and CMO email database",
     "paragraphs": [
       "Marketing Directors usually run the team and the campaign budget. CMOs set strategy at larger companies and Marketing Managers own channels such as email, events or paid search. The level you need depends on who signs off on what you sell.",
-      "One brief can cover all three: CMOs for enterprise accounts, Marketing Directors for mid market companies and a marketing managers email list for teams that buy channel tools. We do not sell a CMO email database to search; we research the titles you choose and agree the title map before research starts.",
+      "One brief can cover all three: CMOs for enterprise accounts, Marketing Directors for mid market companies and a marketing managers email list for teams that buy channel tools. We do not sell a CMO email database to search; we research the titles you choose and match them to your brief before research starts.",
       "Need other leaders too? See the [HR directors email list](/lists/hr-director-email-list) and the [VP of Sales email list](/lists/vp-of-sales-email-list).",
       "Package prices are on the [B2B lead list pricing page](/pricing). Or start with a free sample built to your brief."
     ]
@@ -909,9 +883,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "Marketing Director email list",
-    "Marketing Director email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Marketing Director email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every Marketing Director email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/marketing-director-email-list`,
-    "Growth: 10,000 Marketing Director contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/vp-of-sales-email-list", "Selling to sales leaders", "VP of Sales and CRO title map."],
@@ -939,7 +913,7 @@ rolePages.push({
     accent: "built fresh to your ICP",
     intro:
       "A CFO email list is a file of finance leaders, such as CFOs, VPs of Finance and Finance Directors, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 CFO contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "cfo_email_list.csv",
@@ -949,9 +923,9 @@ rolePages.push({
       ["VF", "VP of Finance"],
       ["FD", "Finance Director"],
     ],
-    chips: ["Verified emails", "LinkedIn profiles"],
+    chips: ["Verified emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from a CFO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a CFO email list", intro: "Real rows with emails and phone numbers masked. Every CFO email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every CFO contact list",
     intro: fieldsIntro,
@@ -962,7 +936,7 @@ rolePages.push({
   titleMap: {
     heading: "Which finance leadership titles a CFO list can cover",
     intro:
-      "The top finance job changes title with company size: CFO at larger companies, Finance Director or Head of Finance at smaller ones. So you choose the titles and we agree the title map with you before research starts.",
+      "The top finance job changes title with company size: CFO at larger companies, Finance Director or Head of Finance at smaller ones. So you choose the titles and we match the titles to your brief before research starts.",
     rows: [
       ["CFO, Chief Financial Officer", "The most senior finance executive; owns budgets, reporting and funding", "Always"],
       ["VP of Finance", "Runs finance across the company or a large division, often reports to the CFO", "You sell to larger companies where the VP runs the evaluation"],
@@ -976,7 +950,7 @@ rolePages.push({
   },
   count: {
     heading: "How many CFO contacts can you get?",
-    p1: "We do not sell a fixed file, so there is no standard size. Most companies have one top finance leader, so the count follows the number of matching companies plus any VP of Finance, Controller or FP&A titles you add.",
+    p1: "For the CFO email list, we do not sell a fixed file, so there is no standard size. Most companies have one top finance leader, so the count follows the number of matching companies plus any VP of Finance, Controller or FP&A titles you add.",
     p2: COUNT_P2,
   },
   filters: {
@@ -990,16 +964,16 @@ rolePages.push({
   },
   packages: {
     heading: "CFO email list pricing",
-    lead: "10,000 CFO contacts cost $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
+    lead: "The 10,000 contact package costs $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 CFO contacts",
+    note: "Every package has the same standard fields. If the CFO email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a CFO list",
   },
   prebuilt: {
     heading: "Prebuilt CFO database or a list built to your ICP",
     intro: "There are two ways to buy a CFO database. Here is how they differ, so you can pick the one that fits your campaign.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt file can be quicker when your ICP matches the seller's categories exactly. If you sell to a specific slice, such as finance leaders at logistics companies with 200 to 1,000 staff, a list built to your brief means fewer wasted sends. Weighing a seat based data tool instead? See [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
+    close: "For the CFO email list, a prebuilt file can be quicker when your ICP matches the seller's categories exactly. If you sell to a specific slice, such as finance leaders at logistics companies with 200 to 1,000 staff, a list built to your brief means fewer wasted sends. Weighing a seat based data tool instead? See [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses CFO email lists",
@@ -1020,26 +994,18 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a CFO email list?", "A CFO email list is a file of finance leaders, such as CFOs, VPs of Finance and Finance Directors, with verified business emails, titles and company details. Finance software companies, advisers and agencies use it to reach the people who own budgets and spending decisions. Clean Rows builds each list fresh to the buyer's ICP."],
-    ["Where can I buy a CFO email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. A 10,000 contact list arrives within 24 hours."],
-    ["How much does a CFO email list cost?", "At Clean Rows, 10,000 CFO contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Is it legal to buy a CFO email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
-    ["How many CFOs will my list have?", "That depends on your ICP. We build every list fresh rather than selling one fixed file."],
-    ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
-    ["How do you verify the emails?", "Every email is checked with two separate verification tools, then a person reviews the whole list before delivery. Duplicates are removed before the file reaches you."],
-    ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
-    ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you agree before payment is the standard we check against, so titles, industries, company size and locations must match it."],
+    ["What is a CFO email list?", "A CFO email list is a file of finance leaders, such as CFOs, VPs of Finance and Finance Directors, with verified business emails, titles and company details. Finance software companies, advisers and agencies use it to reach the people who own budgets and spending decisions. Clean Rows builds each CFO email list fresh to the buyer's ICP."],
+    ["How much does a CFO email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How many CFOs will my list have?", "That depends on your ICP. We build every CFO email list fresh rather than selling one fixed file."],
     ["Should I contact the CFO or the Controller?", "Contact the CFO when you sell something that changes cost, cash or risk across the company. Contact the Controller for accounting, close and audit tools, since they run that work day to day. You can include both in one brief."],
     ["Who reports to the CFO?", "Usually the Controller, the head of FP&A, the Treasurer and the heads of tax and accounting. At smaller companies a Finance Director or Head of Finance may cover several of these jobs. The CFO reports to the CEO and often works closely with the board."],
-    ["How do I find a CFO's email address?", "For one company, check the website, investor or press pages and the CFO's LinkedIn profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of finance leaders, a list built to your ICP saves days of research. Clean Rows delivers 10,000 verified contacts in 24 hours."],
+    ["How do I find a CFO's email address?", "For one company, check the website, investor or press pages and the CFO's LinkedIn profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of finance leaders, a list built to your ICP saves days of research. Clean Rows delivers the 10,000 contact package in 24 hours."],
     ["What is the difference between a CFO and a Finance Director?", "A CFO is the chief finance executive and usually sits on the leadership team of a larger company. A Finance Director often runs finance at a mid sized company or reports to the CFO at a larger one. Include both titles to cover every company size."],
     ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
-    ["Can I get a free sample first?", "Yes. Send your brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
-    ["Do you include tech stack data?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Every row has the standard contact and company fields listed above."],
-    ["Can I get a hospital CFO email list?", "Yes. Add hospitals or health systems to your brief, along with company size and location. We build the list to those filters. The free sample shows rows built to your brief."],
+    ["Can I get a hospital CFO email list?", "Yes. Add hospitals or health systems to your brief, along with company size and location. We build the CFO email list to those filters. The free sample shows rows built to your brief."],
     ["Is a CFO email database different from a CFO email list?", "A database is a platform you search yourself, usually on a subscription with seats. Our chief financial officer email list is a finished file built to your brief and paid once: 10,000 contacts for $199."],
     ["Do private companies have CFOs?", "Many do, but not all. At smaller private companies a Finance Director, Head of Finance or Controller may hold the top finance job. Sometimes the owner handles finance. List every title that counts for you in the brief so those companies are not missed."],
-    ["What information should a CFO email list include?", "It should include first and last name, exact job title, company and a verified business email. Clean Rows fields also cover company domain, company phone, personal and company LinkedIn URLs, company size, industry and location. A mobile appears on roughly 50 to 60 percent of rows and each one is marked."],
+    ["What information should a CFO email list include?", "It should include first and last name, exact job title, company and a verified business email. Clean Rows fields also cover company domain, company phone, personal and company LinkedIn URLs where found, company size, industry and location. For the CFO email list, a mobile appears on roughly 50 to 60 percent of rows across our lists and each one is marked."],
     ["Is a bought CFO email list ready for outreach?", "That depends on how the list was built, so check a sample before you send. See whether the titles and companies match your brief and ask how the emails were checked. Clean Rows checks business emails with two verification tools, a person reviews each list and duplicates are removed. Your campaign still needs honest sender details and a working opt out."],
   ],
   closing: {
@@ -1051,8 +1017,8 @@ rolePages.push({
     "heading": "Hospital CFO email list and healthcare finance leaders",
     "paragraphs": [
       "A hospital CFO email list follows the same brief as any other CFO list, with healthcare filters on top. You can ask for hospitals, health systems, clinics and other healthcare providers by company size and location.",
-      "Finance titles in healthcare vary. Alongside the CFO, a brief often includes the VP of Finance, the Controller and the director who runs revenue cycle. Tell us which titles count and we agree the title map before research starts.",
-      "The same file works as a CFO email database for your CRM: verified business emails, company HQ phones and LinkedIn URLs, with mobiles marked where we find them. Selling to other leaders too? See the [CEO email list](/lists/ceo-email-list) and the [HR directors email list](/lists/hr-director-email-list).",
+      "Finance titles in healthcare vary. Alongside the CFO, a brief often includes the VP of Finance, the Controller and the director who runs revenue cycle. Tell us which titles count and we match the titles to your brief before research starts.",
+      "The same file works as a CFO email database for your CRM: verified business emails, company HQ phones and LinkedIn URLs where found, with mobiles marked where we find them. Selling to other leaders too? See the [CEO email list](/lists/ceo-email-list) and the [HR directors email list](/lists/hr-director-email-list).",
       "Package prices are on the [B2B lead list pricing page](/pricing). Or start with a free sample built to your brief."
     ]
   },
@@ -1077,9 +1043,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "CFO email list",
-    "CFO email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "CFO email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every CFO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/cfo-email-list`,
-    "Growth: 10,000 CFO contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/hospital-cfo-email-list", "Hospital CFOs", "Hospital CFOs, VPs of finance and revenue cycle leaders."],
@@ -1097,7 +1063,7 @@ rolePages.push({
   meta: {
     title: "CTO Email List: 10,000 Contacts for $199 | Clean Rows",
     description:
-      "Buy a CTO email list built fresh to your ICP: CTOs, VPs of Engineering and IT Directors. 10,000 verified contacts for $199, one time, CSV in 24 hours.",
+      "Buy a CTO email list built fresh to your ICP: CTOs, VPs of Engineering and IT Directors. 10,000 contacts for $199, one time, CSV in 24 hours.",
     label: "CTO email list",
     serviceName: "CTO email list",
     audience: "B2B teams selling to technology leaders",
@@ -1107,7 +1073,7 @@ rolePages.push({
     accent: "built fresh to your ICP",
     intro:
       "A CTO email list is a file of technology leaders, such as CTOs, VPs of Engineering and IT Directors, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 CTO contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "cto_email_list.csv",
@@ -1117,9 +1083,9 @@ rolePages.push({
       ["VE", "VP of Engineering"],
       ["HE", "Head of Engineering"],
     ],
-    chips: ["Verified emails", "LinkedIn profiles"],
+    chips: ["Verified emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from a CTO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a CTO email list", intro: "Real rows with emails and phone numbers masked. Every CTO email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every CTO contact list",
     intro: fieldsIntro,
@@ -1130,7 +1096,7 @@ rolePages.push({
   titleMap: {
     heading: "Which technology leadership titles a CTO list can cover",
     intro:
-      "Technology leadership splits two ways. Software companies have a CTO and VPs of Engineering who build the product; other companies have a CIO or IT Director who runs internal systems. You choose the titles and we agree the title map with you before research starts.",
+      "Technology leadership splits two ways. Software companies have a CTO and VPs of Engineering who build the product; other companies have a CIO or IT Director who runs internal systems. You pick the titles; we match them to your brief before any research.",
     rows: [
       ["CTO, Chief Technology Officer", "Owns technology and engineering, often a cofounder at startups", "Always"],
       ["VP of Engineering", "Runs the engineering team and delivery, often reports to the CTO", "You sell developer tools or engineering services"],
@@ -1153,21 +1119,21 @@ rolePages.push({
   },
   built: {
     heading: "How each CTO list is built",
-    steps: builtSteps(["Brief", "You send roles, seniority, industries, company size, locations, target accounts and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "For the CTO email list, you send roles, seniority, industries, company size, locations, target accounts and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "CTO email list pricing",
-    lead: "10,000 CTO contacts cost $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
+    lead: "The 10,000 contact package costs $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 CTO contacts",
+    note: "Every package has the same standard fields. If the CTO email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a CTO list",
   },
   prebuilt: {
     heading: "Prebuilt CTO database or a list built to your ICP",
     intro: "There are two ways to buy a CTO database. Here is how they differ, so you can pick the one that fits your campaign.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt file can be quicker when your ICP matches the seller's categories exactly. If you sell to a specific slice, such as technology leaders at fintech companies with 50 to 500 staff, a list built to your brief means fewer wasted sends. Weighing a seat based data tool instead? See [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
+    close: "For the CTO email list, a prebuilt file can be quicker when your ICP matches the seller's categories exactly. If you sell to a specific slice, such as technology leaders at fintech companies with 50 to 500 staff, a list built to your brief means fewer wasted sends. Weighing a seat based data tool instead? See [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses CTO email lists",
@@ -1181,29 +1147,21 @@ rolePages.push({
     tips: [
       "Lead with an engineering outcome: time saved, incidents avoided or infrastructure cost cut.",
       "Be technical and specific. Skip marketing language.",
-      "Keep the first email under 100 words with one clear question.",
+      "For the CTO email list, keep the first email under 100 words with one clear question.",
       "At larger companies VPs of Engineering and engineering managers run evaluations. Add them to your brief.",
       "Do not guess their stack in your first line. Use what they publish, such as an engineering blog or job posts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a CTO email list?", "A CTO email list is a file of technology leaders, such as CTOs, VPs of Engineering and IT Directors, with verified business emails, titles and company details. Developer tool companies, IT services firms and agencies use it to reach the people who approve technical spend. Clean Rows builds each list fresh to the buyer's ICP."],
+    ["What is a CTO email list?", "A CTO email list is a file of technology leaders, such as CTOs, VPs of Engineering and IT Directors, with verified business emails, titles and company details. Developer tool companies, IT services firms and agencies use it to reach the people who approve technical spend. Clean Rows builds each CTO email list fresh to the buyer's ICP."],
     ["Where can I buy a CTO email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. A 10,000 contact list arrives within 24 hours."],
-    ["How much does a CTO email list cost?", "At Clean Rows, 10,000 CTO contacts cost $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Is it legal to buy a CTO email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
-    ["How many CTOs will my list have?", "That depends on your ICP. We build every list fresh rather than selling one fixed file."],
-    ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before the file is delivered."],
-    ["How do you verify the emails?", "Every email is checked with two separate verification tools, then a person reviews the whole list before delivery. Duplicates are removed before the file reaches you."],
-    ["Does every contact include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route."],
-    ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you agree before payment is the standard we check against, so titles, industries, company size and locations must match it."],
+    ["How much does a CTO email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time, which is $19.90 per 1,000. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
+    ["How many CTOs will my list have?", "That depends on your ICP. We build every CTO email list fresh rather than selling one fixed file."],
     ["Should I contact the CTO or the CIO?", "Contact the CTO at software companies, where the CTO owns the product and engineering team. Contact the CIO or IT Director at other companies, where they own internal systems and IT vendors. You can include both and let the company type decide."],
     ["Who reports to the CTO?", "Usually the VP of Engineering, engineering managers, architects and the heads of DevOps, data and security. At startups the CTO may still write code and lead a small team directly. The CTO reports to the CEO."],
-    ["How do I find a CTO's email address?", "For one company, check the website, the engineering blog and the CTO's LinkedIn or GitHub profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of technology leaders, a list built to your ICP saves days of research. Clean Rows delivers 10,000 verified contacts in 24 hours."],
+    ["How do I find a CTO's email address?", "For one company, check the website, the engineering blog and the CTO's LinkedIn or GitHub profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of technology leaders, a list built to your ICP saves days of research. Clean Rows delivers the 10,000 contact package in 24 hours."],
     ["Can I get CTOs at startups only?", "Yes. Set company size bands in your brief, for example 10 to 50 staff. Then choose whether cofounders who hold the CTO title count."],
-    ["How fast will I get my list?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. A 1,000 contact list takes about 3 hours and 100,000 or more takes 5 to 7 business days. Files come as a CSV or Google Sheet."],
-    ["Can I get a free sample first?", "Yes. Send your brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
-    ["Can I filter CTOs by the technology their company uses?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Filter by industry, company size, location and title instead, then read each company's engineering blog or job posts before you write."],
     ["Should I email the CTO or the VP of Engineering?", "Email the VP of Engineering when your offer changes how the engineering team works day to day. Email the CTO for decisions on architecture, security or large budgets. At a small company the CTO may also run the team, so you can put both titles in one brief."],
     ["What is the difference between a CTO email list and an IT decision makers email list?", "A CTO email list centers on technology and engineering leaders, while an IT decision makers list covers the wider group that buys IT. That group includes roles such as CIOs, IT Directors, IT Managers and heads of infrastructure. Choose the CTO list for developer tools or engineering services and the wider list when several IT roles shape the purchase."],
     ["How often should I verify a CTO email list?", "Verify it again if time has passed between delivery and your send, because people change jobs. Run the addresses through a verification tool before a large campaign and remove the ones that fail. Clean Rows checks every business email with two verification tools before delivery."],
@@ -1290,9 +1248,9 @@ rolePages.push({
   ],
   serviceSchema: serviceSchema(
     "CTO email list",
-    "CTO email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "CTO email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every CTO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/cto-email-list`,
-    "Growth: 10,000 CTO contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/ceo-email-list", "The top of the company", "CEO and founder title rules."],
@@ -1308,9 +1266,9 @@ rolePages.push({
   key: "cio",
   slug: "cio-email-list",
   meta: {
-    title: "CIO Email List: 10,000 IT Leaders for $199 | Clean Rows",
+    title: "CIO Email List: 10,000 for $199 | Clean Rows",
     description:
-      "A CIO email list built to your ICP: CIOs, VPs of IT, IT Directors and Heads of IT with verified emails. 10,000 CIO contacts for $199, paid once.",
+      "A CIO email list built to your ICP: CIOs, VPs of IT, IT Directors and Heads of IT with verified emails. 10,000 contacts for $199, paid once.",
     label: "CIO email list",
     serviceName: "CIO email list",
     audience: "B2B teams selling infrastructure, security and software to IT buyers",
@@ -1320,7 +1278,7 @@ rolePages.push({
     accent: "for the people who buy IT",
     intro:
       "A CIO email list from Clean Rows gives you the CIOs, VPs of IT, IT Directors and Heads of IT at the companies you target, with exact titles, verified business emails, phone numbers and company details. We research it fresh to your brief and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 CIO and IT leader contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "cio_email_list.csv",
@@ -1330,9 +1288,9 @@ rolePages.push({
       ["VI", "VP of IT"],
       ["ID", "IT Director, Head of IT"],
     ],
-    chips: ["Verified emails", "LinkedIn profiles"],
+    chips: ["Verified emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from a CIO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a CIO email list", intro: "Real rows with emails and phone numbers masked. Every CIO email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every CIO contact list",
     intro: fieldsIntro,
@@ -1343,7 +1301,7 @@ rolePages.push({
   titleMap: {
     heading: "Which IT leadership titles a CIO list can cover",
     intro:
-      "A CIO buys for the business, not for a product team. CIOs and IT Directors choose the infrastructure, security tools, business software and IT services the whole company runs on. That makes them a different buyer from the CTO, who leads engineering at software companies. You pick the IT titles and we agree the title map before research starts.",
+      "A CIO buys for the business, not for a product team. CIOs and IT Directors choose the infrastructure, security tools, business software and IT services the whole company runs on. That makes them a different buyer from the CTO, who leads engineering at software companies. You pick the IT titles and we match the titles to your brief before research starts.",
     rows: [
       ["CIO, Chief Information Officer", "Owns IT strategy, budget and vendors for the whole company", "Always"],
       ["VP of IT, VP Information Technology", "Runs IT operations and often signs vendor contracts", "You sell to larger companies where the CIO delegates buying"],
@@ -1387,16 +1345,16 @@ rolePages.push({
   },
   packages: {
     heading: "CIO email list pricing",
-    lead: "10,000 CIO and IT leader contacts cost $199. That works out at $19.90 per 1,000, paid once, with no seats and no credits to use up.",
+    lead: "The 10,000 contact package costs $199. That works out at $19.90 per 1,000, paid once, with no seats and no credits to use up.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 CIO contacts",
+    note: "Every package has the same standard fields. If the CIO email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a CIO list",
   },
   prebuilt: {
     heading: "Prebuilt CIO database or a list built to your brief",
     intro: "You can buy IT leader contacts as a prebuilt CIO database or as a list researched for your order. This is how the two compare.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt file can work when its industry and size categories match your market exactly. If you sell something specific, such as backup software to IT Directors at hospitals and clinics, a list built to your brief keeps the wrong companies out. Comparing this with a seat based data platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt file can work when its industry and size categories match your market exactly. If you sell something specific, such as backup software to IT Directors at hospitals and clinics, a list built to your brief keeps the wrong companies out. Comparing this with a seat based data platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a CIO email list",
@@ -1419,15 +1377,15 @@ rolePages.push({
   faqs: [
     ["What is a CIO email list?", "A CIO email list is a file of Chief Information Officers and other IT leaders with names, exact titles, verified business emails and company details. Vendors of infrastructure, security and business software use it to reach the people who approve IT spend. Clean Rows researches each list fresh to the buyer's brief."],
     ["What is the difference between a CIO list and a CTO list?", "A CIO runs internal IT for the whole company, so they buy infrastructure, security tools and business systems. A CTO usually leads engineering at a software company and buys tools for the product team. If you sell to IT departments, start with the CIO list; if you sell to developers, see the CTO list."],
-    ["Can a CIO email list include other IT leaders?", "Yes. Add VPs of IT, IT Directors, Heads of IT and security or infrastructure heads to the same brief. We agree the title map before research, so the file only holds the IT roles you want."],
-    ["How much does a CIO email list cost?", "10,000 CIO and IT leader contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Can a CIO email list include other IT leaders?", "Yes. Add VPs of IT, IT Directors, Heads of IT and security or infrastructure heads to the same brief. We match the titles to your brief before research, so the file only holds the IT roles you want."],
+    ["How much does a CIO email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["Can you target IT Directors at mid sized companies only?", "Yes. Set employee bands in the brief (for example 200 to 1,000) and choose IT Director as the title."],
     ["Do you include CISOs?", "Only if you ask for them. Security leaders can sit in the same file as CIOs and IT Directors. They can also go in a separate order if you run a security campaign."],
     ["How do you verify CIO emails?", "Every business email is checked with two separate verification tools. A person then reviews titles and companies against your brief before the file is delivered."],
     ["Can I see a sample of the CIO list first?", "Yes. Send your IT brief and we deliver a free sample built to it within 24 hours. No card, no call and no signup."],
     ["Is it legal to email CIOs?", "Emailing business contacts from public B2B sources is allowed in most places when you follow the outreach rules. Use honest sender details, include a working opt out and honor every removal request; in the UK and EU, GDPR also applies. This is general information, not legal advice."],
-    ["Do CIO contacts include phone numbers?", "Yes. The fields include the company phone, plus a mobile where we find one. Expect a mobile on roughly 50 to 60 percent of rows, with each one marked."],
-    ["Can I get a hospital CIO email list?", "Yes. Add hospitals or health systems to your brief with the IT titles, company size and locations you want. We build the list to those filters. Use the free sample to check the titles first."],
+    ["Do CIO contacts include phone numbers?", "Yes. The fields include the company phone, plus a mobile where we find one. Expect a mobile on roughly 50 to 60 percent of rows across our lists, with each one marked."],
+    ["Can I get a hospital CIO email list?", "Yes. Add hospitals or health systems to your brief with the IT titles, company size and locations you want. We build the CIO email list to those filters. Use the free sample to check the titles first."],
     ["Why not buy a general C suite list?", "You can, but a general C suite list also holds leaders who may have no say in IT purchases. A CIO list stays with the IT titles you choose, such as CIO, VP of IT, IT Director and Head of IT. That keeps your IT message with people whose job it fits."],
   ],
   closing: {
@@ -1458,9 +1416,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "CIO email list",
-    "CIO and IT leader email lists built fresh to the buyer's brief from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "CIO and IT leader email lists built fresh to the buyer's brief from public B2B sources. Emails checked with two verification tools and every CIO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/cio-email-list`,
-    "Growth: 10,000 CIO contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/cto-email-list", "Engineering leaders", "CTO and VP of Engineering titles."],
@@ -1476,7 +1434,7 @@ rolePages.push({
   key: "law-firms",
   slug: "law-firms-email-list",
   meta: {
-    title: "Lawyers Email List: 10,000 Attorneys for $199 | Clean Rows",
+    title: "Lawyers Email List: 10,000 for $199 | Clean Rows",
     description:
       "A lawyers email list built to your brief: partners, attorneys and firm administrators by practice area, firm size and location. 10,000 for $199, paid once.",
     label: "Lawyers email list",
@@ -1488,7 +1446,7 @@ rolePages.push({
     accent: "by practice area and firm size",
     intro:
       "A lawyers email list from Clean Rows gives you the managing partners, partners, attorneys and firm administrators at the law firms you choose, with verified business emails, phone numbers and firm details. We build it to your practice areas and firm sizes and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 lawyer and law firm contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "lawyers_email_list.csv",
@@ -1500,7 +1458,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Practice areas"],
   },
-  sample: { heading: "Sample rows from a lawyers email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a lawyers email list", intro: "Real rows with emails and phone numbers masked. Every lawyers email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every law firm contact list",
     intro: fieldsIntro,
@@ -1511,7 +1469,7 @@ rolePages.push({
   titleMap: {
     heading: "Which law firm roles a lawyers email list can cover",
     intro:
-      "Who buys at a law firm depends on what you sell. Partners decide on anything that touches clients or fees, while firm administrators and legal operations staff run software, billing and suppliers. At a small firm the founding attorney often does all of it. You choose the roles and we agree the title map before research starts.",
+      "Who buys at a law firm depends on what you sell. Partners decide on anything that touches clients or fees, while firm administrators and legal operations staff run software, billing and suppliers. At a small firm the founding attorney often does all of it. Name the roles you want and we match the titles to your brief before research starts.",
     rows: [
       ["Managing Partner, Founding Partner", "Runs the firm and signs off spend", "Always, for anything that changes how the firm runs"],
       ["Partner, Equity Partner", "Owns a practice group and its clients", "You sell to a practice area, such as marketing for personal injury firms"],
@@ -1555,16 +1513,16 @@ rolePages.push({
   },
   packages: {
     heading: "Lawyers email list pricing",
-    lead: "10,000 lawyer and law firm contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. You avoid seat fees, subscriptions and credit packs.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 law firm contacts",
+    note: "Every package has the same standard fields. If the lawyers email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a law firm list",
   },
   prebuilt: {
     heading: "Prebuilt attorney database or a list built to your brief",
     intro: "Law firm contacts are sold as prebuilt attorney databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every firm in a broad category. When your offer only suits one practice area or firm size, such as intake software for personal injury firms with 10 to 50 staff, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every firm in a broad category. When your offer only suits one practice area or firm size, such as intake software for personal injury firms with 10 to 50 staff, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a lawyers email list",
@@ -1589,13 +1547,13 @@ rolePages.push({
     ["Can I get a personal injury lawyers email list?", "Yes. Choose personal injury as the practice area and we only include firms whose own website lists that work. You can add firm size, location and roles to narrow it further."],
     ["Is an attorney email list different from a law firms email list?", "Only in focus. An attorney list can include several lawyers at each firm, while a law firms list usually holds one or two decision makers per firm. Tell us which you need and we set the brief that way."],
     ["Do you include in house counsel?", "Not by default, because in house lawyers work at companies rather than law firms. If you sell to legal departments, ask for General Counsel and in house legal titles and we build that as a separate brief."],
-    ["How much does a lawyers email list cost?", "10,000 lawyer and law firm contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a lawyers email list cost?", "A lawyers email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
     ["Can I use the list as an attorney mailing list?", "Yes, for email campaigns. Every row has a verified business email plus the firm name, domain, HQ phone and location. Postal addresses are not part of the standard fields."],
     ["How do you check the emails?", "Each business email is checked with two separate verification tools. A person then reviews firm names, practice areas and titles against your brief before delivery."],
     ["Can I get a free sample of a law firm list?", "Yes. Send your practice areas, firm size and locations and we deliver a free sample within 24 hours. No card, no call and no signup."],
     ["Is it legal to send cold emails to lawyers?", "Business outreach to lawyers at their work address is allowed in most places when you follow the email rules. Use honest sender details, include a working opt out and remove anyone who asks; in the UK and EU, GDPR also applies. This is general information, not legal advice."],
     ["Where can I buy a lawyers email list?", "You can buy a lawyers email list from Clean Rows, a list building service, as well as from list sellers and data platforms. Clean Rows builds yours to your practice areas, firm sizes, locations and roles. You can check a free sample built to your brief before you pay."],
-    ["What data is included in a lawyers email list?", "Each list has fields for first and last name, exact job title, firm name, domain and verified business email. They also cover company phone, personal and firm LinkedIn URLs, firm size, industry and location. A mobile appears on roughly 50 to 60 percent of rows and each one is marked. Tech stack data is not included."],
+    ["What data is included in a lawyers email list?", "Each list has fields for first and last name, exact job title, firm name, domain and verified business email. They also cover company phone, personal and firm LinkedIn URLs where found, firm size, industry and location. A mobile appears on roughly 50 to 60 percent of rows across our lists and each one is marked. Tech stack data is not included."],
     ["How can I check the quality of a lawyer email list before I buy?", "Check a free sample built to your own brief. Open some firm websites to see whether the practice areas, titles and firm sizes match, then ask how the emails were checked. Clean Rows checks every business email with two verification tools and a person reviews the list before delivery."],
   ],
   closing: {
@@ -1755,15 +1713,15 @@ rolePages.push({
       ]
     ],
     "notes": [
-      "Recruiters who approach attorneys as candidates should note that outreach goes to business emails. The list holds no personal emails.",
+      "Recruiters who approach attorneys as candidates should note that outreach goes to business emails. The lawyers email list holds no personal emails.",
       "See [B2B lead lists for agencies](/for/agencies), [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment)."
     ]
   },
   serviceSchema: serviceSchema(
     "Lawyers email list",
-    "Lawyer and law firm email lists built fresh to the buyer's brief by practice area, firm size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Lawyer and law firm email lists built fresh to the buyer's brief by practice area, firm size and location from public B2B sources. Emails checked with two verification tools and every lawyers email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/law-firms-email-list`,
-    "Growth: 10,000 law firm contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/accountants-email-list", "Accounting firms", "CPAs, partners and firm owners."],
@@ -1790,8 +1748,8 @@ rolePages.push({
     title: "Recruiters email list",
     accent: "agency, search and in house talent teams",
     intro:
-      "A recruiters email list from Clean Rows gives you agency recruiters, recruitment consultants, staffing firm owners, executive search partners and in house talent acquisition leaders at the companies you choose, with verified business emails, LinkedIn URLs and company details. We build it to the roles, seniority, staffing focus and company sizes you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 recruiter contacts for $199. One time. No seats.",
+      "A recruiters email list from Clean Rows gives you agency recruiters, recruitment consultants, staffing firm owners, executive search partners and in house talent acquisition leaders at the companies you choose, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the roles, seniority, staffing focus and company sizes you set and deliver the file as a CSV or Google Sheet, with 10,000 contacts for $199 in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "recruiters_email_list.csv",
@@ -1803,7 +1761,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Staffing focus"],
   },
-  sample: { heading: "Sample rows from a recruiters email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a recruiters email list", intro: "Real rows with emails and phone numbers masked. Every recruiters email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every recruiter contact list",
     intro: fieldsIntro,
@@ -1814,7 +1772,7 @@ rolePages.push({
   titleMap: {
     heading: "Which recruiter roles a recruiters email list can cover",
     intro:
-      "Who buys depends on where the recruiter works and what you sell. Agency owners sign off tools and services for the whole firm, while consultants and in house recruiters pick the tools they use every day. You choose the roles and we agree the title map before research starts.",
+      "Who buys depends on where the recruiter works and what you sell. Agency owners sign off tools and services for the whole firm, while consultants and in house recruiters pick the tools they use every day. Name the roles you want and we match the titles to your brief before research starts.",
     rows: [
       ["Recruiter, Recruitment Consultant, Senior Consultant", "Fills roles for clients at an agency", "You sell sourcing tools, job ads or candidate search tools"],
       ["Staffing Firm Owner, Managing Director, Branch Director", "Runs the agency and signs off spend", "You sell an ATS, payroll, back office services or contractor funding"],
@@ -1837,7 +1795,7 @@ rolePages.push({
     paragraphs: [
       "Recruiters work in three kinds of team and each needs its own brief. Agency recruiters and staffing firm owners fill roles for clients. Executive search partners run senior searches. In house talent acquisition managers, heads of talent and technical recruiters hire for their own company. Tell us which group you sell to and we build the title map around it.",
       "Companies that sell ATS and sourcing tools, job boards, background checks, payroll and EOR services use the list to reach the recruiters who run hiring day to day. Freelance and contractor platforms use it for partnership outreach to staffing and search firms.",
-      "Selling to the HR leader who owns the people budget? See the [HR director email list](/lists/hr-director-email-list). Run a staffing agency? Read [how to find leads for a staffing agency](/blog/how-to-find-leads-for-staffing-agency). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing). The free sample comes first.",
+      "Selling to the HR leader who owns the people budget? See the [HR director email list](/lists/hr-director-email-list). Run a staffing agency? Read [how to find leads for a staffing agency](/blog/how-to-find-leads-for-staffing-agency). Prices sit in the [package cards](#packages) below, with more detail on [pricing](/pricing). The free sample comes first.",
     ],
   },
   filters: {
@@ -1858,16 +1816,16 @@ rolePages.push({
   },
   packages: {
     heading: "Recruiters email list pricing",
-    lead: "10,000 recruiter contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. You avoid seat fees, subscriptions and credit packs.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 recruiter contacts",
+    note: "Every package has the same standard fields. If the recruiters email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a recruiter list",
   },
   prebuilt: {
     heading: "Prebuilt recruiter database or a list built to your brief",
     intro: "Recruiter contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every recruiter in a broad category. When your offer only suits one kind of team, such as payroll for contract staffing firms with 10 to 50 staff, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every recruiter in a broad category. When your offer only suits one kind of team, such as payroll for contract staffing firms with 10 to 50 staff, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a recruiters email list",
@@ -1883,17 +1841,17 @@ rolePages.push({
       "Write to agency and in house recruiters differently. Agencies sell to clients, while in house teams hire for one employer.",
       "Keep it short and make one clear ask.",
       "Show the product in one image or a short clip instead of a long description.",
-      "Send one follow up at most.",
+      "One follow up is a safe start; test more with your recruiters audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I target agency recruiters only?", "Yes. Ask for agency recruiters and we only include people at staffing firms, recruitment agencies and search firms. In house talent teams are left out unless you add them. You can narrow further by role, seniority and staffing focus."],
     ["Do you include in house talent teams?", "Yes, when you ask for them. We add talent acquisition managers, heads of talent and technical recruiters who hire for their own company. You can order them alone or with agency recruiters, using two title rules in one order."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery. Recruiters change jobs, so plan to use the list soon after it arrives."],
+    ["How fresh is the data?", "Rows are gathered for your order, not copied from a database. Every business email passes two verification tools and a person reviews the recruiters email list before delivery. Recruiters change jobs, so plan to use the list soon after it arrives."],
     ["Is a recruiters email list GDPR friendly?", "We build lists from public B2B sources only, with work contact details and no personal emails. We honor removal requests. Under GDPR, B2B outreach usually relies on legitimate interest, so include a clear opt out and remove anyone who asks. This is general information, not legal advice."],
-    ["Can I get mobile numbers for recruiters?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the company HQ phone as a second route."],
-    ["How much does a recruiters email list cost?", "10,000 recruiter contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Can I get mobile numbers for recruiters?", "Yes, when public sources show one. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. Every row also has the company HQ phone as a second route."],
+    ["How much does a recruiters email list cost?", "A recruiters email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get a recruiters email list sample built to your brief",
@@ -1962,9 +1920,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "Recruiters email list",
-    "Recruiter, staffing firm, executive search and talent acquisition email lists built fresh to the buyer's brief by role, seniority, staffing focus, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Recruiter, staffing firm, executive search and talent acquisition email lists built fresh to the buyer's brief by role, seniority, staffing focus, company size and location from public B2B sources. Emails checked with two verification tools and every recruiters email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/recruiters-email-list`,
-    "Growth: 10,000 recruiter contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/hr-director-email-list", "HR directors", "HR Directors and CHROs, for HR tech, benefits and hiring services."],
@@ -1991,8 +1949,8 @@ rolePages.push({
     title: "Notary signing agents email list",
     accent: "mobile notaries and loan signing agents",
     intro:
-      "A notary signing agents email list from Clean Rows gives you mobile notaries, loan signing agents and the owners of notary and apostille businesses, with verified business emails, LinkedIn URLs and business details. We build it to the roles, signing focus, business size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 notary and signing agent contacts for $199. One time. No seats.",
+      "A notary signing agents email list from Clean Rows gives you mobile notaries, loan signing agents and the owners of notary and apostille businesses, with verified business emails and business details, plus LinkedIn URLs where found. We build it to the roles, signing focus, business size and locations you set and deliver the file as a CSV or Google Sheet, with 10,000 contacts for $199 in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "notary_signing_agents_email_list.csv",
@@ -2004,7 +1962,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Signing focus"],
   },
-  sample: { heading: "Sample rows from a notary signing agents email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a notary signing agents email list", intro: "Real rows with emails and phone numbers masked. Every notary signing agents email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every notary contact list",
     intro: fieldsIntro,
@@ -2015,7 +1973,7 @@ rolePages.push({
   titleMap: {
     heading: "Which notary roles a notary signing agents email list can cover",
     intro:
-      "Most notaries work alone or run a small business, so the person you email is usually the person who decides. What changes is the work they do: loan signings, general mobile work or apostille and document services. You choose the roles and we agree the title map before research starts.",
+      "Most notaries work alone or run a small business, so the person you email is usually the person who decides. What changes is the work they do: loan signings, general mobile work or apostille and document services. You pick the roles; we match the titles to your brief before any research.",
     rows: [
       ["Loan Signing Agent, Certified Signing Agent", "Handles mortgage and refinance signings for title and escrow", "You sell signing assignments, training or signing software"],
       ["Mobile Notary, Traveling Notary", "Meets clients on site for general notary work", "You sell scheduling, payment or marketing tools"],
@@ -2038,7 +1996,7 @@ rolePages.push({
     paragraphs: [
       "Title and escrow companies use the list to grow their pool of signing agents in the areas where they close loans. Signing services use it to recruit notaries and to reach notary business owners who take overflow work. Lenders use it to find agents for their own closings.",
       "Notary training providers, insurance sellers and software companies use the same list to reach notaries who run their own business. Each row carries the business name, domain and location next to the verified email, so you can sort by area before you send.",
-      "Selling to law firms that use notaries? See the [lawyers email list](/lists/law-firms-email-list). Selling to the agents at the other side of the closing? See the [real estate agents email list](/lists/real-estate-agents-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Selling to law firms that use notaries? See the [lawyers email list](/lists/law-firms-email-list). Selling to the agents at the other side of the closing? See the [real estate agents email list](/lists/real-estate-agents-email-list). Compare sizes in the [packages section](#packages) or on our [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -2059,16 +2017,16 @@ rolePages.push({
   },
   packages: {
     heading: "Notary signing agents email list pricing",
-    lead: "10,000 notary and signing agent contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 notary contacts",
+    note: "Every package has the same standard fields. If the notary signing agents email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a notary list",
   },
   prebuilt: {
     heading: "Prebuilt notary database or a list built to your brief",
     intro: "Notary contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every notary in a broad area. When your offer only suits loan signing agents in the places you close loans, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every notary in a broad area. When your offer only suits loan signing agents in the places you close loans, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a notary signing agents email list",
@@ -2084,17 +2042,17 @@ rolePages.push({
       "State the fee or the offer plainly. Notaries compare offers quickly.",
       "Keep it short and make one clear ask, such as joining your signer list.",
       "Send from a real person with a phone number they can call back.",
-      "Send one follow up at most.",
+      "One follow up is a safe start; test more with your notary signing agents audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a notary signing agents email list?", "A notary signing agents email list is a file of mobile notaries, loan signing agents and notary business owners with names, titles, verified business emails and business details. Title companies, signing services and notary software sellers use it for outreach. Clean Rows builds each list fresh to the roles and areas you choose."],
+    ["What is a notary signing agents email list?", "A notary signing agents email list is a file of mobile notaries, loan signing agents and notary business owners with names, titles, verified business emails and business details. Title companies, signing services and notary software sellers use it for outreach. Clean Rows builds each notary signing agents email list fresh to the roles and areas you choose."],
     ["Can I target loan signing agents only?", "Yes. Ask for loan signing agents and we only include notaries whose title or business lists loan or mortgage signings. General notaries are left out unless you add them."],
     ["Can I choose the areas the notaries serve?", "Yes. Set the locations you need and we match each notary by where they live or the area their business lists. You can add business size and role to narrow it further."],
-    ["Do you include phone numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the business phone where one is listed."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a notary signing agents email list cost?", "10,000 notary and signing agent contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include phone numbers?", "Yes, when public sources show one. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. Every row also has the business phone where one is listed."],
+    ["How fresh is the data?", "We research the notary signing agents email list after you order instead of exporting an old file. Every business email passes two verification tools and a person reviews the notary signing agents email list before delivery."],
+    ["How much does a notary signing agents email list cost?", "A notary signing agents email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get a notary signing agents email list sample built to your brief",
@@ -2154,15 +2112,15 @@ rolePages.push({
       ["Notary training and software sellers", "Courses, scheduling or journal software", "Mobile Notaries and Notary Business Owners", "Signing focus and business size"],
     ],
     notes: [
-      "Every row is a notary at their business address. The list holds no personal emails.",
+      "Every row is a notary at their business address. The notary signing agents email list holds no personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
     ],
   },
   serviceSchema: serviceSchema(
     "Notary signing agents email list",
-    "Notary signing agent, mobile notary and notary business email lists built fresh to the buyer's brief by role, signing focus, business size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Notary signing agent, mobile notary and notary business email lists built fresh to the buyer's brief by role, signing focus, business size and location from public B2B sources. Emails checked with two verification tools and every notary signing agents email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/notary-signing-agents-email-list`,
-    "Growth: 10,000 notary contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/law-firms-email-list", "Law firms", "Partners, attorneys and firm administrators."],
@@ -2189,8 +2147,8 @@ rolePages.push({
     title: "Real estate agents email list",
     accent: "agents, brokers and brokerage owners",
     intro:
-      "A real estate agents email list from Clean Rows gives you agents, brokers, team leads and brokerage owners at the brokerages you choose, with verified business emails, LinkedIn URLs and brokerage details. We build it to the roles, residential or commercial focus, brokerage size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 real estate agent contacts for $199. One time. No seats.",
+      "A real estate agents email list from Clean Rows gives you agents, brokers, team leads and brokerage owners at the brokerages you choose, with verified business emails and brokerage details, plus LinkedIn URLs where found. We build it to the roles, residential or commercial focus, brokerage size and locations you set and deliver the file as a CSV or Google Sheet, with 10,000 contacts for $199 in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "real_estate_agents_email_list.csv",
@@ -2202,7 +2160,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Brokerage details"],
   },
-  sample: { heading: "Sample rows from a real estate agents email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a real estate agents email list", intro: "Real rows with emails and phone numbers masked. Every real estate agents email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every real estate agent contact list",
     intro: fieldsIntro,
@@ -2213,7 +2171,7 @@ rolePages.push({
   titleMap: {
     heading: "Which real estate roles a real estate agents email list can cover",
     intro:
-      "Who buys depends on what you sell. Agents pick their own tools and services, team leads buy for a small group and brokers and brokerage owners sign off anything the whole office uses. You choose the roles and we agree the title map before research starts.",
+      "Who buys depends on what you sell. Agents pick their own tools and services, team leads buy for a small group and brokers and brokerage owners sign off anything the whole office uses. You pick the roles; we match the titles to your brief before any research.",
     rows: [
       ["Real Estate Agent, Realtor, Sales Associate", "Lists and sells homes for clients", "You sell lead generation, marketing or transaction tools"],
       ["Team Lead, Team Owner", "Runs a team of agents inside a brokerage", "You sell CRM, coaching or tools bought for a team"],
@@ -2236,7 +2194,7 @@ rolePages.push({
     paragraphs: [
       "Proptech and CRM companies use the list to reach agents who pick their own tools and the brokers who buy for a whole office. Mortgage lenders and title companies use it to build referral relationships with agents in the markets they serve.",
       "Insurance, home warranty and moving companies use the same list for partnership outreach. Marketing agencies use it to find agents and teams that want more listings. Each row carries the brokerage name, domain and location next to the verified email.",
-      "Selling to the notaries at the closing table? See the [notary signing agents email list](/lists/notary-signing-agents-email-list). Selling insurance products alongside agents? See the [insurance agents email list](/lists/insurance-agents-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Selling to the notaries at the closing table? See the [notary signing agents email list](/lists/notary-signing-agents-email-list). Selling insurance products alongside agents? See the [insurance agents email list](/lists/insurance-agents-email-list). Prices sit in the [package cards](#packages) below, with more detail on [pricing](/pricing).",
     ],
   },
   filters: {
@@ -2257,16 +2215,16 @@ rolePages.push({
   },
   packages: {
     heading: "Real estate agents email list pricing",
-    lead: "10,000 real estate agent contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. You avoid seat fees, subscriptions and credit packs.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 real estate contacts",
+    note: "Every package has the same standard fields. If the real estate agents email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a real estate list",
   },
   prebuilt: {
     heading: "Prebuilt realtor database or a list built to your brief",
     intro: "Real estate agent contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every agent in a broad region. When your offer only suits brokerage owners or commercial brokers in certain markets, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every agent in a broad region. When your offer only suits brokerage owners or commercial brokers in certain markets, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a real estate agents email list",
@@ -2282,7 +2240,7 @@ rolePages.push({
       "Lead with listings, closings or time saved.",
       "Write to brokers about the office and to agents about their own business.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "One follow up is a safe start; test more with your real estate agents audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -2290,9 +2248,9 @@ rolePages.push({
     ["What is a real estate agents email list?", "A real estate agents email list is a file of agents, brokers, team leads and brokerage owners with names, titles, verified business emails and brokerage details. Proptech, mortgage and title companies use it for outreach. Clean Rows builds each list fresh to the roles and markets you choose."],
     ["Can I target brokers and brokerage owners only?", "Yes. Ask for managing brokers and brokerage owners and we leave individual agents out. You can narrow further by brokerage size and market."],
     ["Can I get commercial real estate brokers?", "Yes. Choose commercial as the focus and we only include brokers whose title or brokerage lists commercial property. Residential agents are left out unless you add them."],
-    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the brokerage phone where one is listed."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery. Agents move between brokerages, so plan to use the list soon after it arrives."],
-    ["How much does a real estate agents email list cost?", "10,000 real estate agent contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include mobile numbers?", "Yes, when public sources show one. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. Every row also has the brokerage phone where one is listed."],
+    ["How fresh is the data?", "Rows are gathered for your order, not copied from a database. Every business email passes two verification tools and a person reviews the real estate agents email list before delivery. Agents move between brokerages, so plan to use the list soon after it arrives."],
+    ["How much does a real estate agents email list cost?", "A real estate agents email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get a real estate agents email list sample built to your brief",
@@ -2316,7 +2274,7 @@ rolePages.push({
       id: "role-brokerage-size",
       kicker: "BY BROKERAGE SIZE",
       heading: "Which roles to ask for by brokerage size",
-      intro: "Match the role to the size of the brokerage, because the person who buys changes as a brokerage grows. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the size of the brokerage, because the person who buys changes as a brokerage grows. For the real estate agents email list, use this as a starting title map and adjust it to your offer.",
       columns: ["Brokerage size", "Roles to start with"],
       rows: [
         ["Solo agents and small teams", "Agents, Team Leads and Team Owners"],
@@ -2353,15 +2311,15 @@ rolePages.push({
       ["Marketing agencies", "Listing marketing, ads or websites", "Team Leads and Brokerage Owners", "Market and brokerage size"],
     ],
     notes: [
-      "Every row is an agent or broker at their work address. The list holds no personal emails.",
+      "Every row is an agent or broker at their work address. The real estate agents email list holds no personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
     ],
   },
   serviceSchema: serviceSchema(
     "Real estate agents email list",
-    "Real estate agent, broker and brokerage owner email lists built fresh to the buyer's brief by role, focus, brokerage size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Real estate agent, broker and brokerage owner email lists built fresh to the buyer's brief by role, focus, brokerage size and location from public B2B sources. Emails checked with two verification tools and every real estate agents email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/real-estate-agents-email-list`,
-    "Growth: 10,000 real estate agent contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/notary-signing-agents-email-list", "Notary signing agents", "Mobile notaries and loan signing agents."],
@@ -2388,8 +2346,8 @@ rolePages.push({
     title: "Insurance agents email list",
     accent: "independent agents, producers and agency owners",
     intro:
-      "An insurance agents email list from Clean Rows gives you independent agents, agency owners, principals and producers at the agencies you choose, with verified business emails, LinkedIn URLs and agency details. We build it to the roles, lines of business, agency size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 insurance agent contacts for $199. One time. No seats.",
+      "An insurance agents email list from Clean Rows gives you independent agents, agency owners, principals and producers at the agencies you choose, with verified business emails and agency details, plus LinkedIn URLs where found. We build it to the roles, lines of business, agency size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "insurance_agents_email_list.csv",
@@ -2401,7 +2359,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Lines of business"],
   },
-  sample: { heading: "Sample rows from an insurance agents email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an insurance agents email list", intro: "Real rows with emails and phone numbers masked. Every insurance agents email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every insurance agent contact list",
     intro: fieldsIntro,
@@ -2412,7 +2370,7 @@ rolePages.push({
   titleMap: {
     heading: "Which insurance roles an insurance agents email list can cover",
     intro:
-      "Who buys depends on the size of the agency and what you sell. At a small agency the owner decides everything, while larger agencies have producers who sell and managers who run systems and carrier relationships. You choose the roles and we agree the title map before research starts.",
+      "Who buys depends on the size of the agency and what you sell. At a small agency the owner decides everything, while larger agencies have producers who sell and managers who run systems and carrier relationships. For the insurance agents email list, your brief sets the roles and we match the titles before research starts.",
     rows: [
       ["Independent Insurance Agent", "Sells policies from several carriers", "You offer carrier appointments, quoting tools or leads"],
       ["Agency Owner, Principal, President", "Owns the agency and signs off spend", "You sell agency software, marketing or acquisition services"],
@@ -2435,7 +2393,7 @@ rolePages.push({
     paragraphs: [
       "Carriers and wholesalers use the list to recruit independent agencies and to reach producers in the lines they write. Insurtech companies use it to reach agency owners who choose software and the operations managers who run it.",
       "Marketing agencies and lead sellers use the same list to find agencies that want more clients. Acquirers use it to reach owners of agencies in the areas they buy in. Each row carries the agency name, domain and location next to the verified email.",
-      "Selling to the agents who refer home buyers? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to other financial firms? See the [accountants email list](/lists/accountants-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Selling to the agents who refer home buyers? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to other financial firms? See the [accountants email list](/lists/accountants-email-list). Compare sizes in the [packages section](#packages) or on our [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -2456,16 +2414,16 @@ rolePages.push({
   },
   packages: {
     heading: "Insurance agents email list pricing",
-    lead: "10,000 insurance agent contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "For the insurance agents email list, the 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 insurance agent contacts",
+    note: "Every package has the same standard fields. If the insurance agents email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an insurance agent list",
   },
   prebuilt: {
     heading: "Prebuilt insurance agent database or a list built to your brief",
     intro: "Insurance agent contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every agent in a broad region. When your offer only suits commercial lines agencies of a certain size, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every agent in a broad region. When your offer only suits commercial lines agencies of a certain size, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an insurance agents email list",
@@ -2481,7 +2439,7 @@ rolePages.push({
       "Lead with commission, new markets or time saved on quoting.",
       "Write to owners about the agency and to producers about their book.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own insurance agents contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -2489,9 +2447,9 @@ rolePages.push({
     ["What is an insurance agents email list?", "An insurance agents email list is a file of independent agents, agency owners and producers with names, titles, verified business emails and agency details. Carriers, wholesalers and insurtech companies use it for outreach. Clean Rows builds each list fresh to the roles and lines of business you choose."],
     ["Can I target independent agents only?", "Yes. We include independent agencies by default and leave captive agents out unless you ask for them. You can narrow further by line of business and agency size."],
     ["Can I filter by line of business?", "Yes. Choose commercial lines, personal lines, life and health or benefits and we check each agency's own website for that work. Agencies that write several lines can be included or left out."],
-    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the agency phone where one is listed."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does an insurance agents email list cost?", "10,000 insurance agent contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. Every row also has the agency phone where one is listed."],
+    ["How fresh is the data?", "We research the insurance agents email list after you order instead of exporting an old file. Each address is verified twice and the insurance agents email list gets a human review before delivery."],
+    ["How much does an insurance agents email list cost?", "10,000 contacts on your insurance agents email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get an insurance agents email list sample built to your brief",
@@ -2515,7 +2473,7 @@ rolePages.push({
       id: "role-agency-size",
       kicker: "BY AGENCY SIZE",
       heading: "Which roles to ask for by agency size",
-      intro: "Match the role to the size of the agency, because the person who buys changes as an agency grows. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the size of the agency, because the person who buys changes as an agency grows. Treat it as a first draft of your title rules and change it to suit what you sell.",
       columns: ["Agency size", "Roles to start with"],
       rows: [
         ["Solo agents", "Independent Insurance Agents"],
@@ -2550,15 +2508,15 @@ rolePages.push({
       ["Agency acquirers", "Acquisition or partnership offers", "Agency Owners and Principals", "Agency size and location"],
     ],
     notes: [
-      "Every row is an agent at their work address. The list holds no personal emails.",
+      "Every row is an agent at their work address. The insurance agents email list holds no personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
     ],
   },
   serviceSchema: serviceSchema(
     "Insurance agents email list",
-    "Insurance agent, producer and agency owner email lists built fresh to the buyer's brief by role, line of business, agency size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Insurance agent, producer and agency owner email lists built fresh to the buyer's brief by role, line of business, agency size and location from public B2B sources. Emails checked with two verification tools and every insurance agents email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/insurance-agents-email-list`,
-    "Growth: 10,000 insurance agent contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."],
@@ -2585,8 +2543,8 @@ rolePages.push({
     title: "Dentists email list",
     accent: "practice owners, office managers and DSO leaders",
     intro:
-      "A dentists email list from Clean Rows gives you practice owners, dentists, office managers and DSO leaders at the dental practices you choose, with verified business emails, LinkedIn URLs and practice details. We build it to the roles, specialties, practice size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 dental practice contacts for $199. One time. No seats.",
+      "A dentists email list from Clean Rows gives you practice owners, dentists, office managers and DSO leaders at the dental practices you choose, with verified business emails and practice details, plus LinkedIn URLs where found. We build it to the roles, specialties, practice size and locations you set and deliver the file as a CSV or Google Sheet, with 10,000 contacts for $199 in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "dentists_email_list.csv",
@@ -2598,7 +2556,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Specialties"],
   },
-  sample: { heading: "Sample rows from a dentists email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a dentists email list", intro: "Real rows with emails and phone numbers masked. Every dentists email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every dental practice contact list",
     intro: fieldsIntro,
@@ -2609,7 +2567,7 @@ rolePages.push({
   titleMap: {
     heading: "Which dental roles a dentists email list can cover",
     intro:
-      "Who buys at a dental practice depends on what you sell. Owners decide on equipment, financing and anything clinical, while office managers run software, billing and suppliers. At a DSO, regional and operations leaders buy for many offices. You choose the roles and we agree the title map before research starts.",
+      "Who buys at a dental practice depends on what you sell. Owners decide on equipment, financing and anything clinical, while office managers run software, billing and suppliers. At a DSO, regional and operations leaders buy for many offices. You pick the roles; we match the titles to your brief before any research.",
     rows: [
       ["Practice Owner, Owner Dentist", "Owns the practice and signs off spend", "You sell equipment, financing or practice services"],
       ["Dentist, Associate Dentist", "Treats patients and often influences purchases", "You sell clinical products, training or continuing education"],
@@ -2632,7 +2590,7 @@ rolePages.push({
     paragraphs: [
       "Dental suppliers and equipment companies use the list to reach practice owners who approve purchases. Practice software and billing companies use it to reach office managers who run the systems every day. They also reach DSO leaders who buy for many offices.",
       "Dental marketing agencies, financing companies and continuing education providers use the same list to reach owners and dentists in the specialties they serve. Each row carries the practice name, domain and location next to the verified email.",
-      "Selling to the owners of small businesses in any field? See the [small business email list](/lists/business-owners-email-list). Selling to the accountants who advise practices? See the [accountants email list](/lists/accountants-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Selling to the owners of small businesses in any field? See the [small business email list](/lists/business-owners-email-list). Selling to the accountants who advise practices? See the [accountants email list](/lists/accountants-email-list). Prices sit in the [package cards](#packages) below, with more detail on [pricing](/pricing).",
     ],
   },
   filters: {
@@ -2653,16 +2611,16 @@ rolePages.push({
   },
   packages: {
     heading: "Dentists email list pricing",
-    lead: "10,000 dental practice contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "For the dentists email list, the 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. You avoid seat fees, subscriptions and credit packs.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 dental contacts",
+    note: "Every package has the same standard fields. If the dentists email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a dental list",
   },
   prebuilt: {
     heading: "Prebuilt dentist database or a list built to your brief",
     intro: "Dental practice contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every practice in a broad region. When your offer only suits one specialty or practice size, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every practice in a broad region. When your offer only suits one specialty or practice size, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a dentists email list",
@@ -2678,17 +2636,17 @@ rolePages.push({
       "Write to owners about the practice and to office managers about the daily work.",
       "Lead with chair time, patient numbers or hours saved.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "One follow up is a safe start; test more with your dentists audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a dentists email list?", "A dentists email list is a file of practice owners, dentists, office managers and DSO leaders with names, titles, verified business emails and practice details. Dental suppliers, software and marketing companies use it for outreach. Clean Rows builds each list fresh to the roles and specialties you choose."],
+    ["What is a dentists email list?", "A dentists email list is a file of practice owners, dentists, office managers and DSO leaders with names, titles, verified business emails and practice details. Dental suppliers, software and marketing companies use it for outreach. Clean Rows builds each dentists email list fresh to the roles and specialties you choose."],
     ["Can I target practice owners only?", "Yes. Ask for practice owners and we only include the owner dentist at each practice. Associate dentists and office managers are left out unless you add them."],
     ["Do you include DSO leaders?", "Yes, when you ask for them. We add regional, operations and procurement leaders at dental support organizations as a separate title rule."],
     ["Can I filter by specialty?", "Yes. Choose general dentistry, orthodontics, pediatric dentistry, oral surgery, periodontics or endodontics and we check each practice's own website for that work."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a dentists email list cost?", "10,000 dental practice contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How fresh is the data?", "Rows are gathered for your order, not copied from a database. Every business email passes two verification tools and a person reviews the dentists email list before delivery."],
+    ["How much does a dentists email list cost?", "A dentists email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get a dentists email list sample built to your brief",
@@ -2712,7 +2670,7 @@ rolePages.push({
       id: "role-practice-type",
       kicker: "BY PRACTICE TYPE",
       heading: "Which roles to ask for by practice type",
-      intro: "Match the role to the type of practice, because the person who buys changes with it. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the type of practice, because the person who buys changes with it. For the dentists email list, use this as a starting title map and adjust it to your offer.",
       columns: ["Practice type", "Roles to start with"],
       rows: [
         ["Single dentist practices", "Practice Owners"],
@@ -2754,9 +2712,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "Dentists email list",
-    "Dentist, dental practice owner, office manager and DSO leader email lists built fresh to the buyer's brief by role, specialty, practice size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Dentist, dental practice owner, office manager and DSO leader email lists built fresh to the buyer's brief by role, specialty, practice size and location from public B2B sources. Emails checked with two verification tools and every dentists email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/dentists-email-list`,
-    "Growth: 10,000 dental practice contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
@@ -2783,8 +2741,8 @@ rolePages.push({
     title: "Construction companies email list",
     accent: "owners, project managers and estimators",
     intro:
-      "A construction companies email list from Clean Rows gives you owners, project managers, estimators and operations leaders at the contractors you choose, with verified business emails, LinkedIn URLs and company details. We build it to the roles, trades, company size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 construction company contacts for $199. One time. No seats.",
+      "A construction companies email list from Clean Rows gives you owners, project managers, estimators and operations leaders at the contractors you choose, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the roles, trades, company size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "construction_companies_email_list.csv",
@@ -2796,7 +2754,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Trades"],
   },
-  sample: { heading: "Sample rows from a construction companies email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a construction companies email list", intro: "Real rows with emails and phone numbers masked. Every construction companies email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every construction company contact list",
     intro: fieldsIntro,
@@ -2807,7 +2765,7 @@ rolePages.push({
   titleMap: {
     heading: "Which construction roles a construction companies email list can cover",
     intro:
-      "Who buys at a contractor depends on what you sell. Owners sign off large purchases, estimators choose suppliers at bid time, project managers run the job and operations leaders own equipment, safety and systems. You choose the roles and we agree the title map before research starts.",
+      "Who buys at a contractor depends on what you sell. Owners sign off large purchases, estimators choose suppliers at bid time, project managers run the job and operations leaders own equipment, safety and systems. The roles come from you and we match the titles to your brief before research begins.",
     rows: [
       ["Owner, President, Principal", "Owns the company and signs off spend", "Always, for anything that changes how the company runs"],
       ["Project Manager, Senior Project Manager", "Runs jobs from start to handover", "You sell project software, materials or site services"],
@@ -2830,7 +2788,7 @@ rolePages.push({
     paragraphs: [
       "Construction software companies use the list to reach the project managers and operations leaders who run jobs and the owners who sign off. Equipment dealers and rental companies use it to reach operations managers and superintendents.",
       "Materials suppliers use the same list to reach estimators at bid time. Insurance, staffing and financing companies use it to reach owners. Each row carries the company name, domain and location next to the verified email.",
-      "Selling to manufacturers too? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to the agents who sell new homes? See the [real estate agents email list](/lists/real-estate-agents-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Selling to manufacturers too? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to the agents who sell new homes? See the [real estate agents email list](/lists/real-estate-agents-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -2851,16 +2809,16 @@ rolePages.push({
   },
   packages: {
     heading: "Construction companies email list pricing",
-    lead: "10,000 construction company contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 construction contacts",
+    note: "Every package has the same standard fields. If the construction companies email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a construction list",
   },
   prebuilt: {
     heading: "Prebuilt contractor database or a list built to your brief",
     intro: "Construction company contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every contractor in a broad region. When your offer only suits one trade or company size, such as estimating software for commercial electrical contractors, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every contractor in a broad region. When your offer only suits one trade or company size, such as estimating software for commercial electrical contractors, a list built to your brief keeps every row relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a construction companies email list",
@@ -2876,7 +2834,7 @@ rolePages.push({
       "Lead with time on site, bid wins or cost per job.",
       "Write to estimators before bids and to project managers during jobs.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own construction companies contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -2884,9 +2842,9 @@ rolePages.push({
     ["What is a construction companies email list?", "A construction companies email list is a file of owners, project managers, estimators and operations leaders at contractors with names, titles, verified business emails and company details. Construction software, equipment and materials sellers use it for outreach. Clean Rows builds each list fresh to the roles and trades you choose."],
     ["Can I target one trade?", "Yes. Choose the trade (such as electrical, plumbing, HVAC or roofing) and we check each company's own website for that work. You can add sector, company size and location to narrow it further."],
     ["Can I target estimators only?", "Yes. Ask for estimators and chief estimators and we leave other roles out. Many buyers add project managers as a second title rule in the same order."],
-    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the company HQ phone as a second route."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a construction companies email list cost?", "10,000 construction company contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include mobile numbers?", "Yes, if one appears in public sources. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. Every row also has the company HQ phone as a second route."],
+    ["How fresh is the data?", "Each construction companies email list is researched when you order, not pulled from a stored file. Two verification tools check each email and a person reads the construction companies email list before it ships."],
+    ["How much does a construction companies email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a construction companies email list sample built to your brief",
@@ -2910,7 +2868,7 @@ rolePages.push({
       id: "role-company-size",
       kicker: "BY COMPANY SIZE",
       heading: "Which roles to ask for by contractor size",
-      intro: "Match the role to the size of the contractor, because the person who buys changes as a company grows. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the size of the contractor, because the person who buys changes as a company grows. Adjust the rows to fit your offer before you send the brief.",
       columns: ["Contractor size", "Roles to start with"],
       rows: [
         ["Small contractors", "Owners and Presidents"],
@@ -2947,15 +2905,15 @@ rolePages.push({
       ["Insurance, staffing and financing companies", "Policies, crews or equipment finance", "Owners and Presidents", "Company size and location"],
     ],
     notes: [
-      "Every row is a contractor contact at their work address. The list holds no personal emails.",
+      "Every row is a contractor contact at their work address. The construction companies email list holds no personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
     ],
   },
   serviceSchema: serviceSchema(
     "Construction companies email list",
-    "Construction company owner, project manager, estimator and operations leader email lists built fresh to the buyer's brief by role, trade, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Construction company owner, project manager, estimator and operations leader email lists built fresh to the buyer's brief by role, trade, company size and location from public B2B sources. Emails checked with two verification tools and every construction companies email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/construction-companies-email-list`,
-    "Growth: 10,000 construction company contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/manufacturing-email-list", "Manufacturing", "Plant, operations and procurement leaders."],
@@ -2982,8 +2940,8 @@ rolePages.push({
     title: "Healthcare email list",
     accent: "clinics, hospitals and care providers",
     intro:
-      "A healthcare email list from Clean Rows gives you practice owners, administrators and operations and purchasing leaders at the clinics, hospitals and care providers you choose, with verified business emails, LinkedIn URLs and organization details. We build it to the roles, care settings, organization size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 healthcare contacts for $199. One time. No seats.",
+      "A healthcare email list from Clean Rows gives you practice owners, administrators and operations and purchasing leaders at the clinics, hospitals and care providers you choose, with verified business emails and organization details, plus LinkedIn URLs where found. We build it to the roles, care settings, organization size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "healthcare_email_list.csv",
@@ -2995,7 +2953,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Care settings"],
   },
-  sample: { heading: "Sample rows from a healthcare email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a healthcare email list", intro: "Real rows with emails and phone numbers masked. Every healthcare email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every healthcare contact list",
     intro: fieldsIntro,
@@ -3006,7 +2964,7 @@ rolePages.push({
   titleMap: {
     heading: "Which healthcare roles a healthcare email list can cover",
     intro:
-      "Who buys at a care provider depends on what you sell and how large the organization is. Owners decide at small practices, while administrators, operations leaders and purchasing teams run software, supplies and services at larger groups and hospitals. You choose the roles and we agree the title map before research starts.",
+      "Who buys at a care provider depends on what you sell and how large the organization is. Owners decide at small practices, while administrators, operations leaders and purchasing teams run software, supplies and services at larger groups and hospitals. The roles come from you and we match the titles to your brief before research begins.",
     rows: [
       ["Practice Owner, Managing Partner", "Owns a clinic or group practice and signs off spend", "You sell to independent practices"],
       ["Practice Administrator, Practice Manager", "Runs staff, billing and suppliers", "You sell practice software, billing or supplies"],
@@ -3028,8 +2986,8 @@ rolePages.push({
     heading: "A healthcare email list for medical suppliers, health software and staffing companies",
     paragraphs: [
       "Medical supply and equipment companies use the list to reach purchasing leaders and practice owners. Health software and billing companies use it to reach administrators and operations leaders who run the systems every day.",
-      "Healthcare staffing firms, facility services companies and training providers use the same list to reach the leaders who hire and buy for care sites. The list holds business contact data from public B2B sources only. It holds no patient data and we honor removal requests.",
-      "Selling to the doctors inside these organizations? See the [physicians email list](/lists/physicians-email-list). Selling to nursing leaders? See the [nurses email list](/lists/nurses-email-list). Selling to one profession? See the [pharmacist](/lists/pharmacists-email-list), [physical therapist](/lists/physical-therapists-email-list), [nurse practitioners](/lists/nurse-practitioners-email-list) and [surgeons](/lists/surgeons-email-list) email lists. Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Healthcare staffing firms, facility services companies and training providers use the same list to reach the leaders who hire and buy for care sites. The healthcare email list holds business contact data from public B2B sources only. It holds no patient data and we honor removal requests.",
+      "Selling to the doctors inside these organizations? See the [physicians email list](/lists/physicians-email-list). Selling to nursing leaders? See the [nurses email list](/lists/nurses-email-list). Selling to one profession? See the [pharmacist](/lists/pharmacists-email-list), [physical therapist](/lists/physical-therapists-email-list), [nurse practitioners](/lists/nurse-practitioners-email-list) and [surgeons](/lists/surgeons-email-list) email lists. Compare sizes in the [packages section](#packages) or on our [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -3050,16 +3008,16 @@ rolePages.push({
   },
   packages: {
     heading: "Healthcare email list pricing",
-    lead: "10,000 healthcare contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 healthcare contacts",
+    note: "Every package has the same standard fields. If the healthcare email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a healthcare list",
   },
   prebuilt: {
     heading: "Prebuilt healthcare database or a list built to your brief",
     intro: "Healthcare contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every provider in a broad category. When your offer only suits one care setting or role, such as supply contracts for outpatient centers, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every provider in a broad category. When your offer only suits one care setting or role, such as supply contracts for outpatient centers, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a healthcare email list",
@@ -3075,17 +3033,17 @@ rolePages.push({
       "Lead with staff time, supply costs or patient flow.",
       "Write to purchasing about contracts and to administrators about daily work.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own healthcare contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a healthcare email list?", "A healthcare email list is a file of practice owners, administrators and operations and purchasing leaders at care providers with names, titles, verified business emails and organization details. Medical suppliers, health software and staffing companies use it for outreach. Clean Rows builds each list fresh to the roles and care settings you choose."],
+    ["What is a healthcare email list?", "A healthcare email list is a file of practice owners, administrators and operations and purchasing leaders at care providers with names, titles, verified business emails and organization details. Medical suppliers, health software and staffing companies use it for outreach. Clean Rows builds each healthcare email list fresh to the roles and care settings you choose."],
     ["Which care settings can I choose?", "You can choose clinics, group practices, hospitals, home care, senior care or outpatient centers. We check each organization's own website for the settings you name."],
-    ["Does the list include patient data?", "No. The list holds business contact data from public B2B sources only, such as names, titles, work emails and organization details. It never includes patient data or personal emails."],
+    ["Does the healthcare email list include patient data?", "No. The list holds business contact data from public B2B sources only, such as names, titles, work emails and organization details. It never includes patient data or personal emails."],
     ["Do you verify medical licenses?", "No. We match each person by the title and organization they list in public sources. We do not check medical licenses or credentials."],
     ["Can someone ask to be removed?", "Yes. We honor every removal request and leave that person out of future lists. Your outreach should also include a clear opt out."],
-    ["How much does a healthcare email list cost?", "10,000 healthcare contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a healthcare email list cost?", "10,000 contacts on your healthcare email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a healthcare email list sample built to your brief",
@@ -3109,7 +3067,7 @@ rolePages.push({
       id: "role-health-size",
       kicker: "BY ORGANIZATION SIZE",
       heading: "Which roles to ask for by organization size",
-      intro: "Match the role to the size of the organization, because the person who buys changes as it grows. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the size of the organization, because the person who buys changes as it grows. Treat it as a first draft of your title rules and change it to suit what you sell.",
       columns: ["Organization size", "Roles to start with"],
       rows: [
         ["Single site practices", "Practice Owners and Practice Managers"],
@@ -3145,15 +3103,15 @@ rolePages.push({
       ["Facility services and training providers", "Cleaning, maintenance or staff training", "Directors of Operations", "Organization size and location"],
     ],
     notes: [
-      "The list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
+      "The healthcare email list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
     ],
   },
   serviceSchema: serviceSchema(
     "Healthcare email list",
-    "Healthcare email lists of practice owners, administrators and operations and purchasing leaders at care providers, built fresh to the buyer's brief by role, care setting, organization size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Healthcare email lists of practice owners, administrators and operations and purchasing leaders at care providers, built fresh to the buyer's brief by role, care setting, organization size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every healthcare email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/healthcare-email-list`,
-    "Growth: 10,000 healthcare contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
@@ -3180,8 +3138,8 @@ rolePages.push({
     title: "Chiropractor email list",
     accent: "clinic owners and chiropractors",
     intro:
-      "A chiropractor email list from Clean Rows gives you chiropractic clinic owners, chiropractors and clinic managers at the clinics you choose, with verified business emails, LinkedIn URLs and clinic details. We build it to the roles, clinic size, care focus and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 chiropractic clinic contacts for $199. One time. No seats.",
+      "A chiropractor email list from Clean Rows gives you chiropractic clinic owners, chiropractors and clinic managers at the clinics you choose, with verified business emails and clinic details, plus LinkedIn URLs where found. We build it to the roles, clinic size, care focus and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "chiropractor_email_list.csv",
@@ -3193,7 +3151,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Clinic details"],
   },
-  sample: { heading: "Sample rows from a chiropractor email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a chiropractor email list", intro: "Real rows with emails and phone numbers masked. Every chiropractor email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every chiropractic clinic contact list",
     intro: fieldsIntro,
@@ -3204,7 +3162,7 @@ rolePages.push({
   titleMap: {
     heading: "Which chiropractic roles a chiropractor email list can cover",
     intro:
-      "Most chiropractic clinics are small, so the owner is usually the buyer. Larger clinics and groups add clinic managers who run billing, scheduling and suppliers. You choose the roles and we agree the title map before research starts.",
+      "Most chiropractic clinics are small, so the owner is usually the buyer. Larger clinics and groups add clinic managers who run billing, scheduling and suppliers. Your brief sets the roles and we match the titles before research starts.",
     rows: [
       ["Clinic Owner, Owner Chiropractor", "Owns the clinic and signs off spend", "Always, for anything that changes how the clinic runs"],
       ["Chiropractor, Associate Chiropractor", "Treats patients and often influences purchases", "You sell equipment, products or continuing education"],
@@ -3226,8 +3184,8 @@ rolePages.push({
     heading: "A chiropractor email list for clinic software, equipment and marketing companies",
     paragraphs: [
       "Clinic software and billing companies use the list to reach clinic owners and the managers who run the front office. Equipment and supplement companies use it to reach owners and chiropractors who choose the products they use with patients.",
-      "Marketing agencies, continuing education providers and practice coaches use the same list to reach owners who want to grow a clinic. The list holds business contact data from public B2B sources only and we honor removal requests.",
-      "Selling to medical practices too? See the [physicians email list](/lists/physicians-email-list). Selling to other care providers? See the [healthcare email list](/lists/healthcare-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Marketing agencies, continuing education providers and practice coaches use the same list to reach owners who want to grow a clinic. It contains business contact data from public B2B sources only; removal requests are always honored.",
+      "Selling to medical practices too? See the [physicians email list](/lists/physicians-email-list). Selling to other care providers? See the [healthcare email list](/lists/healthcare-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -3248,16 +3206,16 @@ rolePages.push({
   },
   packages: {
     heading: "Chiropractor email list pricing",
-    lead: "10,000 chiropractic clinic contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 chiropractic contacts",
+    note: "Every package has the same standard fields. If the chiropractor email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a chiropractic list",
   },
   prebuilt: {
     heading: "Prebuilt chiropractor database or a list built to your brief",
     intro: "Chiropractic clinic contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every clinic in a broad region. When your offer only suits multi clinic groups or one care focus, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every clinic in a broad region. When your offer only suits multi clinic groups or one care focus, a list built to your brief keeps every row relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a chiropractor email list",
@@ -3273,7 +3231,7 @@ rolePages.push({
       "Lead with patient visits, time saved or simpler billing.",
       "Write to owners about the clinic and to managers about the front office.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own chiropractor contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -3281,9 +3239,9 @@ rolePages.push({
     ["What is a chiropractor email list?", "A chiropractor email list is a file of clinic owners, chiropractors and clinic managers with names, titles, verified business emails and clinic details. Clinic software, equipment and marketing companies use it for outreach. Clean Rows builds each list fresh to the roles and locations you choose."],
     ["Can I target clinic owners only?", "Yes. Ask for clinic owners and we only include the owner at each clinic. Associate chiropractors and managers are left out unless you add them."],
     ["Can I filter by care focus?", "Yes. Choose family care, sports care, rehabilitation or wellness and we check each clinic's own website for that focus. Clinics that list several can be included or left out."],
-    ["Does the list include patient data?", "No. The list holds business contact data from public B2B sources only. It never includes patient data or personal emails. We do not verify licenses."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a chiropractor email list cost?", "10,000 chiropractic clinic contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Does the chiropractor email list include patient data?", "No. The chiropractor email list holds business contact data from public B2B sources only. It never includes patient data or personal emails. We do not verify licenses."],
+    ["How fresh is the data?", "Each chiropractor email list is researched when you order, not pulled from a stored file. Two verification tools check each email and a person reads the chiropractor email list before it ships."],
+    ["How much does a chiropractor email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a chiropractor email list sample built to your brief",
@@ -3307,7 +3265,7 @@ rolePages.push({
       id: "role-clinic-size",
       kicker: "BY CLINIC SIZE",
       heading: "Which roles to ask for by clinic size",
-      intro: "Match the role to the size of the clinic, because the person who buys changes as a clinic grows. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the size of the clinic, because the person who buys changes as a clinic grows. Adjust the rows to fit your offer before you send the brief.",
       columns: ["Clinic size", "Roles to start with"],
       rows: [
         ["Single chiropractor clinics", "Clinic Owners"],
@@ -3342,15 +3300,15 @@ rolePages.push({
       ["Continuing education providers", "Courses and seminars", "Chiropractors and Clinic Owners", "Care focus"],
     ],
     notes: [
-      "The list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
+      "The chiropractor email list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
     ],
   },
   serviceSchema: serviceSchema(
     "Chiropractor email list",
-    "Chiropractor and chiropractic clinic owner email lists built fresh to the buyer's brief by role, care focus, clinic size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Chiropractor and chiropractic clinic owner email lists built fresh to the buyer's brief by role, care focus, clinic size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every chiropractor email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/chiropractors-email-list`,
-    "Growth: 10,000 chiropractic clinic contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/physical-therapists-email-list", "Physical therapists", "Clinic owners, clinic directors and physical therapists."],
@@ -3377,8 +3335,8 @@ rolePages.push({
     title: "Nurses email list",
     accent: "nursing leaders and nurse practitioners",
     intro:
-      "A nurses email list from Clean Rows gives you nurse managers, directors of nursing, nurse practitioners and charge nurses at the hospitals, clinics and care providers you choose, with verified business emails, LinkedIn URLs and employer details. We build it to the roles, care settings, organization size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 nursing contacts for $199. One time. No seats.",
+      "A nurses email list from Clean Rows gives you nurse managers, directors of nursing, nurse practitioners and charge nurses at the hospitals, clinics and care providers you choose, with verified business emails and employer details, plus LinkedIn URLs where found. We build it to the roles, care settings, organization size and locations you set and send 10,000 contacts for $199 as a CSV or Google Sheet within 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "nurses_email_list.csv",
@@ -3390,7 +3348,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Care settings"],
   },
-  sample: { heading: "Sample rows from a nurses email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a nurses email list", intro: "Real rows with emails and phone numbers masked. Every nurses email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every nursing contact list",
     intro: fieldsIntro,
@@ -3401,7 +3359,7 @@ rolePages.push({
   titleMap: {
     heading: "Which nursing roles a nurses email list can cover",
     intro:
-      "Nursing leaders run units, staff schedules and the products their teams use every day. Directors of nursing buy for a whole site, nurse managers for a unit and nurse practitioners often run their own patient panels. You choose the roles and we agree the title map before research starts.",
+      "Nursing leaders run units, staff schedules and the products their teams use every day. Directors of nursing buy for a whole site, nurse managers for a unit and nurse practitioners often run their own patient panels. Name the roles you want and we match the titles to your brief before research starts.",
     rows: [
       ["Chief Nursing Officer, Director of Nursing", "Leads nursing across a site", "You sell staffing, training or nursing programs"],
       ["Nurse Manager, Unit Manager", "Runs a unit and its staff", "You sell scheduling, supplies or unit tools"],
@@ -3423,7 +3381,7 @@ rolePages.push({
     heading: "A nurses email list for healthcare staffing, education and software companies",
     paragraphs: [
       "Healthcare staffing firms use the list to reach directors of nursing and nurse managers who need to fill shifts. Nursing education and certification providers use it to reach educators and nurse leaders who choose training for their teams.",
-      "Software and supply companies use the same list to reach nurse managers who run units. Practice services firms use it to reach nurse practitioners. The [nurse practitioners email list](/lists/nurse-practitioners-email-list) covers NPs by focus area. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Software and supply companies use the same list to reach nurse managers who run units. Practice services firms use it to reach nurse practitioners. The [nurse practitioners email list](/lists/nurse-practitioners-email-list) covers NPs by focus area. The nurses email list is business contact data from public B2B sources and anyone can ask to be removed.",
       "Selling to the wider care provider? See the [healthcare email list](/lists/healthcare-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
     ],
   },
@@ -3445,16 +3403,16 @@ rolePages.push({
   },
   packages: {
     heading: "Nurses email list pricing",
-    lead: "10,000 nursing contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. No seats, subscriptions or credits are involved.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 nursing contacts",
+    note: "Every package has the same standard fields. If the nurses email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a nursing list",
   },
   prebuilt: {
     heading: "Prebuilt nurse database or a list built to your brief",
     intro: "Nursing contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every nurse in a broad category. When your offer only suits nursing leaders in one care setting, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every nurse in a broad category. When your offer only suits nursing leaders in one care setting, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a nurses email list",
@@ -3470,17 +3428,17 @@ rolePages.push({
       "Lead with staff time, shift coverage or patient care.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a nurses email list?", "A nurses email list is a file of nurse managers, directors of nursing, nurse practitioners and charge nurses with names, titles, verified business emails and employer details. Healthcare staffing, education and software companies use it for outreach. Clean Rows builds each list fresh to the roles and care settings you choose."],
+    ["What is a nurses email list?", "A nurses email list is a file of nurse managers, directors of nursing, nurse practitioners and charge nurses with names, titles, verified business emails and employer details. Healthcare staffing, education and software companies use it for outreach. Clean Rows builds each nurses email list fresh to the roles and care settings you choose."],
     ["Do you include nurse practitioners?", "Yes. Ask for nurse practitioners and we include people who list that title at a clinic, hospital or practice. You can order them alone or with nursing leaders, using two title rules in one order."],
     ["Do you include personal emails?", "No. Every contact is reached at a business email from public B2B sources. We never include personal emails, so some clinical staff without a public business email are not on the list."],
     ["Can I filter by specialty?", "Yes, where people name it in their title, such as ICU, pediatrics or oncology. You can also filter by care setting and organization size."],
-    ["Do you verify nursing licenses?", "No. We match each person by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does a nurses email list cost?", "10,000 nursing contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify nursing licenses?", "No. We match each person by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
+    ["How much does a nurses email list cost?", "Your nurses email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a nurses email list sample built to your brief",
@@ -3504,7 +3462,7 @@ rolePages.push({
       id: "role-nursing-setting",
       kicker: "BY CARE SETTING",
       heading: "Which nursing roles to ask for by care setting",
-      intro: "Match the role to the care setting, because the person who decides changes with it. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the care setting, because the person who decides changes with it. Start from these rows and edit them to match your offer.",
       columns: ["Care setting", "Roles to start with"],
       rows: [
         ["Hospitals", "Chief Nursing Officers, Directors of Nursing and Nurse Managers"],
@@ -3540,15 +3498,15 @@ rolePages.push({
       ["Practice services firms", "Billing, marketing or practice support", "Nurse Practitioners", "Practice type and location"],
     ],
     notes: [
-      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
+      "Every contact is reached at a business email from public B2B sources. The nurses email list holds no personal emails and no patient data.",
       "See [B2B lead lists for recruiters](/for/recruitment) or [lead lists for SaaS sales teams](/for/saas).",
     ],
   },
   serviceSchema: serviceSchema(
     "Nurses email list",
-    "Nurse manager, director of nursing, nurse practitioner and charge nurse email lists built fresh to the buyer's brief by role, care setting, organization size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Nurse manager, director of nursing, nurse practitioner and charge nurse email lists built fresh to the buyer's brief by role, care setting, organization size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every nurses email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/nurses-email-list`,
-    "Growth: 10,000 nursing contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/nurse-practitioners-email-list", "Nurse practitioners", "NPs by focus area and practice type."],
@@ -3575,8 +3533,8 @@ rolePages.push({
     title: "Physicians email list",
     accent: "doctors, practice owners and medical directors",
     intro:
-      "A physicians email list from Clean Rows gives you doctors, physician practice owners and medical directors at the practices, clinics and hospitals you choose, with verified business emails, LinkedIn URLs and practice details. We build it to the specialties, roles, practice size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 physician contacts for $199. One time. No seats.",
+      "A physicians email list from Clean Rows gives you doctors, physician practice owners and medical directors at the practices, clinics and hospitals you choose, with verified business emails and practice details, plus LinkedIn URLs where found. We build it to the specialties, roles, practice size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "physicians_email_list.csv",
@@ -3588,7 +3546,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Specialties"],
   },
-  sample: { heading: "Sample rows from a physicians email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a physicians email list", intro: "Real rows with emails and phone numbers masked. Every physicians email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every physician contact list",
     intro: fieldsIntro,
@@ -3599,7 +3557,7 @@ rolePages.push({
   titleMap: {
     heading: "Which physician roles a physicians email list can cover",
     intro:
-      "Who buys depends on where the doctor works. Practice owners decide at independent practices, medical directors set clinical programs at groups and facilities and employed physicians often influence the products their teams use. You choose the roles and we agree the title map before research starts.",
+      "Who buys depends on where the doctor works. Practice owners decide at independent practices, medical directors set clinical programs at groups and facilities and employed physicians often influence the products their teams use. You choose the roles and we match the titles to your brief before research starts.",
     rows: [
       ["Physician Practice Owner, Managing Partner", "Owns the practice and signs off spend", "You sell practice services, software or equipment"],
       ["Medical Director, Chief Medical Officer", "Leads clinical programs for a group or facility", "You sell clinical programs, devices or services"],
@@ -3621,8 +3579,8 @@ rolePages.push({
     heading: "A physicians email list and doctors email list for device, software and pharma companies",
     paragraphs: [
       "Medical device companies use it to reach the specialists who use their products. Health software companies use it to reach practice owners and medical directors who choose systems.",
-      "Pharma and biotech teams use the same list for medical education outreach. Practice services firms use it to reach owners of independent practices. The list holds business contact data from public B2B sources only and we honor removal requests.",
-      "Selling to one specialty? See the [general practitioners](/lists/general-practitioners-email-list), [surgeons](/lists/surgeons-email-list), [orthopedic surgeons](/lists/orthopedic-surgeons-email-list), [plastic surgeons](/lists/plastic-surgeons-email-list) and [ophthalmologist](/lists/ophthalmologists-email-list) email lists. Selling to nursing leaders? See the [nurses email list](/lists/nurses-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Pharma and biotech teams use the same list for medical education outreach. Practice services firms use it to reach owners of independent practices. Only business contact data from public B2B sources goes in the physicians email list and removal requests are honored.",
+      "Selling to one specialty? See the [general practitioners](/lists/general-practitioners-email-list), [surgeons](/lists/surgeons-email-list), [orthopedic surgeons](/lists/orthopedic-surgeons-email-list), [plastic surgeons](/lists/plastic-surgeons-email-list) and [ophthalmologist](/lists/ophthalmologists-email-list) email lists. Selling to nursing leaders? See the [nurses email list](/lists/nurses-email-list). Compare sizes in the [packages section](#packages) or on our [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -3643,16 +3601,16 @@ rolePages.push({
   },
   packages: {
     heading: "Physicians email list pricing",
-    lead: "10,000 physician contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 physician contacts",
+    note: "Every package has the same standard fields. If the physicians email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a physician list",
   },
   prebuilt: {
     heading: "Prebuilt doctor database or a list built to your brief",
     intro: "Physician contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every doctor in a broad category. When your offer only suits one specialty or practice owners, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every doctor in a broad category. When your offer only suits one specialty or practice owners, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a physicians email list",
@@ -3668,16 +3626,16 @@ rolePages.push({
       "Lead with patient outcomes, time saved or simpler work.",
       "Write to owners about the practice and to medical directors about programs.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own physicians contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a physicians email list?", "A physicians email list is a file of doctors, practice owners and medical directors with names, titles, verified business emails and practice details. Medical device, health software and pharma teams use it for outreach. Clean Rows builds each list fresh to the specialties and roles you choose."],
+    ["What is a physicians email list?", "A physicians email list is a file of doctors, practice owners and medical directors with names, titles, verified business emails and practice details. Medical device, health software and pharma teams use it for outreach. Clean Rows builds each physicians email list fresh to the specialties and roles you choose."],
     ["Can I filter by specialty?", "Yes. Choose any specialty the doctor lists (such as family medicine, cardiology or dermatology) and we check each practice's own website or the doctor's title. You can add role, practice size and location."],
     ["Do you verify medical licenses?", "No. We match each doctor by the title and practice they list in public sources. We do not check licenses or credentials and the list holds business contact data only."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a physicians email list cost?", "10,000 physician contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How fresh is the data?", "We research the physicians email list after you order instead of exporting an old file. Each address is verified twice and the physicians email list gets a human review before delivery."],
+    ["How much does a physicians email list cost?", "10,000 contacts on your physicians email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a physicians email list sample built to your brief",
@@ -3701,7 +3659,7 @@ rolePages.push({
       id: "role-practice-setting",
       kicker: "BY PRACTICE TYPE",
       heading: "Which physician roles to ask for by practice type",
-      intro: "Match the role to the type of practice, because the person who decides changes with it. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the type of practice, because the person who decides changes with it. Treat it as a first draft of your title rules and change it to suit what you sell.",
       columns: ["Practice type", "Roles to start with"],
       rows: [
         ["Independent practices", "Physician Practice Owners"],
@@ -3737,15 +3695,15 @@ rolePages.push({
       ["Practice services firms", "Billing, marketing or practice support", "Physician Practice Owners", "Practice size and location"],
     ],
     notes: [
-      "The list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
+      "The physicians email list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
     ],
   },
   serviceSchema: serviceSchema(
     "Physicians email list",
-    "Physician, doctor, practice owner and medical director email lists built fresh to the buyer's brief by specialty, role, practice size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Physician, doctor, practice owner and medical director email lists built fresh to the buyer's brief by specialty, role, practice size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every physicians email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/physicians-email-list`,
-    "Growth: 10,000 physician contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/general-practitioners-email-list", "General practitioners", "Family and primary care doctors and practice owners."],
@@ -3772,8 +3730,8 @@ rolePages.push({
     title: "Pharmaceutical sales representatives email list",
     accent: "pharma and biotech sales teams",
     intro:
-      "A pharmaceutical sales representatives email list from Clean Rows gives you pharma and biotech sales reps, territory managers and district managers at the companies you choose, with verified business emails, LinkedIn URLs and company details. We build it to the roles, therapy areas, company size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 pharma sales contacts for $199. One time. No seats.",
+      "A pharmaceutical sales representatives email list from Clean Rows gives you pharma and biotech sales reps, territory managers and district managers at the companies you choose, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the roles, therapy areas, company size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "pharma_sales_reps_email_list.csv",
@@ -3785,7 +3743,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Therapy areas"],
   },
-  sample: { heading: "Sample rows from a pharmaceutical sales representatives email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a pharmaceutical sales representatives email list", intro: "Real rows with emails and phone numbers masked. Every pharmaceutical sales representatives email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every pharma sales contact list",
     intro: fieldsIntro,
@@ -3796,7 +3754,7 @@ rolePages.push({
   titleMap: {
     heading: "Which pharma sales roles a pharmaceutical sales representatives email list can cover",
     intro:
-      "Pharma sales teams have clear levels. Reps and territory managers sell in the field, district and regional managers lead those reps and sales training and operations leaders choose the tools and programs. You choose the roles and we agree the title map before research starts.",
+      "Pharma sales teams have clear levels. Reps and territory managers sell in the field, district and regional managers lead those reps and sales training and operations leaders choose the tools and programs. You choose the roles and we match the titles to your brief before research starts.",
     rows: [
       ["Pharmaceutical Sales Representative, Specialty Sales Rep", "Calls on doctors and clinics in a territory", "You sell field tools, training or recruiting services"],
       ["Territory Manager, Account Manager", "Owns a territory or key accounts", "You sell account planning or field tools"],
@@ -3819,7 +3777,7 @@ rolePages.push({
     paragraphs: [
       "Sales training and coaching companies use the list to reach district managers and training leaders who choose programs for the field team. Recruiters use it to approach reps and managers at their work address about a new role.",
       "CRM, data and sales enablement companies use the same list to reach sales operations leaders and the managers who run territories. Every contact is reached at a business email from public B2B sources and we honor removal requests.",
-      "Selling to the doctors these reps call on? See the [physicians email list](/lists/physicians-email-list). Selling to sales leaders in other industries? See the [VP of Sales email list](/lists/vp-of-sales-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Selling to the doctors these reps call on? See the [physicians email list](/lists/physicians-email-list). Selling to sales leaders in other industries? See the [VP of Sales email list](/lists/vp-of-sales-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -3840,16 +3798,16 @@ rolePages.push({
   },
   packages: {
     heading: "Pharmaceutical sales representatives email list pricing",
-    lead: "10,000 pharma sales contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 pharma sales contacts",
+    note: "Every package has the same standard fields. If the pharmaceutical sales representatives email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a pharma sales list",
   },
   prebuilt: {
     heading: "Prebuilt pharma rep database or a list built to your brief",
     intro: "Pharma sales contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every rep in a broad category. When your offer only suits district managers in one therapy area, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every rep in a broad category. When your offer only suits district managers in one therapy area, a list built to your brief keeps every row relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a pharmaceutical sales representatives email list",
@@ -3865,7 +3823,7 @@ rolePages.push({
       "Lead with time in the field, call quality or quota.",
       "Write to managers about the team and to reps about their own territory.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own pharmaceutical sales representatives contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -3874,8 +3832,8 @@ rolePages.push({
     ["Can I target district managers only?", "Yes. Ask for district and regional sales managers and we leave reps out. You can narrow further by therapy area and company size."],
     ["Can I filter by therapy area?", "Yes, where people name it in their title, such as oncology or neurology. You can also filter by company type and size."],
     ["Do you include biotech and medical device reps?", "Yes, when you ask for them. We add biotech and medical device sales titles as a separate rule in the same order."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery. Reps move between companies, so plan to use the list soon after it arrives."],
-    ["How much does a pharmaceutical sales representatives email list cost?", "10,000 pharma sales contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How fresh is the data?", "Each pharmaceutical sales representatives email list is researched when you order, not pulled from a stored file. Two verification tools check each email and a person reads the pharmaceutical sales representatives email list before it ships. Reps move between companies, so plan to use the list soon after it arrives."],
+    ["How much does a pharmaceutical sales representatives email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a pharmaceutical sales representatives email list sample built to your brief",
@@ -3935,15 +3893,15 @@ rolePages.push({
       ["Data and analytics providers", "Prescriber and territory data", "Commercial Operations leaders", "Company type and size"],
     ],
     notes: [
-      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails.",
+      "Each row carries a work email found in public B2B sources. The pharmaceutical sales representatives email list holds no personal emails.",
       "See [B2B lead lists for recruiters](/for/recruitment) or [lead lists for SaaS sales teams](/for/saas).",
     ],
   },
   serviceSchema: serviceSchema(
     "Pharmaceutical sales representatives email list",
-    "Pharmaceutical and biotech sales rep, territory manager and district manager email lists built fresh to the buyer's brief by role, therapy area, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Pharmaceutical and biotech sales rep, territory manager and district manager email lists built fresh to the buyer's brief by role, therapy area, company size and location from public B2B sources. Emails checked with two verification tools and every pharmaceutical sales representatives email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/pharmaceutical-sales-reps-email-list`,
-    "Growth: 10,000 pharma sales contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/pharmacists-email-list", "Pharmacists", "Pharmacy owners, managers and clinical pharmacists."],
@@ -3970,8 +3928,8 @@ rolePages.push({
     title: "CMO email list",
     accent: "CMOs, VPs and heads of marketing",
     intro:
-      "A CMO email list from Clean Rows gives you chief marketing officers, VPs of marketing and heads of marketing at the companies you choose, with verified business emails, LinkedIn URLs and company details. We build it to the titles, industries, company size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 marketing leader contacts for $199. One time. No seats.",
+      "A CMO email list from Clean Rows gives you chief marketing officers, VPs of marketing and heads of marketing at the companies you choose, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the titles, industries, company size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "cmo_email_list.csv",
@@ -3981,9 +3939,9 @@ rolePages.push({
       ["VM", "VP of Marketing"],
       ["HM", "Head of Marketing"],
     ],
-    chips: ["Verified emails", "LinkedIn profiles"],
+    chips: ["Verified emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from a CMO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a CMO email list", intro: "Real rows with emails and phone numbers masked. Every CMO email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every CMO contact list",
     intro: fieldsIntro,
@@ -3994,7 +3952,7 @@ rolePages.push({
   titleMap: {
     heading: "Which marketing leader titles a CMO email list can cover",
     intro:
-      "The top marketing title changes with company size. Large companies have a CMO, mid sized ones a VP of marketing and smaller ones a head of marketing who owns the whole budget. You choose the titles and we agree the title map before research starts.",
+      "The top marketing title changes with company size. Large companies have a CMO, mid sized ones a VP of marketing and smaller ones a head of marketing who owns the whole budget. You choose the titles and we match them to your brief before research starts.",
     rows: [
       ["Chief Marketing Officer, CMO", "Owns marketing strategy and the budget", "You sell platforms, agencies or programs the whole team uses"],
       ["VP of Marketing, SVP of Marketing", "Runs the marketing team day to day", "You sell tools and services that need budget sign off"],
@@ -4004,7 +3962,7 @@ rolePages.push({
       ["Chief Growth Officer, Chief Revenue Officer", "Owns growth across marketing and sales", "You sell revenue tools or growth programs"],
     ],
     closing:
-      "Tell us which rows you want and how senior the titles should be. Marketing managers are left out unless you ask. A CMO list for large companies and a head of marketing list for smaller ones can come from one order with two title rules.",
+      "Pick the rows that fit and set how senior each title should be. Marketing managers are left out unless you ask. A CMO list for large companies and a head of marketing list for smaller ones can come from one order with two title rules.",
   },
   count: {
     heading: "How many CMO contacts can you get?",
@@ -4016,8 +3974,8 @@ rolePages.push({
     heading: "A CMO email list for martech, agencies and media sellers",
     paragraphs: [
       "Martech and data companies use the list to reach the marketing leaders who sign off platforms. Agencies use it to reach CMOs and heads of marketing who hire outside help. Media sellers use it to reach the leaders who own the budget.",
-      "Event organizers and research firms use the same list to invite senior marketers. Every row carries the company name, domain, size and location next to the verified email.",
-      "Selling to the next level down? See the [marketing directors email list](/lists/marketing-director-email-list). Selling to the whole leadership team? See the [C level executives email list](/lists/c-level-executives-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Event organizers and research firms use the same list to invite senior marketers. Company name, domain, size and location sit next to each verified email.",
+      "Selling to the next level down? See the [marketing directors email list](/lists/marketing-director-email-list). Need every chief at once? Try the [C level executives email list](/lists/c-level-executives-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -4038,16 +3996,16 @@ rolePages.push({
   },
   packages: {
     heading: "CMO email list pricing",
-    lead: "10,000 marketing leader contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 marketing leader contacts",
+    note: "Every package has the same standard fields. If the CMO email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a marketing leader list",
   },
   prebuilt: {
     heading: "Prebuilt CMO database or a list built to your brief",
     intro: "Marketing leader contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every CMO in a broad category. When your offer only suits one industry or company size, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every CMO in a broad category. For an offer that suits one slice of the market, a list built to your brief avoids paying for rows outside it. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a CMO email list",
@@ -4063,17 +4021,17 @@ rolePages.push({
       "Lead with pipeline, cost per lead or team time.",
       "Show proof you can share, such as a short case or a sample.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own CMO contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a CMO email list?", "A CMO email list is a file of chief marketing officers, VPs of marketing and heads of marketing with names, titles, verified business emails and company details. Martech companies, agencies and media sellers use it for outreach. Clean Rows builds each list fresh to the titles and industries you choose."],
+    ["What is a CMO email list?", "A CMO email list is a file of chief marketing officers, VPs of marketing and heads of marketing with names, titles, verified business emails and company details. Martech companies, agencies and media sellers use it for outreach. Clean Rows builds each CMO email list fresh to the titles and industries you choose."],
     ["Do you include VPs and heads of marketing?", "Yes. Most companies below enterprise size have no CMO, so we add VPs of marketing and heads of marketing unless you ask for CMOs only. You set the titles in your brief."],
-    ["Can I filter by industry and company size?", "Yes. Choose the industries and employee bands you sell to and we match each company before research starts. You can add locations and a list of target accounts."],
-    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the company HQ phone."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a CMO email list cost?", "10,000 marketing leader contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Can I filter by industry and company size?", "Yes. Set the industries and employee bands in your brief and every company is checked against them. You can add locations and a list of target accounts."],
+    ["Do you include mobile numbers?", "Yes, if one appears in public sources. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. You also get the company HQ phone on every row."],
+    ["How fresh is the data?", "Each CMO email list is researched when you order, not pulled from a stored file. Two verification tools check each email and a person reads the CMO email list before it ships."],
+    ["How much does a CMO email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a CMO email list sample built to your brief",
@@ -4097,7 +4055,7 @@ rolePages.push({
       id: "role-cmo-size",
       kicker: "BY COMPANY SIZE",
       heading: "Which marketing titles to ask for by company size",
-      intro: "Match the title to the size of the company, because the top marketing title changes as a company grows. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the title to the size of the company, because the top marketing title changes as a company grows. Adjust the rows to fit your offer before you send the brief.",
       columns: ["Company size", "Titles to start with"],
       rows: [
         ["Small companies", "Heads of Marketing and Marketing Directors"],
@@ -4110,7 +4068,7 @@ rolePages.push({
       id: "role-cmo-function",
       kicker: "BY MARKETING FUNCTION",
       heading: "CMO email lists by marketing function",
-      intro: "Clean Rows builds CMO email lists by function, including demand generation, brand, product marketing and growth. We match each person by the title they list.",
+      intro: "Clean Rows builds CMO email lists by function, including demand generation, brand, product marketing and growth. Each person is matched by the title shown in public sources.",
       subheading: "Marketing functions you can brief",
       columns: ["Function", "What these leaders own", "What to say in your brief"],
       rows: [
@@ -4132,15 +4090,15 @@ rolePages.push({
       ["Event organizers and research firms", "Events, panels and research", "CMOs", "Industry and company size"],
     ],
     notes: [
-      "Every row is a marketing leader at their work address. The list holds no personal emails.",
+      "Every row is a marketing leader at their work address. The CMO email list holds no personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
     ],
   },
   serviceSchema: serviceSchema(
     "CMO email list",
-    "CMO, VP of marketing and head of marketing email lists built fresh to the buyer's brief by title, industry, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "CMO, VP of marketing and head of marketing email lists built fresh to the buyer's brief by title, industry, company size and location from public B2B sources. Emails checked with two verification tools and every CMO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/cmo-email-list`,
-    "Growth: 10,000 marketing leader contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/marketing-director-email-list", "Marketing directors", "CMO, VP and Head of Marketing titles."],
@@ -4167,8 +4125,8 @@ rolePages.push({
     title: "COO email list",
     accent: "COOs, VPs and directors of operations",
     intro:
-      "A COO email list from Clean Rows gives you chief operating officers, VPs of operations and operations directors at the companies you choose, with verified business emails, LinkedIn URLs and company details. We build it to the titles, industries, company size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 operations leader contacts for $199. One time. No seats.",
+      "A COO email list from Clean Rows gives you chief operating officers, VPs of operations and operations directors at the companies you choose, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the titles, industries, company size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "coo_email_list.csv",
@@ -4178,9 +4136,9 @@ rolePages.push({
       ["VO", "VP of Operations"],
       ["OD", "Director of Operations"],
     ],
-    chips: ["Verified emails", "LinkedIn profiles"],
+    chips: ["Verified emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from a COO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a COO email list", intro: "Real rows with emails and phone numbers masked. Every COO email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every COO contact list",
     intro: fieldsIntro,
@@ -4191,7 +4149,7 @@ rolePages.push({
   titleMap: {
     heading: "Which operations titles a COO email list can cover",
     intro:
-      "Operations leadership looks different by company size and industry. Larger companies have a COO, mid sized ones a VP of operations and smaller ones an operations director who runs the day to day. You choose the titles and we agree the title map before research starts.",
+      "Operations leadership looks different by company size and industry. Larger companies have a COO, mid sized ones a VP of operations and smaller ones an operations director who runs the day to day. The titles come from you and we match them to your brief before research begins.",
     rows: [
       ["Chief Operating Officer, COO", "Runs operations across the company", "You sell anything that changes how the company runs"],
       ["VP of Operations, SVP of Operations", "Leads operations teams", "You sell process, logistics or workforce tools"],
@@ -4213,8 +4171,8 @@ rolePages.push({
     heading: "A COO email list for operations software, consulting and logistics sellers",
     paragraphs: [
       "Operations software companies use the list to reach the leaders who run process and systems. Consulting firms use it to reach COOs and VPs of operations who hire outside help. Logistics companies use it to reach supply chain leaders.",
-      "Workforce, facilities and outsourcing providers use the same list to reach the operations leaders who buy these services. Every row carries the company name, domain, size and location next to the verified email.",
-      "Selling to the whole leadership team? See the [C level executives email list](/lists/c-level-executives-email-list). Selling to the people who run sites day to day? See the [general managers email list](/lists/general-managers-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Workforce, facilities and outsourcing providers use the same list to reach the operations leaders who buy these services. Beside every verified email you get the company name, domain, size and location.",
+      "Selling to the whole leadership team? See the [C level executives email list](/lists/c-level-executives-email-list). Selling to the people who run sites day to day? See the [general managers email list](/lists/general-managers-email-list). Compare sizes in the [packages section](#packages) or on our [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -4235,16 +4193,16 @@ rolePages.push({
   },
   packages: {
     heading: "COO email list pricing",
-    lead: "10,000 operations leader contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 operations contacts",
+    note: "Every package has the same standard fields. If the COO email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an operations list",
   },
   prebuilt: {
     heading: "Prebuilt COO database or a list built to your brief",
     intro: "Operations leader contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every COO in a broad category. When your offer only suits one industry or company size, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every COO in a broad category. If your offer fits one industry or size band, a list built to your brief keeps out the rows you cannot use. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a COO email list",
@@ -4260,17 +4218,17 @@ rolePages.push({
       "Lead with time, cost or error rates.",
       "Keep numbers plain and easy to check.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own COO contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a COO email list?", "A COO email list is a file of chief operating officers, VPs of operations and operations directors with names, titles, verified business emails and company details. Operations software, consulting and logistics companies use it for outreach. Clean Rows builds each list fresh to the titles and industries you choose."],
+    ["What is a COO email list?", "A COO email list is a file of chief operating officers, VPs of operations and operations directors with names, titles, verified business emails and company details. Operations software, consulting and logistics companies use it for outreach. Clean Rows builds each COO email list fresh to the titles and industries you choose."],
     ["Do you include VPs and directors of operations?", "Yes. Many companies have no COO, so we add VPs of operations and operations directors unless you ask for COOs only. You set the titles in your brief."],
     ["Can I filter by industry?", "Yes. Choose the industries and employee bands you sell to and we match each company before research starts. You can add locations and target accounts."],
-    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the company HQ phone."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a COO email list cost?", "10,000 operations leader contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. The company HQ phone is on every row as well."],
+    ["How fresh is the data?", "We research the COO email list after you order instead of exporting an old file. Each address is verified twice and the COO email list gets a human review before delivery."],
+    ["How much does a COO email list cost?", "10,000 contacts on your COO email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a COO email list sample built to your brief",
@@ -4294,7 +4252,7 @@ rolePages.push({
       id: "role-coo-size",
       kicker: "BY COMPANY SIZE",
       heading: "Which operations titles to ask for by company size",
-      intro: "Match the title to the size of the company, because the top operations title changes as a company grows. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the title to the size of the company, because the top operations title changes as a company grows. Treat it as a first draft of your title rules and change it to suit what you sell.",
       columns: ["Company size", "Titles to start with"],
       rows: [
         ["Small companies", "Directors of Operations and Heads of Operations"],
@@ -4329,15 +4287,15 @@ rolePages.push({
       ["Workforce and facilities providers", "Staffing, cleaning or maintenance", "Directors of Operations", "Location and company size"],
     ],
     notes: [
-      "Every row is an operations leader at their work address. The list holds no personal emails.",
+      "Every row is an operations leader at their work address. The COO email list holds no personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
     ],
   },
   serviceSchema: serviceSchema(
     "COO email list",
-    "COO, VP of operations and operations director email lists built fresh to the buyer's brief by title, industry, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "COO, VP of operations and operations director email lists built fresh to the buyer's brief by title, industry, company size and location from public B2B sources. Emails checked with two verification tools and every COO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/coo-email-list`,
-    "Growth: 10,000 operations leader contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/c-level-executives-email-list", "C level executives", "CEO, CFO, COO, CMO, CTO and CIO in one list."],
@@ -4364,8 +4322,8 @@ rolePages.push({
     title: "C level executives email list",
     accent: "CEO, CFO, COO, CMO, CTO and CIO",
     intro:
-      "A C level executives email list from Clean Rows gives you CEOs, CFOs, COOs, CMOs, CTOs and CIOs at the companies you choose in one file, with verified business emails, LinkedIn URLs and company details. We build it to the titles, industries, company size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 C level contacts for $199. One time. No seats.",
+      "A C level executives email list from Clean Rows gives you CEOs, CFOs, COOs, CMOs, CTOs and CIOs at the companies you choose in one file, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the titles, industries, company size and locations you set and send 10,000 contacts for $199 as a CSV or Google Sheet within 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "c_level_executives_email_list.csv",
@@ -4377,7 +4335,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Six C level titles"],
   },
-  sample: { heading: "Sample rows from a C level executives email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a C level executives email list", intro: "Real rows with emails and phone numbers masked. Every C level executives email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every C level contact list",
     intro: fieldsIntro,
@@ -4388,7 +4346,7 @@ rolePages.push({
   titleMap: {
     heading: "Which titles a C level executives email list can cover",
     intro:
-      "A C level list puts the leadership team in one file, so you can reach several people at each target company. You choose which of the six titles to include and we agree the title map before research starts.",
+      "A C level list puts the leadership team in one file, so you can reach several people at each target company. You choose which of the six titles to include and we match the titles to your brief before research starts.",
     rows: [
       ["Chief Executive Officer, CEO", "Runs the company and signs off large spend", "Always, for anything company wide"],
       ["Chief Financial Officer, CFO", "Owns finance, budgets and approvals", "You sell finance, risk or spend tools"],
@@ -4432,16 +4390,16 @@ rolePages.push({
   },
   packages: {
     heading: "C level executives email list pricing",
-    lead: "10,000 C level contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. No seats, subscriptions or credits are involved.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 C level contacts",
+    note: "Every package has the same standard fields. If the C level executives email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a C level list",
   },
   prebuilt: {
     heading: "Prebuilt executive database or a list built to your brief",
     intro: "Executive contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every executive in a broad category. When your offer needs the right mix of titles at a set of target accounts, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every executive in a broad category. When your offer needs the right mix of titles at a set of target accounts, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a C level executives email list",
@@ -4457,17 +4415,17 @@ rolePages.push({
       "Lead with the result each leader owns: revenue, cost, risk or speed.",
       "Keep it to a few lines.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a C level executives email list?", "A C level executives email list is a file of CEOs, CFOs, COOs, CMOs, CTOs and CIOs with names, titles, verified business emails and company details. Account based teams, consultancies and event organizers use it for outreach. Clean Rows builds each list fresh to the titles and industries you choose."],
+    ["What is a C level executives email list?", "A C level executives email list is a file of CEOs, CFOs, COOs, CMOs, CTOs and CIOs with names, titles, verified business emails and company details. Account based teams, consultancies and event organizers use it for outreach. Clean Rows builds each C level executives email list fresh to the titles and industries you choose."],
     ["Can I choose which C level titles to include?", "Yes. Pick any of the six titles and we build one title rule for each. You can also set one leader per company or the whole team."],
     ["What if a company has no CMO or COO?", "Smaller companies often do not have every C level title. We leave those rows out unless you ask us to use the next title down, such as a VP of marketing."],
-    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the company HQ phone."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a C level executives email list cost?", "10,000 C level contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include mobile numbers?", "Yes, where public sources list one. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. Each row also carries the company HQ phone."],
+    ["How fresh is the data?", "Research starts when you order; nothing comes from a stored file. Emails go through two verification tools, then a person reviews the whole list."],
+    ["How much does a C level executives email list cost?", "Your C level executives email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a C level executives email list sample built to your brief",
@@ -4491,7 +4449,7 @@ rolePages.push({
       id: "role-clevel-offer",
       kicker: "BY WHAT YOU SELL",
       heading: "Which C level titles to ask for by what you sell",
-      intro: "Match the titles to your offer, because each leader owns a different budget. Use this as a starting title map and adjust it to your brief.",
+      intro: "Match the titles to your offer, because each leader owns a different budget. For the C level executives email list, use this as a starting title map and adjust it to your brief.",
       columns: ["What you sell", "Titles to start with"],
       rows: [
         ["Company wide software or services", "CEO, CFO and COO"],
@@ -4528,15 +4486,15 @@ rolePages.push({
       ["Agencies", "Executive outreach for clients", "The titles each client sells to", "Client ICP"],
     ],
     notes: [
-      "Every row is an executive at their work address. The list holds no personal emails.",
+      "Every row is an executive at their work address. The C level executives email list holds no personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
     ],
   },
   serviceSchema: serviceSchema(
     "C level executives email list",
-    "C level executive email lists of CEOs, CFOs, COOs, CMOs, CTOs and CIOs built fresh to the buyer's brief by title, industry, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "C level executive email lists of CEOs, CFOs, COOs, CMOs, CTOs and CIOs built fresh to the buyer's brief by title, industry, company size and location from public B2B sources. Emails checked with two verification tools and every C level executives email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/c-level-executives-email-list`,
-    "Growth: 10,000 C level contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/ceo-email-list", "CEOs and founders", "CEO, founder and owner title rules."],
@@ -4563,8 +4521,8 @@ rolePages.push({
     title: "Mortgage brokers email list",
     accent: "brokers, loan officers and brokerage owners",
     intro:
-      "A mortgage brokers email list from Clean Rows gives you mortgage brokers, loan officers and brokerage owners at the firms you choose, with verified business emails, LinkedIn URLs and firm details. We build it to the roles, loan focus, brokerage size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 mortgage broker contacts for $199. One time. No seats.",
+      "A mortgage brokers email list from Clean Rows gives you mortgage brokers, loan officers and brokerage owners at the firms you choose, with verified business emails and firm details, plus LinkedIn URLs where found. We build it to the roles, loan focus, brokerage size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "mortgage_brokers_email_list.csv",
@@ -4576,7 +4534,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Loan focus"],
   },
-  sample: { heading: "Sample rows from a mortgage brokers email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a mortgage brokers email list", intro: "Real rows with emails and phone numbers masked. Every mortgage brokers email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every mortgage broker contact list",
     intro: fieldsIntro,
@@ -4587,7 +4545,7 @@ rolePages.push({
   titleMap: {
     heading: "Which mortgage roles a mortgage brokers email list can cover",
     intro:
-      "Who buys depends on the size of the firm. At a small brokerage the owner decides everything, while larger firms have branch managers and operations leaders who run systems and lender relationships. You choose the roles and we agree the title map before research starts.",
+      "Who buys depends on the size of the firm. At a small brokerage the owner decides everything, while larger firms have branch managers and operations leaders who run systems and lender relationships. Your brief sets the roles and we match the titles before research starts.",
     rows: [
       ["Mortgage Broker", "Places loans with several lenders", "You offer wholesale lending, pricing or leads"],
       ["Loan Officer, Senior Loan Officer", "Originates loans for clients", "You sell lead generation, CRM or marketing tools"],
@@ -4610,7 +4568,7 @@ rolePages.push({
     paragraphs: [
       "Wholesale lenders use the list to reach brokers who place loans with several lenders. Mortgage software and CRM companies use it to reach owners and branch managers who choose systems.",
       "Lead sellers, marketing agencies and title companies use the same list to reach loan officers who want more clients. Each row carries the firm name, domain and location next to the verified email.",
-      "Selling to the agents who refer buyers? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to banks and credit unions? See the [banking industry email list](/lists/banking-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Selling to the agents who refer buyers? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to banks and credit unions? See the [banking industry email list](/lists/banking-email-list). Compare sizes in the [packages section](#packages) or on our [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -4631,16 +4589,16 @@ rolePages.push({
   },
   packages: {
     heading: "Mortgage brokers email list pricing",
-    lead: "10,000 mortgage broker contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. For the mortgage brokers email list, nothing is billed per seat, per month or per credit.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 mortgage contacts",
+    note: "Every package has the same standard fields. If the mortgage brokers email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a mortgage list",
   },
   prebuilt: {
     heading: "Prebuilt mortgage broker database or a list built to your brief",
     intro: "Mortgage broker contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every broker in a broad region. When your offer only suits one loan focus or firm size, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every broker in a broad region. When your offer only suits one loan focus or firm size, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a mortgage brokers email list",
@@ -4656,17 +4614,17 @@ rolePages.push({
       "Lead with pricing, turn times or more closed loans.",
       "Write to owners about the firm and to loan officers about their pipeline.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own mortgage brokers contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a mortgage brokers email list?", "A mortgage brokers email list is a file of mortgage brokers, loan officers and brokerage owners with names, titles, verified business emails and firm details. Lenders, mortgage software and lead companies use it for outreach. Clean Rows builds each list fresh to the roles and areas you choose."],
+    ["What is a mortgage brokers email list?", "A mortgage brokers email list is a file of mortgage brokers, loan officers and brokerage owners with names, titles, verified business emails and firm details. Lenders, mortgage software and lead companies use it for outreach. Clean Rows builds each mortgage brokers email list fresh to the roles and areas you choose."],
     ["Do you include loan officers?", "Yes. Loan officers at brokerages and independent mortgage firms are included by default. Loan officers at banks are added only when you ask."],
     ["Can I filter by loan focus?", "Yes. Choose residential purchase, refinance, commercial or reverse mortgages and we check each firm's own website for that work."],
-    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the firm phone where one is listed."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a mortgage brokers email list cost?", "10,000 mortgage broker contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. Every row also has the firm phone where one is listed."],
+    ["How fresh is the data?", "We research the mortgage brokers email list after you order instead of exporting an old file. Each address is verified twice and the mortgage brokers email list gets a human review before delivery."],
+    ["How much does a mortgage brokers email list cost?", "10,000 contacts on your mortgage brokers email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a mortgage brokers email list sample built to your brief",
@@ -4690,7 +4648,7 @@ rolePages.push({
       id: "role-mortgage-size",
       kicker: "BY FIRM SIZE",
       heading: "Which mortgage roles to ask for by firm size",
-      intro: "Match the role to the size of the firm, because the person who buys changes as a firm grows. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the size of the firm, because the person who buys changes as a firm grows. Treat it as a first draft of your title rules and change it to suit what you sell.",
       columns: ["Firm size", "Roles to start with"],
       rows: [
         ["Solo brokers", "Mortgage Brokers"],
@@ -4725,15 +4683,15 @@ rolePages.push({
       ["Title and settlement companies", "Closing services", "Loan Officers and Mortgage Brokers", "Location"],
     ],
     notes: [
-      "Every row is a mortgage professional at their work address. The list holds no personal emails.",
+      "Every row is a mortgage professional at their work address. The mortgage brokers email list holds no personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
     ],
   },
   serviceSchema: serviceSchema(
     "Mortgage brokers email list",
-    "Mortgage broker, loan officer and brokerage owner email lists built fresh to the buyer's brief by role, loan focus, firm size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Mortgage broker, loan officer and brokerage owner email lists built fresh to the buyer's brief by role, loan focus, firm size and location from public B2B sources. Emails checked with two verification tools and every mortgage brokers email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/mortgage-brokers-email-list`,
-    "Growth: 10,000 mortgage broker contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."],
@@ -4760,8 +4718,8 @@ rolePages.push({
     title: "Oil and gas industry email list",
     accent: "operations, procurement, HSE and engineering",
     intro:
-      "An oil and gas industry email list from Clean Rows gives you operations, procurement, HSE and engineering leaders at oil and gas companies and service firms, with verified business emails, LinkedIn URLs and company details. We build it to the roles, sector segment, company size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 oil and gas contacts for $199. One time. No seats.",
+      "An oil and gas industry email list from Clean Rows gives you operations, procurement, HSE and engineering leaders at oil and gas companies and service firms, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the roles, sector segment, company size and locations you set and send 10,000 contacts for $199 as a CSV or Google Sheet within 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "oil_and_gas_email_list.csv",
@@ -4773,7 +4731,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Sector segments"],
   },
-  sample: { heading: "Sample rows from an oil and gas industry email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an oil and gas industry email list", intro: "Real rows with emails and phone numbers masked. Every oil and gas industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every oil and gas contact list",
     intro: fieldsIntro,
@@ -4784,7 +4742,7 @@ rolePages.push({
   titleMap: {
     heading: "Which roles an oil and gas industry email list can cover",
     intro:
-      "Oil and gas companies buy through several teams. Operations leaders own the field, procurement runs supplier contracts, HSE owns safety and engineering sets technical standards. You choose the roles and we agree the title map before research starts.",
+      "Oil and gas companies buy through several teams. Operations leaders own the field, procurement runs supplier contracts, HSE owns safety and engineering sets technical standards. Choose which roles count and we match the titles to your brief before research.",
     rows: [
       ["VP of Operations, Operations Manager", "Runs field or plant operations", "You sell equipment, services or field software"],
       ["Procurement Manager, Supply Chain Manager", "Runs supplier contracts", "You sell materials, parts or services on contract"],
@@ -4828,16 +4786,16 @@ rolePages.push({
   },
   packages: {
     heading: "Oil and gas industry email list pricing",
-    lead: "10,000 oil and gas contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. No seats, subscriptions or credits are involved.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 oil and gas contacts",
+    note: "Every package has the same standard fields. If the oil and gas industry email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an oil and gas list",
   },
   prebuilt: {
     heading: "Prebuilt oil and gas database or a list built to your brief",
     intro: "Oil and gas contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every company in a broad segment. When your offer only suits HSE leaders at midstream operators, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every company in a broad segment. When your offer only suits HSE leaders at midstream operators, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses an oil and gas industry email list",
@@ -4853,7 +4811,7 @@ rolePages.push({
       "Lead with uptime, safety or cost per well.",
       "Write to procurement about contracts and to operations about the field.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -4861,9 +4819,9 @@ rolePages.push({
     ["What is an oil and gas industry email list?", "An oil and gas industry email list is a file of operations, procurement, HSE and engineering leaders at oil and gas companies and service firms with names, titles, verified business emails and company details. Equipment, software and safety companies use it for outreach. Clean Rows builds each list fresh to the roles and segments you choose."],
     ["Can I target one segment?", "Yes. Choose upstream, midstream, downstream or oilfield services and we check each company's own website for that work. You can add role, company size and location."],
     ["Do you include service companies?", "Yes. Oilfield service firms are included unless you ask for operators only. You can split them into two title rules in one order."],
-    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the company HQ phone."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does an oil and gas industry email list cost?", "10,000 oil and gas contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include mobile numbers?", "Yes, where public sources list one. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. Each row also carries the company HQ phone."],
+    ["How fresh is the data?", "Research starts when you order; nothing comes from a stored file. Emails go through two verification tools, then a person reviews the whole list."],
+    ["How much does an oil and gas industry email list cost?", "Your oil and gas industry email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get an oil and gas industry email list sample built to your brief",
@@ -4923,15 +4881,15 @@ rolePages.push({
       ["Staffing and inspection firms", "Crews, inspection or environmental services", "Operations Managers and Owners", "Location and company type"],
     ],
     notes: [
-      "Every row is a contact at their work address. The list holds no personal emails.",
+      "Every row is a contact at their work address. The oil and gas industry email list holds no personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
     ],
   },
   serviceSchema: serviceSchema(
     "Oil and gas industry email list",
-    "Oil and gas industry email lists of operations, procurement, HSE and engineering leaders at operators and service firms, built fresh to the buyer's brief by role, segment, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Oil and gas industry email lists of operations, procurement, HSE and engineering leaders at operators and service firms, built fresh to the buyer's brief by role, segment, company size and location from public B2B sources. Emails checked with two verification tools and every oil and gas industry email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/oil-and-gas-email-list`,
-    "Growth: 10,000 oil and gas contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/manufacturing-email-list", "Manufacturing", "Plant, operations and procurement leaders."],
@@ -4958,8 +4916,8 @@ rolePages.push({
     title: "Hospital CEO email list",
     accent: "CEOs, presidents and administrators",
     intro:
-      "A hospital CEO email list from Clean Rows gives you hospital CEOs, presidents and administrators at the hospitals you choose, with verified business emails, LinkedIn URLs and hospital details. We build it to the roles, hospital type, size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 hospital leader contacts for $199. One time. No seats.",
+      "A hospital CEO email list from Clean Rows gives you hospital CEOs, presidents and administrators at the hospitals you choose, with verified business emails and hospital details, plus LinkedIn URLs where found. We build it to the roles, hospital type, size and locations you set and send 10,000 contacts for $199 as a CSV or Google Sheet within 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "hospital_ceo_email_list.csv",
@@ -4971,18 +4929,18 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Hospital types"],
   },
-  sample: { heading: "Sample rows from a hospital CEO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a hospital CEO email list", intro: "Real rows with emails and phone numbers masked. Every hospital CEO email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
-    heading: "What is in every hospital leader contact list",
+    heading: "What is in every hospital CEO contact list",
     intro: fieldsIntro,
     titleExample: "Chief Executive Officer",
     titleNote: "Every row, checked against your hospital title map",
     notIncluded: NOT_INCLUDED,
   },
   titleMap: {
-    heading: "Which titles a hospital executives email list can cover",
+    heading: "Which titles a hospital CEO email list can cover",
     intro:
-      "The top title at a hospital changes with its size and ownership. Larger hospitals have a CEO or president, smaller and rural hospitals often have an administrator and health systems add regional leaders. You choose the titles and we agree the title map before research starts.",
+      "The top title at a hospital changes with its size and ownership. Larger hospitals have a CEO or president, smaller and rural hospitals often have an administrator and health systems add regional leaders. Name the titles you want and we match them to your brief before research starts.",
     rows: [
       ["Hospital CEO, Chief Executive Officer", "Runs the hospital", "You sell anything hospital wide"],
       ["Hospital President", "Leads a hospital inside a health system", "You sell to system hospitals"],
@@ -5004,7 +4962,7 @@ rolePages.push({
     heading: "A hospital CEO email list for health software, consulting and staffing companies",
     paragraphs: [
       "Health software companies use the list to reach the leaders who sign off hospital wide systems. Consulting firms use it to reach CEOs and COOs. Staffing firms use it to reach the leaders who approve contracts.",
-      "Supply and facility services companies use the same list to reach hospital administrators. The list holds business contact data from public B2B sources only. It holds no patient data and we honor removal requests.",
+      "Supply and facility services companies use the same list to reach hospital administrators. The hospital CEO email list holds business contact data from public B2B sources only. It holds no patient data and we honor removal requests.",
       "Selling to the wider care provider? See the [healthcare email list](/lists/healthcare-email-list). Selling to surgery centers? See the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
     ],
   },
@@ -5026,16 +4984,16 @@ rolePages.push({
   },
   packages: {
     heading: "Hospital CEO email list pricing",
-    lead: "10,000 hospital leader contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. No seats, subscriptions or credits are involved.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 hospital leader contacts",
+    note: "Every package has the same standard fields. If the hospital CEO email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a hospital CEO list",
   },
   prebuilt: {
     heading: "Prebuilt hospital database or a list built to your brief",
     intro: "Hospital leader contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every hospital in a broad region. When your offer only suits one hospital type or size, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every hospital in a broad region. When your offer only suits one hospital type or size, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a hospital CEO email list",
@@ -5051,17 +5009,17 @@ rolePages.push({
       "Lead with staff time, cost or patient flow.",
       "Keep numbers plain and easy to check.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a hospital CEO email list?", "A hospital CEO email list is a file of hospital CEOs, presidents and administrators with names, titles, verified business emails and hospital details. Health software, consulting and staffing companies use it for outreach. Clean Rows builds each list fresh to the titles and hospital types you choose."],
     ["Do you include hospital administrators?", "Yes. Smaller and rural hospitals often have an administrator instead of a CEO, so we include them unless you ask for CEOs only."],
-    ["Can I get a hospital executives email list?", "Yes. Add COOs, CFOs, CNOs or regional presidents as separate title rules and we build one hospital executives email list in the same order. Every row shows the exact job title, so you can split the file by role."],
-    ["Does the list include patient data?", "No. The list holds business contact data from public B2B sources only. It never includes patient data or personal emails."],
-    ["Do you verify medical licenses?", "No. We match each person by the title and hospital they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does a hospital CEO email list cost?", "10,000 hospital leader contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Can I add other hospital executives?", "Yes. Add COOs, CFOs, CNOs or regional presidents as separate title rules and we build one hospital executives email list in the same order. Every row shows the exact job title, so you can split the file by role."],
+    ["Does the hospital CEO email list include patient data?", "No. The hospital CEO email list holds business contact data from public B2B sources only. It never includes patient data or personal emails."],
+    ["Do you verify medical licenses?", "No. We match each person by the title and hospital they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
+    ["How much does a hospital CEO email list cost?", "Your hospital CEO email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a hospital CEO email list sample built to your brief",
@@ -5069,7 +5027,7 @@ rolePages.push({
     crossLink: "Selling to the whole leadership team? See the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to surgery centers? Try the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list) instead.",
   },
   preview: {
-    heading: "How a hospital leader list row is laid out",
+    heading: "How a hospital CEO list row is laid out",
     fileName: "hospital_ceo_email_list.csv",
     rows: [
       ["RG", "R•••• G•••••", "Chief Executive Officer · General hospital", "r•••••@••••••.com"],
@@ -5085,7 +5043,7 @@ rolePages.push({
       id: "role-hospital-type",
       kicker: "BY HOSPITAL TYPE",
       heading: "Which hospital titles to ask for by hospital type",
-      intro: "Match the title to the hospital type, because the top title changes with it. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the title to the hospital type, because the top title changes with it. Start from these rows and edit them to match your offer.",
       columns: ["Hospital type", "Titles to start with"],
       rows: [
         ["Small and rural hospitals", "Hospital Administrators and CEOs"],
@@ -5121,15 +5079,15 @@ rolePages.push({
       ["Supply and facility services companies", "Supplies, cleaning or maintenance", "Hospital Administrators and COOs", "Location and size"],
     ],
     notes: [
-      "The list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
+      "The hospital CEO email list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
     ],
   },
   serviceSchema: serviceSchema(
     "Hospital CEO email list",
-    "Hospital CEO, president and administrator email lists built fresh to the buyer's brief by title, hospital type, size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Hospital CEO, president and administrator email lists built fresh to the buyer's brief by title, hospital type, size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every hospital CEO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/hospital-ceo-email-list`,
-    "Growth: 10,000 hospital leader contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/healthcare-email-list", "Healthcare providers", "Administrators and purchasing leaders at care providers."],
@@ -5156,8 +5114,8 @@ rolePages.push({
     title: "Medical device manufacturers email list",
     accent: "operations, quality, regulatory and sales",
     intro:
-      "A medical device manufacturers email list from Clean Rows gives you owners and operations, quality, regulatory and sales leaders at device makers, with verified business emails, LinkedIn URLs and company details. We build it to the roles, device category, company size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 device maker contacts for $199. One time. No seats.",
+      "A medical device manufacturers email list from Clean Rows gives you owners and operations, quality, regulatory and sales leaders at device makers, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the roles, device category, company size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "medical_device_email_list.csv",
@@ -5169,7 +5127,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Device categories"],
   },
-  sample: { heading: "Sample rows from a medical device manufacturers email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a medical device manufacturers email list", intro: "Real rows with emails and phone numbers masked. Every medical device manufacturers email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every medical device contact list",
     intro: fieldsIntro,
@@ -5180,7 +5138,7 @@ rolePages.push({
   titleMap: {
     heading: "Which roles a medical device manufacturers email list can cover",
     intro:
-      "Device makers buy through several teams. Owners and executives sign off, operations runs production and suppliers, quality and regulatory own compliance and sales leaders run the commercial team. You choose the roles and we agree the title map before research starts.",
+      "Device makers buy through several teams. Owners and executives sign off, operations runs production and suppliers, quality and regulatory own compliance and sales leaders run the commercial team. You choose the roles and we match the titles to your brief before research starts.",
     rows: [
       ["Owner, CEO, President", "Runs the company", "You sell anything company wide"],
       ["VP of Operations, Operations Director", "Runs production and suppliers", "You sell contract manufacturing, parts or equipment"],
@@ -5202,8 +5160,8 @@ rolePages.push({
     heading: "A medical device manufacturers email list for contract makers, quality and regulatory sellers",
     paragraphs: [
       "Contract manufacturers and parts suppliers use the list to reach operations leaders. Quality software and testing labs use it to reach quality managers. Regulatory consultancies use it to reach regulatory affairs leaders.",
-      "Sales training, distribution and software companies use the same list to reach commercial leaders at device makers. Each row carries the company name, domain and location next to the verified email.",
-      "Selling to manufacturers in other sectors? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to the doctors who use devices? See the [physicians email list](/lists/physicians-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Sales training, distribution and software companies use the same list to reach commercial leaders at device makers. Each medical device manufacturers row carries the company name, domain and location next to the verified email.",
+      "Selling to manufacturers in other sectors? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to the doctors who use devices? See the [physicians email list](/lists/physicians-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -5224,16 +5182,16 @@ rolePages.push({
   },
   packages: {
     heading: "Medical device manufacturers email list pricing",
-    lead: "10,000 device maker contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 device maker contacts",
+    note: "Every package has the same standard fields. If the medical device manufacturers email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a device maker list",
   },
   prebuilt: {
     heading: "Prebuilt medical device database or a list built to your brief",
     intro: "Medical device contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every device maker in a broad category. When your offer only suits regulatory leaders at one kind of device maker, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every device maker in a broad category. When your offer only suits regulatory leaders at one kind of device maker, a list built to your brief keeps every row relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a medical device manufacturers email list",
@@ -5249,7 +5207,7 @@ rolePages.push({
       "Lead with time to market, audit results or cost per unit.",
       "Write to quality and regulatory leaders in plain, precise terms.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own medical device manufacturers contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -5257,9 +5215,9 @@ rolePages.push({
     ["What is a medical device manufacturers email list?", "A medical device manufacturers email list is a file of owners and operations, quality, regulatory and sales leaders at device makers with names, titles, verified business emails and company details. Contract manufacturers, quality software companies and regulatory consultancies use it for outreach. Clean Rows builds each list fresh to the roles and device categories you choose."],
     ["Can I target quality and regulatory leaders only?", "Yes. Ask for quality and regulatory titles and we leave other roles out. You can split them into two title rules in one order."],
     ["Can I filter by device category?", "Yes. Choose diagnostics, implants, surgical instruments, monitoring or any category the company lists and we check each company's own website for that work."],
-    ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows and each one is marked. Every row also has the company HQ phone."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a medical device manufacturers email list cost?", "10,000 device maker contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include mobile numbers?", "Yes, if one appears in public sources. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. You also get the company HQ phone on every row."],
+    ["How fresh is the data?", "Each medical device manufacturers email list is researched when you order, not pulled from a stored file. Two verification tools check each email and a person reads the medical device manufacturers email list before it ships."],
+    ["How much does a medical device manufacturers email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a medical device manufacturers email list sample built to your brief",
@@ -5319,15 +5277,15 @@ rolePages.push({
       ["Sales and distribution partners", "Distribution, training or sales tools", "VPs of Sales", "Device category and location"],
     ],
     notes: [
-      "Every row is a contact at their work address. The list holds no personal emails.",
+      "Every row is a contact at their work address. The medical device manufacturers email list holds no personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
     ],
   },
   serviceSchema: serviceSchema(
     "Medical device manufacturers email list",
-    "Medical device manufacturer email lists of owners and operations, quality, regulatory and sales leaders built fresh to the buyer's brief by role, device category, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Medical device manufacturer email lists of owners and operations, quality, regulatory and sales leaders built fresh to the buyer's brief by role, device category, company size and location from public B2B sources. Emails checked with two verification tools and every medical device manufacturers email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/medical-device-manufacturers-email-list`,
-    "Growth: 10,000 device maker contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/manufacturing-email-list", "Manufacturing", "Plant, operations and procurement leaders."],
@@ -5354,8 +5312,8 @@ rolePages.push({
     title: "Ambulatory surgery centers email list",
     accent: "ASC administrators, medical directors and owners",
     intro:
-      "An ambulatory surgery centers email list from Clean Rows gives you ASC administrators, medical directors, owners and clinical directors at the surgery centers you choose, with verified business emails, LinkedIn URLs and center details. We build it to the roles, specialties, center size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 surgery center contacts for $199. One time. No seats.",
+      "An ambulatory surgery centers email list from Clean Rows gives you ASC administrators, medical directors, owners and clinical directors at the surgery centers you choose, with verified business emails and center details, plus LinkedIn URLs where found. We build it to the roles, specialties, center size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "surgery_centers_email_list.csv",
@@ -5367,7 +5325,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Specialties"],
   },
-  sample: { heading: "Sample rows from an ambulatory surgery centers email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an ambulatory surgery centers email list", intro: "Real rows with emails and phone numbers masked. Every ambulatory surgery centers email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every surgery center contact list",
     intro: fieldsIntro,
@@ -5378,7 +5336,7 @@ rolePages.push({
   titleMap: {
     heading: "Which roles an ambulatory surgery centers email list can cover",
     intro:
-      "Surgery centers are run by a small team. The administrator runs the business, the medical director leads clinical work, the clinical director runs nursing and supplies and physician owners sign off large decisions. You choose the roles and we agree the title map before research starts.",
+      "Surgery centers are run by a small team. The administrator runs the business, the medical director leads clinical work, the clinical director runs nursing and supplies and physician owners sign off large decisions. The roles come from you and we match the titles to your brief before research begins.",
     rows: [
       ["ASC Administrator, Executive Director", "Runs the center day to day", "You sell software, staffing or services"],
       ["Medical Director", "Leads clinical standards", "You sell clinical programs or equipment"],
@@ -5400,8 +5358,8 @@ rolePages.push({
     heading: "An ambulatory surgery centers email list for surgical supply, software and staffing companies",
     paragraphs: [
       "Surgical supply and equipment companies use the list to reach materials managers, clinical directors and physician owners. Software and billing companies use it to reach administrators and business office managers.",
-      "Staffing firms use the same list to reach clinical directors who fill nursing shifts. The list holds business contact data from public B2B sources only. It holds no patient data and we honor removal requests.",
-      "Selling to hospitals too? See the [hospital CEO email list](/lists/hospital-ceo-email-list). Selling to the doctors who operate? See the [physicians email list](/lists/physicians-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Staffing firms use the same list to reach clinical directors who fill nursing shifts. The ambulatory surgery centers email list holds business contact data from public B2B sources only. It holds no patient data and we honor removal requests.",
+      "Selling to hospitals too? See the [hospital CEO email list](/lists/hospital-ceo-email-list). Selling to the doctors who operate? See the [physicians email list](/lists/physicians-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -5422,16 +5380,16 @@ rolePages.push({
   },
   packages: {
     heading: "Ambulatory surgery centers email list pricing",
-    lead: "10,000 surgery center contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 surgery center contacts",
+    note: "Every package has the same standard fields. If the ambulatory surgery centers email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a surgery center list",
   },
   prebuilt: {
     heading: "Prebuilt surgery center database or a list built to your brief",
     intro: "Surgery center contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every center in a broad region. When your offer only suits one specialty or role, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every center in a broad region. When your offer only suits one specialty or role, a list built to your brief keeps every row relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses an ambulatory surgery centers email list",
@@ -5447,17 +5405,17 @@ rolePages.push({
       "Lead with case volume, turnover time or supply cost.",
       "Write to administrators about the business and to clinical directors about the OR.",
       "Keep it short and make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own ambulatory surgery centers contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is an ambulatory surgery centers email list?", "An ambulatory surgery centers email list is a file of ASC administrators, medical directors, clinical directors and owners with names, titles, verified business emails and center details. Surgical supply, software and staffing companies use it for outreach. Clean Rows builds each list fresh to the roles and specialties you choose."],
+    ["What is an ambulatory surgery centers email list?", "An ambulatory surgery centers email list is a file of ASC administrators, medical directors, clinical directors and owners with names, titles, verified business emails and center details. Surgical supply, software and staffing companies use it for outreach. Clean Rows builds each ambulatory surgery centers email list fresh to the roles and specialties you choose."],
     ["Can I filter by specialty?", "Yes. Choose orthopedics, ophthalmology, gastroenterology, pain management or multi specialty and we check each center's own website for that work."],
     ["Do you include physician owners?", "Yes, when you ask for them. We add physician owners and managing partners as a separate title rule."],
-    ["Does the list include patient data?", "No. The list holds business contact data from public B2B sources only. It never includes patient data or personal emails."],
+    ["Does the ambulatory surgery centers email list include patient data?", "No. The ambulatory surgery centers email list holds business contact data from public B2B sources only. It never includes patient data or personal emails."],
     ["Do you verify medical licenses?", "No. We match each person by the title and center they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does an ambulatory surgery centers email list cost?", "10,000 surgery center contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does an ambulatory surgery centers email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get an ambulatory surgery centers email list sample built to your brief",
@@ -5518,15 +5476,15 @@ rolePages.push({
       ["Management and financing companies", "Management services or equipment finance", "Physician Owners", "Ownership and location"],
     ],
     notes: [
-      "The list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
+      "The ambulatory surgery centers email list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
     ],
   },
   serviceSchema: serviceSchema(
     "Ambulatory surgery centers email list",
-    "Ambulatory surgery center email lists of ASC administrators, medical directors, clinical directors and owners built fresh to the buyer's brief by role, specialty, center size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Ambulatory surgery center email lists of ASC administrators, medical directors, clinical directors and owners built fresh to the buyer's brief by role, specialty, center size and location from public B2B sources. Business contact data only. Emails checked with two verification tools and every ambulatory surgery centers email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/ambulatory-surgery-centers-email-list`,
-    "Growth: 10,000 surgery center contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/surgeons-email-list", "Surgeons", "Surgeons, chiefs of surgery and surgical practice owners."],
@@ -5554,7 +5512,7 @@ rolePages.push({
     accent: "plant, operations and procurement leaders",
     intro:
       "A manufacturing industry email list from Clean Rows gives you the plant managers, operations directors, procurement and supply chain heads and owners at the manufacturers you target, with verified business emails, phone numbers and company details. We research it to your sub sectors and company sizes and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 manufacturing contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "manufacturing_email_list.csv",
@@ -5566,7 +5524,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Sub sectors"],
   },
-  sample: { heading: "Sample rows from a manufacturing email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a manufacturing email list", intro: "Real rows with emails and phone numbers masked. Every manufacturing industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every manufacturing contact list",
     intro: fieldsIntro,
@@ -5577,7 +5535,7 @@ rolePages.push({
   titleMap: {
     heading: "Which manufacturing roles the list can cover",
     intro:
-      "Buying at a manufacturer is split by what you sell. The plant manager decides what runs on the floor, procurement decides who supplies it and the owner or operations head signs off anything large. Pick the roles and we agree the title map with you before any research.",
+      "Buying at a manufacturer is split by what you sell. The plant manager decides what runs on the floor, procurement decides who supplies it and the owner or operations head signs off anything large. Pick the roles and we match the titles to your brief before research starts.",
     rows: [
       ["Owner, President, Managing Director", "Runs the company, common at family and privately held manufacturers", "You sell to smaller manufacturers or need final sign off"],
       ["VP Operations, Operations Director, COO", "Owns output, cost and every plant", "You sell anything that changes how production runs"],
@@ -5621,16 +5579,16 @@ rolePages.push({
   },
   packages: {
     heading: "Manufacturing industry email list pricing",
-    lead: "10,000 manufacturing contacts cost $199. That is $19.90 per 1,000, paid once, with no seats, no subscription and no credits to use up.",
+    lead: "The 10,000 contact package costs $199. That is $19.90 per 1,000, paid once, with no seats, no subscription and no credits to use up.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 manufacturing contacts",
+    note: "Every package has the same standard fields. If the manufacturing industry email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a manufacturing list",
   },
   prebuilt: {
     heading: "Prebuilt manufacturing database or a list built to your brief",
     intro: "Manufacturer contacts come as prebuilt databases or as lists researched for your order. Here is how they compare.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt file can be quicker if its industry codes match your market. Industry codes often lump distributors and resellers in with real producers, so a list built to your brief checks that each company actually makes things in your sub sector. Comparing with a data platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt file can be quicker if its industry codes match your market. Industry codes often lump distributors and resellers in with real producers, so a list built to your brief checks that each company actually makes things in your sub sector. Comparing with a data platform? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a manufacturing industry email list",
@@ -5655,11 +5613,11 @@ rolePages.push({
     ["Can you split a manufacturing email list by sub sector?", "Yes. We recommend it. Name the sub sectors you sell to (such as food and beverage or metal fabrication) and we check each company's website to confirm what it makes. You can also leave out sub sectors you do not serve."],
     ["Do you separate manufacturers from distributors?", "Yes. Industry codes often mix producers with wholesalers and resellers, so a person checks whether each company makes products itself. Tell us if you want distributors included as a separate group."],
     ["Who should I contact at a manufacturer?", "Contact the plant manager for anything used on the production floor and procurement for materials, parts and supplies. Contact the operations director or owner for larger purchases that affect every site. You can include all of them in one brief."],
-    ["How much does a manufacturing email list cost?", "10,000 manufacturing contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a manufacturing email list cost?", "A manufacturing industry email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
     ["Can I get contacts for several plants at one company?", "Yes. Ask for one contact per site and we look for the plant manager at each location the company lists."],
     ["How do you verify the emails?", "We run every business email through two separate verification tools. A person then checks titles, companies and sub sectors against your brief before delivery."],
     ["Can I try a manufacturing list before I buy?", "Yes. Send your sub sectors, company size and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
-    ["What information comes with each manufacturing contact?", "The fields are first and last name, exact job title, company, domain and a verified business email. They also include company phone, personal and company LinkedIn URLs, company size, industry and location. A mobile appears on roughly 50 to 60 percent of rows and each one is marked."],
+    ["What information comes with each manufacturing contact?", "The fields are first and last name, exact job title, company, domain and a verified business email. They also include company phone, personal and company LinkedIn URLs where found, company size, industry and location. A mobile appears on roughly 50 to 60 percent of rows across our lists and each one is marked."],
     ["How often is the manufacturing contact data updated?", "Your list is researched to your brief when you order it. Two email verification tools check the business emails. A person then reviews the list and duplicates are removed."],
     ["Is it legal to buy a manufacturing email list?", "Buying business contact data from public B2B sources is legal in most places and the rules cover how you email people. Check the rules where your prospects are, use honest sender details and include a working opt out. We use public B2B sources only and honor removal requests. This is general information, not legal advice."],
   ],
@@ -5689,13 +5647,13 @@ rolePages.push({
       ["One contact where several sites matter", "One contact per site or several per company"],
       ["Accounts you already have", "Customers, open deals and domains to exclude"],
     ],
-    close: "Send those answers with company size and locations, then check the free sample before you pay. If the delivered list misses your brief, we rebuild it free or refund you.",
+    close: "Send those answers with company size and locations, then check the free sample before you pay. If the delivered list misses the agreed brief, we rebuild it free or refund you.",
   },
   serviceSchema: serviceSchema(
     "Manufacturing industry email list",
-    "Manufacturing industry email lists built fresh to the buyer's brief by sub sector, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Manufacturing industry email lists built fresh to the buyer's brief by sub sector, company size and location from public B2B sources. Emails checked with two verification tools and every manufacturing industry email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/manufacturing-email-list`,
-    "Growth: 10,000 manufacturing contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/coo-email-list", "COOs", "COOs, VPs and directors of operations."],
@@ -5711,7 +5669,7 @@ rolePages.push({
   key: "accountants",
   slug: "accountants-email-list",
   meta: {
-    title: "Accountants Email List: 10,000 CPAs for $199 | Clean Rows",
+    title: "Accountants Email List: 10,000 for $199 | Clean Rows",
     description:
       "An accountants email list built to your brief: CPAs, partners and firm owners by firm size, services and location. A CPA email list at $199 per 10,000.",
     label: "Accountants email list",
@@ -5723,7 +5681,7 @@ rolePages.push({
     accent: "CPAs, partners and firm owners",
     intro:
       "An accountants email list from Clean Rows gives you the CPAs, partners and owners of the accounting firms you target, plus finance controllers where you need them, with verified business emails, phone numbers and firm details. We build it to your firm sizes, services and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 accountant and CPA contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "accountants_email_list.csv",
@@ -5735,7 +5693,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Services offered"],
   },
-  sample: { heading: "Sample rows from an accountants email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an accountants email list", intro: "Real rows with emails and phone numbers masked. Every accountants email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every accountant contact list",
     intro: fieldsIntro,
@@ -5746,7 +5704,7 @@ rolePages.push({
   titleMap: {
     heading: "Which accounting roles an accountants email list can cover",
     intro:
-      "Accounting buyers sit in two places. At accounting firms the partners and owners choose software, staff and suppliers for the practice. Inside other companies the controller runs the books and often picks the tools. You choose which side you sell to and we agree the title map before research starts.",
+      "Accounting buyers sit in two places. At accounting firms the partners and owners choose software, staff and suppliers for the practice. Inside other companies the controller runs the books and often picks the tools. You choose which side you sell to and we match the titles to your brief before research starts.",
     rows: [
       ["Managing Partner, Firm Owner", "Runs the accounting firm and signs off spend", "Always, when you sell to firms"],
       ["Partner, Tax Partner, Audit Partner", "Owns a service line and its clients", "You sell to one service, such as tax software or audit tools"],
@@ -5790,16 +5748,16 @@ rolePages.push({
   },
   packages: {
     heading: "Accountants email list pricing",
-    lead: "10,000 accountant and CPA contacts cost $199. You pay $19.90 per 1,000 once, with no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199. You pay $19.90 per 1,000 once, with no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 accountant contacts",
+    note: "Every package has the same standard fields. If the accountants email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an accountant list",
   },
   prebuilt: {
     heading: "Prebuilt accountant database or a list built to your brief",
     intro: "You can buy accountant contacts as a prebuilt database or as a list researched for your order. Here is how the two compare.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough if you want every accounting firm in a category. When your product fits one service, such as payroll software for small bookkeeping firms, a list built to your brief keeps tax and audit firms that will never buy out of the file. Comparing with a data platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough if you want every accounting firm in a category. When your product fits one service, such as payroll software for small bookkeeping firms, a list built to your brief keeps tax and audit firms that will never buy out of the file. Comparing with a data platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses an accountants email list",
@@ -5821,10 +5779,10 @@ rolePages.push({
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is an accountants email list?", "An accountants email list is a file of CPAs, partners and accounting firm owners with names, titles, verified business emails and firm details. Accounting software companies, outsourcing firms and financial service providers use it for outreach. Clean Rows builds each list fresh to the firm sizes, services and locations you choose."],
-    ["Is a CPA email list the same as an accountants email list?", "Not quite. A CPA email list keeps to licensed accountants, while an accountants email list can also include bookkeepers, enrolled agents and practice managers. Tell us which titles count and we agree the title map before research."],
+    ["Is a CPA email list the same as an accountants email list?", "Not quite. A CPA email list keeps to licensed accountants, while an accountants email list can also include bookkeepers, enrolled agents and practice managers. Tell us which titles count and we match the titles to your brief before research starts."],
     ["Can I filter accounting firms by the services they offer?", "Yes. Choose tax, audit, bookkeeping, payroll, advisory or outsourced CFO work and we check each firm's own website for those services. You can also leave out firms that only offer services you do not support."],
     ["Can you include controllers at companies, not just firms?", "Yes. Financial controllers inside companies can sit in the same file or a separate one. For more senior finance leaders, see the CFO email list."],
-    ["How much does an accountants email list cost?", "10,000 accountant and CPA contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does an accountants email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["When should I email accountants?", "Avoid the weeks right before major tax deadlines, when firm owners have the least time. Plan the campaign for the weeks after the busy season, when firms have room to review software and staffing. Your free sample arrives in 24 hours, so you can plan around those dates."],
     ["How do you verify accountant emails?", "Two separate verification tools check every business email. A person then reviews firm names, services and titles against your brief before delivery."],
     ["Can I get a free sample of an accountants list?", "Yes. Send your firm size, services, locations and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
@@ -5836,9 +5794,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "Accountants email list",
-    "Accountant and CPA email lists built fresh to the buyer's brief by firm size, services offered and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Accountant and CPA email lists built fresh to the buyer's brief by firm size, services offered and location from public B2B sources. Emails checked with two verification tools and every accountants email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/accountants-email-list`,
-    "Growth: 10,000 accountant contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/insurance-agents-email-list", "Insurance agents", "Independent agents, producers and agency owners."],
@@ -5854,7 +5812,7 @@ rolePages.push({
   key: "business-owners",
   slug: "business-owners-email-list",
   meta: {
-    title: "Small Business Email List: 10,000 Owners | Clean Rows",
+    title: "Small Business Email List: 10,000 for $199 | Clean Rows",
     description:
       "A small business email list built to your brief: owners, founders and presidents of small firms and local service businesses. 10,000 for $199, paid once.",
     label: "Small business email list",
@@ -5866,7 +5824,7 @@ rolePages.push({
     accent: "the owner of every company, by name",
     intro:
       "A small business email list from Clean Rows gives you the owners, founders, presidents and managing directors of the small companies you target, with their names, verified business emails, phone numbers and company details. We build it to your industries, company sizes and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 small business owner contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "small_business_email_list.csv",
@@ -5878,7 +5836,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Owner names"],
   },
-  sample: { heading: "Sample rows from a small business email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a small business email list", intro: "Real rows with emails and phone numbers masked. Every small business email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every small business owner list",
     intro: fieldsIntro,
@@ -5889,7 +5847,7 @@ rolePages.push({
   titleMap: {
     heading: "Which owner titles a small business email list can cover",
     intro:
-      "Small companies rarely have a buying committee. The owner reads the email, decides and pays. But owners call themselves many things, from Owner to President to Managing Director, so we agree the title rules with you before research starts.",
+      "Small companies rarely have a buying committee. The owner reads the email, decides and pays. But owners call themselves many things, from Owner to President to Managing Director, so we match the titles to your brief before research starts.",
     rows: [
       ["Owner, Co Owner", "The person who owns the business and makes the decisions", "Always"],
       ["Founder, Cofounder", "Started the company and usually still runs it", "You sell to younger or fast growing small companies"],
@@ -5933,16 +5891,16 @@ rolePages.push({
   },
   packages: {
     heading: "Small business email list pricing",
-    lead: "10,000 small business owner contacts cost $199, which is $19.90 per 1,000. One payment covers the list. No seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. One payment covers the list. No seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 owner contacts",
+    note: "Every package has the same standard fields. If the small business email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a business owner list",
   },
   prebuilt: {
     heading: "Prebuilt small business database or a list built to your brief",
     intro: "Small business contacts are sold as prebuilt databases and as lists researched for one order. This is how they differ.",
     rows: PREBUILT_ROWS,
-    close: "Small businesses open, close and change owners often, so the date the data was gathered matters more here than for most lists. A list built to your brief is researched after you order. A person checks every owner against your brief before delivery. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "Small businesses open, close and change owners often, so the date the data was gathered matters more here than for most lists. A list built to your brief is researched after you order. A person checks every owner against your brief before delivery. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a small business email list",
@@ -5964,9 +5922,9 @@ rolePages.push({
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a small business email list?", "A small business email list is a file of owners and founders of small companies with names, titles, verified business emails and company details. Agencies, software companies and business service providers use it to reach the person who makes every buying decision. Clean Rows researches each list to the business types and locations you choose."],
-    ["Does the list give me the company owner name and email?", "Yes. Each row names the owner or the most senior leader we can confirm, with their verified business email. You agree the owner titles in the brief before research starts."],
+    ["Does the list give me the company owner name and email?", "Yes. Each row names the owner or the most senior leader we can confirm, with their verified business email. You set the owner titles in the brief before research starts."],
     ["Can I target local service businesses?", "Yes. Name the trades or business types (such as plumbers, HVAC companies, dental practices or salons) and set the locations you serve. We check each business's own website before it goes in the list."],
-    ["How much does a small business email list cost?", "10,000 small business owner contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a small business email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["Can I get one owner per company only?", "Yes. Most small business briefs ask for exactly that. We find the owner or most senior leader at each company, so you send one email per business. If a company has two owners, tell us whether you want both."],
     ["Can you leave out franchise locations?", "Yes. Ask for independent businesses only and we leave out franchise locations and chain branches. You can also ask for franchise owners as a separate group."],
     ["How do you keep small business data fresh?", "We research each list after you order, so it reflects who runs each business at that point. Every email passes two verification tools and a person reviews the list before delivery."],
@@ -5979,9 +5937,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "Small business email list",
-    "Small business owner email lists built fresh to the buyer's brief by business type, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Small business owner email lists built fresh to the buyer's brief by business type, company size and location from public B2B sources. Emails checked with two verification tools and every small business email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/business-owners-email-list`,
-    "Growth: 10,000 small business owner contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/recruiters-email-list", "Recruiters", "Agency, search and in house talent teams."],
@@ -6009,7 +5967,7 @@ rolePages.push({
     accent: "independent and chain properties",
     intro:
       "A hotel email list from Clean Rows gives you the general managers, directors of sales, revenue managers, owners and group executives at the hotels you target, with verified business emails, phone numbers and property details. We build it to your property types, sizes and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 hotel contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "hotel_email_list.csv",
@@ -6021,7 +5979,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Independent or chain"],
   },
-  sample: { heading: "Sample rows from a hotel email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a hotel email list", intro: "Real rows with emails and phone numbers masked. Every hotel email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every hotel contact list",
     intro: fieldsIntro,
@@ -6032,7 +5990,7 @@ rolePages.push({
   titleMap: {
     heading: "Which hotel roles a hotel email list can cover",
     intro:
-      "A hotel buys in two places. The property team runs the building, rooms and guests, while the owner or management group signs off larger spend across several hotels. Which one you need depends on what you sell, so we agree the title map with you before research starts.",
+      "A hotel buys in two places. The property team runs the building, rooms and guests, while the owner or management group signs off larger spend across several hotels. Which one you need depends on what you sell, so we match the titles to your brief before research starts.",
     rows: [
       ["General Manager, Hotel Manager", "Runs the property and its budget", "Always, for anything used at the hotel"],
       ["Director of Sales, Director of Sales and Marketing", "Owns group, corporate and event bookings", "You sell marketing, booking channels or event services"],
@@ -6076,16 +6034,16 @@ rolePages.push({
   },
   packages: {
     heading: "Hotel email list pricing",
-    lead: "10,000 hotel contacts cost $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
+    lead: "The 10,000 contact package costs $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 hotel contacts",
+    note: "Every package has the same standard fields. If the hotel email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a hotel list",
   },
   prebuilt: {
     heading: "Prebuilt hotel database or a list built to your brief",
     intro: "Hotel contacts are sold as prebuilt hospitality databases and as lists researched for your order. Here is how they compare.",
     rows: PREBUILT_ROWS,
-    close: "Hotel teams change often, so a general manager in a prebuilt database may have moved on. A list built to your brief is researched after you order, so it reflects the team at each property at that point. Comparing with a data platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "Hotel teams change often, so a general manager in a prebuilt database may have moved on. A list built to your brief is researched after you order, so it reflects the team at each property at that point. Comparing with a data platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a hotel email list",
@@ -6109,8 +6067,8 @@ rolePages.push({
     ["What is a hotel email list?", "A hotel email list is a file of hotel decision makers, such as general managers, directors of sales, revenue managers and owners, with verified business emails and property details. Hotel software companies, hospitality suppliers and event companies use it for outreach. Clean Rows builds each list fresh to the property types and locations you choose."],
     ["Can I target independent hotels only?", "Yes. Choose independent hotels in your brief and we leave out chain and franchise properties. You can add property size, property type and location to narrow it further."],
     ["Who should I contact at a hotel?", "Contact the general manager for anything used at the property and the director of sales for marketing, booking and event services. Contact the revenue manager for pricing and distribution tools. For chain hotels, add the management group, which often makes the decision."],
-    ["Is a hospitality industry email list different from a hotel list?", "Yes. A hotel list covers hotel properties, while a hospitality industry email list can also include hospitality groups, management companies, resorts and serviced apartments. Tell us how wide you want it and we agree the brief before research."],
-    ["How much does a hotel email list cost?", "10,000 hotel contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Is a hospitality industry email list different from a hotel list?", "Yes. A hotel list covers hotel properties, while a hospitality industry email list can also include hospitality groups, management companies, resorts and serviced apartments. Tell us how wide you want it and we match the titles to your brief before research starts."],
+    ["How much does a hotel email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["Can I get several contacts at each hotel?", "Yes. Ask for the general manager, director of sales and revenue manager at each property and we look for all three."],
     ["How do you verify hotel emails?", "Every business email passes two separate verification tools. A person then checks titles and properties against your brief before delivery."],
     ["Can I get a free sample of a hotel list?", "Yes. Send your property types, sizes, locations and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
@@ -6122,9 +6080,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "Hotel email list",
-    "Hotel email lists built fresh to the buyer's brief by property type, independent or chain, property size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Hotel email lists built fresh to the buyer's brief by property type, independent or chain, property size and location from public B2B sources. Emails checked with two verification tools and every hotel email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/hotel-email-list`,
-    "Growth: 10,000 hotel contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/business-owners-email-list", "Small business owners", "Owners of small and local businesses."],
@@ -6152,7 +6110,7 @@ rolePages.push({
     accent: "store, buying and ecommerce leaders",
     intro:
       "A retail industry email list from Clean Rows gives you the owners, operations and store directors, merchandising and buying heads and ecommerce leaders at the retailers you target, with verified business emails, phone numbers and company details. We build it to your categories, store counts and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 retail contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "retail_industry_email_list.csv",
@@ -6164,7 +6122,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Store count"],
   },
-  sample: { heading: "Sample rows from a retail industry email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a retail industry email list", intro: "Real rows with emails and phone numbers masked. Every retail industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every retail contact list",
     intro: fieldsIntro,
@@ -6175,7 +6133,7 @@ rolePages.push({
   titleMap: {
     heading: "Which retail roles a retail industry email list can cover",
     intro:
-      "Retailers buy in three places. Store operations decide what happens on the shop floor, merchandising decides what goes on the shelf and ecommerce runs the website and online orders. At an independent shop the owner covers all three. Pick the retail roles and we agree the title map with you first.",
+      "Retailers buy in three places. Store operations decide what happens on the shop floor, merchandising decides what goes on the shelf and ecommerce runs the website and online orders. At an independent shop the owner covers all three. Pick the retail roles and we match the titles to your brief first.",
     rows: [
       ["Owner, President, CEO", "Runs an independent retailer or a small chain", "You sell to single stores and small chains where the owner decides"],
       ["VP Retail Operations, Director of Stores", "Owns every store, its staff and its standards", "You sell store technology, fixtures, staffing or services"],
@@ -6219,16 +6177,16 @@ rolePages.push({
   },
   packages: {
     heading: "Retail industry email list pricing",
-    lead: "10,000 retail contacts cost $199. That comes to $19.90 per 1,000, paid once, with no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199. That comes to $19.90 per 1,000, paid once, with no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 retail contacts",
+    note: "Every package has the same standard fields. If the retail industry email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a retail list",
   },
   prebuilt: {
     heading: "Prebuilt retail database or a list built to your brief",
     intro: "Retailer contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt file can be enough when you want every retailer in a broad category. Store counts and channels change often in retail, so a list built to your brief checks each retailer's current website and stores before it goes in the file. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt file can be enough when you want every retailer in a broad category. Store counts and channels change often in retail, so a list built to your brief checks each retailer's current website and stores before it goes in the file. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a retail industry email list",
@@ -6253,7 +6211,7 @@ rolePages.push({
     ["Can I filter retailers by store count?", "Yes. Choose single store retailers, small chains or larger chains and we check each retailer's store locator or website for the count."],
     ["Can I reach retail buyers for my products?", "Yes. Ask for merchandising heads, buying directors and category managers in your product category. Larger chains usually have a buyer per category, while smaller retailers leave buying to the owner."],
     ["Do you include online only retailers?", "Yes, if you ask for them. Choose store based retailers, online only retailers or both. For stores built on Shopify, see the Shopify store owners email list."],
-    ["How much does a retail industry email list cost?", "10,000 retail contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a retail industry email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["Can you leave out franchise stores?", "Yes. Ask for independent and corporate stores only and we leave franchise locations out. Franchise owners can come as a separate group if you want them."],
     ["How do you verify retail contacts?", "We check every business email with two separate verification tools. A person then reviews titles, categories and store counts against your brief before delivery."],
     ["Can I get a free sample of a retail list?", "Yes. Send your categories, store counts, locations and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
@@ -6329,9 +6287,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "Retail industry email list",
-    "Retail industry email lists built fresh to the buyer's brief by category, store count, channel and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Retail industry email lists built fresh to the buyer's brief by category, store count, channel and location from public B2B sources. Emails checked with two verification tools and every retail industry email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/retail-email-list`,
-    "Growth: 10,000 retail contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/shopify-store-owners-email-list", "Shopify store owners", "Owners and ecommerce managers of Shopify stores."],
@@ -6359,7 +6317,7 @@ rolePages.push({
     accent: "banks and credit unions",
     intro:
       "A banking industry email list from Clean Rows gives you the executives, branch and regional managers and compliance, risk and IT leaders at the banks and credit unions you target, with verified business emails, phone numbers and institution details. We build it to your institution types, sizes and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 banking contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "banking_industry_email_list.csv",
@@ -6371,7 +6329,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Banks and credit unions"],
   },
-  sample: { heading: "Sample rows from a banking industry email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a banking industry email list", intro: "Real rows with emails and phone numbers masked. Every banking industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every banking contact list",
     intro: fieldsIntro,
@@ -6382,7 +6340,7 @@ rolePages.push({
   titleMap: {
     heading: "Which bank and credit union roles the list can cover",
     intro:
-      "Banks buy carefully and several people usually sign off. Executives approve the budget, compliance and risk check every new supplier and IT decides whether a system can connect to the core. Branch leaders run the customer side. Tell us which roles to include and we agree the title map before any research.",
+      "Banks buy carefully and several people usually sign off. Executives approve the budget, compliance and risk check every new supplier and IT decides whether a system can connect to the core. Branch leaders run the customer side. Tell us which roles to include and we match the titles to your brief before research starts.",
     rows: [
       ["President, CEO", "Runs the bank or credit union", "You sell strategy, advice or anything the board signs off"],
       ["CFO, Chief Lending Officer, Chief Operating Officer", "Owns finance, lending or operations across the institution", "You sell lending, payments or operations software"],
@@ -6426,16 +6384,16 @@ rolePages.push({
   },
   packages: {
     heading: "Banking industry email list pricing",
-    lead: "10,000 banking contacts cost $199, which is $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. Nothing renews and there are no seats or credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 banking contacts",
+    note: "Every package has the same standard fields. If the banking industry email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a banking list",
   },
   prebuilt: {
     heading: "Prebuilt banking database or a list built to your brief",
     intro: "Banking contacts come as prebuilt databases or as lists researched for your order. This is how they compare.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every bank in a broad category. When your product fits one institution type or function, such as fraud tools for credit union risk teams, a list built to your brief keeps the file to buyers who can say yes. Comparing with a data platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every bank in a broad category. When your product fits one institution type or function, such as fraud tools for credit union risk teams, a list built to your brief keeps the file to buyers who can say yes. Comparing with a data platform? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a banking industry email list",
@@ -6460,7 +6418,7 @@ rolePages.push({
     ["Do you include credit unions?", "Yes. Choose credit unions, banks or both in your brief. Credit unions often have smaller teams, so the CEO or a senior manager may cover several roles."],
     ["Can I target compliance and risk officers only?", "Yes. Ask for Chief Compliance Officers, BSA Officers and Chief Risk Officers and we leave other roles out."],
     ["Is a banking email list the same as a fintech list?", "No. A banking email list covers banks and credit unions that hold deposits, while a fintech list covers technology companies that build financial products. If you sell to both, the fintech companies email list can sit in the same order."],
-    ["How much does a banking industry email list cost?", "10,000 banking contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a banking industry email list cost?", "A banking industry email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
     ["Can I get branch managers for every branch?", "Yes. Ask for one contact per branch and we look for the manager at each branch the institution lists."],
     ["How do you verify banking contacts?", "Each business email passes two separate verification tools. A person then checks titles, institutions and locations against your brief before delivery."],
     ["Can I see a free sample of a banking list?", "Yes. Send your institution types, sizes, locations and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
@@ -6473,9 +6431,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "Banking industry email list",
-    "Banking industry email lists built fresh to the buyer's brief by institution type, size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Banking industry email lists built fresh to the buyer's brief by institution type, size and location from public B2B sources. Emails checked with two verification tools and every banking industry email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/banking-email-list`,
-    "Growth: 10,000 banking contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/fintech", "Fintech companies", "Fintech leaders, split by subsector."],
@@ -6503,7 +6461,7 @@ rolePages.push({
     accent: "the people who run the day to day",
     intro:
       "A general managers email list from Clean Rows gives you the general managers, COOs, operations directors and operations managers at the companies you target, with verified business emails, phone numbers and company details. We research it to your industries, company sizes and sites and deliver 10,000 contacts as a CSV or Google Sheet within 24 hours.",
-    proof: "10,000 general manager contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "general_managers_email_list.csv",
@@ -6513,9 +6471,9 @@ rolePages.push({
       ["CO", "COO, VP Operations"],
       ["OD", "Operations Director"],
     ],
-    chips: ["Verified emails", "LinkedIn profiles"],
+    chips: ["Verified emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from a general managers email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a general managers email list", intro: "Real rows with emails and phone numbers masked. Every general managers email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every general manager contact list",
     intro: fieldsIntro,
@@ -6526,7 +6484,7 @@ rolePages.push({
   titleMap: {
     heading: "Which operations titles a general managers email list can cover",
     intro:
-      "The general manager is often the person who actually buys. The CEO sets direction, but the GM or operations head chooses the suppliers, tools and services that keep the business running. The title changes with company size and industry, so you choose the titles and we agree the title map before research starts.",
+      "The general manager is often the person who actually buys. The CEO sets direction, but the GM or operations head chooses the suppliers, tools and services that keep the business running. The title changes with company size and industry, so you choose the titles and we match the titles to your brief before research starts.",
     rows: [
       ["General Manager", "Runs a company, site or business unit with profit responsibility", "Always"],
       ["COO, Chief Operating Officer", "Runs operations across the whole company", "You sell to larger companies where operations has its own executive"],
@@ -6548,7 +6506,7 @@ rolePages.push({
     heading: "Operations directors email list and operating manager contacts",
     paragraphs: [
       "An operations directors email list is the same brief one level wider: the directors and VPs who own operations across several sites or teams. Many buyers order both, with general managers for each site and operations directors for the company as a whole.",
-      "Looking for the company operating manager name and email for a set of accounts? Send your company names or domains and we find the person who runs operations at each one, with their verified business email, title and LinkedIn URL.",
+      "Looking for the company operating manager name and email for a set of accounts? Send your company names or domains and we find the person who runs operations at each one, with their verified business email, title and LinkedIn URL where found.",
       "If the owner or CEO makes the final call, add titles from the [CEO email list](/lists/ceo-email-list). For owners of small companies, see the [small business email list](/lists/business-owners-email-list). The [B2B lead list pricing page](/pricing) lists every package.",
     ],
   },
@@ -6570,16 +6528,16 @@ rolePages.push({
   },
   packages: {
     heading: "General managers email list pricing",
-    lead: "10,000 general manager contacts cost $199, which works out at $19.90 per 1,000. One payment, no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which works out at $19.90 per 1,000. One payment, no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 general manager contacts",
+    note: "Every package has the same standard fields. If the general managers email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a general manager list",
   },
   prebuilt: {
     heading: "Prebuilt operations database or a list built to your brief",
     intro: "General manager contacts are sold as prebuilt databases and as lists researched for your order. Here is how the two compare.",
     rows: PREBUILT_ROWS,
-    close: "General manager is one of the broadest titles in business, so a prebuilt file often mixes site managers, sales GMs and business unit heads. A list built to your brief agrees exactly which kind of GM you want before research starts. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "General manager is one of the broadest titles in business, so a prebuilt file often mixes site managers, sales GMs and business unit heads. A list built to your brief sets out exactly which kind of GM you want before research starts. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a general managers email list",
@@ -6602,9 +6560,9 @@ rolePages.push({
   faqs: [
     ["What is a general managers email list?", "A general managers email list is a file of general managers, COOs and operations leaders with names, exact titles, verified business emails and company details. Operations software companies and B2B service providers use it to reach the people who run the business day to day. Clean Rows builds each list fresh to the industries and company sizes you choose."],
     ["Should I contact the general manager or the CEO?", "Contact the general manager for anything used in daily operations, such as services, equipment or operations software. Contact the CEO for company wide decisions or when the company is small enough that the CEO runs operations. You can include both in one brief."],
-    ["Can I get an operations directors email list too?", "Yes. Add Operations Directors, VPs of Operations and COOs to the same brief and we agree the title map before research. Many buyers order both levels together."],
+    ["Can I get an operations directors email list too?", "Yes. Add Operations Directors, VPs of Operations and COOs to the same brief and we match the titles to your brief before research starts. Many buyers order both levels together."],
     ["Can I get the operating manager for each of my target accounts?", "Yes. Send your company names or domains and we find the person who runs operations at each one."],
-    ["How much does a general managers email list cost?", "10,000 general manager contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a general managers email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["Can I get one general manager per site?", "Yes. Ask for one contact per site and we look for the general manager at each location the company lists."],
     ["How do you verify the emails?", "Every business email goes through two separate verification tools. A person then checks titles, companies and sites against your brief before delivery."],
     ["Can I get a free sample first?", "Yes. Send your industries, company size, locations and titles and we deliver a free sample within 24 hours. No card, no call and no signup."],
@@ -6616,9 +6574,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "General managers email list",
-    "General manager and operations leader email lists built fresh to the buyer's brief by industry, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "General manager and operations leader email lists built fresh to the buyer's brief by industry, company size and location from public B2B sources. Emails checked with two verification tools and every general managers email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/general-managers-email-list`,
-    "Growth: 10,000 general manager contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
@@ -6645,8 +6603,8 @@ rolePages.push({
     title: "Software engineers email list",
     accent: "for tech recruiters and developer tools",
     intro:
-      "A software engineers email list from Clean Rows gives you software engineers, senior and staff engineers and engineering managers at the companies you target, with exact titles, verified work emails, LinkedIn URLs and company details. We build it to your specialties, seniority and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 software engineer contacts for $199. One time. No seats.",
+      "A software engineers email list from Clean Rows gives you software engineers, senior and staff engineers and engineering managers at the companies you target, with exact titles, verified work emails and company details, plus LinkedIn URLs where found. We build it to your specialties, seniority and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "software_engineers_email_list.csv",
@@ -6656,9 +6614,9 @@ rolePages.push({
       ["ST", "Staff Engineer"],
       ["EM", "Engineering Manager"],
     ],
-    chips: ["Verified work emails", "LinkedIn profiles"],
+    chips: ["Verified work emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from a software engineers email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a software engineers email list", intro: "Real rows with emails and phone numbers masked. Every software engineers email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every software engineer contact list",
     intro: fieldsIntro,
@@ -6669,7 +6627,7 @@ rolePages.push({
   titleMap: {
     heading: "Which engineering titles a software engineers email list can cover",
     intro:
-      "Engineering titles say a lot about the person: their seniority, their specialty and sometimes their main language. Recruiters filling a senior backend role and a developer tool company looking for early users need very different slices. You choose the titles and we agree the title map before research starts.",
+      "Engineering titles say a lot about the person: their seniority, their specialty and sometimes their main language. Recruiters filling a senior backend role and a developer tool company looking for early users need very different slices. Choose which titles count and we match them to your brief before research.",
     rows: [
       ["Software Engineer, Developer", "Builds and ships product code", "You need a wide base of engineers at your target companies"],
       ["Senior Software Engineer", "Leads features and reviews others' code", "You recruit for senior roles or sell tools engineers pick themselves"],
@@ -6690,7 +6648,7 @@ rolePages.push({
     kicker: "ENGINEERING EMAIL LIST",
     heading: "An engineering email list for recruiters and developer tool companies",
     paragraphs: [
-      "Technical recruiters use an engineering email list in two ways. They reach engineering managers who are hiring and they approach engineers at their work address about a new role. The file holds work contacts only: no CVs, no candidate profiles and no personal emails. For lists of employers to win as clients, see [B2B lead lists for recruiters](/for/recruitment).",
+      "Technical recruiters use an engineering email list in two ways. They reach engineering managers who are hiring and they approach engineers at their work address about a new role. The software engineers email list holds work contacts only: no CVs, no candidate profiles and no personal emails. For lists of employers to win as clients, see [B2B lead lists for recruiters](/for/recruitment).",
       "Developer tool companies use the same list to reach the engineers who will try the product first, then the [CTO email list](/lists/cto-email-list) to reach the person who signs the contract. A staff engineer who likes a tool is often the one who brings it to the CTO.",
       "If your buyer runs internal IT rather than product engineering, see the [CIO email list](/lists/cio-email-list). See every package on the [B2B lead list pricing page](/pricing).",
     ],
@@ -6713,16 +6671,16 @@ rolePages.push({
   },
   packages: {
     heading: "Software engineers email list pricing",
-    lead: "10,000 software engineer contacts cost $199. Each 1,000 contacts works out at $19.90, paid once, with no seats and no subscription.",
+    lead: "The 10,000 contact package costs $199. Each 1,000 contacts works out at $19.90, paid once, with no seats and no subscription.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 engineer contacts",
+    note: "Every package has the same standard fields. If the software engineers email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an engineer list",
   },
   prebuilt: {
     heading: "Prebuilt developer database or a list built to your brief",
     intro: "Engineer contacts are sold as prebuilt developer databases and as lists researched for one order. Here is how they differ.",
     rows: PREBUILT_ROWS,
-    close: "Engineers change jobs often, so the date a file was gathered matters a lot for this list. A list built to your brief is researched after you order, against the specialty and seniority you set. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "Engineers change jobs often, so the date a file was gathered matters a lot for this list. A list built to your brief is researched after you order, against the specialty and seniority you set. Comparing with a seat based platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a software engineers email list",
@@ -6738,16 +6696,16 @@ rolePages.push({
       "Skip the hype. Engineers reply to plain facts, a short example and a clear ask.",
       "For roles, share the salary range, team and tech up front. Engineers rarely reply to vague openings.",
       "For tools, offer a free tier, docs or a repo link instead of a sales call.",
-      "Send one follow up at most. Engineers notice and dislike long automated sequences.",
+      "Start with one follow up and test more on your own audience. Engineers notice and dislike long automated sequences.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a software engineers email list?", "A software engineers email list is a file of engineers and engineering managers with names, exact titles, verified work emails, LinkedIn URLs and company details. Technical recruiters and developer tool companies use it for outreach. Clean Rows builds each list fresh to the specialties and seniority you choose."],
-    ["Is this a candidate database?", "No. The file holds work contacts for outreach: names, titles, work emails and company details. It has no CVs, candidate profiles or personal emails."],
-    ["Do you include personal or GitHub emails?", "No. We only include verified business emails at the engineer's current company. LinkedIn URLs are included, so you can also reach engineers there."],
+    ["What is a software engineers email list?", "A software engineers email list is a file of engineers and engineering managers with names, exact titles, verified work emails, LinkedIn URLs where found and company details. Technical recruiters and developer tool companies use it for outreach. Clean Rows builds each list fresh to the specialties and seniority you choose."],
+    ["Is this a candidate database?", "No. The software engineers email list holds work contacts for outreach: names, titles, work emails and company details. It has no CVs, candidate profiles or personal emails."],
+    ["Do you include personal or GitHub emails?", "No. We only include verified business emails at the engineer's current company. LinkedIn URLs are included where found in public sources, so you can also reach engineers there."],
     ["Can I filter engineers by programming language?", "Only through the job title. If engineers name a language in their title, such as Senior Python Engineer, we can filter on it. We do not sell tech stack data, so there is no language field beyond the title."],
-    ["How much does a software engineers email list cost?", "10,000 software engineer contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a software engineers email list cost?", "Your software engineers email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
     ["Can I leave out my clients' engineers?", "Yes. Send your client and off limits company list and we leave those companies out. Recruiters usually send this list with every brief."],
     ["How do you verify engineer emails?", "Every work email passes two separate verification tools. A person then checks titles, specialties and companies against your brief before delivery."],
     ["Can I get a free sample of an engineering list?", "Yes. Send your specialties, seniority, company types and locations and we deliver a free sample within 24 hours. No card, no call and no signup."],
@@ -6761,7 +6719,7 @@ rolePages.push({
     "Software engineers email list",
     "Software engineer and engineering manager email lists built fresh to the buyer's brief by specialty, seniority and location from public B2B sources. Work emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/software-engineers-email-list`,
-    "Growth: 10,000 software engineer contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/cto-email-list", "Engineering leaders", "CTO, VP and Head of Engineering titles."],
@@ -6788,8 +6746,8 @@ rolePages.push({
     title: "AI and machine learning professionals email list",
     accent: "for AI tool companies, recruiters and AI events",
     intro:
-      "An AI and machine learning professionals email list from Clean Rows gives you AI engineers, machine learning engineers, AI consultants, generative AI specialists and AI solutions architects at the companies you target, with exact titles, verified work emails, LinkedIn URLs and company details. We build it fresh to the roles, seniority, company types and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet file.",
-    proof: "10,000 AI and machine learning contacts for $199. One time. No seats.",
+      "An AI and machine learning professionals email list from Clean Rows gives you AI engineers, machine learning engineers, AI consultants, generative AI specialists and AI solutions architects at the companies you target, with exact titles, verified work emails and company details, plus LinkedIn URLs where found. We build it fresh to the roles, seniority, company types and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet file.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "ai_machine_learning_email_list.csv",
@@ -6799,9 +6757,9 @@ rolePages.push({
       ["ML", "Machine Learning Engineer"],
       ["HA", "Head of AI"],
     ],
-    chips: ["Verified work emails", "LinkedIn profiles"],
+    chips: ["Verified work emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from an AI and machine learning email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an AI and machine learning email list", intro: "Real rows with emails and phone numbers masked. Every AI and machine learning email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every AI and machine learning contact list",
     intro: "See the [full field specification](/whats-in-the-file) for column formats.",
@@ -6814,7 +6772,7 @@ rolePages.push({
       ["Company", "Company name", "Every row"],
       ["Domain", "The company website domain", "Every row, useful for CRM matching"],
       ["Verified business email", "Work email checked with two verification tools", "Every row. No personal emails"],
-      ["Mobile number", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows, marked per row"],
+      ["Mobile number", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows across our lists, marked per row"],
       ["Company phone", "The main company number", "A second route when no mobile is found"],
       ["Personal LinkedIn URL", "Link to the person’s own profile", "For research and LinkedIn outreach"],
       ["Company LinkedIn URL", "Link to the company page", "For a quick read on the company"],
@@ -6826,7 +6784,7 @@ rolePages.push({
   titleMap: {
     heading: "Which AI and machine learning titles the list can cover",
     intro:
-      "AI work goes by many titles and the same job can carry several names. A company selling model evaluation tools and a recruiter filling a research role need very different slices. You choose the title families and we agree the title map before research starts.",
+      "AI work goes by many titles and the same job can carry several names. A company selling model evaluation tools and a recruiter filling a research role need very different slices. You choose the title families and we match the titles to your brief before research starts.",
     columns: ["Title family", "Who it usually is", "Include when"],
     rows: [
       ["AI Engineer, Applied AI Engineer", "Builds AI features into products, often on models from other providers", "You sell model APIs, evaluation tools or AI developer tools"],
@@ -6850,7 +6808,7 @@ rolePages.push({
     heading: "An AI and machine learning professionals email list for tool companies and recruiters",
     paragraphs: [
       "AI tool and infrastructure companies use the list to reach the engineers who try a product first, then the [CTO email list](/lists/cto-email-list) or the Head of AI rows to reach the person who signs. An engineer who likes a tool is often the one who brings it to the budget holder.",
-      "Technical recruiters use it to reach AI leaders who are hiring and to approach engineers at their work address about a new role. The file holds work contacts only: no CVs, no candidate profiles and no personal emails. For lists of employers to win as clients, see [B2B lead lists for recruiters](/for/recruitment).",
+      "Technical recruiters use it to reach AI leaders who are hiring and to approach engineers at their work address about a new role. The AI and machine learning email list holds work contacts only: no CVs, no candidate profiles and no personal emails. For lists of employers to win as clients, see [B2B lead lists for recruiters](/for/recruitment).",
       "Need every engineer and not only AI roles? See the [software engineers email list](/lists/software-engineers-email-list). Selling to the team that runs internal IT? See the [IT decision makers email list](/lists/it-decision-makers-email-list).",
     ],
   },
@@ -6883,21 +6841,21 @@ rolePages.push({
     heading: "AI and machine learning email list pricing",
     lead: "Every package is paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 AI and machine learning contacts",
+    note: "Every package has the same standard fields. If the AI and machine learning email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an AI and machine learning list",
   },
   prebuilt: {
     heading: "Prebuilt AI contact database or a list built to your brief",
     intro: "AI and machine learning contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.",
     rows: [
       ["When is the data gathered?", "Before you buy, on the seller’s own refresh schedule", "For your order, after you brief us"],
-      ["Who decides which titles count?", "The seller’s title rules", "You, agreed with us before research"],
+      ["Who decides which titles count?", "The seller’s title rules", "You, set in your brief"],
       ["How many contacts?", "A fixed total for the whole file", "Researched for your brief, so the number follows your filters"],
       ["How do you filter?", "By the seller’s categories", "Title family, seniority, company type, company size, location and exclusions"],
       ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
       ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
     ],
-    close: "AI titles are new and people move between them, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the titles you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "AI titles are new and people move between them, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the titles you set. Comparing with a seat based platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses an AI and machine learning contact list",
@@ -6914,7 +6872,7 @@ rolePages.push({
       "Show a short demo, a notebook or the docs instead of claims.",
       "For roles, share the team, the problem and the pay range up front.",
       "Offer a free tier or a repo link before asking for a call.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: {
@@ -6923,11 +6881,11 @@ rolePages.push({
     p2: "Before you send, read our guides on [how to verify a B2B email list](/guides/verify-b2b-email-list) and [whether it is legal to buy a B2B email list](/guides/buying-email-lists-legal).",
   },
   faqs: [
-    ["What is an AI and machine learning email list?", "An AI and machine learning email list is a file of AI engineers, machine learning engineers, AI consultants and related roles with names, exact titles, verified work emails, LinkedIn URLs and company details. AI tool companies, recruiters and event teams use it for outreach. Clean Rows builds each list fresh to the titles and seniority you choose."],
-    ["Which AI and machine learning roles can you include?", "You can include AI engineers, machine learning and MLOps engineers, generative AI and LLM engineers, applied and research scientists, AI solutions architects, AI consultants and AI leaders. We agree the title map with you before research starts. Data scientists and data engineers can be added as a separate rule."],
+    ["What is an AI and machine learning email list?", "An AI and machine learning email list is a file of AI engineers, machine learning engineers, AI consultants and related roles with names, exact titles, verified work emails, LinkedIn URLs where found and company details. AI tool companies, recruiters and event teams use it for outreach. Clean Rows builds each list fresh to the titles and seniority you choose."],
+    ["Which AI and machine learning roles can you include?", "You can include AI engineers, machine learning and MLOps engineers, generative AI and LLM engineers, applied and research scientists, AI solutions architects, AI consultants and AI leaders. We match the titles to your brief before research starts. Data scientists and data engineers can be added as a separate rule."],
     ["Can I filter by model, framework or cloud provider?", "Only where people name it in their job title, such as LLM Engineer or NLP Engineer. We do not sell tech stack data, so there is no field for the models, frameworks or cloud providers a team uses."],
-    ["How much does an AI and machine learning email list cost?", "10,000 AI and machine learning contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Is this a candidate database for AI hiring?", "No. The file holds work contacts for outreach: names, titles, work emails and company details. It has no CVs, candidate profiles or personal emails."],
+    ["How much does an AI and machine learning email list cost?", "Your AI and machine learning email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Is this a candidate database for AI hiring?", "No. The AI and machine learning email list holds work contacts for outreach: names, titles, work emails and company details. It has no CVs, candidate profiles or personal emails."],
     ["Can I get a free sample first?", "Yes. Send the AI titles, seniority, company types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup."],
   ],
   closing: {
@@ -6940,7 +6898,7 @@ rolePages.push({
       "AI and machine learning email list",
       "AI engineers, machine learning engineers, AI consultants, generative AI specialists and AI solutions architects with verified work emails, built to your brief.",
       `${site}/lists/ai-machine-learning-professionals-email-list`,
-      "Growth: 10,000 AI and machine learning contacts"
+      "Growth: 10,000 contacts"
     );
     // The doc lists the 10,000 and 50,000 packages only.
     const offers = (s.offers as Record<string, unknown>[]).slice(0, 2);
@@ -6973,7 +6931,7 @@ rolePages.push({
     accent: "owners and ecommerce managers",
     intro:
       "A Shopify store owners email list from Clean Rows gives you the owners, founders and ecommerce managers of the Shopify stores you target, with verified business emails, phone numbers, store URLs and company details. We build it to your product categories, store sizes and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 Shopify store contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "shopify_store_owners_email_list.csv",
@@ -6985,7 +6943,7 @@ rolePages.push({
     ],
     chips: ["Verified emails", "Store URLs"],
   },
-  sample: { heading: "Sample rows from a Shopify store owners email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a Shopify store owners email list", intro: "Real rows with emails and phone numbers masked. Every shopify store owners email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every Shopify store contact list",
     intro: fieldsIntro + " On this list the domain field is the store URL.",
@@ -6996,7 +6954,7 @@ rolePages.push({
   titleMap: {
     heading: "Which roles a Shopify store owners email list can cover",
     intro:
-      "Most Shopify stores are small teams, so the owner or founder decides almost everything. Growing brands add an ecommerce manager or a head of growth who chooses apps, agencies and marketing. You choose the roles and we agree the title rules before research starts.",
+      "Most Shopify stores are small teams, so the owner or founder decides almost everything. Growing brands add an ecommerce manager or a head of growth who chooses apps, agencies and marketing. You choose the roles and we match the titles to your brief before research starts.",
     rows: [
       ["Owner, Store Owner", "Owns and runs the store", "Always"],
       ["Founder, Cofounder, CEO", "Started the brand and usually still decides on spend", "You sell to brands rather than one person shops"],
@@ -7040,16 +6998,16 @@ rolePages.push({
   },
   packages: {
     heading: "Shopify store owners email list pricing",
-    lead: "10,000 Shopify store contacts cost $199. You pay $19.90 per 1,000 once. No seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199. You pay $19.90 per 1,000 once. No seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 Shopify store contacts",
+    note: "Every package has the same standard fields. If the shopify store owners email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a Shopify store list",
   },
   prebuilt: {
     heading: "Prebuilt store database or a list built to your brief",
     intro: "Shopify store contacts come as prebuilt store databases or as lists researched for your order. This is how they compare.",
     rows: PREBUILT_ROWS,
-    close: "Online stores open, close and change platforms often, so a prebuilt store database ages quickly. A list built to your brief is researched only after you order. Every store is checked against your brief before delivery. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "Online stores open, close and change platforms often, so a prebuilt store database ages quickly. A list built to your brief is researched only after you order. Every store is checked against your brief before delivery. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a Shopify store owners email list",
@@ -7074,7 +7032,7 @@ rolePages.push({
     ["How do you know a store runs on Shopify?", "Each store is checked during research before it goes in the list. Platform is a targeting rule in the brief, not a tech stack column in the file."],
     ["Is the store URL included?", "Yes. On this list the domain field is the store URL, so every row links to the storefront. You can open it before you write your first line."],
     ["Can I filter stores by product category?", "Yes. Name the categories you sell to (such as beauty, apparel or pet supplies) and we check each store's products against them. You can also leave out categories you do not serve."],
-    ["How much does a Shopify store owners email list cost?", "10,000 Shopify store contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a Shopify store owners email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["Is Clean Rows connected to Shopify?", "No. Clean Rows is not affiliated with Shopify. We research store owners from public B2B sources such as store websites, LinkedIn and public directories."],
     ["How do you verify store owner emails?", "Each store owner email passes two separate verification tools. A person then checks owners, categories and store URLs against your brief before delivery."],
     ["Can I get a free sample of a Shopify store list?", "Yes. Send your product categories, store sizes, locations and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
@@ -7157,15 +7115,15 @@ rolePages.push({
         ]
       ],
       "close": [
-        "Research by hand suits a short target list. For a campaign, Clean Rows builds the list to your brief: 10,000 Shopify store contacts for $199, paid once."
+        "Research by hand suits a short target list. For a campaign, Clean Rows builds the list to your brief: 10,000 contacts for $199, paid once."
       ]
     }
   ],
   serviceSchema: serviceSchema(
     "Shopify store owners email list",
-    "Shopify store owner email lists built fresh to the buyer's brief by product category, store size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Shopify store owner email lists built fresh to the buyer's brief by product category, store size and location from public B2B sources. Emails checked with two verification tools and every shopify store owners email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/shopify-store-owners-email-list`,
-    "Growth: 10,000 Shopify store contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/retail-email-list", "Retailers", "Store, buying and ecommerce leaders."],
@@ -7193,7 +7151,7 @@ rolePages.push({
     accent: "the whole IT buying group",
     intro:
       "An IT decision makers email list from Clean Rows gives you the CIOs, CTOs, VPs of IT, IT Directors, IT Managers and the heads of infrastructure and security at the companies you target, with verified business emails, phone numbers and company details. We research it to your industries, company sizes and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 IT decision maker contacts for $199. One time. No seats.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "it_decision_makers_email_list.csv",
@@ -7203,9 +7161,9 @@ rolePages.push({
       ["ID", "IT Director"],
       ["HS", "Head of Security"],
     ],
-    chips: ["Verified emails", "LinkedIn profiles"],
+    chips: ["Verified emails", "LinkedIn where found"],
   },
-  sample: { heading: "Sample rows from an IT decision makers email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an IT decision makers email list", intro: "Real rows with emails and phone numbers masked. Every IT decision makers email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every IT decision maker contact list",
     intro: fieldsIntro,
@@ -7261,16 +7219,16 @@ rolePages.push({
   },
   packages: {
     heading: "IT decision makers email list pricing",
-    lead: "10,000 IT decision maker contacts cost $199, so you pay $19.90 per 1,000 once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, so you pay $19.90 per 1,000 once. No seats, subscriptions or credits are involved.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 IT contacts",
+    note: "Every package has the same standard fields. If the IT decision makers email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an IT list",
   },
   prebuilt: {
     heading: "Prebuilt IT database or a list built to your brief",
     intro: "IT contacts are sold as prebuilt technology databases and as lists researched for your order. Here is how the two compare.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when every company in a category is a fit. When your product needs a specific buying group, such as the Head of Security and the IT Director at healthcare companies with 200 to 2,000 staff, a list built to your brief keeps everyone else out. Comparing with a data platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when every company in a category is a fit. When your product needs a specific buying group, such as the Head of Security and the IT Director at healthcare companies with 200 to 2,000 staff, a list built to your brief keeps everyone else out. Comparing with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses an IT decision makers email list",
@@ -7292,10 +7250,10 @@ rolePages.push({
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is an IT decision makers email list?", "An IT decision makers email list is a file of the people who approve and shape IT purchases, such as CIOs, CTOs, VPs of IT, IT Directors and heads of infrastructure and security, with verified business emails and company details. Vendors of software, security and IT services use it to reach the whole buying group. Clean Rows builds each list fresh to your brief."],
-    ["Which roles count as IT decision makers?", "The roles that approve, evaluate or can block an IT purchase: CIO, CTO, VP of IT, IT Director, IT Manager, Head of Infrastructure and Head of Security. You choose which ones go in your file and we agree the title map before research starts."],
+    ["Which roles count as IT decision makers?", "The roles that approve, evaluate or can block an IT purchase: CIO, CTO, VP of IT, IT Director, IT Manager, Head of Infrastructure and Head of Security. You choose which ones go in your file and we match the titles to your brief before research starts."],
     ["Is this different from the CIO email list?", "Yes. The CIO email list focuses on the top IT executive, while this list covers the whole IT buying group at each company. Use the CIO list for executive outreach and this list when several people take part in the decision."],
     ["Can I target IT decision makers in one industry?", "Yes. Name the industry (such as healthcare or financial services) and we only include companies in it. You can add company size, location and roles to narrow it further."],
-    ["How much does an IT decision makers email list cost?", "At Clean Rows, 10,000 IT decision maker contacts cost $199, one time. Larger lists cost $799 for 50,000; 100,000 or more get a custom quote. You pay once, with no seats and no subscription."],
+    ["How much does an IT decision makers email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time. Larger lists cost $799 for 50,000; 100,000 or more get a custom quote. You pay once, with no seats and no subscription."],
     ["Can I get a free sample first?", "Yes. Send the roles, industries and company sizes you want and a free sample built to that brief arrives within 24 hours, with no card, call or signup."],
   ],
   closing: {
@@ -7305,9 +7263,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "IT decision makers email list",
-    "IT decision maker email lists built fresh to the buyer's brief by role, industry, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "IT decision maker email lists built fresh to the buyer's brief by role, industry, company size and location from public B2B sources. Emails checked with two verification tools and every IT decision makers email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/it-decision-makers-email-list`,
-    "Growth: 10,000 IT decision maker contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/cio-email-list", "CIOs and IT leaders", "The top IT executive at each company."],
@@ -7334,8 +7292,8 @@ rolePages.push({
     title: "Nurse practitioners email list",
     accent: "NPs by specialty and practice type",
     intro:
-      "A nurse practitioners email list from Clean Rows gives you nurse practitioners at the clinics, practices and hospitals you choose, with verified business emails, LinkedIn URLs and employer details. We build it to the specialties, practice types, organization size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 nurse practitioner contacts for $199. One time. No seats.",
+      "A nurse practitioners email list from Clean Rows gives you nurse practitioners at the clinics, practices and hospitals you choose, with verified business emails and employer details, plus LinkedIn URLs where found. We build it to the specialties, practice types, organization size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "nurse_practitioners_email_list.csv",
@@ -7347,7 +7305,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Specialties"],
   },
-  sample: { heading: "Sample rows from a nurse practitioners email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a nurse practitioners email list", intro: "Real rows with emails and phone numbers masked. Every nurse practitioners email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every nurse practitioner contact list",
     intro: fieldsIntro,
@@ -7358,7 +7316,7 @@ rolePages.push({
   titleMap: {
     heading: "Which nurse practitioner titles the list can cover",
     intro:
-      "Nurse practitioners diagnose and treat patients and many prescribe. Their title usually names a population focus, such as family, adult gerontology, pediatrics or psychiatric mental health. You choose the focus areas and we agree the title map before research starts.",
+      "Nurse practitioners diagnose and treat patients and many prescribe. Their title usually names a population focus, such as family, adult gerontology, pediatrics or psychiatric mental health. You choose the focus areas and we match the titles to your brief before research starts.",
     rows: [
       ["Family Nurse Practitioner, FNP", "Treats patients of all ages in primary care", "You sell primary care products or practice services"],
       ["Adult Gerontology Nurse Practitioner", "Treats adults and older adults", "You sell to internal medicine and senior care"],
@@ -7380,8 +7338,8 @@ rolePages.push({
     heading: "A nurse practitioners email list for pharma, device and practice services teams",
     paragraphs: [
       "Pharma and device teams use the list to reach NPs who prescribe or choose products in their specialty. Health software and practice services firms use it to reach NPs who run their own patient panels or lead a clinic.",
-      "Education and certification providers use it to reach NPs who need continuing education. The list holds business contact data from public B2B sources only and we honor removal requests.",
-      "Selling to nursing leaders too? See the [nurses email list](/lists/nurses-email-list). Selling to doctors in primary care? See the [general practitioners email list](/lists/general-practitioners-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Education and certification providers use it to reach NPs who need continuing education. It contains business contact data from public B2B sources only; removal requests are always honored.",
+      "Selling to nursing leaders too? See the [nurses email list](/lists/nurses-email-list). Selling to doctors in primary care? See the [general practitioners email list](/lists/general-practitioners-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -7402,16 +7360,16 @@ rolePages.push({
   },
   packages: {
     heading: "Nurse practitioners email list pricing",
-    lead: "10,000 nurse practitioner contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 nurse practitioner contacts",
+    note: "Every package has the same standard fields. If the nurse practitioners email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a nurse practitioner list",
   },
   prebuilt: {
     heading: "Prebuilt NP database or a list built to your brief",
     intro: "Nurse practitioner contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every NP in a broad category. When your offer only suits NPs in one specialty or practice type, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every NP in a broad category. When your offer only suits NPs in one specialty or practice type, a list built to your brief keeps every row relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a nurse practitioners email list",
@@ -7427,7 +7385,7 @@ rolePages.push({
       "Lead with patient time, workflow or outcomes.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own nurse practitioners contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -7435,9 +7393,9 @@ rolePages.push({
     ["What is a nurse practitioners email list?", "A nurse practitioners email list is a file of NPs with names, titles, verified business emails and employer details. Pharma, device, software and education companies use it for outreach. Clean Rows builds each list fresh to the specialties and practice types you choose."],
     ["Can I filter by NP specialty?", "Yes, where the NP names it in their title, such as family, pediatric or psychiatric mental health. You can also filter by practice type and organization size."],
     ["Do you include NPs who own a practice?", "Yes. Ask for NP owners and we include people who list an owner or founder title at their practice. You can order them alone or with staff NPs in one order."],
-    ["Do you verify NP licenses?", "No. We match each nurse practitioner by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["Do you include personal emails?", "No. Every contact is reached at a business email from public B2B sources. We never include personal emails, so some nurse practitioners without a public business email are not on the list."],
-    ["How much does a nurse practitioners email list cost?", "10,000 nurse practitioner contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify NP licenses?", "No. We match each nurse practitioner by the title and employer they list in public sources. For the nurse practitioners email list, we do not check licenses or credentials and we honor every removal request."],
+    ["Do you include personal emails?", "No. Each row carries a work email found in public B2B sources. We never include personal emails, so some nurse practitioners without a public business email are not on the list."],
+    ["How much does a nurse practitioners email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a nurse practitioners email list sample built to your brief",
@@ -7461,7 +7419,7 @@ rolePages.push({
       id: "role-np-setting",
       kicker: "BY PRACTICE TYPE",
       heading: "Which NPs to ask for by practice type",
-      intro: "Match the NP focus to the practice type, because who you reach changes with it. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the NP focus to the practice type, because who you reach changes with it. Adjust the rows to fit your offer before you send the brief.",
       columns: ["Practice type", "NPs to start with"],
       rows: [
         ["Primary care and family practices", "Family Nurse Practitioners"],
@@ -7497,15 +7455,15 @@ rolePages.push({
       ["Education providers", "Continuing education and certification", "Staff NPs", "Focus area"],
     ],
     notes: [
-      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
+      "Each row carries a work email found in public B2B sources. The list holds no personal emails and no patient data.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
     ],
   },
   serviceSchema: serviceSchema(
     "Nurse practitioners email list",
-    "Nurse practitioner email lists built fresh to the buyer's brief by focus area, practice type, organization size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Nurse practitioner email lists built fresh to the buyer's brief by focus area, practice type, organization size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every nurse practitioners email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/nurse-practitioners-email-list`,
-    "Growth: 10,000 nurse practitioner contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/nurses-email-list", "Nurses", "Nurse managers, directors of nursing and charge nurses."],
@@ -7532,8 +7490,8 @@ rolePages.push({
     title: "Ophthalmologist email list",
     accent: "eye surgeons and practice owners",
     intro:
-      "An ophthalmologist email list from Clean Rows gives you ophthalmologists, practice owners and medical directors at the eye care practices, surgery centers and hospitals you choose, with verified business emails, LinkedIn URLs and practice details. We build it to the subspecialties, practice types, size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 ophthalmologist contacts for $199. One time. No seats.",
+      "An ophthalmologist email list from Clean Rows gives you ophthalmologists, practice owners and medical directors at the eye care practices, surgery centers and hospitals you choose, with verified business emails and practice details, plus LinkedIn URLs where found. We build it to the subspecialties, practice types, size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "ophthalmologist_email_list.csv",
@@ -7545,7 +7503,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Subspecialties"],
   },
-  sample: { heading: "Sample rows from an ophthalmologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an ophthalmologist email list", intro: "Real rows with emails and phone numbers masked. Every ophthalmologist email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every ophthalmologist contact list",
     intro: fieldsIntro,
@@ -7556,7 +7514,7 @@ rolePages.push({
   titleMap: {
     heading: "Which eye care titles an ophthalmologist email list can cover",
     intro:
-      "Ophthalmologists are medical doctors who treat eye disease and perform eye surgery. Many list a subspecialty in their title, such as retina, glaucoma or cornea. Many own or lead their practice too. You choose the titles and we agree the title map before research starts.",
+      "Ophthalmologists are medical doctors who treat eye disease and perform eye surgery. Many list a subspecialty in their title, such as retina, glaucoma or cornea. Many own or lead their practice too. You choose the titles and we match them to your brief before research starts.",
     rows: [
       ["Ophthalmologist, Comprehensive Ophthalmologist", "Treats a wide range of eye conditions", "You sell general eye care products or services"],
       ["Cataract and Refractive Surgeon", "Performs cataract and vision correction surgery", "You sell surgical devices or lens technology"],
@@ -7578,8 +7536,8 @@ rolePages.push({
     heading: "An ophthalmologist email list for device, pharma and practice services teams",
     paragraphs: [
       "Ophthalmic device and lens makers use the list to reach surgeons who choose equipment and implants. Pharma teams use it to reach the subspecialists who treat the conditions their products address.",
-      "Practice software, billing and marketing firms use it to reach owners and managing partners. The list holds business contact data from public B2B sources only and we honor removal requests.",
-      "Selling to surgeons in other specialties? See the [surgeons email list](/lists/surgeons-email-list). Selling to surgery centers? See the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Practice software, billing and marketing firms use it to reach owners and managing partners. Only business contact data from public B2B sources goes in the ophthalmologist email list and removal requests are honored.",
+      "Selling to surgeons in other specialties? See the [surgeons email list](/lists/surgeons-email-list). Selling to surgery centers? See the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list). Compare sizes in the [packages section](#packages) or on our [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -7600,16 +7558,16 @@ rolePages.push({
   },
   packages: {
     heading: "Ophthalmologist email list pricing",
-    lead: "10,000 ophthalmologist contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 ophthalmologist contacts",
+    note: "Every package has the same standard fields. If the ophthalmologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an ophthalmologist list",
   },
   prebuilt: {
     heading: "Prebuilt ophthalmologist database or a list built to your brief",
     intro: "Ophthalmologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every eye doctor in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every eye doctor in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an ophthalmologist email list",
@@ -7625,17 +7583,17 @@ rolePages.push({
       "Lead with surgical outcomes, chair time or practice revenue.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own ophthalmologist contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is an ophthalmologist email list?", "An ophthalmologist email list is a file of eye doctors, practice owners and medical directors with names, titles, verified business emails and practice details. Device, pharma and practice services companies use it for outreach. Clean Rows builds each list fresh to the subspecialties and roles you choose."],
+    ["What is an ophthalmologist email list?", "An ophthalmologist email list is a file of eye doctors, practice owners and medical directors with names, titles, verified business emails and practice details. Device, pharma and practice services companies use it for outreach. Clean Rows builds each ophthalmologist email list fresh to the subspecialties and roles you choose."],
     ["Can I filter by subspecialty?", "Yes, where the doctor names it in their title or on the practice website, such as retina, glaucoma or cornea. You can add practice type, size and location."],
     ["Do you include optometrists?", "Only if you ask. Optometrists are a different profession, so we add them as a separate title rule and keep them apart from ophthalmologists in the file."],
-    ["Do you verify medical licenses?", "No. We match each ophthalmologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does an ophthalmologist email list cost?", "10,000 ophthalmologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify medical licenses?", "No. We match each ophthalmologist by the title and employer they list in public sources. We make no license or credential checks and remove anyone who asks."],
+    ["How fresh is the data?", "We research the ophthalmologist email list after you order instead of exporting an old file. Each address is verified twice and the ophthalmologist email list gets a human review before delivery."],
+    ["How much does an ophthalmologist email list cost?", "10,000 contacts on your ophthalmologist email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get an ophthalmologist email list sample built to your brief",
@@ -7659,7 +7617,7 @@ rolePages.push({
       id: "role-eye-sell",
       kicker: "BY WHAT YOU SELL",
       heading: "Which eye care roles to ask for by what you sell",
-      intro: "Match the role to your offer, because the person who decides changes with it. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to your offer, because the person who decides changes with it. Treat it as a first draft of your title rules and change it to suit what you sell.",
       columns: ["What you sell", "Roles to start with"],
       rows: [
         ["Surgical devices and lenses", "Cataract and Refractive Surgeons and Medical Directors"],
@@ -7695,15 +7653,15 @@ rolePages.push({
       ["Marketing agencies", "Patient acquisition", "Practice Owners", "Location and practice type"],
     ],
     notes: [
-      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
+      "All emails are work addresses from public B2B sources. The ophthalmologist email list holds no personal emails and no patient data.",
       "See [lead lists for SaaS sales teams](/for/saas) or the [medical device manufacturers email list](/lists/medical-device-manufacturers-email-list).",
     ],
   },
   serviceSchema: serviceSchema(
     "Ophthalmologist email list",
-    "Ophthalmologist email lists built fresh to the buyer's brief by subspecialty, role, practice type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Ophthalmologist email lists built fresh to the buyer's brief by subspecialty, role, practice type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every ophthalmologist email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/ophthalmologists-email-list`,
-    "Growth: 10,000 ophthalmologist contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/surgeons-email-list", "Surgeons", "Surgeons, chiefs of surgery and surgical practice owners."],
@@ -7730,8 +7688,8 @@ rolePages.push({
     title: "Orthopedic surgeons email list",
     accent: "by subspecialty and practice",
     intro:
-      "An orthopedic surgeons email list from Clean Rows gives you orthopedic surgeons, practice owners and medical directors at the practices, surgery centers and hospitals you choose, with verified business emails, LinkedIn URLs and practice details. We build it to the subspecialties, practice types, size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 orthopedic surgeon contacts for $199. One time. No seats.",
+      "An orthopedic surgeons email list from Clean Rows gives you orthopedic surgeons, practice owners and medical directors at the practices, surgery centers and hospitals you choose, with verified business emails and practice details, plus LinkedIn URLs where found. We build it to the subspecialties, practice types, size and locations you set and deliver the file as a CSV or Google Sheet, with 10,000 contacts for $199 in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "orthopedic_surgeons_email_list.csv",
@@ -7743,7 +7701,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Subspecialties"],
   },
-  sample: { heading: "Sample rows from an orthopedic surgeons email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an orthopedic surgeons email list", intro: "Real rows with emails and phone numbers masked. Every orthopedic surgeons email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every orthopedic surgeon contact list",
     intro: fieldsIntro,
@@ -7754,7 +7712,7 @@ rolePages.push({
   titleMap: {
     heading: "Which orthopedic titles the list can cover",
     intro:
-      "Orthopedic surgeons treat bones, joints, ligaments and the spine. Most list a subspecialty such as sports medicine, joint replacement, spine or hand and many own or lead their practice. You choose the titles and we agree the title map before research starts.",
+      "Orthopedic surgeons treat bones, joints, ligaments and the spine. Most list a subspecialty such as sports medicine, joint replacement, spine or hand and many own or lead their practice. You pick the titles; we match them to your brief before any research.",
     rows: [
       ["Orthopedic Surgeon", "Operates on bones and joints", "You sell general orthopedic products"],
       ["Joint Replacement Surgeon", "Replaces hips, knees and shoulders", "You sell implants or surgical navigation"],
@@ -7776,8 +7734,8 @@ rolePages.push({
     heading: "An orthopedic surgeons email list for implant, device and practice services teams",
     paragraphs: [
       "Implant and device makers use the list to reach surgeons who choose the products they use in the operating room. Biologics and rehab companies use it to reach sports medicine and spine surgeons.",
-      "Practice software, imaging and billing firms use it to reach practice owners and medical directors. The list holds business contact data from public B2B sources only and we honor removal requests.",
-      "Selling to surgeons in every specialty? See the [surgeons email list](/lists/surgeons-email-list). Selling to the therapists who treat patients after surgery? See the [physical therapist email list](/lists/physical-therapists-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Practice software, imaging and billing firms use it to reach practice owners and medical directors. The orthopedic surgeons email list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Selling to surgeons in every specialty? See the [surgeons email list](/lists/surgeons-email-list). Selling to the therapists who treat patients after surgery? See the [physical therapist email list](/lists/physical-therapists-email-list). Prices sit in the [package cards](#packages) below, with more detail on [pricing](/pricing).",
     ],
   },
   filters: {
@@ -7798,16 +7756,16 @@ rolePages.push({
   },
   packages: {
     heading: "Orthopedic surgeons email list pricing",
-    lead: "10,000 orthopedic surgeon contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. You avoid seat fees, subscriptions and credit packs.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 orthopedic surgeon contacts",
+    note: "Every package has the same standard fields. If the orthopedic surgeons email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an orthopedic surgeon list",
   },
   prebuilt: {
     heading: "Prebuilt orthopedic database or a list built to your brief",
     intro: "Orthopedic surgeon contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every orthopedic surgeon in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every orthopedic surgeon in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an orthopedic surgeons email list",
@@ -7823,17 +7781,17 @@ rolePages.push({
       "Lead with outcomes, operating room time or practice revenue.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "One follow up is a safe start; test more with your orthopedic surgeons audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is an orthopedic surgeons email list?", "An orthopedic surgeons email list is a file of orthopedic surgeons, practice owners and medical directors with names, titles, verified business emails and practice details. Implant, device and practice services companies use it for outreach. Clean Rows builds each list fresh to the subspecialties and roles you choose."],
+    ["What is an orthopedic surgeons email list?", "An orthopedic surgeons email list is a file of orthopedic surgeons, practice owners and medical directors with names, titles, verified business emails and practice details. Implant, device and practice services companies use it for outreach. Clean Rows builds each orthopedic surgeons email list fresh to the subspecialties and roles you choose."],
     ["Can I filter by subspecialty?", "Yes, where the surgeon names it in their title or on the practice website, such as spine, sports medicine or joint replacement. You can add practice type, size and location."],
     ["Do you include surgeons at surgery centers?", "Yes. Ask for surgeons who list an ambulatory surgery center as their employer or practice location and we include them. You can also add the center's administrator as a separate title rule."],
-    ["Do you verify medical licenses?", "No. We match each surgeon by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does an orthopedic surgeons email list cost?", "10,000 orthopedic surgeon contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify medical licenses?", "No. We match each surgeon by the title and employer they list in public sources. No license or credential check is made; removal requests are always honored."],
+    ["How fresh is the data?", "Rows are gathered for your order, not copied from a database. Every business email passes two verification tools and a person reviews the orthopedic surgeons email list before delivery."],
+    ["How much does an orthopedic surgeons email list cost?", "A orthopedic surgeons email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get an orthopedic surgeons email list sample built to your brief",
@@ -7893,15 +7851,15 @@ rolePages.push({
       ["Surgery center operators", "Operating room time", "Orthopedic Surgeons", "Location and practice type"],
     ],
     notes: [
-      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
+      "Contacts come with business emails taken from public B2B sources. The orthopedic surgeons email list holds no personal emails and no patient data.",
       "See [lead lists for SaaS sales teams](/for/saas) or the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list).",
     ],
   },
   serviceSchema: serviceSchema(
     "Orthopedic surgeons email list",
-    "Orthopedic surgeon email lists built fresh to the buyer's brief by subspecialty, role, practice type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Orthopedic surgeon email lists built fresh to the buyer's brief by subspecialty, role, practice type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every orthopedic surgeons email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/orthopedic-surgeons-email-list`,
-    "Growth: 10,000 orthopedic surgeon contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/surgeons-email-list", "Surgeons", "Surgeons, chiefs of surgery and surgical practice owners."],
@@ -7928,8 +7886,8 @@ rolePages.push({
     title: "Pharmacist email list",
     accent: "owners, managers and clinical pharmacists",
     intro:
-      "A pharmacist email list from Clean Rows gives you pharmacy owners, pharmacy managers and clinical pharmacists at the independent pharmacies, hospitals and health systems you choose, with verified business emails, LinkedIn URLs and employer details. We build it to the roles, pharmacy types, size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 pharmacist contacts for $199. One time. No seats.",
+      "A pharmacist email list from Clean Rows gives you pharmacy owners, pharmacy managers and clinical pharmacists at the independent pharmacies, hospitals and health systems you choose, with verified business emails and employer details, plus LinkedIn URLs where found. We build it to the roles, pharmacy types, size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "pharmacist_email_list.csv",
@@ -7941,7 +7899,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Pharmacy types"],
   },
-  sample: { heading: "Sample rows from a pharmacist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a pharmacist email list", intro: "Real rows with emails and phone numbers masked. Every pharmacist email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every pharmacist contact list",
     intro: fieldsIntro,
@@ -7952,7 +7910,7 @@ rolePages.push({
   titleMap: {
     heading: "Which pharmacy titles a pharmacists email list can cover",
     intro:
-      "Pharmacists work in independent pharmacies, chain stores, hospitals, clinics and specialty pharmacies. The buyer changes with the setting: owners decide at independent pharmacies, while directors of pharmacy decide at hospitals. You choose the roles and we agree the title map before research starts.",
+      "Pharmacists work in independent pharmacies, chain stores, hospitals, clinics and specialty pharmacies. The buyer changes with the setting: owners decide at independent pharmacies, while directors of pharmacy decide at hospitals. The roles come from you and we match the titles to your brief before research begins.",
     rows: [
       ["Pharmacy Owner, Pharmacist in Charge", "Owns or runs an independent pharmacy", "You sell software, wholesale or front store services"],
       ["Pharmacy Manager", "Runs a pharmacy location", "You sell workflow tools or staffing"],
@@ -7962,7 +7920,7 @@ rolePages.push({
       ["Consultant Pharmacist", "Advises care homes or clinics on medication", "You sell to long term care"],
     ],
     closing:
-      "Tell us which roles and pharmacy types count. Every contact is reached at a business email; we never include personal emails. Owners and hospital pharmacy leaders can come from one order with two title rules.",
+      "Tell us which roles and pharmacy types count. Every pharmacist contact is reached at a business email; we never include personal emails. Owners and hospital pharmacy leaders can come from one order with two title rules.",
   },
   count: {
     heading: "How many pharmacist contacts can you get?",
@@ -7974,8 +7932,8 @@ rolePages.push({
     heading: "A pharmacists email list for pharma, wholesale and pharmacy software teams",
     paragraphs: [
       "Pharmacy software, wholesale and front store suppliers use the list to reach owners of independent pharmacies. Hospital suppliers use it to reach directors of pharmacy and clinical pharmacists.",
-      "Pharma and education companies use it to reach clinical and specialty pharmacists. The list holds business contact data from public B2B sources only and we honor removal requests.",
-      "Selling to the reps who call on pharmacies? See the [pharmaceutical sales representatives email list](/lists/pharmaceutical-sales-reps-email-list). Selling to prescribers? See the [physicians email list](/lists/physicians-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Pharma and education companies use it to reach clinical and specialty pharmacists. Only business contact data from public B2B sources goes in the pharmacist email list and removal requests are honored.",
+      "Selling to the reps who call on pharmacies? See the [pharmaceutical sales representatives email list](/lists/pharmaceutical-sales-reps-email-list). Selling to prescribers? See the [physicians email list](/lists/physicians-email-list). Compare sizes in the [packages section](#packages) or on our [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -7996,16 +7954,16 @@ rolePages.push({
   },
   packages: {
     heading: "Pharmacist email list pricing",
-    lead: "10,000 pharmacist contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "For the pharmacist email list, the 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 pharmacist contacts",
+    note: "Every package has the same standard fields. If the pharmacist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a pharmacist list",
   },
   prebuilt: {
     heading: "Prebuilt pharmacist database or a list built to your brief",
     intro: "Pharmacist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every pharmacist in a broad category. When your offer only suits owners of independent pharmacies or hospital pharmacy leaders, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every pharmacist in a broad category. When your offer only suits owners of independent pharmacies or hospital pharmacy leaders, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a pharmacist email list",
@@ -8021,16 +7979,16 @@ rolePages.push({
       "Lead with time at the counter, margins or patient care.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own pharmacist contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a pharmacist email list?", "A pharmacist email list is a file of pharmacy owners, pharmacy managers and clinical pharmacists with names, titles, verified business emails and employer details. Pharmacy software, wholesale and pharma companies use it for outreach. Clean Rows builds each list fresh to the roles and pharmacy types you choose."],
     ["Can I target independent pharmacy owners only?", "Yes. Ask for owners and pharmacists in charge at independent pharmacies and we leave chains out. You can name chains to exclude in your brief."],
-    ["Do you verify pharmacist licenses?", "No. We match each pharmacist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["Do you include personal emails?", "No. Every contact is reached at a business email from public B2B sources. We never include personal emails, so some staff pharmacists without a public business email are not on the list."],
-    ["How much does a pharmacist email list cost?", "10,000 pharmacist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify pharmacist licenses?", "No. We match each pharmacist by the title and employer they list in public sources. For the pharmacist email list, we make no license or credential checks and remove anyone who asks."],
+    ["Do you include personal emails?", "No. All emails are work addresses from public B2B sources. We never include personal emails, so some staff pharmacists without a public business email are not on the list."],
+    ["How much does a pharmacist email list cost?", "10,000 contacts on your pharmacist email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a pharmacist email list sample built to your brief",
@@ -8054,7 +8012,7 @@ rolePages.push({
       id: "role-pharm-setting",
       kicker: "BY PHARMACY TYPE",
       heading: "Which pharmacy roles to ask for by pharmacy type",
-      intro: "Match the role to the pharmacy type, because the person who decides changes with it. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the pharmacy type, because the person who decides changes with it. Treat it as a first draft of your title rules and change it to suit what you sell.",
       columns: ["Pharmacy type", "Roles to start with"],
       rows: [
         ["Independent pharmacies", "Pharmacy Owners and Pharmacists in Charge"],
@@ -8090,15 +8048,15 @@ rolePages.push({
       ["Pharma and education companies", "Clinical education", "Clinical and Specialty Pharmacists", "Pharmacy type"],
     ],
     notes: [
-      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
+      "All emails are work addresses from public B2B sources. The list holds no personal emails and no patient data.",
       "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare email list](/lists/healthcare-email-list).",
     ],
   },
   serviceSchema: serviceSchema(
     "Pharmacist email list",
-    "Pharmacist email lists built fresh to the buyer's brief by role, pharmacy type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Pharmacist email lists built fresh to the buyer's brief by role, pharmacy type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every pharmacist email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/pharmacists-email-list`,
-    "Growth: 10,000 pharmacist contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/pharmaceutical-sales-reps-email-list", "Pharmaceutical sales reps", "Pharma and biotech reps, territory and district managers."],
@@ -8125,8 +8083,8 @@ rolePages.push({
     title: "Plastic surgeons email list",
     accent: "plastic, cosmetic and reconstructive surgeons",
     intro:
-      "A plastic surgeons email list from Clean Rows gives you plastic surgeons, cosmetic surgeons, practice owners and medical directors at the practices, surgery centers and hospitals you choose, with verified business emails, LinkedIn URLs and practice details. We build it to the focus, practice types, size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 plastic surgeon contacts for $199. One time. No seats.",
+      "A plastic surgeons email list from Clean Rows gives you plastic surgeons, cosmetic surgeons, practice owners and medical directors at the practices, surgery centers and hospitals you choose, with verified business emails and practice details, plus LinkedIn URLs where found. We build it to the focus, practice types, size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "plastic_surgeons_email_list.csv",
@@ -8138,7 +8096,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Practice focus"],
   },
-  sample: { heading: "Sample rows from a plastic surgeons email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a plastic surgeons email list", intro: "Real rows with emails and phone numbers masked. Every plastic surgeons email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every plastic surgeon contact list",
     intro: fieldsIntro,
@@ -8149,7 +8107,7 @@ rolePages.push({
   titleMap: {
     heading: "Which titles a plastic surgeons email list can cover",
     intro:
-      "Plastic surgeons perform cosmetic and reconstructive surgery and many own their practice. Some focus on the face, breast or body and some also run a med spa. You choose the titles and we agree the title map before research starts.",
+      "Plastic surgeons perform cosmetic and reconstructive surgery and many own their practice. Some focus on the face, breast or body and some also run a med spa. Your brief sets the titles and we match each one before research starts.",
     rows: [
       ["Plastic Surgeon", "Performs cosmetic and reconstructive surgery", "You sell surgical products or practice services"],
       ["Cosmetic Surgeon", "Focuses on aesthetic procedures", "You sell aesthetic devices or marketing"],
@@ -8159,7 +8117,7 @@ rolePages.push({
       ["Medical Director, Med Spa", "Leads clinical care at a med spa", "You sell injectables, lasers or med spa tools"],
     ],
     closing:
-      "Tell us which focus areas count and whether med spa medical directors should be included. Every contact is reached at a business email; we never include personal emails. Surgeons and practice owners can come from one order with two title rules.",
+      "Tell us which focus areas count and whether med spa medical directors should be included. Every plastic surgeons contact is reached at a business email; we never include personal emails. Surgeons and practice owners can come from one order with two title rules.",
   },
   count: {
     heading: "How many plastic surgeon contacts can you get?",
@@ -8171,8 +8129,8 @@ rolePages.push({
     heading: "A plastic surgeons email list for aesthetic device, software and marketing teams",
     paragraphs: [
       "Aesthetic device and implant makers use the list to reach surgeons who choose products. Marketing agencies and patient financing firms use it to reach practice owners who want more consultations.",
-      "Practice software companies use it to reach owners and practice managers. The list holds business contact data from public B2B sources only and we honor removal requests.",
-      "Selling to surgeons in every specialty? See the [surgeons email list](/lists/surgeons-email-list). Selling to surgery centers? See the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Practice software companies use it to reach owners and practice managers. The plastic surgeons email list contains business contact data from public B2B sources only; removal requests are always honored.",
+      "Selling to surgeons in every specialty? See the [surgeons email list](/lists/surgeons-email-list). Selling to surgery centers? See the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -8193,16 +8151,16 @@ rolePages.push({
   },
   packages: {
     heading: "Plastic surgeons email list pricing",
-    lead: "10,000 plastic surgeon contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 plastic surgeon contacts",
+    note: "Every package has the same standard fields. If the plastic surgeons email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a plastic surgeon list",
   },
   prebuilt: {
     heading: "Prebuilt plastic surgeon database or a list built to your brief",
     intro: "Plastic surgeon contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every plastic surgeon in a broad category. When your offer only suits cosmetic practices or med spas, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every plastic surgeon in a broad category. When your offer only suits cosmetic practices or med spas, a list built to your brief keeps every row relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a plastic surgeons email list",
@@ -8218,7 +8176,7 @@ rolePages.push({
       "Lead with consultations, patient experience or outcomes.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own plastic surgeons contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -8227,8 +8185,8 @@ rolePages.push({
     ["Do you include cosmetic surgeons?", "Yes. Ask for cosmetic surgeons and we include people who list that title, kept apart from plastic surgeons in the file so you can tell them apart."],
     ["Can I include med spas?", "Yes. Add med spa medical directors and owners as a separate title rule in the same order. We match each person by the title and employer they list."],
     ["Do you verify board certification?", "No. We match each surgeon by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a plastic surgeons email list cost?", "10,000 plastic surgeon contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How fresh is the data?", "Each plastic surgeons email list is researched when you order, not pulled from a stored file. Two verification tools check each email and a person reads the plastic surgeons email list before it ships."],
+    ["How much does a plastic surgeons email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a plastic surgeons email list sample built to your brief",
@@ -8252,7 +8210,7 @@ rolePages.push({
       id: "role-plastic-sell",
       kicker: "BY WHAT YOU SELL",
       heading: "Which plastic surgery roles to ask for by what you sell",
-      intro: "Match the role to your offer, because the person who decides changes with it. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to your offer, because the person who decides changes with it. Adjust the rows to fit your offer before you send the brief.",
       columns: ["What you sell", "Roles to start with"],
       rows: [
         ["Implants and aesthetic devices", "Plastic Surgeons and Cosmetic Surgeons"],
@@ -8288,15 +8246,15 @@ rolePages.push({
       ["Patient financing firms", "Financing for procedures", "Practice Owners", "Cosmetic practices"],
     ],
     notes: [
-      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
+      "Each row carries a work email found in public B2B sources. The list holds no personal emails and no patient data.",
       "See [lead lists for SaaS sales teams](/for/saas) or the [medical device manufacturers email list](/lists/medical-device-manufacturers-email-list).",
     ],
   },
   serviceSchema: serviceSchema(
     "Plastic surgeons email list",
-    "Plastic surgeon email lists built fresh to the buyer's brief by focus, role, practice type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Plastic surgeon email lists built fresh to the buyer's brief by focus, role, practice type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every plastic surgeons email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/plastic-surgeons-email-list`,
-    "Growth: 10,000 plastic surgeon contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/surgeons-email-list", "Surgeons", "Surgeons, chiefs of surgery and surgical practice owners."],
@@ -8323,8 +8281,8 @@ rolePages.push({
     title: "Surgeons email list",
     accent: "by specialty and setting",
     intro:
-      "A surgeons email list from Clean Rows gives you surgeons, chiefs of surgery and surgical practice owners at the hospitals, surgery centers and practices you choose, with verified business emails, LinkedIn URLs and employer details. We build it to the specialties, roles, practice types and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 surgeon contacts for $199. One time. No seats.",
+      "A surgeons email list from Clean Rows gives you surgeons, chiefs of surgery and surgical practice owners at the hospitals, surgery centers and practices you choose, with verified business emails and employer details, plus LinkedIn URLs where found. We build it to the specialties, roles, practice types and locations you set and send 10,000 contacts for $199 as a CSV or Google Sheet within 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "surgeons_email_list.csv",
@@ -8336,7 +8294,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Specialties"],
   },
-  sample: { heading: "Sample rows from a surgeons email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a surgeons email list", intro: "Real rows with emails and phone numbers masked. Every surgeons email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every surgeon contact list",
     intro: fieldsIntro,
@@ -8347,7 +8305,7 @@ rolePages.push({
   titleMap: {
     heading: "Which surgical titles a surgeons email list can cover",
     intro:
-      "Surgeons work across many specialties, from general and vascular surgery to orthopedics, plastics and eye surgery. Most list their specialty in their title and the buyer changes with the setting: a surgeon at a practice decides alone, while a chief of surgery speaks for a department. You choose the titles and we agree the title map before research starts.",
+      "Surgeons work across many specialties, from general and vascular surgery to orthopedics, plastics and eye surgery. Most list their specialty in their title and the buyer changes with the setting: a surgeon at a practice decides alone, while a chief of surgery speaks for a department. Name the titles you want and we match them to your brief before research starts.",
     rows: [
       ["General Surgeon", "Operates on the abdomen and soft tissue", "You sell general surgical products"],
       ["Vascular Surgeon", "Operates on arteries and veins", "You sell vascular devices"],
@@ -8357,7 +8315,7 @@ rolePages.push({
       ["Surgical Practice Owner", "Owns a surgical practice", "You sell practice software, billing or marketing"],
     ],
     closing:
-      "Tell us which specialties count and whether chiefs and practice owners should be included. Every contact is reached at a business email; we never include personal emails. Several specialties can come from one order with several title rules. Orthopedic and plastic surgeons also have their own pages, linked below.",
+      "Tell us which specialties count and whether chiefs and practice owners should be included. Every surgeons contact is reached at a business email; we never include personal emails. Several specialties can come from one order with several title rules. Orthopedic and plastic surgeons also have their own pages, linked below.",
   },
   count: {
     heading: "How many surgeon contacts can you get?",
@@ -8369,7 +8327,7 @@ rolePages.push({
     heading: "A surgeons email list for device, staffing and practice services teams",
     paragraphs: [
       "Surgical device makers use the list to reach the surgeons who choose products in the operating room. Staffing firms use it to reach chiefs of surgery who need locum or permanent surgeons.",
-      "Practice software, billing and marketing firms use it to reach surgical practice owners. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Practice software, billing and marketing firms use it to reach surgical practice owners. The surgeons email list is business contact data from public B2B sources and anyone can ask to be removed.",
       "Selling to one specialty? See the [orthopedic surgeons email list](/lists/orthopedic-surgeons-email-list), the [plastic surgeons email list](/lists/plastic-surgeons-email-list) or the [ophthalmologist email list](/lists/ophthalmologists-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
     ],
   },
@@ -8391,16 +8349,16 @@ rolePages.push({
   },
   packages: {
     heading: "Surgeons email list pricing",
-    lead: "10,000 surgeon contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. No seats, subscriptions or credits are involved.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 surgeon contacts",
+    note: "Every package has the same standard fields. If the surgeons email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a surgeon list",
   },
   prebuilt: {
     heading: "Prebuilt surgeon database or a list built to your brief",
     intro: "Surgeon contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every surgeon in a broad category. When your offer only suits a few specialties or settings, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every surgeon in a broad category. When your offer only suits a few specialties or settings, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a surgeons email list",
@@ -8416,17 +8374,17 @@ rolePages.push({
       "Lead with outcomes, operating room time or practice revenue.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a surgeons email list?", "A surgeons email list is a file of surgeons, chiefs of surgery and surgical practice owners with names, titles, verified business emails and employer details. Device, staffing and practice services companies use it for outreach. Clean Rows builds each list fresh to the specialties and roles you choose."],
+    ["What is a surgeons email list?", "A surgeons email list is a file of surgeons, chiefs of surgery and surgical practice owners with names, titles, verified business emails and employer details. Device, staffing and practice services companies use it for outreach. Clean Rows builds each surgeons email list fresh to the specialties and roles you choose."],
     ["Can I order one surgical specialty only?", "Yes. Name the specialty and we leave the rest out. We also have pages for the [orthopedic surgeons email list](/lists/orthopedic-surgeons-email-list) and the [plastic surgeons email list](/lists/plastic-surgeons-email-list)."],
     ["Do you include chiefs of surgery?", "Yes. Ask for chiefs of surgery and department chairs and we add them as a separate title rule. You can order them alone or with surgeons in one order."],
-    ["Do you verify medical licenses?", "No. We match each surgeon by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a surgeons email list cost?", "10,000 surgeon contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify medical licenses?", "No. We match each surgeon by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
+    ["How fresh is the data?", "Research starts when you order; nothing comes from a stored file. Emails go through two verification tools, then a person reviews the whole list."],
+    ["How much does a surgeons email list cost?", "Your surgeons email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a surgeons email list sample built to your brief",
@@ -8450,7 +8408,7 @@ rolePages.push({
       id: "role-surg-setting",
       kicker: "BY SETTING",
       heading: "Which surgical roles to ask for by setting",
-      intro: "Match the role to the setting, because the person who decides changes with it. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the setting, because the person who decides changes with it. Start from these rows and edit them to match your offer.",
       columns: ["Setting", "Roles to start with"],
       rows: [
         ["Hospitals and academic centers", "Chiefs of Surgery and Department Chairs"],
@@ -8486,15 +8444,15 @@ rolePages.push({
       ["Surgery center operators", "Operating room time", "Surgeons", "Specialty and location"],
     ],
     notes: [
-      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
+      "Every surgeons contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
       "See [B2B lead lists for recruiters](/for/recruitment) or [lead lists for SaaS sales teams](/for/saas).",
     ],
   },
   serviceSchema: serviceSchema(
     "Surgeons email list",
-    "Surgeon email lists built fresh to the buyer's brief by specialty, role, setting, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Surgeon email lists built fresh to the buyer's brief by specialty, role, setting, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every surgeons email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/surgeons-email-list`,
-    "Growth: 10,000 surgeon contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/orthopedic-surgeons-email-list", "Orthopedic surgeons", "Surgeons by subspecialty, practice owners and medical directors."],
@@ -8521,8 +8479,8 @@ rolePages.push({
     title: "General practitioners email list",
     accent: "family and primary care doctors",
     intro:
-      "A general practitioners email list from Clean Rows gives you family doctors, primary care physicians and practice owners at the practices, clinics and health systems you choose, with verified business emails, LinkedIn URLs and practice details. We build it to the roles, practice types, size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 general practitioner contacts for $199. One time. No seats.",
+      "A general practitioners email list from Clean Rows gives you family doctors, primary care physicians and practice owners at the practices, clinics and health systems you choose, with verified business emails and practice details, plus LinkedIn URLs where found. We build it to the roles, practice types, size and locations you set and send 10,000 contacts for $199 as a CSV or Google Sheet within 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "general_practitioners_email_list.csv",
@@ -8534,7 +8492,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Practice types"],
   },
-  sample: { heading: "Sample rows from a general practitioners email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a general practitioners email list", intro: "Real rows with emails and phone numbers masked. Every general practitioners email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every general practitioner contact list",
     intro: fieldsIntro,
@@ -8545,7 +8503,7 @@ rolePages.push({
   titleMap: {
     heading: "Which primary care titles a general practitioners email list can cover",
     intro:
-      "General practitioners are the first doctors most patients see. Many list their title as family physician, primary care physician or internist. Many also own or lead their practice. You choose the titles and we agree the title map before research starts.",
+      "General practitioners are the first doctors most patients see. Many list their title as family physician, primary care physician or internist. Many also own or lead their practice. You pick the titles; we match them to your brief before any research.",
     rows: [
       ["General Practitioner, GP", "Treats a wide range of conditions", "You sell primary care products or services"],
       ["Family Medicine Physician", "Treats patients of all ages", "You sell to family practices"],
@@ -8555,7 +8513,7 @@ rolePages.push({
       ["Concierge or Direct Primary Care Physician", "Runs a membership based practice", "You sell to small independent practices"],
     ],
     closing:
-      "Tell us which titles count and whether owners and medical directors should be included. Every contact is reached at a business email; we never include personal emails. Doctors and practice owners can come from one order with two title rules.",
+      "Tell us which titles count and whether owners and medical directors should be included. Every general practitioners contact is reached at a business email; we never include personal emails. Doctors and practice owners can come from one order with two title rules.",
   },
   count: {
     heading: "How many general practitioner contacts can you get?",
@@ -8567,7 +8525,7 @@ rolePages.push({
     heading: "A general practitioners email list for pharma, software and lab teams",
     paragraphs: [
       "Pharma and lab companies use the list to reach the primary care doctors who prescribe and order tests. Health software firms use it to reach practice owners who choose records, scheduling and billing tools.",
-      "Staffing and practice services firms use it to reach owners and medical directors. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Staffing and practice services firms use it to reach owners and medical directors. The general practitioners email list is business contact data from public B2B sources and anyone can ask to be removed.",
       "Selling to NPs in primary care too? See the [nurse practitioners email list](/lists/nurse-practitioners-email-list). Selling to doctors in every specialty? See the [physicians email list](/lists/physicians-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
     ],
   },
@@ -8589,16 +8547,16 @@ rolePages.push({
   },
   packages: {
     heading: "General practitioners email list pricing",
-    lead: "10,000 general practitioner contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. No seats, subscriptions or credits are involved.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 general practitioner contacts",
+    note: "Every package has the same standard fields. If the general practitioners email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a general practitioner list",
   },
   prebuilt: {
     heading: "Prebuilt GP database or a list built to your brief",
     intro: "General practitioner contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every primary care doctor in a broad category. When your offer only suits independent practices or owners, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every primary care doctor in a broad category. When your offer only suits independent practices or owners, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a general practitioners email list",
@@ -8614,7 +8572,7 @@ rolePages.push({
       "Lead with patient time, admin work or practice revenue.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -8622,9 +8580,9 @@ rolePages.push({
     ["What is a general practitioners email list?", "A general practitioners email list is a file of family doctors, primary care physicians and practice owners with names, titles, verified business emails and practice details. Pharma, software and lab companies use it for outreach. Clean Rows builds each list fresh to the roles and practice types you choose."],
     ["Do you include family physicians and internists?", "Yes. Many general practitioners list their title as family physician, primary care physician or internist, so we include all three unless you ask for one only."],
     ["Can I target independent practices only?", "Yes. Ask for independent practices and we leave health system clinics out. You can also name systems to exclude."],
-    ["Do you verify medical licenses?", "No. We match each doctor by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How fresh is the data?", "Each list is researched when you order, not pulled from a stored file. Every business email passes two verification tools and a person reviews the list before delivery."],
-    ["How much does a general practitioners email list cost?", "10,000 general practitioner contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify medical licenses?", "No. We match each doctor by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
+    ["How fresh is the data?", "Research starts when you order; nothing comes from a stored file. Emails go through two verification tools, then a person reviews the whole list."],
+    ["How much does a general practitioners email list cost?", "Your general practitioners email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a general practitioners email list sample built to your brief",
@@ -8648,7 +8606,7 @@ rolePages.push({
       id: "role-gp-setting",
       kicker: "BY PRACTICE TYPE",
       heading: "Which primary care roles to ask for by practice type",
-      intro: "Match the role to the practice type, because the person who decides changes with it. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the practice type, because the person who decides changes with it. Start from these rows and edit them to match your offer.",
       columns: ["Practice type", "Roles to start with"],
       rows: [
         ["Independent practices", "Practice Owners and Managing Physicians"],
@@ -8690,9 +8648,9 @@ rolePages.push({
   },
   serviceSchema: serviceSchema(
     "General practitioners email list",
-    "General practitioner email lists built fresh to the buyer's brief by role, practice type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "General practitioner email lists built fresh to the buyer's brief by role, practice type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every general practitioners email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/general-practitioners-email-list`,
-    "Growth: 10,000 general practitioner contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
@@ -8719,8 +8677,8 @@ rolePages.push({
     title: "Physical therapist email list",
     accent: "clinic owners, directors and PTs",
     intro:
-      "A physical therapist email list from Clean Rows gives you physical therapy clinic owners, clinic directors and physical therapists at the outpatient clinics, hospitals and rehab providers you choose, with verified business emails, LinkedIn URLs and clinic details. We build it to the roles, care settings, size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
-    proof: "10,000 physical therapist contacts for $199. One time. No seats.",
+      "A physical therapist email list from Clean Rows gives you physical therapy clinic owners, clinic directors and physical therapists at the outpatient clinics, hospitals and rehab providers you choose, with verified business emails and clinic details, plus LinkedIn URLs where found. We build it to the roles, care settings, size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "physical_therapist_email_list.csv",
@@ -8732,7 +8690,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Care settings"],
   },
-  sample: { heading: "Sample rows from a physical therapist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a physical therapist email list", intro: "Real rows with emails and phone numbers masked. Every physical therapist email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every physical therapy contact list",
     intro: fieldsIntro,
@@ -8743,7 +8701,7 @@ rolePages.push({
   titleMap: {
     heading: "Which physical therapy titles the list can cover",
     intro:
-      "Physical therapists help patients recover movement after injury, surgery or illness. Many own their clinic and larger groups have clinic directors who run each site. You choose the roles and we agree the title map before research starts.",
+      "Physical therapists help patients recover movement after injury, surgery or illness. Many own their clinic and larger groups have clinic directors who run each site. You choose the roles and we match the titles to your brief before research starts.",
     rows: [
       ["PT Clinic Owner, Founder", "Owns a physical therapy clinic", "You sell software, marketing or equipment"],
       ["Clinic Director, Site Director", "Runs a clinic in a larger group", "You sell scheduling, staffing or supplies"],
@@ -8753,7 +8711,7 @@ rolePages.push({
       ["Regional Director, Rehab Group", "Leads several clinics", "You sell to multi site groups"],
     ],
     closing:
-      "Tell us which roles and settings count. Every contact is reached at a business email; we never include personal emails. Owners and clinic directors can come from one order with two title rules.",
+      "Tell us which roles and settings count. Every physical therapist contact is reached at a business email; we never include personal emails. Owners and clinic directors can come from one order with two title rules.",
   },
   count: {
     heading: "How many physical therapy contacts can you get?",
@@ -8765,8 +8723,8 @@ rolePages.push({
     heading: "A physical therapist email list for rehab equipment, software and staffing teams",
     paragraphs: [
       "Rehab equipment and supply companies use the list to reach clinic owners and directors who buy for their clinics. Practice software firms use it to reach owners who choose scheduling, documentation and billing tools.",
-      "Staffing firms and marketing agencies use it to reach owners and regional directors. The list holds business contact data from public B2B sources only and we honor removal requests.",
-      "Selling to chiropractors too? See the [chiropractor email list](/lists/chiropractors-email-list). Selling to the surgeons who refer patients? See the [orthopedic surgeons email list](/lists/orthopedic-surgeons-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Staffing firms and marketing agencies use it to reach owners and regional directors. Only business contact data from public B2B sources goes in the physical therapist email list and removal requests are honored.",
+      "Selling to chiropractors too? See the [chiropractor email list](/lists/chiropractors-email-list). Selling to the surgeons who refer patients? See the [orthopedic surgeons email list](/lists/orthopedic-surgeons-email-list). Compare sizes in the [packages section](#packages) or on our [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -8787,16 +8745,16 @@ rolePages.push({
   },
   packages: {
     heading: "Physical therapist email list pricing",
-    lead: "10,000 physical therapist contacts cost $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 physical therapist contacts",
+    note: "Every package has the same standard fields. If the physical therapist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a physical therapist list",
   },
   prebuilt: {
     heading: "Prebuilt PT database or a list built to your brief",
     intro: "Physical therapy contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every physical therapist in a broad category. When your offer only suits clinic owners or one setting, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every physical therapist in a broad category. When your offer only suits clinic owners or one setting, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a physical therapist email list",
@@ -8812,17 +8770,17 @@ rolePages.push({
       "Lead with patient visits, documentation time or clinic revenue.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own physical therapist contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a physical therapist email list?", "A physical therapist email list is a file of PT clinic owners, clinic directors and physical therapists with names, titles, verified business emails and clinic details. Rehab equipment, software and staffing companies use it for outreach. Clean Rows builds each list fresh to the roles and care settings you choose."],
+    ["What is a physical therapist email list?", "A physical therapist email list is a file of PT clinic owners, clinic directors and physical therapists with names, titles, verified business emails and clinic details. Rehab equipment, software and staffing companies use it for outreach. Clean Rows builds each physical therapist email list fresh to the roles and care settings you choose."],
     ["Can I target clinic owners only?", "Yes. Ask for owners and founders and we leave staff therapists out. You can add clinic directors as a second title rule in the same order."],
     ["Can I filter by care setting?", "Yes. Choose outpatient clinics, hospitals, home health or sports clinics and we check each employer's own website. You can add clinic size and location."],
-    ["Do you verify PT licenses?", "No. We match each therapist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["Do you include personal emails?", "No. Every contact is reached at a business email from public B2B sources. We never include personal emails, so some staff therapists without a public business email are not on the list."],
-    ["How much does a physical therapist email list cost?", "10,000 physical therapist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify PT licenses?", "No. We match each therapist by the title and employer they list in public sources. For the physical therapist email list, we make no license or credential checks and remove anyone who asks."],
+    ["Do you include personal emails?", "No. All emails are work addresses from public B2B sources. We never include personal emails, so some staff therapists without a public business email are not on the list."],
+    ["How much does a physical therapist email list cost?", "10,000 contacts on your physical therapist email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a physical therapist email list sample built to your brief",
@@ -8846,7 +8804,7 @@ rolePages.push({
       id: "role-pt-setting",
       kicker: "BY CARE SETTING",
       heading: "Which physical therapy roles to ask for by care setting",
-      intro: "Match the role to the care setting, because the person who decides changes with it. Use this as a starting title map and adjust it to your offer.",
+      intro: "Match the role to the care setting, because the person who decides changes with it. Treat it as a first draft of your title rules and change it to suit what you sell.",
       columns: ["Care setting", "Roles to start with"],
       rows: [
         ["Independent outpatient clinics", "PT Clinic Owners"],
@@ -8869,7 +8827,7 @@ rolePages.push({
         ["Directors of rehabilitation", "Lead hospital rehab", "Whether occupational therapy leads count"],
         ["Physical therapists", "Treat patients", "The specialties you want"],
       ],
-      close: ["People can hold more than one of these titles, so tell us how to treat them. You can add care setting, location and size to any role."],
+      close: ["For the physical therapist email list, people can hold more than one of these titles, so tell us how to treat them. You can add care setting, location and size to any role."],
     },
   ],
   useCasesTable: {
@@ -8882,15 +8840,15 @@ rolePages.push({
       ["Marketing agencies", "Patient acquisition", "Clinic Owners", "Location and specialty"],
     ],
     notes: [
-      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
+      "All emails are work addresses from public B2B sources. The list holds no personal emails and no patient data.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
     ],
   },
   serviceSchema: serviceSchema(
     "Physical therapist email list",
-    "Physical therapist email lists built fresh to the buyer's brief by role, care setting, specialty, clinic size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Physical therapist email lists built fresh to the buyer's brief by role, care setting, specialty, clinic size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every physical therapist email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/physical-therapists-email-list`,
-    "Growth: 10,000 physical therapist contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/chiropractors-email-list", "Chiropractors", "Clinic owners and chiropractors."],
@@ -8922,8 +8880,8 @@ rolePages.push({
     title: "Oncologist email list",
     accent: "medical, radiation and surgical oncology",
     intro:
-      "An oncologist email list from Clean Rows gives you medical oncologists, radiation oncologists, surgical oncologists and cancer center leaders at the practices, hospitals and cancer centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, care settings and locations you set and deliver it as a CSV or Google Sheet.",
-    proof: "10,000 oncologist contacts for $199. One time. No seats.",
+      "An oncologist email list from Clean Rows gives you medical oncologists, radiation oncologists, surgical oncologists and cancer center leaders at the practices, hospitals and cancer centers you choose. Each row has a verified business email and employer details, plus LinkedIn URLs where found. We build it to the subspecialties, care settings and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "oncologists_email_list.csv",
@@ -8935,7 +8893,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Oncology subspecialties"],
   },
-  sample: { heading: "Sample rows from an oncologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an oncologist email list", intro: "Real rows with emails and phone numbers masked. Every oncologist email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every oncologist contact list",
     intro: fieldsIntro,
@@ -8946,7 +8904,7 @@ rolePages.push({
   titleMap: {
     heading: "Which oncology titles an oncologist email list can cover",
     intro:
-      "Oncology splits by how cancer is treated: with drugs, with radiation or with surgery. Many doctors also list a focus such as breast, thoracic or pediatric oncology. Buying decisions often sit with a cancer center director or an oncology service line leader rather than with each doctor. You choose the titles and we agree the title map before research starts.",
+      "Oncology splits by how cancer is treated: with drugs, with radiation or with surgery. Many doctors also list a focus such as breast, thoracic or pediatric oncology. Buying decisions often sit with a cancer center director or an oncology service line leader rather than with each doctor. You pick the titles; we match them to your brief before any research.",
     rows: [
       ["Medical Oncologist, Hematologist Oncologist", "Treats cancer with drug therapy", "You sell therapies, infusion products or patient support"],
       ["Radiation Oncologist", "Plans and leads radiation treatment", "You sell treatment planning or radiation equipment"],
@@ -8968,7 +8926,7 @@ rolePages.push({
     heading: "An oncology email list for pharma, device and cancer care software teams",
     paragraphs: [
       "Oncology drug and diagnostics teams use the list to reach medical oncologists and hematologist oncologists. Radiation equipment and planning software vendors reach radiation oncologists and radiation oncology department leaders.",
-      "Practice software, revenue cycle and staffing firms reach oncology practice administrators and cancer center directors. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Practice software, revenue cycle and staffing firms reach oncology practice administrators and cancer center directors. The oncologist email list holds business contact data from public B2B sources only and we honor removal requests.",
       "Selling to the doctors who read the scans? See the [radiologist email list](/lists/radiologists-email-list). Selling to pathology labs that confirm the diagnosis? See the [pathologist email list](/lists/pathologists-email-list). Packages are in the [pricing section](#packages) below.",
     ],
   },
@@ -8990,16 +8948,16 @@ rolePages.push({
   },
   packages: {
     heading: "Oncologist email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "Per 1,000 contacts, the 10,000 row oncologist email list costs $19.90. Nothing renews and there are no seats or credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 oncologist contacts",
+    note: "Every package has the same standard fields. If the oncologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an oncologist list",
   },
   prebuilt: {
     heading: "Prebuilt oncologist database or a list built to your brief",
     intro: "Oncologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every oncologist in a wide area. When your product only fits radiation oncology or community practices, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every oncologist in a wide area. When your product only fits radiation oncology or community practices, a list built to your brief keeps the file on target. Comparing data platforms? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an oncologist email list",
@@ -9015,17 +8973,17 @@ rolePages.push({
       "Lead with clinic time, patient flow or a treatment workflow you improve.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "One follow up is a safe start; test more with your oncologist audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is an oncologist email list?", "An oncologist email list is a file of cancer doctors and cancer center leaders with names, titles, verified business emails and employer details. Pharma, device and software companies use it for outreach. Clean Rows builds each list fresh to the subspecialties and settings you choose."],
+    ["What is an oncologist email list?", "An oncologist email list is a file of cancer doctors and cancer center leaders with names, titles, verified business emails and employer details. Pharma, device and software companies use it for outreach. Clean Rows builds each oncologist email list fresh to the subspecialties and settings you choose."],
     ["Can I order radiation oncologists only?", "Yes. Set radiation oncology as the only subspecialty and we leave medical and surgical oncologists out. You can add care setting and location to narrow it further."],
     ["Do you include cancer center administrators?", "Only if you ask. We add them as a separate title rule, so doctors and administrators stay labeled apart in the file."],
-    ["Do you verify medical licenses?", "No. We match each oncologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["Do you include personal emails?", "No. Every contact is reached at a business email from public B2B sources. Some oncologists without a public business email are left out for that reason."],
-    ["How much does an oncologist email list cost?", "10,000 oncologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify medical licenses?", "No. We match each oncologist by the title and employer they list in public sources. No license or credential check is made; removal requests are always honored."],
+    ["Do you include personal emails?", "No. Contacts come with business emails taken from public B2B sources. Some oncologists without a public business email are left out for that reason."],
+    ["How much does an oncologist email list cost?", "A oncologist email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get an oncologist email list sample built to your brief",
@@ -9084,13 +9042,13 @@ rolePages.push({
       ["Practice software firms", "Scheduling and billing tools", "Practice Administrators", "Practice size"],
       ["Staffing firms", "Locum and nurse staffing", "Cancer Center Directors", "Health system size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare email list](/lists/healthcare-email-list)."],
+    notes: ["Contacts come with business emails taken from public B2B sources. The oncologist email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare email list](/lists/healthcare-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Oncologist email list",
-    "Oncologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Oncologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every oncologist email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/oncologists-email-list`,
-    "Growth: 10,000 oncologist contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/radiologists-email-list", "Radiologists", "Diagnostic and interventional radiologists."],
@@ -9117,8 +9075,8 @@ rolePages.push({
     title: "Pathologist email list",
     accent: "anatomic, clinical and lab leadership",
     intro:
-      "A pathologist email list from Clean Rows gives you anatomic pathologists, clinical pathologists, laboratory medical directors and lab managers at the hospital labs, reference labs and pathology groups you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the roles, lab types and locations you set and deliver it as a CSV or Google Sheet.",
-    proof: "10,000 pathologist contacts for $199. One time. No seats.",
+      "A pathologist email list from Clean Rows gives you anatomic pathologists, clinical pathologists, laboratory medical directors and lab managers at the hospital labs, reference labs and pathology groups you choose. Each row has a verified business email and employer details, plus LinkedIn URLs where found. We build it to the roles, lab types and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "pathologists_email_list.csv",
@@ -9130,7 +9088,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Lab types"],
   },
-  sample: { heading: "Sample rows from a pathologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a pathologist email list", intro: "Real rows with emails and phone numbers masked. Every pathologist email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every pathologist contact list",
     intro: fieldsIntro,
@@ -9141,7 +9099,7 @@ rolePages.push({
   titleMap: {
     heading: "Which lab titles a pathologist email list can cover",
     intro:
-      "Pathologists diagnose disease from tissue, blood and other samples, so they work where the samples go: hospital labs, independent reference labs and pathology groups. Lab equipment and test menus are often chosen by a laboratory medical director or a lab manager, so those roles matter as much as the doctors. You choose the titles and we agree the title map before research starts.",
+      "Pathologists diagnose disease from tissue, blood and other samples, so they work where the samples go: hospital labs, independent reference labs and pathology groups. Lab equipment and test menus are often chosen by a laboratory medical director or a lab manager, so those roles matter as much as the doctors. The titles come from you and we match them to your brief before research begins.",
     rows: [
       ["Anatomic Pathologist, Surgical Pathologist", "Diagnoses disease from tissue samples", "You sell slide scanners, stains or digital pathology"],
       ["Clinical Pathologist", "Oversees testing of blood and body fluids", "You sell analyzers or test menus"],
@@ -9163,7 +9121,7 @@ rolePages.push({
     heading: "A pathologist email list for lab equipment, diagnostics and digital pathology teams",
     paragraphs: [
       "Digital pathology and slide scanner vendors reach anatomic pathologists and the medical directors who approve a new workflow. Analyzer and reagent suppliers reach clinical pathologists and lab managers.",
-      "Lab software, billing and courier services reach pathology group managers and reference lab leaders. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Lab software, billing and courier services reach pathology group managers and reference lab leaders. It contains business contact data from public B2B sources only; removal requests are always honored.",
       "Selling to the doctors who order the tests? See the [oncologist email list](/lists/oncologists-email-list). Selling to hospital buyers? See the [hospital procurement email list](/lists/hospital-procurement-email-list). Packages are in the [pricing section](#packages) below.",
     ],
   },
@@ -9185,16 +9143,16 @@ rolePages.push({
   },
   packages: {
     heading: "Pathologist email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "A 10,000 contact pathologist email list comes to $19.90 per 1,000 contacts. It is one payment with no seats, subscription or credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 pathologist contacts",
+    note: "Every package has the same standard fields. If the pathologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a pathologist list",
   },
   prebuilt: {
     heading: "Prebuilt pathologist database or a list built to your brief",
     intro: "Pathologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every pathologist in a broad area. When your offer only suits reference labs or lab managers, a list built to your brief keeps the file relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every pathologist in a broad area. When your offer only suits reference labs or lab managers, a list built to your brief keeps the file relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a pathologist email list",
@@ -9210,7 +9168,7 @@ rolePages.push({
       "Lead with turnaround time, case volume or a step you remove from the workflow.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own pathologist contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -9219,7 +9177,7 @@ rolePages.push({
     ["Can I reach lab managers as well as pathologists?", "Yes. Lab managers and laboratory medical directors are separate title rules in the brief. We label each row so you can split the file by role."],
     ["Can I target reference labs only?", "Yes. Set independent reference labs as the lab type and we leave hospital labs and private groups out."],
     ["Do you verify medical licenses?", "No. We match each pathologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does a pathologist email list cost?", "10,000 pathologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a pathologist email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a pathologist email list sample built to your brief",
@@ -9278,13 +9236,13 @@ rolePages.push({
       ["Lab software firms", "Lab information systems", "Lab Directors", "Lab type and location"],
       ["Courier and services firms", "Sample transport", "Reference lab leaders", "Location"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare email list](/lists/healthcare-email-list)."],
+    notes: ["Each row carries a work email found in public B2B sources. The pathologist email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare email list](/lists/healthcare-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Pathologist email list",
-    "Pathologist email lists built fresh to the buyer's brief by role, lab type, specialty and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Pathologist email lists built fresh to the buyer's brief by role, lab type, specialty and location from public B2B sources. Business emails only. Emails checked with two verification tools and every pathologist email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/pathologists-email-list`,
-    "Growth: 10,000 pathologist contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/oncologists-email-list", "Oncologists", "Medical, radiation and surgical oncologists."],
@@ -9311,8 +9269,8 @@ rolePages.push({
     title: "Audiologist email list",
     accent: "clinic owners and hearing care teams",
     intro:
-      "An audiologist email list from Clean Rows gives you audiologists, hearing clinic owners and hearing care managers at the private clinics, ENT practices and hospital audiology departments you choose. Each row has a verified business email, LinkedIn URLs and clinic details. We build it to the roles, clinic types and locations you set and deliver it as a CSV or Google Sheet.",
-    proof: "10,000 audiologist contacts for $199. One time. No seats.",
+      "An audiologist email list from Clean Rows gives you audiologists, hearing clinic owners and hearing care managers at the private clinics, ENT practices and hospital audiology departments you choose. Each row has a verified business email and clinic details, plus LinkedIn URLs where found. We build it to the roles, clinic types and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "audiologists_email_list.csv",
@@ -9324,7 +9282,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Clinic types"],
   },
-  sample: { heading: "Sample rows from an audiologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an audiologist email list", intro: "Real rows with emails and phone numbers masked. Every audiologist email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every audiologist contact list",
     intro: fieldsIntro,
@@ -9335,7 +9293,7 @@ rolePages.push({
   titleMap: {
     heading: "Which hearing care titles an audiologist email list can cover",
     intro:
-      "Audiologists test hearing and balance and fit hearing devices. Many run their own clinic, while others work inside ENT practices or hospitals. The owner usually decides on equipment, software and marketing at a private clinic, so ownership is often the most useful filter. You choose the titles and we agree the title map before research starts.",
+      "Audiologists test hearing and balance and fit hearing devices. Many run their own clinic, while others work inside ENT practices or hospitals. The owner usually decides on equipment, software and marketing at a private clinic, so ownership is often the most useful filter. You choose the titles and we match them to your brief before research starts.",
     rows: [
       ["Audiologist, Doctor of Audiology", "Tests hearing and fits devices", "You sell hearing aids, diagnostics or accessories"],
       ["Hearing Clinic Owner, Practice Owner", "Owns a private hearing clinic", "You sell software, marketing or financing"],
@@ -9357,8 +9315,8 @@ rolePages.push({
     heading: "An audiologist email list for hearing aid, diagnostics and clinic software teams",
     paragraphs: [
       "Hearing aid makers and distributors reach audiologists and clinic owners who choose which devices to fit. Diagnostics vendors reach clinical directors at groups and hospital departments.",
-      "Clinic software, marketing agencies and patient financing firms reach owners and practice managers. The list holds business contact data from public B2B sources only and we honor removal requests.",
-      "Selling to ear, nose and throat doctors as well? See the [ENT specialist email list](/lists/ent-specialists-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Clinic software, marketing agencies and patient financing firms reach owners and practice managers. It contains business contact data from public B2B sources only; removal requests are always honored.",
+      "Selling to ear, nose and throat doctors as well? See the [ENT specialist email list](/lists/ent-specialists-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -9379,16 +9337,16 @@ rolePages.push({
   },
   packages: {
     heading: "Audiologist email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "A 10,000 contact audiologist email list comes to $19.90 per 1,000 contacts. It is one payment with no seats, subscription or credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 audiologist contacts",
+    note: "Every package has the same standard fields. If the audiologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an audiologist list",
   },
   prebuilt: {
     heading: "Prebuilt audiologist database or a list built to your brief",
     intro: "Audiologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every hearing care contact in a broad area. When your offer only fits private clinic owners or pediatric audiology, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every hearing care contact in a broad area. When your offer only fits private clinic owners or pediatric audiology, a list built to your brief keeps every row relevant. Comparing data platforms? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses an audiologist email list",
@@ -9404,7 +9362,7 @@ rolePages.push({
       "Lead with booked appointments, fitting time or patient follow up.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own audiologist contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -9413,7 +9371,7 @@ rolePages.push({
     ["Can I target private clinic owners only?", "Yes. Ask for owners of private hearing clinics and we leave hospital departments and ENT practices out. You can add location and clinic size."],
     ["Do you include hearing instrument specialists?", "Only if you ask. They are a different role from audiologists, so we add them as a separate title rule and label them in the file."],
     ["Do you verify audiology licenses?", "No. We match each audiologist by the title and clinic they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does an audiologist email list cost?", "10,000 audiologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does an audiologist email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get an audiologist email list sample built to your brief",
@@ -9437,7 +9395,7 @@ rolePages.push({
       id: "role-aud-clinic",
       kicker: "BY CLINIC TYPE",
       heading: "Which hearing care roles to ask for by clinic type",
-      intro: "The decision maker depends on who owns the clinic. Use this as a starting title map and adjust it to your offer.",
+      intro: "The decision maker depends on who owns the clinic. Adjust the rows to fit your offer before you send the brief.",
       columns: ["Clinic type", "Roles to start with"],
       rows: [
         ["Private hearing clinics", "Clinic Owners and Audiologists"],
@@ -9472,13 +9430,13 @@ rolePages.push({
       ["Clinic software firms", "Scheduling and patient records", "Practice Managers", "Clinic size"],
       ["Marketing agencies", "Patient acquisition", "Clinic Owners", "Location"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for agencies](/for/agencies) or the [healthcare email list](/lists/healthcare-email-list)."],
+    notes: ["Each row carries a work email found in public B2B sources. The audiologist email list holds no personal emails and no patient data.", "See [lead lists for agencies](/for/agencies) or the [healthcare email list](/lists/healthcare-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Audiologist email list",
-    "Audiologist email lists built fresh to the buyer's brief by role, clinic type, patient focus and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Audiologist email lists built fresh to the buyer's brief by role, clinic type, patient focus and location from public B2B sources. Business emails only. Emails checked with two verification tools and every audiologist email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/audiologists-email-list`,
-    "Growth: 10,000 audiologist contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/ent-specialists-email-list", "ENT specialists", "Ear, nose and throat doctors and practice owners."],
@@ -9505,8 +9463,8 @@ rolePages.push({
     title: "ENT specialist email list",
     accent: "otolaryngologists and practice owners",
     intro:
-      "An ENT specialist email list from Clean Rows gives you otolaryngologists, head and neck surgeons and ENT practice owners at the private practices, hospitals and surgery centers you choose. ENT doctors treat the ear, nose and throat. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the roles, focus areas and locations you set and deliver it as a CSV or Google Sheet.",
-    proof: "10,000 ENT specialist contacts for $199. One time. No seats.",
+      "An ENT specialist email list from Clean Rows gives you otolaryngologists, head and neck surgeons and ENT practice owners at the private practices, hospitals and surgery centers you choose. ENT doctors treat the ear, nose and throat. Each row has a verified business email and employer details, plus LinkedIn URLs where found. We build it to the roles, focus areas and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "ent_specialists_email_list.csv",
@@ -9518,7 +9476,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "ENT focus areas"],
   },
-  sample: { heading: "Sample rows from an eNT specialist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an eNT specialist email list", intro: "Real rows with emails and phone numbers masked. Every ENT specialist email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every ENT specialist contact list",
     intro: fieldsIntro,
@@ -9529,7 +9487,7 @@ rolePages.push({
   titleMap: {
     heading: "Which ENT titles an ENT specialist email list can cover",
     intro:
-      "Otolaryngology is the formal name for ear, nose and throat medicine. ENT doctors treat sinus, hearing, voice and swallowing problems and many operate. Some focus on one area such as head and neck surgery, facial plastic surgery or sleep surgery. You choose the titles and we agree the title map before research starts.",
+      "Otolaryngology is the formal name for ear, nose and throat medicine. ENT doctors treat sinus, hearing, voice and swallowing problems and many operate. Some focus on one area such as head and neck surgery, facial plastic surgery or sleep surgery. Choose which titles count and we match them to your brief before research.",
     rows: [
       ["Otolaryngologist, ENT Physician", "Treats ear, nose and throat conditions", "You sell devices, drugs or diagnostics for ENT care"],
       ["Head and Neck Surgeon", "Operates on tumors of the head and neck", "You sell surgical devices or navigation"],
@@ -9551,7 +9509,7 @@ rolePages.push({
     heading: "An ear, nose and throat doctor list for device, pharma and practice services teams",
     paragraphs: [
       "Sinus device and surgical navigation makers reach rhinologists and head and neck surgeons. Hearing implant makers reach otologists and the audiologists who work beside them.",
-      "Allergy and sleep medicine vendors reach general ENT practices. Practice software and billing firms reach owners and administrators. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Allergy and sleep medicine vendors reach general ENT practices. Practice software and billing firms reach owners and administrators. The ENT specialist email list is business contact data from public B2B sources and anyone can ask to be removed.",
       "Selling to hearing clinics too? See the [audiologist email list](/lists/audiologists-email-list). Selling to surgeons across specialties? See the [surgeons email list](/lists/surgeons-email-list). Packages are in the [pricing section](#packages) below.",
     ],
   },
@@ -9573,16 +9531,16 @@ rolePages.push({
   },
   packages: {
     heading: "ENT specialist email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "At 10,000 contacts, a ENT specialist email list works out to $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 ENT specialist contacts",
+    note: "Every package has the same standard fields. If the ENT specialist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an ENT specialist list",
   },
   prebuilt: {
     heading: "Prebuilt ENT specialist database or a list built to your brief",
     intro: "ENT specialist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every ENT doctor in a wide area. When your device only fits sinus surgeons or private practices, a list built to your brief keeps the file on target. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every ENT doctor in a wide area. When your device only fits sinus surgeons or private practices, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses an eNT specialist email list",
@@ -9598,16 +9556,16 @@ rolePages.push({
       "Lead with clinic throughput, operating time or one procedure you support.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is an ENT specialist email list?", "An ENT specialist email list is a file of ear, nose and throat doctors and ENT practice leaders with names, titles, verified business emails and employer details. Device, pharma and practice services companies use it for outreach. Clean Rows builds each list fresh to the focus areas and roles you choose."],
+    ["What is an ENT specialist email list?", "An ENT specialist email list is a file of ear, nose and throat doctors and ENT practice leaders with names, titles, verified business emails and employer details. Device, pharma and practice services companies use it for outreach. Clean Rows builds each ENT specialist email list fresh to the focus areas and roles you choose."],
     ["What does ENT stand for?", "ENT stands for ear, nose and throat. The formal name of the specialty is otolaryngology, so many doctors list the title Otolaryngologist rather than ENT."],
     ["Can I filter by ENT focus area?", "Yes, where the doctor names it in their title or on the practice website, such as rhinology, otology or head and neck surgery. You can add setting and location."],
-    ["Do you verify medical licenses?", "No. We match each ENT specialist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does an eNT specialist email list cost?", "10,000 ENT specialist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify medical licenses?", "No. We match each ENT specialist by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
+    ["How much does an eNT specialist email list cost?", "Your ENT specialist email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get an eNT specialist email list sample built to your brief",
@@ -9666,13 +9624,13 @@ rolePages.push({
       ["Allergy and sleep vendors", "Testing and treatment", "General ENT doctors", "Practice size"],
       ["Practice software firms", "Scheduling and billing", "Practice Administrators", "Group size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [surgeons email list](/lists/surgeons-email-list)."],
+    notes: ["Every contact is reached at a business email from public B2B sources. The ENT specialist email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [surgeons email list](/lists/surgeons-email-list)."],
   },
   serviceSchema: serviceSchema(
     "ENT specialist email list",
-    "ENT specialist email lists built fresh to the buyer's brief by focus area, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "ENT specialist email lists built fresh to the buyer's brief by focus area, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every ENT specialist email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/ent-specialists-email-list`,
-    "Growth: 10,000 ENT specialist contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/audiologists-email-list", "Audiologists", "Audiologists and hearing clinic owners."],
@@ -9699,8 +9657,8 @@ rolePages.push({
     title: "Hospitals email list",
     accent: "executives, department heads and buyers",
     intro:
-      "A hospitals email list from Clean Rows gives you the executives, department heads and purchasing leaders at the hospitals and health systems you choose. If you searched for a hospital email list for one department, the brief works the same way: name the roles and we build the file around them. Each row has a verified business email, LinkedIn URLs and hospital details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 hospital contacts for $199. One time. No seats.",
+      "A hospitals email list from Clean Rows gives you the executives, department heads and purchasing leaders at the hospitals and health systems you choose. If you searched for a hospital email list for one department, the brief works the same way: name the roles and we build the file around them. Each row has a verified business email and hospital details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "hospitals_email_list.csv",
@@ -9712,7 +9670,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Hospital types"],
   },
-  sample: { heading: "Sample rows from a hospitals email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a hospitals email list", intro: "Real rows with emails and phone numbers masked. Every hospitals email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every hospital contact list",
     intro: fieldsIntro,
@@ -9723,7 +9681,7 @@ rolePages.push({
   titleMap: {
     heading: "Which departments a hospitals email list can cover",
     intro:
-      "A hospital has many buyers. Executives sign off on large contracts, department heads choose what their teams use and supply chain leaders run the purchase. The right roles depend on what you sell, so the title map is the most important part of the brief. You choose the departments and we agree the title map before research starts.",
+      "A hospital has many buyers. Executives sign off on large contracts, department heads choose what their teams use and supply chain leaders run the purchase. The right roles depend on what you sell, so the title map is the most important part of the brief. You choose the departments and we match the titles to your brief before research starts.",
     rows: [
       ["CEO, President, Administrator", "Runs the hospital", "You sell large contracts or partnerships"],
       ["Chief Nursing Officer, Director of Nursing", "Leads nursing staff", "You sell staffing, education or nursing tools"],
@@ -9745,7 +9703,7 @@ rolePages.push({
     heading: "A hospital email list for device, software, staffing and facilities teams",
     paragraphs: [
       "Device and supply companies reach supply chain and clinical department leaders. Software vendors reach CIOs and the department heads who use the product.",
-      "Staffing firms reach chief nursing officers and HR leaders. Facilities and energy firms reach plant operations managers. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Staffing firms reach chief nursing officers and HR leaders. Facilities and energy firms reach plant operations managers. It contains business contact data from public B2B sources only; removal requests are always honored.",
       "Selling to the top team only? See the [hospital CEO email list](/lists/hospital-ceo-email-list) or the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to purchasing? See the [hospital procurement email list](/lists/hospital-procurement-email-list).",
     ],
   },
@@ -9767,16 +9725,16 @@ rolePages.push({
   },
   packages: {
     heading: "Hospitals email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "A 10,000 contact hospitals email list comes to $19.90 per 1,000 contacts. It is one payment with no seats, subscription or credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 hospital contacts",
+    note: "Every package has the same standard fields. If the hospitals email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a hospital list",
   },
   prebuilt: {
     heading: "Prebuilt hospital database or a list built to your brief",
     intro: "Hospital contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every hospital contact in a broad category. When your offer only fits supply chain at teaching hospitals, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every hospital contact in a broad category. When your offer only fits supply chain at teaching hospitals, a list built to your brief keeps every row relevant. Comparing data platforms? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses a hospitals email list",
@@ -9792,7 +9750,7 @@ rolePages.push({
       "Lead with one operational result: staff time, cost or patient flow.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own hospitals contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -9800,8 +9758,8 @@ rolePages.push({
     ["What is a hospitals email list?", "A hospitals email list is a file of hospital executives, department heads and buyers with names, titles, verified business emails and hospital details. Device, software and services companies use it for outreach. Clean Rows builds each list fresh to the departments and hospital types you choose."],
     ["Can I order one hospital department only?", "Yes. Name the department, such as nursing or facilities. We build the file around those roles only. You can add hospital type and location."],
     ["Can I target health systems rather than single hospitals?", "Yes. Set ownership to health systems and we focus on system level leaders or on the hospitals inside the systems you name."],
-    ["Do you include patient data?", "No. The list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
-    ["How much does a hospitals email list cost?", "10,000 hospital contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include patient data?", "No. The hospitals email list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
+    ["How much does a hospitals email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a hospitals email list sample built to your brief",
@@ -9861,13 +9819,13 @@ rolePages.push({
       ["Staffing firms", "Nurses and allied staff", "Nursing and HR", "Location"],
       ["Facilities firms", "Maintenance and energy", "Facilities", "Hospital size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare email list](/lists/healthcare-email-list)."],
+    notes: ["Each row carries a work email found in public B2B sources. The hospitals email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare email list](/lists/healthcare-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Hospitals email list",
-    "Hospitals email lists built fresh to the buyer's brief by department, role, hospital type and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Hospitals email lists built fresh to the buyer's brief by department, role, hospital type and location from public B2B sources. Business emails only. Emails checked with two verification tools and every hospitals email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/hospitals-email-list`,
-    "Growth: 10,000 hospital contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/healthcare-executives-email-list", "Healthcare executives", "Hospital and health system executives."],
@@ -9894,8 +9852,8 @@ rolePages.push({
     title: "Hospital procurement email list",
     accent: "purchasing, supply chain and materials",
     intro:
-      "A hospital procurement email list from Clean Rows gives you the purchasing directors, supply chain leaders, materials managers and value analysis leads at the hospitals and health systems you choose. These are the people who run the buying process for products and services. Each row has a verified business email, LinkedIn URLs and hospital details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 hospital procurement contacts for $199. One time. No seats.",
+      "A hospital procurement email list from Clean Rows gives you the purchasing directors, supply chain leaders, materials managers and value analysis leads at the hospitals and health systems you choose. These are the people who run the buying process for products and services. Each row has a verified business email and hospital details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "hospital_procurement_email_list.csv",
@@ -9907,7 +9865,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Supply chain roles"],
   },
-  sample: { heading: "Sample rows from a hospital procurement email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a hospital procurement email list", intro: "Real rows with emails and phone numbers masked. Every hospital procurement email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every hospital procurement contact list",
     intro: fieldsIntro,
@@ -9918,7 +9876,7 @@ rolePages.push({
   titleMap: {
     heading: "Which purchasing titles a hospital procurement email list can cover",
     intro:
-      "Hospital purchasing runs through a few connected roles. Supply chain executives set strategy, purchasing directors manage contracts and materials managers keep stock on the shelves. Many hospitals also run value analysis committees that review new products before purchase. You choose the titles and we agree the title map before research starts.",
+      "Hospital purchasing runs through a few connected roles. Supply chain executives set strategy, purchasing directors manage contracts and materials managers keep stock on the shelves. Many hospitals also run value analysis committees that review new products before purchase. The titles come from you and we match them to your brief before research begins.",
     rows: [
       ["VP of Supply Chain, Chief Supply Chain Officer", "Sets purchasing strategy for a hospital or system", "You sell large contracts or system wide programs"],
       ["Director of Purchasing, Procurement Director", "Manages contracts and suppliers", "You sell products that need a contract"],
@@ -9940,7 +9898,7 @@ rolePages.push({
     heading: "A hospital purchasing contact list for supply, device and services sellers",
     paragraphs: [
       "Medical supply and device makers reach materials managers and value analysis leads who review new products. Distributors reach purchasing directors who manage supplier contracts.",
-      "Services firms reach contract and sourcing managers. Inventory software vendors reach supply chain executives. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Services firms reach contract and sourcing managers. Inventory software vendors reach supply chain executives. Only business contact data from public B2B sources goes in the hospital procurement email list and removal requests are honored.",
       "Selling to the clinical department as well? See the [hospitals email list](/lists/hospitals-email-list). Selling to the finance team who approves budgets? See the [hospital CFO email list](/lists/hospital-cfo-email-list).",
     ],
   },
@@ -9962,10 +9920,10 @@ rolePages.push({
   },
   packages: {
     heading: "Hospital procurement email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 hospital procurement contacts",
+    note: "Every package has the same standard fields. If the hospital procurement email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a hospital procurement list",
   },
   prebuilt: {
     heading: "Prebuilt hospital procurement database or a list built to your brief",
@@ -9987,16 +9945,16 @@ rolePages.push({
       "Lead with cost, supply reliability or a contract they can use.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own hospital procurement contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a hospital procurement email list?", "A hospital procurement email list is a file of hospital purchasing, supply chain and materials management leaders with names, titles, verified business emails and hospital details. Supply, device and services companies use it for outreach. Clean Rows builds each list fresh to the roles and hospital types you choose."],
+    ["What is a hospital procurement email list?", "A hospital procurement email list is a file of hospital purchasing, supply chain and materials management leaders with names, titles, verified business emails and hospital details. Supply, device and services companies use it for outreach. Clean Rows builds each hospital procurement email list fresh to the roles and hospital types you choose."],
     ["Do you include value analysis committee members?", "Yes, where a hospital lists a value analysis role in public sources. Ask for value analysis coordinators and managers as their own title rule."],
     ["Can I reach health system supply chain leaders only?", "Yes. Set ownership to health systems and the level to supply chain executives. We leave single hospital buyers out."],
-    ["Do you include patient data?", "No. The list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
-    ["How much does a hospital procurement email list cost?", "10,000 hospital procurement contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include patient data?", "No. The hospital procurement email list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
+    ["How much does a hospital procurement email list cost?", "10,000 contacts on your hospital procurement email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a hospital procurement email list sample built to your brief",
@@ -10056,13 +10014,13 @@ rolePages.push({
       ["Distributors", "Distribution contracts", "Purchasing Directors", "Ownership"],
       ["Inventory software vendors", "Supply chain tools", "VPs of Supply Chain", "System size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [hospitals email list](/lists/hospitals-email-list)."],
+    notes: ["All emails are work addresses from public B2B sources. The hospital procurement email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [hospitals email list](/lists/hospitals-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Hospital procurement email list",
-    "Hospital procurement email lists built fresh to the buyer's brief by purchasing level, hospital type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Hospital procurement email lists built fresh to the buyer's brief by purchasing level, hospital type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every hospital procurement email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/hospital-procurement-email-list`,
-    "Growth: 10,000 hospital procurement contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/hospitals-email-list", "Hospitals", "Leaders and department heads at hospitals."],
@@ -10089,8 +10047,8 @@ rolePages.push({
     title: "Healthcare executives email list",
     accent: "the hospital and health system C suite",
     intro:
-      "A healthcare executives email list from Clean Rows gives you the CEOs, CFOs, chief nursing officers, chief medical officers and CIOs at the hospitals, health systems and care groups you choose. It also works as a hospital executives email list when you limit the brief to hospitals. Each row has a verified business email, LinkedIn URLs and employer details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 healthcare executive contacts for $199. One time. No seats.",
+      "A healthcare executives email list from Clean Rows gives you the CEOs, CFOs, chief nursing officers, chief medical officers and CIOs at the hospitals, health systems and care groups you choose. It also works as a hospital executives email list when you limit the brief to hospitals. Each row has a verified business email and employer details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "healthcare_executives_email_list.csv",
@@ -10102,7 +10060,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "C suite roles"],
   },
-  sample: { heading: "Sample rows from a healthcare executives email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a healthcare executives email list", intro: "Real rows with emails and phone numbers masked. Every healthcare executives email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every healthcare executive contact list",
     intro: fieldsIntro,
@@ -10113,7 +10071,7 @@ rolePages.push({
   titleMap: {
     heading: "Which C suite titles a healthcare executives email list can cover",
     intro:
-      "Healthcare leadership teams look like other C suites with a few roles of their own. A chief nursing officer leads nursing, a chief medical officer leads the medical staff and many systems now have a chief quality or chief experience officer. You choose the titles and we agree the title map before research starts.",
+      "Healthcare leadership teams look like other C suites with a few roles of their own. A chief nursing officer leads nursing, a chief medical officer leads the medical staff and many systems now have a chief quality or chief experience officer. The titles come from you and we match them to your brief before research begins.",
     rows: [
       ["CEO, President", "Leads the hospital or system", "You sell partnerships or large programs"],
       ["CFO", "Owns finance and revenue", "You sell financial, revenue cycle or cost programs"],
@@ -10135,7 +10093,7 @@ rolePages.push({
     heading: "A hospital executives email list for software, consulting and staffing teams",
     paragraphs: [
       "Software vendors reach CIOs and the executive who owns the workflow. Consulting firms reach CEOs and COOs. Staffing firms reach chief nursing officers.",
-      "Revenue cycle and financial services firms reach CFOs. Quality and clinical programs reach chief medical officers. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Revenue cycle and financial services firms reach CFOs. Quality and clinical programs reach chief medical officers. Only business contact data from public B2B sources goes in the healthcare executives email list and removal requests are honored.",
       "Need the CEO only? See the [hospital CEO email list](/lists/hospital-ceo-email-list). Need one role? See the [chief medical officer email list](/lists/chief-medical-officer-email-list) or the [hospital CFO email list](/lists/hospital-cfo-email-list).",
     ],
   },
@@ -10157,16 +10115,16 @@ rolePages.push({
   },
   packages: {
     heading: "Healthcare executives email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 healthcare executive contacts",
+    note: "Every package has the same standard fields. If the healthcare executives email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a healthcare executive list",
   },
   prebuilt: {
     heading: "Prebuilt healthcare executive database or a list built to your brief",
     intro: "Healthcare executive contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every healthcare executive in a broad category. When your offer only suits chief nursing officers at health systems, a list built to your brief keeps every row relevant. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every healthcare executive in a broad category. When your offer only suits chief nursing officers at health systems, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a healthcare executives email list",
@@ -10182,16 +10140,16 @@ rolePages.push({
       "Lead with one board level result: cost, staffing or quality.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own healthcare executives contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a healthcare executives email list?", "A healthcare executives email list is a file of hospital and health system leaders with names, titles, verified business emails and employer details. Software, consulting and staffing companies use it for outreach. Clean Rows builds each list fresh to the roles and organization types you choose."],
+    ["What is a healthcare executives email list?", "A healthcare executives email list is a file of hospital and health system leaders with names, titles, verified business emails and employer details. Software, consulting and staffing companies use it for outreach. Clean Rows builds each healthcare executives email list fresh to the roles and organization types you choose."],
     ["Can I limit the list to hospital executives?", "Yes. Set the organization type to hospitals and we leave physician groups and post acute providers out. You can also pick health systems only."],
     ["Can I mix roles in one order?", "Yes. One order can hold CEOs, CFOs and chief nursing officers. Each row is labeled by role so you can split the file."],
-    ["Do you include patient data?", "No. The list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
-    ["How much does a healthcare executives email list cost?", "10,000 healthcare executive contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include patient data?", "No. The healthcare executives email list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
+    ["How much does a healthcare executives email list cost?", "10,000 contacts on your healthcare executives email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a healthcare executives email list sample built to your brief",
@@ -10250,13 +10208,13 @@ rolePages.push({
       ["Staffing firms", "Nurse and allied staffing", "Chief Nursing Officer", "Location"],
       ["Revenue cycle firms", "Billing and collections", "CFO", "Hospital size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [hospitals email list](/lists/hospitals-email-list)."],
+    notes: ["All emails are work addresses from public B2B sources. The healthcare executives email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [hospitals email list](/lists/hospitals-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Healthcare executives email list",
-    "Healthcare executives email lists built fresh to the buyer's brief by role, organization type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Healthcare executives email lists built fresh to the buyer's brief by role, organization type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every healthcare executives email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/healthcare-executives-email-list`,
-    "Growth: 10,000 healthcare executive contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/hospital-ceo-email-list", "Hospital CEOs", "Hospital CEOs, presidents and administrators."],
@@ -10283,8 +10241,8 @@ rolePages.push({
     title: "Chief medical officer email list",
     accent: "medical leaders at providers and health companies",
     intro:
-      "A chief medical officer email list from Clean Rows gives you chief medical officers, VPs of medical affairs and medical directors at the hospitals, health systems, physician groups and health companies you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the roles, organization types and locations you set and deliver it as a CSV or Google Sheet.",
-    proof: "10,000 chief medical officer contacts for $199. One time. No seats.",
+      "A chief medical officer email list from Clean Rows gives you chief medical officers, VPs of medical affairs and medical directors at the hospitals, health systems, physician groups and health companies you choose. Each row has a verified business email and employer details, plus LinkedIn URLs where found. We build it to the roles, organization types and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "chief_medical_officer_email_list.csv",
@@ -10296,7 +10254,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Provider and industry"],
   },
-  sample: { heading: "Sample rows from a chief medical officer email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a chief medical officer email list", intro: "Real rows with emails and phone numbers masked. Every chief medical officer email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every chief medical officer contact list",
     intro: fieldsIntro,
@@ -10307,7 +10265,7 @@ rolePages.push({
   titleMap: {
     heading: "Which medical leadership titles a chief medical officer email list can cover",
     intro:
-      "A chief medical officer is a physician executive. At a hospital the CMO leads the medical staff and clinical quality. At a pharma, device or digital health company the CMO leads medical strategy and safety. The two jobs buy different things, so the organization type is the first choice in the brief. You choose the titles and we agree the title map before research starts.",
+      "A chief medical officer is a physician executive. At a hospital the CMO leads the medical staff and clinical quality. At a pharma, device or digital health company the CMO leads medical strategy and safety. The two jobs buy different things, so the organization type is the first choice in the brief. Name the titles you want and we match them to your brief before research starts.",
     rows: [
       ["Chief Medical Officer", "Leads medical staff or medical strategy", "You sell clinical quality or medical programs"],
       ["VP of Medical Affairs", "Leads medical affairs at a provider or company", "You sell to the medical affairs function"],
@@ -10329,7 +10287,7 @@ rolePages.push({
     heading: "A CMO contact list for clinical software, quality and life sciences teams",
     paragraphs: [
       "Clinical software vendors reach chief medical information officers and CMOs who sponsor new tools. Quality and patient safety vendors reach chief quality officers.",
-      "Life sciences service firms reach CMOs and medical affairs leaders at pharma and device companies. Physician staffing firms reach medical directors. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Life sciences service firms reach CMOs and medical affairs leaders at pharma and device companies. Physician staffing firms reach medical directors. The chief medical officer email list holds business contact data from public B2B sources only and we honor removal requests.",
       "Selling to the rest of the C suite? See the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to marketing chiefs instead? The [CMO email list](/lists/cmo-email-list) covers chief marketing officers.",
     ],
   },
@@ -10351,16 +10309,16 @@ rolePages.push({
   },
   packages: {
     heading: "Chief medical officer email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "Per 1,000 contacts, the 10,000 row chief medical officer email list costs $19.90. Nothing renews and there are no seats or credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 chief medical officer contacts",
+    note: "Every package has the same standard fields. If the chief medical officer email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a chief medical officer list",
   },
   prebuilt: {
     heading: "Prebuilt chief medical officer database or a list built to your brief",
     intro: "Chief medical officer contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every medical leader in a broad category. When your offer only fits CMIOs at health systems, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every medical leader in a broad category. When your offer only fits CMIOs at health systems, a list built to your brief keeps the file on target. Comparing data platforms? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a chief medical officer email list",
@@ -10376,16 +10334,16 @@ rolePages.push({
       "Lead with a clinical result such as quality, safety or physician time.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "One follow up is a safe start; test more with your chief medical officer audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a chief medical officer email list?", "A chief medical officer email list is a file of physician executives and medical leaders with names, titles, verified business emails and employer details. Clinical software, quality and life sciences firms use it for outreach. Clean Rows builds each list fresh to the roles and organization types you choose."],
+    ["What is a chief medical officer email list?", "A chief medical officer email list is a file of physician executives and medical leaders with names, titles, verified business emails and employer details. Clinical software, quality and life sciences firms use it for outreach. Clean Rows builds each chief medical officer email list fresh to the roles and organization types you choose."],
     ["Is this the same audience as a CMO email list for marketing?", "No. CMO can mean chief medical officer or chief marketing officer. This page covers chief medical officers. For marketing chiefs, see the CMO email list for marketing leaders."],
     ["Can I reach CMOs at pharma and device companies?", "Yes. Set the organization type to pharma or device companies and we leave providers out. You can add company size and location."],
-    ["Do you include patient data?", "No. The list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
-    ["How much does a chief medical officer email list cost?", "10,000 chief medical officer contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you include patient data?", "No. The chief medical officer email list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
+    ["How much does a chief medical officer email list cost?", "A chief medical officer email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get a chief medical officer email list sample built to your brief",
@@ -10445,13 +10403,13 @@ rolePages.push({
       ["Life sciences firms", "Medical affairs services", "CMOs and VPs of Medical Affairs", "Company type"],
       ["Staffing firms", "Physician staffing", "Medical Directors", "Location"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare executives email list](/lists/healthcare-executives-email-list)."],
+    notes: ["Contacts come with business emails taken from public B2B sources. The chief medical officer email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare executives email list](/lists/healthcare-executives-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Chief medical officer email list",
-    "Chief medical officer email lists built fresh to the buyer's brief by role, organization type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Chief medical officer email lists built fresh to the buyer's brief by role, organization type, size and location from public B2B sources. Business emails only. Emails checked with two verification tools and every chief medical officer email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/chief-medical-officer-email-list`,
-    "Growth: 10,000 chief medical officer contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/healthcare-executives-email-list", "Healthcare executives", "Hospital and health system executives."],
@@ -10478,8 +10436,8 @@ rolePages.push({
     title: "Dermatologist email list",
     accent: "medical, surgical and cosmetic dermatology",
     intro:
-      "A dermatologist email list from Clean Rows gives you medical dermatologists, Mohs surgeons, cosmetic dermatologists and dermatology practice owners at the private practices, groups and hospital clinics you choose. Each row has a verified business email, LinkedIn URLs and practice details. We build it to the focus areas, roles and locations you set and deliver it as a CSV or Google Sheet.",
-    proof: "10,000 dermatologist contacts for $199. One time. No seats.",
+      "A dermatologist email list from Clean Rows gives you medical dermatologists, Mohs surgeons, cosmetic dermatologists and dermatology practice owners at the private practices, groups and hospital clinics you choose. Each row has a verified business email and practice details, plus LinkedIn URLs where found. We build it to the focus areas, roles and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "dermatologists_email_list.csv",
@@ -10491,7 +10449,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Medical or cosmetic"],
   },
-  sample: { heading: "Sample rows from a dermatologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a dermatologist email list", intro: "Real rows with emails and phone numbers masked. Every dermatologist email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every dermatologist contact list",
     intro: fieldsIntro,
@@ -10502,7 +10460,7 @@ rolePages.push({
   titleMap: {
     heading: "Which dermatology titles a dermatologist email list can cover",
     intro:
-      "Dermatology splits into medical care for skin disease, skin cancer surgery and cosmetic work. Many practices do all three, while some focus on aesthetics only. Practice owners and administrators often choose equipment, software and suppliers. You choose the titles and we agree the title map before research starts.",
+      "Dermatology splits into medical care for skin disease, skin cancer surgery and cosmetic work. Many practices do all three, while some focus on aesthetics only. Practice owners and administrators often choose equipment, software and suppliers. You choose the titles and we match them to your brief before research starts.",
     rows: [
       ["Dermatologist, Medical Dermatologist", "Treats skin, hair and nail conditions", "You sell treatments, diagnostics or skincare"],
       ["Mohs Surgeon, Dermatologic Surgeon", "Removes skin cancers in surgery", "You sell surgical tools or lab services"],
@@ -10524,8 +10482,8 @@ rolePages.push({
     heading: "A dermatology email list for aesthetics, device and practice services teams",
     paragraphs: [
       "Laser and aesthetic device makers reach cosmetic dermatologists and the owners who approve equipment. Skincare and pharma teams reach medical dermatologists.",
-      "Practice software, marketing agencies and patient financing firms reach owners and administrators. The list holds business contact data from public B2B sources only and we honor removal requests.",
-      "Selling to cosmetic surgeons as well? See the [plastic surgeons email list](/lists/plastic-surgeons-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
+      "Practice software, marketing agencies and patient financing firms reach owners and administrators. Only business contact data from public B2B sources goes in the dermatologist email list and removal requests are honored.",
+      "Selling to cosmetic surgeons as well? See the [plastic surgeons email list](/lists/plastic-surgeons-email-list). Compare sizes in the [packages section](#packages) or on our [pricing page](/pricing).",
     ],
   },
   filters: {
@@ -10546,10 +10504,10 @@ rolePages.push({
   },
   packages: {
     heading: "Dermatologist email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 dermatologist contacts",
+    note: "Every package has the same standard fields. If the dermatologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a dermatologist list",
   },
   prebuilt: {
     heading: "Prebuilt dermatologist database or a list built to your brief",
@@ -10571,16 +10529,16 @@ rolePages.push({
       "Lead with patient bookings, chair time or one procedure you support.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own dermatologist contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a dermatologist email list?", "A dermatologist email list is a file of dermatologists and dermatology practice leaders with names, titles, verified business emails and practice details. Aesthetic, pharma and practice services companies use it for outreach. Clean Rows builds each list fresh to the focus areas and roles you choose."],
+    ["What is a dermatologist email list?", "A dermatologist email list is a file of dermatologists and dermatology practice leaders with names, titles, verified business emails and practice details. Aesthetic, pharma and practice services companies use it for outreach. Clean Rows builds each dermatologist email list fresh to the focus areas and roles you choose."],
     ["Can I target cosmetic dermatology practices only?", "Yes, where the practice lists cosmetic services on its own website. Set cosmetic as the focus and we leave medical only practices out."],
     ["Do you include med spa owners?", "Only if you ask. Med spas are a different business from dermatology practices, so we add them as a separate rule and label them in the file."],
-    ["Do you verify medical licenses?", "No. We match each dermatologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does a dermatologist email list cost?", "10,000 dermatologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify medical licenses?", "No. We match each dermatologist by the title and employer they list in public sources. We make no license or credential checks and remove anyone who asks."],
+    ["How much does a dermatologist email list cost?", "10,000 contacts on your dermatologist email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a dermatologist email list sample built to your brief",
@@ -10604,7 +10562,7 @@ rolePages.push({
       id: "role-derm-type",
       kicker: "BY PRACTICE TYPE",
       heading: "Which dermatology roles to ask for by practice type",
-      intro: "The buyer changes with the practice type. Use this as a starting title map and adjust it to your offer.",
+      intro: "The buyer changes with the practice type. Treat it as a first draft of your title rules and change it to suit what you sell.",
       columns: ["Practice type", "Roles to start with"],
       rows: [
         ["Solo practices", "Practice Owners who see patients"],
@@ -10639,13 +10597,13 @@ rolePages.push({
       ["Practice software firms", "Scheduling and records", "Practice Administrators", "Group size"],
       ["Marketing agencies", "Patient acquisition", "Practice Owners", "Location"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for agencies](/for/agencies) or the [healthcare email list](/lists/healthcare-email-list)."],
+    notes: ["All emails are work addresses from public B2B sources. The dermatologist email list holds no personal emails and no patient data.", "See [lead lists for agencies](/for/agencies) or the [healthcare email list](/lists/healthcare-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Dermatologist email list",
-    "Dermatologist email lists built fresh to the buyer's brief by focus, practice type, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Dermatologist email lists built fresh to the buyer's brief by focus, practice type, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every dermatologist email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/dermatologists-email-list`,
-    "Growth: 10,000 dermatologist contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/plastic-surgeons-email-list", "Plastic surgeons", "Plastic and cosmetic surgeons and practice owners."],
@@ -10672,8 +10630,8 @@ rolePages.push({
     title: "Neurologist email list",
     accent: "general and subspecialty neurology",
     intro:
-      "A neurologist email list from Clean Rows gives you general neurologists, subspecialists such as epilepsy and stroke neurologists and neurology practice leaders at the practices, hospitals and neuroscience centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
-    proof: "10,000 neurologist contacts for $199. One time. No seats.",
+      "A neurologist email list from Clean Rows gives you general neurologists, subspecialists such as epilepsy and stroke neurologists and neurology practice leaders at the practices, hospitals and neuroscience centers you choose. Each neurologist row has a verified business email and employer details, plus LinkedIn URLs where found. We build the neurologist email list to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "neurologists_email_list.csv",
@@ -10685,7 +10643,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Neurology subspecialties"],
   },
-  sample: { heading: "Sample rows from a neurologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a neurologist email list", intro: "Real rows with emails and phone numbers masked. Every neurologist email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every neurologist contact list",
     intro: fieldsIntro,
@@ -10696,7 +10654,7 @@ rolePages.push({
   titleMap: {
     heading: "Which neurology titles a neurologist email list can cover",
     intro:
-      "Neurologists treat disorders of the brain, spinal cord and nerves. Many list a subspecialty such as epilepsy, stroke, headache, movement disorders or multiple sclerosis, which makes subspecialty the most useful filter for pharma and device teams. You choose the titles and we agree the title map before research starts.",
+      "Neurologists treat disorders of the brain, spinal cord and nerves. Many list a subspecialty such as epilepsy, stroke, headache, movement disorders or multiple sclerosis, which makes subspecialty the most useful filter for pharma and device teams. Name the titles you want and we match them to your brief before research starts.",
     rows: [
       ["Neurologist, General Neurologist", "Treats a wide range of nervous system disorders", "You sell broad neurology products or services"],
       ["Epileptologist, Epilepsy Specialist", "Treats epilepsy and seizures", "You sell seizure treatments or monitoring"],
@@ -10706,7 +10664,7 @@ rolePages.push({
       ["Neuroscience Center Director, Neurology Chair", "Leads a neurology program", "You sell to the program as a whole"],
     ],
     closing:
-      "Tell us which subspecialties count and whether program leaders belong in the file. Each row is labeled by subspecialty where the doctor names one.",
+      "Tell us which subspecialties count and whether program leaders belong in the neurologist email list. Each row is labeled by subspecialty where the doctor names one.",
   },
   count: {
     heading: "How many neurologist contacts can you get?",
@@ -10718,7 +10676,7 @@ rolePages.push({
     heading: "A neurology email list for pharma, device and diagnostics teams",
     paragraphs: [
       "Pharma teams reach the subspecialists who treat the conditions their products address. Monitoring and diagnostics vendors reach epilepsy and sleep programs.",
-      "Stroke care software vendors reach vascular neurologists and neuroscience center directors. Practice services firms reach owners of private neurology practices. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Stroke care software vendors reach vascular neurologists and neuroscience center directors. Practice services firms reach owners of private neurology practices. The neurologist email list is business contact data from public B2B sources and anyone can ask to be removed.",
       "Selling to imaging teams who read brain scans? See the [radiologist email list](/lists/radiologists-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
     ],
   },
@@ -10740,16 +10698,16 @@ rolePages.push({
   },
   packages: {
     heading: "Neurologist email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "At 10,000 contacts, a neurologist email list works out to $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 neurologist contacts",
+    note: "Every package has the same standard fields. If the neurologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a neurologist list",
   },
   prebuilt: {
     heading: "Prebuilt neurologist database or a list built to your brief",
     intro: "Neurologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every neurologist in a wide area. When your product only fits epilepsy programs, a list built to your brief keeps the file on target. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every neurologist in a wide area. When your product only fits epilepsy programs, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a neurologist email list",
@@ -10765,16 +10723,16 @@ rolePages.push({
       "Lead with diagnosis time, patient monitoring or one condition you help with.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a neurologist email list?", "A neurologist email list is a file of neurologists and neurology program leaders with names, titles, verified business emails and employer details. Pharma, device and diagnostics companies use it for outreach. Clean Rows builds each list fresh to the subspecialties and settings you choose."],
+    ["What is a neurologist email list?", "A neurologist email list is a file of neurologists and neurology program leaders with names, titles, verified business emails and employer details. Pharma, device and diagnostics companies use it for outreach. Clean Rows builds each neurologist email list fresh to the subspecialties and settings you choose."],
     ["Can I filter by neurology subspecialty?", "Yes, where the doctor names it in their title or on their employer's website, such as epilepsy, stroke or movement disorders. You can add setting and location."],
     ["Do you include neurosurgeons?", "Only if you ask. Neurosurgeons are surgeons rather than neurologists, so we add them as a separate title rule and label them in the file."],
-    ["Do you verify medical licenses?", "No. We match each neurologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does a neurologist email list cost?", "10,000 neurologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify medical licenses?", "No. We match each neurologist by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
+    ["How much does a neurologist email list cost?", "Your neurologist email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a neurologist email list sample built to your brief",
@@ -10833,13 +10791,13 @@ rolePages.push({
       ["Stroke software vendors", "Stroke workflow tools", "Stroke Neurologists", "Hospital type"],
       ["Practice services firms", "Billing and staffing", "Practice Owners", "Practice size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
+    notes: ["Every neurologist contact is reached at a business email from public B2B sources. The neurologist email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Neurologist email list",
-    "Neurologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Neurologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every neurologist email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/neurologists-email-list`,
-    "Growth: 10,000 neurologist contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/radiologists-email-list", "Radiologists", "Diagnostic and interventional radiologists."],
@@ -10866,8 +10824,8 @@ rolePages.push({
     title: "Pediatrician email list",
     accent: "general pediatrics and subspecialists",
     intro:
-      "A pediatrician email list from Clean Rows gives you general pediatricians, pediatric subspecialists and pediatric practice owners at the practices, children's hospitals and clinics you choose. Teams that need a pediatricians email list for one subspecialty brief it the same way. Each row has a verified business email, LinkedIn URLs and practice details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 pediatrician contacts for $199. One time. No seats.",
+      "A pediatrician email list from Clean Rows gives you general pediatricians, pediatric subspecialists and pediatric practice owners at the practices, children's hospitals and clinics you choose. Teams that need a pediatricians email list for one subspecialty brief it the same way. Each row has a verified business email and practice details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "pediatricians_email_list.csv",
@@ -10879,7 +10837,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Pediatric subspecialties"],
   },
-  sample: { heading: "Sample rows from a pediatrician email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a pediatrician email list", intro: "Real rows with emails and phone numbers masked. Every pediatrician email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every pediatrician contact list",
     intro: fieldsIntro,
@@ -10890,7 +10848,7 @@ rolePages.push({
   titleMap: {
     heading: "Which pediatric titles a pediatrician email list can cover",
     intro:
-      "Pediatricians care for infants, children and teens. Most work in general pediatrics at private or group practices, while subspecialists such as pediatric cardiologists or neonatologists often work at children's hospitals. Practice owners and administrators usually choose software and suppliers. You choose the titles and we agree the title map before research starts.",
+      "Pediatricians care for infants, children and teens. Most work in general pediatrics at private or group practices, while subspecialists such as pediatric cardiologists or neonatologists often work at children's hospitals. Practice owners and administrators usually choose software and suppliers. Choose which titles count and we match them to your brief before research.",
     rows: [
       ["Pediatrician, General Pediatrician", "Provides primary care for children", "You sell vaccines, devices or practice tools"],
       ["Neonatologist", "Cares for newborns in intensive care", "You sell neonatal products"],
@@ -10912,7 +10870,7 @@ rolePages.push({
     heading: "A pediatricians email list for pharma, device and practice services teams",
     paragraphs: [
       "Vaccine and pharma teams reach general pediatricians. Neonatal device makers reach neonatologists and children's hospital leaders.",
-      "Practice software, telehealth and billing firms reach owners and administrators of pediatric practices. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Practice software, telehealth and billing firms reach owners and administrators of pediatric practices. The pediatrician email list is business contact data from public B2B sources and anyone can ask to be removed.",
       "Selling to family doctors as well? See the [general practitioners email list](/lists/general-practitioners-email-list). Packages are in the [pricing section](#packages) below and on the [B2B lead list pricing page](/pricing).",
     ],
   },
@@ -10934,16 +10892,16 @@ rolePages.push({
   },
   packages: {
     heading: "Pediatrician email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "At 10,000 contacts, a pediatrician email list works out to $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 pediatrician contacts",
+    note: "Every package has the same standard fields. If the pediatrician email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a pediatrician list",
   },
   prebuilt: {
     heading: "Prebuilt pediatrician database or a list built to your brief",
     intro: "Pediatrician contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every pediatrician in a broad area. When your product only fits neonatal units, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every pediatrician in a broad area. When your product only fits neonatal units, a list built to your brief keeps every row relevant. Comparing data platforms? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a pediatrician email list",
@@ -10959,7 +10917,7 @@ rolePages.push({
       "Lead with visit time, parent follow up or one workflow you simplify.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -10967,8 +10925,8 @@ rolePages.push({
     ["What is a pediatrician email list?", "A pediatrician email list is a file of pediatricians and pediatric practice leaders with names, titles, verified business emails and practice details. Pharma, device and practice services companies use it for outreach. Clean Rows builds each list fresh to the specialties and settings you choose."],
     ["Can I order pediatric subspecialists only?", "Yes. Name the subspecialties, such as pediatric cardiology or neonatology. We leave general pediatricians out."],
     ["Can I target independent pediatric practices?", "Yes. Set the care setting to private and group practices and we leave children's hospitals out. You can name groups to exclude as well."],
-    ["Do you verify medical licenses?", "No. We match each pediatrician by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does a pediatrician email list cost?", "10,000 pediatrician contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify medical licenses?", "No. We match each pediatrician by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
+    ["How much does a pediatrician email list cost?", "Your pediatrician email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a pediatrician email list sample built to your brief",
@@ -10992,7 +10950,7 @@ rolePages.push({
       id: "role-peds-setting",
       kicker: "BY CARE SETTING",
       heading: "Which pediatric roles to ask for by care setting",
-      intro: "The buyer depends on the setting. Use this as a starting title map and adjust it to your offer.",
+      intro: "The buyer depends on the setting. Start from these rows and edit them to match your offer.",
       columns: ["Care setting", "Roles to start with"],
       rows: [
         ["Private practices", "Practice Owners and Pediatricians"],
@@ -11026,13 +10984,13 @@ rolePages.push({
       ["Practice software firms", "Records and scheduling", "Practice Administrators", "Group size"],
       ["Telehealth providers", "Virtual visits", "Practice Owners", "Practice size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
+    notes: ["Every contact is reached at a business email from public B2B sources. The pediatrician email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Pediatrician email list",
-    "Pediatrician email lists built fresh to the buyer's brief by specialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Pediatrician email lists built fresh to the buyer's brief by specialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every pediatrician email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/pediatricians-email-list`,
-    "Growth: 10,000 pediatrician contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/general-practitioners-email-list", "General practitioners", "Family doctors and primary care physicians."],
@@ -11059,8 +11017,8 @@ rolePages.push({
     title: "Radiologist email list",
     accent: "diagnostic, interventional and imaging leaders",
     intro:
-      "A radiologist email list from Clean Rows gives you diagnostic radiologists, interventional radiologists, radiology group leaders and imaging center directors at the groups, hospitals and imaging centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
-    proof: "10,000 radiologist contacts for $199. One time. No seats.",
+      "A radiologist email list from Clean Rows gives you diagnostic radiologists, interventional radiologists, radiology group leaders and imaging center directors at the groups, hospitals and imaging centers you choose. Each row has a verified business email and employer details, plus LinkedIn URLs where found. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "radiologists_email_list.csv",
@@ -11072,7 +11030,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Imaging settings"],
   },
-  sample: { heading: "Sample rows from a radiologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a radiologist email list", intro: "Real rows with emails and phone numbers masked. Every radiologist email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every radiologist contact list",
     intro: fieldsIntro,
@@ -11083,7 +11041,7 @@ rolePages.push({
   titleMap: {
     heading: "Which imaging titles a radiologist email list can cover",
     intro:
-      "Radiologists read medical images and many work for radiology groups that serve several hospitals. Interventional radiologists also treat patients with image guided procedures. Equipment and software decisions often sit with a group leader, a chair of radiology or an imaging center director. You choose the titles and we agree the title map before research starts.",
+      "Radiologists read medical images and many work for radiology groups that serve several hospitals. Interventional radiologists also treat patients with image guided procedures. Equipment and software decisions often sit with a group leader, a chair of radiology or an imaging center director. You pick the titles; we match them to your brief before any research.",
     rows: [
       ["Diagnostic Radiologist", "Reads imaging studies", "You sell reading software or AI tools"],
       ["Interventional Radiologist", "Performs image guided procedures", "You sell devices for procedures"],
@@ -11105,7 +11063,7 @@ rolePages.push({
     heading: "A radiology email list for imaging equipment, AI software and teleradiology teams",
     paragraphs: [
       "Imaging AI and reading software vendors reach diagnostic radiologists and group leaders. Equipment makers and service firms reach imaging center directors and administrators.",
-      "Interventional device makers reach interventional radiologists. Teleradiology firms reach groups that need reading capacity. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Interventional device makers reach interventional radiologists. Teleradiology firms reach groups that need reading capacity. The radiologist email list is business contact data from public B2B sources and anyone can ask to be removed.",
       "Selling to cancer care teams who order scans? See the [oncologist email list](/lists/oncologists-email-list). Selling to heart imaging? See the [cardiologist email list](/lists/cardiologists-email-list).",
     ],
   },
@@ -11127,16 +11085,16 @@ rolePages.push({
   },
   packages: {
     heading: "Radiologist email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "At 10,000 contacts, a radiologist email list works out to $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 radiologist contacts",
+    note: "Every package has the same standard fields. If the radiologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a radiologist list",
   },
   prebuilt: {
     heading: "Prebuilt radiologist database or a list built to your brief",
     intro: "Radiologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every radiologist in a wide area. When your product only fits imaging center directors, a list built to your brief keeps the file on target. Weighing a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every radiologist in a wide area. When your product only fits imaging center directors, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a radiologist email list",
@@ -11152,16 +11110,16 @@ rolePages.push({
       "Lead with reading time, report turnaround or scanner uptime.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a radiologist email list?", "A radiologist email list is a file of radiologists and imaging leaders with names, titles, verified business emails and employer details. Imaging equipment, software and teleradiology companies use it for outreach. Clean Rows builds each list fresh to the subspecialties and settings you choose."],
+    ["What is a radiologist email list?", "A radiologist email list is a file of radiologists and imaging leaders with names, titles, verified business emails and employer details. Imaging equipment, software and teleradiology companies use it for outreach. Clean Rows builds each radiologist email list fresh to the subspecialties and settings you choose."],
     ["Can I target interventional radiologists only?", "Yes. Set interventional radiology as the only subspecialty and we leave diagnostic radiologists out. You can add setting and location."],
     ["Do you include radiologic technologists?", "Only if you ask. Technologists run the scanners rather than read the images, so we add them as a separate title rule and label them in the file."],
-    ["Do you verify medical licenses?", "No. We match each radiologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does a radiologist email list cost?", "10,000 radiologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify medical licenses?", "No. We match each radiologist by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
+    ["How much does a radiologist email list cost?", "Your radiologist email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a radiologist email list sample built to your brief",
@@ -11221,13 +11179,13 @@ rolePages.push({
       ["Interventional device makers", "Procedure devices", "Interventional Radiologists", "Hospital type"],
       ["Teleradiology firms", "Reading capacity", "Group Presidents", "Location"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
+    notes: ["Every contact is reached at a business email from public B2B sources. The radiologist email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Radiologist email list",
-    "Radiologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Radiologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every radiologist email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/radiologists-email-list`,
-    "Growth: 10,000 radiologist contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/oncologists-email-list", "Oncologists", "Medical, radiation and surgical oncologists."],
@@ -11254,8 +11212,8 @@ rolePages.push({
     title: "Cardiologist email list",
     accent: "general, interventional and electrophysiology",
     intro:
-      "A cardiologist email list from Clean Rows gives you general cardiologists, interventional cardiologists, electrophysiologists and heart program leaders at the practices, hospitals and heart centers you choose. Each row has a verified business email, LinkedIn URLs and employer details. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
-    proof: "10,000 cardiologist contacts for $199. One time. No seats.",
+      "A cardiologist email list from Clean Rows gives you general cardiologists, interventional cardiologists, electrophysiologists and heart program leaders at the practices, hospitals and heart centers you choose. Each row has a verified business email and employer details, plus LinkedIn URLs where found. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "cardiologists_email_list.csv",
@@ -11267,7 +11225,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Cardiology subspecialties"],
   },
-  sample: { heading: "Sample rows from a cardiologist email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a cardiologist email list", intro: "Real rows with emails and phone numbers masked. Every cardiologist email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every cardiologist contact list",
     intro: fieldsIntro,
@@ -11278,7 +11236,7 @@ rolePages.push({
   titleMap: {
     heading: "Which cardiology titles a cardiologist email list can cover",
     intro:
-      "Cardiologists treat the heart and blood vessels. General cardiologists see patients in clinic, interventional cardiologists perform catheter procedures and electrophysiologists treat heart rhythm problems. Heart centers often have a program director who decides on equipment and software. You choose the titles and we agree the title map before research starts.",
+      "Cardiologists treat the heart and blood vessels. General cardiologists see patients in clinic, interventional cardiologists perform catheter procedures and electrophysiologists treat heart rhythm problems. Heart centers often have a program director who decides on equipment and software. The titles come from you and we match them to your brief before research begins.",
     rows: [
       ["Cardiologist, General Cardiologist", "Diagnoses and treats heart disease", "You sell diagnostics, drugs or monitoring"],
       ["Interventional Cardiologist", "Performs catheter procedures", "You sell stents, catheters or lab equipment"],
@@ -11288,7 +11246,7 @@ rolePages.push({
       ["Cardiology Practice Administrator", "Runs a cardiology practice", "You sell billing, scheduling or staffing"],
     ],
     closing:
-      "Tell us which subspecialties count and whether program leaders belong in the file. Each row is labeled by subspecialty where the doctor names one.",
+      "Tell us which subspecialties count and whether program leaders belong in the cardiologist email list. Each row is labeled by subspecialty where the doctor names one.",
   },
   count: {
     heading: "How many cardiologist contacts can you get?",
@@ -11300,7 +11258,7 @@ rolePages.push({
     heading: "A cardiology email list for device, pharma and remote monitoring teams",
     paragraphs: [
       "Cardiac device makers reach interventional cardiologists and electrophysiologists. Remote monitoring and diagnostics vendors reach general cardiologists and heart failure programs.",
-      "Pharma teams reach the cardiologists who treat the conditions their products address. Practice services firms reach administrators of private cardiology groups. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Pharma teams reach the cardiologists who treat the conditions their products address. Practice services firms reach administrators of private cardiology groups. Only business contact data from public B2B sources goes in the cardiologist email list and removal requests are honored.",
       "Selling to imaging teams who read heart scans? See the [radiologist email list](/lists/radiologists-email-list). Selling to surgeons? See the [surgeons email list](/lists/surgeons-email-list).",
     ],
   },
@@ -11322,10 +11280,10 @@ rolePages.push({
   },
   packages: {
     heading: "Cardiologist email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 cardiologist contacts",
+    note: "Every package has the same standard fields. If the cardiologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a cardiologist list",
   },
   prebuilt: {
     heading: "Prebuilt cardiologist database or a list built to your brief",
@@ -11347,16 +11305,16 @@ rolePages.push({
       "Lead with procedure time, patient monitoring or one result you improve.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own cardiologist contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a cardiologist email list?", "A cardiologist email list is a file of cardiologists and heart program leaders with names, titles, verified business emails and employer details. Device, pharma and diagnostics companies use it for outreach. Clean Rows builds each list fresh to the subspecialties and settings you choose."],
+    ["What is a cardiologist email list?", "A cardiologist email list is a file of cardiologists and heart program leaders with names, titles, verified business emails and employer details. Device, pharma and diagnostics companies use it for outreach. Clean Rows builds each cardiologist email list fresh to the subspecialties and settings you choose."],
     ["Can I target electrophysiologists only?", "Yes. Set electrophysiology as the only subspecialty and we leave other cardiologists out. You can add setting and location."],
     ["Do you include cardiac surgeons?", "Only if you ask. Cardiac surgeons are surgeons rather than cardiologists, so we add them as a separate title rule and label them in the file."],
-    ["Do you verify medical licenses?", "No. We match each cardiologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does a cardiologist email list cost?", "10,000 cardiologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you verify medical licenses?", "No. We match each cardiologist by the title and employer they list in public sources. We make no license or credential checks and remove anyone who asks."],
+    ["How much does a cardiologist email list cost?", "10,000 contacts on your cardiologist email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a cardiologist email list sample built to your brief",
@@ -11380,7 +11338,7 @@ rolePages.push({
       id: "role-card-setting",
       kicker: "BY CARE SETTING",
       heading: "Which cardiology roles to ask for by care setting",
-      intro: "The buyer changes with the setting. Use this as a starting title map and adjust it to your offer.",
+      intro: "The buyer changes with the setting. Treat it as a first draft of your title rules and change it to suit what you sell.",
       columns: ["Care setting", "Roles to start with"],
       rows: [
         ["Private cardiology groups", "Practice Owners and Practice Administrators"],
@@ -11415,13 +11373,13 @@ rolePages.push({
       ["Cardiology pharma", "Treatments by condition", "Cardiologists by subspecialty", "Subspecialty"],
       ["Practice services firms", "Billing and staffing", "Practice Administrators", "Group size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
+    notes: ["All emails are work addresses from public B2B sources. The cardiologist email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Cardiologist email list",
-    "Cardiologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Cardiologist email lists built fresh to the buyer's brief by subspecialty, care setting, role and location from public B2B sources. Business emails only. Emails checked with two verification tools and every cardiologist email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/cardiologists-email-list`,
-    "Growth: 10,000 cardiologist contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/radiologists-email-list", "Radiologists", "Diagnostic and interventional radiologists."],
@@ -11439,7 +11397,7 @@ rolePages.push({
   meta: {
     title: "Aviation Industry Email List: 10,000 for $199 | Clean Rows",
     description:
-      "Aviation industry email list built to your brief: leaders at airlines, airports, MRO shops and aviation suppliers, with verified emails and LinkedIn URLs.",
+      "Aviation industry email list built to your brief: leaders at airlines, airports, MRO shops and suppliers, with verified emails and LinkedIn where found.",
     label: "Aviation industry email list",
     serviceName: "Aviation industry email list",
     audience: "Software, parts, services and staffing companies selling to airlines, airports and aviation suppliers",
@@ -11448,8 +11406,8 @@ rolePages.push({
     title: "Aviation industry email list",
     accent: "airlines, airports and MRO shops",
     intro:
-      "An aviation industry email list from Clean Rows gives you the operations, maintenance, procurement and executive leaders at the airlines, airports, maintenance shops and aviation suppliers you choose. You set the company types and roles. We research each contact fresh for your order. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 aviation contacts for $199. One time. No seats.",
+      "An aviation industry email list from Clean Rows gives you the operations, maintenance, procurement and executive leaders at the airlines, airports, maintenance shops and aviation suppliers you choose. You set the company types and roles. We research each contact fresh for your order. Each row has a verified business email and company details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "aviation_industry_email_list.csv",
@@ -11461,7 +11419,7 @@ rolePages.push({
     ],
     chips: ["Company types", "Role filters"],
   },
-  sample: { heading: "Sample rows from an aviation industry email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an aviation industry email list", intro: "Real rows with emails and phone numbers masked. Every aviation industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every aviation contact list",
     intro: fieldsIntro,
@@ -11472,7 +11430,7 @@ rolePages.push({
   titleMap: {
     heading: "Which roles an aviation industry email list can cover",
     intro:
-      "Aviation companies split buying across operations, maintenance and procurement. A maintenance director chooses parts and tooling, a flight operations leader owns crew and scheduling. Airport managers run terminals and ground services. You choose the roles and we agree the title map before research starts.",
+      "Aviation companies split buying across operations, maintenance and procurement. A maintenance director chooses parts and tooling, a flight operations leader owns crew and scheduling. Airport managers run terminals and ground services. The roles come from you and we match the titles to your brief before research begins.",
     rows: [
       ["CEO, President, Accountable Manager", "Runs the airline, operator or supplier", "You sell partnerships or large contracts"],
       ["VP of Flight Operations, Chief Pilot", "Owns crews, schedules and flight standards", "You sell crew, training or scheduling tools"],
@@ -11516,10 +11474,10 @@ rolePages.push({
   },
   packages: {
     heading: "Aviation industry email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 aviation contacts",
+    note: "Every package has the same standard fields. If the aviation industry email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an aviation list",
   },
   prebuilt: {
     heading: "Prebuilt aviation database or a list built to your brief",
@@ -11541,17 +11499,17 @@ rolePages.push({
       "Lead with one result they track, such as aircraft downtime or turnaround time.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own aviation industry contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is an aviation industry email list?", "An aviation industry email list is a file of leaders at airlines, airports, maintenance shops and aviation suppliers with names, titles, verified business emails and company details. Parts, software and services companies use it for outreach. Clean Rows builds each list fresh to the company types and roles you choose."],
+    ["What is an aviation industry email list?", "An aviation industry email list is a file of leaders at airlines, airports, maintenance shops and aviation suppliers with names, titles, verified business emails and company details. Parts, software and services companies use it for outreach. Clean Rows builds each aviation industry email list fresh to the company types and roles you choose."],
     ["Can I target maintenance shops only?", "Yes. Set the company type to MRO shops and the roles to maintenance and quality leaders. We leave airlines and airports out unless you add them."],
     ["Do you include pilots and crew?", "Only when they hold a leadership title, such as chief pilot or director of flight operations. The list is built for B2B outreach to people who buy or approve purchases."],
     ["Can I split the file by airline, airport and supplier?", "Yes. Each row carries a company type label, so you can split the file in a spreadsheet or your CRM. Tell us the labels you want in the brief and we use them throughout."],
     ["Do you include business aviation and charter operators?", "Yes, if you ask. Charter operators, fractional owners and business aviation service companies can be added as their own group. We check each company's own website for what it flies before adding contacts."],
-    ["How much does an aviation industry email list cost?", "10,000 aviation contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does an aviation industry email list cost?", "10,000 contacts on your aviation industry email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get an aviation industry email list sample built to your brief",
@@ -11611,13 +11569,13 @@ rolePages.push({
       ["Training providers", "Pilot and technician training", "Chief pilots and safety", "Company size"],
       ["Staffing firms", "Technicians and engineers", "Maintenance leaders", "Location"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See [lead lists for SaaS sales teams](/for/saas) or the [C level executives email list](/lists/c-level-executives-email-list)."],
+    notes: ["All emails are work addresses from public B2B sources. The aviation industry email list holds no personal emails.", "See [lead lists for SaaS sales teams](/for/saas) or the [C level executives email list](/lists/c-level-executives-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Aviation industry email list",
-    "Aviation industry email lists built fresh to the buyer's brief by company type, role, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Aviation industry email lists built fresh to the buyer's brief by company type, role, company size and location from public B2B sources. Emails checked with two verification tools and every aviation industry email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/aviation-industry-email-list`,
-    "Growth: 10,000 aviation contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/manufacturing-email-list", "Manufacturing", "Plant, operations and procurement leaders."],
@@ -11644,8 +11602,8 @@ rolePages.push({
     title: "Food and beverage industry email list",
     accent: "food makers, beverage brands and distributors",
     intro:
-      "A food and beverage industry email list from Clean Rows gives you the owners, operations leaders, procurement managers and brand leaders at the food makers, beverage brands, bottlers and distributors you choose. You set the company types and roles. We research each contact fresh for your order. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 food and beverage contacts for $199. One time. No seats.",
+      "A food and beverage industry email list from Clean Rows gives you the owners, operations leaders, procurement managers and brand leaders at the food makers, beverage brands, bottlers and distributors you choose. You set the company types and roles. We research each contact fresh for your order. Each food and beverage industry row has a verified business email and company details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "food_and_beverage_email_list.csv",
@@ -11657,7 +11615,7 @@ rolePages.push({
     ],
     chips: ["Company types", "Role filters"],
   },
-  sample: { heading: "Sample rows from a food and beverage industry email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a food and beverage industry email list", intro: "Real rows with emails and phone numbers masked. Every food and beverage industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every food and beverage contact list",
     intro: fieldsIntro,
@@ -11668,7 +11626,7 @@ rolePages.push({
   titleMap: {
     heading: "Which roles a food and beverage industry email list can cover",
     intro:
-      "Food and beverage companies buy through several teams. Plant managers choose equipment, procurement buys ingredients and packaging, quality teams own food safety and brand teams run marketing. You choose the roles and we agree the title map before research starts.",
+      "Food and beverage companies buy through several teams. Plant managers choose equipment, procurement buys ingredients and packaging, quality teams own food safety and brand teams run marketing. Choose which roles count and we match the titles to your brief before research.",
     rows: [
       ["Owner, CEO, Founder", "Runs the brand or plant", "You sell to small and growing brands"],
       ["Plant Manager, VP of Operations", "Runs production lines", "You sell equipment or plant services"],
@@ -11712,16 +11670,16 @@ rolePages.push({
   },
   packages: {
     heading: "Food and beverage industry email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "At 10,000 contacts, a food and beverage industry email list works out to $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 food and beverage contacts",
+    note: "Every package has the same standard fields. If the food and beverage industry email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a food and beverage list",
   },
   prebuilt: {
     heading: "Prebuilt food and beverage database or a list built to your brief",
     intro: "Food and beverage contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every food and beverage contact in a broad category. When your offer only fits quality leaders at dairy makers, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every food and beverage contact in a broad category. When your offer only fits quality leaders at dairy makers, a list built to your brief keeps the file on target. Comparing data platforms? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a food and beverage industry email list",
@@ -11737,17 +11695,17 @@ rolePages.push({
       "Lead with one result they track, such as line uptime or cost per unit.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a food and beverage industry email list?", "A food and beverage industry email list is a file of leaders at food makers, beverage brands and distributors with names, titles, verified business emails and company details. Packaging, ingredient and equipment companies use it for outreach. Clean Rows builds each list fresh to the company types and roles you choose."],
+    ["What is a food and beverage industry email list?", "A food and beverage industry email list is a file of leaders at food makers, beverage brands and distributors with names, titles, verified business emails and company details. Packaging, ingredient and equipment companies use it for outreach. Clean Rows builds each food and beverage industry email list fresh to the company types and roles you choose."],
     ["Can I target one category, such as beverages?", "Yes. Name the categories in your brief. We check each company's own website for what it makes before adding contacts."],
     ["Do you include grocery stores?", "Only if you ask. Grocery and retail chains sit in a separate segment. The [retail email list](/lists/retail-email-list) covers store and buying leaders."],
     ["Can I reach co packers and private label makers?", "Yes. Name co packers or private label makers as a company type in your brief. We check each company's website for the services it offers before adding contacts."],
     ["Can the list cover product development teams?", "Yes. Add titles such as product development manager or R&D director to your title map. These roles often choose new ingredients and packaging formats."],
-    ["How much does a food and beverage industry email list cost?", "10,000 food and beverage contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a food and beverage industry email list cost?", "Your food and beverage industry email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a food and beverage industry email list sample built to your brief",
@@ -11795,7 +11753,7 @@ rolePages.push({
         ["Co packers", "Operations and sales leaders", "Which categories they pack"],
         ["Distributors", "Purchasing and logistics leaders", "Whether to include them"],
       ],
-      close: ["One order can mix company types. Tell us how to label each one so you can split the file later."],
+      close: ["One order can mix company types. For the food and beverage industry email list, tell us how to label each one so you can split the file later."],
     },
   ],
   useCasesTable: {
@@ -11807,13 +11765,13 @@ rolePages.push({
       ["Equipment makers", "Processing and packing lines", "Plant and maintenance", "Company size"],
       ["Agencies", "Marketing and design", "Founders and brand managers", "Company size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See [lead lists for agencies](/for/agencies) or the [manufacturing email list](/lists/manufacturing-email-list)."],
+    notes: ["Every contact is reached at a business email from public B2B sources. The food and beverage industry email list holds no personal emails.", "See [lead lists for agencies](/for/agencies) or the [manufacturing email list](/lists/manufacturing-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Food and beverage industry email list",
-    "Food and beverage industry email lists built fresh to the buyer's brief by company type, category, role, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Food and beverage industry email lists built fresh to the buyer's brief by company type, category, role, company size and location from public B2B sources. Emails checked with two verification tools and every food and beverage industry email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/food-and-beverage-email-list`,
-    "Growth: 10,000 food and beverage contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/manufacturing-email-list", "Manufacturing", "Plant, operations and procurement leaders."],
@@ -11840,8 +11798,8 @@ rolePages.push({
     title: "Mining industry email list",
     accent: "mine managers, procurement and safety leaders",
     intro:
-      "A mining industry email list from Clean Rows gives you the mine managers, operations leaders, procurement managers and safety leaders at the mining companies and mining suppliers you choose. You set the commodities, company types and roles. Each contact is researched fresh for your order. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 mining contacts for $199. One time. No seats.",
+      "A mining industry email list from Clean Rows gives you the mine managers, operations leaders, procurement managers and safety leaders at the mining companies and mining suppliers you choose. You set the commodities, company types and roles. Each contact is researched fresh for your order. Each row has a verified business email and company details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "mining_industry_email_list.csv",
@@ -11853,7 +11811,7 @@ rolePages.push({
     ],
     chips: ["Commodity filters", "Role filters"],
   },
-  sample: { heading: "Sample rows from a mining industry email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a mining industry email list", intro: "Real rows with emails and phone numbers masked. Every mining industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every mining contact list",
     intro: fieldsIntro,
@@ -11864,7 +11822,7 @@ rolePages.push({
   titleMap: {
     heading: "Which roles a mining industry email list can cover",
     intro:
-      "Mining companies buy through site and head office teams. Mine managers run the site, maintenance leaders keep equipment running, procurement buys parts and services and safety leaders own training and compliance. You choose the roles and we agree the title map before research starts.",
+      "Mining companies buy through site and head office teams. Mine managers run the site, maintenance leaders keep equipment running, procurement buys parts and services and safety leaders own training and compliance. Name the roles you want and we match the titles to your brief before research starts.",
     rows: [
       ["CEO, President, Managing Director", "Runs the mining company", "You sell partnerships or large contracts"],
       ["Mine Manager, General Manager of Operations", "Runs one mine or a group of sites", "You sell site services or equipment"],
@@ -11908,16 +11866,16 @@ rolePages.push({
   },
   packages: {
     heading: "Mining industry email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "Per 1,000 contacts, the 10,000 row mining industry email list costs $19.90. Nothing renews and there are no seats or credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 mining contacts",
+    note: "Every package has the same standard fields. If the mining industry email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a mining list",
   },
   prebuilt: {
     heading: "Prebuilt mining database or a list built to your brief",
     intro: "Mining contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every mining contact in a broad category. When your offer only fits maintenance leaders at copper mines, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every mining contact in a broad category. When your offer only fits maintenance leaders at copper mines, a list built to your brief keeps every row relevant. Comparing data platforms? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a mining industry email list",
@@ -11933,7 +11891,7 @@ rolePages.push({
       "Lead with one result they track, such as equipment uptime or safety incidents.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "One follow up is a safe start; test more with your mining industry audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -11943,7 +11901,7 @@ rolePages.push({
     ["Do you include mining contractors?", "Yes, if you ask. Contractors that run drilling, blasting or haulage can be added as their own labeled group."],
     ["Can I target site leaders rather than head office?", "Yes. Ask for site roles such as mine manager and maintenance superintendent. Where a company lists both a site and a head office, we label each row so you can tell them apart."],
     ["Do you include quarries and aggregates producers?", "Yes, if you ask. Quarries can be added as their own labeled group alongside metal and coal producers."],
-    ["How much does a mining industry email list cost?", "10,000 mining contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a mining industry email list cost?", "A mining industry email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get a mining industry email list sample built to your brief",
@@ -12003,13 +11961,13 @@ rolePages.push({
       ["Survey firms", "Drilling and survey", "Exploration", "Company type"],
       ["Staffing firms", "Operators and technicians", "Site leaders", "Location"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See [recruitment lead lists](/for/recruitment) or the [construction companies email list](/lists/construction-companies-email-list)."],
+    notes: ["Contacts come with business emails taken from public B2B sources. The mining industry email list holds no personal emails.", "See [recruitment lead lists](/for/recruitment) or the [construction companies email list](/lists/construction-companies-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Mining industry email list",
-    "Mining industry email lists built fresh to the buyer's brief by commodity, company type, role, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Mining industry email lists built fresh to the buyer's brief by commodity, company type, role, company size and location from public B2B sources. Emails checked with two verification tools and every mining industry email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/mining-industry-email-list`,
-    "Growth: 10,000 mining contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/oil-and-gas-email-list", "Oil and gas", "Operations, engineering and procurement leaders."],
@@ -12036,8 +11994,8 @@ rolePages.push({
     title: "Restaurant email list",
     accent: "owners, operators and managers",
     intro:
-      "A restaurant email list from Clean Rows gives you the owners, operators, general managers and chefs who run the restaurants and restaurant groups you choose. It is a business list for companies that sell to restaurants. It holds no diners or consumer emails. Each row has a verified business email, LinkedIn URLs and restaurant details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 restaurant contacts for $199. One time. No seats.",
+      "A restaurant email list from Clean Rows gives you the owners, operators, general managers and chefs who run the restaurants and restaurant groups you choose. It is a business list for companies that sell to restaurants. It holds no diners or consumer emails. Each row has a verified business email and restaurant details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "restaurant_email_list.csv",
@@ -12049,7 +12007,7 @@ rolePages.push({
     ],
     chips: ["Owners and managers", "No consumer emails"],
   },
-  sample: { heading: "Sample rows from a restaurant email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a restaurant email list", intro: "Real rows with emails and phone numbers masked. Every restaurant email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every restaurant contact list",
     intro: fieldsIntro,
@@ -12060,7 +12018,7 @@ rolePages.push({
   titleMap: {
     heading: "Which roles a restaurant email list can cover",
     intro:
-      "Who buys depends on the size of the restaurant. At an independent restaurant the owner decides most things. At a restaurant group, operations leaders choose systems, chefs choose food and equipment and purchasing teams run supplier contracts. You choose the roles and we agree the title map before research starts.",
+      "Who buys depends on the size of the restaurant. At an independent restaurant the owner decides most things. At a restaurant group, operations leaders choose systems, chefs choose food and equipment and purchasing teams run supplier contracts. Your brief sets the roles and we match the titles before research starts.",
     rows: [
       ["Owner, Founder, Partner", "Owns one or more restaurants", "You sell to independent restaurants"],
       ["General Manager, Restaurant Manager", "Runs one location day to day", "You sell staffing, scheduling or local services"],
@@ -12104,10 +12062,10 @@ rolePages.push({
   },
   packages: {
     heading: "Restaurant email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 restaurant contacts",
+    note: "Every package has the same standard fields. If the restaurant email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a restaurant list",
   },
   prebuilt: {
     heading: "Prebuilt restaurant database or a list built to your brief",
@@ -12129,7 +12087,7 @@ rolePages.push({
       "Lead with one result they track, such as food cost or table turns.",
       "Keep it short and avoid busy service hours.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own restaurant contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -12139,7 +12097,7 @@ rolePages.push({
     ["Can I target franchise operators only?", "Yes. Set ownership to franchise operators and name the brands if you want. We find the operators who run those locations."],
     ["Can I target restaurants that offer catering or delivery?", "Yes, where the restaurant says so on its own website or listing. Add the service you care about to your brief and we check for it before adding contacts."],
     ["Can I reach restaurant groups by number of locations?", "Yes. Set a group size by employee band or by the number of locations the group lists. Each row shows the group so you can write one message per group."],
-    ["How much does a restaurant email list cost?", "10,000 restaurant contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a restaurant email list cost?", "10,000 contacts on your restaurant email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a restaurant email list sample built to your brief",
@@ -12199,13 +12157,13 @@ rolePages.push({
       ["Equipment makers", "Kitchen equipment", "Chefs and owners", "Restaurant type"],
       ["Agencies", "Marketing and delivery", "Owners and marketing", "Group size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no consumer emails.", "See [lead lists for agencies](/for/agencies) or the [business owners email list](/lists/business-owners-email-list)."],
+    notes: ["All emails are work addresses from public B2B sources. The restaurant email list holds no consumer emails.", "See [lead lists for agencies](/for/agencies) or the [business owners email list](/lists/business-owners-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Restaurant email list",
-    "Restaurant email lists of owners, operators and managers built fresh to the buyer's brief by restaurant type, ownership, role and location from public B2B sources. No consumer emails. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Restaurant email lists of owners, operators and managers built fresh to the buyer's brief by restaurant type, ownership, role and location from public B2B sources. No consumer emails. Emails checked with two verification tools and every restaurant email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/restaurant-email-list`,
-    "Growth: 10,000 restaurant contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/hotel-email-list", "Hotels", "Hotel owners, general managers and buyers."],
@@ -12232,8 +12190,8 @@ rolePages.push({
     title: "Travel and tourism email list",
     accent: "travel agencies, tour operators and attractions",
     intro:
-      "A travel and tourism email list from Clean Rows gives you the owners, executives, sales leaders and marketing leaders at the travel agencies, tour operators, attractions and tourism companies you choose. You set the company types and roles. Every contact is researched fresh for your order. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 travel and tourism contacts for $199. One time. No seats.",
+      "A travel and tourism email list from Clean Rows gives you the owners, executives, sales leaders and marketing leaders at the travel agencies, tour operators, attractions and tourism companies you choose. You set the company types and roles. Every contact is researched fresh for your order. Each row has a verified business email and company details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "travel_and_tourism_email_list.csv",
@@ -12245,7 +12203,7 @@ rolePages.push({
     ],
     chips: ["Company types", "Role filters"],
   },
-  sample: { heading: "Sample rows from a travel and tourism email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a travel and tourism email list", intro: "Real rows with emails and phone numbers masked. Every travel and tourism email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every travel and tourism contact list",
     intro: fieldsIntro,
@@ -12256,7 +12214,7 @@ rolePages.push({
   titleMap: {
     heading: "Which roles a travel and tourism email list can cover",
     intro:
-      "Travel companies are often small, so owners decide many purchases. Larger tour operators and travel groups split buying across product, operations, sales and marketing teams. You choose the roles and we agree the title map before research starts.",
+      "Travel companies are often small, so owners decide many purchases. Larger tour operators and travel groups split buying across product, operations, sales and marketing teams. You pick the roles; we match the titles to your brief before any research.",
     rows: [
       ["Owner, Founder, Managing Director", "Runs the agency or operator", "You sell to small travel businesses"],
       ["Director of Product, Product Manager", "Builds tours and packages", "You sell inventory, booking or supplier services"],
@@ -12300,16 +12258,16 @@ rolePages.push({
   },
   packages: {
     heading: "Travel and tourism email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "At 10,000 contacts, a travel and tourism email list works out to $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 travel and tourism contacts",
+    note: "Every package has the same standard fields. If the travel and tourism email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a travel and tourism list",
   },
   prebuilt: {
     heading: "Prebuilt travel and tourism database or a list built to your brief",
     intro: "Travel and tourism contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every travel contact in a broad category. When your offer only fits product leaders at adventure tour operators, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every travel contact in a broad category. When your offer only fits product leaders at adventure tour operators, a list built to your brief keeps every row relevant. Comparing data platforms? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a travel and tourism email list",
@@ -12325,17 +12283,17 @@ rolePages.push({
       "Lead with one result they track, such as bookings or margin per trip.",
       "Keep it short and avoid peak season launches.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a travel and tourism email list?", "A travel and tourism email list is a file of leaders at travel agencies, tour operators and tourism companies with names, titles, verified business emails and company details. Software, marketing and payments companies use it for outreach. Clean Rows builds each list fresh to the company types and roles you choose."],
+    ["What is a travel and tourism email list?", "A travel and tourism email list is a file of leaders at travel agencies, tour operators and tourism companies with names, titles, verified business emails and company details. Software, marketing and payments companies use it for outreach. Clean Rows builds each travel and tourism email list fresh to the company types and roles you choose."],
     ["Can I target tour operators only?", "Yes. Set the company type to tour operators and add a travel focus if you want. We check each company's own website for what it sells before adding contacts."],
     ["Does the list include travelers?", "No. The list holds business contacts at travel companies only. It never holds travelers or other consumer emails."],
     ["Can I reach corporate travel management companies?", "Yes. Set the travel focus to corporate and the company type to travel agencies or travel management companies. We check each company's website for its focus before adding contacts."],
     ["Do you include hotels in a travel list?", "Only if you ask. Hotels are usually a separate segment. The hotel email list covers owners and general managers. You can add them to one order as their own labeled group."],
-    ["How much does a travel and tourism email list cost?", "10,000 travel and tourism contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a travel and tourism email list cost?", "Your travel and tourism email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a travel and tourism email list sample built to your brief",
@@ -12395,13 +12353,13 @@ rolePages.push({
       ["Hotels and attractions", "Rooms and activities", "Product and partnerships", "Travel focus"],
       ["Payments providers", "Payments and currency", "Owners and finance", "Company size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no consumer emails.", "See [lead lists for agencies](/for/agencies) or the [business owners email list](/lists/business-owners-email-list)."],
+    notes: ["Every contact is reached at a business email from public B2B sources. The travel and tourism email list holds no consumer emails.", "See [lead lists for agencies](/for/agencies) or the [business owners email list](/lists/business-owners-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Travel and tourism email list",
-    "Travel and tourism email lists built fresh to the buyer's brief by company type, travel focus, role, company size and location from public B2B sources. No consumer emails. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Travel and tourism email lists built fresh to the buyer's brief by company type, travel focus, role, company size and location from public B2B sources. No consumer emails. Emails checked with two verification tools and every travel and tourism email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/travel-and-tourism-email-list`,
-    "Growth: 10,000 travel and tourism contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/hotel-email-list", "Hotels", "Hotel owners, general managers and buyers."],
@@ -12417,7 +12375,7 @@ rolePages.push({
   key: "agriculture",
   slug: "agriculture-email-list",
   meta: {
-    title: "Agriculture Industry Email List: 10,000 for $199",
+    title: "Agriculture Email List: 10,000 for $199 | Clean Rows",
     description:
       "Agriculture industry email list built to your brief: owners and leaders at farms, agribusinesses, cooperatives and ag suppliers, with verified emails.",
     label: "Agriculture industry email list",
@@ -12428,8 +12386,8 @@ rolePages.push({
     title: "Agriculture industry email list",
     accent: "farms, agribusinesses and ag suppliers",
     intro:
-      "An agriculture industry email list from Clean Rows gives you the owners, operations managers, agronomists and procurement leaders at the farms, agribusinesses, cooperatives and agricultural suppliers you choose. You set the farm types, company types and roles. We research each contact fresh for your order. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 agriculture contacts for $199. One time. No seats.",
+      "An agriculture industry email list from Clean Rows gives you the owners, operations managers, agronomists and procurement leaders at the farms, agribusinesses, cooperatives and agricultural suppliers you choose. You set the farm types, company types and roles. We research each contact fresh for your order. Each row has a verified business email and company details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "agriculture_email_list.csv",
@@ -12441,7 +12399,7 @@ rolePages.push({
     ],
     chips: ["Farm types", "Role filters"],
   },
-  sample: { heading: "Sample rows from an agriculture industry email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an agriculture industry email list", intro: "Real rows with emails and phone numbers masked. Every agriculture industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every agriculture contact list",
     intro: fieldsIntro,
@@ -12452,7 +12410,7 @@ rolePages.push({
   titleMap: {
     heading: "Which roles an agriculture industry email list can cover",
     intro:
-      "Most family farms are run by the owner, who decides most purchases. Larger agribusinesses and cooperatives split buying across operations, agronomy and procurement teams. You choose the roles and we agree the title map before research starts.",
+      "Most family farms are run by the owner, who decides most purchases. Larger agribusinesses and cooperatives split buying across operations, agronomy and procurement teams. The roles come from you and we match the titles to your brief before research begins.",
     rows: [
       ["Owner, President, Managing Partner", "Owns or runs the farm or agribusiness", "You sell equipment, land services or finance"],
       ["Farm Manager, Operations Manager", "Runs daily field or livestock work", "You sell farm software or services"],
@@ -12496,16 +12454,16 @@ rolePages.push({
   },
   packages: {
     heading: "Agriculture industry email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "A 10,000 contact agriculture industry email list comes to $19.90 per 1,000 contacts. It is one payment with no seats, subscription or credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 agriculture contacts",
+    note: "Every package has the same standard fields. If the agriculture industry email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an agriculture list",
   },
   prebuilt: {
     heading: "Prebuilt agriculture database or a list built to your brief",
     intro: "Agriculture contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every agriculture contact in a broad category. When your offer only fits agronomists at specialty crop growers, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every agriculture contact in a broad category. When your offer only fits agronomists at specialty crop growers, a list built to your brief keeps the file on target. Comparing data platforms? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
   },
   useCases: {
     heading: "Who uses an agriculture industry email list",
@@ -12521,7 +12479,7 @@ rolePages.push({
       "Lead with one result they track, such as yield or input cost.",
       "Keep it short and avoid planting and harvest weeks.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Send one follow up first and test more with your own agriculture industry contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -12531,7 +12489,7 @@ rolePages.push({
     ["Do small family farms have business emails?", "Many do, often on the farm's own domain or listed on its website. Where we cannot find a business email for a farm, we leave it out rather than add a personal address."],
     ["Can I reach agronomists at ag retailers?", "Yes. Set the company type to ag suppliers and the role to agronomists. Many retailers list agronomy staff on their own websites."],
     ["Can I target cooperatives only?", "Yes. Set the company type to cooperatives and grain handlers. We focus on general managers and procurement leaders unless you name other roles."],
-    ["How much does an agriculture industry email list cost?", "10,000 agriculture contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does an agriculture industry email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get an agriculture industry email list sample built to your brief",
@@ -12591,13 +12549,13 @@ rolePages.push({
       ["Software vendors", "Farm software", "Farm managers", "Company size"],
       ["Lenders and insurers", "Finance and cover", "Owners", "Location"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See [lead lists for SaaS sales teams](/for/saas) or the [business owners email list](/lists/business-owners-email-list)."],
+    notes: ["Each row carries a work email found in public B2B sources. The agriculture industry email list holds no personal emails.", "See [lead lists for SaaS sales teams](/for/saas) or the [business owners email list](/lists/business-owners-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Agriculture industry email list",
-    "Agriculture industry email lists built fresh to the buyer's brief by farm type, company type, role, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Agriculture industry email lists built fresh to the buyer's brief by farm type, company type, role, company size and location from public B2B sources. Emails checked with two verification tools and every agriculture industry email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/agriculture-email-list`,
-    "Growth: 10,000 agriculture contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/food-and-beverage-email-list", "Food and beverage", "Leaders at food makers and beverage brands."],
@@ -12624,8 +12582,8 @@ rolePages.push({
     title: "Architects email list",
     accent: "principals, project architects and specifiers",
     intro:
-      "An architects email list from Clean Rows gives you the principals, project architects, specification writers and design directors at the architecture firms you choose. If you searched for an architect email list for one sector, such as healthcare or residential design, the brief works the same way. Each row has a verified business email, LinkedIn URLs and firm details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 architect contacts for $199. One time. No seats.",
+      "An architects email list from Clean Rows gives you the principals, project architects, specification writers and design directors at the architecture firms you choose. If you searched for an architect email list for one sector, such as healthcare or residential design, the brief works the same way. Each row has a verified business email and firm details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "architects_email_list.csv",
@@ -12637,7 +12595,7 @@ rolePages.push({
     ],
     chips: ["Firm sectors", "Role filters"],
   },
-  sample: { heading: "Sample rows from an architects email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from an architects email list", intro: "Real rows with emails and phone numbers masked. Every architects email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every architect contact list",
     intro: fieldsIntro,
@@ -12648,7 +12606,7 @@ rolePages.push({
   titleMap: {
     heading: "Which titles an architects email list can cover",
     intro:
-      "At small firms the principal decides most things. At larger firms, specification writers and project architects choose the products named in drawings, while principals and operations leaders buy software and services. You choose the titles and we agree the title map before research starts.",
+      "At small firms the principal decides most things. At larger firms, specification writers and project architects choose the products named in drawings, while principals and operations leaders buy software and services. You pick the titles; we match them to your brief before any research.",
     rows: [
       ["Principal, Partner, Founder", "Owns or leads the firm", "You sell software, services or partnerships"],
       ["Project Architect, Project Manager", "Leads design on a project", "You sell building products or design tools"],
@@ -12692,16 +12650,16 @@ rolePages.push({
   },
   packages: {
     heading: "Architects email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "At 10,000 contacts, a architects email list works out to $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 architect contacts",
+    note: "Every package has the same standard fields. If the architects email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an architect list",
   },
   prebuilt: {
     heading: "Prebuilt architect database or a list built to your brief",
     intro: "Architect contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every architect in a broad category. When your product only fits specifiers at healthcare design firms, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every architect in a broad category. When your product only fits specifiers at healthcare design firms, a list built to your brief keeps every row relevant. Comparing data platforms? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses an architects email list",
@@ -12717,7 +12675,7 @@ rolePages.push({
       "Lead with one thing they need for specs, such as test data or a detail drawing.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Start with one follow up and test more on your own audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
@@ -12727,7 +12685,7 @@ rolePages.push({
     ["Do you include interior designers?", "Yes, if you ask. Interior design firms and interior teams inside architecture firms can be added as their own labeled group."],
     ["Can I reach architects who work on one project type?", "Yes. Name the project type, such as schools or healthcare buildings. We check each firm's own website for the projects it shows before adding contacts."],
     ["Can I split principals from project architects?", "Yes. Each row carries its exact job title and a label for the title group. You can write one message for principals and another for project staff."],
-    ["How much does an architects email list cost?", "10,000 architect contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does an architects email list cost?", "Your architects email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get an architects email list sample built to your brief",
@@ -12775,7 +12733,7 @@ rolePages.push({
         ["Education", "Schools and campuses", "Which levels count"],
         ["Interiors", "Fit outs and interiors", "Whether to include interior designers"],
       ],
-      close: ["One order can mix sectors. Tell us how to label each one so you can split the file later."],
+      close: ["One order can mix sectors. Tell us how to label each one so you can split the architects email list later."],
     },
   ],
   useCasesTable: {
@@ -12787,13 +12745,13 @@ rolePages.push({
       ["Software vendors", "Design and BIM tools", "BIM managers and principals", "Firm size"],
       ["Staffing firms", "Designers and architects", "Principals", "Location"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See [lead lists for SaaS sales teams](/for/saas) or the [construction companies email list](/lists/construction-companies-email-list)."],
+    notes: ["Every contact is reached at a business email from public B2B sources. The architects email list holds no personal emails.", "See [lead lists for SaaS sales teams](/for/saas) or the [construction companies email list](/lists/construction-companies-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Architects email list",
-    "Architects email lists built fresh to the buyer's brief by firm sector, title, firm size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Architects email lists built fresh to the buyer's brief by firm sector, title, firm size and location from public B2B sources. Emails checked with two verification tools and every architects email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/architects-email-list`,
-    "Growth: 10,000 architect contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/construction-companies-email-list", "Construction", "Owners, project managers and estimators."],
@@ -12811,7 +12769,7 @@ rolePages.push({
   meta: {
     title: "CSO Email List: 10,000 for $199 | Clean Rows",
     description:
-      "CSO email list built to your brief: chief sales officers or chief security officers, you pick which, with verified business emails and LinkedIn URLs.",
+      "CSO email list built to your brief: chief sales or chief security officers, you pick which, with verified business emails and LinkedIn URLs where found.",
     label: "CSO email list",
     serviceName: "CSO email list",
     audience: "Sales tech, security, training and services companies selling to chief sales or chief security officers",
@@ -12820,8 +12778,8 @@ rolePages.push({
     title: "CSO email list",
     accent: "chief sales or chief security officers",
     intro:
-      "A CSO email list from Clean Rows gives you chief sales officers or chief security officers at the companies you choose. CSO stands for both titles, so you pick which one you want in the brief. You can also order both as two labeled groups. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 CSO contacts for $199. One time. No seats.",
+      "A CSO email list from Clean Rows gives you chief sales officers or chief security officers at the companies you choose. CSO stands for both titles, so you pick which one you want in the brief. You can also order both as two labeled groups. Each CSO row has a verified business email and company details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "cso_email_list.csv",
@@ -12833,7 +12791,7 @@ rolePages.push({
     ],
     chips: ["Sales or security", "Labeled groups"],
   },
-  sample: { heading: "Sample rows from a CSO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a CSO email list", intro: "Real rows with emails and phone numbers masked. Every CSO email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every CSO contact list",
     intro: fieldsIntro,
@@ -12844,7 +12802,7 @@ rolePages.push({
   titleMap: {
     heading: "Which titles a CSO email list can cover",
     intro:
-      "The CSO title means different jobs at different companies. A chief sales officer leads revenue and the sales team. A chief security officer leads security, sometimes physical and cyber together. Many companies use other titles for the same job, so the title map matters more than usual. You choose the meaning and we agree the title map before research starts.",
+      "The CSO title means different jobs at different companies. A chief sales officer leads revenue and the sales team. A chief security officer leads security, sometimes physical and cyber together. Many companies use other titles for the same job, so the title map matters more than usual. For the CSO email list, you choose the meaning and we match the titles to your brief before research starts.",
     rows: [
       ["Chief Sales Officer, Chief Revenue Officer", "Leads sales and revenue", "You sell sales tech, training or data"],
       ["SVP of Sales, EVP of Sales", "Runs the sales team below the CEO", "You sell to sales leaders at larger companies"],
@@ -12888,10 +12846,10 @@ rolePages.push({
   },
   packages: {
     heading: "CSO email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 CSO contacts",
+    note: "Every package has the same standard fields. If the CSO email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a CSO list",
   },
   prebuilt: {
     heading: "Prebuilt CSO database or a list built to your brief",
@@ -12913,17 +12871,17 @@ rolePages.push({
       "Lead with one result they report on, such as win rate or incidents.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own CSO contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What does CSO mean on this list?", "CSO can mean chief sales officer or chief security officer. You pick which one in your brief. Both can also come as two labeled groups in one order. We match each row to the meaning you chose."],
-    ["What is a CSO email list?", "A CSO email list is a file of chief sales officers or chief security officers with names, titles, verified business emails and company details. Sales tech and security companies use it for outreach. Clean Rows builds each list fresh to the meaning and filters you choose."],
-    ["Can I add chief revenue officers or CISOs?", "Yes. Add them as close titles in your brief. Each row is labeled so you can tell the exact title apart from the close ones."],
+    ["What is a CSO email list?", "A CSO email list is a file of chief sales officers or chief security officers with names, titles, verified business emails and company details. Sales tech and security companies use it for outreach. Clean Rows builds each CSO email list fresh to the meaning and filters you choose."],
+    ["Can I add chief revenue officers or CISOs?", "Yes. Add them as close titles in your brief. Each CSO row is labeled so you can tell the exact title apart from the close ones."],
     ["Which CSO meaning fits a cyber security product?", "Choose chief security officer and add CISO as a close title. At many companies the CISO owns cyber security tools while the chief security officer also covers physical security."],
     ["Can I order chief sales officers at software companies only?", "Yes. Choose the chief sales meaning and set the industry to software. Add company size if you only sell to one band."],
-    ["How much does a CSO email list cost?", "10,000 CSO contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a CSO email list cost?", "10,000 contacts on your CSO email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a CSO email list sample built to your brief",
@@ -12971,7 +12929,7 @@ rolePages.push({
         ["Guarding and access control", "Chief security officer", "CSO and corporate security directors"],
         ["Risk consulting", "Chief security officer", "CSO and VP of Security"],
       ],
-      close: ["One order can hold both meanings. Tell us how to label each group so you can split the file later."],
+      close: ["One order can hold both meanings. For the CSO email list, tell us how to label each group so you can split the file later."],
     },
   ],
   useCasesTable: {
@@ -12983,13 +12941,13 @@ rolePages.push({
       ["Cyber security vendors", "Security tools", "Chief security officers and CISOs", "Industry"],
       ["Physical security firms", "Guarding and access", "Chief security officers", "Location"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See the [C level executives email list](/lists/c-level-executives-email-list) or the [CIO email list](/lists/cio-email-list)."],
+    notes: ["All emails are work addresses from public B2B sources. The CSO email list holds no personal emails.", "See the [C level executives email list](/lists/c-level-executives-email-list) or the [CIO email list](/lists/cio-email-list)."],
   },
   serviceSchema: serviceSchema(
     "CSO email list",
-    "CSO email lists of chief sales officers or chief security officers built fresh to the buyer's brief by meaning, close titles, industry, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "CSO email lists of chief sales officers or chief security officers built fresh to the buyer's brief by meaning, close titles, industry, company size and location from public B2B sources. Emails checked with two verification tools and every CSO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/cso-email-list`,
-    "Growth: 10,000 CSO contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/vp-of-sales-email-list", "VPs of Sales", "VPs of Sales, sales directors and heads of sales."],
@@ -13007,7 +12965,7 @@ rolePages.push({
   meta: {
     title: "CDO Email List: 10,000 for $199 | Clean Rows",
     description:
-      "CDO email list built to your brief: chief data officers or chief digital officers, you pick which, with verified business emails and LinkedIn URLs.",
+      "CDO email list built to your brief: chief data or chief digital officers, you pick which, with verified business emails and LinkedIn URLs where found.",
     label: "CDO email list",
     serviceName: "CDO email list",
     audience: "Data, analytics, AI, software and consulting companies selling to chief data or chief digital officers",
@@ -13016,8 +12974,8 @@ rolePages.push({
     title: "CDO email list",
     accent: "chief data or chief digital officers",
     intro:
-      "A CDO email list from Clean Rows gives you chief data officers or chief digital officers at the companies you choose. CDO stands for both titles, so you pick which one you want in the brief. You can also order both as two labeled groups. Each row has a verified business email, LinkedIn URLs and company details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 CDO contacts for $199. One time. No seats.",
+      "A CDO email list from Clean Rows gives you chief data officers or chief digital officers at the companies you choose. CDO stands for both titles, so you pick which one you want in the brief. You can also order both as two labeled groups. Each row has a verified business email and company details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "cdo_email_list.csv",
@@ -13029,7 +12987,7 @@ rolePages.push({
     ],
     chips: ["Data or digital", "Labeled groups"],
   },
-  sample: { heading: "Sample rows from a CDO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a CDO email list", intro: "Real rows with emails and phone numbers masked. Every CDO email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every CDO contact list",
     intro: fieldsIntro,
@@ -13040,7 +12998,7 @@ rolePages.push({
   titleMap: {
     heading: "Which titles a CDO email list can cover",
     intro:
-      "The CDO title covers two different jobs. A chief data officer owns data strategy, governance and analytics. A chief digital officer owns digital products, channels and transformation. Some companies merge data with analytics or AI in one title, so the title map matters. You choose the meaning and we agree the title map before research starts.",
+      "The CDO title covers two different jobs. A chief data officer owns data strategy, governance and analytics. A chief digital officer owns digital products, channels and transformation. Some companies merge data with analytics or AI in one title, so the title map matters. You choose the meaning and we match the titles to your brief before research starts.",
     rows: [
       ["Chief Data Officer", "Owns data strategy and governance", "You sell data platforms or governance tools"],
       ["Chief Data and Analytics Officer", "Owns data plus analytics teams", "You sell analytics or BI tools"],
@@ -13084,16 +13042,16 @@ rolePages.push({
   },
   packages: {
     heading: "CDO email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "Per 1,000 contacts, the 10,000 row CDO email list costs $19.90. Nothing renews and there are no seats or credits.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 CDO contacts",
+    note: "Every package has the same standard fields. If the CDO email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a CDO list",
   },
   prebuilt: {
     heading: "Prebuilt CDO database or a list built to your brief",
     intro: "CDO contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when any title with CDO in it will do. When your offer only fits chief data officers at insurers, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when any title with CDO in it will do. When your offer only fits chief data officers at insurers, a list built to your brief keeps every row relevant. Comparing data platforms? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a CDO email list",
@@ -13109,17 +13067,17 @@ rolePages.push({
       "Lead with one result they report on, such as data quality or digital revenue.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "One follow up is a safe start; test more with your CDO audience.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What does CDO mean on this list?", "CDO can mean chief data officer or chief digital officer. You pick which one in your brief. Both can also come as two labeled groups in one order. We match each row to the meaning you chose."],
-    ["What is a CDO email list?", "A CDO email list is a file of chief data officers or chief digital officers with names, titles, verified business emails and company details. Data, AI and digital companies use it for outreach. Clean Rows builds each list fresh to the meaning and filters you choose."],
+    ["What is a CDO email list?", "A CDO email list is a file of chief data officers or chief digital officers with names, titles, verified business emails and company details. Data, AI and digital companies use it for outreach. Clean Rows builds each CDO email list fresh to the meaning and filters you choose."],
     ["Can I add chief analytics or chief AI officers?", "Yes. Add them as close titles in your brief. Each row is labeled so you can tell the exact title apart from the close ones."],
     ["Which CDO meaning fits a data platform?", "Choose chief data officer and add close titles such as chief data and analytics officer. Chief digital officers rarely own the data stack."],
     ["Can I reach CDOs at regulated companies only?", "Yes. Set the industries to banking, insurance or healthcare, for example. We check each company's industry before adding contacts."],
-    ["How much does a CDO email list cost?", "10,000 CDO contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a CDO email list cost?", "A CDO email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get a CDO email list sample built to your brief",
@@ -13179,13 +13137,13 @@ rolePages.push({
       ["Digital agencies", "Digital builds", "Chief digital officers", "Industry"],
       ["Consultants", "Transformation programs", "Chief digital officers", "Company size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The file holds no personal emails.", "See the [C level executives email list](/lists/c-level-executives-email-list) or the [CIO email list](/lists/cio-email-list)."],
+    notes: ["Contacts come with business emails taken from public B2B sources. The CDO email list holds no personal emails.", "See the [C level executives email list](/lists/c-level-executives-email-list) or the [CIO email list](/lists/cio-email-list)."],
   },
   serviceSchema: serviceSchema(
     "CDO email list",
-    "CDO email lists of chief data officers or chief digital officers built fresh to the buyer's brief by meaning, close titles, industry, company size and location from public B2B sources. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "CDO email lists of chief data officers or chief digital officers built fresh to the buyer's brief by meaning, close titles, industry, company size and location from public B2B sources. Emails checked with two verification tools and every CDO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/cdo-email-list`,
-    "Growth: 10,000 CDO contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/cto-email-list", "CTOs", "CTOs, VPs of engineering and heads of engineering."],
@@ -13212,8 +13170,8 @@ rolePages.push({
     title: "Hospital CFO email list",
     accent: "CFOs, VPs of finance and revenue cycle leaders",
     intro:
-      "A hospital CFO email list from Clean Rows gives you the chief financial officers, VPs of finance, controllers and revenue cycle leaders at the hospitals and health systems you choose. You set the hospital types, sizes and finance roles. Each contact is researched fresh for your order. Each row has a verified business email, LinkedIn URLs and hospital details, delivered as a CSV or Google Sheet.",
-    proof: "10,000 hospital CFO contacts for $199. One time. No seats.",
+      "A hospital CFO email list from Clean Rows gives you the chief financial officers, VPs of finance, controllers and revenue cycle leaders at the hospitals and health systems you choose. You set the hospital types, sizes and finance roles. Each contact is researched fresh for your order. Each row has a verified business email and hospital details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+    proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
     fileName: "hospital_cfo_email_list.csv",
@@ -13225,7 +13183,7 @@ rolePages.push({
     ],
     chips: ["Business emails only", "Finance roles"],
   },
-  sample: { heading: "Sample rows from a hospital CFO email list", intro: "Real rows with emails and phone numbers masked. Every list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  sample: { heading: "Sample rows from a hospital CFO email list", intro: "Real rows with emails and phone numbers masked. Every hospital CFO email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
   fields: {
     heading: "What is in every hospital CFO contact list",
     intro: fieldsIntro,
@@ -13236,7 +13194,7 @@ rolePages.push({
   titleMap: {
     heading: "Which finance titles a hospital CFO email list can cover",
     intro:
-      "Hospital finance runs through a few connected roles. The CFO owns the budget and reports to the CEO and board. Revenue cycle leaders own billing and collections, controllers run accounting and reimbursement leads handle payer contracts. You choose the titles and we agree the title map before research starts.",
+      "Hospital finance runs through a few connected roles. The CFO owns the budget and reports to the CEO and board. Revenue cycle leaders own billing and collections, controllers run accounting and reimbursement leads handle payer contracts. Your brief sets the titles and we match each one before research starts.",
     rows: [
       ["Chief Financial Officer, SVP of Finance", "Owns the hospital or system budget", "You sell large finance programs or consulting"],
       ["VP of Finance, Director of Finance", "Runs finance below the CFO", "You sell finance software or services"],
@@ -13258,7 +13216,7 @@ rolePages.push({
     heading: "Hospital finance contacts for revenue cycle, software and consulting sellers",
     paragraphs: [
       "Revenue cycle companies reach VPs of revenue cycle and patient financial services directors. Finance software vendors reach CFOs and controllers.",
-      "Consulting firms reach CFOs at hospitals and systems. Payments companies reach patient financial services leaders. The list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Consulting firms reach CFOs at hospitals and systems. Payments companies reach patient financial services leaders. Only business contact data from public B2B sources goes in the hospital CFO email list and removal requests are honored.",
       "Selling to finance leaders outside healthcare as well? The [CFO email list](/lists/cfo-email-list) covers CFOs and finance directors in every industry.",
     ],
   },
@@ -13280,10 +13238,10 @@ rolePages.push({
   },
   packages: {
     heading: "Hospital CFO email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You pay once, with no seats, no subscription and no credits.",
+    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
     rows: PACKAGE_ROWS,
-    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
-    cta: "Order 10,000 hospital CFO contacts",
+    note: "Every package has the same standard fields. If the hospital CFO email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a hospital CFO list",
   },
   prebuilt: {
     heading: "Prebuilt hospital CFO database or a list built to your brief",
@@ -13305,18 +13263,18 @@ rolePages.push({
       "Lead with one finance result, such as days in accounts receivable or denial rate.",
       "Keep it short.",
       "Make one clear ask.",
-      "Send one follow up at most.",
+      "Try one follow up, then test further steps on your own hospital CFO contacts.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
-    ["What is a hospital CFO email list?", "A hospital CFO email list is a file of hospital CFOs, VPs of finance and revenue cycle leaders with names, titles, verified business emails and hospital details. Revenue cycle, software and consulting companies use it for outreach. Clean Rows builds each list fresh to the roles and hospital types you choose."],
+    ["What is a hospital CFO email list?", "A hospital CFO email list is a file of hospital CFOs, VPs of finance and revenue cycle leaders with names, titles, verified business emails and hospital details. Revenue cycle, software and consulting companies use it for outreach. Clean Rows builds each hospital CFO email list fresh to the roles and hospital types you choose."],
     ["Can I reach revenue cycle leaders only?", "Yes. Ask for revenue cycle and patient financial services titles as your title rule. We leave CFOs and controllers out unless you add them."],
     ["Can I target health system CFOs only?", "Yes. Set ownership to health systems and the level to CFOs. We focus on system finance leaders and leave single hospitals out."],
     ["Do you include patient data?", "No. The list holds business contact data for hospital finance leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
     ["Can I reach finance leaders at health systems and their hospitals together?", "Yes. Order both levels as two labeled groups. System finance leaders and hospital finance leaders often buy for different budgets."],
     ["Do you include revenue cycle outsourcing firms?", "No, unless you ask. The list covers finance leaders inside hospitals and health systems. Firms that serve hospitals can be added as their own group."],
-    ["How much does a hospital CFO email list cost?", "10,000 hospital CFO contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["How much does a hospital CFO email list cost?", "10,000 contacts on your hospital CFO email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a hospital CFO email list sample built to your brief",
@@ -13364,7 +13322,7 @@ rolePages.push({
         ["Critical access hospitals", "Often a CFO and a small team", "Whether to include them"],
         ["Children's hospitals", "Finance teams with their own payer mix", "Which finance levels count"],
       ],
-      close: ["One order can mix hospital types. Tell us how to label each one so you can split the file later."],
+      close: ["One order can mix hospital types. Tell us how to label each one so you can split the hospital CFO email list later."],
     },
   ],
   useCasesTable: {
@@ -13376,13 +13334,13 @@ rolePages.push({
       ["Consultants", "Cost and margin programs", "CFOs", "Hospital type"],
       ["Payments companies", "Patient payments", "Patient financial services", "Hospital size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.", "See the [hospitals email list](/lists/hospitals-email-list) or the [hospital CEO email list](/lists/hospital-ceo-email-list)."],
+    notes: ["All emails are work addresses from public B2B sources. The hospital CFO email list holds no personal emails and no patient data.", "See the [hospitals email list](/lists/hospitals-email-list) or the [hospital CEO email list](/lists/hospital-ceo-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Hospital CFO email list",
-    "Hospital CFO email lists built fresh to the buyer's brief by finance role, hospital type, ownership and location from public B2B sources. Business emails only. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    "Hospital CFO email lists built fresh to the buyer's brief by finance role, hospital type, ownership and location from public B2B sources. Business emails only. Emails checked with two verification tools and every hospital CFO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
     `${site}/lists/hospital-cfo-email-list`,
-    "Growth: 10,000 hospital CFO contacts"
+    "Growth: 10,000 contacts"
   ),
   related: [
     ["/lists/cfo-email-list", "CFOs", "CFOs, VPs of finance and finance directors."],

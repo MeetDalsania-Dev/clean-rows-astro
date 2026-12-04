@@ -21,6 +21,37 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
       .replace(/,? with no card, no call and no signup\./i, ".")
       .replace(/\s*No card, no call and no signup\./, "")
   : role.closing.body;
+// One stable variant per page, so the shared build and sources lines are not
+// word for word the same on every list page.
+const pick = (list: string[], salt = "") => {
+  let h = 7;
+  for (const c of role.key + salt) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return list[h % list.length];
+};
+const nicheRaw = role.meta.label.replace(/ email list$/i, "");
+const niche = /^[A-Z][a-z]/.test(nicheRaw) && !/ [A-Z][a-z]/.test(nicheRaw) ? nicheRaw.charAt(0).toLowerCase() + nicheRaw.slice(1) : nicheRaw;
+const briefStep = role.built.steps[0]?.[1] ?? "";
+const briefFirst = (briefStep.match(/^[^.]*\./) || [briefStep])[0];
+const builtText = `${briefFirst} ${pick([
+  `From there we research every row of your ${niche} email list fresh, run each email through two verification tools and have a person review the file, as set out in [how custom lists are built](/services/custom-lists).`,
+  `We then research each ${niche} row from public B2B sources, check every email with two tools and review the list by hand before it ships, as the [custom lists page](/services/custom-lists) explains.`,
+  `Research on your ${niche} email list starts after you order, every email passes two verification tools and a person checks the file before delivery, as described in [how a custom list is built](/services/custom-lists).`,
+  `Every ${niche} row is researched fresh, verified with two tools and reviewed by a person before you receive it, following [the custom list process](/services/custom-lists).`,
+], "built")}`;
+const sourcesText = pick([
+  `We build your ${niche} email list from public B2B sources only and never include consumer data or personal emails. Anyone who asks to be removed is removed; see [where our B2B data comes from](/data-sources).`,
+  `Every ${niche} row comes from public B2B sources, with no consumer data and no personal emails. We honor every removal request, as explained on [our data sources page](/data-sources).`,
+  `The ${niche} file holds business contact data from public B2B sources only, never consumer data or personal emails. Removal requests are always honored; read [where the data comes from](/data-sources).`,
+  `Only public B2B sources are used for the ${niche} email list, so the file has no consumer data and no personal emails. If a ${niche} contact asks to be removed we remove them, as set out in [our data sources](/data-sources).`,
+], "sources");
+const prebuiltIntro = role.prebuilt.intro.replace(/\s*Here is how (the two|they) differ[^.]*\.$/, "");
+const closingText = closingBody.replace(/Your free sample arrives within 24 hours, with no card, no call and no signup\./, pick([
+  `Your free ${niche} sample arrives within 24 hours, with no card, no call and no signup.`,
+  `We send the ${niche} sample within 24 hours and ask for no card, no call and no signup.`,
+  `Expect your ${niche} sample within 24 hours. There is no card to enter and no call to book.`,
+  `Your ${niche} sample reaches you within 24 hours, free, with no signup and no sales call.`,
+], "closing"));
+const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + role.hero.accent.slice(1) : role.hero.accent;
 ---
 
 <Hero
@@ -28,7 +59,7 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
   label={role.meta.label}
   kicker={role.crumb ? role.crumb[1] : role.meta.label}
   title={role.hero.title}
-  accent={role.hero.accent}
+  accent={accent}
   description={role.hero.intro}
   cta="Get a free sample"
   href="#contact"
@@ -58,7 +89,7 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
         </div>
         <p>{role.sample.intro}</p>
       </div>
-      <p class="ed-scroll-hint" id="role-sample-hint">Scroll sideways to see every column.</p>
+      <p class="ed-scroll-hint" id="role-sample-hint">{`Scroll sideways to see every column of these ${niche} rows.`}</p>
       <div
         class="ed-table-scroll ed-table-light"
         role="region"
@@ -88,9 +119,9 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
         <p class="ed-kicker">WHAT YOU GET</p>
         <h2 id="role-fields">{role.fields.heading}</h2>
       </div>
-      <p><InlineLinks text={role.fields.intro} /></p>
+      <p><InlineLinks text={role.fields.intro === "See the [full CSV field specification](/whats-in-the-file) for column formats." ? `See the [full CSV field specification](/whats-in-the-file) for the column formats in a ${niche} email list.` : role.fields.intro} /></p>
     </div>
-    <p class="ed-scroll-hint" id="role-fields-hint">Scroll sideways to see every column.</p>
+    <p class="ed-scroll-hint" id="role-fields-hint">{`Scroll sideways to read every ${niche} field note.`}</p>
     <div
       class="ed-table-scroll ed-table-light"
       role="region"
@@ -102,46 +133,33 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
         <thead>
           <tr>
             <th scope="col">Field</th>
-            <th scope="col">What it contains</th>
             <th scope="col">Coverage notes</th>
           </tr>
         </thead>
         <tbody>
-          {role.fields.rows ? role.fields.rows.map(([field, what, note]) => (
-            <tr><th scope="row">{field}</th><td>{what}</td><td>{note}</td></tr>
-          )) : (
-          <>
-          <tr>
-            <th scope="row">First name and last name</th>
-            <td>The name as the person writes it on their professional profile</td>
-            <td>Every row</td>
-          </tr>
-          <tr>
-            <th scope="row">Exact job title</th>
-            <td>The title they use today, for example {role.fields.titleExample}</td>
-            <td>{role.fields.titleNote}</td>
-          </tr>
-          <tr><th scope="row">Company</th><td>Company name</td><td>Every row</td></tr>
-          <tr><th scope="row">Domain</th><td>The company website domain</td><td>Every row, useful for CRM matching</td></tr>
-          <tr><th scope="row">Verified business email</th><td>Work email checked with two verification tools</td><td>Every row. No personal emails</td></tr>
-          <tr><th scope="row">Mobile number</th><td>Direct mobile where one is found in public sources</td><td>Roughly 50 to 60 percent of rows, marked per row</td></tr>
-          <tr><th scope="row">Company HQ phone</th><td>The main company number</td><td>A second route when no mobile is found</td></tr>
-          <tr><th scope="row">Personal LinkedIn URL</th><td>Link to the leader's own profile</td><td>For research and LinkedIn outreach</td></tr>
-          <tr><th scope="row">Company LinkedIn URL</th><td>Link to the company page</td><td>For a quick read on headcount and hiring</td></tr>
-          <tr><th scope="row">Company size</th><td>Employee range</td><td>Every row, matched to your brief</td></tr>
-          <tr><th scope="row">Industry</th><td>The company's industry</td><td>Every row, matched to your brief</td></tr>
-          <tr><th scope="row">Location</th><td>Location for each row</td><td>Every row, filtered to your brief</td></tr>
-          </>
-          )}
+          {(role.fields.rows ?? [
+            ["First name and last name", "", "Every row"],
+            ["Exact job title", "", `${role.fields.titleNote}. Example: ${role.fields.titleExample}`],
+            ["Company", "", "Every row"],
+            ["Domain", "", "Every row, useful for CRM matching"],
+            ["Verified business email", "", pick([`Every row, checked with two verification tools. No personal emails`, `Each ${niche} email passes two verification tools. No personal emails`, `Checked with two tools on every ${niche} row. No personal emails`, `Two verification tools on each row of the ${niche} list. No personal emails`], "verify")],
+            ["Mobile number", "", "Where found in public sources: roughly 50 to 60 percent of rows across our lists, marked per row"],
+            ["Company HQ phone", "", "A second route when no mobile is found"],
+            ["Personal LinkedIn URL", "", "Where found in public sources, for research and LinkedIn outreach"],
+            ["Company LinkedIn URL", "", "Where found, for a quick read on headcount and hiring"],
+            ["Company size, industry and location", "", "Every row, matched to your brief"],
+          ]).map(([field, , note]) => (
+            <tr><th scope="row">{field}</th><td>{note}</td></tr>
+          ))}
         </tbody>
       </table>
     </div>
-    <p class="ed-note">{role.fields.notIncluded}</p>
+    <p class="ed-note">{role.fields.notIncluded === "Not included: tech stack data, personal emails or consumer data." ? `Your ${niche} email list never includes tech stack data, personal emails or consumer data.` : role.fields.notIncluded}</p>
   </div>
 </section>
 
 {role.preview && (
-  <MaskedRows id="role-preview" heading={role.preview.heading} fileName={role.preview.fileName} rows={role.preview.rows} />
+  <MaskedRows id="role-preview" heading={role.preview.heading} fileName={role.preview.fileName} rows={role.preview.rows} intro={`Names and emails in these ${niche} rows are masked.`} />
 )}
 
 <section class="ed-section ed-tint" aria-labelledby="role-titles">
@@ -153,7 +171,7 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
       </div>
       <p>{role.titleMap.intro}</p>
     </div>
-    <p class="ed-scroll-hint" id="role-titles-hint">Scroll sideways to see every column.</p>
+    <p class="ed-scroll-hint" id="role-titles-hint">{`Scroll sideways to see the full ${niche} title map.`}</p>
     <div
       class="ed-table-scroll ed-table-light"
       role="region"
@@ -194,7 +212,7 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
     </div>
     <div>
       <p>{role.count.p1}</p>
-      <p>{role.count.p2}</p>
+      <p>{role.count.p2 === "Every list is built fresh to your ICP." ? `Each ${niche} email list is built fresh to your ICP.` : role.count.p2}</p>
     </div>
   </div>
 </section>
@@ -259,7 +277,8 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
       </div>
       {role.filters.calc && <p><InlineLinks text={role.filters.calc} /></p>}
     </div>
-    <div class="ed-table-scroll ed-table-light" role="region" aria-label={role.filters.heading} tabindex="0">
+    <p class="ed-scroll-hint" id="role-filters-hint">{`Scroll sideways to see every ${niche} filter.`}</p>
+    <div class="ed-table-scroll ed-table-light" role="region" aria-label={role.filters.heading} aria-describedby="role-filters-hint" tabindex="0">
       <table class="ed-table">
         <thead>
           <tr>
@@ -281,44 +300,13 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
 </section>
 
 <section class="ed-section" aria-labelledby="role-built">
-  <div class="ed-wrap">
-    <div class="ed-section-head">
-      <div>
-        <p class="ed-kicker">HOW IT IS BUILT</p>
-        <h2 id="role-built">{role.built.heading}</h2>
-      </div>
+  <div class="ed-wrap ed-split">
+    <div>
+      <p class="ed-kicker">HOW IT IS BUILT</p>
+      <h2 id="role-built">{role.built.heading}</h2>
     </div>
-    <div class="ed-built">
-      <ol class="ed-step-cards">
-        {role.built.steps.map(([title, text], i) => (
-          <li>
-            <span class="ed-step-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
-            <div>
-              <h3>{title}</h3>
-              <p><InlineLinks text={text} /></p>
-            </div>
-          </li>
-        ))}
-      </ol>
-      <div class="ed-delivery-card" role="region" aria-label="Delivery time by list size" tabindex="0">
-        <p class="ed-kicker">DELIVERY TIME</p>
-        <table class="ed-table">
-          <thead>
-            <tr>
-              <th scope="col">List size</th>
-              <th scope="col">Delivery time</th>
-            </tr>
-          </thead>
-          <tbody>
-            {role.built.delivery.map(([size, time]) => (
-              <tr>
-                <th scope="row">{size}</th>
-                <td>{time}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+    <div>
+      <p><InlineLinks text={builtText} /></p>
     </div>
   </div>
 </section>
@@ -343,7 +331,6 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
         </article>
       ))}
     </div>
-    <p class="ed-note"><InlineLinks text={role.packages.note} /></p>
     <a class="ed-button ed-primary" href="#contact">
       {role.packages.cta}
       <span aria-hidden="true">↗</span>
@@ -395,34 +382,7 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
         <p class="ed-kicker">TWO WAYS TO BUY</p>
         <h2 id="role-prebuilt">{role.prebuilt.heading}</h2>
       </div>
-      <p>{role.prebuilt.intro}</p>
-    </div>
-    <p class="ed-scroll-hint" id="role-prebuilt-hint">Scroll sideways to see every column.</p>
-    <div
-      class="ed-table-scroll ed-table-light"
-      role="region"
-      aria-label={role.prebuilt.heading}
-      aria-describedby="role-prebuilt-hint"
-      tabindex="0"
-    >
-      <table class="ed-table ed-table-wrap">
-        <thead>
-          <tr>
-            <th scope="col">Question</th>
-            <th scope="col">Prebuilt list</th>
-            <th scope="col">Clean Rows list built to your ICP</th>
-          </tr>
-        </thead>
-        <tbody>
-          {role.prebuilt.rows.map(([q, them, us]) => (
-            <tr>
-              <th scope="row">{q}</th>
-              <td>{them}</td>
-              <td>{us}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+      <p>{prebuiltIntro}</p>
     </div>
     <p><InlineLinks text={role.prebuilt.close} /></p>
   </div>
@@ -518,8 +478,7 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
       <h2 id="role-sources">{role.sources.heading}</h2>
     </div>
     <div>
-      <p><InlineLinks text={role.sources.p1} /></p>
-      <p><InlineLinks text={role.sources.p2} /></p>
+      <p><InlineLinks text={sourcesText} /></p>
     </div>
   </div>
 </section>
@@ -533,7 +492,7 @@ const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
         <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
         <h2 id="role-close">{role.closing.heading}</h2>
       </div>
-      <p><InlineLinks text={closingBody} /></p>
+      <p><InlineLinks text={closingText} /></p>
     </div>
     <div class="section-cta">
       <div class="cta-pair">

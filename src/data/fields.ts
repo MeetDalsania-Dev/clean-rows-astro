@@ -18,7 +18,7 @@ export const fields = [
     columns: ["linkedin_url"],
     example: "Prospect profile URL",
     purpose: "Review professional background and role context.",
-    note: "A profile link is a research starting point, not permission to contact someone.",
+    note: "Where found in public sources. A profile link is a research starting point, not permission to contact someone.",
   },
   {
     name: "Company LinkedIn profile",
@@ -46,7 +46,7 @@ export const fields = [
     columns: ["job_title"],
     example: "VP of Sales",
     purpose: "Check role relevance against the titles in your brief.",
-    note: "Similar titles can mean different responsibilities. Agree acceptable title variations up front.",
+    note: "Similar titles can mean different responsibilities. Set acceptable title variations in your brief.",
   },
   {
     name: "Company & domain",
