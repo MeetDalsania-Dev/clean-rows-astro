@@ -1,0 +1,190 @@
+---
+title: How many domains and inboxes do you need for cold email?
+draft: false
+seoTitle: 'How Many Domains and Inboxes for Cold Email? | Clean Rows'
+description: >-
+  How many domains and inboxes do you need for a cold email campaign? Work it
+  out from daily volume, sends per inbox and inboxes per domain. A worked plan.
+publishedDate: 2026-12-04
+author: meet-dalsania
+category: outbound
+faqs:
+  - question: How many domains and inboxes do I need for cold email?
+    answer: >-
+      Divide your planned daily sends by the sends per inbox you are
+      comfortable with to get inboxes, then divide by inboxes per domain to
+      get domains. Many practitioners use a few dozen sends per inbox and two
+      or three inboxes per domain. That is practitioner guidance, not a
+      provider rule.
+  - question: How many inboxes should I put on one domain?
+    answer: >-
+      Many practitioners use two or three inboxes per sending domain. More
+      inboxes put more volume on one domain, so a problem on one inbox affects
+      the others. Treat this as a starting point and adjust from your own
+      bounce and spam rates.
+  - question: Should I send cold email from my main domain?
+    answer: >-
+      Many teams use separate sending domains so the main domain keeps a
+      clean reputation for customer and invoice email. The sending domains
+      still need SPF, DKIM and DMARC, real sender names and a slow warm up.
+  - question: Do follow ups count toward my daily volume?
+    answer: >-
+      Yes. Each follow up is a send from the same inbox. Once a sequence is
+      running, every inbox sends first emails plus follow ups to earlier
+      contacts, so plan new contacts per day with that in mind.
+  - question: How long before new inboxes can send at full volume?
+    answer: >-
+      Practitioners commonly warm up new inboxes over two to four weeks,
+      raising volume in small steps. Google's sender guidelines recommend
+      starting with low volume and increasing slowly. Watch bounces and
+      complaints before each increase.
+---
+How many domains and inboxes do you need for a cold email campaign? Work it out from three numbers: how many emails you plan to send each day, how many sends you are comfortable putting on each inbox and how many inboxes you put on each domain. Divide daily sends by sends per inbox to get inboxes, then divide inboxes by inboxes per domain to get domains. No mailbox provider publishes these per inbox or per domain numbers for cold email, so the ranges in this guide are practitioner guidance, not rules.
+
+{% takeaways %}
+- Start from daily sends, follow ups included.
+- Inboxes needed equals daily sends divided by sends per inbox.
+- Domains needed equals inboxes divided by inboxes per domain.
+- Practitioner guidance: a few dozen sends per inbox, two or three inboxes per domain.
+- Fewer, better targeted sends need fewer domains and inboxes.
+{% /takeaways %}
+
+## How many domains and inboxes you need: the formula
+
+{% steps %}
+1. **Daily sends.** New contacts per day times the steps in your sequence, once the sequence is full.
+2. **Sends per inbox.** The daily number you are willing to send from one inbox.
+3. **Inboxes needed.** Daily sends divided by sends per inbox, rounded up.
+4. **Inboxes per domain.** How many inboxes you put on each sending domain.
+5. **Domains needed.** Inboxes divided by inboxes per domain, rounded up.
+6. **Spares.** Add an extra domain with inboxes warming up, so you can rotate if one runs into trouble.
+{% /steps %}
+
+## Practitioner ranges
+
+No provider sets a cold email number per inbox or per domain. What providers publish are account limits and bulk sender rules. Google's Gmail help page on [sending limits](https://support.google.com/mail/answer/22839?hl=en) says a personal account may hit a limit above 500 emails a day and its [email sender guidelines](https://support.google.com/mail/answer/81126?hl=en) set extra rules for senders of more than 5,000 messages a day to Gmail accounts. Cold email teams stay far below both.
+
+The ranges below are **practitioner guidance** drawn from how outbound teams describe their setups. They are not provider rules or measured results.
+
+| Setting | Practitioner guidance | Why |
+| --- | --- | --- |
+| Cold sends per inbox per day | A few dozen, often 30 to 50 | Keeps each inbox close to how a person sends |
+| Inboxes per sending domain | Two or three | Limits how much volume rests on one domain |
+| Warm up for a new inbox | Two to four weeks | Builds a sending history before full volume |
+| Spare capacity | One extra domain warming up | Lets you rotate without a gap |
+
+Our post on [how many emails per day per domain](/blog/cold-email-sending-limits-per-domain) explains where these habits come from and what Google publishes.
+
+{% callout type="warning" title="Start at the low end" %}
+Begin with the lower number in each range. Raise it only after a week of steady bounce and spam rates. Your own data beats any range.
+{% /callout %}
+
+## Worked examples
+
+These examples use 40 sends per inbox per day and three inboxes per domain, both inside the practitioner range above. A three step sequence means each new contact produces three sends over time.
+
+| New contacts per day | Steps | Daily sends | Inboxes at 40 each | Domains at 3 inboxes |
+| --- | --- | --- | --- | --- |
+| 20 | 3 | 60 | 2 | 1 |
+| 50 | 3 | 150 | 4 | 2 |
+| 120 | 3 | 360 | 9 | 3 |
+| 250 | 3 | 750 | 19 | 7 |
+
+Daily sends here assume the sequence is full, so every step is going out each day. In the first days of a campaign, sends are lower because only first emails go out.
+
+Add one spare domain with its inboxes warming up for each few active domains. If one domain starts to show problems, you can rest it and move volume to the spare.
+
+## Why spread volume across domains
+
+Mailbox providers look at reputation at several levels, including the domain. When three inboxes share a domain, the domain carries all three inboxes' sending. If one inbox sends to a poor list, complaints and bounces land on the domain the others share.
+
+Spreading volume across domains limits the damage from one bad send. It is not a way around the rules. Every domain still needs:
+
+{% checklist %}
+- SPF, DKIM and DMARC records.
+- A From domain that aligns with SPF or DKIM.
+- Real sender names on each inbox.
+- A working opt out and your postal address in each email.
+- A slow warm up before full volume.
+{% /checklist %}
+
+Google's sender guidelines also recommend that large senders send at a consistent rate, avoid bursts and reduce volume if messages start bouncing or being deferred.
+
+## Main domain or separate domains?
+
+Many teams keep cold email off their main domain. The main domain carries customer email, invoices and support. If cold email damages its reputation, those messages suffer too.
+
+Separate sending domains should still look like your company. Use names that clearly relate to your brand, point the website to your main site and use real people as senders. Our post on [whether to use your real name for cold email](/blog/real-name-for-cold-email) covers sender names.
+
+## Each inbox needs a real sender
+
+It is tempting to fill extra inboxes with invented names. The FTC's [CAN SPAM compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) says "From" and routing information must be accurate and identify the person or business who initiated the message. Google's guidelines say display names should not be misleading.
+
+If you have more inboxes than people willing to send, reduce the inbox count or put several inboxes for the same real person on different domains. Keep a record of who owns each inbox and who reads its replies.
+
+## What this costs
+
+Domains are usually billed per year and inboxes per user per month, so inbox count drives most of the running cost. Our post on [cold email infrastructure cost](/blog/cold-email-infrastructure-cost) shows how to price each part from the vendor's own pricing page.
+
+{% cta %}
+Fewer wasted sends means fewer inboxes to pay for. Check the data before you size the setup.
+{% /cta %}
+
+## How the list changes the numbers
+
+The formula starts from daily sends, but the real goal is conversations. A list that fits your ICP closely produces more replies per send, so you need fewer sends for the same result and fewer domains and inboxes to carry them.
+
+Bad data works the other way:
+
+- **Unverified addresses** bounce, which hurts the domains you are paying for. See [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list).
+- **Shared inboxes** such as info@ rarely reach the buyer. See [role based emails in cold outreach](/blog/role-based-emails-cold-outreach).
+- **Poor fit** brings complaints, which count against every inbox on the domain.
+
+Before adding domains to send more, check whether a tighter list would get the same replies with fewer sends.
+
+## Signs you need more domains or fewer sends
+
+{% checklist %}
+- Bounce or deferral rates rising across inboxes on one domain.
+- Spam rate in Postmaster Tools moving toward 0.1%.
+- Replies dropping across every campaign at once.
+- Your plan needs more sends per inbox than you set at the start.
+{% /checklist %}
+
+If the first three appear, cut volume on the affected domain first. If only the last applies, add a domain and inboxes, warm them up and move new volume there.
+
+## When to rest or retire a domain
+
+Domains do not last forever in cold outreach. A domain that keeps showing high bounces or complaints after you cut volume may need a longer rest or retirement.
+
+| Situation | Practitioner response |
+| --- | --- |
+| Bounces rise on one inbox | Pause that inbox, check the list it sent to |
+| Bounces or complaints rise on every inbox of a domain | Cut volume on the domain, move sends to the spare |
+| Problems return after a rest | Retire the domain from cold outreach |
+| Domain is no longer needed | Let it lapse at renewal and remove its inboxes |
+
+Retiring a domain means stopping cold sends from it, not deleting it at once. Keep reading replies for a while, since people may still answer earlier messages. Pass any opt outs to your [suppression list](/blog/suppression-list-email-marketing) so they stay out of every future campaign. Then remove the inboxes so you stop paying for them.
+
+Keeping one spare domain warming up at all times means a retirement never leaves a gap in your sending.
+
+## A setup checklist
+
+{% steps %}
+1. **Set daily sends.** From new contacts per day and sequence length.
+2. **Pick your ranges.** Sends per inbox and inboxes per domain, starting low.
+3. **Register domains.** One per group of inboxes, plus a spare.
+4. **Create inboxes.** Real people as senders, on a mainstream provider.
+5. **Set up authentication.** SPF, DKIM and DMARC on every domain.
+6. **Warm up.** Raise volume slowly over a few weeks.
+7. **Connect your sending tool.** Rotate sends across inboxes.
+8. **Monitor daily.** Bounces, complaints and replies per domain.
+{% /steps %}
+
+Our guide on [how to generate B2B leads](/blog/how-to-generate-b2b-leads) shows where this setup fits in the wider plan.
+
+## Where Clean Rows fits
+
+Clean Rows builds the list your domains send to. Each list is researched fresh from public B2B sources for your ICP, with exact job titles and verified business emails. Every row is verified with two tools and deduplicated, then a person reviews the list so bounces do not eat into your inbox capacity. 10,000 contacts cost $199, paid once. Compare the packages on [pricing](/pricing) or start from a role on [lists by job title](/lists/by-job-title).
+
+Want to test a list before you size your setup? The [free sample form](/free-sample) takes a couple of minutes. Expect your rows within 24 hours, with no card, no sales call and no signup.

@@ -1,0 +1,169 @@
+---
+title: How much does cold email infrastructure cost?
+draft: false
+seoTitle: 'How Much Does Cold Email Infrastructure Cost? | Clean Rows'
+description: >-
+  How much does cold email infrastructure cost? Domains, mailboxes, a sending
+  tool, verification and warm up. What each part is and how to total it up.
+publishedDate: 2026-12-04
+author: meet-dalsania
+category: outbound
+faqs:
+  - question: How much does cold email infrastructure cost?
+    answer: >-
+      It depends on how many domains and mailboxes you run and which tools
+      you choose. The main parts are sending domains, mailboxes billed per
+      user, a sending tool, email verification and warm up. Price each part
+      on the vendor's own pricing page and multiply by your setup.
+  - question: What are the main parts of cold email infrastructure?
+    answer: >-
+      Sending domains, mailboxes on those domains, DNS records for SPF, DKIM
+      and DMARC, a sending tool for sequences, an email verification service
+      and a warm up process. A list of contacts sits alongside these.
+  - question: Is the domain or the mailbox the bigger cost?
+    answer: >-
+      Usually the mailboxes, because they are billed per user each month while
+      domains are billed per year. The more mailboxes you add, the more the
+      monthly total grows. Check current prices with your providers.
+  - question: Can I use free Gmail accounts for cold email?
+    answer: >-
+      It is not a good fit. Google's help page says a personal Gmail account
+      may hit a limit above 500 emails a day and personal addresses do not
+      identify a business. Use mailboxes on a domain your company owns.
+  - question: How can I keep cold email infrastructure costs down?
+    answer: >-
+      Run only the mailboxes your volume needs, send to verified addresses so
+      bounces do not burn domains and review tool plans every few months. A
+      tighter list means fewer sends for the same number of conversations.
+---
+How much does cold email infrastructure cost? It depends on how many domains and mailboxes you run and which tools you pick. The infrastructure has five main parts: sending domains, mailboxes on those domains, a sending tool, email verification and a warm up process. Domains are usually billed per year, mailboxes per user per month and tools per month by plan. We only quote prices we could open on a vendor's own page and when we checked in December 2026, none of the vendor pricing pages we tried could be loaded from our research setup. So this guide shows you what to price, where to find each price and how to add it up for your setup.
+
+{% takeaways %}
+- Cold email infrastructure has five parts: domains, mailboxes, sending tool, verification and warm up.
+- Domains are usually yearly costs; mailboxes and tools are monthly.
+- Mailbox count drives most of the total, so size it to your volume.
+- Price each part on the vendor's own pricing page and note the date.
+- Bad data raises infrastructure cost by burning domains and mailboxes.
+{% /takeaways %}
+
+## The five parts of cold email infrastructure
+
+| Part | What it is | How it is usually billed |
+| --- | --- | --- |
+| Sending domains | Domains you send cold email from, often separate from your main one | Per domain, per year |
+| Mailboxes | Email accounts on those domains, through a provider such as Google Workspace or Microsoft 365 | Per user, per month or per year |
+| DNS and authentication | SPF, DKIM and DMARC records on each domain | Usually included with the domain or DNS host |
+| Sending tool | Software that sends sequences, rotates mailboxes and tracks replies | Per month, by plan, mailbox count or contact count |
+| Email verification | A service that checks addresses before you send | Per credit or per monthly plan |
+| Warm up | A gradual increase in volume on new mailboxes, sometimes run by a tool | Included in some sending tools, separate in others |
+
+A list of contacts sits alongside these. It is not infrastructure, but without it the rest has nothing to send.
+
+## Part 1: Sending domains
+
+Many teams send cold email from a second domain, so their main domain keeps a clean reputation for invoices, support and customer email. Some use several sending domains to spread volume.
+
+**What to price:** the yearly registration and renewal price for each domain at your registrar. Renewal can differ from the first year price, so check both.
+
+**What drives the cost:** how many domains you need. That depends on your daily volume and how many mailboxes you put on each domain. Our post on [domains and inboxes for cold email](/blog/domains-and-inboxes-for-cold-email) explains how teams work that out.
+
+## Part 2: Mailboxes
+
+Each sending domain needs mailboxes. Most teams use a mainstream provider such as Google Workspace or Microsoft 365, because mail from those platforms is widely trusted by receiving servers.
+
+**What to price:** the per user price for the plan you need on the provider's own pricing page. Check whether the price is for monthly or yearly billing, since providers often show both.
+
+**What drives the cost:** the number of mailboxes. This is usually the biggest monthly line, because it grows with every mailbox you add.
+
+Free personal accounts are not a good fit. Google's Gmail help page on [sending limits](https://support.google.com/mail/answer/22839?hl=en) says a personal account may hit a limit if it sends more than 500 emails in a day and a free address does not identify your business. Our post on [whether to use your real name for cold email](/blog/real-name-for-cold-email) covers why the sender identity matters.
+
+{% callout type="note" title="Business accounts have their own limits" %}
+Google Workspace and Microsoft 365 publish per user sending limits in their admin help. Check the current figure for your plan. Cold email volume should sit far below any account limit.
+{% /callout %}
+
+## Part 3: DNS and authentication
+
+Every sending domain needs SPF, DKIM and DMARC. Google's [email sender guidelines](https://support.google.com/mail/answer/81126?hl=en) require all three for senders of more than 5,000 messages a day to Gmail accounts and ask every sender to set up SPF or DKIM.
+
+**What to price:** usually nothing extra. DNS hosting is often included with the domain. The cost here is time: setting records up correctly on each domain and checking them.
+
+## Part 4: Sending tool
+
+A sending tool runs your sequences. It sends from several mailboxes, spaces out messages, stops a sequence when someone replies and tracks results.
+
+**What to price:** the monthly plan on the tool's own pricing page. Tools charge in different ways:
+
+- **Per seat or user.** A price for each person on your team.
+- **Per mailbox.** A price that rises with each connected mailbox.
+- **Per contact or send.** A price based on how many people you email each month.
+- **Flat plans with limits.** A set price with caps on mailboxes or contacts.
+
+**What drives the cost:** the pricing model. A tool priced per mailbox gets expensive as you add mailboxes. A tool priced per contact gets expensive as your lists grow. Pick the model that matches how you plan to scale.
+
+## Part 5: Verification and warm up
+
+**Verification** checks each address before you send. It removes addresses that would bounce, which protects the domains and mailboxes you are paying for. Verification services usually charge per credit or by monthly plan. Our guide on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) explains what the checks do.
+
+**Warm up** means raising volume slowly on a new mailbox. Some sending tools include a warm up feature; others leave it to you or a separate service. The main cost of warm up is time: a new mailbox is not ready for full volume on day one.
+
+## How to total your cold email infrastructure cost
+
+Use this worksheet with prices from each vendor's own page.
+
+{% steps %}
+1. **Set your daily volume.** How many cold emails you plan to send each day, follow ups included.
+2. **Choose emails per mailbox.** Pick a conservative daily number per mailbox.
+3. **Work out mailboxes.** Daily volume divided by emails per mailbox.
+4. **Work out domains.** Mailboxes divided by mailboxes per domain.
+5. **Price domains.** Domains times the yearly price, divided by 12 for a monthly view.
+6. **Price mailboxes.** Mailboxes times the per user monthly price.
+7. **Price tools.** Your sending tool plan plus verification for the contacts you add each month.
+8. **Add it up.** Domains plus mailboxes plus tools gives your monthly infrastructure cost.
+{% /steps %}
+
+Write the date next to each price. Vendor prices change and a worksheet without dates goes stale quietly. Recheck it before each budget review and whenever a plan renews, since introductory prices often end after the first term.
+
+| Line | Formula | Your figure |
+| --- | --- | --- |
+| Domains per month | Domains × yearly price ÷ 12 | |
+| Mailboxes per month | Mailboxes × per user price | |
+| Sending tool | Plan price | |
+| Verification | Contacts verified × price per check | |
+| Total per month | Sum of the above | |
+
+{% cta %}
+Infrastructure sends the email. The list decides who gets it. Check that part before you buy more inboxes.
+{% /cta %}
+
+## Hidden costs that raise the total
+
+Some costs do not show up on any pricing page.
+
+- **Burned domains.** A domain that picks up a poor reputation may need to be retired and replaced, along with its mailboxes and warm up time.
+- **Bounces from bad data.** Every hard bounce counts against the sender. An unverified list can damage mailboxes faster than any other mistake.
+- **Setup time.** Configuring DNS, mailboxes and tools for each domain takes hours, more if records are wrong.
+- **Monitoring.** Someone needs to watch bounces, complaints and replies every day.
+
+Google's sender guidelines ask senders to keep the spam rate reported in Postmaster Tools below 0.1% and never reach 0.3%. Staying under that line protects the infrastructure you have paid for.
+
+## How to keep infrastructure costs down
+
+{% checklist %}
+- Run only the mailboxes your daily volume needs.
+- Verify every list before it reaches a mailbox.
+- Send to a tight segment so fewer sends produce the same conversations.
+- Remove mailboxes and domains you no longer use before they renew.
+- Review your sending tool plan every few months against actual use.
+{% /checklist %}
+
+The cheapest infrastructure is the one you do not need. A list that fits your ICP closely means fewer sends, fewer mailboxes and less risk to each domain. Our post on [how many emails per day per domain](/blog/cold-email-sending-limits-per-domain) covers volume planning.
+
+## Infrastructure vs an agency
+
+If you would rather not run infrastructure yourself, a cold email agency can provide it as part of its service. Read what is included carefully, since some agencies bill domains, mailboxes and tools on top of their fee. Our post on [how much a cold email agency costs](/blog/cold-email-agency-cost) explains the pricing models.
+
+## Where Clean Rows fits
+
+Clean Rows does not provide sending infrastructure. We build the list it sends to: B2B lead lists fresh to your ICP from public B2B sources, with exact job titles and verified business emails. Every email is checked with two verification tools, duplicates are removed and a person reviews each list, so fewer of your sends are wasted on bounces. 10,000 contacts cost $199, paid once. See [pricing](/pricing) or use the [cost calculator](/calculator).
+
+Want to test a list on your setup before you scale it? Ask for a sample on the [free sample form](/free-sample). It arrives within 24 hours and needs no payment details, no call and no account.
