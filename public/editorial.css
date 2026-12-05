@@ -2697,6 +2697,17 @@ html:has(body.editorial) {
   padding-block: 12px;
   margin-block: -12px;
 }
+.editorial .blog-card :is(h2, h3) a {
+  display: inline-block;
+  min-height: 44px;
+  padding-block: 8px;
+  margin-block: -8px;
+}
+.editorial .ed-principles .ed-inline {
+  display: inline-block;
+  padding-block: 14px;
+  margin-block: -14px;
+}
 @media (max-width: 700px) {
   .editorial .author-photo {
     width: 240px;

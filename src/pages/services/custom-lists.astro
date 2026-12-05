@@ -463,7 +463,7 @@ const packageRows: [string, string, string, string, string][] = [
             <strong>{price}</strong>
             <p>{leads} contacts</p>
             <p class="ed-plan-rate">{rate}</p>
-            <p class="ed-plan-rate">Delivery {delivery}</p>
+            <p class="ed-plan-rate">Delivery {delivery.charAt(0).toLowerCase() + delivery.slice(1)}</p>
           </article>
         ))}
       </div>

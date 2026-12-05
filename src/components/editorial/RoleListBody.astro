@@ -44,7 +44,6 @@ const sourcesText = pick([
   `The ${niche} file holds business contact data from public B2B sources only, never consumer data or personal emails. Removal requests are always honored; read [where the data comes from](/data-sources).`,
   `Only public B2B sources are used for the ${niche} email list, so the file has no consumer data and no personal emails. If a ${niche} contact asks to be removed we remove them, as set out in [our data sources](/data-sources).`,
 ], "sources");
-const prebuiltIntro = role.prebuilt.intro.replace(/\s*Here is how (the two|they) differ[^.]*\.$/, "");
 const closingText = closingBody.replace(/Your free sample arrives within 24 hours, with no card, no call and no signup\./, pick([
   `Your free ${niche} sample arrives within 24 hours, with no card, no call and no signup.`,
   `We send the ${niche} sample within 24 hours and ask for no card, no call and no signup.`,
@@ -343,7 +342,7 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
           <strong>{price}</strong>
           <p>{leads} contacts</p>
           <p class="ed-plan-rate">{rate}</p>
-          <p class="ed-plan-rate">Delivery {delivery}</p>
+          <p class="ed-plan-rate">Delivery {delivery.charAt(0).toLowerCase() + delivery.slice(1)}</p>
         </article>
       ))}
     </div>
@@ -392,15 +391,14 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
 )}
 
 <section class="ed-section" aria-labelledby="role-prebuilt">
-  <div class="ed-wrap">
-    <div class="ed-section-head">
-      <div>
-        <p class="ed-kicker">TWO WAYS TO BUY</p>
-        <h2 id="role-prebuilt">{role.prebuilt.heading}</h2>
-      </div>
-      <p>{prebuiltIntro}</p>
+  <div class="ed-wrap ed-split">
+    <div>
+      <p class="ed-kicker">TWO WAYS TO BUY</p>
+      <h2 id="role-prebuilt">{role.prebuilt.heading}</h2>
     </div>
-    <p><InlineLinks text={role.prebuilt.close} /></p>
+    <div>
+      <p><InlineLinks text={role.prebuilt.close} /></p>
+    </div>
   </div>
 </section>
 
