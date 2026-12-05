@@ -6878,7 +6878,7 @@ rolePages.push({
   sources: {
     heading: "Data sources and compliance",
     p1: "We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read [where our B2B data comes from](/data-sources) and [how we handle GDPR and data rights](/gdpr).",
-    p2: "Before you send, read our guides on [how to verify a B2B email list](/guides/verify-b2b-email-list) and [whether it is legal to buy a B2B email list](/guides/buying-email-lists-legal).",
+    p2: "Before you send, read our guides on [how to verify a B2B email list](/blog/how-to-verify-clean-b2b-email-list) and [whether it is legal to buy a B2B email list](/blog/is-it-legal-to-buy-b2b-email-list).",
   },
   faqs: [
     ["What is an AI and machine learning email list?", "An AI and machine learning email list is a file of AI engineers, machine learning engineers, AI consultants and related roles with names, exact titles, verified work emails, LinkedIn URLs where found and company details. AI tool companies, recruiters and event teams use it for outreach. Clean Rows builds each list fresh to the titles and seniority you choose."],

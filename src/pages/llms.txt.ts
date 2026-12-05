@@ -57,10 +57,6 @@ export const GET: APIRoute = async ({ site }) => {
     group("Guides", [
       ...posts.map((post): Link => [`/blog/${post.id}`, post.data.title, post.data.description]),
       ["/blog", "Blog", "Index of every Clean Rows guide."],
-      ["/guides", "Guides index", "Longer reference guides."],
-      ["/guides/b2b-lead-list-cost", "How much does a B2B lead list cost?", "Per seat, per credit and per list pricing with worked sums."],
-      ["/guides/verify-b2b-email-list", "How to verify a B2B email list", "Syntax, domain and mailbox checks before you send."],
-      ["/guides/buying-email-lists-legal", "Is it legal to buy a B2B email list?", "The main rules with links to official sources. General information, not legal advice."],
     ]),
     group("Compare", compare),
     group("Company", company),

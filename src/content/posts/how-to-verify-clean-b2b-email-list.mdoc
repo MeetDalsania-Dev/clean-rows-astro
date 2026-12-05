@@ -6,6 +6,7 @@ description: >-
   How to verify and clean a B2B email list: syntax, domain and MX, mailbox
   checks, catch all domains, role addresses, duplicates and bounce thresholds.
 publishedDate: 2026-12-02
+updatedDate: 2026-12-05
 author: meet-dalsania
 category: data-quality
 faqs:
@@ -20,6 +21,17 @@ faqs:
       A catch all domain accepts mail for any address, even ones that do not exist. It routes all of it to one mailbox. Google Workspace describes this as a
       catch all address for mail sent to wrong or missing addresses. A mailbox
       check on such a domain cannot tell whether a person’s address is real.
+  - question: Should I double verify a cold email list?
+    answer: >-
+      It is worth doing because a second tool gives another reading of the
+      same address. Keep the rows both tools pass, hold the rows where they
+      disagree and remove the rows both fail. Clean Rows checks every business
+      email with two verification tools before delivery.
+  - question: Can a verified email still bounce?
+    answer: >-
+      Yes. A check describes the address at the time it ran, while people
+      change jobs and mail settings change afterwards. Some servers also check
+      recipients late, so an early acceptance is not proof.
   - question: How do I calculate my bounce rate?
     answer: >-
       Divide the number of bounced emails by the number you sent, then multiply
@@ -73,7 +85,7 @@ A syntax check catches the obvious errors:
 - A missing domain ending, such as jane@acme.
 - Common typing errors in well known domains.
 
-Syntax checks are fast and free in most tools, but they only prove the address is written correctly, not that anyone receives mail there.
+Syntax checks are fast and free in most tools, but they only prove the address is written correctly, not that anyone receives mail there. Check any fix against the company website so you do not turn a typing error into a guess.
 
 ## Domain and MX record checks
 
@@ -108,8 +120,10 @@ A catch all domain accepts mail for any address at the domain and routes it to o
 On a catch all domain, a mailbox check returns a pass for every address, real or not. So the result is unknown, not valid. Handle these addresses with care:
 
 - Mark them as catch all in a separate column.
+- Check that the person still holds the role on the company website or LinkedIn.
 - Send to them after your fully verified addresses, in smaller batches.
-- Watch bounces closely and remove any address that bounces.
+- Watch bounces closely and pause that batch if bounces start.
+- Leave the rows out when your sending domain is new or you cannot watch the results.
 
 ## Role addresses
 
@@ -125,6 +139,21 @@ Duplicates make you email the same person twice, which looks careless and adds c
 2. **Same person, different address.** Match on first name, last name and company domain. Keep the verified address and drop the other.
 
 Then check the list against your CRM and suppression list, so you do not email current customers by mistake or anyone who opted out.
+
+## Why use two verification tools
+
+A second tool gives you another reading of the same address. Where the two disagree, you know the row needs care before it goes into a campaign. Agreement is still not proof: both tools may rely on the same server replies and neither result shows that the person still holds the job.
+
+Run both tools on the same rows (the order of the two results does not matter) and follow this decision table:
+
+| Result from one tool | Result from the other | What to do |
+| --- | --- | --- |
+| Pass | Pass | Keep it, unless you know the domain is catch all |
+| Pass | Catch all or unknown | Hold it. Check the person and company, then send in a separate small batch |
+| Pass | Fail | Hold it. Check for a typing error or a new domain and run both again later. Leave it out if they still disagree |
+| Catch all or unknown | Catch all or unknown | Use the separate small batch or leave it out |
+| Fail | Catch all or unknown | Leave it out |
+| Fail | Fail | Remove it |
 
 {% cta %}
 Get a list where every email has already passed two verification tools and a human review.
@@ -162,7 +191,11 @@ People change jobs, get promoted and leave companies. Companies merge and change
 Use this routine:
 
 {% checklist %}
-- Run the checks again on the day of the send.
+- Keep an untouched copy of the original file before you remove or edit rows.
+- Run the checks again on the day of the send, especially for paused campaigns or old CRM exports.
+- Spot check job titles and companies against company websites or LinkedIn and recheck any company that renamed, merged or changed domain.
+- Add a column with the date of the check so you know its age.
+- Send a small first batch and watch the server replies.
 - Remove hard bounces after every campaign.
 - Retry soft bounces once, then remove repeat failures.
 - Update records from replies such as job change and out of office notes.
@@ -170,8 +203,12 @@ Use this routine:
 - Recheck catch all addresses that never get opens or replies.
 {% /checklist %}
 
+## Verification is not permission
+
+A pass from a verification tool does not mean the person wants your email. Gmail’s [sender guidelines](https://support.google.com/mail/answer/81126?hl=en), written for mail to personal Gmail accounts, ask senders to make sure recipients opt in. Read the rules of your sending tool and mailbox provider and check the email laws that apply where your recipients are, starting with [whether it is legal to buy a B2B email list](/blog/is-it-legal-to-buy-b2b-email-list).
+
 ## How Clean Rows verifies every list
 
-Clean Rows builds each list fresh to your ICP from public B2B sources, so the data starts close to the day you send. Every business email is checked with two verification tools, duplicates are removed and a person reviews the list before delivery as a CSV or Google Sheet. 10,000 contacts cost $199, paid once. See [pricing](/pricing) or browse [lists by job title](/lists/by-job-title) and [lists by industry](/lists/by-industry). For the full method, read our [guide to verifying a B2B email list](/guides/verify-b2b-email-list).
+Clean Rows builds each list fresh to your ICP from public B2B sources, so the data starts close to the day you send. Every business email is checked with two verification tools, duplicates are removed and a person reviews the list before delivery as a CSV or Google Sheet. 10,000 contacts cost $199, paid once. See [pricing](/pricing) or browse [lists by job title](/lists/by-job-title) and [lists by industry](/lists/by-industry).
 
 Want to check the quality yourself? Send your ICP through the [free sample form](/free-sample) and run your own verification on the sample before you buy.

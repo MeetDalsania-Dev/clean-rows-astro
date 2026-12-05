@@ -5,12 +5,32 @@
   "redirects": [
     {
       "source": "/compare/apollo",
-      "destination": "/compare/b2b-data-subscriptions",
+      "destination": "/compare/apollo-alternatives",
       "statusCode": 301
     },
     {
       "source": "/compare/zoominfo",
-      "destination": "/compare/b2b-data-subscriptions",
+      "destination": "/compare/zoominfo-alternatives",
+      "statusCode": 301
+    },
+    {
+      "source": "/guides",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/guides/buying-email-lists-legal",
+      "destination": "/blog/is-it-legal-to-buy-b2b-email-list",
+      "statusCode": 301
+    },
+    {
+      "source": "/guides/b2b-lead-list-cost",
+      "destination": "/blog/b2b-lead-list-cost",
+      "statusCode": 301
+    },
+    {
+      "source": "/guides/verify-b2b-email-list",
+      "destination": "/blog/how-to-verify-clean-b2b-email-list",
       "statusCode": 301
     },
     {
