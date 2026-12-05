@@ -233,6 +233,22 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </section>
 )}
 
+{(role.extraSections ?? []).map((section) => (
+  <section class="ed-section" aria-labelledby={section.id}>
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">{section.kicker}</p>
+        <h2 id={section.id}>{section.heading}</h2>
+      </div>
+      <div>
+        {section.paragraphs.map((text) => (
+          <p><InlineLinks text={text} /></p>
+        ))}
+      </div>
+    </div>
+  </section>
+))}
+
 {tablesAt("afterExtra").map((t) => <TableSection {...t} />)}
 
 {role.briefProblems && (

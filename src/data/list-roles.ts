@@ -52,6 +52,8 @@ export interface RolePage {
   closing: { heading: string; body: string; crossLink: string };
   /** Optional section for secondary search terms, shown after the count section. */
   extra?: { kicker: string; heading: string; paragraphs: string[] };
+  /** Optional additional H2 text blocks rendered in the same layout as extra. */
+  extraSections?: { id: string; kicker: string; heading: string; paragraphs: string[] }[];
   /** Optional masked row layout card, shown after the fields section. Rows: initials, masked name, title · industry, masked email. */
   preview?: { heading: string; fileName: string; rows: [string, string, string, string][] };
   /** Optional brief checklist table, shown after the extra section. */
@@ -298,7 +300,7 @@ rolePages.push({
   closing: {
     heading: "Get a VP of Sales sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the top of the company instead? See our [CEO and founder email lists](/lists/ceo-email-list). Need another role, such as VP of Operations? We build it as a [custom lead list to your brief](/services/custom-lists).",
+    crossLink: "Selling to the top of the company instead? See our [CEO and founder email lists](/lists/ceo-email-list). Selling to operations leaders too? See the [VP of Operations email list](/lists/vp-of-operations-email-list). Any other role is built as a [custom lead list to your brief](/services/custom-lists).",
   },  extra: {
     "kicker": "VP EMAIL LIST",
     "heading": "VP email list or chief sales officer email list",
@@ -308,6 +310,16 @@ rolePages.push({
       "Package prices are on the [B2B lead list pricing page](/pricing). Or start with a free sample built to your brief."
     ]
   },
+  extraSections: [
+    {
+      id: "role-vp-functions",
+      kicker: "VP EMAIL LIST",
+      heading: "VP email list for sales, operations and marketing",
+      paragraphs: [
+        "A broader VP email list often spans revenue, operations and demand teams. If you sell across departments, pair this file with our [VP of Operations email list](/lists/vp-of-operations-email-list) for delivery and process leaders or our [marketing directors email list](/lists/marketing-director-email-list) for Heads of Marketing and VPs of Marketing. Each brief is researched fresh to the titles, industries and company sizes you choose."
+      ]
+    }
+  ],
 
   preview: {
     "heading": "How a VP of Sales list row is laid out",
@@ -664,7 +676,7 @@ rolePages.push({
     cta: "Order an HR Director list",
   },
   prebuilt: {
-    heading: "Prebuilt HR email list or a list built to your ICP",
+    heading: "Prebuilt HR directors mailing list or a list built to your ICP",
     intro: "There are two ways to buy an HR Director email list. Here is how they differ, so you can pick the one that fits your campaign.",
     rows: PREBUILT_ROWS,
     close: "For the HR Director email list, a prebuilt file can be quicker when your ICP matches the seller's categories exactly. If you sell to a specific slice, such as HR leaders at manufacturers with 200 to 1,000 staff, a list built to your brief means fewer wasted sends. Weighing a seat based data tool instead? See [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
@@ -697,7 +709,7 @@ rolePages.push({
     ["How do I find an HR Director's email address?", "For one company, check the website, the careers page and the person's LinkedIn profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of HR leaders, a list built to your ICP saves days of research. Clean Rows delivers the 10,000 contact package in 24 hours."],
     ["Where can I find an HR email list?", "You can buy an HR email list from a list seller or a data platform. You can also have one built to your ICP by a list building service like Clean Rows."],
     ["How do I contact HR through email?", "Write to a named HR leader with a short subject line that says why you are writing and one clear ask. If you are a job seeker or an employee, use the company's careers page or internal HR channels instead; our lists are for B2B outreach to HR teams as buyers."],
-    ["Can I get a list of companies with HR contact details?", "Yes. Every row pairs the company name, domain and HQ phone with a named HR leader's verified business email and LinkedIn profile. Mobile numbers are added where found and marked per row."],
+    ["Can I get a list of companies with HR contact details?", "Yes. Every row pairs the company, domain and HQ phone with the HR leader's verified business email, exact job title and LinkedIn profile where found. Mobile numbers are added where found on roughly 50 to 60 percent of rows across our lists and marked per row."],
     ["Do you include tech stack data?", "No. We leave out tech stack data because its accuracy is not good enough to sell. Every row has the standard contact and company fields listed above."],
     ["Can I get a CHRO email list?", "Yes. Add CHRO, Chief People Officer and VP of HR to the titles in your brief. We can deliver them on their own or alongside HR Directors."],
     ["What is in an HR email database from Clean Rows?", "Each row has the name, exact job title, company, domain, verified business email, company HQ phone, LinkedIn URLs where found, company size, industry and location. Mobiles are found for roughly 50 to 60 percent of rows across our lists and marked."],
@@ -739,7 +751,7 @@ rolePages.push({
   meta: {
     title: "Marketing Directors Email List: 10,000 Leads | Clean Rows",
     description:
-      "A marketing directors email list built to your ICP: Marketing Directors, VPs of Marketing and CMOs. A CMO email database alternative at $199 per 10,000.",
+      "A marketing directors email list built to your ICP: Marketing Directors, Heads of Marketing and Heads of Growth. 10,000 verified contacts for $199.",
     label: "Marketing Director email list",
     serviceName: "Marketing Director email list",
     audience: "B2B teams selling to marketing leaders",
@@ -748,7 +760,7 @@ rolePages.push({
     title: "Marketing directors email list",
     accent: "built fresh to your ICP",
     intro:
-      "A marketing directors email list, also called a Marketing Director email list, is a file of marketing leaders, such as CMOs, VPs of Marketing and Marketing Directors, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
+      "A marketing directors email list, also called a Marketing Director email list, is a file of marketing leaders, such as Marketing Directors, Heads of Marketing and VPs of Marketing, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -838,8 +850,8 @@ rolePages.push({
     ["Who reports to the Marketing Director?", "Usually managers for demand generation, content, brand, product marketing and marketing operations. At larger companies the Marketing Director reports to a VP of Marketing or CMO. That makes the Marketing Director the right first contact for anything that changes how campaigns run."],
     ["How do I find a Marketing Director's email address?", "For one company, check the website, press pages and the person's LinkedIn profile, then guess the address from the company's email pattern and verify it before you send. For hundreds or thousands of marketing leaders, a list built to your ICP saves days of research. Clean Rows delivers the 10,000 contact package in 24 hours."],
     ["Can I include Marketing Managers?", "Yes. Add Marketing Managers to your title map and we include them alongside directors and above. You can ask for them in a separate file to run a different sequence."],
-    ["Is a CMO email list the same as a Marketing Director list?", "Not quite. A CMO list holds only chief marketing officers, who sit mostly at larger companies. A Marketing Director list can include CMOs, VPs, Directors and Heads of Marketing, which covers smaller companies too."],
-    ["Is there a CMO email database I can search myself?", "Not with Clean Rows. We do not sell database access; we research a CMO list to your brief and deliver the finished file."],
+    ["Is a CMO email list the same as a Marketing Director list?", "Not quite. Our dedicated [CMO email list](/lists/cmo-email-list) focuses on chief marketing officers who sit mostly at larger companies. A Marketing Director list centers on Marketing Directors, Heads of Marketing and VPs of Marketing across mid market and growing teams."],
+    ["Is there a marketing director email database I can search myself?", "Not with Clean Rows. We do not sell database access; we research a marketing directors list to your brief and deliver the finished file."],
     ["Can one list mix CMOs, Marketing Directors and Marketing Managers?", "Yes. You choose which titles count in the brief and we match the titles to your brief before research starts. Each row shows the exact job title, so you can split the file by level in your outreach tool."],
     ["Can I filter a marketing directors email list by industry and company size?", "Yes. Set industries, employee bands, locations and marketing titles in your brief, along with any companies to leave out. The list is researched to those filters."],
     ["Does the list include marketing agencies?", "That is your choice. Tell us in the brief whether you sell to in house marketing teams, to marketing agencies or to both. Name the agency industries to include or leave out. The list is researched to that rule."],
@@ -850,11 +862,11 @@ rolePages.push({
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to sales leaders as well? See our [VP of Sales email list](/lists/vp-of-sales-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists). Selling to hotels? See the [hotel email list](/lists/hotel-email-list).",
   },  extra: {
-    "kicker": "MANAGERS AND CMOS",
-    "heading": "Marketing managers email list and CMO email database",
+    "kicker": "MANAGERS AND DIRECTORS",
+    "heading": "Marketing directors email list and marketing managers",
     "paragraphs": [
-      "Marketing Directors usually run the team and the campaign budget. CMOs set strategy at larger companies and Marketing Managers own channels such as email, events or paid search. The level you need depends on who signs off on what you sell.",
-      "One brief can cover all three: CMOs for enterprise accounts, Marketing Directors for mid market companies and a marketing managers email list for teams that buy channel tools. We do not sell a CMO email database to search; we research the titles you choose and match them to your brief before research starts.",
+      "Marketing Directors usually run the team and the campaign budget while Heads of Growth and Marketing Managers own channels such as email, events or paid search. The level you need depends on who signs off on what you sell.",
+      "One brief can cover Marketing Directors for mid market companies and a marketing managers email list for teams that buy channel tools. If your campaign targets Chief Marketing Officers at enterprise accounts instead, see our [CMO email list](/lists/cmo-email-list).",
       "Need other leaders too? See the [HR directors email list](/lists/hr-director-email-list) and the [VP of Sales email list](/lists/vp-of-sales-email-list).",
       "Package prices are on the [B2B lead list pricing page](/pricing). Or start with a free sample built to your brief."
     ]
@@ -1118,7 +1130,7 @@ rolePages.push({
     rows: filterRows("CTO only or also VPs of Engineering, CIOs and IT Directors", "50 to 200 or 200 to 1,000"),
   },
   built: {
-    heading: "How each CTO list is built",
+    heading: "How each CTO mailing list is built",
     steps: builtSteps(["Brief", "For the CTO email list, you send roles, seniority, industries, company size, locations, target accounts and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
     delivery: DELIVERY_ROWS,
   },
@@ -1130,7 +1142,7 @@ rolePages.push({
     cta: "Order a CTO list",
   },
   prebuilt: {
-    heading: "Prebuilt CTO database or a list built to your ICP",
+    heading: "Prebuilt CTO email database or a list built to your ICP",
     intro: "There are two ways to buy a CTO database. Here is how they differ, so you can pick the one that fits your campaign.",
     rows: PREBUILT_ROWS,
     close: "For the CTO email list, a prebuilt file can be quicker when your ICP matches the seller's categories exactly. If you sell to a specific slice, such as technology leaders at fintech companies with 50 to 500 staff, a list built to your brief means fewer wasted sends. Weighing a seat based data tool instead? See [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
@@ -4305,6 +4317,171 @@ rolePages.push({
 });
 
 // ---------------------------------------------------------------------------
+// 09n2 VP of Operations
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "vp-of-operations",
+  slug: "vp-of-operations-email-list",
+  meta: {
+    title: "VP of Operations Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Buy a VP of Operations email list built to your ICP: VPs of Operations, Heads of Operations and Directors of Operations. 10,000 for $199 in 24 hours.",
+    label: "VP of Operations email list",
+    serviceName: "VP of Operations email list",
+    audience: "B2B teams selling operations software, logistics and services to operations leaders",
+  },
+  hero: {
+    title: "VP of Operations email list",
+    accent: "built fresh to your ICP",
+    intro:
+      "A VP of Operations email list is a file of operations leaders, covering VP of Operations, Head of Operations and Director of Operations roles with exact job titles, verified business emails, phone numbers and company details, ready for outreach. Clean Rows builds yours fresh to your ICP and delivers 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "vp_of_operations_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["VO", "VP of Operations, SVP Operations"],
+      ["HO", "Head of Operations"],
+      ["DO", "Director of Operations"],
+    ],
+    chips: ["Verified emails", "LinkedIn where found"],
+  },
+  sample: { heading: "Sample rows from a VP of Operations email list", intro: "Real rows with emails and phone numbers masked. Every VP of Operations email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every VP of Operations contact list",
+    intro: fieldsIntro,
+    titleExample: "SVP, Global Operations",
+    titleNote: "Every row, checked against your title map",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which operations titles a VP of Operations email list can cover",
+    intro:
+      "Operations leadership titles change with company size and sector. A Head of Operations or Director of Operations at a growing company often owns the same workflow and vendor decisions as a VP of Operations at a larger business. You choose the titles and we match them to your brief before research starts.",
+    rows: [
+      ["VP of Operations, SVP Operations, EVP Operations", "Owns operations delivery, processes, facilities and internal systems", "Always, unless you want a narrower slice"],
+      ["Head of Operations", "The top operations role at many mid sized and fast growing companies", "You sell to companies without a formal VP layer"],
+      ["Director of Operations", "Runs day to day operations, teams or a major business unit", "You sell operational tools, staffing or regional services"],
+      ["VP of Business Operations", "Owns cross functional process, tooling and internal planning", "You sell workflow automation or analytics software"],
+      ["VP of Supply Chain, Operations Director", "Runs logistics, warehousing, procurement or plant output", "You sell freight, inventory or industrial solutions"],
+      ["Chief Operating Officer (COO)", "The top operating executive at larger organizations", "You want executive coverage alongside VPs of Operations"],
+    ],
+    closing:
+      "Tell us which rows of this table you want and whether site or regional directors count. We leave out titles you do not want, such as coordinators, supervisors and shift leads. A Head of Operations list for growing firms and a VP of Operations list for mid market companies can share one order with two title rules.",
+  },
+  count: {
+    heading: "How many VP of Operations contacts can you get?",
+    p1: "We do not sell a fixed file, so there is no standard size. The number of contacts in your VP of Operations email list depends on how broad your ICP is: your title map, industries, company size and locations set the count.",
+    p2: COUNT_P2,
+  },
+  filters: {
+    heading: "Company filters you set",
+    rows: filterRows("VP and Head of Operations or also Directors of Operations", "50 to 200 or 200 to 1,000"),
+  },
+  built: {
+    heading: "How each VP of Operations list is built",
+    steps: builtSteps(["Brief", "You send roles, seniority, industries, company size, locations, target accounts and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "VP of Operations email list pricing",
+    lead: "The 10,000 contact package costs $199. That is $19.90 per 1,000 contacts, paid once. No seats, no subscription and no credits to use up.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the VP of Operations email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a VP of Operations list",
+  },
+  prebuilt: {
+    heading: "Prebuilt operations list or a list built to your ICP",
+    intro: "There are two ways to buy operations leadership contacts. Here is how they differ, so you can pick the one that fits your campaign.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file can be quicker when your ICP matches broad seller categories. If you sell to a specific slice, such as VPs of Operations and Directors of Operations at manufacturers or logistics companies, a list built to your brief keeps out rows that do not fit. Comparing with a seat based platform? See [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a VP of Operations email list",
+    rows: [
+      ["Agencies running outbound for clients", "One list per client whose product sells to operations teams. See [B2B lead lists for agencies](/for/agencies)."],
+      ["SaaS sales teams", "Reach VPs, Heads and Directors of Operations who buy workflow, ERP, supply chain and workforce software. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Consulting and staffing firms", "Pitch operations leaders who hire outside advisors or expand site teams. See [HR contact lists for recruiters](/for/recruitment)."],
+    ],
+    tipsHeading: "How to get replies from VPs of Operations",
+    tips: [
+      "Lead with an operational metric they own: cycle time, error rate, unit cost or delivery reliability.",
+      "Reference their operational footprint, such as warehouses, plants or multi site teams, when visible.",
+      "Keep the first email short and concrete: one bottleneck, one proof point and one clear question.",
+      "Call where a mobile is found. Operations leaders spend time away from their desk and often respond faster by phone.",
+      "Include Directors of Operations when selling site level tools, since they often lead the evaluation.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a VP of Operations email list?", "A VP of Operations email list is a file of senior operations leaders, including VPs of Operations, Heads of Operations and Directors of Operations, with verified business emails and company details. Software vendors, logistics providers, consultants and agencies use it to reach buyers who own internal process and delivery budgets. Clean Rows researches each list fresh to the buyer's ICP."],
+    ["How much does a VP of Operations email list cost?", "At Clean Rows, the 10,000 contact package costs $199, paid once, which works out to $19.90 per 1,000 contacts. The 50,000 contact package costs $799 and orders from 100,000 contacts up get a custom quote. No seats or subscriptions apply."],
+    ["Is it legal to buy a VP of Operations email list?", "Buying business contact data from public B2B sources is legal in most places, while outreach laws govern how you email people. US rules require honest sender details, honest subjects, a postal address and a working opt out; in the UK and EU, GDPR also applies and outreach usually relies on legitimate interests with an easy opt out. This is general information, not legal advice."],
+    ["Should I contact the VP of Operations or the COO?", "Contact the VP of Operations when you sell functional tools, logistics, process consulting or department level services. Contact the COO for company wide transformation or executive strategy; see our [COO email list](/lists/coo-email-list) when your offer sits at the executive suite level. You can include both titles in one brief."],
+    ["Can you include Heads of Operations and Directors of Operations?", "Yes. Heads of Operations and Directors of Operations sit cleanly alongside VPs of Operations in one file. You set the title map in your brief so smaller companies without a VP title are still covered by their top operations leader."],
+    ["How many VPs of Operations will my list have?", "That depends on your ICP, because we build every list fresh to your brief rather than exporting a fixed database. Narrowing by specific industries, employee bands or locations changes the available count."],
+    ["How do you verify the emails?", "Every business email passes two separate verification tools, duplicates are removed and a person reviews the file before delivery. Mobile numbers appear on roughly 50 to 60 percent of rows across our lists and are marked per row, alongside company HQ phone numbers."],
+    ["Which channels work for reaching a VP of Operations?", "Email works well as a first touch when you name a concrete operational problem, paired with LinkedIn and phone follow ups. Because each row includes verified email, company HQ phone and LinkedIn URLs where found, you can test channel order on a small batch first."],
+  ],
+  closing: {
+    heading: "Get a VP of Operations email list sample built to your brief",
+    body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
+    crossLink: "Targeting the executive suite or site leaders instead? See our [COO email list](/lists/coo-email-list), [general managers email list](/lists/general-managers-email-list) or [VP of Sales email list](/lists/vp-of-sales-email-list).",
+  },
+  extra: {
+    kicker: "OPERATIONS TITLE SCOPE",
+    heading: "VP of Operations vs COO, Head of Operations and Director of Operations",
+    paragraphs: [
+      "Operations leadership shifts with company headcount. Larger companies often have both a COO and a VP of Operations, mid sized companies rely on a VP of Operations or Head of Operations and smaller firms hand daily operations to a Director of Operations.",
+      "You can keep your brief focused on VPs of Operations or combine Heads of Operations and Directors of Operations in the same file. Selling to the executive suite or site level leaders as well? See the [COO email list](/lists/coo-email-list), [general managers email list](/lists/general-managers-email-list) and [VP of Sales email list](/lists/vp-of-sales-email-list).",
+      "Package prices are on the [B2B lead list pricing page](/pricing). Or start with a free sample built to your brief.",
+    ],
+  },
+  preview: {
+    heading: "How a VP of Operations list row is laid out",
+    fileName: "vp_of_operations_email_list.csv",
+    rows: [
+      ["RM", "R•••• M•••••", "VP of Operations · Manufacturing", "r•••••@••••••.com"],
+      ["KT", "K•••• T•••••", "Head of Operations · Logistics", "k•••••@••••••.com"],
+      ["DL", "D•••• L•••••", "Director of Operations · Healthcare services", "d•••••@••••••.com"],
+      ["SP", "S•••• P•••••", "VP of Business Operations · B2B software", "s•••••@••••••.com"],
+      ["NB", "N•••• B•••••", "SVP Operations · Industrial equipment", "n•••••@••••••.com"],
+    ],
+  },
+  tableSections: [
+    {
+      at: "afterUseCases",
+      id: "role-vp-ops-signals",
+      kicker: "BUYING SIGNALS",
+      heading: "Buying signals to check before you email a VP of Operations",
+      intro: "A public operational shift gives your first line context. Check these signals before you build or send.",
+      columns: ["Signal", "Where to check", "Question to open with"],
+      rows: [
+        ["New facility or warehouse opening", "Company news page or press releases", "How are you scaling processes across the new site?"],
+        ["Hiring operations or supply chain staff", "The company careers page", "Where are handoffs slowing the team down?"],
+        ["A new VP or Head of Operations", "LinkedIn or company announcements", "What operational bottlenecks are first on their list?"],
+        ["Expansion into new regions", "Company website or product updates", "How are teams standardizing delivery across locations?"],
+      ],
+      close: [
+        "The file has no signal column. Use these signals to prioritize accounts or send us target companies in your brief.",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "VP of Operations email list",
+    "VP of Operations email lists built fresh to the buyer's ICP from public B2B sources, covering VPs of Operations, Heads of Operations and Directors of Operations. Emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/vp-of-operations-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/coo-email-list", "COO email list", "COOs, VPs and operations directors."],
+    ["/lists/vp-of-sales-email-list", "VP of Sales email list", "VPs of Sales, CROs and Heads of Sales."],
+    ["/lists/general-managers-email-list", "General managers", "General managers and site operations leaders."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
 // 09o C level executives (recruiters template)
 // ---------------------------------------------------------------------------
 rolePages.push({
@@ -6366,6 +6543,17 @@ rolePages.push({
       "The [B2B lead list pricing page](/pricing) has every package. Or start with a free sample built to your banking brief.",
     ],
   },
+  extraSections: [
+    {
+      id: "role-bank-branch",
+      kicker: "BRANCH ROLES",
+      heading: "Bank branch roles: tellers, branch managers and loan officers",
+      paragraphs: [
+        "Branch teams divide into branch management, lending and front counter roles. Branch managers run local branches, staffing and branch vendor decisions, while loan officers originate mortgage, consumer and commercial credit.",
+        "By default our banking briefs focus on executives, compliance officers, branch managers and lending leaders and leave out bank tellers unless you ask for them. If your software, training or branch service targets tellers, loan officers or branch managers specifically, list those roles in your brief and we match public business contacts accordingly. See our [mortgage brokers email list](/lists/mortgage-brokers-email-list) for wider lending coverage.",
+      ],
+    },
+  ],
   filters: {
     heading: "Bank and credit union filters you set",
     rows: [
@@ -6420,6 +6608,7 @@ rolePages.push({
     ["Is a banking email list the same as a fintech list?", "No. A banking email list covers banks and credit unions that hold deposits, while a fintech list covers technology companies that build financial products. If you sell to both, the fintech companies email list can sit in the same order."],
     ["How much does a banking industry email list cost?", "A banking industry email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
     ["Can I get branch managers for every branch?", "Yes. Ask for one contact per branch and we look for the manager at each branch the institution lists."],
+    ["Can you build a bank teller email list?", "Yes, when you ask for bank tellers in your brief. By default a banking industry email list focuses on bank executives, compliance officers, branch managers and lending leaders, so tellers and loan officers are left out unless requested. Name the branch roles, institution types and locations you want and we check public business contact coverage for a free sample first."],
     ["How do you verify banking contacts?", "Each business email passes two separate verification tools. A person then checks titles, institutions and locations against your brief before delivery."],
     ["Can I see a free sample of a banking list?", "Yes. Send your institution types, sizes, locations and roles and we deliver a free sample within 24 hours. No card, no call and no signup."],
     ["Is it legal to email bank executives?", "Emailing bank leaders at their work address is allowed in most places when you follow the outreach rules. Identify yourself honestly, give a working opt out and act on every removal request; GDPR also applies in the UK and EU. This is general information, not legal advice."],
@@ -6498,7 +6687,7 @@ rolePages.push({
   },
   count: {
     heading: "How many general manager contacts can you get?",
-    p1: "We research every list to your brief, so there is no standard size. Industry decides how common the GM title is: dealerships, hotels and restaurants use it at every site, while many offices use Operations Director instead. The titles you include change the count a lot.",
+    p1: "We research every general manager email list to your brief, so there is no standard size. Industry decides how common the GM title is: dealerships, hotels and restaurants use it at every site, while many offices use Operations Director instead. The titles you include change the count a lot.",
     p2: COUNT_P2,
   },
   extra: {
@@ -6561,6 +6750,7 @@ rolePages.push({
     ["What is a general managers email list?", "A general managers email list is a file of general managers, COOs and operations leaders with names, exact titles, verified business emails and company details. Operations software companies and B2B service providers use it to reach the people who run the business day to day. Clean Rows builds each list fresh to the industries and company sizes you choose."],
     ["Should I contact the general manager or the CEO?", "Contact the general manager for anything used in daily operations, such as services, equipment or operations software. Contact the CEO for company wide decisions or when the company is small enough that the CEO runs operations. You can include both in one brief."],
     ["Can I get an operations directors email list too?", "Yes. Add Operations Directors, VPs of Operations and COOs to the same brief and we match the titles to your brief before research starts. Many buyers order both levels together."],
+    ["Can I include administration managers in the list?", "Yes. Add Administration Manager, Office Manager or Business Administration Manager to your title map and we include them alongside general managers and operations directors. Specify whether you want headquarters contacts or site level managers so every row matches your brief."],
     ["Can I get the operating manager for each of my target accounts?", "Yes. Send your company names or domains and we find the person who runs operations at each one."],
     ["How much does a general managers email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["Can I get one general manager per site?", "Yes. Ask for one contact per site and we look for the general manager at each location the company lists."],

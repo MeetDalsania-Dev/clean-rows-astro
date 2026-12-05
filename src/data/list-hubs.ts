@@ -15,6 +15,7 @@ export const jobTitleLists: HubCard[] = [
   ["/lists/cio-email-list", "CIO email list", "CIOs, VPs of IT and IT directors."],
   ["/lists/c-level-executives-email-list", "C level executives email list", "CEO, CFO, COO, CMO, CTO and CIO in one file."],
   ["/lists/vp-of-sales-email-list", "VP of Sales email list", "VPs of sales, heads of sales and CROs."],
+  ["/lists/vp-of-operations-email-list", "VP of Operations email list", "VPs of operations, heads of operations and directors of operations."],
   ["/lists/marketing-director-email-list", "Marketing directors email list", "Marketing directors, heads of marketing and CMOs."],
   ["/lists/hr-director-email-list", "HR directors email list", "HR directors, heads of people and CHROs."],
   ["/lists/it-decision-makers-email-list", "IT decision makers email list", "CIOs, CTOs, IT directors and security heads."],
