@@ -1,0 +1,693 @@
+{
+ "note": "Masked preview rows from free samples. Names are first name plus last initial. Emails and phones are masked at build time; no full contact details are stored here.",
+ "samples": [
+  {
+   "slug": "ai-ml-professionals",
+   "title": "AI and machine learning professionals",
+   "brief": "AI consultants, GenAI experts, ML engineers and AI solutions architects at companies of every size.",
+   "columns": [
+    [
+     "name",
+     "Name"
+    ],
+    [
+     "title",
+     "Job title"
+    ],
+    [
+     "company",
+     "Company"
+    ],
+    [
+     "email",
+     "Business email"
+    ],
+    [
+     "mobile",
+     "Mobile"
+    ],
+    [
+     "phone",
+     "Company HQ phone"
+    ],
+    [
+     "linkedin",
+     "LinkedIn"
+    ],
+    [
+     "size",
+     "Company size"
+    ],
+    [
+     "industry",
+     "Industry"
+    ],
+    [
+     "location",
+     "Location"
+    ]
+   ],
+   "rows": [
+    {
+     "name": "Adam J.",
+     "title": "Senior Data & AI Consultant",
+     "company": "Endeavour Information Solutions",
+     "email": "a•••••@endeavour-is.com",
+     "emailStatus": "Verified",
+     "mobile": "+44 75 •••• ••••",
+     "phone": "+44 28 •••• ••••",
+     "linkedin": true,
+     "size": "31 employees",
+     "industry": "Information Technology & Services",
+     "location": "Dunmurry, United Kingdom"
+    },
+    {
+     "name": "Josh M.",
+     "title": "VP, Generative AI",
+     "company": "The Economist",
+     "email": "j•••••@economist.com",
+     "emailStatus": "Verified",
+     "mobile": "(310) ••• ••••",
+     "phone": "(312) ••• ••••",
+     "linkedin": true,
+     "size": "2,200 employees",
+     "industry": "Publishing",
+     "location": "London, United Kingdom"
+    },
+    {
+     "name": "David B.",
+     "title": "Director of AI Engineering",
+     "company": "Kanbina",
+     "email": "d•••••@kanbina.ai",
+     "emailStatus": "Verified",
+     "mobile": "+44 77 •••• ••••",
+     "phone": "+44 20 •••• ••••",
+     "linkedin": true,
+     "size": "12 employees",
+     "industry": "Information Technology & Services",
+     "location": "United Kingdom"
+    },
+    {
+     "name": "Saul K.",
+     "title": "Head of ML Engineering",
+     "company": "Code and Theory",
+     "email": "s•••••@codeandtheory.com",
+     "emailStatus": "Verified",
+     "mobile": "(646) ••• ••••",
+     "phone": "(212) ••• ••••",
+     "linkedin": true,
+     "size": "1,500 employees",
+     "industry": "Management Consulting",
+     "location": "United Kingdom"
+    },
+    {
+     "name": "Luke T.",
+     "title": "Head of ML Engineering",
+     "company": "Kultura Capital Management",
+     "email": "l•••••@kulturacap.com",
+     "emailStatus": "Verified",
+     "mobile": "(614) ••• ••••",
+     "phone": "(858) ••• ••••",
+     "linkedin": true,
+     "size": "10 employees",
+     "industry": "Financial Services",
+     "location": "London, United Kingdom"
+    },
+    {
+     "name": "Joe M.",
+     "title": "Senior Technical Trainer and AI Consultant",
+     "company": "Alianza, Inc.",
+     "email": "j•••••@alianza.com",
+     "emailStatus": "Verified",
+     "mobile": null,
+     "phone": "(801) ••• ••••",
+     "linkedin": true,
+     "size": "780 employees",
+     "industry": "Information Technology & Services",
+     "location": "Cambridge, United Kingdom"
+    },
+    {
+     "name": "Nick B.",
+     "title": "Senior Writer and AI Consultant",
+     "company": "Definition",
+     "email": "n•••••@thisisdefinition.com",
+     "emailStatus": "Verified",
+     "mobile": null,
+     "phone": "+44 20 •••• ••••",
+     "linkedin": true,
+     "size": "110 employees",
+     "industry": "Management Consulting",
+     "location": "London, United Kingdom"
+    },
+    {
+     "name": "Peeyush A.",
+     "title": "Partner, Chief AI Advisor, Financial Services",
+     "company": "Deloitte",
+     "email": "p•••••@deloitte.co.uk",
+     "emailStatus": "Verified",
+     "mobile": null,
+     "phone": "(615) ••• ••••",
+     "linkedin": true,
+     "size": "460,000 employees",
+     "industry": "Management Consulting",
+     "location": "United Kingdom"
+    },
+    {
+     "name": "James W.",
+     "title": "Lead Consultant AI Engineer",
+     "company": "Ensono",
+     "email": "j•••••@ensono.com",
+     "emailStatus": "Verified",
+     "mobile": null,
+     "phone": "(866) ••• ••••",
+     "linkedin": true,
+     "size": "3,500 employees",
+     "industry": "Information Technology & Services",
+     "location": "Boston Spa, United Kingdom"
+    },
+    {
+     "name": "Daniel P.",
+     "title": "Senior AI Consultant",
+     "company": "FSP",
+     "email": "d•••••@fsp.co",
+     "emailStatus": "Verified",
+     "mobile": null,
+     "phone": "+44 11 •••• ••••",
+     "linkedin": true,
+     "size": "400 employees",
+     "industry": "Information Technology & Services",
+     "location": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "slug": "law-firm-leaders",
+   "title": "Law firm owners and managing partners",
+   "brief": "Managing partners, owners and sole practitioners at small and mid size law firms, with firm phone on every row.",
+   "columns": [
+    [
+     "name",
+     "Name"
+    ],
+    [
+     "title",
+     "Job title"
+    ],
+    [
+     "company",
+     "Firm"
+    ],
+    [
+     "email",
+     "Business email"
+    ],
+    [
+     "mobile",
+     "Mobile"
+    ],
+    [
+     "phone",
+     "Firm phone"
+    ],
+    [
+     "linkedin",
+     "LinkedIn"
+    ],
+    [
+     "practice",
+     "Practice areas"
+    ],
+    [
+     "size",
+     "Firm size"
+    ],
+    [
+     "location",
+     "Location"
+    ]
+   ],
+   "rows": [
+    {
+     "name": "William W.",
+     "title": "Managing Member / Owner",
+     "company": "Law Office of William J. Whewell, LLC",
+     "email": "w•••••@whewell-law.com",
+     "emailStatus": "Verified",
+     "mobile": "(401) ••• ••••",
+     "phone": "(203) ••• ••••",
+     "linkedin": true,
+     "practice": "personal injury law, criminal defense, civil litigation, legal services, foreclosure",
+     "size": "5 employees",
+     "location": "Stratford, Connecticut"
+    },
+    {
+     "name": "Roy G.",
+     "title": "Managing Member, Founder",
+     "company": "The Roy Gross Law Firm, LLC",
+     "email": "r•••••@rgrosslaw.com",
+     "emailStatus": "Verified",
+     "mobile": "(646) ••• ••••",
+     "phone": "(203) ••• ••••",
+     "linkedin": true,
+     "practice": "trademark litigation, patent litigation, trademark law, patent law",
+     "size": "2 employees",
+     "location": "Norwalk, Connecticut"
+    },
+    {
+     "name": "John M.",
+     "title": "Co founder & Co managing Member",
+     "company": "Washington Global Law Group PLLC",
+     "email": "j•••••@washglobal-law.com",
+     "emailStatus": "Verified",
+     "mobile": "(202) ••• ••••",
+     "phone": "(202) ••• ••••",
+     "linkedin": true,
+     "practice": "facility clearances, intellectual property protection, regulatory compliance, goverment contracts & compliance, immigration law",
+     "size": "5 employees",
+     "location": "Washington, District of Columbia"
+    },
+    {
+     "name": "Alejandra V.",
+     "title": "Owner and Managing Attorney",
+     "company": "AMV Legal Group P.A.",
+     "email": "a•••••@amvlegalgroup.com",
+     "emailStatus": "Verified",
+     "mobile": "(786) ••• ••••",
+     "phone": "(954) ••• ••••",
+     "linkedin": true,
+     "practice": "real estate law, title insurance, assets purchases, private lending, contracts",
+     "size": "5 employees",
+     "location": "Hollywood, Florida"
+    },
+    {
+     "name": "Douglas H.",
+     "title": "Owner & Managing Attorney, Real Estate, Commercial Transactions, Condo & Construction Law",
+     "company": "Hiller Law, P.A.",
+     "email": "d•••••@dhillerlaw.com",
+     "emailStatus": "Verified",
+     "mobile": "(818) ••• ••••",
+     "phone": "(305) ••• ••••",
+     "linkedin": true,
+     "practice": "real estate",
+     "size": "4 employees",
+     "location": "Coral Gables, Florida"
+    },
+    {
+     "name": "Sheryl M.",
+     "title": "Managing Partner and Co founder",
+     "company": "Moore Rabinowitz Law",
+     "email": "s•••••@mr-lawyers.com",
+     "emailStatus": "Verified",
+     "mobile": "(954) ••• ••••",
+     "phone": "(754) ••• ••••",
+     "linkedin": true,
+     "practice": "family law, civil litigation, divorce, child custody, marital agreements",
+     "size": "6 employees",
+     "location": "Plantation, Florida"
+    },
+    {
+     "name": "Spencer M.",
+     "title": "Owner / Managing Attorney",
+     "company": "Spencer Morgan Law",
+     "email": "s•••••@smorganlaw.com",
+     "emailStatus": "Verified",
+     "mobile": "(305) ••• ••••",
+     "phone": "(305) ••• ••••",
+     "linkedin": true,
+     "practice": "personal injury, slip & fall, auto accidents, medical malpractice",
+     "size": "6 employees",
+     "location": "Miami, Florida"
+    },
+    {
+     "name": "Justin R.",
+     "title": "Owner and Managing Partner",
+     "company": "The Law Offices of Justin Rickman",
+     "email": "j•••••@rickmanlaw.com",
+     "emailStatus": "Verified",
+     "mobile": "(407) ••• ••••",
+     "phone": "(352) ••• ••••",
+     "linkedin": true,
+     "practice": "real estate, personal injury, criminal law, family law, legal services",
+     "size": "3 employees",
+     "location": "Clermont, Florida"
+    },
+    {
+     "name": "Scott S.",
+     "title": "Owner and Managing Partner",
+     "company": "The Skier Law Firm, P.A.",
+     "email": "s•••••@skierlawfirm.com",
+     "emailStatus": "Verified",
+     "mobile": "(561) ••• ••••",
+     "phone": "(561) ••• ••••",
+     "linkedin": true,
+     "practice": "criminal defense, dui, drug crimes, rico, violent crimes",
+     "size": "1 employees",
+     "location": "West Palm Beach, Florida"
+    },
+    {
+     "name": "Michael W.",
+     "title": "Owner / Managing Partner",
+     "company": "Wfp Law, P.A.",
+     "email": "m•••••@wfplaw.com",
+     "emailStatus": "Verified",
+     "mobile": "(954) ••• ••••",
+     "phone": "(954) ••• ••••",
+     "linkedin": true,
+     "practice": "estate planning, asset protection, probate, trust administration, small business planning",
+     "size": "5 employees",
+     "location": "Plantation, Florida"
+    }
+   ]
+  },
+  {
+   "slug": "plumbing-company-owners",
+   "title": "Plumbing company owners",
+   "brief": "Owners, founders and CEOs of local plumbing companies, with Google rating and review count on each row.",
+   "columns": [
+    [
+     "name",
+     "Name"
+    ],
+    [
+     "title",
+     "Job title"
+    ],
+    [
+     "company",
+     "Company"
+    ],
+    [
+     "email",
+     "Business email"
+    ],
+    [
+     "mobile",
+     "Mobile"
+    ],
+    [
+     "phone",
+     "Company phone"
+    ],
+    [
+     "linkedin",
+     "LinkedIn"
+    ],
+    [
+     "rating",
+     "Google rating"
+    ],
+    [
+     "location",
+     "Location"
+    ]
+   ],
+   "rows": [
+    {
+     "name": "John B.",
+     "title": "Chief Executive Officer",
+     "company": "Western Rooter & Plumbing",
+     "email": "j•••••@westernrooter.com",
+     "emailStatus": "Verified",
+     "mobile": "(626) ••• ••••",
+     "phone": "(626) ••• ••••",
+     "linkedin": true,
+     "rating": "4.9 (1,681 reviews)",
+     "location": "Arcadia, CA"
+    },
+    {
+     "name": "Paul A.",
+     "title": "Chief Executive Officer",
+     "company": "Andersen Commercial Plumbing, LLC",
+     "email": "p•••••@andersenplumbing.com",
+     "emailStatus": "Verified",
+     "mobile": "(818) ••• ••••",
+     "phone": "(909) ••• ••••",
+     "linkedin": true,
+     "rating": "4.8 (148 reviews)",
+     "location": "Covina, CA"
+    },
+    {
+     "name": "Joseph K.",
+     "title": "Owner",
+     "company": "Downey Plumbing Heating & Air Conditioning",
+     "email": "j•••••@downeyplumbing.com",
+     "emailStatus": "Verified",
+     "mobile": "(805) ••• ••••",
+     "phone": "(562) ••• ••••",
+     "linkedin": true,
+     "rating": "4.8 (588 reviews)",
+     "location": "Downey, CA"
+    },
+    {
+     "name": "Ryan M.",
+     "title": "Chief Executive Officer",
+     "company": "Fast Water Heater Company",
+     "email": "r•••••@fastwaterheater.com",
+     "emailStatus": "Verified",
+     "mobile": "(206) ••• ••••",
+     "phone": "(323) ••• ••••",
+     "linkedin": true,
+     "rating": "4.9 (1,605 reviews)",
+     "location": "Gardena, CA"
+    },
+    {
+     "name": "Mike B.",
+     "title": "Owner and Operator",
+     "company": "Beach Plumbing",
+     "email": "m•••••@beachplumbingservices.com",
+     "emailStatus": "Verified",
+     "mobile": "(480) ••• ••••",
+     "phone": "(562) ••• ••••",
+     "linkedin": true,
+     "rating": "4.9 (109 reviews)",
+     "location": "Long Beach, CA"
+    },
+    {
+     "name": "John A.",
+     "title": "CEO",
+     "company": "Rooter Hero Plumbing",
+     "email": "j•••••@rooterhero.com",
+     "emailStatus": "Verified",
+     "mobile": "(818) ••• ••••",
+     "phone": "(661) ••• ••••",
+     "linkedin": true,
+     "rating": "4.7 (195 reviews)",
+     "location": "Santa Clarita, CA"
+    },
+    {
+     "name": "Juan G.",
+     "title": "Owner",
+     "company": "LeadingEdge Plumbing & Rooter, Inc.",
+     "email": "j•••••@leadingedgeplumbing.com",
+     "emailStatus": "Verified",
+     "mobile": "(562) ••• ••••",
+     "phone": "(818) ••• ••••",
+     "linkedin": true,
+     "rating": "4.9 (1,015 reviews)",
+     "location": "Sylmar, CA"
+    },
+    {
+     "name": "Justin B.",
+     "title": "Owner",
+     "company": "Carter Services",
+     "email": "j•••••@carterservices.com",
+     "emailStatus": "Verified",
+     "mobile": "(805) ••• ••••",
+     "phone": "(310) ••• ••••",
+     "linkedin": true,
+     "rating": "4.9 (2,256 reviews)",
+     "location": "Torrance, CA"
+    },
+    {
+     "name": "Vlad K.",
+     "title": "Owner",
+     "company": "Almco plumbing inc",
+     "email": "v•••••@almcoplumbing.com",
+     "emailStatus": "Verified",
+     "mobile": "+44 22 •••• ••••",
+     "phone": "(818) ••• ••••",
+     "linkedin": true,
+     "rating": "4.9 (79 reviews)",
+     "location": "Van Nuys, CA"
+    },
+    {
+     "name": "Anthony H.",
+     "title": "Co founder & CEO",
+     "company": "THE Water Heater Company",
+     "email": "a•••••@thewaterheatercompany.com",
+     "emailStatus": "Verified",
+     "mobile": "(661) ••• ••••",
+     "phone": "(818) ••• ••••",
+     "linkedin": true,
+     "rating": "4.9 (376 reviews)",
+     "location": "Van Nuys, CA"
+    }
+   ]
+  },
+  {
+   "slug": "notaries-signing-agents",
+   "title": "Notaries and loan signing agents",
+   "brief": "Mobile notaries and loan signing agents who run their own business, with the services each one offers.",
+   "columns": [
+    [
+     "name",
+     "Name"
+    ],
+    [
+     "title",
+     "Job title"
+    ],
+    [
+     "company",
+     "Business"
+    ],
+    [
+     "email",
+     "Business email"
+    ],
+    [
+     "mobile",
+     "Mobile"
+    ],
+    [
+     "phone",
+     "Business phone"
+    ],
+    [
+     "linkedin",
+     "LinkedIn"
+    ],
+    [
+     "services",
+     "Services"
+    ],
+    [
+     "location",
+     "Location"
+    ]
+   ],
+   "rows": [
+    {
+     "name": "Terance W.",
+     "title": "Owner, Mobile Notary Public & Loan Signing Agent",
+     "company": "Humble Beginnings Notary Services",
+     "email": "t•••••@uamc.com",
+     "emailStatus": "Verified",
+     "mobile": "(480) ••• ••••",
+     "phone": "(480) ••• ••••",
+     "linkedin": true,
+     "services": "Mobile notary, Loan signings",
+     "location": "Queen Creek, Arizona"
+    },
+    {
+     "name": "Jamie H.",
+     "title": "Owner",
+     "company": "Purple Notary Signings",
+     "email": "j•••••@purplenotarysignings.co",
+     "emailStatus": "Verified",
+     "mobile": "(714) ••• ••••",
+     "phone": "(657) ••• ••••",
+     "linkedin": true,
+     "services": "Loan signings, Real estate closings",
+     "location": "Brea, California"
+    },
+    {
+     "name": "Sherry C.",
+     "title": "Owner",
+     "company": "Notaries To You",
+     "email": "s•••••@notariestoyou.com",
+     "emailStatus": "Verified",
+     "mobile": "(916) ••• ••••",
+     "phone": "(916) ••• ••••",
+     "linkedin": true,
+     "services": "General notary",
+     "location": "Sloughhouse, California"
+    },
+    {
+     "name": "Rebecca N.",
+     "title": "Notary Public",
+     "company": "Sobe Mobile Notary Public",
+     "email": "r•••••@sobemobilenotary.com",
+     "emailStatus": "Verified",
+     "mobile": "(305) ••• ••••",
+     "phone": "(305) ••• ••••",
+     "linkedin": true,
+     "services": "Mobile notary",
+     "location": "Miami Beach, Florida"
+    },
+    {
+     "name": "Taji C.",
+     "title": "President / CEO, Mobile Notary, Loan Signing Agent",
+     "company": "Black Diamond Signature Services, LLC",
+     "email": "t•••••@blackdiamondssllc.com",
+     "emailStatus": "Verified",
+     "mobile": "(331) ••• ••••",
+     "phone": "(833) ••• ••••",
+     "linkedin": true,
+     "services": "Mobile notary, Loan signings",
+     "location": "Downers Grove, Illinois"
+    },
+    {
+     "name": "Christina D.",
+     "title": "Owner",
+     "company": "Maxima Mobile Notaries",
+     "email": "d•••••@maximanotaries.com",
+     "emailStatus": "Verified",
+     "mobile": "(517) ••• ••••",
+     "phone": "(313) ••• ••••",
+     "linkedin": true,
+     "services": "Mobile notary",
+     "location": "Detroit, Michigan"
+    },
+    {
+     "name": "Brian K.",
+     "title": "Owner",
+     "company": "Blue Ink Signings",
+     "email": "b•••••@blueinksigningsllc.com",
+     "emailStatus": "Verified",
+     "mobile": "(580) ••• ••••",
+     "phone": "(484) ••• ••••",
+     "linkedin": true,
+     "services": "General notary",
+     "location": "Philadelphia, Pennsylvania"
+    },
+    {
+     "name": "Pamela L.",
+     "title": "Owner",
+     "company": "The Latham Group(tlg Fingerprinting Notary/apostille)",
+     "email": "p•••••@tlgfingerprinting.com",
+     "emailStatus": "Verified",
+     "mobile": "(281) ••• ••••",
+     "phone": "(713) ••• ••••",
+     "linkedin": true,
+     "services": "Apostille, Fingerprinting",
+     "location": "Houston, Texas"
+    },
+    {
+     "name": "Maurice L.",
+     "title": "CEO, Executive Mobile Notary",
+     "company": "Nuqleous",
+     "email": "m•••••@nuqleous.com",
+     "emailStatus": "Verified",
+     "mobile": null,
+     "phone": "(833) ••• ••••",
+     "linkedin": true,
+     "services": "Mobile notary",
+     "location": "Bentonville, Arkansas"
+    },
+    {
+     "name": "Laura C.",
+     "title": "Notary Public",
+     "company": "Notary Now",
+     "email": "l•••••@notarynowalabama.com",
+     "emailStatus": "Verified",
+     "mobile": null,
+     "phone": "(530) ••• ••••",
+     "linkedin": true,
+     "services": "General notary",
+     "location": "Fayetteville, Arkansas"
+    }
+   ]
+  }
+ ]
+}
