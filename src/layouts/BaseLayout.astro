@@ -206,7 +206,77 @@ const graph = [
     </a>
     <nav id="menu" aria-label="Primary">
       <a href="/for/agencies" aria-current={current('/for/agencies')}>For Agencies</a>
-      <a href="/buy-b2b-leads" aria-current={current('/buy-b2b-leads')}>Lists</a>
+      <div class="nav-mega" data-mega>
+        <button
+          type="button"
+          class="nav-mega-trigger"
+          aria-expanded="false"
+          aria-controls="lists-mega-panel"
+        >
+          Lists
+          <svg class="nav-mega-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9" />
+          </svg>
+        </button>
+        <div id="lists-mega-panel" class="mega-panel" hidden>
+          <div class="mega-inner">
+            <div class="mega-cols">
+              <div class="mega-col">
+                <p class="mega-heading" id="mega-job-titles">By job title</p>
+                <ul aria-labelledby="mega-job-titles">
+                  <li><a href="/lists/ceo-email-list" aria-current={current('/lists/ceo-email-list')}>CEO</a></li>
+                  <li><a href="/lists/cfo-email-list" aria-current={current('/lists/cfo-email-list')}>CFO</a></li>
+                  <li><a href="/lists/cto-email-list" aria-current={current('/lists/cto-email-list')}>CTO</a></li>
+                  <li><a href="/lists/marketing-director-email-list" aria-current={current('/lists/marketing-director-email-list')}>Marketing Directors</a></li>
+                  <li><a href="/lists/hr-director-email-list" aria-current={current('/lists/hr-director-email-list')}>HR Directors</a></li>
+                  <li><a href="/lists/vp-of-sales-email-list" aria-current={current('/lists/vp-of-sales-email-list')}>VP of Sales</a></li>
+                  <li><a class="mega-all" href="/lists/by-job-title" aria-current={current('/lists/by-job-title')}>All job titles <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <p class="mega-heading" id="mega-industries">By industry</p>
+                <ul aria-labelledby="mega-industries">
+                  <li><a href="/lists/law-firms-email-list" aria-current={current('/lists/law-firms-email-list')}>Law firms</a></li>
+                  <li><a href="/lists/healthcare-email-list" aria-current={current('/lists/healthcare-email-list')}>Healthcare</a></li>
+                  <li><a href="/lists/manufacturing-email-list" aria-current={current('/lists/manufacturing-email-list')}>Manufacturing</a></li>
+                  <li><a href="/lists/real-estate-agents-email-list" aria-current={current('/lists/real-estate-agents-email-list')}>Real estate</a></li>
+                  <li><a href="/lists/construction-companies-email-list" aria-current={current('/lists/construction-companies-email-list')}>Construction</a></li>
+                  <li><a href="/lists/insurance-agents-email-list" aria-current={current('/lists/insurance-agents-email-list')}>Insurance</a></li>
+                  <li><a class="mega-all" href="/lists/by-industry" aria-current={current('/lists/by-industry')}>All industries <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <p class="mega-heading" id="mega-compare">Compare</p>
+                <ul aria-labelledby="mega-compare">
+                  <li><a href="/compare/apollo-alternatives" aria-current={current('/compare/apollo-alternatives')}>Apollo alternatives</a></li>
+                  <li><a href="/compare/zoominfo-alternatives" aria-current={current('/compare/zoominfo-alternatives')}>ZoomInfo alternatives</a></li>
+                  <li><a href="/compare/lusha-alternatives" aria-current={current('/compare/lusha-alternatives')}>Lusha alternatives</a></li>
+                  <li><a href="/compare/b2b-data-providers" aria-current={current('/compare/b2b-data-providers')}>B2B data providers</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <p class="mega-heading" id="mega-resources">Resources</p>
+                <ul aria-labelledby="mega-resources">
+                  <li><a href="/blog" aria-current={current('/blog')}>Blog</a></li>
+                  <li><a href="/samples" aria-current={current('/samples')}>Sample previews</a></li>
+                  <li><a href="/calculator">Lead cost calculator</a></li>
+                  <li><a href="/tools/cold-email-checker">Cold email checker</a></li>
+                  <li class="mega-login-fallback"><a href="https://app.cleanrowsdata.com/login">Client login</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="mega-feature">
+              <p class="mega-heading">PREVIEW OUR WORK</p>
+              <strong>See real rows before you buy</strong>
+              <p>Inspect masked emails, phone fields and job titles from real builds or request your own sample.</p>
+              <div class="mega-feature-actions">
+                <a class="button lime cta-primary" href="/free-sample">Free sample</a>
+                <a class="button cta-secondary" href="/samples">Sample previews</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
       <a href="/services/custom-lists" aria-current={current('/services/custom-lists')}>Services</a>
       <a href="/pricing" aria-current={current('/pricing')}>Pricing</a>
       <a href="/about" aria-current={current('/about')}>About</a>

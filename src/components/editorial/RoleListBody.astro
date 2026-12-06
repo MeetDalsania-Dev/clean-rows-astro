@@ -154,6 +154,11 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
       </table>
     </div>
     <p class="ed-note">{role.fields.notIncluded === "Not included: tech stack data, personal emails or consumer data." ? `Your ${niche} email list never includes tech stack data, personal emails or consumer data.` : role.fields.notIncluded}</p>
+    {role.sampleLink && (
+      <p class="ed-note">
+        <a class="ed-inline" href={role.sampleLink.href}>{role.sampleLink.text}</a>
+      </p>
+    )}
   </div>
 </section>
 

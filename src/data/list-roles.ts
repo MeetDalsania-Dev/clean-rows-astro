@@ -78,6 +78,8 @@ export interface RolePage {
   useCasesTable?: { intro: string; columns: string[]; rows: string[][]; notes: string[] };
   serviceSchema: Record<string, unknown>;
   related: [string, string, string][];
+  /** Optional link to the full masked sample modal on /samples. */
+  sampleLink?: { href: string; text: string };
   /** Breadcrumb hub, filled in from list-hubs.ts. */
   crumb?: [string, string];
 }
@@ -1445,6 +1447,10 @@ rolePages.push({
 rolePages.push({
   key: "law-firms",
   slug: "law-firms-email-list",
+  sampleLink: {
+    href: "/samples#law-firm-leaders",
+    text: "See masked law firm sample rows",
+  },
   meta: {
     title: "Lawyers Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -1949,6 +1955,10 @@ rolePages.push({
 rolePages.push({
   key: "notary-signing-agents",
   slug: "notary-signing-agents-email-list",
+  sampleLink: {
+    href: "/samples#notaries-signing-agents",
+    text: "See masked notary sample rows",
+  },
   meta: {
     title: "Notary Signing Agents Email List to Your Brief | Clean Rows",
     description:
@@ -2741,6 +2751,10 @@ rolePages.push({
 rolePages.push({
   key: "construction-companies",
   slug: "construction-companies-email-list",
+  sampleLink: {
+    href: "/samples#plumbing-company-owners",
+    text: "See masked plumbing and trades sample rows",
+  },
   meta: {
     title: "Construction Companies Email List to Your Brief | Clean Rows",
     description:
@@ -5988,6 +6002,10 @@ rolePages.push({
 rolePages.push({
   key: "business-owners",
   slug: "business-owners-email-list",
+  sampleLink: {
+    href: "/samples#plumbing-company-owners",
+    text: "See masked plumbing company sample rows",
+  },
   meta: {
     title: "Small Business Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -6924,6 +6942,10 @@ rolePages.push({
 rolePages.push({
   key: "ai-machine-learning-professionals",
   slug: "ai-machine-learning-professionals-email-list",
+  sampleLink: {
+    href: "/samples#ai-ml-professionals",
+    text: "See masked AI and ML sample rows",
+  },
   meta: {
     title: "AI and Machine Learning Professionals Email List",
     description:

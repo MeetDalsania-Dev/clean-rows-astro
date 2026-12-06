@@ -24,6 +24,7 @@ const company: Link[] = [
   ["/data-sources", "Data sources", "Where the data comes from and what verified means."],
   ["/pricing", "Pricing", "One time packages, led by 10,000 contacts for $199."],
   ["/free-sample", "Free sample", "Request a sample built to your ICP within 24 hours."],
+  ["/samples", "B2B lead list samples", "Masked sample previews built from real ICP briefs."],
   ["/services/custom-lists", "Custom list building service", "How a list is briefed, built, verified and delivered."],
   ["/buy-b2b-leads", "Buy B2B leads", "How to buy B2B leads and every list by role and industry."],
   ["/whats-in-the-file", "What's in the file", "The CSV field specification and column formats."],

@@ -1,0 +1,392 @@
+---
+import Layout from "../layouts/EditorialLayout.astro";
+import Hero from "../components/editorial/Hero.astro";
+import FAQ from "../components/editorial/FAQ.astro";
+import Related from "../components/editorial/Related.astro";
+import Contact from "../components/Contact.astro";
+import samplePreviews from "../data/sample-previews.json";
+
+const extrasBySlug: Record<string, string[]> = {
+  "ai-ml-professionals": ["Company size", "Industry"],
+  "law-firm-leaders": ["Practice areas", "Firm size"],
+  "plumbing-company-owners": ["Google rating"],
+  "notaries-signing-agents": ["Services"],
+};
+
+const sampleChips = (slug: string) => [
+  "Verified email",
+  "Mobile",
+  "Company phone",
+  "LinkedIn",
+  ...(extrasBySlug[slug] ?? []),
+];
+
+const faqs: [string, string][] = [
+  [
+    "Are these real B2B lead list samples?",
+    "Yes. These previews show actual contact structures built around real ICP briefs. Names, emails and phone numbers are masked to protect privacy while keeping the layout, job titles and company details visible.",
+  ],
+  [
+    "Why are parts of emails and phone numbers hidden?",
+    "Public previews mask personal identifiers to protect the contacts listed. When you request a free sample for your own brief, every field arrives in full so your team can check the fit and test outreach.",
+  ],
+  [
+    "What fields come in every finished list?",
+    "Standard columns cover first and last name, exact job title, company name, domain, verified business email, mobile where found, company HQ phone, personal and company LinkedIn URLs, company size, industry and location. Certain niches add extra fields such as practice areas, Google rating or services offered.",
+  ],
+  [
+    "Can I get a custom sample for my target audience?",
+    "Yes. Share your target roles, industries, company sizes and geographic markets through the request form below. We review your brief and send a custom sample matched to your ICP within 24 hours.",
+  ],
+];
+---
+
+<Layout
+  title="B2B Lead List Samples From Real Builds | Clean Rows"
+  description="Inspect real B2B lead list samples from our build desk. Check verified emails, phone fields and LinkedIn coverage before ordering your own sample."
+  label="Samples"
+  modified="2026-12-06"
+  faqs={faqs}
+>
+  <Hero
+    label="Samples"
+    title="B2B lead list samples from real builds"
+    accent="Inspect real fields first."
+    description="Browse B2B lead list samples built around real campaign briefs. Review job titles, verified business emails, phone numbers and industry fields before asking for your own sample."
+    cta="Get a free sample"
+    href="/free-sample"
+    secondary="Browse samples"
+    secondaryHref="#samples-grid"
+    note="Pay per list · Verified emails · No card required"
+    filePanel={{
+      fileName: "clean_rows_sample.csv",
+      subline: "Masked preview · Verified work emails",
+      rows: [
+        { initials: "AJ", title: "Senior Data & AI Consultant" },
+        { initials: "WW", title: "Managing Member, Law Firm" },
+        { initials: "JB", title: "CEO, Plumbing Company" },
+      ],
+      chips: ["Verified emails", "LinkedIn found"],
+    }}
+  />
+
+  <section class="ed-section" id="samples-grid" aria-labelledby="samples-grid-heading">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BUILD DESK PREVIEWS</p>
+          <h2 id="samples-grid-heading">B2B lead list samples across markets</h2>
+        </div>
+        <p>
+          Open any segment below to inspect the table in full width. Direct contact strings stay partly hidden while titles, companies and contact coverage stay clear.
+        </p>
+      </div>
+
+      <div class="ed-field-grid ed-sample-grid">
+        {samplePreviews.samples.map((sample) => (
+          <article class="ed-field-card ed-sample-card" id={sample.slug}>
+            <h3>{sample.title}</h3>
+            <p class="ed-sample-brief">{sample.brief}</p>
+            <div class="ed-filecard-chips ed-sample-chips" aria-label={`Fields included in ${sample.title}`}>
+              {sampleChips(sample.slug).map((chip) => (
+                <span>{chip}</span>
+              ))}
+            </div>
+            <div class="ed-sample-actions">
+              <button
+                type="button"
+                class="ed-button ed-primary ed-sample-open"
+                data-sample-open={sample.slug}
+                aria-haspopup="dialog"
+                aria-controls={`sample-dialog-${sample.slug}`}
+              >
+                Preview rows <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+
+    {samplePreviews.samples.map((sample) => (
+      <dialog
+        id={`sample-dialog-${sample.slug}`}
+        class="ed-sample-dialog"
+        closedby="any"
+        aria-labelledby={`sample-dialog-title-${sample.slug}`}
+        data-sample-dialog={sample.slug}
+      >
+        <div class="ed-dialog-head">
+          <div>
+            <p class="ed-kicker">MASKED BUILD PREVIEW</p>
+            <h2 id={`sample-dialog-title-${sample.slug}`}>{sample.title}</h2>
+            <p class="ed-dialog-brief">{sample.brief}</p>
+          </div>
+          <button
+            type="button"
+            class="ed-dialog-close"
+            data-sample-close
+            aria-label={`Close ${sample.title} preview`}
+            autofocus
+          >
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+
+        <div class="ed-dialog-body">
+          <p class="ed-scroll-hint" id={`sample-hint-${sample.slug}`}>
+            Swipe or scroll sideways to see every column.
+          </p>
+          <div
+            class="ed-table-scroll ed-table-light ed-dialog-table-wrap"
+            role="region"
+            aria-label={`${sample.title} preview table`}
+            aria-describedby={`sample-hint-${sample.slug}`}
+            tabindex="0"
+          >
+            <table class="ed-table ed-table-wrap ed-sample-table">
+              <thead>
+                <tr>
+                  {sample.columns.map(([, heading]) => (
+                    <th scope="col">{heading}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {sample.rows.map((row) => {
+                  const record = row as Record<string, string | boolean | null>;
+                  return (
+                    <tr>
+                      {sample.columns.map(([key]) => {
+                        const val = record[key];
+                        if (key === "name") {
+                          return <th scope="row">{val}</th>;
+                        }
+                        if (key === "email") {
+                          return (
+                            <td class="ed-cell-email">
+                              <span class="ed-masked-wrap">
+                                <svg class="ed-lock-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                  <rect x="3" y="11" width="18" height="11" rx="2" />
+                                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                                </svg>
+                                <span class="ed-masked-text">{val}</span>
+                                <span class="verified-badge">
+                                  <span aria-hidden="true">✓</span> {record.emailStatus || "Verified"}
+                                </span>
+                              </span>
+                            </td>
+                          );
+                        }
+                        if (key === "mobile" || key === "phone") {
+                          return (
+                            <td class="ed-cell-phone">
+                              {val ? (
+                                <span class="ed-masked-wrap">
+                                  <svg class="ed-lock-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                                  </svg>
+                                  <span class="ed-masked-text">{val}</span>
+                                </span>
+                              ) : (
+                                <span class="ed-cell-muted">Not found</span>
+                              )}
+                            </td>
+                          );
+                        }
+                        if (key === "linkedin") {
+                          return (
+                            <td class="ed-cell-linkedin">
+                              {val === true ? (
+                                <span class="ed-found-badge">
+                                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="20 6 9 17 4 12" />
+                                  </svg>
+                                  Found
+                                </span>
+                              ) : (
+                                <span class="ed-cell-muted">Not found</span>
+                              )}
+                            </td>
+                          );
+                        }
+                        return <td class={`ed-cell-${key}`}>{val ?? "Not found"}</td>;
+                      })}
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="ed-dialog-foot">
+          <p>
+            Contact details are partly hidden to protect the people in these lists. Your own sample shows every field in full.
+          </p>
+          <a class="ed-button ed-primary" href="/free-sample">
+            Get a sample built to your ICP <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </dialog>
+    ))}
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="samples-includes">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">STANDARD ON EVERY BUILD</p>
+          <h2 id="samples-includes">What every list includes</h2>
+        </div>
+        <p>
+          Every file follows the same verification and formatting checks before it reaches your inbox.
+        </p>
+      </div>
+      <div class="ed-strip" aria-label="What every list includes">
+        <div>
+          <span class="ed-strip-icon" aria-hidden="true">✓</span>
+          <div>
+            <strong>Verified work emails</strong>
+            <p>Checked through two separate verification tools</p>
+          </div>
+        </div>
+        <div>
+          <span class="ed-strip-icon" aria-hidden="true">✓</span>
+          <div>
+            <strong>Human quality review</strong>
+            <p>Titles, companies and formatting checked against your brief</p>
+          </div>
+        </div>
+        <div>
+          <span class="ed-strip-icon" aria-hidden="true">✓</span>
+          <div>
+            <strong>CSV or Google Sheet</strong>
+            <p>Delivered in the columns your import needs</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="Questions about Clean Rows samples" items={faqs} />
+
+  <Related
+    items={[
+      [
+        "/free-sample",
+        "Free sample",
+        "Request a full unmasked sample built to your brief.",
+      ],
+      [
+        "/whats-in-the-file",
+        "What's in the file",
+        "Review the standard column specification and formats.",
+      ],
+      [
+        "/pricing",
+        "Pricing",
+        "See one time packages with no seats or subscriptions.",
+      ],
+    ]}
+  />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Brief your own"
+    emphasis="free sample."
+    closing=""
+    description="Share your target roles, industries, company sizes and locations. We review your brief and send a sample built to fit your campaign."
+  />
+
+  <section class="ed-samples-removal" aria-label="Privacy removal request">
+    <div class="ed-wrap">
+      <p>
+        Want your details removed? Email{" "}
+        <a class="ed-inline" href="mailto:support@cleanrowsdata.com">support@cleanrowsdata.com</a>
+      </p>
+    </div>
+  </section>
+</Layout>
+
+<script is:inline>
+  (() => {
+    const dialogs = [...document.querySelectorAll('[data-sample-dialog]')];
+    if (!dialogs.length) return;
+    let activeInvoker = null;
+
+    function openDialog(slug, invoker) {
+      const dialog = document.querySelector('[data-sample-dialog="' + CSS.escape(slug) + '"]');
+      if (!dialog) return;
+      dialogs.forEach((d) => {
+        if (d.open && d !== dialog) d.close();
+      });
+      activeInvoker = invoker || document.querySelector('[data-sample-open="' + CSS.escape(slug) + '"]');
+      if (!dialog.open) dialog.showModal();
+      dialog.querySelector('.ed-dialog-close')?.focus();
+    }
+
+    document.querySelectorAll('[data-sample-open]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        openDialog(btn.dataset.sampleOpen, btn);
+      });
+    });
+
+    document.querySelectorAll('[data-sample-close]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        btn.closest('dialog')?.close();
+      });
+    });
+
+    dialogs.forEach((dialog) => {
+      dialog.addEventListener('close', () => {
+        const slug = dialog.dataset.sampleDialog;
+        if (location.hash === '#' + slug) {
+          history.replaceState(null, '', location.pathname + location.search);
+        }
+        const target = activeInvoker || document.querySelector('[data-sample-open="' + CSS.escape(slug) + '"]');
+        activeInvoker = null;
+        if (target && document.activeElement !== target) {
+          target.focus({ preventScroll: true });
+        }
+      });
+    });
+
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      const outside = (e, d) => {
+        const r = d.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      };
+      dialogs.forEach((d) => {
+        let pressedOutside = false;
+        d.addEventListener('pointerdown', (e) => {
+          pressedOutside = outside(e, d);
+        });
+        d.addEventListener('pointerup', (e) => {
+          if (pressedOutside && outside(e, d)) d.close();
+        });
+      });
+    }
+
+    function openFromHash() {
+      const slug = decodeURIComponent(location.hash.replace(/^#/, ''));
+      if (!slug) return;
+      const targetBtn = document.querySelector('[data-sample-open="' + CSS.escape(slug) + '"]');
+      if (targetBtn) {
+        targetBtn.closest('.ed-sample-card')?.scrollIntoView({ block: 'center', behavior: 'instant' });
+        openDialog(slug, targetBtn);
+      }
+    }
+
+    if (location.hash) {
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', openFromHash, { once: true });
+      } else {
+        openFromHash();
+      }
+    }
+    window.addEventListener('hashchange', openFromHash);
+  })();
+</script>
