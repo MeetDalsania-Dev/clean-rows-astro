@@ -316,10 +316,10 @@ html.cv-off main>section,html.cv-off main>.ed-section,html.cv-off .site-footer{c
 .mega-col li a:hover{background:#edf5ee;color:#006c48}
 .mega-col li a[aria-current="page"]{color:#006f4c;font-weight:600;text-decoration:underline;text-underline-offset:4px}
 .mega-col li a.mega-all{color:#006c48;font-weight:600;gap:6px;margin-top:4px}
-.mega-feature{background:#f5f9f6;border:1px solid #d6e0d4;border-radius:12px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
-.mega-feature strong{font-family:Manrope,"Manrope Fallback",Inter,"Inter Fallback",sans-serif;font-size:1.1875rem;font-weight:550;letter-spacing:-.03em;line-height:1.25;color:var(--ink)}
-.mega-feature p:not(.mega-heading){margin:0;font-size:.875rem;line-height:1.6;color:#4d6356}
-.mega-feature-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.mega-feature{background:#f5f9f6;border:1px solid #d6e0d4;border-radius:12px;padding:22px;display:flex;flex-direction:column;justify-content:flex-start;gap:0}
+.mega-feature strong{font-family:Manrope,"Manrope Fallback",Inter,"Inter Fallback",sans-serif;font-size:1.1875rem;font-weight:550;letter-spacing:-.03em;line-height:1.25;color:var(--ink);margin:0 0 8px}
+.mega-feature p:not(.mega-heading){margin:0 0 16px;font-size:.875rem;line-height:1.6;color:#4d6356}
+.mega-feature-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
 .mega-feature-actions .button{min-height:44px;padding:10px 14px;font-size:.875rem;font-weight:600;border-radius:8px;justify-content:center;gap:6px;flex:1 1 auto}
 .mega-feature-actions .cta-primary{background:#007f5b;border:1px solid #007f5b;color:#fff}
 .mega-feature-actions .cta-primary:hover{background:#006648;border-color:#006648}
@@ -334,8 +334,9 @@ html.cv-off main>section,html.cv-off main>.ed-section,html.cv-off .site-footer{c
 @media (min-width:801px) and (max-width:1100px){
   .nav-mega-trigger{font-size:.8125rem}
   .mega-inner{grid-template-columns:1fr;gap:20px}
-  .mega-feature{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px 24px}
+  .mega-feature{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 24px}
   .mega-feature .mega-heading,.mega-feature strong,.mega-feature p:not(.mega-heading){grid-column:1}
+  .mega-feature p:not(.mega-heading){margin:0}
   .mega-feature-actions{grid-column:2;grid-row:1 / 4;margin-top:0}
 }
 @media (max-width:800px){
