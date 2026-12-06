@@ -14,6 +14,47 @@ import TableSection from "./TableSection.astro";
 const { role } = Astro.props;
 const sampleVisible = role.sample.rows.length > 0;
 const tablesAt = (at: string) => (role.tableSections || []).filter((t) => t.at === at);
+const afterTitles = tablesAt("afterTitles");
+const afterExtra = tablesAt("afterExtra");
+const afterUseCases = tablesAt("afterUseCases");
+const extraBlocks = [
+  ...(role.extra ? [{ id: "role-extra", kicker: role.extra.kicker, heading: role.extra.heading, paragraphs: role.extra.paragraphs }] : []),
+  ...(role.extraSections ?? []),
+];
+const primaryExtra = extraBlocks[0];
+const moreExtra = extraBlocks.slice(1);
+let tintFlag = false;
+const nextTint = () => {
+  const value = tintFlag;
+  tintFlag = !tintFlag;
+  return value;
+};
+const tSample = sampleVisible ? nextTint() : false;
+const tFields = nextTint();
+const tPreview = role.preview ? nextTint() : false;
+const tTitles = nextTint();
+const tAfterTitles = afterTitles.map(() => nextTint());
+const tCount = nextTint();
+const tExtra = primaryExtra ? nextTint() : false;
+const tAfterExtra = afterExtra.map(() => nextTint());
+const tBriefProblems = role.briefProblems ? nextTint() : false;
+const tFilters = nextTint();
+const tBuilt = nextTint();
+const tPackages = nextTint();
+const tCost = role.costPerContact ? nextTint() : false;
+const tPrebuilt = nextTint();
+const tBuyers = nextTint();
+const tAfterUseCases = afterUseCases.map(() => nextTint());
+const tSources = nextTint();
+const tFaq = nextTint();
+const tClose = nextTint();
+const tRelated = nextTint();
+const planDataMap: Record<string, { badge: string; cta: string; value: string }> = {
+  Starter: { badge: "", cta: "Choose Starter", value: "1000" },
+  Growth: { badge: "Start here", cta: "Choose Growth", value: "10000" },
+  Scale: { badge: "SAVE 36%", cta: "Choose Scale", value: "50000" },
+  Enterprise: { badge: "TAILORED QUOTE", cta: "Request a quote", value: "100000+" },
+};
 // Say "no card, no call and no signup" once per page: the FAQ comes first, so the closing drops it.
 const NO_CARD = /no card, no call and no signup/i;
 const closingBody = role.faqs.some(([, a]) => NO_CARD.test(a))
@@ -79,7 +120,7 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
 />
 
 {sampleVisible && (
-  <section class="ed-section ed-tint" aria-labelledby="sample">
+  <section class:list={["ed-section", { "ed-tint": tSample }]} aria-labelledby="sample">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -111,7 +152,7 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </section>
 )}
 
-<section class="ed-section" aria-labelledby="role-fields">
+<section class:list={["ed-section", { "ed-tint": tFields }]} aria-labelledby="role-fields">
   <div class="ed-wrap">
     <div class="ed-section-head">
       <div>
@@ -163,10 +204,10 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
 </section>
 
 {role.preview && (
-  <MaskedRows id="role-preview" heading={role.preview.heading} fileName={role.preview.fileName} rows={role.preview.rows} intro={`Names and emails in these ${niche} rows are masked.`} />
+  <MaskedRows tint={tPreview} id="role-preview" heading={role.preview.heading} fileName={role.preview.fileName} rows={role.preview.rows} intro={`Names and emails in these ${niche} rows are masked.`} />
 )}
 
-<section class="ed-section ed-tint" aria-labelledby="role-titles">
+<section class:list={["ed-section", { "ed-tint": tTitles }]} aria-labelledby="role-titles">
   <div class="ed-wrap">
     <div class="ed-section-head">
       <div>
@@ -206,9 +247,9 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </div>
 </section>
 
-{tablesAt("afterTitles").map((t) => <TableSection {...t} />)}
+{afterTitles.map((t, i) => <TableSection {...t} tint={tAfterTitles[i]} />)}
 
-<section class="ed-section" aria-labelledby="role-count">
+<section class:list={["ed-section", { "ed-tint": tCount }]} aria-labelledby="role-count">
   <div class="ed-wrap ed-split">
     <div>
       <p class="ed-kicker">STRAIGHT ANSWER</p>
@@ -221,42 +262,34 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </div>
 </section>
 
-{role.extra && (
-  <section class="ed-section" aria-labelledby="role-extra">
+{primaryExtra && (
+  <section class:list={["ed-section", { "ed-tint": tExtra }]} aria-labelledby={primaryExtra.id}>
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">{role.extra.kicker}</p>
-        <h2 id="role-extra">{role.extra.heading}</h2>
+        <p class="ed-kicker">{primaryExtra.kicker}</p>
+        <h2 id={primaryExtra.id}>{primaryExtra.heading}</h2>
       </div>
       <div>
-        {role.extra.paragraphs.map((text) => (
+        {primaryExtra.paragraphs.map((text) => (
           <p><InlineLinks text={text} /></p>
+        ))}
+        {moreExtra.map((section) => (
+          <>
+            <h3 class="ed-subhead" id={section.id}>{section.heading}</h3>
+            {section.paragraphs.map((text) => (
+              <p><InlineLinks text={text} /></p>
+            ))}
+          </>
         ))}
       </div>
     </div>
   </section>
 )}
 
-{(role.extraSections ?? []).map((section) => (
-  <section class="ed-section" aria-labelledby={section.id}>
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">{section.kicker}</p>
-        <h2 id={section.id}>{section.heading}</h2>
-      </div>
-      <div>
-        {section.paragraphs.map((text) => (
-          <p><InlineLinks text={text} /></p>
-        ))}
-      </div>
-    </div>
-  </section>
-))}
-
-{tablesAt("afterExtra").map((t) => <TableSection {...t} />)}
+{afterExtra.map((t, i) => <TableSection {...t} tint={tAfterExtra[i]} />)}
 
 {role.briefProblems && (
-  <section class="ed-section" aria-labelledby="role-brief-problems">
+  <section class:list={["ed-section", { "ed-tint": tBriefProblems }]} aria-labelledby="role-brief-problems">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -288,7 +321,7 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </section>
 )}
 
-<section class="ed-section ed-tint" aria-labelledby="role-filters">
+<section class:list={["ed-section", { "ed-tint": tFilters }]} aria-labelledby="role-filters">
   <div class="ed-wrap">
     <div class="ed-section-head">
       <div>
@@ -319,7 +352,7 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </div>
 </section>
 
-<section class="ed-section" aria-labelledby="role-built">
+<section class:list={["ed-section", { "ed-tint": tBuilt }]} aria-labelledby="role-built">
   <div class="ed-wrap ed-split">
     <div>
       <p class="ed-kicker">HOW IT IS BUILT</p>
@@ -331,7 +364,7 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </div>
 </section>
 
-<section class="ed-section ed-tint" aria-labelledby="packages">
+<section class:list={["ed-section", { "ed-tint": tPackages }]} aria-labelledby="packages">
   <div class="ed-wrap">
     <div class="ed-section-head">
       <div>
@@ -341,17 +374,26 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
       <p>{role.packages.lead}</p>
     </div>
     <div class="ed-plan-cards">
-      {role.packages.rows.map(([name, leads, price, rate, delivery]) => (
-        <article class:list={{ "ed-plan-growth": name === "Growth" }}>
-          <h3>{name}</h3>
-          <strong>{price}</strong>
-          <p>{leads} contacts</p>
-          <p class="ed-plan-rate">{rate}</p>
-          <p class="ed-plan-rate">Delivery {delivery.charAt(0).toLowerCase() + delivery.slice(1)}</p>
-        </article>
-      ))}
+      {role.packages.rows.map(([name, leads, price, rate, delivery]) => {
+        const meta = planDataMap[name] ?? { badge: "", cta: `Choose ${name}`, value: "10000" };
+        const deliveryLine = `Delivery ${delivery.charAt(0).toLowerCase() + delivery.slice(1)}`;
+        return (
+          <article class:list={{ "ed-plan-growth": name === "Growth" }}>
+            <div class="ed-plan-head">
+              <h3>{name}</h3>
+              {meta.badge && <span class="ed-plan-badge">{meta.badge}</span>}
+            </div>
+            <p class="ed-plan-diff"><strong>{leads} contacts · {deliveryLine}</strong></p>
+            <strong>{price}</strong>
+            <p class="ed-plan-rate">{rate}</p>
+            <a class="ed-plan-btn" href="#contact" data-plan={meta.value}>
+              {meta.cta} <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        );
+      })}
     </div>
-    <a class="ed-button ed-primary" href="#contact">
+    <a class="ed-button ed-primary" data-sample href="#contact">
       {role.packages.cta}
       <span aria-hidden="true">↗</span>
     </a>
@@ -359,7 +401,7 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
 </section>
 
 {role.costPerContact && (
-  <section class="ed-section" aria-labelledby="role-cost">
+  <section class:list={["ed-section", { "ed-tint": tCost }]} aria-labelledby="role-cost">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -395,7 +437,7 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </section>
 )}
 
-<section class="ed-section" aria-labelledby="role-prebuilt">
+<section class:list={["ed-section", { "ed-tint": tPrebuilt }]} aria-labelledby="role-prebuilt">
   <div class="ed-wrap ed-split">
     <div>
       <p class="ed-kicker">TWO WAYS TO BUY</p>
@@ -403,27 +445,19 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
     </div>
     <div>
       <p><InlineLinks text={role.prebuilt.close} /></p>
+      {role.whereToGet && (
+        <>
+          <h3 class="ed-subhead" id="role-where">{role.whereToGet.heading}</h3>
+          {role.whereToGet.paragraphs.map((text) => (
+            <p><InlineLinks text={text} /></p>
+          ))}
+        </>
+      )}
     </div>
   </div>
 </section>
 
-{role.whereToGet && (
-  <section class="ed-section" aria-labelledby="role-where">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">WHERE TO BUY</p>
-        <h2 id="role-where">{role.whereToGet.heading}</h2>
-      </div>
-      <div>
-        {role.whereToGet.paragraphs.map((text) => (
-          <p><InlineLinks text={text} /></p>
-        ))}
-      </div>
-    </div>
-  </section>
-)}
-
-<section class="ed-section ed-tint" aria-labelledby="role-buyers">
+<section class:list={["ed-section", { "ed-tint": tBuyers }]} aria-labelledby="role-buyers">
   <div class="ed-wrap">
     <div class="ed-section-head">
       <div>
@@ -488,9 +522,9 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </div>
 </section>
 
-{tablesAt("afterUseCases").map((t) => <TableSection {...t} />)}
+{afterUseCases.map((t, i) => <TableSection {...t} tint={tAfterUseCases[i]} />)}
 
-<section class="ed-section" aria-labelledby="role-sources">
+<section class:list={["ed-section", { "ed-tint": tSources }]} aria-labelledby="role-sources">
   <div class="ed-wrap ed-split">
     <div>
       <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
@@ -502,9 +536,9 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </div>
 </section>
 
-<FAQ title={`${role.meta.label} FAQ`} items={role.faqs} />
+<FAQ tint={tFaq} title={`${role.meta.label} FAQ`} items={role.faqs} />
 
-<section class="ed-section ed-tint" id="close-band" aria-labelledby="role-close">
+<section class:list={["ed-section", { "ed-tint": tClose }]} id="close-band" aria-labelledby="role-close">
   <div class="ed-wrap">
     <div class="ed-section-head">
       <div>
@@ -523,7 +557,7 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </div>
 </section>
 
-<Related items={role.related} />
+<Related tint={tRelated} items={role.related} />
 <Contact
   sampleOnly
   team="Other"

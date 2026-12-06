@@ -1,13 +1,10 @@
 ---
-import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { organizationNode, personNode } from '../data/entity';
 import { getPosts } from '../lib/blog';
+import { asset } from '../lib/asset';
 import Clarity from '../components/Clarity.astro';
-// Cache-busting URL for a file in public/: the query is a hash of its contents,
-// so long-lived caching is safe and no version number has to be bumped by hand.
-const asset = (path: string) => path + '?v=' + createHash('sha1').update(readFileSync(join(process.cwd(), 'public', path))).digest('hex').slice(0, 10);
 const { title, description, editorial = false, schema = [], planHref, bodyClass, mainClass, scripts = editorial ? 'editorial' : 'home', noindex = false, sampleHref, ogType = 'website', ogImage } = Astro.props;
 const hasBlog = (await getPosts()).length > 0;
 const origin = Astro.site || new URL('https://www.cleanrowsdata.com');

@@ -2,5 +2,36 @@ User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /md/
+Disallow: /v2
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /md/
+Disallow: /v2
+
+User-agent: GPTBot
+Allow: /
+Disallow: /md/
+Disallow: /v2
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /md/
+Disallow: /v2
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /md/
+Disallow: /v2
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /md/
+Disallow: /v2
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /md/
+Disallow: /v2
 
 Sitemap: https://www.cleanrowsdata.com/sitemap.xml

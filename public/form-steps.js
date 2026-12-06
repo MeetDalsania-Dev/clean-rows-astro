@@ -15,6 +15,70 @@
   const finalNote = note.textContent;
   let current = 1;
 
+  function errorNode(field) {
+    const id = 'err-' + (field.name || field.id || 'field');
+    let node = form.querySelector('#' + CSS.escape(id));
+    if (!node) {
+      node = document.createElement('span');
+      node.id = id;
+      node.className = 'field-error';
+      node.setAttribute('aria-live', 'polite');
+      field.insertAdjacentElement('afterend', node);
+      const described = (field.getAttribute('aria-describedby') || '').split(/\s+/).filter(Boolean);
+      if (!described.includes(id)) {
+        described.push(id);
+        field.setAttribute('aria-describedby', described.join(' '));
+      }
+    }
+    return node;
+  }
+
+  function clearError(field) {
+    field.removeAttribute('aria-invalid');
+    const id = 'err-' + (field.name || field.id || 'field');
+    const node = form.querySelector('#' + CSS.escape(id));
+    if (node) node.textContent = '';
+  }
+
+  function clearAllErrors(scope = form) {
+    scope.querySelectorAll('[aria-invalid]').forEach((f) => f.removeAttribute('aria-invalid'));
+    scope.querySelectorAll('.field-error').forEach((n) => { n.textContent = ''; });
+  }
+
+  function getFieldError(field) {
+    if (!field.willValidate) return '';
+    if (field.validity.valueMissing) {
+      if (field.name === 'name') return 'Enter your name.';
+      if (field.name === 'email') return 'Enter your work email address.';
+      if (field.name === 'icp') return 'Describe the roles, industries and locations you want.';
+      return field.validationMessage || 'Complete this required field.';
+    }
+    if (field.name === 'email') {
+      if (!field.checkValidity()) {
+        return 'Enter a valid work email with a domain, such as you@company.com.';
+      }
+      const volume = (form.querySelector('[name="volume"]')?.value || '100').trim();
+      if (volume === '100' && window.CleanRowsIsPersonalEmail?.(field.value)) {
+        return 'The free sample needs a work email, such as you@yourcompany.com.';
+      }
+    }
+    if (!field.checkValidity()) {
+      return field.validationMessage || 'Check this field.';
+    }
+    return '';
+  }
+
+  function checkField(field) {
+    const message = getFieldError(field);
+    if (message) {
+      field.setAttribute('aria-invalid', 'true');
+      errorNode(field).textContent = message;
+      return false;
+    }
+    clearError(field);
+    return true;
+  }
+
   function show(step, focus = true) {
     current = step;
     // Hidden fields remain enabled so FormData includes values from both steps.
@@ -43,13 +107,17 @@
   }
 
   function validate(scope) {
-    const invalid = [...scope.querySelectorAll('input, textarea, select')]
-      .find(field => field.willValidate && !field.checkValidity());
-    if (!invalid) return true;
-    const panel = invalid.closest('[data-form-step]');
+    const fields = [...scope.querySelectorAll('input, textarea, select')].filter((f) => f.willValidate);
+    let firstInvalid = null;
+    for (const field of fields) {
+      if (!checkField(field) && !firstInvalid) firstInvalid = field;
+    }
+    if (!firstInvalid) return true;
+    const panel = firstInvalid.closest('[data-form-step]');
     if (panel && Number(panel.dataset.formStep) !== current) show(Number(panel.dataset.formStep), false);
-    invalid.setAttribute('aria-invalid', 'true');
-    invalid.reportValidity();
+    const err = form.querySelector('#err-' + CSS.escape(firstInvalid.name || firstInvalid.id || 'field'));
+    if (err?.textContent) announcement.textContent = err.textContent;
+    firstInvalid.focus({ preventScroll: true });
     return false;
   }
 
@@ -59,7 +127,15 @@
   next.addEventListener('click', advance);
   back.addEventListener('click', () => { if (!submit.disabled) show(1); });
   form.addEventListener('input', event => {
-    if (event.target.hasAttribute('aria-invalid') && event.target.validity.valid) event.target.removeAttribute('aria-invalid');
+    const field = event.target;
+    if (field && field.hasAttribute && field.hasAttribute('aria-invalid')) checkField(field);
+  });
+  form.addEventListener('change', event => {
+    const field = event.target;
+    if (field && field.name === 'volume') {
+      const email = form.querySelector('[name="email"]');
+      if (email && email.hasAttribute('aria-invalid')) checkField(email);
+    }
   });
   // Validate the appropriate panel before native validation tries to focus a hidden field.
   // Capture prevents the existing Home/editorial submit handlers sending on step one.
@@ -77,7 +153,7 @@
     }
   }, true);
   form.addEventListener('reset', () => {
-    form.querySelectorAll('[aria-invalid]').forEach(field => field.removeAttribute('aria-invalid'));
+    clearAllErrors(form);
     announcement.textContent = '';
     show(1, false);
   });
@@ -86,5 +162,5 @@
 
   progress.hidden = false;
   show(1, false);
-  window.CleanRowsFormSteps = { show };
+  window.CleanRowsFormSteps = { show, validate, clearErrors: clearAllErrors };
 })();

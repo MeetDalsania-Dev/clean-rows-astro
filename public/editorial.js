@@ -9,6 +9,7 @@
   const form = document.querySelector("#lead-form");
   if (!form) return;
   const volume = form.querySelector('[name="volume"]');
+  const leadsInput = form.querySelector('input[name="leads"]');
   const heading = form.querySelector("#request-heading");
   const status = form.querySelector("#form-status");
   const selection = document.createElement("p");
@@ -25,21 +26,55 @@
     "100000+": "Enterprise: 100,000+ leads, custom quote",
     "Recurring monthly": "Recurring monthly delivery, scope to be agreed",
   };
+  let customVolumeNote = "";
+
+  function prefillVolumeFromUrl() {
+    const raw = new URLSearchParams(location.search).get("volume");
+    if (!raw || !volume) return;
+    const trimmed = raw.trim();
+    if (["100", "1000", "10000", "50000", "100000+"].includes(trimmed)) {
+      volume.value = trimmed;
+      return;
+    }
+    const num = parseInt(trimmed.replace(/\D/g, ""), 10);
+    if (!Number.isFinite(num) || num <= 0) return;
+    if (num >= 100000) {
+      if (volume.tagName === "SELECT") {
+        volume.value = "100000+";
+        customVolumeNote =
+          num > 100000
+            ? `Enterprise: ${num.toLocaleString("en-US")} leads, custom quote`
+            : "";
+      } else {
+        volume.value = num === 100000 ? "100000+" : String(num);
+        customVolumeNote = `${num.toLocaleString("en-US")} leads, custom quote`;
+      }
+      return;
+    }
+    if (volume.tagName === "SELECT" && leadsInput) {
+      volume.value = "custom";
+      leadsInput.value = num.toLocaleString("en-US");
+      leadsInput.dispatchEvent(new Event("input", { bubbles: true }));
+      volume.dispatchEvent(new Event("change", { bubbles: true }));
+    } else {
+      volume.value = String(num);
+      customVolumeNote = `${num.toLocaleString("en-US")} leads`;
+    }
+  }
+
   function updateSelection() {
     heading.textContent =
       volume.value === "100"
         ? "Your free sample is on us."
         : "Let’s scope your order.";
     selection.textContent =
-      "Selected: " + (plans[volume.value] || volume.value);
+      "Selected: " + (customVolumeNote || plans[volume.value] || `${volume.value} leads`);
     status.replaceChildren();
   }
   // After a successful request, a plan or sample button reopens the form first.
   function reopenRequest() {
     if (form.classList.contains("is-sent")) window.CleanRowsSuccess?.reset(form);
   }
-  // Pricing page conversion events. Fire only on /pricing so other editorial
-  // pages keep their existing behavior; gtag is already consent-gated upstream.
   const isPricing = pagePath === "/pricing";
   const packageNames = {
     "1000": "starter",
@@ -53,6 +88,7 @@
   document.querySelectorAll("[data-plan]").forEach((link) => {
     link.addEventListener("click", () => {
       reopenRequest();
+      customVolumeNote = "";
       volume.value = link.dataset.plan;
       window.CleanRowsFormSteps?.show(1, false);
       updateSelection();
@@ -66,16 +102,20 @@
     .forEach((link) => {
       link.addEventListener("click", () => {
         reopenRequest();
+        customVolumeNote = "";
         volume.value = "100";
         window.CleanRowsFormSteps?.show(1, false);
         updateSelection();
         if (isPricing) track("cta_free_sample");
       });
     });
-  volume.addEventListener("change", updateSelection);
+  volume.addEventListener("change", () => {
+    customVolumeNote = "";
+    updateSelection();
+  });
+  prefillVolumeFromUrl();
   updateSelection();
-  
-  // Copy campaign attribution into the hidden fields, as app.js does on Home.
+
   function fillAttribution() {
     const tracking = window.CleanRowsTracking;
     if (!tracking) return;
@@ -85,11 +125,17 @@
     }
   }
 
-  form.addEventListener("reset", () => setTimeout(updateSelection));
+  form.addEventListener("reset", () => {
+    customVolumeNote = "";
+    setTimeout(updateSelection);
+  });
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
-    if (!form.reportValidity() || form.elements.namedItem("bot-field").value) return;
+    const valid = window.CleanRowsFormSteps?.validate
+      ? window.CleanRowsFormSteps.validate(form)
+      : form.reportValidity();
+    if (!valid || form.elements.namedItem("bot-field").value) return;
 
     fillAttribution();
     const submitBtn = form.querySelector('button[type="submit"]');
@@ -114,7 +160,6 @@
       form.reset();
     } catch (e) {
       console.error(e);
-      // Keep what the visitor typed so they can retry.
       const message = document.createElement("p");
       message.textContent = window.CleanRowsSubmitError
         ? window.CleanRowsSubmitError(e)

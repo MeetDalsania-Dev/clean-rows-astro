@@ -42,7 +42,29 @@ export const organizationNode = {
     caption: "Clean Rows",
   },
   image: { "@id": `${SITE}/#logo` },
+  description:
+    "Clean Rows builds verified B2B prospect lists fresh to the buyer's ICP from public B2B sources, paid once per list with no subscriptions or seat fees.",
+  knowsAbout: [
+    "B2B lead list building",
+    "Custom prospect research",
+    "Business email verification",
+    "Account based prospecting data",
+  ],
   email: "sales@cleanrowsdata.com",
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      email: "sales@cleanrowsdata.com",
+      availableLanguage: "English",
+    },
+    {
+      "@type": "ContactPoint",
+      contactType: "customer support",
+      email: "support@cleanrowsdata.com",
+      availableLanguage: "English",
+    },
+  ],
   founder: personRef,
   foundingDate: "2026",
   sameAs: ORG_SAME_AS,

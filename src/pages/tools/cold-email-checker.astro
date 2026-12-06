@@ -1,7 +1,11 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { asset } from '../../lib/asset';
+import { orgRef } from '../../data/entity';
 const origin = Astro.site || new URL('https://www.cleanrowsdata.com');
 const toolUrl = new URL('/tools/cold-email-checker', origin).href;
+const toolTitle = 'Email Spam Checker: Free Cold Email Test | Clean Rows';
+const toolDesc = 'A free email spam checker for cold emails: paste your copy for a score out of 100 from 19 checks, with specific fixes. A quick email spam test, no signup.';
 const helpFaqs = [
   [
     'Is this a real spam filter score?',
@@ -44,16 +48,50 @@ const faqSchema = {
     acceptedAnswer: { '@type': 'Answer', text },
   })),
 };
+const pageSchema = {
+  '@type': 'WebPage',
+  '@id': `${toolUrl}#webpage`,
+  url: toolUrl,
+  name: toolTitle,
+  description: toolDesc,
+  isPartOf: { '@id': new URL('/#website', origin).href },
+  mainEntity: { '@id': `${toolUrl}#app` },
+  publisher: orgRef,
+};
+const breadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: origin.href },
+    { '@type': 'ListItem', position: 2, name: 'Cold email spam checker', item: toolUrl },
+  ],
+};
+const appSchema = {
+  '@type': 'WebApplication',
+  '@id': `${toolUrl}#app`,
+  name: 'Clean Rows Email Spam Checker',
+  description: toolDesc,
+  url: toolUrl,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any',
+  browserRequirements: 'Requires JavaScript',
+  isAccessibleForFree: true,
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'USD',
+  },
+  provider: orgRef,
+};
 ---
 
 <BaseLayout
   bodyClass="tools-page"
   scripts="none"
-  title="Email Spam Checker: Free Cold Email Test | Clean Rows"
-  description="A free email spam checker for cold emails: paste your copy for a score out of 100 from 19 checks, with specific fixes. A quick email spam test, no signup."
-  schema={[faqSchema]}
+  title={toolTitle}
+  description={toolDesc}
+  schema={[pageSchema, breadcrumbSchema, appSchema, faqSchema]}
 >
-<link rel="stylesheet" href="/tools.css">
+<link slot="head" rel="stylesheet" href={asset('/tools.css')} />
 
 <!-- HERO -->
 <section class="tool-hero" id="top">
@@ -117,7 +155,7 @@ const faqSchema = {
           <div id="positive-list"><p class="tool-no-warnings">-</p></div>
         </div>
         <div class="tool-results-cta">
-          <a href="/#contact" data-sample>Get a clean, verified email list</a>
+          <a href="/#contact" data-sample class="tool-btn-primary">Get a clean, verified email list</a>
           <p>Great outreach needs clean data. Our free sample comes with verified business emails, so your good email actually lands in the inbox.</p>
         </div>
       </div>
@@ -340,11 +378,4 @@ const faqSchema = {
 </section>
 </BaseLayout>
 
-<script>
-  // Load the checker logic
-  window.addEventListener('DOMContentLoaded', function () {
-    var s = document.createElement('script');
-    s.src = '/cold-email-checker.js';
-    document.head.appendChild(s);
-  });
-</script>
+<script is:inline defer src={asset('/cold-email-checker.js')}></script>

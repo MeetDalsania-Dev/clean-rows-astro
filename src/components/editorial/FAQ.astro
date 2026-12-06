@@ -1,9 +1,9 @@
 ---
 import InlineLinks from "./InlineLinks.astro";
-const { title = "A few things worth knowing.", items } = Astro.props;
+const { title = "A few things worth knowing.", items, tint = false } = Astro.props;
 ---
 
-<section class="ed-section ed-faq" id="questions">
+<section class:list={["ed-section ed-faq", { "ed-tint": tint }]} id="questions">
   <div class="ed-wrap ed-split">
     <div>
       <p class="ed-kicker">STRAIGHT ANSWERS</p>

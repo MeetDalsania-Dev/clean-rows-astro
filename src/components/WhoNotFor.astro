@@ -38,7 +38,6 @@
     <span class="wnf-check" aria-hidden="true"><svg focusable="false" width="22" height="22" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     <p class="wnf-kept-k wnf-f">What stays on the list</p>
     <p class="wnf-kept-t wnf-f">High ticket, targeted B2B outreach, built fresh to order and human verified.</p>
-    <a class="button lime cta-primary wnf-cta" data-sample href="#contact">Get 100 free leads <span aria-hidden="true">↗︎</span></a>
   </div>
 </section>
 
@@ -66,13 +65,13 @@
 .wnf-h{display:grid;grid-template-columns:auto auto 1fr;gap:14px 8px;justify-items:start}
 /* small caps: h3 name stays sentence case */
 .wnf-k,.wnf-kept-k{font:600 16.4px/1 var(--wm);font-variant-caps:all-small-caps;letter-spacing:.085em;color:var(--muted)}
-.wnf-label{grid-area:2/1/auto/-1;position:relative;margin-left:-.38em;font-size:clamp(28px,3.3vw,48px);line-height:1.08;letter-spacing:-.045em}
+.wnf-label{grid-area:2/1/auto/-1;position:relative;margin-left:-.38em;font-size:clamp(28px,3.3vw,48px);line-height:1.08;letter-spacing:-.035em}
 .wnf-q{color:var(--muted)}
 .wnf-label::after{position:absolute;left:-.04em;right:-.04em;top:55%;height:max(2px,.06em);border-radius:2px;background:#c4694f}
 .wnf-body{margin:0;padding-left:32px;border-left:1px solid var(--line);line-height:1.75;color:var(--muted);text-wrap:pretty}
 .wnf-verdict{display:block;margin-top:16px;padding-left:34px;text-indent:-34px;font:550 19px/1.4 var(--wh);letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
 .wnf-verdict::before{display:inline-block;width:22px;height:2px;margin-right:12px;vertical-align:.32em;background:var(--green)}
-.wnf-kept{position:relative;isolation:isolate;display:grid;grid-template-columns:115px 1fr auto;grid-template-areas:"c k a" "c t a";gap:8px 48px;align-items:center;margin-top:32px;padding:28px 32px;border:1px solid #bfe8cf;border-radius:14px}
+.wnf-kept{position:relative;isolation:isolate;display:grid;grid-template-columns:115px 1fr;grid-template-areas:"c k" "c t";gap:8px 48px;align-items:center;margin-top:32px;padding:28px 32px;border:1px solid #bfe8cf;border-radius:14px}
 .wnf-kept::before{position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--mint)}
 .wnf-check{grid-area:c;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--green);color:#fff}
 .wnf-kept-k{grid-area:k;align-self:end;margin:0;color:#2f5a45}
@@ -87,7 +86,7 @@
 .wnf-num{grid-row:span 2;font-size:68px}
 .wnf-label{font-size:clamp(30px,4.6vw,44px)}
 .wnf-body{max-width:62ch;padding:0;border:0}
-.wnf-kept{grid-template-columns:64px 1fr;grid-template-areas:"c k" "c t" ". a";column-gap:28px;padding:24px}
+.wnf-kept{grid-template-columns:64px 1fr;grid-template-areas:"c k" "c t";column-gap:28px;padding:24px}
 .wnf-check{width:44px;height:44px}
 .wnf-cta{justify-self:start;margin-top:12px}
 }
@@ -101,7 +100,7 @@
 .wnf-label{font-size:clamp(24px,7.6vw,32px)}
 .wnf-body{margin-top:16px;line-height:1.7}
 .wnf-verdict{margin-top:14px;font-size:17.5px}
-.wnf-kept{grid-template-columns:40px 1fr;grid-template-areas:"c k" "t t" "a a";column-gap:16px;align-items:start;margin-top:24px;padding:20px}
+.wnf-kept{grid-template-columns:40px 1fr;grid-template-areas:"c k" "t t";column-gap:16px;align-items:start;margin-top:24px;padding:20px}
 .wnf-kept-k{align-self:center}
 .wnf-check{width:40px;height:40px}
 .wnf-kept-t{font-size:20px;line-height:1.3}

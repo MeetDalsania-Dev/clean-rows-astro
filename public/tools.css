@@ -54,7 +54,7 @@ body.tools-page {
   font-family: Manrope, "Manrope Fallback", Inter, sans-serif;
   font-size: clamp(42px, 5.5vw, 72px);
   font-weight: 550;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
   line-height: 1.04;
   color: var(--ink);
   margin: 0 0 20px;
@@ -555,17 +555,26 @@ body.tools-page {
 .tool-results-cta a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
+  min-height: 48px;
+  width: 100%;
+  margin: 0 0 10px;
+  padding: 13px 22px;
+  background: var(--green);
+  border: 1px solid var(--green);
+  border-radius: 9px;
   font-size: 0.9375rem;
   font-weight: 600;
-  color: var(--green);
-  margin-bottom: 8px;
-  transition: gap 0.2s;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
 }
 
 .tool-results-cta a:hover {
-  gap: 14px;
-  text-decoration: underline;
+  background: #006648;
+  border-color: #006648;
+  transform: translateY(-1px);
 }
 
 .tool-results-cta p {
@@ -587,7 +596,7 @@ body.tools-page {
   font-family: Manrope, "Manrope Fallback", Inter, sans-serif;
   font-size: clamp(26px, 3.5vw, 44px);
   font-weight: 550;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
   color: var(--ink);
   margin: 0 0 36px;
 }
@@ -666,7 +675,7 @@ body.tools-page {
   font-family: Manrope, "Manrope Fallback", Inter, sans-serif;
   font-size: clamp(28px, 4vw, 44px);
   font-weight: 550;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
   color: #fff;
   margin: 0 0 12px;
 }
@@ -724,15 +733,7 @@ body.tools-page {
   border-color: var(--mint);
 }
 
-/* ── Suppress site-wide chrome on tools page ───────────────── */
-body.tools-page .site-footer {
-  display: none;
-}
-
-body.tools-page .cookie-banner {
-  display: none;
-}
-
+/* Keep footer and cookie consent visible on tools pages. */
 body.tools-page #reading-progress {
   display: none;
 }
@@ -755,7 +756,7 @@ body.tools-page #reading-progress {
   font-family: Manrope, "Manrope Fallback", Inter, sans-serif;
   font-size: clamp(26px, 3.5vw, 44px);
   font-weight: 550;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
   color: var(--ink);
   margin: 0 0 18px;
   text-align: center;

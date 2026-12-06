@@ -137,6 +137,7 @@
     const domain = String(email || '').trim().toLowerCase().split('@')[1] || '';
     return PERSONAL.has(domain) || /^(yahoo|ymail|hotmail|outlook|live|windowslive|msn|aol|gmx|yandex|rocketmail|protonmail)\.[a-z.]+$/.test(domain);
   };
+  window.CleanRowsIsPersonalEmail = isPersonalEmail;
 
   window.CleanRowsSubmit = async (form, formData) => {
     if (formData.get('volume') === 'custom' && window.CleanRowsCustomLeads?.price(formData.get('leads')) == null) {

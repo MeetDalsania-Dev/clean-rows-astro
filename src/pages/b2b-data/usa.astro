@@ -85,6 +85,17 @@ const origin = Astro.site || new URL("https://www.cleanrowsdata.com");
 const url = new URL(Astro.url.pathname.replace(/\/$/, "") || "/", origin).href;
 const schema = [
   {
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: "USA Business Email List by State and NAICS | Clean Rows",
+    description:
+      "A USA business email list built to your brief by state, metro area, NAICS or SIC code and job title. US B2B data with verified emails: $199 per 10,000.",
+    isPartOf: { "@id": new URL("/#website", origin).href },
+    mainEntity: { "@id": new URL("/#usa-service", origin).href },
+    publisher: { "@id": new URL("/#organization", origin).href },
+  },
+  {
     "@type": "Service",
     "@id": new URL("/#usa-service", origin).href,
     name: "USA business email lists",

@@ -308,7 +308,7 @@ rolePages.push({
     "heading": "VP email list or chief sales officer email list",
     "paragraphs": [
       "A VP email list can cover any function, so start with the one that owns your buyer's budget. For sales tools and services that is the VP of Sales. At larger companies the chief sales officer or Chief Revenue Officer sits above them.",
-      "Tell us the titles you want in the brief. A chief sales officer email list for enterprise accounts and a VP of Sales list for mid market software companies can come from the same brief with different title maps. If your buyer sits elsewhere in the company, see the [CEO email list](/lists/ceo-email-list) or the [CFO email list](/lists/cfo-email-list).",
+      "Tell us the titles you want in the brief. A [chief sales officer email list](/lists/cso-email-list) for enterprise accounts and a VP of Sales list for mid market software companies can come from the same brief with different title maps. If your buyer sits elsewhere in the company, see the [CEO email list](/lists/ceo-email-list) or the [CFO email list](/lists/cfo-email-list).",
       "Package prices are on the [B2B lead list pricing page](/pricing). Or start with a free sample built to your brief."
     ]
   },
@@ -1183,7 +1183,7 @@ rolePages.push({
   closing: {
     heading: "Get a CTO sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the whole IT buying group? See the [IT decision makers email list](/lists/it-decision-makers-email-list). Selling to the engineers on their team? See the [software engineers email list](/lists/software-engineers-email-list). Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
+    crossLink: "Selling to the whole IT buying group? See the [IT decision makers email list](/lists/it-decision-makers-email-list). Selling to data and analytics leaders too? See the [CDO email list](/lists/cdo-email-list). Selling to the engineers on their team? See the [software engineers email list](/lists/software-engineers-email-list). Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists).",
   },
   preview: {
     "heading": "How a CTO list row is laid out",
@@ -1405,7 +1405,7 @@ rolePages.push({
   closing: {
     heading: "Get a CIO sample built to your brief",
     body: "Send the IT titles, industries, company size and locations you want. We deliver a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to engineering leaders as well? See the [CTO email list](/lists/cto-email-list). Need finance sign off too? See the [CFO email list](/lists/cfo-email-list).",
+    crossLink: "Selling to engineering leaders as well? See the [CTO email list](/lists/cto-email-list). Need security or data leaders too? See the [CSO email list](/lists/cso-email-list) or the [CDO email list](/lists/cdo-email-list). Need finance sign off too? See the [CFO email list](/lists/cfo-email-list).",
   },
   preview: {
     heading: "How a CIO list row is laid out",
@@ -2334,7 +2334,7 @@ rolePages.push({
     ],
     notes: [
       "Every row is an agent or broker at their work address. The real estate agents email list holds no personal emails.",
-      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
+      "See [lead lists for SaaS sales teams](/for/saas), [B2B lead lists for agencies](/for/agencies) or the [architects email list](/lists/architects-email-list).",
     ],
   },
   serviceSchema: serviceSchema(
@@ -2875,7 +2875,7 @@ rolePages.push({
   closing: {
     heading: "Get a construction companies email list sample built to your brief",
     body: "Send the roles, trades, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to manufacturers too? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to real estate agents? See the [real estate agents email list](/lists/real-estate-agents-email-list).",
+    crossLink: "Selling to manufacturers too? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to design firms? See the [architects email list](/lists/architects-email-list). Selling to real estate agents? See the [real estate agents email list](/lists/real-estate-agents-email-list).",
   },
   preview: {
     heading: "How a construction list row is laid out",
@@ -3666,7 +3666,7 @@ rolePages.push({
   closing: {
     heading: "Get a physicians email list sample built to your brief",
     body: "Send the specialties, roles, practice sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to primary care doctors? See the [general practitioners email list](/lists/general-practitioners-email-list). Selling to surgeons? See the [surgeons email list](/lists/surgeons-email-list).",
+    crossLink: "Selling to primary care doctors? See the [general practitioners email list](/lists/general-practitioners-email-list). Selling to neurology practices? See the [neurologist email list](/lists/neurologists-email-list). Selling to surgeons? See the [surgeons email list](/lists/surgeons-email-list).",
   },
   preview: {
     heading: "How a physician list row is laid out",
@@ -5017,7 +5017,7 @@ rolePages.push({
   closing: {
     heading: "Get an oil and gas industry email list sample built to your brief",
     body: "Send the roles, segments, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to manufacturers too? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to contractors? See the [construction companies email list](/lists/construction-companies-email-list).",
+    crossLink: "Selling to manufacturers too? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to mines and quarries? See the [mining industry email list](/lists/mining-industry-email-list). Selling to contractors? See the [construction companies email list](/lists/construction-companies-email-list).",
   },
   preview: {
     heading: "How an oil and gas list row is laid out",
@@ -5815,7 +5815,7 @@ rolePages.push({
   closing: {
     heading: "Get a manufacturing list sample built to your brief",
     body: "Send the sub sectors, company size, locations and roles you want. A free sample reaches you within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the owner or the top of the company? See the [CEO email list](/lists/ceo-email-list). Need finance approval too? See the [CFO email list](/lists/cfo-email-list).",
+    crossLink: "Selling to the owner or the top of the company? See the [CEO email list](/lists/ceo-email-list). Selling into heavy extraction? See the [mining industry email list](/lists/mining-industry-email-list). Need finance approval too? See the [CFO email list](/lists/cfo-email-list).",
   },
   preview: {
     heading: "How a manufacturing list row is laid out",
@@ -11336,7 +11336,7 @@ rolePages.push({
   closing: {
     heading: "Get a radiologist email list sample built to your brief",
     body: "Send the subspecialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to cancer care? See the [oncologist email list](/lists/oncologists-email-list). Selling to hospital buyers? See the [hospital procurement email list](/lists/hospital-procurement-email-list).",
+    crossLink: "Selling to neurology practices too? See the [neurologist email list](/lists/neurologists-email-list). Selling to cancer care? See the [oncologist email list](/lists/oncologists-email-list). Selling to hospital buyers? See the [hospital procurement email list](/lists/hospital-procurement-email-list).",
   },
   preview: {
     heading: "How a radiologist list row is laid out",

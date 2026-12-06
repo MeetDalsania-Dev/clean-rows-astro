@@ -1,8 +1,8 @@
 ---
-const { items } = Astro.props;
+const { items, tint = false } = Astro.props;
 ---
 
-<section class="ed-section ed-related" aria-labelledby="related-heading">
+<section class:list={["ed-section ed-related", { "ed-tint": tint }]} aria-labelledby="related-heading">
   <div class="ed-wrap">
     <p class="ed-kicker" id="related-heading">KEEP EXPLORING</p>
     <div class="ed-related-grid">

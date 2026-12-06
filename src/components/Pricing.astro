@@ -1,7 +1,12 @@
 ---
 import { plans } from "../data/plans";
-const { heading = 'Pay per list. Never per seat.', description = 'Choose a package for your campaign. Every plan includes ICP based targeting, personal and company LinkedIn profiles where found, company details and verified business emails. Review 100 free leads before your first paid order.', sampleNote = 'Your first 100 leads are free.', sampleCta = 'Get 100 free leads' } = Astro.props;
-
+const {
+  heading = 'Pay per list. Never per seat.',
+  description = 'Choose a package for your campaign. Every plan includes ICP based targeting, personal and company LinkedIn profiles where found, company details and verified business emails. Review 100 free leads before your first paid order.',
+  sampleIntro = 'Review the fit before choosing a paid list.',
+  sampleNote = 'Your first 100 leads are free.',
+  sampleCta = 'Get 100 free leads',
+} = Astro.props;
 ---
 
 <section class="section" id="pricing">
@@ -18,11 +23,10 @@ const { heading = 'Pay per list. Never per seat.', description = 'Choose a packa
           <h3>{plan.name}</h3>
           <span>{plan.badge}</span>
         </div>
-        <p>{plan.for}</p>
+        <p class="plan-lead"><strong>{plan.volume} · {plan.delivery}</strong></p>
         <strong class="plan-price">{plan.price}</strong>
-        <span class="plan-volume"><span class="sr-only">for </span>{plan.volume}</span>
         <p class="unit-rate">{plan.rate}</p>
-        <p class="unit-rate plan-delivery">{plan.delivery}</p>
+        <p class="plan-for">{plan.for}</p>
 
         <ul>
           {plan.features.map((feature) => (
@@ -30,10 +34,10 @@ const { heading = 'Pay per list. Never per seat.', description = 'Choose a packa
           ))}
         </ul>
 
-        <a 
-          class="button plan-choice" 
-          href="#contact" 
-          data-plan={plan.dataPlan} 
+        <a
+          class="button plan-choice"
+          href="#contact"
+          data-plan={plan.dataPlan}
           aria-label={`${plan.ctaText}: ${plan.name}, ${plan.volume}${plan.price.startsWith("$") ? ` for ${plan.price}` : ""}`}
         >
           {plan.ctaText} <span aria-hidden="true">↗︎</span>
@@ -43,17 +47,17 @@ const { heading = 'Pay per list. Never per seat.', description = 'Choose a packa
   </div>
 
   <p class="payment">
-    All prices are in USD, per package. 
+    All prices are in USD, per package.
     <span>Rounded savings compare the per lead rate with Starter. Phone numbers are included where available. We confirm your targeting, required fields and delivery date before payment. Specialist research or additional fields may require a custom quote.</span>
   </p>
 
   <p class="payment">
-    Bank transfer · PayPal · Wise · Remitly 
+    Bank transfer · PayPal · Wise · Remitly
     <span>No subscription or automatic renewal. Paid packages start at 1,000 leads.</span>
   </p>
 
   <div class="section-cta">
-    <p>Review the fit before choosing a paid list. <strong>{sampleNote}</strong></p>
+    <p>{sampleIntro ? <>{sampleIntro} <strong>{sampleNote}</strong></> : <strong>{sampleNote}</strong>}</p>
     <div class="cta-pair">
       <a class="button lime cta-primary" data-sample href="#contact">{sampleCta}</a>
       <a class="button cta-secondary" href="#plan-options">Choose a plan</a>

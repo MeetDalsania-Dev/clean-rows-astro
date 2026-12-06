@@ -140,7 +140,7 @@
 .editorial .ed-brief-title {
   font-family: Manrope,"Manrope Fallback", Inter,"Inter Fallback", sans-serif;
   font-weight: 550;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
   font-size: 1.8rem;
   line-height: 1.25;
   max-width: 330px;
@@ -212,7 +212,8 @@
 .editorial .ed-split > div > h2 + p {
   margin-top: 23px;
 }
-.editorial .ed-tint {
+.editorial .ed-tint,
+.editorial .ed-section.ed-tint {
   background: #f6f8f4;
 }
 .editorial .ed-inline {
@@ -495,6 +496,7 @@
   .editorial #pricing {
     padding-block: 55px;
   }
+  .editorial #pricing .price-card > p.plan-for,
   .editorial #pricing .price-card > p:first-of-type {
     min-height: auto;
   }
@@ -1521,7 +1523,7 @@ html:has(body.editorial) {
 .editorial .ed-accent {
   font-family: Manrope,"Manrope Fallback", Inter,"Inter Fallback", sans-serif;
   font-weight: 550;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
   color: #387d60;
   margin: 0;
   text-wrap: balance;
@@ -1848,6 +1850,49 @@ html:has(body.editorial) {
   font-weight: 600;
   color: var(--ed-ink);
 }
+.editorial .ed-hero:not(:has(aside)) .ed-hero-grid {
+  grid-template-columns: minmax(0, 760px);
+  gap: 0;
+}
+.editorial .ed-hero:has(+ #contact) {
+  padding: 20px 0 36px;
+}
+.editorial .ed-hero:has(+ #contact) .ed-breadcrumb {
+  margin-bottom: 18px;
+}
+.editorial .ed-hero:has(+ #contact) .ed-intro {
+  margin: 14px 0;
+}
+.editorial .ed-hero:has(+ #contact) .ed-actions {
+  margin-top: 16px;
+}
+@media (max-width: 560px) {
+  .editorial .ed-hero:has(+ #contact) {
+    padding: 14px 0 24px;
+  }
+  .editorial .ed-hero:has(+ #contact) .ed-breadcrumb {
+    margin-bottom: 12px;
+  }
+  .editorial .ed-hero:has(+ #contact) .ed-kicker {
+    margin-bottom: 10px;
+  }
+  .editorial .ed-hero:has(+ #contact) h1,
+  .editorial .ed-hero:has(+ #contact) .ed-accent {
+    font-size: 2rem;
+  }
+  .editorial .ed-hero:has(+ #contact) .ed-intro {
+    margin: 10px 0;
+    font-size: .9375rem;
+    line-height: 1.55;
+  }
+  .editorial .ed-hero:has(+ #contact) .ed-actions {
+    margin-top: 12px;
+    gap: 12px;
+  }
+  .editorial .ed-hero:has(+ #contact) .ed-note {
+    margin-top: 10px;
+  }
+}
 .editorial .ed-plan-cards {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1860,16 +1905,53 @@ html:has(body.editorial) {
   border-top: 3px solid #39855f;
   border-radius: 0 0 10px 10px;
   padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+.editorial .ed-plan-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
 }
 .editorial .ed-plan-cards h3,
 .editorial .ed-plan-cards h4 {
   font-size: 1rem;
   font-weight: 600;
   letter-spacing: 0;
-  margin: 0 0 10px;
+  margin: 0;
   color: var(--ed-ink);
 }
-.editorial .ed-plan-cards strong {
+.editorial .ed-plan-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 5px;
+  background: #e5f8ec;
+  color: #145d41;
+  white-space: nowrap;
+}
+.editorial .ed-plan-growth .ed-plan-badge {
+  background: #c4f5d2;
+  color: #17392c;
+}
+.editorial .ed-plan-cards .ed-plan-diff {
+  margin: 0 0 12px;
+  color: var(--ed-ink);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+.editorial .ed-plan-cards .ed-plan-diff strong {
+  display: inline;
+  font-size: inherit;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--ed-ink);
+  line-height: 1.45;
+}
+.editorial .ed-plan-cards > strong {
   display: block;
   font-size: 1.75rem;
   font-weight: 650;
@@ -1884,6 +1966,37 @@ html:has(body.editorial) {
 }
 .editorial .ed-plan-cards .ed-plan-rate {
   font-size: 0.8125rem;
+  margin-bottom: 18px;
+}
+.editorial .ed-plan-btn {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #758e82;
+  background: #fff;
+  color: #17392c;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.editorial .ed-plan-btn:hover {
+  background: #edf6f0;
+  border-color: #376c50;
+}
+.editorial .ed-plan-growth .ed-plan-btn {
+  background: #007f5b;
+  border-color: #007f5b;
+  color: #fff;
+}
+.editorial .ed-plan-growth .ed-plan-btn:hover {
+  background: #006648;
+  border-color: #006648;
 }
 /* Sub-heads: the site reset zeroes all heading margins, so scoped h3 blocks
    inside how-built sections get their rhythm here instead of in page styles. */

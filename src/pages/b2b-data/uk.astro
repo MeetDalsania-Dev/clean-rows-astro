@@ -37,6 +37,17 @@ const origin = Astro.site || new URL("https://www.cleanrowsdata.com");
 const url = new URL(Astro.url.pathname.replace(/\/$/, "") || "/", origin).href;
 const schema = [
   {
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: "UK Business Email List by SIC and Postcode | Clean Rows",
+    description:
+      "A UK business email list built to your brief by SIC code, postcode, city or nation. UK B2B data with verified emails: 10,000 contacts for $199, paid once.",
+    isPartOf: { "@id": new URL("/#website", origin).href },
+    mainEntity: { "@id": new URL("/#uk-service", origin).href },
+    publisher: { "@id": new URL("/#organization", origin).href },
+  },
+  {
     "@type": "Service",
     "@id": new URL("/#uk-service", origin).href,
     name: "UK B2B data lists",

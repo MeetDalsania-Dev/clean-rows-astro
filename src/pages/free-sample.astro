@@ -35,6 +35,7 @@ const faqs = [
   faqs={faqs}
 >
   <Hero
+    noPanel
     label="100 lead sample"
     title="Try 100 free B2B leads before you buy"
     accent="Your ICP. Your call."
@@ -43,15 +44,21 @@ const faqs = [
     secondary="What should I check?"
     secondaryHref="#approach"
     note="100 free leads · No card · No paid commitment"
-    panelLabel="YOUR SAMPLE CHECKLIST"
-    panelTitle="Make fit the first test."
-    items={[
-      ["People", "Relevant titles and seniority"],
-      ["Companies", "The market you actually serve"],
-      ["Contacts", "Profiles and business emails"],
-      ["Decision", "Approve the fit before scaling"],
-    ]}
   />
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Your audience."
+    emphasis="Your first 100."
+    closing=""
+    description="Include roles, industries, company sizes and locations. We’ll review the brief and confirm sample timing. We’ll reply by email."
+  />
+  <div class="ed-wrap ed-sample-after">
+    <p class="ed-note">
+      Want to inspect real fields first?{" "}
+      <a class="ed-inline" href="/samples">See rows from samples we built</a>.
+    </p>
+  </div>
   <section class="ed-sample-path" aria-label="Your sample in three steps">
     <div class="ed-wrap">
       <ol>
@@ -79,27 +86,13 @@ const faqs = [
       </ol>
     </div>
   </section>
-  <Contact
-    sampleOnly
-    team="Other"
-    heading="Your audience."
-    emphasis="Your first 100."
-    closing=""
-    description="Include roles, industries, company sizes and locations. We’ll review the brief and confirm sample timing. We’ll reply by email."
-  />
-  <div class="ed-wrap ed-sample-after">
-    <p class="ed-note">
-      Want to inspect real fields first?{" "}
-      <a class="ed-inline" href="/samples">See rows from samples we built</a>.
-    </p>
-  </div>
   <section class="ed-section ed-tint" aria-labelledby="fs-brief">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">MAKE THE BRIEF SPECIFIC</p>
-        <h2 id="fs-brief">How to brief your free sample of <span class="nowrap">ICP based</span> leads</h2>
+        <p class="ed-kicker">YOUR SAMPLE CHECKLIST</p>
+        <h2 id="fs-brief">Make fit the first test for your <span class="nowrap">ICP based</span> leads</h2>
         <p>
-          Include your exclusions and any must have fields.
+          Check people (relevant titles and seniority), companies (the market you actually serve) and contacts (profiles and business emails). Include exclusions and any must have fields.
         </p>
       </div>
       <aside class="ed-example-brief">

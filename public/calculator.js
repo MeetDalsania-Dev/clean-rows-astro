@@ -55,7 +55,12 @@
       ? 'Confirm your price before comparing costs'
       : 'Estimated difference against the lower comparison estimate';
     $('#savings-period').hidden = custom;
-    $('#custom-quote-link').hidden = !custom;
+    const sampleUrl = '/free-sample?volume=' + encodeURIComponent(String(volume));
+    const quoteLink = $('#custom-quote-link');
+    quoteLink.hidden = !custom;
+    quoteLink.href = sampleUrl;
+    const nextCta = $('.calculator-next a');
+    if (nextCta) nextCta.href = sampleUrl;
     $('#pricing-estimate-note').textContent = custom
       ? '100,000+ leads are quoted for your volume, targeting and required fields. Savings depend on your agreed quote.'
       : 'USD. Published package combinations cover your selected volume. Extra records may be included. Yearly assumes 12 monthly orders.';
