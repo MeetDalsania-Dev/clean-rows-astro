@@ -25,7 +25,7 @@ const closeLines = Array.isArray(close) ? close : [close];
         <tbody>
           {rows.map((row: string[]) => (
             <tr>
-              <th scope="row">{row[0]}</th>
+              <th scope="row"><InlineLinks text={row[0]} /></th>
               {row.slice(1).map((cell, i) => (
                 <td data-label={columns[i + 1]}><InlineLinks text={cell} /></td>
               ))}

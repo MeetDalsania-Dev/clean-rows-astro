@@ -31,6 +31,7 @@ export const jobTitleLists: HubCard[] = [
   ["/lists/cso-email-list", "CSO email list", "Chief sales officers or chief security officers, you pick which."],
   ["/lists/cdo-email-list", "CDO email list", "Chief data officers or chief digital officers, you pick which."],
   ["/lists/hospital-cfo-email-list", "Hospital CFO email list", "Hospital CFOs, VPs of finance and revenue cycle leaders."],
+  ["/lists/medical-office-managers-email-list", "Medical office managers email list", "Office managers, practice managers, practice administrators and billing leads."],
 ];
 
 export const industryLists: HubCard[] = [
@@ -46,6 +47,10 @@ export const industryLists: HubCard[] = [
   ["/lists/medical-device-manufacturers-email-list", "Medical device manufacturers email list", "Operations, quality, regulatory and sales leaders."],
   ["/lists/oil-and-gas-email-list", "Oil and gas industry email list", "Operations, procurement, HSE and engineering leaders."],
   ["/lists/construction-companies-email-list", "Construction companies email list", "Owners, project managers and estimators."],
+  ["/lists/hvac-contractors-email-list", "HVAC contractors email list", "Owners, general managers, service managers and install managers at HVAC firms."],
+  ["/lists/plumbers-email-list", "Plumbers email list", "Owners, general managers, service managers and office managers at plumbing firms."],
+  ["/lists/electricians-email-list", "Electricians email list", "Owners, general managers, service managers and project managers at electrical firms."],
+  ["/lists/auto-repair-shop-email-list", "Auto repair shop email list", "Shop owners, general managers, service managers and parts managers at repair shops."],
   ["/lists/retail-email-list", "Retail industry email list", "Store, buying and ecommerce leaders."],
   ["/lists/shopify-store-owners-email-list", "Shopify store owners email list", "Owners and ecommerce managers of Shopify stores."],
   ["/lists/hotel-email-list", "Hotel email list", "General managers, sales and revenue leaders at hotels."],

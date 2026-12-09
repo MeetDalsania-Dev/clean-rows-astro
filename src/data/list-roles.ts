@@ -182,8 +182,11 @@ const SOURCES_P2 =
   "Before you buy any list, run through our [checklist for buying a B2B email list](/blog/buy-b2b-email-list).";
 
 export const rolePages: RolePage[] = [];
-export const rolePage = (key: string): RolePage =>
-  rolePages.find((r) => r.key === key);
+export const rolePage = (key: string): RolePage => {
+  const r = rolePages.find((item) => item.key === key);
+  if (r && !r.crumb) r.crumb = hubCrumb(`/lists/${r.slug}`);
+  return r;
+};
 
 // ---------------------------------------------------------------------------
 // 01 VP of Sales
@@ -2912,9 +2915,9 @@ rolePages.push({
       columns: ["Trade", "What these contractors do", "What to say in your brief"],
       rows: [
         ["General contractors", "Run whole projects and hire trade contractors", "Residential, commercial or both"],
-        ["Electrical", "Wiring, power and lighting work", "Whether low voltage firms count"],
-        ["Plumbing", "Water, drainage and gas work", "Service work, new build or both"],
-        ["HVAC", "Heating, cooling and ventilation", "Service work, new build or both"],
+        ["[Electrical](/lists/electricians-email-list)", "Wiring, power and lighting work", "Whether low voltage firms count"],
+        ["[Plumbing](/lists/plumbers-email-list)", "Water, drainage and gas work", "Service work, new build or both"],
+        ["[HVAC](/lists/hvac-contractors-email-list)", "Heating, cooling and ventilation", "Service work, new build or both"],
         ["Roofing", "New roofs and repairs", "Residential, commercial or both"],
         ["Concrete and site work", "Foundations, paving and earthworks", "Whether civil contractors count"],
       ],
@@ -2993,7 +2996,7 @@ rolePages.push({
       "Who buys at a care provider depends on what you sell and how large the organization is. Owners decide at small practices, while administrators, operations leaders and purchasing teams run software, supplies and services at larger groups and hospitals. The roles come from you and we match the titles to your brief before research begins.",
     rows: [
       ["Practice Owner, Managing Partner", "Owns a clinic or group practice and signs off spend", "You sell to independent practices"],
-      ["Practice Administrator, Practice Manager", "Runs staff, billing and suppliers", "You sell practice software, billing or supplies"],
+      ["Practice Administrator, [Practice Manager](/lists/medical-office-managers-email-list)", "Runs staff, billing and suppliers", "You sell practice software, billing or supplies"],
       ["Director of Operations, COO", "Runs operations across sites", "You sell operations, scheduling or facility services"],
       ["Purchasing Manager, Supply Chain Director", "Chooses suppliers and contracts", "You sell medical supplies or equipment"],
       ["Hospital Administrator, Department Director", "Runs a hospital or a department", "You sell to hospitals and departments"],
@@ -4712,7 +4715,7 @@ rolePages.push({
     title: "Mortgage brokers email list",
     accent: "brokers, loan officers and brokerage owners",
     intro:
-      "A mortgage brokers email list from Clean Rows gives you mortgage brokers, loan officers and brokerage owners at the firms you choose, with verified business emails and firm details, plus LinkedIn URLs where found. We build it to the roles, loan focus, brokerage size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+      "A mortgage brokers email list from Clean Rows gives you mortgage brokers, loan officers and brokerage owners at the firms you choose, with verified business emails and firm details, plus LinkedIn URLs where found. Need a loan officer email list on its own? We build it to the roles, loan focus, brokerage size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -4811,7 +4814,7 @@ rolePages.push({
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a mortgage brokers email list?", "A mortgage brokers email list is a file of mortgage brokers, loan officers and brokerage owners with names, titles, verified business emails and firm details. Lenders, mortgage software and lead companies use it for outreach. Clean Rows builds each mortgage brokers email list fresh to the roles and areas you choose."],
-    ["Do you include loan officers?", "Yes. Loan officers at brokerages and independent mortgage firms are included by default. Loan officers at banks are added only when you ask."],
+    ["Can I get a loan officer email list on its own?", "Yes. Loan officers at brokerages and independent mortgage firms are included by default and can be built on their own or combined with brokers. Loan officers at banks are added only when you ask."],
     ["Can I filter by loan focus?", "Yes. Choose residential purchase, refinance, commercial or reverse mortgages and we check each firm's own website for that work."],
     ["Do you include mobile numbers?", "Yes, where one is found in public sources. Mobiles appear on roughly 50 to 60 percent of rows across our lists and each one is marked. Every row also has the firm phone where one is listed."],
     ["How fresh is the data?", "We research the mortgage brokers email list after you order instead of exporting an old file. Each address is verified twice and the mortgage brokers email list gets a human review before delivery."],
@@ -6064,7 +6067,7 @@ rolePages.push({
     heading: "Small business owners email list with the owner's name and email",
     paragraphs: [
       "A small business owners email list is only useful if it reaches the owner, not a general inbox. So every row gives you the company owner name and email, so the owner contact email for each company sits next to the company HQ phone as a second route.",
-      "Local service businesses are a common brief: plumbers, electricians, HVAC and roofing companies, landscapers, cleaning companies, dental and medical practices, salons, auto repair shops and restaurants. Name the trades or business types you sell to, then set company size and location for the areas you serve.",
+      "Local service businesses are a common brief: [plumbers](/lists/plumbers-email-list), [electricians](/lists/electricians-email-list), [HVAC](/lists/hvac-contractors-email-list) and roofing companies, landscapers, cleaning companies, dental and medical practices, salons, [auto repair shops](/lists/auto-repair-shop-email-list) and restaurants. Name the trades or business types you sell to, then set company size and location for the areas you serve.",
       "For owners and CEOs of larger companies, see the [CEO email list](/lists/ceo-email-list). For small accounting practices, see the [accountants email list](/lists/accountants-email-list). See the [B2B lead list pricing page](/pricing) for every package.",
     ],
   },
@@ -13558,5 +13561,1036 @@ rolePages.push({
     ["/lists/cfo-email-list", "CFOs", "CFOs, VPs of finance and finance directors."],
     ["/lists/healthcare-executives-email-list", "Healthcare executives", "Hospital and health system executives."],
     ["/lists/hospital-procurement-email-list", "Hospital procurement", "Purchasing, supply chain and materials leaders."],
+  ],
+});
+
+
+// ---------------------------------------------------------------------------
+// 39 HVAC contractors
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "hvac-contractors",
+  slug: "hvac-contractors-email-list",
+  meta: {
+    title: "HVAC Contractors Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "HVAC contractors email list built to your brief: owners, service managers and general managers at HVAC companies. 10,000 contacts for $199, one time.",
+    label: "HVAC contractors email list",
+    serviceName: "HVAC contractors email list",
+    audience: "Equipment, software and service sellers reaching HVAC companies",
+  },
+  hero: {
+    title: "HVAC contractors email list",
+    accent: "for equipment, software and service sellers",
+    intro:
+      "An HVAC contractors email list from Clean Rows gives you owners, general managers, service managers and operations leads at heating, cooling and ventilation companies, with exact titles, verified work emails, LinkedIn URLs and company details. We build it fresh to the roles, company types and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet file.",
+    proof: "10,000 HVAC contractor contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "hvac_contractors_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["OW", "Owner, President"],
+      ["GM", "General Manager"],
+      ["SM", "Service Manager"],
+    ],
+    chips: ["Verified emails", "Company types"],
+  },
+  sample: {
+    heading: "Sample rows from an HVAC contractors email list",
+    intro: "Real rows with emails and phone numbers masked. Every HVAC contractors email list you order has these columns.",
+    columns: SAMPLE_COLUMNS,
+    rows: [],
+  },
+  fields: {
+    heading: "What is in every HVAC contractor contact list",
+    intro:
+      "Every row carries the same standard fields, so you know what you are buying before you pay. See the [full field specification](/whats-in-the-file) for column formats.",
+    titleExample: "Service Manager",
+    titleNote: "Every row, checked against your title map",
+    notIncluded:
+      "Not included: tech stack data, so we cannot filter by the field service or dispatch software a company runs. License numbers and equipment brands are not fields either. We never include personal emails or consumer data.",
+    rows: [
+      ["First name and last name", "The name as the person writes it on their professional profile", "Every row"],
+      ["Exact job title", "The title they use today, for example Service Manager", "Every row, checked against your title map"],
+      ["Company", "Company name", "Every row"],
+      ["Domain", "The company website domain", "Every row, useful for CRM matching"],
+      ["Verified business email", "Work email checked with two verification tools", "Every row. No personal emails"],
+      ["Mobile number", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows, marked per row"],
+      ["Company HQ phone", "The main company number", "A second route when no mobile is found"],
+      ["Personal LinkedIn URL", "Link to the person’s own profile", "Where found in public sources"],
+      ["Company LinkedIn URL", "Link to the company page", "Where found"],
+      ["Company size", "Employee range", "Every row, matched to your brief"],
+      ["Industry", "The company’s industry", "Every row, matched to your brief"],
+      ["Location", "Location for each row", "Every row, filtered to your brief"],
+    ],
+  },
+  titleMap: {
+    heading: "Which HVAC roles an HVAC contractors email list can cover",
+    intro:
+      "Most HVAC companies are owner led and the same person often runs sales and service. Larger firms split the work across managers. You choose the roles and we agree the title map before research starts.",
+    columns: ["Title family", "Who it usually is", "Include when"],
+    rows: [
+      ["Owner, President, Founder", "Runs the company and signs most purchases", "You sell software, financing, insurance or marketing to the business"],
+      ["General Manager, Operations Manager", "Runs daily work, crews and suppliers", "You sell tools, fleet products or services that change how the shop runs"],
+      ["Service Manager, Service Director", "Runs service calls, dispatch and maintenance plans", "You sell dispatch, maintenance plan or parts products"],
+      ["Install Manager, Project Manager", "Runs installs and new construction jobs", "You sell equipment, materials or project tools"],
+      ["Sales Manager, Comfort Advisor", "Sells replacement systems to homeowners and buildings", "You sell sales training, financing or lead products"],
+      ["Office Manager, Customer Service Manager", "Runs booking, billing and the phones", "You sell answering, booking or billing services"],
+    ],
+    closing:
+      "Tell us which roles you want and how senior people should be. At small companies we include the owner first and add a second contact only when one is listed. Technicians and apprentices are left out unless you ask.",
+  },
+  count: {
+    heading: "How many HVAC contractor contacts can you get?",
+    p1: "There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, company types, company size and locations you set. Service managers at commercial firms return far fewer rows than owners of every residential HVAC company. The count is known only after the build runs.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHO IT IS FOR",
+    heading: "An HVAC contractors email list for equipment, software and service sellers",
+    paragraphs: [
+      "Equipment makers and distributors use the list to reach the owner and the install manager before the busy season. Field service and booking software companies reach the service manager who runs dispatch every day. Marketing agencies and financing firms reach owners who sell replacement systems to homeowners.",
+      "Selling to the whole build trade and not only HVAC? See the [construction companies email list](/lists/construction-companies-email-list). Selling to owners of local service firms of every kind? See the [small business email list](/lists/business-owners-email-list).",
+    ],
+  },
+  filters: {
+    kicker: "FILTERS YOU SET",
+    heading: "HVAC contractor filters you set",
+    calc: "[Estimate the size of your list](/calculator) with our calculator, then send us the brief.",
+    rows: [
+      ["Role", "Owner, general manager, service, install, sales or office roles"],
+      ["Company type", "Residential service, commercial mechanical, refrigeration, new construction or ductwork"],
+      ["Company size", "Employee band, from owner operated shops to multi branch firms"],
+      ["Location", "The locations of the companies you want"],
+      ["One contact per company", "Owner only or up to the number of contacts you set"],
+      ["Exclusions", "Your clients, current customers, franchise locations or any companies to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each HVAC contractors list is built",
+    steps: [
+      ["Brief", "You send roles, company types, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."],
+      ["Research", "We research every row fresh from public B2B sources when you order."],
+      ["Email verification", "Each business email passes two verification tools."],
+      ["Deduplication", "Duplicate people and rows are removed."],
+      ["Human review", "A person checks titles, companies and fit against your brief."],
+      ["Delivery", "You get a CSV or Google Sheet file, ready for your CRM or sequencing tool."],
+    ],
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "HVAC contractors email list pricing",
+    lead: "10,000 HVAC contractor contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an HVAC list",
+  },
+  prebuilt: {
+    heading: "Prebuilt HVAC contractor database or a list built to your brief",
+    intro: "HVAC contractor contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.",
+    rows: [
+      ["When is the data gathered?", "Before you buy, on the seller’s own refresh schedule", "For your order, after you brief us"],
+      ["Who decides which titles count?", "The seller’s title rules", "You, agreed with us before research"],
+      ["How many contacts?", "A fixed total for the whole file", "Researched for your brief, so the number follows your filters"],
+      ["How do you filter?", "By the seller’s categories", "Role, company type, company size, location and exclusions"],
+      ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
+      ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
+    ],
+    close: "HVAC companies open, merge and change owners often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an HVAC contractor contact list",
+    rows: [
+      ["Equipment makers and distributors", "Reach owners and install managers about product lines, dealer programs and stock."],
+      ["Field service and booking software", "Reach service managers and office managers who run dispatch and booking. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Marketing agencies", "Reach owners who want more service calls and replacement jobs. See [B2B lead lists for agencies](/for/agencies)."],
+      ["Financing and insurance providers", "Reach owners and sales managers about customer financing and business cover."],
+      ["Recruiters and training providers", "Reach owners and operations managers who are hiring or training technicians."],
+    ],
+    tipsHeading: "How to get replies from HVAC contractors",
+    tips: [
+      "Write before the peak season, not during it.",
+      "Name the problem in the first line, such as missed calls or slow dispatch.",
+      "Keep it short enough to read on a phone between jobs.",
+      "Offer one clear next step, such as a short call or a price sheet.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: {
+    heading: "Data sources and compliance",
+    p1: "We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read [where our B2B data comes from](/data-sources) and [how we handle GDPR and data rights](/gdpr).",
+    p2: "Before you send, read our guides on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) and [whether it is legal to buy a B2B email list](/blog/is-it-legal-to-buy-b2b-email-list).",
+  },
+  faqs: [
+    ["What is an HVAC contractors email list?", "An HVAC contractors email list is a file of owners, managers and other decision makers at heating, cooling and ventilation companies with names, exact titles, verified work emails and company details. Equipment sellers, software companies and agencies use it for outreach. Clean Rows builds each list fresh to the roles and company types you choose."],
+    ["Which HVAC roles can you include?", "You can include owners, general managers, service managers, install managers, sales managers and office managers. We agree the title map with you before research starts. Technicians and apprentices are left out unless you ask."],
+    ["Can I target residential or commercial HVAC companies only?", "Yes. Name residential service, commercial mechanical, refrigeration or new construction firms in your brief. A company that does several kinds of work is kept once and you decide whether it counts."],
+    ["Do you include mobile numbers?", "Yes, where a direct mobile is found in public sources. That is roughly 50 to 60 percent of rows and each one is marked. Every row has the company HQ phone as a second route."],
+    ["How much does an HVAC contractors email list cost?", "10,000 HVAC contractor contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Can I get a free sample first?", "Yes. Send the roles, company types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup."],
+  ],
+  closing: {
+    heading: "Get an HVAC contractors list sample built to your brief",
+    body: "Send the roles, company types and locations you want through the [free sample form](/free-sample). We deliver a free sample within 24 hours. No card, no call and no signup.",
+    crossLink: "Selling to more trades? See the [construction companies email list](/lists/construction-companies-email-list). See the format first on the [sample lists page](/samples).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-hvac-types",
+      kicker: "BY COMPANY TYPE",
+      heading: "HVAC contractor lists by company type",
+      intro: "HVAC companies differ in the work they take on. Name the types you want in your brief.",
+      columns: ["Company type", "What it covers", "Brief note"],
+      rows: [
+        ["Residential service", "Repair, maintenance plans and system replacement for homes", "Brief by service only or service plus install"],
+        ["Commercial mechanical", "Heating, cooling and ventilation for offices, schools and other buildings", "Say whether [plumbing](/lists/plumbers-email-list) and piping firms count"],
+        ["Refrigeration", "Walk in coolers, freezers and commercial refrigeration", "Brief by service, install or both"],
+        ["New construction", "HVAC installs for builders and general contractors", "Say whether you want residential or commercial builds"],
+        ["Ductwork and indoor air", "Duct fabrication, cleaning and air quality work", "Brief as a separate rule if you want these firms"],
+      ],
+      close: ["A company that lists several types is kept once. You decide whether mixed companies count."],
+    },
+  ],
+  serviceSchema: (() => {
+    const s = serviceSchema(
+      "HVAC contractors email list",
+      "Owners, general managers, service managers and install managers at HVAC companies with verified work emails, built to your brief.",
+      `${site}/lists/hvac-contractors-email-list`,
+      "Growth: 10,000 HVAC contractor contacts"
+    );
+    const offers = (s.offers as Record<string, unknown>[]).slice(0, 2);
+    offers[1] = { ...offers[1], name: "Scale: 50,000 HVAC contractor contacts" };
+    return { ...s, offers };
+  })(),
+  related: [
+    ["/lists/construction-companies-email-list", "Construction companies", "Owners, project managers and estimators."],
+    ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
+    ["/lists/by-industry", "Lists by industry", "Browse every Clean Rows industry list."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 40 Plumbers
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "plumbers",
+  slug: "plumbers-email-list",
+  sampleLink: {
+    href: "/samples#plumbing-company-owners",
+    text: "See masked plumbing company owner sample rows",
+  },
+  meta: {
+    title: "Plumbers Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Plumbers email list built to your brief: owners, service managers and general managers at plumbing companies. 10,000 contacts for $199, one time, no seats.",
+    label: "Plumbers email list",
+    serviceName: "Plumbers email list",
+    audience: "Supply, software and service sellers reaching plumbing companies",
+  },
+  hero: {
+    title: "Plumbers email list",
+    accent: "for supply, software and service sellers",
+    intro:
+      "A plumbers email list from Clean Rows gives you owners, general managers, service managers and office managers at plumbing companies, with exact titles, verified work emails, LinkedIn URLs and company details. We build it fresh to the roles, company types and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet file.",
+    proof: "10,000 plumbing contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "plumbers_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["OW", "Owner, Master Plumber"],
+      ["GM", "General Manager"],
+      ["SM", "Service Manager"],
+    ],
+    chips: ["Verified emails", "Company types"],
+  },
+  sample: {
+    heading: "Sample rows from a plumbers email list",
+    intro: "Real rows with emails and phone numbers masked. Every plumbers email list you order has these columns.",
+    columns: SAMPLE_COLUMNS,
+    rows: [],
+  },
+  fields: {
+    heading: "What is in every plumber contact list",
+    intro:
+      "Every row carries the same standard fields, so you know what you are buying before you pay. See the [full field specification](/whats-in-the-file) for column formats.",
+    titleExample: "Owner and Master Plumber",
+    titleNote: "Every row, checked against your title map",
+    notIncluded:
+      "Not included: tech stack data, so we cannot filter by the booking or dispatch software a company runs. License numbers are not a field either. We never include personal emails or consumer data.",
+    rows: [
+      ["First name and last name", "The name as the person writes it on their professional profile", "Every row"],
+      ["Exact job title", "The title they use today, for example Owner and Master Plumber", "Every row, checked against your title map"],
+      ["Company", "Company name", "Every row"],
+      ["Domain", "The company website domain", "Every row, useful for CRM matching"],
+      ["Verified business email", "Work email checked with two verification tools", "Every row. No personal emails"],
+      ["Mobile number", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows, marked per row"],
+      ["Company HQ phone", "The main company number", "A second route when no mobile is found"],
+      ["Personal LinkedIn URL", "Link to the person’s own profile", "Where found in public sources"],
+      ["Company LinkedIn URL", "Link to the company page", "Where found"],
+      ["Company size", "Employee range", "Every row, matched to your brief"],
+      ["Industry", "The company’s industry", "Every row, matched to your brief"],
+      ["Location", "Location for each row", "Every row, filtered to your brief"],
+    ],
+  },
+  titleMap: {
+    heading: "Which plumbing roles a plumbers email list can cover",
+    intro:
+      "Most plumbing companies are small and owner led. The owner is often also a licensed plumber. Larger firms add service, project and office managers. You choose the roles and we agree the title map before research starts.",
+    columns: ["Title family", "Who it usually is", "Include when"],
+    rows: [
+      ["Owner, President, Master Plumber and Owner", "Runs the company and signs most purchases", "You sell software, financing, insurance or marketing to the business"],
+      ["General Manager, Operations Manager", "Runs crews, trucks and suppliers", "You sell tools, fleet products or operations services"],
+      ["Service Manager, Dispatch Manager", "Runs service calls and the daily schedule", "You sell dispatch, booking or parts products"],
+      ["Project Manager, Estimator", "Prices and runs commercial and new build jobs", "You sell materials, estimating tools or project services"],
+      ["Office Manager, Customer Service Manager", "Runs booking, billing and the phones", "You sell answering, booking or billing services"],
+    ],
+    closing:
+      "Tell us which roles you want and how senior people should be. At owner operated firms the owner is often the only listed contact, so we include them first. Apprentices and field plumbers are left out unless you ask.",
+  },
+  count: {
+    heading: "How many plumber contacts can you get?",
+    p1: "There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, company types, company size and locations you set. Estimators at commercial firms return far fewer rows than owners of every residential plumbing company. The count is known only after the build runs.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHO IT IS FOR",
+    heading: "A plumbers email list for supply, software and service sellers",
+    paragraphs: [
+      "Plumbing supply houses and manufacturers use the list to reach owners and project managers about product lines and trade accounts. Booking and dispatch software companies reach the service manager who runs the daily schedule. Marketing agencies, answering services and financing firms reach owners who want more booked jobs.",
+      "Selling to the whole build trade? See the [construction companies email list](/lists/construction-companies-email-list). Selling to heating and cooling firms as well? See the [HVAC contractors email list](/lists/hvac-contractors-email-list). For owners of local service firms of every kind, see the [small business email list](/lists/business-owners-email-list).",
+    ],
+  },
+  filters: {
+    kicker: "FILTERS YOU SET",
+    heading: "Plumbing company filters you set",
+    calc: "[Estimate the size of your list](/calculator) with our calculator, then send us the brief.",
+    rows: [
+      ["Role", "Owner, general manager, service, project, estimating or office roles"],
+      ["Company type", "Residential service, drain and sewer, commercial or new construction"],
+      ["Company size", "Employee band, from owner operated shops to multi branch firms"],
+      ["Location", "The locations of the companies you want"],
+      ["One contact per company", "Owner only or up to the number of contacts you set"],
+      ["Exclusions", "Your clients, current customers, franchise locations or any companies to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each plumbers email list is built",
+    steps: [
+      ["Brief", "You send roles, company types, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."],
+      ["Research", "We research every row fresh from public B2B sources when you order."],
+      ["Email verification", "Each business email passes two verification tools."],
+      ["Deduplication", "Duplicate people and rows are removed."],
+      ["Human review", "A person checks titles, companies and fit against your brief."],
+      ["Delivery", "You get a CSV or Google Sheet file, ready for your CRM or sequencing tool."],
+    ],
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Plumbers email list pricing",
+    lead: "10,000 plumbing contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a plumbers list",
+  },
+  prebuilt: {
+    heading: "Prebuilt plumber database or a list built to your brief",
+    intro: "Plumber contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.",
+    rows: [
+      ["When is the data gathered?", "Before you buy, on the seller’s own refresh schedule", "For your order, after you brief us"],
+      ["Who decides which titles count?", "The seller’s title rules", "You, agreed with us before research"],
+      ["How many contacts?", "A fixed total for the whole file", "Researched for your brief, so the number follows your filters"],
+      ["How do you filter?", "By the seller’s categories", "Role, company type, company size, location and exclusions"],
+      ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
+      ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
+    ],
+    close: "Small plumbing firms change owners and phone numbers often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a plumber contact list",
+    rows: [
+      ["Plumbing supply houses and manufacturers", "Reach owners and project managers about product lines and trade accounts."],
+      ["Booking and dispatch software", "Reach service and office managers who run the schedule. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Marketing agencies", "Reach owners who want more service calls. See [B2B lead lists for agencies](/for/agencies)."],
+      ["Answering services and financing firms", "Reach owners and office managers about missed calls and customer financing."],
+      ["Recruiters and training providers", "Reach owners and general managers who are hiring plumbers."],
+    ],
+    tipsHeading: "How to get replies from plumbing company owners",
+    tips: [
+      "Write early in the day, before crews leave.",
+      "Name one problem in the first line, such as missed calls or slow quotes.",
+      "Keep it short enough to read on a phone.",
+      "Show a price or a short demo link instead of claims.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: {
+    heading: "Data sources and compliance",
+    p1: "We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read [where our B2B data comes from](/data-sources) and [how we handle GDPR and data rights](/gdpr).",
+    p2: "Before you send, read our guides on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) and [whether it is legal to buy a B2B email list](/blog/is-it-legal-to-buy-b2b-email-list).",
+  },
+  faqs: [
+    ["What is a plumbers email list?", "A plumbers email list is a file of owners, managers and other decision makers at plumbing companies with names, exact titles, verified work emails and company details. Supply houses, software companies and agencies use it for outreach. Clean Rows builds each list fresh to the roles and company types you choose."],
+    ["Which plumbing roles can you include?", "You can include owners, general managers, service and dispatch managers, project managers, estimators and office managers. We agree the title map with you before research starts. Apprentices and field plumbers are left out unless you ask."],
+    ["Can I target drain and sewer or commercial plumbers only?", "Yes. Name residential service, drain and sewer, commercial or new construction firms in your brief. A company that does several kinds of work is kept once and you decide whether it counts."],
+    ["Do you include mobile numbers?", "Yes, where a direct mobile is found in public sources. That is roughly 50 to 60 percent of rows and each one is marked. Every row has the company HQ phone as a second route."],
+    ["How much does a plumbers email list cost?", "10,000 plumbing contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Can I get a free sample first?", "Yes. Send the roles, company types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup."],
+  ],
+  closing: {
+    heading: "Get a plumbers email list sample built to your brief",
+    body: "Send the roles, company types and locations you want through the [free sample form](/free-sample). We deliver a free sample within 24 hours. No card, no call and no signup.",
+    crossLink: "See plumbing company owner rows on the [sample lists page](/samples). Selling to more trades? See the [construction companies email list](/lists/construction-companies-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-plumbing-types",
+      kicker: "BY COMPANY TYPE",
+      heading: "Plumber email lists by company type",
+      intro: "Plumbing companies differ in the work they take on. Name the types you want in your brief.",
+      columns: ["Company type", "What it covers", "Brief note"],
+      rows: [
+        ["Residential service and repair", "Leaks, water heaters, fixtures and repiping for homes", "Brief by service only or service plus remodel work"],
+        ["Drain and sewer", "Drain cleaning, camera work and sewer line repair", "Brief as its own rule or with residential service"],
+        ["Commercial plumbing", "Plumbing for offices, restaurants, schools and other buildings", "Say whether mechanical firms that also do [HVAC](/lists/hvac-contractors-email-list) count"],
+        ["New construction", "Rough in and finish plumbing for builders", "Say whether you want residential or commercial builds"],
+      ],
+      close: ["A company that lists several types is kept once. You decide whether mixed companies count."],
+    },
+  ],
+  serviceSchema: (() => {
+    const s = serviceSchema(
+      "Plumbers email list",
+      "Owners, general managers, service managers and office managers at plumbing companies with verified work emails, built to your brief.",
+      `${site}/lists/plumbers-email-list`,
+      "Growth: 10,000 plumbing contacts"
+    );
+    const offers = (s.offers as Record<string, unknown>[]).slice(0, 2);
+    offers[1] = { ...offers[1], name: "Scale: 50,000 plumbing contacts" };
+    return { ...s, offers };
+  })(),
+  related: [
+    ["/lists/construction-companies-email-list", "Construction companies", "Owners, project managers and estimators."],
+    ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
+    ["/samples", "Sample lists", "See masked plumbing company owner rows."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 41 Electricians
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "electricians",
+  slug: "electricians-email-list",
+  meta: {
+    title: "Electricians Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Electricians email list built to your brief: owners, service managers and project managers at electrical contractors. 10,000 contacts for $199, one time.",
+    label: "Electricians email list",
+    serviceName: "Electricians email list",
+    audience: "Distributors, software and equipment sellers reaching electrical contractors",
+  },
+  hero: {
+    title: "Electricians email list",
+    accent: "for distributors, software and equipment sellers",
+    intro:
+      "An electricians email list from Clean Rows gives you owners, general managers, service managers and project managers at electrical contracting companies, with exact titles, verified work emails, LinkedIn URLs and company details. We build it fresh to the roles, company types and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet file.",
+    proof: "10,000 electrical contractor contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "electricians_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["OW", "Owner, Master Electrician"],
+      ["PM", "Project Manager"],
+      ["PU", "Purchasing Manager"],
+    ],
+    chips: ["Verified emails", "Company types"],
+  },
+  sample: {
+    heading: "Sample rows from an electricians email list",
+    intro: "Real rows with emails and phone numbers masked. Every electricians email list you order has these columns.",
+    columns: SAMPLE_COLUMNS,
+    rows: [],
+  },
+  fields: {
+    heading: "What is in every electrician contact list",
+    intro:
+      "Every row carries the same standard fields, so you know what you are buying before you pay. See the [full field specification](/whats-in-the-file) for column formats.",
+    titleExample: "Owner and Master Electrician",
+    titleNote: "Every row, checked against your title map",
+    notIncluded:
+      "Not included: tech stack data, so we cannot filter by the estimating or dispatch software a company runs. License numbers are not a field either. We never include personal emails or consumer data.",
+    rows: [
+      ["First name and last name", "The name as the person writes it on their professional profile", "Every row"],
+      ["Exact job title", "The title they use today, for example Owner and Master Electrician", "Every row, checked against your title map"],
+      ["Company", "Company name", "Every row"],
+      ["Domain", "The company website domain", "Every row, useful for CRM matching"],
+      ["Verified business email", "Work email checked with two verification tools", "Every row. No personal emails"],
+      ["Mobile number", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows, marked per row"],
+      ["Company HQ phone", "The main company number", "A second route when no mobile is found"],
+      ["Personal LinkedIn URL", "Link to the person’s own profile", "Where found in public sources"],
+      ["Company LinkedIn URL", "Link to the company page", "Where found"],
+      ["Company size", "Employee range", "Every row, matched to your brief"],
+      ["Industry", "The company’s industry", "Every row, matched to your brief"],
+      ["Location", "Location for each row", "Every row, filtered to your brief"],
+    ],
+  },
+  titleMap: {
+    heading: "Which electrical roles an electricians email list can cover",
+    intro:
+      "Small electrical firms are usually run by a licensed electrician who owns the company. Commercial contractors add project managers, estimators and purchasing staff. You choose the roles and we agree the title map before research starts.",
+    columns: ["Title family", "Who it usually is", "Include when"],
+    rows: [
+      ["Owner, President, Master Electrician and Owner", "Runs the company and signs most purchases", "You sell software, financing, insurance or marketing to the business"],
+      ["General Manager, Operations Manager", "Runs crews, vans and suppliers", "You sell tools, fleet products or operations services"],
+      ["Service Manager", "Runs residential and light commercial service calls", "You sell dispatch, booking or parts products"],
+      ["Project Manager, Estimator", "Prices and runs commercial and industrial jobs", "You sell materials, gear or estimating tools"],
+      ["Purchasing Manager", "Buys wire, gear and fixtures at larger firms", "You are a distributor or manufacturer"],
+      ["Office Manager", "Runs booking, billing and the phones", "You sell answering, booking or billing services"],
+    ],
+    closing:
+      "Tell us which roles you want and how senior people should be. Journeymen and apprentices are left out unless you ask.",
+  },
+  count: {
+    heading: "How many electrician contacts can you get?",
+    p1: "There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, company types, company size and locations you set. Purchasing managers at industrial contractors return far fewer rows than owners of every residential electrical company. The count is known only after the build runs.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHO IT IS FOR",
+    heading: "An electricians email list for distributors, software and equipment sellers",
+    paragraphs: [
+      "Electrical distributors and manufacturers use the list to reach owners, estimators and purchasing managers about product lines and trade accounts. Solar, EV charger and generator makers reach contractors who install their kind of product. Software companies and agencies reach owners who want more booked jobs and faster quotes.",
+      "Selling to the whole build trade? See the [construction companies email list](/lists/construction-companies-email-list). Selling to owners of local service firms of every kind? See the [small business email list](/lists/business-owners-email-list).",
+    ],
+  },
+  filters: {
+    kicker: "FILTERS YOU SET",
+    heading: "Electrical contractor filters you set",
+    calc: "[Estimate the size of your list](/calculator) with our calculator, then send us the brief.",
+    rows: [
+      ["Role", "Owner, general manager, service, project, estimating, purchasing or office roles"],
+      ["Company type", "Residential service, commercial and industrial, low voltage, solar and EV chargers or generators"],
+      ["Company size", "Employee band, from owner operated shops to large contractors"],
+      ["Location", "The locations of the companies you want"],
+      ["One contact per company", "Owner only or up to the number of contacts you set"],
+      ["Exclusions", "Your clients, current customers or any companies to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each electricians email list is built",
+    steps: [
+      ["Brief", "You send roles, company types, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."],
+      ["Research", "We research every row fresh from public B2B sources when you order."],
+      ["Email verification", "Each business email passes two verification tools."],
+      ["Deduplication", "Duplicate people and rows are removed."],
+      ["Human review", "A person checks titles, companies and fit against your brief."],
+      ["Delivery", "You get a CSV or Google Sheet file, ready for your CRM or sequencing tool."],
+    ],
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Electricians email list pricing",
+    lead: "10,000 electrical contractor contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an electricians list",
+  },
+  prebuilt: {
+    heading: "Prebuilt electrician database or a list built to your brief",
+    intro: "Electrician contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.",
+    rows: [
+      ["When is the data gathered?", "Before you buy, on the seller’s own refresh schedule", "For your order, after you brief us"],
+      ["Who decides which titles count?", "The seller’s title rules", "You, agreed with us before research"],
+      ["How many contacts?", "A fixed total for the whole file", "Researched for your brief, so the number follows your filters"],
+      ["How do you filter?", "By the seller’s categories", "Role, company type, company size, location and exclusions"],
+      ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
+      ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
+    ],
+    close: "Electrical firms add new services such as solar and EV chargers often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles and company types you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an electrician contact list",
+    rows: [
+      ["Electrical distributors and manufacturers", "Reach owners, estimators and purchasing managers about product lines and trade accounts."],
+      ["Solar, EV charger and generator makers", "Reach installers to recruit dealers and installers."],
+      ["Estimating and field service software", "Reach owners and service managers. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Marketing agencies", "Reach owners who want more residential and commercial work. See [B2B lead lists for agencies](/for/agencies)."],
+      ["Recruiters and training providers", "Reach owners and general managers who are hiring electricians."],
+    ],
+    tipsHeading: "How to get replies from electrical contractors",
+    tips: [
+      "Name the job type in the first line, such as panel upgrades or EV chargers.",
+      "Keep it short enough to read on a phone between jobs.",
+      "Show a price sheet or spec sheet instead of claims.",
+      "Offer one clear next step.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: {
+    heading: "Data sources and compliance",
+    p1: "We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read [where our B2B data comes from](/data-sources) and [how we handle GDPR and data rights](/gdpr).",
+    p2: "Before you send, read our guides on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) and [whether it is legal to buy a B2B email list](/blog/is-it-legal-to-buy-b2b-email-list).",
+  },
+  faqs: [
+    ["What is an electricians email list?", "An electricians email list is a file of owners, managers and other decision makers at electrical contracting companies with names, exact titles, verified work emails and company details. Distributors, equipment makers and software companies use it for outreach. Clean Rows builds each list fresh to the roles and company types you choose."],
+    ["Which electrical roles can you include?", "You can include owners, general managers, service managers, project managers, estimators, purchasing managers and office managers. We agree the title map with you before research starts. Journeymen and apprentices are left out unless you ask."],
+    ["Can I target solar, EV charger or low voltage contractors only?", "Yes. Name the company types you want in your brief and we research only those. A company that does several kinds of work is kept once and you decide whether it counts."],
+    ["Do you include mobile numbers?", "Yes, where a direct mobile is found in public sources. That is roughly 50 to 60 percent of rows and each one is marked. Every row has the company HQ phone as a second route."],
+    ["How much does an electrician email list cost?", "10,000 electrical contractor contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Can I get a free sample first?", "Yes. Send the roles, company types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup."],
+  ],
+  closing: {
+    heading: "Get an electricians email list sample built to your brief",
+    body: "Send the roles, company types and locations you want through the [free sample form](/free-sample). We deliver a free sample within 24 hours. No card, no call and no signup.",
+    crossLink: "Selling to more trades? See the [construction companies email list](/lists/construction-companies-email-list). See the format first on the [sample lists page](/samples).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-electrical-types",
+      kicker: "BY COMPANY TYPE",
+      heading: "Electrician email lists by company type",
+      intro: "Electrical contractors differ in the work they take on. Name the types you want in your brief.",
+      columns: ["Company type", "What it covers", "Brief note"],
+      rows: [
+        ["Residential service", "Repairs, panel upgrades and rewiring for homes", "Brief by service only or service plus remodel work"],
+        ["Commercial and industrial", "Electrical work for offices, plants and other buildings", "Brief by job size through company size"],
+        ["Low voltage", "Data cabling, security and fire alarm systems", "Say whether low voltage only firms count"],
+        ["Solar and EV chargers", "Solar installs and EV charger installs", "Brief as a separate rule if you want these firms"],
+        ["Generators and standby power", "Generator sales, installs and service", "Brief as a separate rule if you want these firms"],
+      ],
+      close: ["A company that lists several types is kept once. You decide whether mixed companies count."],
+    },
+  ],
+  serviceSchema: (() => {
+    const s = serviceSchema(
+      "Electricians email list",
+      "Owners, general managers, service managers and project managers at electrical contracting companies with verified work emails, built to your brief.",
+      `${site}/lists/electricians-email-list`,
+      "Growth: 10,000 electrical contractor contacts"
+    );
+    const offers = (s.offers as Record<string, unknown>[]).slice(0, 2);
+    offers[1] = { ...offers[1], name: "Scale: 50,000 electrical contractor contacts" };
+    return { ...s, offers };
+  })(),
+  related: [
+    ["/lists/construction-companies-email-list", "Construction companies", "Owners, project managers and estimators."],
+    ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
+    ["/lists/by-industry", "Lists by industry", "Browse every Clean Rows industry list."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 42 Auto repair shop
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "auto-repair-shop",
+  slug: "auto-repair-shop-email-list",
+  meta: {
+    title: "Auto Repair Shop Email List: 10,000 for $199 | Clean Rows",
+    description:
+      "Auto repair shop email list built to your brief: shop owners, general managers and service managers at repair shops. 10,000 contacts for $199, one time.",
+    label: "Auto repair shop email list",
+    serviceName: "Auto repair shop email list",
+    audience: "Parts, software and equipment sellers reaching auto repair shops",
+  },
+  hero: {
+    title: "Auto repair shop email list",
+    accent: "for parts, software and equipment sellers",
+    intro:
+      "An auto repair shop email list from Clean Rows gives you shop owners, general managers, service managers and parts managers at independent and multi location repair shops, with exact titles, verified work emails, LinkedIn URLs and company details. We build it fresh to the roles, shop types and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet file.",
+    proof: "10,000 auto repair shop contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "auto_repair_shop_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["OW", "Shop Owner"],
+      ["SM", "Service Manager"],
+      ["PM", "Parts Manager"],
+    ],
+    chips: ["Verified emails", "Shop types"],
+  },
+  sample: {
+    heading: "Sample rows from an auto repair shop email list",
+    intro: "Real rows with emails and phone numbers masked. Every auto repair shop email list you order has these columns.",
+    columns: SAMPLE_COLUMNS,
+    rows: [],
+  },
+  fields: {
+    heading: "What is in every auto repair shop contact list",
+    intro:
+      "Every row carries the same standard fields, so you know what you are buying before you pay. See the [full field specification](/whats-in-the-file) for column formats.",
+    titleExample: "Service Manager",
+    titleNote: "Every row, checked against your title map",
+    notIncluded:
+      "Not included: tech stack data, so we cannot filter by the shop management software a shop runs. Bay counts and car brands serviced are not fields either. We never include personal emails or consumer data.",
+    rows: [
+      ["First name and last name", "The name as the person writes it on their professional profile", "Every row"],
+      ["Exact job title", "The title they use today, for example Service Manager", "Every row, checked against your title map"],
+      ["Company", "Shop or company name", "Every row"],
+      ["Domain", "The company website domain", "Every row, useful for CRM matching"],
+      ["Verified business email", "Work email checked with two verification tools", "Every row. No personal emails"],
+      ["Mobile number", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows, marked per row"],
+      ["Company HQ phone", "The main company number", "A second route when no mobile is found"],
+      ["Personal LinkedIn URL", "Link to the person’s own profile", "Where found in public sources"],
+      ["Company LinkedIn URL", "Link to the company page", "Where found"],
+      ["Company size", "Employee range", "Every row, matched to your brief"],
+      ["Industry", "The company’s industry", "Every row, matched to your brief"],
+      ["Location", "Location for each row", "Every row, filtered to your brief"],
+    ],
+  },
+  titleMap: {
+    heading: "Which shop roles an auto repair shop email list can cover",
+    intro:
+      "Most independent repair shops are run by the owner, who often also works on cars. Larger shops and groups add a general manager, a service manager and a parts manager. You choose the roles and we agree the title map before research starts.",
+    columns: ["Title family", "Who it usually is", "Include when"],
+    rows: [
+      ["Owner, President", "Runs the shop and signs most purchases", "You sell software, financing, insurance or marketing to the shop"],
+      ["General Manager, Shop Manager", "Runs the floor, staff and suppliers", "You sell tools, equipment or services that change how the shop runs"],
+      ["Service Manager, Service Advisor", "Writes repair orders and talks to car owners", "You sell booking, texting, inspection or warranty products"],
+      ["Parts Manager", "Orders parts and manages stock", "You are a parts distributor or supplier"],
+      ["Fleet Service Manager", "Runs repairs for business and delivery fleets", "You sell fleet services or want fleet work for the shop"],
+    ],
+    closing:
+      "Tell us which roles you want and how senior people should be. Technicians are left out unless you ask. At owner run shops the owner is often the only listed contact, so we include them first.",
+  },
+  count: {
+    heading: "How many auto repair shop contacts can you get?",
+    p1: "There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, shop types, shop size and locations you set. Parts managers at multi location groups return far fewer rows than owners of every independent shop. The count is known only after the build runs.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHO IT IS FOR",
+    heading: "An auto repair shop email list for parts, software and equipment sellers",
+    paragraphs: [
+      "Parts distributors use the list to reach shop owners and parts managers about trade accounts and delivery. Shop management, texting and inspection software companies reach owners and service managers. Equipment makers, marketing agencies and warranty providers reach owners who want more car counts and higher average repair orders.",
+      "Selling to owners of local service businesses of every kind? See the [small business email list](/lists/business-owners-email-list). Selling to the people who run the business day to day? See the [general managers email list](/lists/general-managers-email-list).",
+    ],
+  },
+  filters: {
+    kicker: "FILTERS YOU SET",
+    heading: "Auto repair shop filters you set",
+    calc: "[Estimate the size of your list](/calculator) with our calculator, then send us the brief.",
+    rows: [
+      ["Role", "Owner, general manager, service, parts or fleet roles"],
+      ["Shop type", "General repair, specialty, collision, tire and service or fleet repair"],
+      ["Shop size", "Employee band, from owner run shops to multi location groups"],
+      ["Location", "The locations of the shops you want"],
+      ["One contact per shop", "Owner only or up to the number of contacts you set"],
+      ["Exclusions", "Your clients, current customers, franchise locations, dealerships or any shops to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each auto repair shop list is built",
+    steps: [
+      ["Brief", "You send roles, shop types, shop size, locations and any shops to leave out. A short form or an email to sales@cleanrowsdata.com is enough."],
+      ["Research", "We research every row fresh from public B2B sources when you order."],
+      ["Email verification", "Each business email passes two verification tools."],
+      ["Deduplication", "Duplicate people and rows are removed."],
+      ["Human review", "A person checks titles, companies and fit against your brief."],
+      ["Delivery", "You get a CSV or Google Sheet file, ready for your CRM or sequencing tool."],
+    ],
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Auto repair shop email list pricing",
+    lead: "10,000 auto repair shop contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order an auto repair shop list",
+  },
+  prebuilt: {
+    heading: "Prebuilt auto repair database or a list built to your brief",
+    intro: "Auto repair shop contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.",
+    rows: [
+      ["When is the data gathered?", "Before you buy, on the seller’s own refresh schedule", "For your order, after you brief us"],
+      ["Who decides which titles count?", "The seller’s title rules", "You, agreed with us before research"],
+      ["How many contacts?", "A fixed total for the whole file", "Researched for your brief, so the number follows your filters"],
+      ["How do you filter?", "By the seller’s categories", "Role, shop type, shop size, location and exclusions"],
+      ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
+      ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
+    ],
+    close: "Independent shops change hands often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles and shop types you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an auto repair shop contact list",
+    rows: [
+      ["Parts distributors and suppliers", "Reach owners and parts managers about trade accounts and delivery."],
+      ["Shop management and inspection software", "Reach owners and service managers. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Tool and equipment makers", "Reach owners and shop managers about lifts, diagnostic tools and equipment."],
+      ["Marketing agencies", "Reach owners who want more car counts. See [B2B lead lists for agencies](/for/agencies)."],
+      ["Warranty, payment and financing providers", "Reach owners and service managers about customer financing and payments."],
+    ],
+    tipsHeading: "How to get replies from shop owners",
+    tips: [
+      "Write early in the morning or after closing, not during the rush.",
+      "Name one problem in the first line, such as parts delays or no shows.",
+      "Keep it short enough to read on a phone.",
+      "Offer a short demo or a price sheet instead of claims.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: {
+    heading: "Data sources and compliance",
+    p1: "We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read [where our B2B data comes from](/data-sources) and [how we handle GDPR and data rights](/gdpr).",
+    p2: "Before you send, read our guides on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) and [whether it is legal to buy a B2B email list](/blog/is-it-legal-to-buy-b2b-email-list).",
+  },
+  faqs: [
+    ["What is an auto repair shop email list?", "An auto repair shop email list is a file of shop owners, managers and other decision makers at repair shops with names, exact titles, verified work emails and company details. Parts distributors, software companies and agencies use it for outreach. Clean Rows builds each list fresh to the roles and shop types you choose."],
+    ["Which shop roles can you include?", "You can include owners, general and shop managers, service managers and advisors, parts managers and fleet service managers. We agree the title map with you before research starts. Technicians are left out unless you ask."],
+    ["Can I target collision shops or one specialty only?", "Yes. Name general repair, specialty, collision, tire and service or fleet shops in your brief. A shop that does several kinds of work is kept once and you decide whether it counts."],
+    ["Do you include dealership service departments?", "Not by default. Dealership service departments sit inside car dealers and are left out unless you ask for them as a separate rule."],
+    ["How much does an auto repair shop email list cost?", "10,000 auto repair shop contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Can I get a free sample first?", "Yes. Send the roles, shop types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup."],
+  ],
+  closing: {
+    heading: "Get an auto repair shop list sample built to your brief",
+    body: "Send the roles, shop types and locations you want through the [free sample form](/free-sample). We deliver a free sample within 24 hours. No card, no call and no signup.",
+    crossLink: "Selling to more local service businesses? See the [small business email list](/lists/business-owners-email-list). See the format first on the [sample lists page](/samples).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-shop-types",
+      kicker: "BY SHOP TYPE",
+      heading: "Auto repair shop email lists by shop type",
+      intro: "Repair shops differ in the work they take on. Name the types you want in your brief.",
+      columns: ["Shop type", "What it covers", "Brief note"],
+      rows: [
+        ["General repair", "Maintenance, brakes, engines and diagnostics for most makes", "The widest group; brief by shop size"],
+        ["Specialty repair", "Transmission, brake and muffler, diesel or one make of car", "Name the specialties you want"],
+        ["Collision and body shops", "Body work, paint and glass after accidents", "Say whether you want collision only shops"],
+        ["Tire and service centers", "Tires, alignment and quick service", "Say whether franchise locations count"],
+        ["Fleet repair", "Repairs for business, delivery and work vehicle fleets", "Brief as a separate rule if you want these shops"],
+      ],
+      close: ["Dealership service departments are not repair shops and are left out unless you ask. A shop that lists several types is kept once."],
+    },
+  ],
+  serviceSchema: (() => {
+    const s = serviceSchema(
+      "Auto repair shop email list",
+      "Shop owners, general managers, service managers and parts managers at auto repair shops with verified work emails, built to your brief.",
+      `${site}/lists/auto-repair-shop-email-list`,
+      "Growth: 10,000 auto repair shop contacts"
+    );
+    const offers = (s.offers as Record<string, unknown>[]).slice(0, 2);
+    offers[1] = { ...offers[1], name: "Scale: 50,000 auto repair shop contacts" };
+    return { ...s, offers };
+  })(),
+  related: [
+    ["/lists/business-owners-email-list", "Small business owners", "Owners and founders of small companies."],
+    ["/lists/general-managers-email-list", "General managers", "General managers and operations directors."],
+    ["/lists/by-industry", "Lists by industry", "Browse every Clean Rows industry list."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// 43 Medical office managers
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "medical-office-managers",
+  slug: "medical-office-managers-email-list",
+  meta: {
+    title: "Medical Office Managers Email List | Clean Rows",
+    description:
+      "Medical office managers email list built to your brief: office managers, practice managers and practice administrators. 10,000 contacts for $199, one time.",
+    label: "Medical office managers email list",
+    serviceName: "Medical office managers email list",
+    audience: "Health software, billing and staffing companies reaching medical offices",
+  },
+  hero: {
+    title: "Medical office managers email list",
+    accent: "and practice managers at clinics and physician practices",
+    intro:
+      "A medical office managers email list from Clean Rows gives you office managers, practice managers, practice administrators and billing managers at physician practices and clinics, with exact titles, verified work emails, LinkedIn URLs and practice details. We build it fresh to the roles, practice types and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet file.",
+    proof: "10,000 medical office manager contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "medical_office_managers_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["OM", "Medical Office Manager"],
+      ["PA", "Practice Administrator"],
+      ["BM", "Billing Manager"],
+    ],
+    chips: ["Verified emails", "Practice types"],
+  },
+  sample: {
+    heading: "Sample rows from a medical office managers email list",
+    intro: "Real rows with emails and phone numbers masked. Every medical office managers email list you order has these columns.",
+    columns: SAMPLE_COLUMNS,
+    rows: [],
+  },
+  fields: {
+    heading: "What is in every medical office manager contact list",
+    intro:
+      "Every row carries the same standard fields, so you know what you are buying before you pay. See the [full field specification](/whats-in-the-file) for column formats.",
+    titleExample: "Practice Administrator",
+    titleNote: "Every row, checked against your title map",
+    notIncluded:
+      "Not included: tech stack data, so we cannot filter by the EHR or billing software a practice runs. Patient data, NPI numbers and payer mix are not fields either. We never include personal emails or consumer data.",
+    rows: [
+      ["First name and last name", "The name as the person writes it on their professional profile", "Every row"],
+      ["Exact job title", "The title they use today, for example Practice Administrator", "Every row, checked against your title map"],
+      ["Company", "Practice or company name", "Every row"],
+      ["Domain", "The company website domain", "Every row, useful for CRM matching"],
+      ["Verified business email", "Work email checked with two verification tools", "Every row. No personal emails"],
+      ["Mobile number", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows, marked per row"],
+      ["Company HQ phone", "The main company number", "A second route when no mobile is found"],
+      ["Personal LinkedIn URL", "Link to the person’s own profile", "Where found in public sources"],
+      ["Company LinkedIn URL", "Link to the company page", "Where found"],
+      ["Company size", "Employee range", "Every row, matched to your brief"],
+      ["Industry", "The company’s industry", "Every row, matched to your brief"],
+      ["Location", "Location for each row", "Every row, filtered to your brief"],
+    ],
+  },
+  titleMap: {
+    heading: "Which practice roles a medical office managers email list can cover",
+    intro:
+      "The person who runs a medical office has many titles and the role grows with the practice. A single doctor practice may have one office manager. A large group may have a practice administrator, a billing manager and a front desk lead. You choose the roles and we agree the title map before research starts.",
+    columns: ["Title family", "Who it usually is", "Include when"],
+    rows: [
+      ["Medical Office Manager, Office Manager", "Runs staff, scheduling, supplies and vendors in a practice", "You sell services or supplies to the practice as a whole"],
+      ["Practice Manager, Practice Administrator", "Runs operations, budget and staffing in larger practices and groups", "You need the person who approves vendors and spend"],
+      ["Billing Manager, Revenue Cycle Manager", "Runs claims, coding and collections", "You sell billing, coding or collections products"],
+      ["Front Office Manager, Patient Services Manager", "Runs the front desk, phones and check in", "You sell scheduling, reminders, phones or intake tools"],
+      ["Clinic Manager, Director of Operations", "Runs one or more clinic sites", "You sell to multi site practices or clinic groups"],
+    ],
+    closing:
+      "Tell us which roles you want and how senior people should be. Doctors, nurses and other clinicians are left out unless you add them as a separate rule. For clinicians see the [physicians email list](/lists/physicians-email-list).",
+  },
+  count: {
+    heading: "How many medical office manager contacts can you get?",
+    p1: "There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, practice types, practice size and locations you set. Revenue cycle managers at multi specialty groups return far fewer rows than office managers at every primary care practice. The count is known only after the build runs.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHO IT IS FOR",
+    heading: "A medical office managers email list for health software, billing and staffing companies",
+    paragraphs: [
+      "Health software and billing companies use the list to reach the office manager who runs scheduling, claims and vendors. Medical supply and service companies reach the person who orders for the practice. Staffing agencies reach practice managers who hire front desk, billing and clinical staff.",
+      "Selling across every healthcare role? See the [healthcare email list](/lists/healthcare-email-list). Selling to doctors themselves? See the [physicians email list](/lists/physicians-email-list).",
+    ],
+  },
+  filters: {
+    kicker: "FILTERS YOU SET",
+    heading: "Medical office manager filters you set",
+    calc: "[Estimate the size of your list](/calculator) with our calculator, then send us the brief.",
+    rows: [
+      ["Role", "Office manager, practice manager or administrator, billing, front office or clinic operations"],
+      ["Practice type", "Primary care, specialty, multi specialty, clinics and urgent care or allied health"],
+      ["Specialty", "The specialties you name, matched by practice website and listings"],
+      ["Practice size", "Employee band, from single doctor practices to large groups"],
+      ["Location", "The locations of the practices you want"],
+      ["Exclusions", "Your clients, current customers, hospital owned practices or any practices to leave out"],
+    ],
+  },
+  built: {
+    heading: "How each medical office managers list is built",
+    steps: [
+      ["Brief", "You send roles, practice types, specialties, practice size, locations and any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."],
+      ["Research", "We research every row fresh from public B2B sources when you order."],
+      ["Email verification", "Each business email passes two verification tools."],
+      ["Deduplication", "Duplicate people and rows are removed."],
+      ["Human review", "A person checks titles, companies and fit against your brief."],
+      ["Delivery", "You get a CSV or Google Sheet file, ready for your CRM or sequencing tool."],
+    ],
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Medical office managers email list pricing",
+    lead: "10,000 medical office manager contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
+    cta: "Order a medical office managers list",
+  },
+  prebuilt: {
+    heading: "Prebuilt practice manager database or a list built to your brief",
+    intro: "Medical office manager contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.",
+    rows: [
+      ["When is the data gathered?", "Before you buy, on the seller’s own refresh schedule", "For your order, after you brief us"],
+      ["Who decides which titles count?", "The seller’s title rules", "You, agreed with us before research"],
+      ["How many contacts?", "A fixed total for the whole file", "Researched for your brief, so the number follows your filters"],
+      ["How do you filter?", "By the seller’s categories", "Role, practice type, specialty, practice size, location and exclusions"],
+      ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
+      ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
+    ],
+    close: "Office managers move between practices and practices join larger groups often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a medical office manager contact list",
+    rows: [
+      ["Health software companies", "Reach office managers about scheduling, reminders, intake and practice software. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Billing and revenue cycle companies", "Reach billing managers and practice administrators about claims and collections."],
+      ["Medical supply and service companies", "Reach the office manager who orders supplies and books services."],
+      ["Healthcare staffing agencies", "Reach practice managers who hire front desk, billing and clinical staff. See [B2B lead lists for recruiters](/for/recruitment)."],
+      ["Marketing agencies", "Reach practice managers who want more patient bookings. See [B2B lead lists for agencies](/for/agencies)."],
+    ],
+    tipsHeading: "How to get replies from medical office managers",
+    tips: [
+      "Write before or after clinic hours, not during them.",
+      "Name one office problem in the first line, such as no shows or claim denials.",
+      "Say how your product fits the systems a practice already runs.",
+      "Offer a short demo or a one page summary instead of claims.",
+      "Send one follow up at most.",
+    ],
+  },
+  sources: {
+    heading: "Data sources and compliance",
+    p1: "We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read [where our B2B data comes from](/data-sources) and [how we handle GDPR and data rights](/gdpr).",
+    p2: "Before you send, read our guides on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) and [whether it is legal to buy a B2B email list](/blog/is-it-legal-to-buy-b2b-email-list).",
+  },
+  faqs: [
+    ["What is a medical office managers email list?", "A medical office managers email list is a file of office managers, practice managers and administrators at physician practices and clinics with names, exact titles, verified work emails and practice details. Health software, billing and staffing companies use it for outreach. Clean Rows builds each list fresh to the roles and practice types you choose."],
+    ["Do you include practice managers and practice administrators?", "Yes. The title map covers medical office managers, practice managers, practice administrators, billing managers, front office managers and clinic managers. We agree the roles with you before research starts."],
+    ["Can I target one specialty?", "Yes. Name the specialties you want and we research practices that list them on their website or public listings. A multi specialty group is kept once and you decide whether it counts."],
+    ["Does the list include doctors or patient data?", "No. The list holds work contacts for practice staff only and never patient data. Doctors and other clinicians can be added as a separate rule if you ask."],
+    ["How much does a medical office managers email list cost?", "10,000 medical office manager contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Can I get a free sample first?", "Yes. Send the roles, practice types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup."],
+  ],
+  closing: {
+    heading: "Get a medical office managers list sample built to your brief",
+    body: "Send the roles, practice types and locations you want through the [free sample form](/free-sample). We deliver a free sample within 24 hours. No card, no call and no signup.",
+    crossLink: "Selling across healthcare? See the [healthcare email list](/lists/healthcare-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-practice-types",
+      kicker: "BY PRACTICE TYPE",
+      heading: "Medical office manager lists by practice type",
+      intro: "Name the practice types you want in your brief.",
+      columns: ["Practice type", "What it covers", "Brief note"],
+      rows: [
+        ["Primary care and family practices", "Family medicine, internal medicine and pediatric practices", "The widest group; brief by practice size"],
+        ["Specialty practices", "Cardiology, dermatology, orthopedics and other specialties", "Name the specialties you want"],
+        ["Multi specialty groups", "Groups with several specialties and sites", "Ask for practice administrators as well as office managers"],
+        ["Clinics and urgent care", "Walk in clinics and urgent care centers", "Say whether franchise sites count"],
+        ["Allied health practices", "Physical therapy, chiropractic and similar practices", "Brief as a separate rule if you want these practices"],
+      ],
+      close: ["Dental offices are left out unless you ask; see the [dentists email list](/lists/dentists-email-list) for dental practices."],
+    },
+  ],
+  serviceSchema: (() => {
+    const s = serviceSchema(
+      "Medical office managers email list",
+      "Medical office managers, practice managers, practice administrators and billing managers at physician practices and clinics with verified work emails, built to your brief.",
+      `${site}/lists/medical-office-managers-email-list`,
+      "Growth: 10,000 medical office manager contacts"
+    );
+    const offers = (s.offers as Record<string, unknown>[]).slice(0, 2);
+    offers[1] = { ...offers[1], name: "Scale: 50,000 medical office manager contacts" };
+    return { ...s, offers };
+  })(),
+  related: [
+    ["/lists/healthcare-email-list", "Healthcare", "Administrators and purchasing leaders at care providers."],
+    ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
+    ["/lists/dentists-email-list", "Dentists", "Practice owners, office managers and DSO leaders."],
   ],
 });

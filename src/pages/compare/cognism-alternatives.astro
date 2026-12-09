@@ -1,0 +1,295 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs: [string, string][] = [
+  [
+    "How much does Cognism cost?",
+    "Cognism shows no prices on its pricing page and asks buyers to talk to sales (checked December 2026). The page lists Standard and Pro plans with 5 seats included in each. Ask for the total price, term and credit allowance in writing.",
+  ],
+  [
+    "Does Cognism have a free plan?",
+    "Cognism’s pricing page lists no free plan or trial (checked December 2026). Its plans are sold through a sales conversation.",
+  ],
+  [
+    "Which Cognism alternative publishes its prices?",
+    "Apollo, Lusha and UpLead publish plan prices on their pricing pages (checked December 2026). Clean Rows publishes its list prices: 10,000 contacts for $199, one time.",
+  ],
+  [
+    "How do Cognism credits work?",
+    "One Cognism credit reveals one contact and each seat includes a credit allowance, according to its pricing page (checked December 2026). More credits can be bought. Ask how many credits your plan includes before you compare it with a per list price.",
+  ],
+  [
+    "Can I buy contact data without a subscription?",
+    "Yes. A Clean Rows order is a single purchase with no seats and no renewal. You send the brief, check a free sample and pay for the list you want.",
+  ],
+  [
+    "How do I test a list provider without a sales call?",
+    "Ask for a sample built on your own ICP. Clean Rows sends a free sample within 24 hours with no card, call or signup. Check job titles, company fit and emails before you decide.",
+  ],
+];
+
+const itemSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Cognism alternatives compared on this page",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Cognism", url: "https://www.cognism.com/pricing" },
+    { "@type": "ListItem", position: 2, name: "Apollo", url: "https://www.apollo.io/pricing" },
+    { "@type": "ListItem", position: 3, name: "Lusha", url: "https://www.lusha.com/pricing" },
+    { "@type": "ListItem", position: 4, name: "UpLead", url: "https://www.uplead.com/pricing/" },
+    { "@type": "ListItem", position: 5, name: "RocketReach", url: "https://rocketreach.co/pricing" },
+    { "@type": "ListItem", position: 6, name: "Clean Rows", url: "https://www.cleanrowsdata.com/pricing" },
+  ],
+};
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Cognism Alternatives With Prices Compared | Clean Rows"
+  description="Compare Cognism alternatives: Apollo, Lusha, UpLead, RocketReach and Clean Rows. See who publishes prices, how each one charges and who each option suits."
+  modified="2026-12-10"
+  label="Cognism alternatives"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[itemSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Cognism alternatives"
+    title="Cognism alternatives with the price model for each"
+    description="The main Cognism alternatives are Apollo, Lusha, UpLead, RocketReach and Clean Rows. Cognism prices by quote. If you want to see the price before you talk to anyone, Clean Rows publishes it: 10,000 contacts for $199, one time, with the list researched to your ICP."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the comparison table"
+    secondaryHref="#table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "CI", title: "CIO" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="cg-pay">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">HOW YOU WANT TO PAY</p>
+          <h2 id="cg-pay">Choose by the way you want to pay</h2>
+        </div>
+      </div>
+      <div class="ed-cards">
+        <article>
+          <span class="ed-index">01</span>
+          <h3>You want a published price</h3>
+          <p>Apollo, Lusha and UpLead print plan prices on their pricing pages. Clean Rows prints <a class="ed-inline" href="/pricing">package prices</a> for finished lists.</p>
+        </article>
+        <article>
+          <span class="ed-index">02</span>
+          <h3>You are happy to request a quote</h3>
+          <p>Cognism prices through a sales conversation and includes 5 seats in each plan. A quote can make sense when you are buying for a team and want terms set for your usage.</p>
+        </article>
+        <article>
+          <span class="ed-index">03</span>
+          <h3>You want one list without a platform</h3>
+          <p>Clean Rows researches a list to your brief and delivers a file. There is no seat, credit allowance or renewal.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" id="table" aria-labelledby="cg-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SIDE BY SIDE</p>
+          <h2 id="cg-table">Cognism alternatives compared</h2>
+        </div>
+        <p>Cognism, four other options and Clean Rows side by side. Follow any price to the seller’s own pricing page, checked December 2026. A row marked “Quote on request” has no price on that page.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cg-table-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Cognism alternatives compared" aria-describedby="cg-table-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>Cognism and its main alternatives in the same columns. Prices as published on each provider’s own pricing page, checked December 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Model</th>
+              <th scope="col">Pricing (checked December 2026)</th>
+              <th scope="col">Who it fits</th>
+              <th scope="col">Limits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Cognism</th>
+              <td data-label="Model">Database subscription with intent data</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">Quote on request; Standard and Pro each include 5 seats</a></td>
+              <td data-label="Who it fits">Teams that want a sales led data platform with seats for a team</td>
+              <td data-label="Limits">No prices published; 1 credit reveals 1 contact</td>
+            </tr>
+            <tr>
+              <th scope="row">Apollo</th>
+              <td data-label="Model">Database subscription with sequences and a dialer</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Free plan with 900 credits; Basic $49 a seat a month billed annually with 30,000 credits</a></td>
+              <td data-label="Who it fits">Teams that prospect daily and want data and outreach in one tool</td>
+              <td data-label="Limits">Credit allowance set by plan; your team does the searching</td>
+            </tr>
+            <tr>
+              <th scope="row">Lusha</th>
+              <td data-label="Model">Contact lookup with a B2B database</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Free plan with 40 credits a month; Starter $37.45 a month billed yearly with 4,800 credits a year</a></td>
+              <td data-label="Who it fits">Reps who look up contacts one at a time</td>
+              <td data-label="Limits">Credits set by plan; 1 seat on Starter</td>
+            </tr>
+            <tr>
+              <th scope="row">UpLead</th>
+              <td data-label="Model">Database subscription for list building</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">7 day free trial with 5 credits; Essentials $99 a month with 170 credits</a></td>
+              <td data-label="Who it fits">Teams that build lists themselves with a published price</td>
+              <td data-label="Limits">Professional plan is annual only and priced by quote</td>
+            </tr>
+            <tr>
+              <th scope="row">RocketReach</th>
+              <td data-label="Model">Contact lookup subscription for emails and phone numbers</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">Three individual plans billed monthly or annually; team plans start at $6K a year</a></td>
+              <td data-label="Who it fits">People who look up emails and phone numbers on demand</td>
+              <td data-label="Limits">Exports capped per plan, from 1,200 a year on Essentials</td>
+            </tr>
+            <tr>
+              <th scope="row">Clean Rows</th>
+              <td data-label="Model">List building service: one file per order</td>
+              <td data-label="Pricing"><a class="ed-inline" href="/pricing">10,000 contacts for $199, one time; free sample first</a></td>
+              <td data-label="Who it fits">A defined list for a campaign without a seat or subscription</td>
+              <td data-label="Limits">No database, intent data, tech stack data or outreach tools; research starts when you order</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Cognism counts usage in credits, where one credit reveals one contact. When you compare, set every option against the number of contacts you will actually use in a year.</p>
+      <p class="ed-note">You may also want the <a class="ed-inline" href="/compare/apollo-alternatives">Apollo alternatives</a> page, the <a class="ed-inline" href="/compare/zoominfo-alternatives">ZoomInfo alternatives</a> page or our guide to <a class="ed-inline" href="/compare/b2b-data-subscriptions">subscriptions and pay per list</a>.</p>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="/pricing">See packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cg-quote">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">QUOTE OR PRICE LIST</p>
+        <h2 id="cg-quote">How to compare a quote with a published price</h2>
+      </div>
+      <div>
+        <p>A quote and a price list are easier to compare when both answer the same questions. Ask each seller for these in writing.</p>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>What is the total cost for the whole term, not only the monthly figure?</li>
+            <li>How many credits or contacts does that include? When do unused ones expire?</li>
+            <li>How many people can use the account?</li>
+            <li>What uses a credit: an email, a phone number or a whole contact?</li>
+            <li>Which features sit on a higher plan?</li>
+            <li>What happens at renewal and how do you cancel?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cg-us">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CLEAN ROWS IN THE SAME FORMAT</p>
+        <h2 id="cg-us">Who Clean Rows suits and who it does not</h2>
+        <p>Clean Rows does one job: it builds a B2B lead list for each order. The research follows your roles, seniority, industries, company size and locations. Business emails go through two email verification tools and a person reviews the list. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> before you order.</p>
+      </div>
+      <div>
+        <div class="ed-two-lists">
+          <article>
+            <h3>Clean Rows suits</h3>
+            <ul>
+              <li>Buyers who want the price in front of them before any call</li>
+              <li>Teams with a clear ICP and a campaign ready to run</li>
+              <li>Agencies that bill data to a client project</li>
+              <li>Small companies without a person to run searches every week</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Clean Rows does not suit</h3>
+            <ul>
+              <li>Teams that want alerts when a contact changes jobs</li>
+              <li>Sales teams that rank accounts by buyer intent signals</li>
+              <li>Anyone who needs to enrich CRM records automatically</li>
+              <li>Callers who need a mobile on every row</li>
+              <li>Buyers who need technology stack data</li>
+              <li>People who want an immediate download</li>
+            </ul>
+          </article>
+        </div>
+        <p class="ed-note">If the finished file misses what we agreed, you get a free rebuild or a refund.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Questions buyers ask about Cognism" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="cg-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="cg-try">Check a sample before you compare</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours and needs no card, call or signup. You then have a real file to set beside any plan or quote.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint ed-sources" aria-labelledby="cg-sources">
+    <div class="ed-wrap">
+      <h2 id="cg-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">Cognism pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Lusha pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">UpLead pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">RocketReach pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/apollo-alternatives", "Apollo alternatives", "Six platforms plus Clean Rows, side by side."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/whats-in-the-file", "See what's in the file", "The standard fields and a CSV preview."], ["/compare/rocketreach-alternatives", "RocketReach alternatives", "Contact lookup subscriptions and delivered lists."], ["/compare/bookyourdata-alternatives", "Bookyourdata alternatives", "Pay as you go credits and pay per list compared."], ["/compare/b2b-data-providers", "B2B data providers compared", "Eight providers by price model and published price."]]} />
+</Layout>

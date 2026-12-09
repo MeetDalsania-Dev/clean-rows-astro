@@ -243,7 +243,7 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
         </tbody>
       </table>
     </div>
-    <p>{role.titleMap.closing}</p>
+    <p><InlineLinks text={role.titleMap.closing} /></p>
   </div>
 </section>
 
@@ -532,6 +532,9 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
     </div>
     <div>
       <p><InlineLinks text={sourcesText} /></p>
+      {role.sources.p2 && !role.sources.p2.includes("/blog/buy-b2b-email-list") && (
+        <p><InlineLinks text={role.sources.p2} /></p>
+      )}
     </div>
   </div>
 </section>

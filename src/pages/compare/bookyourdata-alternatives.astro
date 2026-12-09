@@ -1,0 +1,295 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs: [string, string][] = [
+  [
+    "How much does Bookyourdata cost?",
+    "Bookyourdata sells credit packs from 250 credits for $99 up to large volume packs, with 10,000 credits for $999, on its pricing page (checked December 2026). One credit equals one contact and credits never expire. A free pack of 10 credits is offered.",
+  ],
+  [
+    "Does Bookyourdata have a subscription?",
+    "No. Bookyourdata sells pay as you go credit packs with no subscription, according to its pricing page (checked December 2026). You buy credits and use them when you need them.",
+  ],
+  [
+    "Does Bookyourdata build custom lists?",
+    "Yes. Its pricing page lists BeSpoke, a private list building service from $499 for 1,000 records (checked December 2026). Clean Rows builds every list to your brief and charges $199 for 10,000 contacts, one time.",
+  ],
+  [
+    "Which Bookyourdata alternative publishes its prices?",
+    "Apollo, UpLead, Lusha and Clean Rows publish prices on their pricing pages (checked December 2026). RocketReach publishes plan prices that vary by location. Clean Rows charges per list: 10,000 contacts for $199, one time.",
+  ],
+  [
+    "Can I buy contact data without a subscription?",
+    "Yes. Both Bookyourdata and Clean Rows sell without a subscription. A Clean Rows order is a single purchase with no seats and no renewal.",
+  ],
+  [
+    "How do I test a list provider without a sales call?",
+    "Ask for a sample built on your own ICP. Clean Rows sends a free sample within 24 hours with no card, call or signup. Check job titles, company fit and emails before you decide.",
+  ],
+];
+
+const itemSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Bookyourdata alternatives compared on this page",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Bookyourdata", url: "https://www.bookyourdata.com/pricing" },
+    { "@type": "ListItem", position: 2, name: "Apollo", url: "https://www.apollo.io/pricing" },
+    { "@type": "ListItem", position: 3, name: "UpLead", url: "https://www.uplead.com/pricing/" },
+    { "@type": "ListItem", position: 4, name: "Lusha", url: "https://www.lusha.com/pricing" },
+    { "@type": "ListItem", position: 5, name: "RocketReach", url: "https://rocketreach.co/pricing" },
+    { "@type": "ListItem", position: 6, name: "Clean Rows", url: "https://www.cleanrowsdata.com/pricing" },
+  ],
+};
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Bookyourdata Alternatives With Prices Compared | Clean Rows"
+  description="Compare Bookyourdata alternatives: Apollo, UpLead, Lusha, RocketReach and Clean Rows. See how each one charges, who publishes prices and who each fits."
+  modified="2026-12-10"
+  label="Bookyourdata alternatives"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[itemSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Bookyourdata alternatives"
+    title="Bookyourdata alternatives with the price model for each"
+    description="The main Bookyourdata alternatives are Apollo, UpLead, Lusha, RocketReach and Clean Rows. Bookyourdata sells contact credits with no subscription. If you want the list researched for you instead of exported from a database, Clean Rows builds it to your ICP: 10,000 contacts for $199, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the comparison table"
+    secondaryHref="#table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="byd-pay">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">HOW YOU WANT TO PAY</p>
+          <h2 id="byd-pay">Choose by the way you want to pay</h2>
+        </div>
+      </div>
+      <div class="ed-cards">
+        <article>
+          <span class="ed-index">01</span>
+          <h3>You want to pay once with no subscription</h3>
+          <p>Bookyourdata sells credit packs that never expire. Clean Rows sells <a class="ed-inline" href="/pricing">one time list packages</a>. Neither charges a monthly fee.</p>
+        </article>
+        <article>
+          <span class="ed-index">02</span>
+          <h3>You want a monthly plan with outreach tools</h3>
+          <p>Apollo bundles data with sequences and a dialer. UpLead and Lusha sell monthly or yearly plans with a credit allowance.</p>
+        </article>
+        <article>
+          <span class="ed-index">03</span>
+          <h3>You want lookups on demand</h3>
+          <p>RocketReach and Lusha let you look up emails and phone numbers one contact at a time within a plan allowance.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" id="table" aria-labelledby="byd-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SIDE BY SIDE</p>
+          <h2 id="byd-table">Bookyourdata alternatives compared</h2>
+        </div>
+        <p>Bookyourdata, four other options and Clean Rows side by side. Follow any price to the seller’s own pricing page, checked December 2026. A row marked “Quote on request” has no price on that page.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="byd-table-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Bookyourdata alternatives compared" aria-describedby="byd-table-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>Bookyourdata and its main alternatives in the same columns. Prices as published on each provider’s own pricing page, checked December 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Model</th>
+              <th scope="col">Pricing (checked December 2026)</th>
+              <th scope="col">Who it fits</th>
+              <th scope="col">Limits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Bookyourdata</th>
+              <td data-label="Model">Pay as you go contact credits from a B2B database</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">Free pack of 10 credits; 250 credits for $99; 10,000 credits for $999</a></td>
+              <td data-label="Who it fits">Buyers who want self serve exports with no subscription</td>
+              <td data-label="Limits">You run the searches; credits buy records from the existing database</td>
+            </tr>
+            <tr>
+              <th scope="row">Apollo</th>
+              <td data-label="Model">Database subscription with sequences and a dialer</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Free plan with 900 credits; Basic $49 a seat a month billed annually with 30,000 credits</a></td>
+              <td data-label="Who it fits">Teams that prospect daily and want data and outreach in one tool</td>
+              <td data-label="Limits">Credit allowance set by plan; your team does the searching</td>
+            </tr>
+            <tr>
+              <th scope="row">UpLead</th>
+              <td data-label="Model">Database subscription for list building</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">7 day free trial with 5 credits; Essentials $99 a month with 170 credits</a></td>
+              <td data-label="Who it fits">Teams that build lists themselves with a published price</td>
+              <td data-label="Limits">Professional plan is annual only and priced by quote</td>
+            </tr>
+            <tr>
+              <th scope="row">Lusha</th>
+              <td data-label="Model">Contact lookup with a B2B database</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Free plan with 40 credits a month; Starter $37.45 a month billed yearly with 4,800 credits a year</a></td>
+              <td data-label="Who it fits">Reps who look up contacts one at a time</td>
+              <td data-label="Limits">Credits set by plan; 1 seat on Starter</td>
+            </tr>
+            <tr>
+              <th scope="row">RocketReach</th>
+              <td data-label="Model">Contact lookup subscription for emails and phone numbers</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">Three individual plans billed monthly or annually; team plans start at $6K a year</a></td>
+              <td data-label="Who it fits">People who look up emails and phone numbers on demand</td>
+              <td data-label="Limits">Exports capped per plan, from 1,200 a year on Essentials</td>
+            </tr>
+            <tr>
+              <th scope="row">Clean Rows</th>
+              <td data-label="Model">List building service: one file per order</td>
+              <td data-label="Pricing"><a class="ed-inline" href="/pricing">10,000 contacts for $199, one time; free sample first</a></td>
+              <td data-label="Who it fits">A defined list for a campaign without a seat or subscription</td>
+              <td data-label="Limits">No database, intent data, tech stack data or outreach tools; research starts when you order</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Bookyourdata and Clean Rows both charge once with no seat fee. The difference is who does the work: with credits you search and export from a database, while a list building service researches the file to your brief.</p>
+      <p class="ed-note">You may also want the <a class="ed-inline" href="/compare/apollo-alternatives">Apollo alternatives</a> page, the <a class="ed-inline" href="/compare/zoominfo-alternatives">ZoomInfo alternatives</a> page or our guide to <a class="ed-inline" href="/compare/b2b-data-subscriptions">subscriptions and pay per list</a>.</p>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="/pricing">See packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="byd-compare">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CREDIT OR LIST PRICE</p>
+        <h2 id="byd-compare">How to compare a credit price with a list price</h2>
+      </div>
+      <div>
+        <p>A price per credit and a price per list are easier to compare when you count the same thing. Ask each seller for these answers.</p>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>What does one credit or one row include: an email, a phone number or both?</li>
+            <li>How many of the rows will match your ICP after you remove wrong titles?</li>
+            <li>Who runs the searches and how long will it take your team?</li>
+            <li>Is the data gathered before you buy or for your order?</li>
+            <li>What happens if records bounce or miss the brief?</li>
+            <li>Do credits or files expire?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="byd-us">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CLEAN ROWS IN THE SAME FORMAT</p>
+        <h2 id="byd-us">Who Clean Rows suits and who it does not</h2>
+        <p>Clean Rows does one job: it builds a B2B lead list for each order. The research follows your roles, seniority, industries, company size and locations. Business emails go through two email verification tools and a person reviews the list. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> before you order.</p>
+      </div>
+      <div>
+        <div class="ed-two-lists">
+          <article>
+            <h3>Clean Rows suits</h3>
+            <ul>
+              <li>Buyers who want the list researched for them instead of exported</li>
+              <li>Teams with a clear ICP and a campaign ready to run</li>
+              <li>Agencies that bill data to a client project</li>
+              <li>Buyers who want a person to review every list before delivery</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Clean Rows does not suit</h3>
+            <ul>
+              <li>Teams that want alerts when a contact changes jobs</li>
+              <li>Sales teams that rank accounts by buyer intent signals</li>
+              <li>Anyone who needs to enrich CRM records automatically</li>
+              <li>Callers who need a mobile on every row</li>
+              <li>Buyers who need technology stack data</li>
+              <li>People who want an immediate download</li>
+            </ul>
+          </article>
+        </div>
+        <p class="ed-note">If the finished file misses what we agreed, you get a free rebuild or a refund.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Questions buyers ask about Bookyourdata" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="byd-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="byd-try">Check a sample before you compare</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours and needs no card, call or signup. You then have a real file to set beside any plan or quote.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint ed-sources" aria-labelledby="byd-sources">
+    <div class="ed-wrap">
+      <h2 id="byd-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">Bookyourdata pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">UpLead pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Lusha pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">RocketReach pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/apollo-alternatives", "Apollo alternatives", "Six platforms plus Clean Rows, side by side."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/whats-in-the-file", "See what's in the file", "The standard fields and a CSV preview."], ["/compare/cognism-alternatives", "Cognism alternatives", "Quoted enterprise seats and pay per list compared."], ["/compare/rocketreach-alternatives", "RocketReach alternatives", "Contact lookup subscriptions and delivered lists."], ["/compare/b2b-data-providers", "B2B data providers compared", "Eight providers by price model and published price."]]} />
+</Layout>

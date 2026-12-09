@@ -16,6 +16,9 @@ const compare: Link[] = [
   ["/compare/lusha-alternatives", "Lusha alternatives", "Lusha and other providers compared on pricing model and fit."],
   ["/compare/uplead-alternatives", "UpLead alternatives", "UpLead and other providers compared on pricing model and fit."],
   ["/compare/seamless-ai-alternatives", "Seamless.AI alternatives", "Seamless.AI and other providers compared on how each one charges."],
+  ["/compare/rocketreach-alternatives", "RocketReach alternatives", "RocketReach and other providers compared on lookup plans, prices and fit."],
+  ["/compare/cognism-alternatives", "Cognism alternatives", "Cognism and other providers compared on quoted plans, prices and fit."],
+  ["/compare/bookyourdata-alternatives", "Bookyourdata alternatives", "Bookyourdata and other providers compared on credit packs and per list pricing."],
 ];
 
 const company: Link[] = [
