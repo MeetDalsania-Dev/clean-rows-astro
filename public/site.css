@@ -362,7 +362,7 @@ html.cv-off main>section,html.cv-off main>.ed-section,html.cv-off .site-footer{c
 .field-row-item{margin:0;padding:10px 12px;border:1px solid #e1e8e3;border-radius:8px;background:#fff;cursor:pointer;transition:background .15s,border-color .15s,box-shadow .15s}
 .field-row-item:hover{background:#f5faf7;border-color:#c6dbcd}
 .field-row-item.is-active{background:#e4f6ec;border-color:#007f5b;box-shadow:inset 3px 0 0 #007f5b}
-.field-row-item dt{font-family:"JetBrains Mono","JetBrains Mono Fallback",monospace;font-size:.6875rem;letter-spacing:.04em;color:#5c7264;margin:0 0 3px}
+.field-row-item dt{font-family:"JetBrains Mono","JetBrains Mono Fallback",monospace;font-size:0.75rem;letter-spacing:.04em;color:#5c7264;margin:0 0 3px}
 .field-row-item.is-active dt{color:#006c4c;font-weight:600}
 .field-row-item dd{margin:0;font-size:.875rem;font-weight:600;color:var(--ink);overflow-wrap:anywhere;line-height:1.35}
 @media(max-width:800px){
