@@ -1,0 +1,255 @@
+---
+import Layout from "../layouts/EditorialLayout.astro";
+import Hero from "../components/editorial/Hero.astro";
+import FAQ from "../components/editorial/FAQ.astro";
+import Related from "../components/editorial/Related.astro";
+import Contact from "../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does B2B data cost?",
+    "It depends on the model. In this index paid entry plans run from about $15 to $299.95 a month, platforms such as ZoomInfo and Cognism price through sales and a Clean Rows list costs $199 for 10,000 contacts (checked December 2026). Count the contacts you need before you compare.",
+  ],
+  [
+    "Which B2B data providers have a free plan?",
+    "Apollo, Lusha, Hunter, LeadIQ, Prospeo, Wiza, Adapt, Datanyze, Clay and Kaspr show free plans on their pricing pages (checked December 2026). Free plans suit a few lookups a month rather than a full campaign list.",
+  ],
+  [
+    "Why do some providers show no price?",
+    "ZoomInfo, Cognism and Seamless.AI price larger plans through sales, so the page shows plan names without a figure. Ask each one for a written quote that states seats, credits and term.",
+  ],
+  [
+    "Is it cheaper to buy a list than a subscription?",
+    "For one campaign with a clear ICP it often is, because you pay once and keep the file. For daily prospecting across many segments a subscription can cost less per contact.",
+  ],
+  [
+    "Why are some prices in euros?",
+    "Kaspr and Dropcontact showed their prices in euros on the day we checked, so the index labels them in euros and does not convert them. Exchange rates and taxes change the final amount you pay.",
+  ],
+  [
+    "How often is this index checked?",
+    "Each price was checked December 2026 and a dated screenshot is kept for every provider. Always check the provider’s own page before you buy.",
+  ],
+];
+
+const rows: [string, string, string, string, string, string][] = [
+  ["Apollo", "Seats with credits", "Free $0; Basic $49 a seat a month billed annually or $65 monthly; Professional $79 or $99; Organization custom", "https://www.apollo.io/pricing", "Annual or monthly", "Free plan"],
+  ["ZoomInfo", "Platform contract", "Teams and Enterprise plans; Enterprise through sales", "https://www.zoominfo.com/pricing", "Per year", "Free trial offered"],
+  ["Lusha", "Seats with credits", "Free $0; Starter $37.45 a month; Pro $52.45 a month; Premium $299.95 a month, all billed yearly; Scale custom", "https://www.lusha.com/pricing/", "Yearly for paid plans", "Free plan"],
+  ["Cognism", "Seats with credits", "No public price; Standard and Pro through sales", "https://www.cognism.com/pricing", "Not stated", "None shown"],
+  ["UpLead", "Monthly credits", "Essentials $99 a month; Plus $199 a month; Professional custom", "https://www.uplead.com/pricing/", "Monthly; Professional annual", "7 day trial"],
+  ["RocketReach", "Seats with exports", "Three annual or monthly plans by exports plus custom team plans", "https://rocketreach.co/pricing", "Annual or monthly", "None shown"],
+  ["Seamless.AI", "Quote", "Quote on request", "https://seamless.ai/pricing", "Not stated", "Free signup button"],
+  ["Hunter", "Credits with unlimited users", "Free $0; Starter ($408 billed yearly); Growth $104 a month; Scale $209 a month; Enterprise custom", "https://hunter.io/pricing", "Yearly or monthly", "Free plan"],
+  ["Snov.io", "Credits with unlimited seats", "Starter $29.25 a month and Pro S $74.25 a month on the annual view; from $39 monthly", "https://snov.io/pricing", "Monthly, quarterly or annual", "Free tier in the table"],
+  ["Kaspr", "Seats with credits", "Shown in euros: Free 0 EUR; Starter 59 EUR a user a month; Business 99 EUR a user a month", "https://www.kaspr.io/pricing", "Monthly", "Free plan"],
+  ["Lead411", "Monthly exports", "Spark $49 a month; Ignite from $150 a month", "https://www.lead411.com/pricing/", "Monthly or annual", "7 day trial"],
+  ["LeadIQ", "Credits with users", "Free $0; Pro from $15 a month billed annually at 2,400 credits a year; Enterprise custom", "https://leadiq.com/pricing", "Annual or monthly", "Free plan"],
+  ["ContactOut", "Per user plans", "Free, Email, Email + Phone and Team plans; price depends on the data regions you include", "https://contactout.com/pricing", "Per month", "Free plan"],
+  ["SignalHire", "Credits with unlimited users", "Free $0; Emails $57 and Phones $57 a month billed annually; Emails and Phones $83; Scale on request", "https://www.signalhire.com/pricing", "Yearly or monthly", "Free plan"],
+  ["Swordfish", "Unlimited use, fair use", "Professional $99 a month; Team $599 a month for 6 to 10 people; Data Licensing from $10,000 a month", "https://swordfish.ai/pricing", "Monthly or annual", "None shown"],
+  ["BookYourData", "Pay as you go credits", "Free Pack $0; packs from $99 for 250 credits; BeSpoke lists from $499 for 1,000 records", "https://www.bookyourdata.com/pricing", "No subscription", "Free Pack"],
+  ["Prospeo", "Credits a user", "Free $0; Starter $49 a month; Growth $99; Pro $249 (lower when billed yearly)", "https://prospeo.io/pricing", "Monthly or yearly", "Free plan"],
+  ["Wiza", "Per user plans", "Free $0; Email $83 a user a month and Email + Phone $166 billed annually; Team custom", "https://wiza.co/pricing", "Annual or monthly", "Free plan"],
+  ["Findymail", "Usage tiers", "Individual $99 a month; Pro $249; Team $399; Scale $999; Enterprise custom", "https://www.findymail.com/pricing/", "Per month", "Free start link"],
+  ["FullEnrich", "Credits with unlimited users", "Pro $55 a month at 1,000 credits; Enterprise custom", "https://fullenrich.com/pricing", "Monthly or annual", "Trial with 50 credits"],
+  ["Dropcontact", "Email enrichment credits", "Shown in euros: Starter 79 EUR a month; Growth 120 EUR a month", "https://www.dropcontact.com/pricing", "Monthly or yearly", "Free trial credits"],
+  ["Adapt", "Monthly credits", "Free $0; Starter $49 a month; Basic $99 a month; Custom", "https://www.adapt.io/pricing", "Monthly or yearly", "Free plan and trial"],
+  ["Datanyze", "Credits", "Nyze Lite $0; Pro 1 $21 a month and Pro 2 $39 a month billed yearly", "https://www.datanyze.com/pricing", "Yearly or monthly", "Free plan with trial"],
+  ["Clay", "Actions and data credits", "Free $0; Flex from $50 a month; Launch from $167 a month", "https://www.clay.com/pricing", "Monthly or annual", "Free plan"],
+  ["Clean Rows", "One time list", "10,000 contacts for $199; 50,000 for $799", "/pricing", "Paid once", "Free sample"],
+];
+
+const itemSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "B2B Data Pricing Index 2026: 25 providers compared",
+  itemListElement: rows.map(([name, , , url], i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name,
+    url: url.startsWith("/") ? `https://www.cleanrowsdata.com${url}` : url,
+  })),
+};
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="B2B Data Pricing Index 2026 | Clean Rows"
+  description="B2B data pricing for 25 providers in one table: plans, billing and free options checked December 2026 for a clear B2B data provider comparison."
+  modified="2026-12-11"
+  label="B2B Data Pricing Index"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[itemSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Pricing Index"
+    title="B2B Data Pricing Index: 25 Providers in One Table"
+    description="This B2B data pricing index puts 25 providers side by side: the entry prices each one shows, how it bills and whether it offers a free plan or trial. Every price links to the provider’s own pricing page and was checked December 2026. Clean Rows sells one time lists: 10,000 contacts for $199, paid once."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the 25 providers"
+    secondaryHref="#index-table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_data_pricing_2026.csv",
+      subline: "25 providers · checked December 2026",
+      rows: [
+        { initials: "AP", title: "Apollo · Free / $49 mo" },
+        { initials: "LU", title: "Lusha · Free / $37.45 mo" },
+        { initials: "CR", title: "Clean Rows · $199 one time" },
+      ],
+      chips: ["Linked pricing pages", "Checked Dec 2026"],
+    }}
+    strip={[
+      { strong: "25 providers checked", sub: "Every figure links to the seller’s own pricing page" },
+      { strong: "Currency labelled", sub: "Euro prices stay in euros with no conversion" },
+      { strong: "No subscription needed", sub: "Clean Rows charges $199 for 10,000 contacts once" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="index-table" aria-labelledby="idx-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PRICING INDEX</p>
+          <h2 id="idx-table">B2B data pricing by provider</h2>
+        </div>
+        <p>Prices are as shown on each pricing page from a browser in December 2026. Plans change often, so open the linked page before you buy. Two providers show prices in euros and they are labelled that way.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="idx-table-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="B2B data pricing by provider" aria-describedby="idx-table-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>25 B2B data providers side by side. Prices from each provider’s own pricing page, checked December 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Provider</th>
+              <th scope="col">Pricing model</th>
+              <th scope="col">Entry prices as shown (checked December 2026)</th>
+              <th scope="col">Billing</th>
+              <th scope="col">Free option</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(([provider, model, priceText, url, billing, freeOpt]) => (
+              <tr>
+                <th scope="row">{provider}</th>
+                <td data-label="Pricing model">{model}</td>
+                <td data-label="Entry prices"><a class="ed-inline" href={url} rel={url.startsWith("/") ? undefined : "noopener"}>{priceText}</a></td>
+                <td data-label="Billing">{billing}</td>
+                <td data-label="Free option">{freeOpt}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Where a page shows a price only for one region or only after a sales call, the table gives the plan structure and no figure.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="idx-models">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FIVE PRICE MODELS</p>
+        <h2 id="idx-models">How B2B data is priced</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><h3>Seats with credits</h3><p>Each user pays a monthly or yearly fee and gets a set number of reveals. Apollo, Lusha and Cognism work this way.</p></div></li>
+        <li><span>02</span><div><h3>Credits with unlimited users</h3><p>One plan covers the team and the credit count sets the price. Hunter, SignalHire and FullEnrich work this way.</p></div></li>
+        <li><span>03</span><div><h3>Pay as you go</h3><p>You buy a pack of credits once with no renewal. BookYourData sells packs this way.</p></div></li>
+        <li><span>04</span><div><h3>Platform contract</h3><p>A yearly agreement priced through sales. ZoomInfo and Cognism work this way.</p></div></li>
+        <li><span>05</span><div><h3>One time list</h3><p>A finished file built to your ICP and paid once. Clean Rows works this way.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="idx-compare">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FIVE CHECKS</p>
+        <h2 id="idx-compare">How to run a B2B data provider comparison</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>Count the contacts you will really export in a year, not the ones you will view.</li>
+            <li>Check what one credit buys. On several pages a phone number costs more credits than an email.</li>
+            <li>Multiply the seat price by the people who will search.</li>
+            <li>Add the hours someone will spend building and cleaning the list.</li>
+            <li>Compare that total with the price of the finished list you need.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="idx-list">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">LIST OR SEAT</p>
+        <h2 id="idx-list">When a list costs less than a seat</h2>
+      </div>
+      <div>
+        <p>A subscription suits a team that prospects every day and wants live search. A list suits a campaign with a clear ICP and a fixed number of contacts. At Clean Rows 10,000 contacts cost $199, with no seats and nothing to renew. You get a CSV or Google Sheet with <a class="ed-inline" href="/whats-in-the-file">the same standard fields</a> on every row.</p>
+        <p>Clean Rows builds each list fresh to your ICP from public B2B sources. Every business email passes two verification tools and a person reviews the file before delivery. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="B2B data pricing FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="idx-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="idx-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours and needs no card, call or signup. Then compare it with <a class="ed-inline" href="/pricing">Clean Rows pricing</a>.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="idx-rel">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">COMPARE IN DEPTH</p>
+          <h2 id="idx-rel">Related comparisons</h2>
+        </div>
+        <p>Open any provider breakdown or pricing guide for plan details, credit math and side by side tables.</p>
+      </div>
+      <div class="ed-related-grid">
+        <a href="/compare/apollo-alternatives"><span aria-hidden="true">↗</span><h3>Apollo alternatives</h3><p>Six platforms plus Clean Rows, side by side.</p></a>
+        <a href="/compare/zoominfo-alternatives"><span aria-hidden="true">↗</span><h3>ZoomInfo alternatives</h3><p>Pay per list or per seat, compared.</p></a>
+        <a href="/compare/b2b-data-subscriptions"><span aria-hidden="true">↗</span><h3>B2B data subscription or pay per list</h3><p>When a subscription fits and when a list does.</p></a>
+        <a href="/compare/rocketreach-alternatives"><span aria-hidden="true">↗</span><h3>RocketReach alternatives</h3><p>Contact lookup subscriptions and delivered lists.</p></a>
+        <a href="/compare/cognism-alternatives"><span aria-hidden="true">↗</span><h3>Cognism alternatives</h3><p>Quoted enterprise seats and pay per list compared.</p></a>
+        <a href="/compare/signalhire-pricing"><span aria-hidden="true">↗</span><h3>SignalHire pricing</h3><p>Plans, credits, yearly totals and per list comparison.</p></a>
+        <a href="/compare/apollo-pricing"><span aria-hidden="true">↗</span><h3>Apollo pricing</h3><p>Plans, credits per reveal and annual seat costs.</p></a>
+        <a href="/compare/lusha-pricing"><span aria-hidden="true">↗</span><h3>Lusha pricing</h3><p>Plans, seats, credits and yearly totals compared.</p></a>
+        <a href="/compare/clearbit-alternatives"><span aria-hidden="true">↗</span><h3>Clearbit alternatives</h3><p>Enrichment and list options with prices compared.</p></a>
+        <a href="/b2b-contact-database"><span aria-hidden="true">↗</span><h3>B2B contact database</h3><p>Database providers compared against one time lists.</p></a>
+        <a href="/compare/b2b-data-providers"><span aria-hidden="true">↗</span><h3>B2B data providers compared</h3><p>Providers compared by price model and published price.</p></a>
+        <a href="/pricing"><span aria-hidden="true">↗</span><h3>Clean Rows pricing</h3><p>One time packages, led by 10,000 contacts for $199.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

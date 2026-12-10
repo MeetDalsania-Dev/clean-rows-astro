@@ -1,0 +1,269 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does Lusha cost?",
+    "Lusha has a Free plan at $0, Starter at $37.45 a month, Pro at $52.45 a month and Premium at $299.95 a month, with paid plans billed yearly. Scale is custom. All figures are from [Lusha’s pricing page](https://www.lusha.com/pricing/) (checked December 2026).",
+  ],
+  [
+    "Is Lusha free?",
+    "Yes, Lusha has a Free plan at $0 with 40 credits a month and 1 seat. No credit card is needed, according to [Lusha’s pricing page](https://www.lusha.com/pricing/) (checked December 2026). Paid plans add credits, seats and features.",
+  ],
+  [
+    "How many seats does each Lusha plan include?",
+    "Free and Starter include 1 seat, Pro includes 2 seats and Premium includes 5 seats (checked December 2026). Scale has custom seats.",
+  ],
+  [
+    "How many credits does a Lusha email or phone number use?",
+    "Lusha’s pricing page does not list how many credits each kind of reveal uses (checked December 2026). Ask Lusha before you plan a list size.",
+  ],
+  [
+    "When is a one time list cheaper than a Lusha plan?",
+    "A one time list usually costs less when you need one list for a campaign rather than lookups all year. Clean Rows charges $199 for 10,000 contacts, paid once, with the research done for you. A plan fits better when reps look up contacts every day.",
+  ],
+  [
+    "Can I test a list before I buy?",
+    "Yes. Clean Rows sends a free sample built to your ICP within 24 hours with no card, call or signup. Check titles, company fit and emails before you decide.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Lusha Pricing: Plans, Credits and Seat Costs | Clean Rows"
+  description="Lusha pricing explained: Free, Starter, Pro, Premium and Scale plans, credits and seats per plan and when a one time list costs less than a plan."
+  modified="2026-12-10"
+  label="Lusha pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="Lusha pricing"
+    title="Lusha pricing: every plan, its credits and seats and what it costs in a year"
+    description="Lusha pricing has five plans: Free at $0, Starter at $37.45 a month, Pro at $52.45 a month and Premium at $299.95 a month, each paid plan billed yearly, plus Scale on custom pricing, all from [Lusha’s pricing page](https://www.lusha.com/pricing/) (checked December 2026). If you need one list for a campaign rather than a plan, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See Lusha plans"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="lu-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PLANS AND SEATS</p>
+          <h2 id="lu-plans">Lusha pricing plans</h2>
+        </div>
+        <p>Every figure below comes from Lusha’s own pricing page. Follow any price to check it.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="lu-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Lusha pricing plans" aria-describedby="lu-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>Lusha plans from Lusha’s own pricing page, checked December 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Price (checked December 2026)</th>
+              <th scope="col">Billing</th>
+              <th scope="col">Credits</th>
+              <th scope="col">Seats included</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Free</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">$0 a month</a></td>
+              <td data-label="Billing">Billed monthly</td>
+              <td data-label="Credits">40 credits a month</td>
+              <td data-label="Seats included">1 seat</td>
+            </tr>
+            <tr>
+              <th scope="row">Starter</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">$37.45 a month</a></td>
+              <td data-label="Billing">Billed yearly</td>
+              <td data-label="Credits">4,800 credits a year, granted upfront</td>
+              <td data-label="Seats included">1 seat</td>
+            </tr>
+            <tr>
+              <th scope="row">Pro</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">$52.45 a month</a></td>
+              <td data-label="Billing">Billed yearly</td>
+              <td data-label="Credits">7,200 credits a year, granted upfront</td>
+              <td data-label="Seats included">2 seats</td>
+            </tr>
+            <tr>
+              <th scope="row">Premium</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">$299.95 a month</a></td>
+              <td data-label="Billing">Billed yearly</td>
+              <td data-label="Credits">40,800 credits a year, granted upfront</td>
+              <td data-label="Seats included">5 seats</td>
+            </tr>
+            <tr>
+              <th scope="row">Scale</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">Custom</a></td>
+              <td data-label="Billing">By demo</td>
+              <td data-label="Credits">Custom credits a year</td>
+              <td data-label="Seats included">Custom seats</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">The Free plan needs no credit card. Pro and Premium add seats and features such as API access and team management.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="lu-credits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CREDIT RULES</p>
+        <h2 id="lu-credits">What a Lusha credit buys</h2>
+      </div>
+      <div>
+        <p>Lusha sells usage in credits. Its pricing page lists credits per plan but does not say how many credits an email or a phone number uses (checked December 2026).</p>
+        <p>Ask Lusha how many credits each kind of reveal uses before you plan a list size, because phone numbers and emails can use different amounts.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="lu-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="lu-annual">What a Lusha plan costs in a year</h2>
+        </div>
+        <p>These totals multiply the monthly prices above by 12 months, since paid plans are billed yearly. They do not include taxes or extra seats.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="lu-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Lusha annual totals" aria-describedby="lu-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Yearly total</th>
+              <th scope="col">Credits a year</th>
+              <th scope="col">Price per credit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Starter</th>
+              <td data-label="Yearly total">$449.40</td>
+              <td data-label="Credits a year">4,800</td>
+              <td data-label="Price per credit">About 9 cents</td>
+            </tr>
+            <tr>
+              <th scope="row">Pro</th>
+              <td data-label="Yearly total">$629.40</td>
+              <td data-label="Credits a year">7,200</td>
+              <td data-label="Price per credit">About 9 cents</td>
+            </tr>
+            <tr>
+              <th scope="row">Premium</th>
+              <td data-label="Yearly total">$3,599.40</td>
+              <td data-label="Credits a year">40,800</td>
+              <td data-label="Price per credit">About 9 cents</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">A credit is not always a whole contact, so compare the price per credit with care against a price per contact.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="lu-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">PLAN OR LIST</p>
+        <h2 id="lu-fit">When a list built to your ICP costs less than a Lusha plan</h2>
+        <p>A plan and a list are different purchases. A plan gives you a tool to look up and reveal contacts all year. A list gives you a finished file for one brief. Which one costs less depends on how often you prospect and who does the research.</p>
+        <p>A worked example with Lusha’s published figures: Starter costs $449.40 a year for 4,800 credits, which is about 9 cents a credit. A Clean Rows list of 10,000 contacts costs $199, paid once, which is about 2 cents a contact, with the research done for you.</p>
+        <p>Clean Rows builds each list fresh to your ICP from public B2B sources. Every business email passes two verification tools and a person reviews the file before delivery. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. You get a CSV or Google Sheet. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You need one list for one campaign to a clear ICP.</li>
+            <li>You need the whole list at once, not a few lookups a day.</li>
+            <li>Nobody on the team has time to search and reveal contacts.</li>
+            <li>A yearly commitment is more than the campaign needs.</li>
+            <li>You are an agency billing data to one client project.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>A Lusha plan usually fits better when</h3>
+          <ul>
+            <li>Reps look up contacts one at a time while they browse.</li>
+            <li>You want lookups inside the browser and your CRM.</li>
+            <li>You need contacts all year, not for one campaign.</li>
+            <li>Your ICP changes often.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Lusha pricing FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="lu-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="lu-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours and needs no card, call or signup. Set it beside the Lusha plan you are weighing.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint ed-sources" aria-labelledby="lu-sources">
+    <div class="ed-wrap">
+      <h2 id="lu-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">Lusha pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+        <li><a class="ed-inline" href="/b2b-data-pricing">B2B Data Pricing Index 2026</a><span>25 providers compared in one table.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/lusha-alternatives", "Lusha alternatives", "Lusha and alternative platforms, side by side."], ["/b2b-data-pricing", "B2B Data Pricing Index 2026", "25 providers compared on entry prices and billing."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/compare/apollo-pricing", "Apollo pricing", "Plans, credits per reveal and annual seat costs."], ["/compare/signalhire-pricing", "SignalHire pricing", "Plans, credits, yearly totals and per list comparison."], ["/whats-in-the-file", "See what’s in the file", "The standard fields and a CSV preview."]]} />
+</Layout>

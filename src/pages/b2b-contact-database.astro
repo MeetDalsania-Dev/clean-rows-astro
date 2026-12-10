@@ -1,0 +1,294 @@
+---
+import Layout from "../layouts/EditorialLayout.astro";
+import Hero from "../components/editorial/Hero.astro";
+import FAQ from "../components/editorial/FAQ.astro";
+import Related from "../components/editorial/Related.astro";
+import Contact from "../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What is a B2B contact database?",
+    "A B2B contact database is a searchable store of company and contact records, such as names, titles, work emails and phone numbers, sold on a subscription. Apollo, ZoomInfo, Lusha, UpLead and Cognism are examples. Your team searches it and exports the contacts it needs.",
+  ],
+  [
+    "How much does a B2B contact database cost?",
+    "Prices differ by model. Apollo, Lusha and UpLead publish plan prices on their pricing pages and ZoomInfo and Cognism price through sales (checked December 2026). See our [guide to subscriptions and pay per list](/compare/b2b-data-subscriptions) for the cost over a year.",
+  ],
+  [
+    "Is Clean Rows a B2B contact database?",
+    "No. Clean Rows builds a list for each order from public B2B sources and delivers a file you keep. 10,000 contacts cost $199, paid once.",
+  ],
+  [
+    "When is a list better than a contact database?",
+    "A list usually costs less when you need contacts for one campaign to a clear ICP and nobody has time to search. A database fits better when reps prospect every day.",
+  ],
+  [
+    "What fields does a Clean Rows list include?",
+    "Every row has name, exact title, company, domain, a verified business email, company HQ phone, LinkedIn URLs where found, company size, industry and location. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked.",
+  ],
+  [
+    "Can I test a list before I buy?",
+    "Yes. Clean Rows sends a free sample built to your ICP within 24 hours with no card, call or signup. Check titles, company fit and emails before you decide.",
+  ],
+];
+
+const itemSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "B2B contact database providers compared",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Apollo", url: "https://www.apollo.io/pricing" },
+    { "@type": "ListItem", position: 2, name: "ZoomInfo", url: "https://www.zoominfo.com/pricing" },
+    { "@type": "ListItem", position: 3, name: "Lusha", url: "https://www.lusha.com/pricing" },
+    { "@type": "ListItem", position: 4, name: "UpLead", url: "https://www.uplead.com/pricing/" },
+    { "@type": "ListItem", position: 5, name: "Cognism", url: "https://www.cognism.com/pricing" },
+    { "@type": "ListItem", position: 6, name: "Clean Rows", url: "https://www.cleanrowsdata.com/pricing" },
+  ],
+};
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="B2B Contact Database Providers Compared | Clean Rows"
+  description="B2B contact database options compared: Apollo, ZoomInfo, Lusha, UpLead and Cognism by price model, plus when a list built to your ICP fits better."
+  modified="2026-12-11"
+  label="B2B contact database"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[itemSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="B2B contact database"
+    title="B2B contact database options and when a list built to your ICP fits better"
+    description="The main B2B contact database providers are Apollo, ZoomInfo, Lusha, UpLead and Cognism, each sold as a subscription you search yourself. If you need one list for a campaign rather than database access, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the comparison table"
+    secondaryHref="#table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="bcd-pay">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">HOW YOU WANT TO PAY</p>
+          <h2 id="bcd-pay">Choose by the way you want to pay</h2>
+        </div>
+      </div>
+      <div class="ed-cards">
+        <article>
+          <span class="ed-index">01</span>
+          <h3>You want to search a database every day</h3>
+          <p>Apollo, Lusha and UpLead publish plan prices and let your team search, reveal and export within a plan allowance. ZoomInfo and Cognism sell yearly or seat based plans through sales.</p>
+        </article>
+        <article>
+          <span class="ed-index">02</span>
+          <h3>You want one list for a campaign</h3>
+          <p>A list building service researches the contacts for you. Clean Rows publishes <a class="ed-inline" href="/pricing">package prices</a> and delivers a CSV or Google Sheet.</p>
+        </article>
+        <article>
+          <span class="ed-index">03</span>
+          <h3>You want to know what is in a contact record first</h3>
+          <p>Read <a class="ed-inline" href="/blog/b2b-contact-data-explained">B2B contact data explained</a> for the field groups, decay and sources.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" id="table" aria-labelledby="bcd-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SIDE BY SIDE</p>
+          <h2 id="bcd-table">B2B contact database providers compared</h2>
+        </div>
+        <p>Five B2B contact database providers and Clean Rows side by side. Follow any price to the provider’s own pricing page, checked December 2026. Clean Rows builds a list to your brief; it is not a database you search.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="bcd-table-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="B2B contact database providers compared" aria-describedby="bcd-table-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>Five B2B contact database providers and Clean Rows side by side. Prices from each provider’s own pricing page, checked December 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Model</th>
+              <th scope="col">Pricing (checked December 2026)</th>
+              <th scope="col">Who it fits</th>
+              <th scope="col">Limits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Apollo</th>
+              <td data-label="Model">Database subscription with sequences and a dialer</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Free plan with 900 credits; Basic $49 a seat a month billed annually with 30,000 credits</a></td>
+              <td data-label="Who it fits">Teams that prospect daily and want data and outreach in one tool</td>
+              <td data-label="Limits">Credit allowance set by plan; your team does the searching</td>
+            </tr>
+            <tr>
+              <th scope="row">ZoomInfo</th>
+              <td data-label="Model">Database platform with intent data and enrichment</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">Teams and Enterprise plans billed per year; see the pricing page for the current figure</a></td>
+              <td data-label="Who it fits">Larger sales teams that want a broad platform on a yearly contract</td>
+              <td data-label="Limits">Yearly billing; Enterprise is priced by talking to sales</td>
+            </tr>
+            <tr>
+              <th scope="row">Lusha</th>
+              <td data-label="Model">Contact lookup with a B2B database</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Free plan with 40 credits a month; Starter $37.45 a month billed yearly with 4,800 credits a year</a></td>
+              <td data-label="Who it fits">Reps who look up contacts one at a time</td>
+              <td data-label="Limits">Credits set by plan; 1 seat on Starter</td>
+            </tr>
+            <tr>
+              <th scope="row">UpLead</th>
+              <td data-label="Model">Database subscription for list building</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">7 day free trial with 5 credits; Essentials $99 a month with 170 credits</a></td>
+              <td data-label="Who it fits">Teams that build lists themselves with a published price</td>
+              <td data-label="Limits">Professional plan is annual only and priced by quote</td>
+            </tr>
+            <tr>
+              <th scope="row">Cognism</th>
+              <td data-label="Model">Database subscription with intent data</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">Quote on request; Standard and Pro each include 5 seats</a></td>
+              <td data-label="Who it fits">Teams that want a sales led data platform with seats for a team</td>
+              <td data-label="Limits">No prices published; 1 credit reveals 1 contact</td>
+            </tr>
+            <tr>
+              <th scope="row">Clean Rows</th>
+              <td data-label="Model">List building service: one file per order</td>
+              <td data-label="Pricing"><a class="ed-inline" href="/pricing">10,000 contacts for $199, one time; free sample first</a></td>
+              <td data-label="Who it fits">A defined list for a campaign without a seat or subscription</td>
+              <td data-label="Limits">No database, intent data, tech stack data or outreach tools; research starts when you order</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">A database gives you ongoing access while you pay. A list gives you a finished file you keep. Compare the cost of the months you would really use the database with the cost of the lists you would really order.</p>
+      <p class="ed-note">You may also want the <a class="ed-inline" href="/compare/apollo-alternatives">Apollo alternatives</a> page, the <a class="ed-inline" href="/compare/zoominfo-alternatives">ZoomInfo alternatives</a> page or our guide to <a class="ed-inline" href="/compare/b2b-data-subscriptions">subscriptions and pay per list</a>.</p>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="/pricing">See packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="bcd-compare">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HOW TO COMPARE</p>
+        <h2 id="bcd-compare">How to compare a contact database with a list</h2>
+      </div>
+      <div>
+        <p>Ask each provider the same questions in writing before you compare prices.</p>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>How many contacts can you export in the term, not only view?</li>
+            <li>What does one credit buy: an email, a phone number or a whole contact?</li>
+            <li>How many seats are included and what does each extra seat cost?</li>
+            <li>Who will run the searches and how many hours will that take?</li>
+            <li>Is the contact checked when you export it or only when it was stored?</li>
+            <li>What happens at renewal?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="bcd-us">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CLEAN ROWS IN THE SAME FORMAT</p>
+        <h2 id="bcd-us">Who Clean Rows suits and who it does not</h2>
+        <p>Clean Rows does one job: it builds a B2B lead list for each order. The research follows your roles, seniority, industries, company size and locations. Business emails go through two email verification tools and a person reviews the list. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> before you order.</p>
+      </div>
+      <div>
+        <div class="ed-two-lists">
+          <article>
+            <h3>Clean Rows suits</h3>
+            <ul>
+              <li>Teams that need one list for one campaign</li>
+              <li>Teams with a clear ICP and no time to run searches</li>
+              <li>Agencies that bill data to a client project</li>
+              <li>Buyers who want a person to review the list before delivery</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Clean Rows does not suit</h3>
+            <ul>
+              <li>Teams that want alerts when a contact changes jobs</li>
+              <li>Sales teams that rank accounts by buyer intent signals</li>
+              <li>Anyone who needs to enrich CRM records automatically</li>
+              <li>Callers who need a mobile on every row</li>
+              <li>Buyers who need technology stack data</li>
+              <li>People who want an immediate download</li>
+            </ul>
+          </article>
+        </div>
+        <p class="ed-note">If the finished file misses what we agreed, you get a free rebuild or a refund.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="B2B contact database FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="bcd-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="bcd-try">Check a sample before you compare</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours and needs no card, call or signup. You then have a real file to set beside any plan or quote.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint ed-sources" aria-labelledby="bcd-sources">
+    <div class="ed-wrap">
+      <h2 id="bcd-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">ZoomInfo pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Lusha pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">UpLead pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">Cognism pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/b2b-data-providers", "B2B data providers", "Providers compared by price model and published price."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/compare/apollo-alternatives", "Apollo alternatives", "Six platforms plus Clean Rows, side by side."], ["/compare/zoominfo-alternatives", "ZoomInfo alternatives", "Pay per list or per seat, compared."], ["/b2b-data-pricing", "B2B Data Pricing Index 2026", "25 providers compared on entry prices and billing."], ["/whats-in-the-file", "See what’s in the file", "The standard fields and a CSV preview."]]} />
+</Layout>

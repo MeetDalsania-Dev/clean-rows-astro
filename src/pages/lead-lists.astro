@@ -1,0 +1,412 @@
+---
+import { orgRef } from "../data/entity";
+import Layout from "../layouts/EditorialLayout.astro";
+import Hero from "../components/editorial/Hero.astro";
+import FAQ from "../components/editorial/FAQ.astro";
+import Related from "../components/editorial/Related.astro";
+import Contact from "../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What is a lead list?",
+    "A lead list is a file of people who fit your ideal customer profile, with names, titles, work emails and company details for outreach. Clean Rows builds each lead list fresh to the roles, industries and locations you choose.",
+  ],
+  [
+    "How much does a lead list cost?",
+    "10,000 contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
+  ],
+  [
+    "Are free lead lists any good?",
+    "Free lists are usually old, broad or unverified, so check them before you send. Clean Rows offers a free sample built to your own ICP instead, so you can check the fit first.",
+  ],
+  [
+    "What is the difference between a lead list and a sales lead list?",
+    "The terms mean the same thing in most cases: a list of prospects for sales outreach. A sales lead list often focuses on decision makers who can buy.",
+  ],
+  [
+    "Do you include mobile numbers?",
+    "Yes, where a direct mobile is found in public sources. That is roughly 50 to 60 percent of rows and each one is marked. Every row has the company HQ phone as a second route.",
+  ],
+  [
+    "Can I get a free sample first?",
+    "Yes. Send the roles, industries and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
+  ],
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Lead lists",
+  serviceType: "B2B lead list building",
+  provider: orgRef,
+  url: "https://www.cleanrowsdata.com/lead-lists",
+  description:
+    "Lead lists of decision makers by role, industry, company size and location with verified work emails, built to your brief.",
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Growth: 10,000 lead list contacts",
+      price: "199",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+    {
+      "@type": "Offer",
+      name: "Scale: 50,000 lead list contacts",
+      price: "799",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+  ],
+};
+
+const packageRows: [string, string, string, string, string][] = [
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "About 3 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "24 hours"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "48 hours"],
+  ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
+];
+
+const planDataMap: Record<string, { badge: string; cta: string; value: string }> = {
+  Starter: { badge: "", cta: "Choose Starter", value: "1000" },
+  Growth: { badge: "Start here", cta: "Choose Growth", value: "10000" },
+  Scale: { badge: "SAVE 36%", cta: "Choose Scale", value: "50000" },
+  Enterprise: { badge: "TAILORED QUOTE", cta: "Request a quote", value: "100000+" },
+};
+---
+
+<Layout
+  title="Lead Lists: 10,000 Contacts for $199 | Clean Rows"
+  description="Lead lists built to your ICP: decision makers by role, industry and company size with verified business emails. 10,000 contacts for $199, one time."
+  modified="2026-12-11"
+  label="Lead lists"
+  faqs={faqs}
+  extraSchema={[serviceSchema]}
+>
+  <Hero
+    label="Lead lists"
+    title="Lead lists"
+    accent="built to your ICP, paid once"
+    description="Lead lists from Clean Rows give you the decision makers you want to reach, by role, seniority, industry, company size and location, with exact titles, verified work emails, LinkedIn URLs and company details. We build each list fresh to your ICP and deliver 10,000 contacts for $199 as a CSV or Google Sheet file."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See packages"
+    secondaryHref="#packages"
+    proof="10,000 lead list contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "lead_lists.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO, Founder" },
+        { initials: "CM", title: "Marketing Director" },
+      ],
+      chips: ["Verified emails", "CSV or Google Sheet"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every business email passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "A free rebuild or a refund if the list misses the agreed brief" },
+      { strong: "CSV or Google Sheet", sub: "Built fresh to your ICP and ready to import" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="ll-fields">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHAT YOU GET</p>
+          <h2 id="ll-fields">What is in every lead list</h2>
+        </div>
+        <p>Every row carries the same standard fields, so you know what you are buying before you pay. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ll-fields-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every lead list" aria-describedby="ll-fields-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Field</th>
+              <th scope="col">What it contains</th>
+              <th scope="col">Coverage notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example VP of Sales</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
+            <tr><th scope="row">Company</th><td data-label="What it contains">Company name</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Roughly 50 to 60 percent of rows, marked per row</td></tr>
+            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Not included: tech stack data, intent data or personal emails. We never include consumer data.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ll-titles">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE TITLE MAP</p>
+          <h2 id="ll-titles">Which lead lists you can order</h2>
+        </div>
+        <p>A lead list is defined by who is on it. Most orders start from one of these list types and add filters from there. We agree the title map with you before research starts.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ll-titles-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which lead lists you can order" aria-describedby="ll-titles-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Title family</th>
+              <th scope="col">Who it usually is</th>
+              <th scope="col">Include when</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Executive lead lists</th><td data-label="Who it usually is">CEOs, founders, presidents and other C level leaders</td><td data-label="Include when">You sell to the person who signs</td></tr>
+            <tr><th scope="row">Sales lead lists</th><td data-label="Who it usually is">Heads of sales, sales directors and revenue leaders</td><td data-label="Include when">You sell sales tools, training or services</td></tr>
+            <tr><th scope="row">Marketing lead lists</th><td data-label="Who it usually is">CMOs, marketing directors and demand generation leads</td><td data-label="Include when">You sell to marketing teams or agencies</td></tr>
+            <tr><th scope="row">Finance and HR lead lists</th><td data-label="Who it usually is">CFOs, controllers, HR directors and people leaders</td><td data-label="Include when">You sell finance, payroll or people products</td></tr>
+            <tr><th scope="row">IT and engineering lead lists</th><td data-label="Who it usually is">CTOs, CIOs, IT managers and engineering leaders</td><td data-label="Include when">You sell software or infrastructure</td></tr>
+            <tr><th scope="row">Industry lead lists</th><td data-label="Who it usually is">Owners and managers at companies in one industry</td><td data-label="Include when">Your product fits one vertical</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Roles and industries can be combined in one order, such as finance leaders at manufacturers. Browse by <a class="ed-inline" href="/lists/by-job-title">job title</a> or <a class="ed-inline" href="/lists/by-industry">industry</a> to start.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="ll-count">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">STRAIGHT ANSWER</p>
+        <h2 id="ll-count">How many contacts can a lead list have?</h2>
+      </div>
+      <div>
+        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, industries, company size and locations you set. A narrow brief returns fewer rows than a broad one. The count is known only after the build runs.</p>
+        <p>Every list is built fresh to your ICP.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ll-for">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHO IT IS FOR</p>
+        <h2 id="ll-for">Lead lists for sales teams, agencies and founders</h2>
+      </div>
+      <div>
+        <p>Sales teams use lead lists to fill a campaign with the people who own the problem. Agencies order a separate list for each client brief. Founders use a list to test a new market before they hire sales staff.</p>
+        <p>Want to buy by email list wording? See <a class="ed-inline" href="/buy-b2b-leads">buy B2B email lists</a>. New to the term? Read <a class="ed-inline" href="/blog/what-is-a-lead-list">what a lead list is</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="ll-filters">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FILTERS YOU SET</p>
+          <h2 id="ll-filters">Lead list filters you set</h2>
+        </div>
+        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Lead list filters you set" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Filter</th>
+              <th scope="col">What you can set</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Role and seniority</th><td data-label="What you can set">Exact titles or title families, from managers to C level</td></tr>
+            <tr><th scope="row">Industry</th><td data-label="What you can set">One or several industries</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What you can set">Employee band</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">The locations of the people or companies you want</td></tr>
+            <tr><th scope="row">Contacts per company</th><td data-label="What you can set">One or several people at each company</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Your clients, current customers or any companies to leave out</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ll-built">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HOW IT IS BUILT</p>
+        <h2 id="ll-built">How each lead list is built</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><h3>Brief</h3><p>You send roles, seniority, industries, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
+        <li><span>02</span><div><h3>Research</h3><p>We research every row fresh from public B2B sources when you order.</p></div></li>
+        <li><span>03</span><div><h3>Email verification</h3><p>Each business email passes two verification tools.</p></div></li>
+        <li><span>04</span><div><h3>Deduplication</h3><p>Duplicate people and rows are removed.</p></div></li>
+        <li><span>05</span><div><h3>Human review</h3><p>A person checks titles, companies and fit against your brief.</p></div></li>
+        <li><span>06</span><div><h3>Delivery</h3><p>You get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="ll-pricing">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
+          <h2 id="ll-pricing">Lead list pricing</h2>
+        </div>
+        <p>10,000 lead list contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+      </div>
+      <div class="ed-plan-cards" id="plan-options">
+        {packageRows.map(([name, leads, price, rate, delivery]) => {
+          const meta = planDataMap[name] ?? { badge: "", cta: `Choose ${name}`, value: "10000" };
+          const deliveryLine = `Delivery ${delivery.charAt(0).toLowerCase() + delivery.slice(1)}`;
+          return (
+            <article class:list={{ "ed-plan-growth": name === "Growth" }}>
+              <div class="ed-plan-head">
+                <h3>{name}</h3>
+                {meta.badge && <span class="ed-plan-badge">{meta.badge}</span>}
+              </div>
+              <p class="ed-plan-diff"><strong>{leads} contacts · {deliveryLine}</strong></p>
+              <strong>{price}</strong>
+              <p class="ed-plan-rate">{rate}</p>
+              <a class="ed-plan-btn" href="#contact" data-plan={meta.value}>
+                {meta.cta} <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          );
+        })}
+      </div>
+      <a class="ed-button ed-primary" data-sample href="#contact">
+        Get a free sample
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ll-prebuilt">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TWO WAYS TO BUY</p>
+          <h2 id="ll-prebuilt">Prebuilt lead lists or a list built to your brief</h2>
+        </div>
+        <p>Lead lists are sold as prebuilt files, as database credits and as lists researched for one order. Here is how they differ.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ll-prebuilt-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt lead lists or a list built to your brief" aria-describedby="ll-prebuilt-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Question</th>
+              <th scope="col">Prebuilt list</th>
+              <th scope="col">Clean Rows list built to your ICP</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">When is the data gathered?</th><td data-label="Prebuilt list">Before you buy, on the seller’s own refresh schedule</td><td data-label="Clean Rows list built to your ICP">For your order, after you brief us</td></tr>
+            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
+            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
+            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Role, seniority, industry, company size, location and exclusions</td></tr>
+            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">People change jobs often, so the date a list was gathered matters. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="ll-buyers">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHO USES IT</p>
+          <h2 id="ll-buyers">Who uses lead lists</h2>
+        </div>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Who uses lead lists" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Buyer</th>
+              <th scope="col">How they use the list</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Sales teams</th><td data-label="How they use the list">Fill outbound campaigns with decision makers who fit the ICP.</td></tr>
+            <tr><th scope="row">Marketing and lead generation agencies</th><td data-label="How they use the list">Order one list per client brief. See <a class="ed-inline" href="/for/agencies">B2B lead lists for agencies</a>.</td></tr>
+            <tr><th scope="row">SaaS companies</th><td data-label="How they use the list">Reach the buyer and the user of a product. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
+            <tr><th scope="row">Recruiters</th><td data-label="How they use the list">Reach hiring managers at target companies. See <a class="ed-inline" href="/for/recruitment">B2B lead lists for recruiters</a>.</td></tr>
+            <tr><th scope="row">Founders</th><td data-label="How they use the list">Test a new market with one list before hiring sales staff.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="ed-subhead">How to get replies from a lead list</h3>
+      <ul class="ed-two-lists" role="list">
+        <li>Write to one role with one problem per campaign.</li>
+        <li>Name the reason you are writing in the first line.</li>
+        <li>Keep the first email short.</li>
+        <li>Offer one clear next step.</li>
+        <li>Send one follow up at most.</li>
+      </ul>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="#packages">See packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ll-sources">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
+        <h2 id="ll-sources">Data sources and compliance</h2>
+      </div>
+      <div>
+        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Lead lists FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="ll-close">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+          <h2 id="ll-close">Get a lead list sample built to your brief</h2>
+        </div>
+        <p>Send the roles, industries and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+      </div>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="#packages">See packages</a>
+        </div>
+      </div>
+      <p class="ed-note">See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
+    </div>
+  </section>
+
+  <Related tint items={[["/buy-b2b-leads", "Buy B2B email lists", "How to buy B2B leads and every list by role and industry."], ["/lists/by-job-title", "Lists by job title", "Browse every role list on one page."], ["/lists/by-industry", "Lists by industry", "Browse every sector list on one page."]]} />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

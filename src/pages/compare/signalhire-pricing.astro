@@ -1,0 +1,265 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does SignalHire cost?",
+    "SignalHire has a Free plan at $0. The Emails plan and the Phones plan cost $57 a month each billed annually or $69 billed monthly. The combined Emails and Phones plan costs $83 or $99 and Scale is on request. All figures are at the default credit step on [SignalHire’s pricing page](https://www.signalhire.com/pricing) (checked December 2026).",
+  ],
+  [
+    "Is SignalHire free?",
+    "Yes, SignalHire has a Free plan with 5 credits a month (10 with its browser extension) and no credit card is needed (checked December 2026). Paid plans add credits and unlimited users.",
+  ],
+  [
+    "Why does the SignalHire price change on the pricing page?",
+    "Each paid plan has a credit slider. Moving it changes both the credits and the price, so the figures here are at the default step shown on the page (checked December 2026).",
+  ],
+  [
+    "Does SignalHire charge per user?",
+    "No. The pricing page lists unlimited users on the Emails, Phones and Emails and Phones plans (checked December 2026). You pay for the plan and its credits.",
+  ],
+  [
+    "When is a one time list cheaper than SignalHire?",
+    "A one time list usually costs less when you need one list for a campaign rather than lookups all year. Clean Rows charges $199 for 10,000 contacts, paid once, with the research done for you. A plan fits better when you look up individual profiles every day.",
+  ],
+  [
+    "Can I test a list before I buy?",
+    "Yes. Clean Rows sends a free sample built to your ICP within 24 hours with no card, call or signup. Check titles, company fit and emails before you decide.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="SignalHire Pricing: Plans, Credits and Costs | Clean Rows"
+  description="SignalHire pricing explained: Free, Emails, Phones, Emails and Phones and Scale plans, monthly and yearly prices, credits and when a list costs less."
+  modified="2026-12-11"
+  label="SignalHire pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="SignalHire pricing"
+    title="SignalHire pricing: every plan, its credits and what it costs in a year"
+    description="SignalHire pricing has five plans: Free at $0, the Emails plan and the Phones plan at $57 a month each billed annually or $69 billed monthly, the combined Emails and Phones plan at $83 a month billed annually or $99 monthly and Scale on request, all from [SignalHire’s pricing page](https://www.signalhire.com/pricing) (checked December 2026). If you need one list for a campaign rather than a plan, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See SignalHire plans"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="sh-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PLANS AND CREDITS</p>
+          <h2 id="sh-plans">SignalHire pricing plans</h2>
+        </div>
+        <p>Every figure below comes from SignalHire’s own pricing page at the default credit slider step. Moving the slider changes the price. Follow any price to check it.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="sh-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="SignalHire pricing plans" aria-describedby="sh-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>SignalHire plans at the default credit slider step from SignalHire’s pricing page, checked December 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Billed yearly (checked December 2026)</th>
+              <th scope="col">Billed monthly (checked December 2026)</th>
+              <th scope="col">Credits at the default step</th>
+              <th scope="col">Users</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Free</th>
+              <td data-label="Billed yearly"><a class="ed-inline" href="https://www.signalhire.com/pricing" rel="noopener">$0</a></td>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://www.signalhire.com/pricing" rel="noopener">$0</a></td>
+              <td data-label="Credits">5 credits a month (10 with the browser extension)</td>
+              <td data-label="Users">Not stated</td>
+            </tr>
+            <tr>
+              <th scope="row">Emails</th>
+              <td data-label="Billed yearly"><a class="ed-inline" href="https://www.signalhire.com/pricing" rel="noopener">$57 a month billed annually</a></td>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://www.signalhire.com/pricing" rel="noopener">$69 a month</a></td>
+              <td data-label="Credits">12,000 credits on the yearly view; 1,000 on the monthly view</td>
+              <td data-label="Users">Unlimited users</td>
+            </tr>
+            <tr>
+              <th scope="row">Phones</th>
+              <td data-label="Billed yearly"><a class="ed-inline" href="https://www.signalhire.com/pricing" rel="noopener">$57 a month billed annually</a></td>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://www.signalhire.com/pricing" rel="noopener">$69 a month</a></td>
+              <td data-label="Credits">5,400 credits on the yearly view; 435 on the monthly view</td>
+              <td data-label="Users">Unlimited users</td>
+            </tr>
+            <tr>
+              <th scope="row">Emails and Phones</th>
+              <td data-label="Billed yearly"><a class="ed-inline" href="https://www.signalhire.com/pricing" rel="noopener">$83 a month billed annually</a></td>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://www.signalhire.com/pricing" rel="noopener">$99 a month</a></td>
+              <td data-label="Credits">Unlimited credits at the top step</td>
+              <td data-label="Users">Unlimited users</td>
+            </tr>
+            <tr>
+              <th scope="row">Scale</th>
+              <td data-label="Billed yearly"><a class="ed-inline" href="https://www.signalhire.com/pricing" rel="noopener">Let’s talk</a></td>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://www.signalhire.com/pricing" rel="noopener">Let’s talk</a></td>
+              <td data-label="Credits">Bulk licence and custom contact details</td>
+              <td data-label="Users">Unlimited users</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">The Emails plan reveals emails only and the Phones plan reveals phone numbers only. Emails and Phones covers both. No credit card is needed for the Free plan.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="sh-credits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CREDIT RULES</p>
+        <h2 id="sh-credits">What a SignalHire credit buys</h2>
+      </div>
+      <div>
+        <p>SignalHire sells usage in credits per plan. Its pricing page lists the credits for each plan but does not state how many credits one reveal uses (checked December 2026).</p>
+        <p>The plan type decides what you can reveal: emails, phone numbers or both. Ask SignalHire how credits are counted before you plan a list size.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="sh-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="sh-annual">What a SignalHire plan costs in a year</h2>
+        </div>
+        <p>These totals multiply the default monthly figures above by 12 months. They do not include taxes.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="sh-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="SignalHire annual totals" aria-describedby="sh-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Billed yearly, 12 months</th>
+              <th scope="col">Billed monthly, 12 months</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Emails</th>
+              <td data-label="Billed yearly, 12 months">$684</td>
+              <td data-label="Billed monthly, 12 months">$828</td>
+            </tr>
+            <tr>
+              <th scope="row">Phones</th>
+              <td data-label="Billed yearly, 12 months">$684</td>
+              <td data-label="Billed monthly, 12 months">$828</td>
+            </tr>
+            <tr>
+              <th scope="row">Emails and Phones</th>
+              <td data-label="Billed yearly, 12 months">$996</td>
+              <td data-label="Billed monthly, 12 months">$1,188</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">On the yearly view the Emails plan works out at about 6 cents per credit ($684 for 12,000 credits).</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="sh-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">PLAN OR LIST</p>
+        <h2 id="sh-fit">When a list built to your ICP costs less than a SignalHire plan</h2>
+        <p>A plan and a list are different purchases. A plan gives you a tool to look up people and reveal their details. A list gives you a finished file for one brief. Which one costs less depends on how often you look people up and who does the research.</p>
+        <p>A worked example with SignalHire’s published figures: the Emails plan costs $684 a year billed yearly for 12,000 credits. A Clean Rows list of 10,000 contacts costs $199, paid once, with the research done for you and each business email checked with two verification tools.</p>
+        <p>Clean Rows builds each list fresh to your ICP from public B2B sources. Every business email passes two verification tools and a person reviews the file before delivery. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. You get a CSV or Google Sheet. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You need one list for one campaign to a clear ICP.</li>
+            <li>You need company and role filters across a whole market, not one profile at a time.</li>
+            <li>Nobody on the team has time to search and reveal contacts.</li>
+            <li>You would cancel after the campaign.</li>
+            <li>You are an agency billing data to one client project.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>A SignalHire plan usually fits better when</h3>
+          <ul>
+            <li>Recruiters or reps look up individual profiles every day.</li>
+            <li>You want a browser extension that reveals details on profile pages.</li>
+            <li>You need contact details all year.</li>
+            <li>Several users share one account.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="SignalHire pricing FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="sh-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="sh-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours and needs no card, call or signup. Set it beside the SignalHire plan you are weighing.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint ed-sources" aria-labelledby="sh-sources">
+    <div class="ed-wrap">
+      <h2 id="sh-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.signalhire.com/pricing" rel="noopener">SignalHire pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+        <li><a class="ed-inline" href="/b2b-data-pricing">B2B Data Pricing Index 2026</a><span>25 providers compared in one table.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/b2b-data-pricing", "B2B Data Pricing Index 2026", "25 providers compared on entry prices and billing."], ["/compare/b2b-data-providers", "B2B data providers compared", "Providers compared by price model and published price."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/compare/apollo-pricing", "Apollo pricing", "Plans, credits per reveal and annual seat costs."], ["/compare/lusha-pricing", "Lusha pricing", "Plans, seats, credits and yearly totals compared."], ["/whats-in-the-file", "See what’s in the file", "The standard fields and a CSV preview."]]} />
+</Layout>

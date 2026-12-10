@@ -1,0 +1,293 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What happened to Clearbit?",
+    "Clearbit’s site says Clearbit has joined HubSpot. Its pricing address opens that page with no prices (checked December 2026). The page shows a login button for existing customers.",
+  ],
+  [
+    "Which Clearbit alternative publishes its prices?",
+    "Apollo, Lusha, Hunter and FullEnrich publish plan prices on their pricing pages (checked December 2026). Clean Rows publishes its list prices: 10,000 contacts for $199, one time.",
+  ],
+  [
+    "Is there a free Clearbit alternative?",
+    "Apollo, Lusha and Hunter offer free plans and FullEnrich offers a free trial with 50 credits (checked December 2026). Each one limits credits, so check the allowance against your volume.",
+  ],
+  [
+    "Does Clean Rows enrich my existing records?",
+    "No. Clean Rows builds new lists to your brief and does not run enrichment on records you already hold. Choose an enrichment tool for that job.",
+  ],
+  [
+    "Can I buy contact data without a subscription?",
+    "Yes. A Clean Rows order is a single purchase with no seats and no renewal. You send the brief, check a free sample and pay for the list you want.",
+  ],
+  [
+    "How do I test a list provider without a sales call?",
+    "Ask for a sample built on your own ICP. Clean Rows sends a free sample within 24 hours with no card, call or signup. Check titles, company fit and emails before you decide.",
+  ],
+];
+
+const itemSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Clearbit alternatives compared on this page",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Clearbit", url: "https://clearbit.com/pricing" },
+    { "@type": "ListItem", position: 2, name: "Apollo", url: "https://www.apollo.io/pricing" },
+    { "@type": "ListItem", position: 3, name: "Lusha", url: "https://www.lusha.com/pricing" },
+    { "@type": "ListItem", position: 4, name: "Hunter", url: "https://hunter.io/pricing" },
+    { "@type": "ListItem", position: 5, name: "FullEnrich", url: "https://fullenrich.com/pricing" },
+    { "@type": "ListItem", position: 6, name: "Clean Rows", url: "https://www.cleanrowsdata.com/pricing" },
+  ],
+};
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Clearbit Alternatives With Prices Compared | Clean Rows"
+  description="Compare Clearbit alternatives now that Clearbit has joined HubSpot: Apollo, Lusha, Hunter, FullEnrich and Clean Rows, with linked prices and fit."
+  modified="2026-12-11"
+  label="Clearbit alternatives"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[itemSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Clearbit alternatives"
+    title="Clearbit alternatives now that Clearbit has joined HubSpot"
+    description="The main Clearbit alternatives are Apollo, Lusha, Hunter, FullEnrich and Clean Rows. Clearbit’s pricing page now opens a page saying it has joined HubSpot. If you need a list for a campaign rather than enrichment, Clean Rows builds it to your ICP: 10,000 contacts for $199, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the comparison table"
+    secondaryHref="#table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="cb-pay">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">HOW YOU WANT TO PAY</p>
+          <h2 id="cb-pay">Choose by the way you want to pay</h2>
+        </div>
+      </div>
+      <div class="ed-cards">
+        <article>
+          <span class="ed-index">01</span>
+          <h3>You want enrichment inside your tools</h3>
+          <p>Apollo, Lusha and FullEnrich enrich contacts and companies with credits. Each one publishes plan prices. Existing HubSpot customers can ask HubSpot about the Clearbit data.</p>
+        </article>
+        <article>
+          <span class="ed-index">02</span>
+          <h3>You want to find and verify emails</h3>
+          <p>Hunter finds and verifies work emails by domain or name on a credit plan.</p>
+        </article>
+        <article>
+          <span class="ed-index">03</span>
+          <h3>You want a finished list</h3>
+          <p>Clean Rows researches a list to your brief and delivers a CSV or Google Sheet, with <a class="ed-inline" href="/pricing">package prices</a> on its site.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" id="table" aria-labelledby="cb-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SIDE BY SIDE</p>
+          <h2 id="cb-table">Clearbit alternatives compared</h2>
+        </div>
+        <p>Clearbit, four other options and Clean Rows side by side. Follow any price to the seller’s own pricing page, checked December 2026. A row marked “Quote on request” has no price on that page.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cb-table-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Clearbit alternatives compared" aria-describedby="cb-table-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>Clearbit and its main alternatives in the same columns. Prices as published on each provider’s own pricing page, checked December 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Model</th>
+              <th scope="col">Pricing (checked December 2026)</th>
+              <th scope="col">Who it fits</th>
+              <th scope="col">Limits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Clearbit</th>
+              <td data-label="Model">Data enrichment, now part of HubSpot</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://clearbit.com/pricing" rel="noopener">No prices shown: the pricing address opens the Clearbit home page, which says Clearbit has joined HubSpot</a></td>
+              <td data-label="Who it fits">Existing HubSpot customers who want enrichment inside HubSpot</td>
+              <td data-label="Limits">No standalone plan or price listed on clearbit.com</td>
+            </tr>
+            <tr>
+              <th scope="row">Apollo</th>
+              <td data-label="Model">Database subscription with sequences and a dialer</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Free plan with 900 credits; Basic $49 a seat a month billed annually with 30,000 credits</a></td>
+              <td data-label="Who it fits">Teams that prospect daily and want data and outreach in one tool</td>
+              <td data-label="Limits">Credit allowance set by plan; your team does the searching</td>
+            </tr>
+            <tr>
+              <th scope="row">Lusha</th>
+              <td data-label="Model">Contact lookup with a B2B database</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Free plan with 40 credits a month; Starter $37.45 a month billed yearly with 4,800 credits a year</a></td>
+              <td data-label="Who it fits">Reps who look up contacts one at a time</td>
+              <td data-label="Limits">Credits set by plan; 1 seat on Starter</td>
+            </tr>
+            <tr>
+              <th scope="row">Hunter</th>
+              <td data-label="Model">Email finder and verifier with credits</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">Free plan with 50 credits a month; Starter ($408 a year) with 24,000 credits a year</a></td>
+              <td data-label="Who it fits">Teams that find and verify emails by domain or name</td>
+              <td data-label="Limits">Email focused; credits set by plan</td>
+            </tr>
+            <tr>
+              <th scope="row">FullEnrich</th>
+              <td data-label="Model">Enrichment from several data sources with credits</td>
+              <td data-label="Pricing"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">Free trial with 50 credits; Pro $55 a month at 1,000 credits a month</a></td>
+              <td data-label="Who it fits">Teams that enrich lists they already have</td>
+              <td data-label="Limits">A mobile number uses 10 credits; price changes with the credit tier</td>
+            </tr>
+            <tr>
+              <th scope="row">Clean Rows</th>
+              <td data-label="Model">List building service: one file per order</td>
+              <td data-label="Pricing"><a class="ed-inline" href="/pricing">10,000 contacts for $199, one time; free sample first</a></td>
+              <td data-label="Who it fits">A defined list for a campaign without a seat or subscription</td>
+              <td data-label="Limits">No database, intent data, tech stack data or outreach tools; research starts when you order</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Enrichment adds fields to records you already hold. A list adds new records that fit your ICP. Decide which job you need before you compare prices.</p>
+      <p class="ed-note">You may also want the <a class="ed-inline" href="/compare/apollo-alternatives">Apollo alternatives</a> page, the <a class="ed-inline" href="/compare/zoominfo-alternatives">ZoomInfo alternatives</a> page or our guide to <a class="ed-inline" href="/compare/b2b-data-subscriptions">subscriptions and pay per list</a>.</p>
+      <div class="section-cta">
+        <div class="cta-pair">
+          <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+          <a class="button cta-secondary" href="/pricing">See packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cb-replace">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">REPLACING ENRICHMENT</p>
+        <h2 id="cb-replace">How to replace Clearbit enrichment</h2>
+      </div>
+      <div>
+        <p>List what Clearbit did for you, then ask each option for the same answers.</p>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>Which fields do you need on each record: company size, industry, title or email?</li>
+            <li>Does enrichment run inside your CRM or on uploaded files?</li>
+            <li>What does one credit buy and how many do you use a month?</li>
+            <li>How many users are included?</li>
+            <li>Do you need new contacts as well as enriched ones?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cb-us">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CLEAN ROWS IN THE SAME FORMAT</p>
+        <h2 id="cb-us">Who Clean Rows suits and who it does not</h2>
+        <p>Clean Rows does one job: it builds a B2B lead list for each order. The research follows your roles, seniority, industries, company size and locations. Business emails go through two email verification tools and a person reviews the list. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> before you order.</p>
+      </div>
+      <div>
+        <div class="ed-two-lists">
+          <article>
+            <h3>Clean Rows suits</h3>
+            <ul>
+              <li>Teams that need new contacts that fit an ICP, not only enrichment</li>
+              <li>Teams with a campaign ready and no time to search</li>
+              <li>Agencies that bill data to a client project</li>
+              <li>Buyers who want the price in front of them before any call</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Clean Rows does not suit</h3>
+            <ul>
+              <li>Teams that want alerts when a contact changes jobs</li>
+              <li>Sales teams that rank accounts by buyer intent signals</li>
+              <li>Anyone who needs to enrich CRM records automatically</li>
+              <li>Callers who need a mobile on every row</li>
+              <li>Buyers who need technology stack data</li>
+              <li>People who want an immediate download</li>
+            </ul>
+          </article>
+        </div>
+        <p class="ed-note">If the finished file misses what we agreed, you get a free rebuild or a refund.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Clearbit alternatives FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="cb-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="cb-try">Check a sample before you compare</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours and needs no card, call or signup. You then have a real file to set beside any plan or quote.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint ed-sources" aria-labelledby="cb-sources">
+    <div class="ed-wrap">
+      <h2 id="cb-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://clearbit.com/pricing" rel="noopener">Clearbit pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Lusha pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">Hunter pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">FullEnrich pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/apollo-alternatives", "Apollo alternatives", "Six platforms plus Clean Rows, side by side."], ["/compare/lusha-alternatives", "Lusha alternatives", "Pay per list or per credit, compared."], ["/compare/b2b-data-providers", "B2B data providers", "Providers compared by price model and published price."], ["/b2b-data-pricing", "B2B Data Pricing Index 2026", "25 providers compared on entry prices and billing."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/whats-in-the-file", "See what’s in the file", "The standard fields and a CSV preview."]]} />
+</Layout>

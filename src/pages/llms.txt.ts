@@ -19,6 +19,12 @@ const compare: Link[] = [
   ["/compare/rocketreach-alternatives", "RocketReach alternatives", "RocketReach and other providers compared on lookup plans, prices and fit."],
   ["/compare/cognism-alternatives", "Cognism alternatives", "Cognism and other providers compared on quoted plans, prices and fit."],
   ["/compare/bookyourdata-alternatives", "Bookyourdata alternatives", "Bookyourdata and other providers compared on credit packs and per list pricing."],
+  ["/b2b-data-pricing", "B2B Data Pricing Index 2026", "25 B2B data providers compared on entry prices, billing and free options."],
+  ["/compare/signalhire-pricing", "SignalHire pricing", "SignalHire plans, credits, yearly totals and per list comparison."],
+  ["/compare/apollo-pricing", "Apollo pricing", "Apollo plans, credits per reveal, annual seat costs and per list comparison."],
+  ["/compare/lusha-pricing", "Lusha pricing", "Lusha plans, seats, credits, yearly totals and per list comparison."],
+  ["/compare/clearbit-alternatives", "Clearbit alternatives", "Clearbit alternatives with prices compared now that Clearbit joined HubSpot."],
+  ["/b2b-contact-database", "B2B contact database", "B2B contact database providers compared by price model and per list fit."],
 ];
 
 const company: Link[] = [
@@ -30,6 +36,8 @@ const company: Link[] = [
   ["/samples", "B2B lead list samples", "Masked sample previews built from real ICP briefs."],
   ["/services/custom-lists", "Custom list building service", "How a list is briefed, built, verified and delivered."],
   ["/buy-b2b-leads", "Buy B2B leads", "How to buy B2B leads and every list by role and industry."],
+  ["/lead-lists", "Lead lists", "Lead lists built to your ICP, paid once, with 10,000 contacts for $199."],
+  ["/b2b-email-database", "B2B email database", "A verified B2B email database file built for your campaign with no seats."],
   ["/whats-in-the-file", "What's in the file", "The CSV field specification and column formats."],
 ];
 

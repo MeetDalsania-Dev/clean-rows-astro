@@ -1,0 +1,294 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does Apollo cost?",
+    "Apollo has a Free plan at $0, Basic at $49 per seat per month billed annually or $65 billed monthly and Professional at $79 or $99. Organization is custom pricing billed annually. All figures are from [Apollo’s pricing page](https://www.apollo.io/pricing) (checked December 2026).",
+  ],
+  [
+    "Is Apollo free?",
+    "Yes, Apollo has a Free plan at $0. Its pricing page shows 75 credits a month on the monthly view and 900 a year on the annual view (checked December 2026). Paid plans add more credits and features.",
+  ],
+  [
+    "How many credits does an email or phone number use in Apollo?",
+    "An email uses 1 credit and a phone number uses 8 credits, according to [Apollo’s pricing page](https://www.apollo.io/pricing) (checked December 2026). Enrichment uses 1 to 8 credits. Plan your volume in credits before you compare plans.",
+  ],
+  [
+    "Does Apollo charge per seat?",
+    "Yes. Basic and Professional are priced per seat per month, so a team of three pays three times the seat price. Organization is priced by quote.",
+  ],
+  [
+    "When is a one time list cheaper than an Apollo seat?",
+    "A one time list usually costs less when you need one list for a campaign and would not keep the seat afterwards. Clean Rows charges $199 for 10,000 contacts, paid once, with the research done for you. A seat fits better when reps prospect every day.",
+  ],
+  [
+    "Can I test a list before I buy?",
+    "Yes. Clean Rows sends a free sample built to your ICP within 24 hours with no card, call or signup. Check titles, company fit and emails before you decide.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Apollo Pricing: Plans, Credits and Seat Costs | Clean Rows"
+  description="Apollo pricing explained: Free, Basic, Professional and Organization plans, what a credit buys and when a one time list costs less than a seat."
+  modified="2026-12-10"
+  label="Apollo pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="Apollo pricing"
+    title="Apollo pricing: every plan, what a credit buys and what a seat costs in a year"
+    description="Apollo pricing has four plans: Free at $0, Basic at $49 per seat per month billed annually or $65 billed monthly, Professional at $79 or $99 and Organization on custom pricing, all from [Apollo’s pricing page](https://www.apollo.io/pricing) (checked December 2026). If you need one list for a campaign rather than a seat, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See Apollo plans"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="ap-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PLANS AND BILLING</p>
+          <h2 id="ap-plans">Apollo pricing plans</h2>
+        </div>
+        <p>Every figure below comes from Apollo’s own pricing page. Follow any price to check it.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ap-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Apollo pricing plans" aria-describedby="ap-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>Apollo plans from Apollo’s own pricing page, checked December 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Billed annually (checked December 2026)</th>
+              <th scope="col">Billed monthly (checked December 2026)</th>
+              <th scope="col">Credits shown</th>
+              <th scope="col">Trial</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Free</th>
+              <td data-label="Billed annually"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$0</a></td>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$0</a></td>
+              <td data-label="Credits shown">900 a year on the annual view; 75 a month on the monthly view</td>
+              <td data-label="Trial">Not needed</td>
+            </tr>
+            <tr>
+              <th scope="row">Basic</th>
+              <td data-label="Billed annually"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$49 per seat per month</a></td>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$65 per seat per month</a></td>
+              <td data-label="Credits shown">30,000 a year on the annual view; 2,500 a month on the monthly view</td>
+              <td data-label="Trial">14 day trial</td>
+            </tr>
+            <tr>
+              <th scope="row">Professional</th>
+              <td data-label="Billed annually"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$79 per seat per month</a></td>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$99 per seat per month</a></td>
+              <td data-label="Credits shown">48,000 a year on the annual view; 4,000 a month on the monthly view</td>
+              <td data-label="Trial">14 day trial</td>
+            </tr>
+            <tr>
+              <th scope="row">Organization</th>
+              <td data-label="Billed annually"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Custom pricing, billed annually</a></td>
+              <td data-label="Billed monthly">Annual only</td>
+              <td data-label="Credits shown">Custom credits</td>
+              <td data-label="Trial">Talk to sales</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Apollo shows annual billing as a saving of 24 percent against monthly billing. Basic and Professional are priced per seat, so the total grows with each person on the account.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ap-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT RULES</p>
+          <h2 id="ap-credits">What an Apollo credit buys</h2>
+        </div>
+        <p>Apollo uses credits to reveal and enrich data. Its pricing page lists what each action uses (checked December 2026).</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Apollo credit costs" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Action</th>
+              <th scope="col">Credits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Reveal a verified email</th>
+              <td data-label="Credits"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">1 credit</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Reveal a phone number</th>
+              <td data-label="Credits"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">8 credits</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Enrich contact or company data</th>
+              <td data-label="Credits"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">1 to 8 credits</a></td>
+            </tr>
+            <tr>
+              <th scope="row">AI research</th>
+              <td data-label="Credits"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">1 credit per run</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">A list of 1,000 contacts with emails uses 1,000 credits. Adding phone numbers to the same 1,000 contacts uses 8,000 more.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="ap-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL SEAT TOTALS</p>
+          <h2 id="ap-annual">What an Apollo seat costs in a year</h2>
+        </div>
+        <p>These totals multiply the per seat prices above by 12 months. They do not include taxes or add ons.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ap-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Apollo annual seat totals" aria-describedby="ap-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Seats</th>
+              <th scope="col">Basic billed annually</th>
+              <th scope="col">Basic billed monthly</th>
+              <th scope="col">Professional billed annually</th>
+              <th scope="col">Professional billed monthly</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1 seat</th>
+              <td data-label="Basic billed annually">$588 a year</td>
+              <td data-label="Basic billed monthly">$780 a year</td>
+              <td data-label="Professional billed annually">$948 a year</td>
+              <td data-label="Professional billed monthly">$1,188 a year</td>
+            </tr>
+            <tr>
+              <th scope="row">3 seats</th>
+              <td data-label="Basic billed annually">$1,764 a year</td>
+              <td data-label="Basic billed monthly">$2,340 a year</td>
+              <td data-label="Professional billed annually">$2,844 a year</td>
+              <td data-label="Professional billed monthly">$3,564 a year</td>
+            </tr>
+            <tr>
+              <th scope="row">5 seats</th>
+              <td data-label="Basic billed annually">$2,940 a year</td>
+              <td data-label="Basic billed monthly">$3,900 a year</td>
+              <td data-label="Professional billed annually">$4,740 a year</td>
+              <td data-label="Professional billed monthly">$5,940 a year</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">For a team that prospects every day, the seat also brings sequences, a dialer and CRM tools that a list file does not.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ap-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">SEAT OR LIST</p>
+        <h2 id="ap-fit">When a list built to your ICP costs less than an Apollo seat</h2>
+        <p>A seat and a list are different purchases. A seat gives your team a tool to search, reveal and send. A list gives you a finished file for one brief. Which one costs less depends on how often you prospect and who does the research.</p>
+        <p>A worked example with Apollo’s published figures: on Basic billed monthly, one seat costs $65 a month with 2,500 credits, so revealing 10,000 emails takes four months of credits. That is $260 for one seat before anyone has searched and checked the rows. A Clean Rows list of 10,000 contacts costs $199, paid once, with the research done for you.</p>
+        <p>Clean Rows builds each list fresh to your ICP from public B2B sources. Every business email passes two verification tools and a person reviews the file before delivery. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. You get a CSV or Google Sheet. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You run one campaign or a few a year to a clear ICP.</li>
+            <li>You need the whole list at once, not a few contacts a day.</li>
+            <li>Nobody on the team has hours each week to search and export.</li>
+            <li>You would cancel the seat after the campaign.</li>
+            <li>You are an agency billing data to one client project.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>An Apollo seat usually fits better when</h3>
+          <ul>
+            <li>Reps search for new contacts every day.</li>
+            <li>You want data, sequences and a dialer in one tool.</li>
+            <li>Your ICP changes from week to week.</li>
+            <li>You need CRM enrichment that runs on its own.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Apollo pricing FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="ap-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="ap-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours and needs no card, call or signup. Set it beside the Apollo plan you are weighing.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint ed-sources" aria-labelledby="ap-sources">
+    <div class="ed-wrap">
+      <h2 id="ap-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+        <li><a class="ed-inline" href="/b2b-data-pricing">B2B Data Pricing Index 2026</a><span>25 providers compared in one table.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/apollo-alternatives", "Apollo alternatives", "Six platforms plus Clean Rows, side by side."], ["/b2b-data-pricing", "B2B Data Pricing Index 2026", "25 providers compared on entry prices and billing."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/compare/lusha-pricing", "Lusha pricing", "Plans, seats, credits and yearly totals compared."], ["/compare/signalhire-pricing", "SignalHire pricing", "Plans, credits, yearly totals and per list comparison."], ["/whats-in-the-file", "See what’s in the file", "The standard fields and a CSV preview."]]} />
+</Layout>
