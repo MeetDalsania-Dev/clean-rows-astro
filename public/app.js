@@ -40,24 +40,32 @@
   const volumeField=form.querySelector('[name=volume]');
   const leadsField=form.querySelector('input[name="leads"]');
   const planNames={'1000':'Starter','10000':'Growth','50000':'Scale','100000+':'Enterprise'};
-  function updateRequest(){const volume=volumeField.value;$('#request-heading').textContent=volume==='100'?'Your free sample is on us.':volume==='100000+'?'Request an Enterprise quote':planNames[volume]?'Request the '+planNames[volume]+' plan':'Request a prospect list';}
+  function updateRequest(){const volume=volumeField.value;$('#request-heading').textContent=volume==='100'?'Your free sample is on us.':volume==='100000+'?'Request an Enterprise quote':planNames[volume]?'Request the '+planNames[volume]+' plan':(volume==='custom'&&leadsField?.value)?'Request '+leadsField.value+' leads':'Request a prospect list';}
+  function selectPlanValue(raw){
+    const val=String(raw||'').trim();
+    if(['100','1000','10000','50000','100000+','Recurring monthly'].includes(val)){
+      volumeField.value=val;
+      volumeField.dispatchEvent(new Event('change',{bubbles:true}));
+    }else{
+      const num=parseInt(val.replace(/\D/g,''),10);
+      if(Number.isFinite(num)&&num>=100000){
+        volumeField.value='100000+';
+        volumeField.dispatchEvent(new Event('change',{bubbles:true}));
+      }else if(volumeField.tagName==='SELECT'&&leadsField&&Number.isFinite(num)&&num>0){
+        volumeField.value='custom';
+        leadsField.value=num.toLocaleString('en-US');
+        leadsField.dispatchEvent(new Event('input',{bubbles:true}));
+        volumeField.dispatchEvent(new Event('change',{bubbles:true}));
+      }
+    }
+  }
   function prefillVolumeFromUrl(){
     const raw=new URLSearchParams(location.search).get('volume');
     if(!raw||!volumeField)return;
-    const trimmed=raw.trim();
-    if(['100','1000','10000','50000','100000+'].includes(trimmed)){volumeField.value=trimmed;return;}
-    const num=parseInt(trimmed.replace(/\D/g,''),10);
-    if(!Number.isFinite(num)||num<=0)return;
-    if(num>=100000){volumeField.value='100000+';return;}
-    if(volumeField.tagName==='SELECT'&&leadsField){
-      volumeField.value='custom';
-      leadsField.value=num.toLocaleString('en-US');
-      leadsField.dispatchEvent(new Event('input',{bubbles:true}));
-      volumeField.dispatchEvent(new Event('change',{bubbles:true}));
-    }
+    selectPlanValue(raw);
   }
   function reopenRequest(){if(form.classList.contains('is-sent'))window.CleanRowsSuccess?.reset(form);}
-  $$('[data-plan]').forEach(a=>a.addEventListener('click',()=>{reopenRequest();volumeField.value=a.dataset.plan;volumeField.dispatchEvent(new Event('change',{bubbles:true}));window.CleanRowsFormSteps?.show(1,false);updateRequest();}));
+  $$('[data-plan]').forEach(a=>a.addEventListener('click',()=>{reopenRequest();selectPlanValue(a.dataset.plan);window.CleanRowsFormSteps?.show(1,false);updateRequest();}));
   $$('[data-sample]').forEach(a=>a.addEventListener('click',()=>{reopenRequest();volumeField.value='100';volumeField.dispatchEvent(new Event('change',{bubbles:true}));window.CleanRowsFormSteps?.show(1,false);updateRequest();}));
   volumeField.addEventListener('change',updateRequest);
   prefillVolumeFromUrl();

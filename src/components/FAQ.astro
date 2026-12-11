@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "Why don't you offer tech stack data?",
-    a: 'We tried it and weren\'t satisfied with the accuracy available. Shipping a "uses HubSpot" column that\'s wrong 30% of the time is worse than not shipping it, you\'d write campaigns on it. We\'ll add it when we can stand behind it.',
+    a: "Available tech stack sources are not accurate enough to build a campaign on, so we leave that column off the sheet.",
   },
   {
     q: "What format do I get and can I get custom columns?",
@@ -48,6 +48,10 @@ const faqs = [
     a: "Tell us the countries or regions in your ICP. We can research names and companies in most countries and your free sample shows the coverage before you pay. The file is delivered in English language format.",
   },
   {
+    q: "Can I order a custom number of leads, like 2,500?",
+    a: "Yes. You can order any amount from 1,000 to 99,900 leads in steps of 100, priced from the same rates as our packages, for example 2,500 leads for $62.50. Orders of 100,000 or more get a custom quote before you pay.",
+  },
+  {
     q: "Is there a contract or minimum?",
     a: "There is no subscription or automatic renewal. Paid packages start at 1,000 leads for $25 and your free sample is on us. Larger or specialist requirements receive a custom quote before you pay.",
   },
@@ -62,4 +66,4 @@ const faqSchema = {
 };
 ---
 <script type="application/ld+json" set:html={JSON.stringify(faqSchema).replace(/</g, "\\u003c")}></script>
-<section class="section faq-section" id="faq"><div><div class="section-heading"><p class="eyebrow"><span>08</span>STRAIGHT ANSWERS</p><h2>Frequently asked questions about our B2B data</h2><p>Straight answers. If yours isn&#x27;t here, email us or message us on Slack. A human replies.</p></div><a class="text-link" href="mailto:sales@cleanrowsdata.com">Ask a human by email <span aria-hidden="true">↗︎</span></a></div><div class="faq-list">{faqs.map(({ q, a }) => (<details><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>))}</div></section>
+<section class="section faq-section" id="faq"><div><div class="section-heading"><p class="eyebrow"><span>{String(faqs.length).padStart(2, '0')}</span>STRAIGHT ANSWERS</p><h2>Frequently asked questions about our B2B data</h2><p>Straight answers. If yours isn&#x27;t here, email us or message us on Slack. A human replies.</p></div><a class="text-link" href="mailto:sales@cleanrowsdata.com">Ask a human by email <span aria-hidden="true">↗︎</span></a></div><div class="faq-list">{faqs.map(({ q, a }) => (<details><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>))}</div></section>

@@ -1,5 +1,8 @@
 ---
 import { plans } from '../../data/plans';
+import { quoteVolume, VOLUME_MIN, VOLUME_MAX, VOLUME_STEP } from '../../data/volume-price';
+
+const initialQuote = quoteVolume(10000);
 
 // Section 5: Indigo Integrations Gradient Banner with bespoke icons for non-image tools
 // Section 6: Pricing Packages + Interactive Team Seat Estimator + Comparison Table (#pricing, #compare)
@@ -114,46 +117,86 @@ const resources = [
     </div>
   </div>
 
-  <div class="lh-estimator reveal" aria-label="Interactive package estimator">
-    <div class="lh-est-controls">
-      <div>
-        <span class="lh-mini-col-title">Pick your list volume</span>
-        <div class="lh-est-group" role="group" aria-label="List volume">
-          <button type="button" class="lh-est-btn" data-est-vol="1000" data-est-price="25" data-est-time="About 3 hours" aria-pressed="false">1,000 leads</button>
-          <button type="button" class="lh-est-btn" data-est-vol="10000" data-est-price="199" data-est-time="24 hours" aria-pressed="true">10,000 leads</button>
-          <button type="button" class="lh-est-btn" data-est-vol="50000" data-est-price="799" data-est-time="48 hours" aria-pressed="false">50,000 leads</button>
+  <div class="lh-estimator" aria-label="Interactive B2B lead price calculator">
+    <div class="lh-est-inputs">
+      <div class="lh-est-top-row">
+        <label class="lh-mini-col-title" for="est-volume-input">Choose lead volume (1,000 to 99,900)</label>
+        <div class="lh-est-input-wrap">
+          <input
+            id="est-volume-input"
+            class="lh-est-number"
+            type="number"
+            min={VOLUME_MIN}
+            max={VOLUME_MAX}
+            step={VOLUME_STEP}
+            value="10000"
+            inputmode="numeric"
+          />
+          <span>leads</span>
         </div>
       </div>
-      <div>
-        <span class="lh-mini-col-title">How many teammates will use it?</span>
-        <div class="lh-est-group" role="group" aria-label="Team size">
-          <button type="button" class="lh-est-btn" data-est-seats="1 person" aria-pressed="false">1 person</button>
-          <button type="button" class="lh-est-btn" data-est-seats="5 teammates" aria-pressed="true">5 teammates</button>
-          <button type="button" class="lh-est-btn" data-est-seats="15+ teammates" aria-pressed="false">15+ teammates</button>
+
+      <div class="lh-est-slider-wrap">
+        <input
+          id="est-volume-slider"
+          class="lh-est-slider"
+          type="range"
+          min={VOLUME_MIN}
+          max={VOLUME_MAX}
+          step={VOLUME_STEP}
+          value="10000"
+          aria-label="Adjust lead volume between 1,000 and 99,900"
+        />
+        <div class="lh-est-scale" aria-hidden="true">
+          <span>1,000</span>
+          <span>50,000</span>
+          <span>99,900</span>
         </div>
+      </div>
+
+      <div class="lh-est-group" role="group" aria-label="Quick volume options">
+        <button type="button" class="lh-est-btn" data-est-chip="1000" aria-pressed="false">1,000</button>
+        <button type="button" class="lh-est-btn" data-est-chip="10000" aria-pressed="true">10,000</button>
+        <button type="button" class="lh-est-btn" data-est-chip="50000" aria-pressed="false">50,000</button>
+        <button type="button" class="lh-est-btn" data-est-chip="100000+" aria-pressed="false">100,000+</button>
+      </div>
+
+      <div class="lh-est-hint" id="est-growth-hint" hidden>
+        <p>10,000 leads cost $199, less than this amount.</p>
+        <button type="button" class="lh-est-hint-btn" id="est-use-10k">Set 10,000 leads</button>
       </div>
     </div>
 
     <div class="lh-est-summary">
-      <div>
-        <span class="lh-mini-col-title" id="est-summary-meta">Growth · 10,000 leads · 24 hours · 5 teammates</span>
+      <div class="lh-est-meta-col">
+        <span class="lh-mini-col-title" id="est-delivery">{initialQuote.delivery}</span>
         <div class="lh-est-figures">
-          <strong id="est-total">$199</strong>{' '}
-          <span class="lh-est-sub">paid once · <b id="est-seat-note">$0 extra per seat</b></span>
+          <strong id="est-total">{initialQuote.priceText}</strong>
+          <span class="lh-est-sub" id="est-per-thousand">{initialQuote.perThousandText}</span>
         </div>
+        <p class="lh-est-fixed">Paid once · $0 per seat</p>
       </div>
-      <a class="lh-btn lh-btn-primary" id="est-cta" data-plan="10000" href="#contact">
-        Order 10,000 leads <span aria-hidden="true">→</span>
+      <a
+        class="lh-btn lh-btn-primary"
+        id="est-cta"
+        data-plan={initialQuote.dataPlan}
+        data-cta={initialQuote.cta}
+        href="#contact"
+      >
+        {initialQuote.buttonLabel} <span aria-hidden="true">→</span>
       </a>
     </div>
   </div>
+  <p class="lh-est-static">
+    Any amount from 1,000 to 99,900 leads: 2,500 leads $62.50 · 5,000 leads $125 · 20,000 leads $399 · 75,000 leads $1,199. 100,000+ leads get a custom quote.
+  </p>
 
   <div class="price-grid" id="plan-options">
     {plans.map((plan) => (
       <article class:list={['price-card reveal', { featured: plan.featured }]}>
         <div class="plan-top">
           <h3>{plan.name}</h3>
-          <span>{plan.badge}</span>
+          <span>{plan.name === 'Scale' ? '' : plan.badge}</span>
         </div>
         <p class="plan-lead"><strong>{plan.volume} · {plan.delivery}</strong></p>
         <strong class="plan-price">{plan.price}</strong>

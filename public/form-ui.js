@@ -237,20 +237,24 @@
     : 'We couldn’t confirm your request. Your details are still on this page. Please try again or email sales@cleanrowsdata.com.';
 })();
 
-/* Custom amount: any number of leads from 1,000 to 99,900, priced with the same
-   discounts as the packages ($25 per 1,000; 20% less above 10,000; 36% less above 50,000). */
+/* Custom amount: any number of leads from 1,000 to 99,900, priced via src/data/volume-price.ts
+   via Contact.astro's CleanRowsCustomLeads bridge, with an identical fallback only if loaded early. */
 (() => {
   'use strict';
   const digits = (value) => Number(String(value || '').replace(/\D/g, ''));
-  const price = (value) => {
-    const leads = digits(value);
-    if (!Number.isInteger(leads) || leads < 1000 || leads > 99900 || leads % 100 !== 0) return null;
-    if (leads < 10000) return (leads * 5) / 2;
-    if (leads < 50000) return 19900 + (leads - 10000) * 2;
-    return 79900 + ((leads - 50000) * 8) / 5;
-  };
-  const money = (cents) => '$' + (cents / 100).toLocaleString('en-US', { minimumFractionDigits: cents % 100 ? 2 : 0, maximumFractionDigits: 2 });
-  window.CleanRowsCustomLeads = { price };
+  const price = (value) => window.CleanRowsCustomLeads?.price
+    ? window.CleanRowsCustomLeads.price(value)
+    : (() => {
+        const leads = digits(value);
+        if (!Number.isInteger(leads) || leads < 1000 || leads > 99900 || leads % 100 !== 0) return null;
+        if (leads < 10000) return (leads * 5) / 2;
+        if (leads < 50000) return 19900 + (leads - 10000) * 2;
+        return 79900 + ((leads - 50000) * 8) / 5;
+      })();
+  const money = (cents) => window.CleanRowsCustomLeads?.money
+    ? window.CleanRowsCustomLeads.money(cents)
+    : '$' + (cents / 100).toLocaleString('en-US', { minimumFractionDigits: cents % 100 ? 2 : 0, maximumFractionDigits: 2 });
+  window.CleanRowsCustomLeads = window.CleanRowsCustomLeads || { price, money };
 
   document.querySelectorAll('form').forEach((form) => {
     const volume = form.querySelector('select[name="volume"]');

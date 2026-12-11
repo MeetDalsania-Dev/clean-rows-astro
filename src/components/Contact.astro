@@ -1,4 +1,6 @@
 ---
+import { VOLUME_PACKAGES, VOLUME_MIN, VOLUME_MAX, VOLUME_STEP } from "../data/volume-price";
+
 const {
   heading = "Test us with",
   emphasis = "100 leads.",
@@ -167,9 +169,9 @@ const {
             Lead volume
             <select name="volume">
               <option value="100">100 free sample first</option>
-              <option value="1000">1,000 leads ($25)</option>
-              <option value="10000">10,000 leads ($199)</option>
-              <option value="50000">50,000 leads ($799)</option>
+              <option value="1000">{VOLUME_PACKAGES[1000].label}</option>
+              <option value="10000">{VOLUME_PACKAGES[10000].label}</option>
+              <option value="50000">{VOLUME_PACKAGES[50000].label}</option>
               <option value="custom">Custom amount</option>
               <option value="100000+">100,000+ leads (custom quote)</option>
               <option>Recurring monthly</option>
@@ -181,7 +183,7 @@ const {
         <label class="custom-leads" style="display:none">
           How many leads?
           <input name="leads" type="text" inputmode="numeric" autocomplete="off" placeholder="2,500" maxlength="7" />
-          <span class="field-help custom-leads-price" aria-live="polite">From 1,000 to 99,900 leads, in steps of 100.</span>
+          <span class="field-help custom-leads-price" aria-live="polite">From {VOLUME_MIN.toLocaleString('en-US')} to {VOLUME_MAX.toLocaleString('en-US')} leads, in steps of {VOLUME_STEP}.</span>
         </label>
       )}
       <label>
@@ -220,6 +222,25 @@ const {
     <div id="form-status" role="status" tabindex="-1"></div>
   </form>
 </section>
+
+<script>
+  import { volumePriceCents, formatUsdCents } from "../data/volume-price";
+
+  (window as unknown as {
+    CleanRowsCustomLeads?: {
+      price: (v: unknown) => number | null;
+      money: (cents: number) => string;
+    };
+  }).CleanRowsCustomLeads = {
+    price: volumePriceCents,
+    money: formatUsdCents,
+  };
+
+  document.querySelectorAll<HTMLFormElement>('#lead-form').forEach((form) => {
+    const vol = form.querySelector<HTMLSelectElement>('select[name="volume"]');
+    if (vol && vol.value === 'custom') vol.dispatchEvent(new Event('change'));
+  });
+</script>
 
 <style>
   /* The form changes height between steps; never reserve an offscreen estimate here. */

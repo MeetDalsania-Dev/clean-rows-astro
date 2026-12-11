@@ -11,6 +11,7 @@ import FAQ from '../components/FAQ.astro';
 import Contact from '../components/Contact.astro';
 import { SITE, orgRef, AUTHOR_PATH, FOUNDER_PHOTO } from '../data/entity';
 import { founder } from '../data/founder';
+import { quoteVolume, clampLeadStep, VOLUME_MAX } from '../data/volume-price';
 
 const hasFounderPhoto = fs.existsSync(path.join(process.cwd(), 'public', founder.photo));
 
@@ -133,20 +134,29 @@ const service = {
 </BaseLayout>
 
 <script>
+  import { quoteVolume, clampLeadStep } from '../data/volume-price';
+
   (() => {
     const header = document.querySelector('.header');
     if (header) {
       let scrolled = window.scrollY > 14;
+      let pastHero = window.scrollY > 420;
       let scrollRaf = 0;
       header.classList.toggle('is-scrolled', scrolled);
+      document.body.classList.toggle('past-hero', pastHero);
       window.addEventListener('scroll', () => {
         if (scrollRaf) return;
         scrollRaf = requestAnimationFrame(() => {
           scrollRaf = 0;
           const next = window.scrollY > 14;
+          const nextPast = window.scrollY > 420;
           if (next !== scrolled) {
             scrolled = next;
             header.classList.toggle('is-scrolled', next);
+          }
+          if (nextPast !== pastHero) {
+            pastHero = nextPast;
+            document.body.classList.toggle('past-hero', nextPast);
           }
         });
       }, { passive: true });
@@ -235,46 +245,92 @@ const service = {
       });
     });
 
-    const volBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-est-vol]')];
-    const seatBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-est-seats]')];
-    const estMeta = document.getElementById('est-summary-meta');
+    const volInput = document.getElementById('est-volume-input') as HTMLInputElement | null;
+    const volSlider = document.getElementById('est-volume-slider') as HTMLInputElement | null;
+    const estChips = [...document.querySelectorAll<HTMLButtonElement>('[data-est-chip]')];
+    const hintBox = document.getElementById('est-growth-hint');
+    const hintBtn = document.getElementById('est-use-10k');
+    const estDelivery = document.getElementById('est-delivery');
     const estTotal = document.getElementById('est-total');
+    const estPerThousand = document.getElementById('est-per-thousand');
     const estCta = document.getElementById('est-cta') as HTMLAnchorElement | null;
-    let curVol = { vol: '10000', label: '10,000 leads', plan: 'Growth', price: '199', time: '24 hours' };
-    let curSeat = '5 teammates';
+    let gaTimer = 0;
 
-    function renderEstimator() {
-      if (estMeta) estMeta.textContent = `${curVol.plan} · ${curVol.label} · ${curVol.time} · ${curSeat}`;
-      if (estTotal) estTotal.textContent = `$${curVol.price}`;
+    function updateCalculator(value: number | string, opts: { syncInput?: boolean; track?: boolean } = {}) {
+      const { syncInput = true, track = false } = opts;
+      const q = quoteVolume(value);
+      if (estDelivery) estDelivery.textContent = q.delivery;
+      if (estTotal) estTotal.textContent = q.priceText;
+      if (estPerThousand) estPerThousand.textContent = q.perThousandText;
+      if (hintBox) hintBox.hidden = !q.showGrowthHint;
+
+      if (volSlider) {
+        volSlider.value = q.isEnterprise ? '99900' : String(q.leads);
+      }
+      if (volInput && syncInput) {
+        volInput.value = q.isEnterprise ? '100000' : String(q.leads);
+      }
+      estChips.forEach((chip) => {
+        chip.setAttribute('aria-pressed', String(chip.dataset.estChip === q.dataPlan));
+      });
       if (estCta) {
-        estCta.dataset.plan = curVol.vol;
-        estCta.innerHTML = `Order ${curVol.label} <span aria-hidden="true">→</span>`;
+        estCta.dataset.plan = q.dataPlan;
+        estCta.dataset.cta = q.cta;
+        estCta.innerHTML = `${q.buttonLabel} <span aria-hidden="true">→</span>`;
+      }
+
+      if (track) {
+        window.clearTimeout(gaTimer);
+        gaTimer = window.setTimeout(() => {
+          const g = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+          if (typeof g === 'function') {
+            g('event', 'price_check', { volume: q.gaVolume, price: q.gaPrice });
+          }
+        }, 800);
       }
     }
 
-    const planByVol: Record<string, string> = { '1000': 'Starter', '10000': 'Growth', '50000': 'Scale' };
-    volBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        volBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-        const vol = btn.dataset.estVol || '10000';
-        curVol = {
-          vol,
-          label: btn.textContent?.trim() || '10,000 leads',
-          plan: planByVol[vol] || 'Growth',
-          price: btn.dataset.estPrice || '199',
-          time: btn.dataset.estTime || '24 hours',
-        };
-        renderEstimator();
+    if (volInput) {
+      volInput.addEventListener('input', () => {
+        const digits = Number(volInput.value.replace(/\D/g, ''));
+        if (!volInput.value.trim() || !Number.isFinite(digits)) return;
+        if (digits >= 100000) {
+          updateCalculator('100000+', { syncInput: false, track: true });
+        } else if (digits >= 1000) {
+          updateCalculator(digits, { syncInput: false, track: true });
+        }
+      });
+      const commitInput = () => {
+        const digits = Number(volInput.value.replace(/\D/g, ''));
+        if (digits >= 100000) {
+          updateCalculator('100000+', { syncInput: true, track: true });
+        } else {
+          const snapped = clampLeadStep(digits);
+          updateCalculator(snapped, { syncInput: true, track: true });
+        }
+      };
+      volInput.addEventListener('change', commitInput);
+      volInput.addEventListener('blur', commitInput);
+    }
+
+    if (volSlider) {
+      volSlider.addEventListener('input', () => {
+        updateCalculator(Number(volSlider.value), { syncInput: true, track: true });
+      });
+    }
+
+    estChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const val = chip.dataset.estChip || '10000';
+        updateCalculator(val === '100000+' ? '100000+' : Number(val), { syncInput: true, track: true });
       });
     });
 
-    seatBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        seatBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-        curSeat = btn.dataset.estSeats || '5 teammates';
-        renderEstimator();
-      });
+    hintBtn?.addEventListener('click', () => {
+      updateCalculator(10000, { syncInput: true, track: true });
     });
+
+    updateCalculator(10000, { syncInput: true, track: false });
 
     const track = document.getElementById('stories-track');
     const dots = [...document.querySelectorAll<HTMLButtonElement>('[data-carousel-slide]')];

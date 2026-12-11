@@ -284,7 +284,7 @@ const graph = [
                   <li><a href="/samples" aria-current={current('/samples')}>Sample previews</a></li>
                   <li><a href="/calculator">Lead cost calculator</a></li>
                   <li><a href="/tools/cold-email-checker">Cold email checker</a></li>
-                  <li class="mega-login-fallback"><a href="https://app.cleanrowsdata.com/login">Client login</a></li>
+                  {!latticeHome && <li class="mega-login-fallback"><a href="https://app.cleanrowsdata.com/login">Client login</a></li>}
                 </ul>
               </div>
             </div>
@@ -303,11 +303,20 @@ const graph = [
       <a href="/services/custom-lists" aria-current={current('/services/custom-lists')}>Services</a>
       <a href="/pricing" aria-current={current('/pricing')}>Pricing</a>
       <a href="/about" aria-current={current('/about')}>About</a>
-      <a class="nav-login" href="https://app.cleanrowsdata.com/login">Client login</a>
+      {!latticeHome && <a class="nav-login" href="https://app.cleanrowsdata.com/login">Client login</a>}
     </nav>
     <div class="cta-pair header-actions">
-      <a class="button lime cta-primary" data-sample href={sampleHref || (editorial ? '#contact' : '/#contact')}>Get 100 free leads</a>
-      <a class="button cta-secondary" href={planHref || (editorial ? (Astro.url.pathname.replace(/\/$/, '') === '/pricing' ? '#pricing' : '/pricing') : '/#pricing')}>Choose a plan</a>
+      {latticeHome ? (
+        <>
+          <a class="button cta-login" href="https://app.cleanrowsdata.com/login" data-cta="home-header-client-login">Client login</a>
+          <a class="button lime cta-primary" href="#pricing">Get my price</a>
+        </>
+      ) : (
+        <>
+          <a class="button lime cta-primary" data-sample href={sampleHref || (editorial ? '#contact' : '/#contact')}>Get 100 free leads</a>
+          <a class="button cta-secondary" href={planHref || (editorial ? (Astro.url.pathname.replace(/\/$/, '') === '/pricing' ? '#pricing' : '/pricing') : '/#pricing')}>Choose a plan</a>
+        </>
+      )}
     </div>
     <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open navigation">☰</button>
   </header>
