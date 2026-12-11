@@ -1,0 +1,158 @@
+---
+// Hero showcase: asymmetric split with interactive ICP scenario switcher inside pastel mesh stage
+// and responsive logo marquee positioned directly under the primary CTA on 390px mobile.
+const logos = [
+  { src: '/assets/logos/instantly.svg', alt: 'Instantly', w: 132, h: 30 },
+  { src: '/assets/logos/smartlead.webp', alt: 'Smartlead', w: 146, h: 31 },
+  { src: '/assets/logos/lemlist.webp', alt: 'lemlist', w: 124, h: 31 },
+  { src: '/assets/logos/hubspot.svg', alt: 'HubSpot', w: 126, h: 36 },
+  { src: '/assets/logos/linkedin.svg', alt: 'LinkedIn', w: 132, h: 34 },
+];
+
+const scenarios = [
+  {
+    id: 'saas',
+    label: 'B2B SaaS',
+    file: 'saas_outbound_10k.csv',
+    badge: '10,000 leads · $199',
+    filters: ['VP of Sales / CTO', 'B2B Software', '50 to 500 staff'],
+    rows: [
+      { initials: 'MP', tone: 'lh-av-blue', name: 'Maya Patel', role: 'VP of Sales · Northwind' },
+      { initials: 'JW', tone: 'lh-av-amber', name: 'Jonas Weber', role: 'CTO · Brightline' },
+      { initials: 'ER', tone: 'lh-av-pink', name: 'Elena Rossi', role: 'Head of Growth · Forge Labs' },
+    ],
+  },
+  {
+    id: 'agencies',
+    label: 'Agencies',
+    file: 'client_campaign_split.csv',
+    badge: 'Per client split',
+    filters: ['Finance Leaders', 'Fintech & Payments', 'Client list excluded'],
+    rows: [
+      { initials: 'AK', tone: 'lh-av-mint', name: 'Arjun Kapoor', role: 'CFO · LedgerPay' },
+      { initials: 'SL', tone: 'lh-av-blue', name: 'Sofia Lind', role: 'VP Finance · Clearbank' },
+      { initials: 'DM', tone: 'lh-av-amber', name: 'David Miller', role: 'Controller · NovaPay' },
+    ],
+  },
+  {
+    id: 'recruiting',
+    label: 'Recruiters',
+    file: 'hiring_leaders.csv',
+    badge: 'Reviewed · 24h',
+    filters: ['Engineering Leaders', 'US Series A to C', 'Direct mobiles marked'],
+    rows: [
+      { initials: 'NH', tone: 'lh-av-pink', name: 'Nadia Hassan', role: 'VP Engineering · Kestrel' },
+      { initials: 'TC', tone: 'lh-av-blue', name: 'Trevor Chen', role: 'Head of Talent · Arcway' },
+      { initials: 'RB', tone: 'lh-av-mint', name: 'Rachel Brooks', role: 'Director of People · Vektor' },
+    ],
+  },
+];
+---
+
+<section class="lh-wrap lh-hero-band" id="top">
+  <div class="lh-hero-grid">
+    <div class="lh-hero-copy">
+      <a class="lh-pill lh-hero-pill" href="#pricing">
+        <span>Paid once per list · Sample in 24 hours</span>
+        <span class="lh-pill-circle" aria-hidden="true">→</span>
+      </a>
+      <h1>B2B lead lists built for your ICP.</h1>
+      <p class="lh-hero-sub">
+        Clean Rows researches custom B2B prospect lists to order with zero seat fees: 10,000 verified contacts for $199 or 1,000 for $25, delivered as CSV or Google Sheet.
+      </p>
+      <div class="lh-hero-actions">
+        <a class="button lime cta-primary" data-sample href="#contact">Get 100 free leads</a>
+        <a class="button cta-secondary" href="#pricing">Choose a plan</a>
+      </div>
+      <p class="lh-hero-note">No card. No call. Free 100 lead sample within 24 hours.</p>
+    </div>
+
+    <div class="lh-hero-stage" aria-label="Interactive file preview for a Clean Rows lead list">
+      <div class="lh-hero-mesh" aria-hidden="true"></div>
+      <div class="lh-hero-card">
+        <div class="lh-hero-card-bar">
+          <div class="lh-hero-file">
+            <span class="lh-hero-file-dot" aria-hidden="true"></span>
+            <strong id="hero-file-name">{scenarios[0].file}</strong>
+            <span class="lh-hero-badge" id="hero-file-badge">{scenarios[0].badge}</span>
+          </div>
+          <div class="lh-hero-tabs" role="tablist" aria-label="Switch example ICP brief">
+            {scenarios.map((s, idx) => (
+              <button
+                type="button"
+                role="tab"
+                id={`hero-tab-${s.id}`}
+                aria-controls="hero-pane-list"
+                aria-selected={idx === 0 ? 'true' : 'false'}
+                tabindex={idx === 0 ? 0 : -1}
+                data-hero-scenario={s.id}
+                data-file={s.file}
+                data-badge={s.badge}
+                data-filters={JSON.stringify(s.filters)}
+                data-rows={JSON.stringify(s.rows)}
+              >
+                {s.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div class="lh-hero-filter-strip" id="hero-filter-strip" aria-label="Active brief filters">
+          {scenarios[0].filters.map((filter) => (
+            <span class="lh-filter-chip"><span aria-hidden="true">⌕</span> {filter}</span>
+          ))}
+        </div>
+
+        <div class="lh-hero-pane" id="hero-pane-list" role="tabpanel" aria-labelledby="hero-tab-saas">
+          {scenarios[0].rows.map((row) => (
+            <div class="lh-hero-row">
+              <span class:list={['lh-avatar', row.tone]} aria-hidden="true">{row.initials}</span>
+              <div class="lh-hero-person">
+                <strong>{row.name}</strong>
+                <small>{row.role}</small>
+              </div>
+              <div class="lh-hero-badges">
+                <span class="lh-chip-in" aria-label="LinkedIn profile included">in</span>
+                <span class="lh-chip-ok">✓ 2x Checked</span>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div class="lh-hero-card-foot">
+          <span><strong>CSV or Google Sheet</strong> · 10 standard fields · Free rebuild guarantee</span>
+        </div>
+      </div>
+
+      <div class="lh-hero-float" aria-hidden="true">
+        <span class="lh-float-shield">✓</span>
+        <div>
+          <strong>Human reviewed</strong>
+          <span>Zero personal emails</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lh-logos-wrap" aria-label="Outbound and CRM workflow compatibility">
+    <p class="lh-logos-caption">One clean file ready for your outreach and CRM tools</p>
+    <div class="lh-logos-marquee">
+      <div class="lh-logos-track">
+        <ul class="lh-logos-group">
+          {logos.map((logo) => (
+            <li class="lh-logo-item">
+              <img src={logo.src} alt={logo.alt} width={logo.w} height={logo.h} loading="eager" decoding="async" />
+            </li>
+          ))}
+        </ul>
+        <ul class="lh-logos-group lh-logos-dup" aria-hidden="true">
+          {logos.map((logo) => (
+            <li class="lh-logo-item">
+              <img src={logo.src} alt="" width={logo.w} height={logo.h} loading="lazy" decoding="async" />
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

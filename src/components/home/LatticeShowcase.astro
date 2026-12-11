@@ -1,0 +1,96 @@
+---
+// Interactive 10-field explorer inside Lattice's lavender/aqua Mesh Gradient showcase box.
+// Preserves exact DOM hooks (#features, [data-field], [data-field-row], #field-name, #field-description)
+// so public/app.js drives tab switching, keyboard arrows and mobile horizontal scroll automatically.
+const fields = [
+  { id: 0, tab: 'First & last name', label: '01 · First & last name', value: 'Maya Patel' },
+  { id: 1, tab: 'Verified business email', label: '02 · Verified business email', value: 'm.patel@northwind.io' },
+  { id: 2, tab: 'Personal LinkedIn', label: '03 · Personal LinkedIn', value: 'linkedin.com/in/mayapatel' },
+  { id: 3, tab: 'Company LinkedIn', label: '04 · Company LinkedIn', value: 'linkedin.com/company/northwind' },
+  { id: 4, tab: 'Mobile number', label: '05 · Mobile number', value: '+1 (415) 555-0148' },
+  { id: 5, tab: 'Company HQ phone', label: '06 · Company HQ phone', value: '+1 (415) 555-0100' },
+  { id: 6, tab: 'Exact job title', label: '07 · Exact job title', value: 'VP of Sales' },
+  { id: 7, tab: 'Company & domain', label: '08 · Company & domain', value: 'Northwind · northwind.io' },
+  { id: 8, tab: 'Size & industry', label: '09 · Size & industry', value: '120 employees · B2B SaaS' },
+  { id: 9, tab: 'Location', label: '10 · Location', value: 'San Francisco, CA' },
+];
+---
+
+<section class="lh-box lh-mesh-box" id="features">
+  <div class="lh-center-head reveal">
+    <span class="lh-pill is-purple">
+      <span>Interactive file preview</span>
+      <span class="lh-pill-circle" aria-hidden="true">→</span>
+    </span>
+    <h2>Ten field groups. Inspect every column.</h2>
+    <p>
+      Explore the people, profiles, company details and verified contacts behind each prospect row. Phone availability varies by prospect and every list follows the criteria you approve.
+    </p>
+  </div>
+
+  <div class="field-workspace reveal">
+    <div class="workspace-chrome">
+      <i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i>
+      <span>your_next_campaign.csv</span>
+      <small>10 STANDARD FIELD GROUPS</small>
+    </div>
+
+    <div class="field-list" role="tablist" aria-label="Standard lead fields">
+      {fields.map((f, idx) => (
+        <button
+          type="button"
+          role="tab"
+          id={`field-tab-${idx}`}
+          aria-controls="field-detail"
+          aria-selected={idx === 0 ? 'true' : 'false'}
+          tabindex={idx === 0 ? 0 : -1}
+          data-field={String(idx)}
+        >
+          <span>{String(idx + 1).padStart(2, '0')}</span>{' '}
+          {f.tab}{' '}
+          <span aria-hidden="true">→</span>
+        </button>
+      ))}
+    </div>
+
+    <div class="field-preview">
+      <div class="profile-head">
+        <span class="profile-avatar" aria-hidden="true">MP</span>
+        <div>
+          <h3>Maya Patel</h3>
+          <p>VP of Sales · Northwind</p>
+        </div>
+        <span class="verified-badge">✓ Verified row</span>
+      </div>
+
+      <div id="field-detail" role="tabpanel" aria-labelledby="field-tab-0" tabindex="0">
+        <div class="field-callout">
+          <p class="eyebrow" id="field-name">FIRST &amp; LAST NAME</p>
+          <p id="field-description">Cleanly formatted names for personalisation across your outreach.</p>
+        </div>
+
+        <dl class="field-row-grid">
+          {fields.map((f, idx) => (
+            <div class:list={['field-row-item', { 'is-active': idx === 0 }]} data-field-row={String(idx)}>
+              <dt>{f.label}</dt>
+              <dd>{f.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+
+      <div class="profile-footer">
+        <span>✓ LinkedIn profiles where found</span>{' '}
+        <span>✓ Business email verified twice</span>
+        <small>Standard on starter, growth and scale packages</small>
+      </div>
+    </div>
+  </div>
+
+  <details class="honesty">
+    <summary>What we do not sell you: tech stack enrichment <span aria-hidden="true">+</span></summary>
+    <p>
+      Other providers advertise tech stack enrichment. We tested available sources and were not happy with accuracy, so we leave that column off the sheet rather than filling it with guesses you build a campaign on.
+    </p>
+  </details>
+</section>

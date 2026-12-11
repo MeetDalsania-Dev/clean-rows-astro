@@ -1,0 +1,283 @@
+---
+import { plans } from '../../data/plans';
+
+// Section 5: Indigo Integrations Gradient Banner with bespoke icons for non-image tools
+// Section 6: Pricing Packages + Interactive Team Seat Estimator + Comparison Table (#pricing, #compare)
+// Section 7: 4-Card Pastel-Top Resources Grid (#resources)
+const integrations = [
+  { name: 'Instantly', src: '/assets/logos/instantly.svg' },
+  { name: 'Smartlead', src: '/assets/logos/smartlead.webp' },
+  { name: 'lemlist', src: '/assets/logos/lemlist.webp' },
+  { name: 'HubSpot', src: '/assets/logos/hubspot.svg' },
+  { name: 'LinkedIn', src: '/assets/logos/linkedin.svg' },
+  { name: 'Salesforce', icon: 'cloud' },
+  { name: 'Google Sheet', icon: 'sheet' },
+  { name: 'Pipedrive', icon: 'pipe' },
+  { name: 'Close', icon: 'close' },
+  { name: 'Clay', icon: 'spark' },
+  { name: 'CSV Export', icon: 'csv' },
+];
+
+const resources = [
+  {
+    tone: 'r-cyan',
+    title: 'Sample previews',
+    desc: 'Inspect masked prospect rows by role and industry before asking for your custom file.',
+    href: '/samples',
+    icon: 'file',
+  },
+  {
+    tone: 'r-rose',
+    title: 'Lead cost calculator',
+    desc: 'Compare annual subscription cost per seat against paying once per campaign list.',
+    href: '/calculator',
+    icon: 'calc',
+  },
+  {
+    tone: 'r-lime',
+    title: 'Cold email checker',
+    desc: 'Review outbound subject lines, spam triggers and length before launching your campaign.',
+    href: '/tools/cold-email-checker',
+    icon: 'mail',
+  },
+  {
+    tone: 'r-violet',
+    title: 'B2B data pricing index',
+    desc: 'Side by side comparison of published pricing models across 25 B2B data providers.',
+    href: '/b2b-data-pricing',
+    icon: 'chart',
+  },
+];
+---
+
+<section class="lh-box lh-box-indigo reveal" id="workflows">
+  <span class="lh-pill is-glass">
+    <span>Workflow ready</span>
+    <span class="lh-pill-circle" aria-hidden="true">→</span>
+  </span>
+  <h2>One clean file. Ready for every outbound tool.</h2>
+  <p>
+    Download your list as CSV or open straight in Google Sheet, ready to map into HubSpot, Salesforce, Instantly, Smartlead, lemlist, Pipedrive, Close, Clay and LinkedIn.
+  </p>
+
+  <div class="lh-int-marquee" role="region" aria-label="Supported outbound and CRM tools">
+    <div class="lh-int-track">
+      {[...integrations, ...integrations].map((tool, i) => (
+        <div class="lh-int-tile" aria-hidden={i >= integrations.length ? 'true' : undefined}>
+          {tool.src ? (
+            <img src={tool.src} alt={i < integrations.length ? tool.name : ''} loading="lazy" decoding="async" />
+          ) : (
+            <span class:list={['lh-int-badge-ico', `ico-${tool.icon}`]} aria-hidden="true">
+              {tool.icon === 'cloud' && (
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+              )}
+              {tool.icon === 'sheet' && (
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="9" x2="9" y2="21"/></svg>
+              )}
+              {tool.icon === 'pipe' && (
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M7 12h10"/><path d="M10 18h4"/></svg>
+              )}
+              {tool.icon === 'close' && (
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+              )}
+              {tool.icon === 'spark' && (
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 6.4L21 12l-6.4 2.6L12 21l-2.6-6.4L3 12l6.4-2.6z"/></svg>
+              )}
+              {tool.icon === 'csv' && (
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M8 15h8"/><path d="M12 11v8"/></svg>
+              )}
+            </span>
+          )}
+          <span>{tool.name}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="lh-wrap lh-section" id="pricing">
+  <div class="lh-head-split reveal">
+    <div>
+      <a class="lh-pill" href="/pricing">
+        <span>Clear pricing</span>
+        <span class="lh-pill-circle" aria-hidden="true">→</span>
+      </a>
+      <h2>Pay per list. Never per seat.</h2>
+    </div>
+    <div class="lh-head-right">
+      <p>
+        One time packages with zero seats and zero contracts. Review your 100 lead free sample in 24 hours before placing a paid order.
+      </p>
+      <a class="lh-text-link" href="/pricing">
+        Full pricing and package terms <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="lh-estimator reveal" aria-label="Interactive package estimator">
+    <div class="lh-est-controls">
+      <div>
+        <span class="lh-mini-col-title">Pick your list volume</span>
+        <div class="lh-est-group" role="group" aria-label="List volume">
+          <button type="button" class="lh-est-btn" data-est-vol="1000" data-est-price="25" data-est-time="About 3 hours" aria-pressed="false">1,000 leads</button>
+          <button type="button" class="lh-est-btn" data-est-vol="10000" data-est-price="199" data-est-time="24 hours" aria-pressed="true">10,000 leads</button>
+          <button type="button" class="lh-est-btn" data-est-vol="50000" data-est-price="799" data-est-time="48 hours" aria-pressed="false">50,000 leads</button>
+        </div>
+      </div>
+      <div>
+        <span class="lh-mini-col-title">How many teammates will use it?</span>
+        <div class="lh-est-group" role="group" aria-label="Team size">
+          <button type="button" class="lh-est-btn" data-est-seats="1 person" aria-pressed="false">1 person</button>
+          <button type="button" class="lh-est-btn" data-est-seats="5 teammates" aria-pressed="true">5 teammates</button>
+          <button type="button" class="lh-est-btn" data-est-seats="15+ teammates" aria-pressed="false">15+ teammates</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="lh-est-summary">
+      <div>
+        <span class="lh-mini-col-title" id="est-summary-meta">Growth · 10,000 leads · 24 hours · 5 teammates</span>
+        <div class="lh-est-figures">
+          <strong id="est-total">$199</strong>{' '}
+          <span class="lh-est-sub">paid once · <b id="est-seat-note">$0 extra per seat</b></span>
+        </div>
+      </div>
+      <a class="lh-btn lh-btn-primary" id="est-cta" data-plan="10000" href="#contact">
+        Order 10,000 leads <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="price-grid" id="plan-options">
+    {plans.map((plan) => (
+      <article class:list={['price-card reveal', { featured: plan.featured }]}>
+        <div class="plan-top">
+          <h3>{plan.name}</h3>
+          <span>{plan.badge}</span>
+        </div>
+        <p class="plan-lead"><strong>{plan.volume} · {plan.delivery}</strong></p>
+        <strong class="plan-price">{plan.price}</strong>
+        <p class="unit-rate">{plan.rate}</p>
+        <p class="plan-for">{plan.for}</p>
+
+        <ul>
+          {plan.features.map((feature) => (
+            <li>{feature}</li>
+          ))}
+        </ul>
+
+        <a
+          class="button plan-choice"
+          href="#contact"
+          data-plan={plan.dataPlan}
+          aria-label={`${plan.ctaText}: ${plan.name}, ${plan.volume}${plan.price.startsWith('$') ? ` for ${plan.price}` : ''}`}
+        >
+          {plan.ctaText} <span aria-hidden="true">→</span>
+        </a>
+      </article>
+    ))}
+  </div>
+
+  <div class="payment">
+    <strong>All prices are in USD, per package. Bank transfer · PayPal · Wise · Remitly.</strong>
+    <span>Targeting, fields and delivery date are agreed before payment. No automatic renewal.</span>
+  </div>
+
+  <div class="lh-compare-block reveal" id="compare">
+    <h3>Where Clean Rows wins and where software wins</h3>
+    <p>
+      If your team searches a database every day, buy a software seat. If you want clean lists built to your brief, one time per campaign costs less and saves research time.
+    </p>
+    <p class="table-hint" id="comparison-scroll-hint">Swipe or scroll sideways to see every column →</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Clean Rows and subscription data platforms compared" aria-describedby="comparison-scroll-hint">
+      <table>
+        <caption>Clean Rows compared with typical per seat B2B data subscription platforms.</caption>
+        <thead>
+          <tr>
+            <th scope="col">What matters</th>
+            <th scope="col">Clean Rows</th>
+            <th scope="col">Typical subscription platform</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Entry price</th>
+            <td>10,000 leads for $199 or 1,000 for $25</td>
+            <td>Per seat plans, often billed annually with custom enterprise quotes</td>
+          </tr>
+          <tr>
+            <th scope="row">Charges per seat</th>
+            <td>Never</td>
+            <td>Usually</td>
+          </tr>
+          <tr>
+            <th scope="row">Commitment</th>
+            <td>None, pay once per package</td>
+            <td>Monthly or annual contract</td>
+          </tr>
+          <tr>
+            <th scope="row">How you get data</th>
+            <td>Researched fresh to your ICP brief</td>
+            <td>Your team searches and exports using credits</td>
+          </tr>
+          <tr>
+            <th scope="row">Self serve search UI</th>
+            <td>No, we build and review the file for you</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <th scope="row">First data</th>
+            <td>Free 100 lead sample within 24 hours</td>
+            <td>Self serve export inside trial caps</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="diagram-note">
+      Read the full breakdown in <a href="/compare/b2b-data-subscriptions">Clean Rows vs B2B data subscriptions</a> and <a href="/b2b-data-pricing">B2B Data Pricing Index 2026</a>.
+    </p>
+  </div>
+</section>
+
+<section class="lh-wrap lh-section" id="resources">
+  <div class="lh-head-split reveal">
+    <div>
+      <span class="lh-pill lh-pill-mono">Resources</span>
+      <h2>Tools and guides before you order</h2>
+    </div>
+    <div class="lh-head-right">
+      <p>Inspect masked lists, benchmark provider costs or read our buying guides with zero signup walls.</p>
+      <a class="lh-text-link" href="/blog">
+        Read all B2B data guides <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="lh-resources-grid">
+    {resources.map((res, idx) => (
+      <a class="lh-res-card reveal" style={`--i:${idx}`} href={res.href}>
+        <div class:list={['lh-res-art', res.tone]} aria-hidden="true">
+          {res.icon === 'file' && (
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          )}
+          {res.icon === 'calc' && (
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8" y2="10.01"/><line x1="12" y1="10" x2="12" y2="10.01"/><line x1="16" y1="10" x2="16" y2="10.01"/><line x1="8" y1="14" x2="8" y2="14.01"/><line x1="12" y1="14" x2="12" y2="14.01"/><line x1="16" y1="14" x2="16" y2="14.01"/></svg>
+          )}
+          {res.icon === 'mail' && (
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          )}
+          {res.icon === 'chart' && (
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          )}
+        </div>
+        <div class="lh-res-body">
+          <div class="lh-res-top">
+            <h3>{res.title}</h3>
+            <span class="lh-habit-arrow" aria-hidden="true">→</span>
+          </div>
+          <p>{res.desc}</p>
+        </div>
+      </a>
+    ))}
+  </div>
+</section>

@@ -1,0 +1,247 @@
+---
+// Section 3: 4-column Quality Checks ("Habits" pattern with rich bespoke micro-widgets)
+// Section 4: 2-up Use Cases & Team Fit Carousel ("Customer stories" layout adapted strictly to CLAUDE.md facts)
+const stories = [
+  {
+    code: 'AG',
+    team: 'Lead generation & outbound agencies',
+    sub: 'Per client files · Zero seat fees',
+    body: 'Share a separate ICP brief, target accounts and suppression list for each client. Every deliverable arrives formatted as CSV or Google Sheet with per client file splits on request.',
+    metric: '$199',
+    metricLabel: '10,000 verified contacts in 24 hours, paid once per client list.',
+    ctaLabel: 'For agencies',
+    ctaHref: '/for/agencies',
+  },
+  {
+    code: 'SA',
+    team: 'B2B SaaS sales & growth teams',
+    sub: 'Account based targeting · LinkedIn + email',
+    body: 'Reach specific buyers across target company headcounts, industries and regions without paying recurring per seat subscriptions for database access your whole team rarely uses.',
+    metric: '$0',
+    metricLabel: 'Recurring seat fees. Your whole team uses the same clean file.',
+    ctaLabel: 'For B2B SaaS',
+    ctaHref: '/for/saas',
+  },
+  {
+    code: 'RC',
+    team: 'Recruitment & staffing firms',
+    sub: 'Hiring leaders · Business contacts',
+    body: 'Connect with department heads, operations directors and HR leaders at hiring companies in your target territories, reviewed by a human before delivery.',
+    metric: '24h',
+    metricLabel: 'Free 100 lead sample turnaround to test coverage before you pay.',
+    ctaLabel: 'For recruitment',
+    ctaHref: '/for/recruitment',
+  },
+  {
+    code: 'ST',
+    team: 'Founders testing a new market',
+    sub: 'Low commitment · Clean entry point',
+    body: 'Validate messaging in a new vertical or job title segment with a focused Starter list before committing budget to larger campaign volumes.',
+    metric: '$25',
+    metricLabel: '1,000 verified contacts delivered in about 3 hours, paid once.',
+    ctaLabel: 'See Starter details',
+    ctaHref: '#pricing',
+  },
+  {
+    code: 'SC',
+    team: 'High volume outbound teams',
+    sub: 'Consistent formatting · Scheduled delivery',
+    body: 'Scale outreach with 50,000 verified contacts at a lower per contact rate or request custom scopes above 100,000 contacts with delivery dates agreed upfront.',
+    metric: '$799',
+    metricLabel: '50,000 contacts in 48 hours or custom quote for 100,000+.',
+    ctaLabel: 'Compare volume pricing',
+    ctaHref: '/calculator',
+  },
+  {
+    code: 'QA',
+    team: 'Data quality & privacy buyers',
+    sub: 'Public sources · Removal honored',
+    body: 'Built from public business profiles, company sites and directories with zero personal consumer emails and a free rebuild or refund if the list misses your brief.',
+    metric: '100',
+    metricLabel: 'Free sample leads built to your own ICP before any money changes hands.',
+    ctaLabel: 'See data sources',
+    ctaHref: '/data-sources',
+  },
+];
+---
+
+<section class="lh-wrap lh-section" id="verify">
+  <div class="lh-head-split reveal">
+    <div>
+      <a class="lh-pill" href="/data-sources">
+        <span>Quality checks</span>
+        <span class="lh-pill-circle" aria-hidden="true">→</span>
+      </a>
+      <h2>Built through four everyday checks</h2>
+    </div>
+    <div class="lh-head-right">
+      <p>
+        From source filtering to human review before delivery, every prospect file follows one consistent process without database guesswork.
+      </p>
+      <a class="lh-text-link" href="/data-sources">
+        How we research and verify <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="lh-habits-grid">
+    <a class="lh-habit-card reveal" style="--i:0" href="/gdpr">
+      <div class="lh-habit-stage t-lilac" aria-hidden="true">
+        <div class="lh-habit-widget">
+          <div class="lh-redact-row is-out">
+            <span>jane@gmail.com</span>
+            <small>Personal ✕</small>
+          </div>
+          <div class="lh-redact-row is-keep">
+            <span>m.patel@northwind.io</span>
+            <small>Public B2B ✓</small>
+          </div>
+          <div class="lh-phone-line"><span>Removal requests</span><small>Honored ✓</small></div>
+        </div>
+      </div>
+      <div class="lh-habit-body">
+        <div class="lh-habit-top">
+          <h3>Public sources only</h3>
+          <span class="lh-habit-arrow" aria-hidden="true">→</span>
+        </div>
+        <p>Researched from company sites, public profiles and directories. Zero personal emails.</p>
+      </div>
+    </a>
+
+    <a class="lh-habit-card reveal" style="--i:1" href="/data-sources">
+      <div class="lh-habit-stage t-yellow" aria-hidden="true">
+        <div class="lh-habit-widget">
+          <span class="lh-mini-col-title">Two check sequence</span>
+          <div class="lh-pipeline is-compact">
+            <span>Tool 1 ✓</span>
+            <i>→</i>
+            <span>Tool 2 ✓</span>
+          </div>
+          <div class="lh-phone-line"><span>Mailbox status</span><small>Deliverable ✓</small></div>
+        </div>
+      </div>
+      <div class="lh-habit-body">
+        <div class="lh-habit-top">
+          <h3>Two verification tools</h3>
+          <span class="lh-habit-arrow" aria-hidden="true">→</span>
+        </div>
+        <p>Every business email passes two separate verification tools right before delivery.</p>
+      </div>
+    </a>
+
+    <a class="lh-habit-card reveal" style="--i:2" href="/whats-in-the-file">
+      <div class="lh-habit-stage t-mint" aria-hidden="true">
+        <div class="lh-habit-widget">
+          <span class="lh-mini-col-title">Deduplication pass</span>
+          <div class="lh-merge-pill">
+            <span>Duplicate emails</span>
+            <strong>Stripped ✓</strong>
+          </div>
+          <div class="lh-phone-line"><span>Client suppressions</span><small>Excluded ✓</small></div>
+        </div>
+      </div>
+      <div class="lh-habit-body">
+        <div class="lh-habit-top">
+          <h3>Deduplicated files</h3>
+          <span class="lh-habit-arrow" aria-hidden="true">→</span>
+        </div>
+        <p>Duplicates are stripped and your suppression domains are excluded prior to export.</p>
+      </div>
+    </a>
+
+    <a class="lh-habit-card reveal" style="--i:3" href="/samples">
+      <div class="lh-habit-stage t-blue" aria-hidden="true">
+        <div class="lh-habit-widget">
+          <div class="lh-review-stamp">
+            <div>
+              <strong>Human review</strong>
+              <small>Formatting &amp; brief fit</small>
+            </div>
+            <span class="lh-stamp-pill">APPROVED</span>
+          </div>
+          <div class="lh-phone-line"><span>Free 100 lead test</span><small>24h</small></div>
+        </div>
+      </div>
+      <div class="lh-habit-body">
+        <div class="lh-habit-top">
+          <h3>Human review</h3>
+          <span class="lh-habit-arrow" aria-hidden="true">→</span>
+        </div>
+        <p>A real person inspects formatting and ICP match. Free rebuild or refund if off brief.</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="lh-wrap lh-section" id="who">
+  <div class="lh-head-split reveal">
+    <div>
+      <a class="lh-pill" href="/for/agencies">
+        <span>Built for outbound teams</span>
+        <span class="lh-pill-circle" aria-hidden="true">→</span>
+      </a>
+      <h2>How teams use Clean Rows lists</h2>
+    </div>
+    <div class="lh-head-right">
+      <p>
+        From client agencies to solo founders, choose the package and delivery workflow that fits your campaign rather than buying a year of search software.
+      </p>
+      <a class="lh-text-link" href="/lists/by-industry">
+        Browse lists by industry <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="lh-carousel-wrap" aria-roledescription="carousel" aria-label="Use cases and package fit">
+    <div class="lh-carousel-track" id="stories-track">
+      {stories.map((item) => (
+        <article class="lh-story-card">
+          <div class="lh-story-head">
+            <span class="lh-story-icon" aria-hidden="true">{item.code}</span>
+            <div class="lh-story-meta">
+              <h4>{item.team}</h4>
+              <p>{item.sub}</p>
+            </div>
+          </div>
+          <div class="lh-story-grid">
+            <div class="lh-story-copy">
+              <p>{item.body}</p>
+            </div>
+            <div class="lh-story-metric">
+              <strong>{item.metric}</strong>
+              <span>{item.metricLabel}</span>
+              <a class="lh-btn lh-btn-white" href={item.ctaHref}>
+                {item.ctaLabel} <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <div class="lh-dots" role="tablist" aria-label="Choose use case slide">
+      <button type="button" class="lh-dot-btn" role="tab" aria-selected="true" aria-label="Slide 1 of 3" data-carousel-slide="0"><span class="lh-dot-bar"></span></button>
+      <button type="button" class="lh-dot-btn" role="tab" aria-selected="false" aria-label="Slide 2 of 3" data-carousel-slide="1"><span class="lh-dot-bar"></span></button>
+      <button type="button" class="lh-dot-btn" role="tab" aria-selected="false" aria-label="Slide 3 of 3" data-carousel-slide="2"><span class="lh-dot-bar"></span></button>
+    </div>
+  </div>
+
+  <div class="lh-fit-row reveal">
+    <div class="lh-fit-card is-yes">
+      <h3>Clean Rows fits when</h3>
+      <ul>
+        <li><span class="lh-fit-mark" aria-hidden="true">✓</span><span>You want one researched list built to a clear ICP instead of searching a database all day.</span></li>
+        <li><span class="lh-fit-mark" aria-hidden="true">✓</span><span>You prefer flat one time package pricing ($199 for 10,000 rows) with zero seat fees.</span></li>
+        <li><span class="lh-fit-mark" aria-hidden="true">✓</span><span>You want to check 100 real sample leads built for your own brief before spending a dollar.</span></li>
+      </ul>
+    </div>
+    <div class="lh-fit-card">
+      <h3>Where Clean Rows is not the fit</h3>
+      <ul>
+        <li><span class="lh-fit-mark" aria-hidden="true">×</span><span>You need a live software tool for reps to run self serve searches every day.</span></li>
+        <li><span class="lh-fit-mark" aria-hidden="true">×</span><span>You want consumer B2C lists, personal Gmail/Yahoo addresses or tech stack signals.</span></li>
+        <li><span class="lh-fit-mark" aria-hidden="true">×</span><span>You need 1,000,000 unverified blast addresses instead of a curated business list.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
