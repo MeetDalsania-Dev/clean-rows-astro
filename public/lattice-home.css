@@ -85,7 +85,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .lh-text-link:hover span,.lh-text-link:hover svg{transform:translateX(3px)}
 
 /* Header: Clean white Lattice sticky bar */
-.header{position:sticky;top:0;z-index:100;display:flex;align-items:center;gap:24px;padding:12px max(24px,calc((100vw - 1260px)/2));min-height:66px;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid #eef2f1;transition:box-shadow .24s var(--ease)}
+.header{position:sticky;top:0;z-index:100;display:flex;align-items:center;gap:24px;padding:12px max(24px,calc((100vw - 1260px)/2));min-height:66px;background:#fcfdfd;border-bottom:1px solid #eef2f1;transition:box-shadow .24s var(--ease)}
 .header.is-scrolled{box-shadow:0 4px 20px rgba(0,31,31,.06)}
 .logo{font-family:Manrope,"Manrope Fallback",Inter,"Inter Fallback",sans-serif;display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:1.5rem;letter-spacing:-1px;line-height:1;color:var(--ink);white-space:nowrap;min-height:44px}
 .logo img{width:28px;height:28px;border-radius:7px;flex-shrink:0}
@@ -130,7 +130,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 }
 @media (max-width:960px){
   .header{padding:10px 16px;gap:10px}
-  .header nav{display:none;flex:none;position:absolute;top:100%;left:0;right:0;z-index:99;background:rgba(255,255,255,.98);backdrop-filter:blur(16px);padding:16px;border-bottom:1px solid var(--line);box-shadow:0 20px 50px rgba(0,31,31,.14);max-height:calc(100dvh - 68px);overflow-y:auto;flex-direction:column;align-items:stretch;gap:10px}
+  .header nav{display:none;flex:none;position:absolute;top:100%;left:0;right:0;z-index:99;background:#ffffff;padding:16px;border-bottom:1px solid var(--line);box-shadow:0 20px 50px rgba(0,31,31,.14);max-height:calc(100dvh - 68px);overflow-y:auto;flex-direction:column;align-items:stretch;gap:10px}
   .header nav.open{display:flex}
   .header nav>a:first-child,.nav-login{margin-left:0;margin-right:0}
   .header nav>a,.nav-mega-trigger{width:100%;justify-content:space-between;min-height:52px;padding:12px 16px;border-radius:12px;background:#f7f9f8;border:1px solid #ebefee;font-size:1rem;color:var(--ink)}
@@ -158,8 +158,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 
 /* Lattice pastel mesh showcase around Hero UI card */
 .lh-hero-stage{position:relative;border-radius:28px;padding:24px 24px 36px;background:#eef4fb;box-shadow:inset 0 0 0 1px rgba(0,31,31,.05);isolation:isolate;overflow:visible}
-.lh-hero-mesh{position:absolute;inset:0;border-radius:28px;z-index:-1;background:radial-gradient(circle at 18% 18%,#f7dcff 0%,transparent 48%),radial-gradient(circle at 86% 24%,#b9f8c7 0%,transparent 52%),radial-gradient(circle at 72% 85%,#bdf1f5 0%,transparent 55%);background-size:120% 120%;animation:lh-mesh-float 14s ease-in-out infinite alternate}
-@keyframes lh-mesh-float{0%{background-position:0% 0%}100%{background-position:100% 100%}}
+.lh-hero-mesh{position:absolute;inset:0;border-radius:28px;z-index:-1;background:radial-gradient(circle at 18% 18%,#f7dcff 0%,transparent 48%),radial-gradient(circle at 86% 24%,#b9f8c7 0%,transparent 52%),radial-gradient(circle at 72% 85%,#bdf1f5 0%,transparent 55%)}
 .lh-hero-card{background:#fff;border-radius:18px;box-shadow:var(--shadow-float);overflow:hidden;border:1px solid rgba(0,31,31,.07)}
 .lh-hero-card-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;border-bottom:1px solid #eef2f1;background:#fcfdfd}
 .lh-hero-file{display:flex;align-items:center;gap:8px;min-width:0}
@@ -198,7 +197,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 /* Monochrome Tool Compatibility Strip */
 .lh-logos-wrap{margin-top:38px;padding-block:18px;border-top:1px solid #f0f4f3;border-bottom:1px solid #f0f4f3;text-align:center}
 .lh-logos-caption{font-family:"JetBrains Mono","JetBrains Mono Fallback",monospace;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
-.lh-logos-marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.lh-logos-marquee{overflow:hidden;contain:layout paint;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .lh-logos-track{display:flex;align-items:center;justify-content:space-between;gap:40px}
 .lh-logos-group{display:flex;align-items:center;justify-content:space-around;gap:42px;flex:1;min-width:max-content}
 .lh-logos-dup{display:none}
@@ -393,8 +392,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .lh-box-indigo{padding:64px 0 56px;background:linear-gradient(135deg,#505de2 0%,#3a45cc 50%,#4579e6 100%);color:#fff;text-align:center}
 .lh-box-indigo h2{color:#fff;margin:16px auto 14px;max-width:640px}
 .lh-box-indigo p{color:rgba(255,255,255,.92);font-size:1.0625rem;line-height:1.6;max-width:580px;margin:0 auto 36px;padding-inline:20px}
-.lh-int-marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);padding-block:8px}
-.lh-int-track{display:flex;gap:16px;width:max-content;animation:lh-marquee 30s linear infinite}
+.lh-int-marquee{overflow:hidden;contain:layout paint;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);padding-block:8px}
+.lh-int-track{display:flex;gap:16px;width:max-content;will-change:transform;animation:lh-marquee 30s linear infinite}
 .lh-int-track:hover,.motion-paused .lh-int-track{animation-play-state:paused}
 .lh-int-tile{width:134px;height:86px;border-radius:16px;background:#fff;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px;box-shadow:0 12px 26px rgba(13,20,74,.22);font-size:.8125rem;font-weight:600;flex-shrink:0}
 .lh-int-tile img{height:22px;width:auto;object-fit:contain}
@@ -560,9 +559,12 @@ form.is-sent>.form-success{display:flex;flex-direction:column;align-items:center
 .cookie-actions [data-consent="denied"]{background:#f4f7f6;color:var(--ink);border-color:#d5e1de}
 .cookie-actions [data-consent="denied"]:hover{background:#eaf0ee}
 
-/* Scroll reveal & swaps */
-.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .65s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i,0)*55ms)}
-.js .reveal.in-view{opacity:1;transform:none}
+/* Skip layout/paint of offscreen sections until scrolled near the viewport */
+main>#features,main>#verify,main>#who,main>#workflows,main>#pricing,main>#resources,main>#faq,.lh-founder-card,.lh-outro-box,.site-footer{content-visibility:auto;contain-intrinsic-size:auto 760px}
+html.cv-off main>*,html.cv-off .lh-founder-card,html.cv-off .lh-outro-box,html.cv-off .site-footer{content-visibility:visible!important}
+
+/* Keep sections visible immediately on scroll without blank delays; preserve subtle interactive swap motion */
+.js .reveal{opacity:1;transform:none}
 .swap-in{animation:lh-swap .35s var(--ease) both}
 @keyframes lh-swap{from{opacity:.35;transform:translateY(8px)}to{opacity:1;transform:none}}
 

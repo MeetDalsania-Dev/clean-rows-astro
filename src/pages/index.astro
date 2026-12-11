@@ -107,7 +107,7 @@ const service = {
       <picture>
         <source type="image/avif" srcset={`${FOUNDER_PHOTO.base}-400.avif 400w, ${FOUNDER_PHOTO.base}-800.avif 800w`} sizes="64px" />
         <source type="image/webp" srcset={`${FOUNDER_PHOTO.base}-400.webp 400w, ${FOUNDER_PHOTO.base}-800.webp 800w`} sizes="64px" />
-        <img src={founder.photo} width="64" height="64" alt={`${founder.name}, ${founder.role}`} loading="eager" decoding="async" />
+        <img src={founder.photo} width="64" height="64" alt={`${founder.name}, ${founder.role}`} loading="lazy" fetchpriority="low" decoding="async" />
       </picture>
     ) : (
       <span class="lh-founder-initials" aria-hidden="true">{founder.initials}</span>
@@ -136,10 +136,28 @@ const service = {
   (() => {
     const header = document.querySelector('.header');
     if (header) {
-      const syncScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 14);
-      syncScroll();
-      window.addEventListener('scroll', syncScroll, { passive: true });
+      let scrolled = window.scrollY > 14;
+      let scrollRaf = 0;
+      header.classList.toggle('is-scrolled', scrolled);
+      window.addEventListener('scroll', () => {
+        if (scrollRaf) return;
+        scrollRaf = requestAnimationFrame(() => {
+          scrollRaf = 0;
+          const next = window.scrollY > 14;
+          if (next !== scrolled) {
+            scrolled = next;
+            header.classList.toggle('is-scrolled', next);
+          }
+        });
+      }, { passive: true });
     }
+
+    document.addEventListener('click', (e) => {
+      const target = e.target as Element | null;
+      if (target?.closest('a[href^="#"], [data-plan], [data-sample]')) {
+        document.documentElement.classList.add('cv-off');
+      }
+    });
 
     const heroTabs = [...document.querySelectorAll<HTMLButtonElement>('[data-hero-scenario]')];
     const heroFile = document.getElementById('hero-file-name');

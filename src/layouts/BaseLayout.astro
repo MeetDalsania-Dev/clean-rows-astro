@@ -56,59 +56,80 @@ const graph = [
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
-  <!-- The LCP element on the main pages is the Manrope H1. Preload that face and
-       declare it with swap so first-paint text renders in it without waiting for
-       the post-load script below; Inter and JetBrains Mono still load lazily. -->
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/manrope.woff2" />
-  <style is:inline>
-    @font-face{font-family:Manrope;src:url(/fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
-  </style>
+  {latticeHome ? (
+    <>
+      <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/manrope.woff2" />
+      <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/inter.woff2" />
+      <style is:inline>
+        @font-face{font-family:Manrope;src:url(/fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+        @font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+        @font-face{font-family:"JetBrains Mono";src:url(/fonts/jetbrains-mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
+      </style>
+    </>
+  ) : (
+    <>
+      <!-- The LCP element on the main pages is the Manrope H1. Preload that face and
+           declare it with swap so first-paint text renders in it without waiting for
+           the post-load script below; Inter and JetBrains Mono still load lazily. -->
+      <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/manrope.woff2" />
+      <style is:inline>
+        @font-face{font-family:Manrope;src:url(/fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+      </style>
 
-  <!-- Self-hosted fonts load after the page has rendered, so they never delay the first paint.
-       Once a visitor has them cached, they load immediately on later pages. -->
-  <script is:inline>
-    (function () {
-      var faces = [
-        ['Manrope', '/fonts/manrope.woff2', '200 800'],
-        ['Inter', '/fonts/inter.woff2', '100 900'],
-        ['JetBrains Mono', '/fonts/jetbrains-mono.woff2', '100 800']
-      ];
-      function loadFonts() {
-        if (!('fonts' in document) || typeof FontFace !== 'function') return;
-        faces.forEach(function (f) {
-          var face = new FontFace(f[0], 'url(' + f[1] + ') format("woff2")', { weight: f[2], display: 'swap' });
-          document.fonts.add(face);
-          face.load().then(function () {
-            try { localStorage.setItem('cr_fonts', '1'); } catch (e) {}
-          }, function () {});
-        });
-      }
-      var cached = false;
-      try { cached = localStorage.getItem('cr_fonts') === '1'; } catch (e) {}
-      // First visit: start the font downloads only after the page has painted.
-      function afterFirstPaint() {
-        var done = false;
-        function go() { if (!done) { done = true; setTimeout(loadFonts, 100); } }
-        try {
-          new PerformanceObserver(function (list) {
-            if (list.getEntriesByName('first-contentful-paint').length) go();
-          }).observe({ type: 'paint', buffered: true });
-        } catch (e) {}
-        setTimeout(go, 1500);
-      }
-      if (cached) loadFonts();
-      else addEventListener('load', afterFirstPaint);
-    })();
-  </script>
-  <noscript><style>
-    @font-face{font-family:Manrope;src:url(/fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
-    @font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
-    @font-face{font-family:"JetBrains Mono";src:url(/fonts/jetbrains-mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
-  </style></noscript>
+      <!-- Self-hosted fonts load after the page has rendered, so they never delay the first paint.
+           Once a visitor has them cached, they load immediately on later pages. -->
+      <script is:inline>
+        (function () {
+          var faces = [
+            ['Manrope', '/fonts/manrope.woff2', '200 800'],
+            ['Inter', '/fonts/inter.woff2', '100 900'],
+            ['JetBrains Mono', '/fonts/jetbrains-mono.woff2', '100 800']
+          ];
+          function loadFonts() {
+            if (!('fonts' in document) || typeof FontFace !== 'function') return;
+            faces.forEach(function (f) {
+              var face = new FontFace(f[0], 'url(' + f[1] + ') format("woff2")', { weight: f[2], display: 'swap' });
+              document.fonts.add(face);
+              face.load().then(function () {
+                try { localStorage.setItem('cr_fonts', '1'); } catch (e) {}
+              }, function () {});
+            });
+          }
+          var cached = false;
+          try { cached = localStorage.getItem('cr_fonts') === '1'; } catch (e) {}
+          // First visit: start the font downloads only after the page has painted.
+          function afterFirstPaint() {
+            var done = false;
+            function go() { if (!done) { done = true; setTimeout(loadFonts, 100); } }
+            try {
+              new PerformanceObserver(function (list) {
+                if (list.getEntriesByName('first-contentful-paint').length) go();
+              }).observe({ type: 'paint', buffered: true });
+            } catch (e) {}
+            setTimeout(go, 1500);
+          }
+          if (cached) loadFonts();
+          else addEventListener('load', afterFirstPaint);
+        })();
+      </script>
+      <noscript><style>
+        @font-face{font-family:Manrope;src:url(/fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+        @font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+        @font-face{font-family:"JetBrains Mono";src:url(/fonts/jetbrains-mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
+      </style></noscript>
+    </>
+  )}
 
-  <link rel="stylesheet" href={asset(latticeHome ? '/lattice-home.css' : '/site.css')}>
-  {!latticeHome && editorial && <link rel="stylesheet" href={asset('/editorial.css')}>}
+  {latticeHome ? (
+    <style is:inline set:html={readFileSync(join(process.cwd(), 'public', 'lattice-home.css'), 'utf-8')}></style>
+  ) : (
+    <>
+      <link rel="stylesheet" href={asset('/site.css')} />
+      {editorial && <link rel="stylesheet" href={asset('/editorial.css')} />}
+    </>
+  )}
   {Astro.url.pathname.startsWith('/b2b-data/') && <style is:inline set:html={readFileSync(join(process.cwd(), 'public', 'uk.astro.css'), 'utf-8')}></style>}
+  {latticeHome && <script is:inline>window.__crDeferGA=1;</script>}
   
   <!-- Google Analytics 4 with Consent Mode: no analytics cookies until the visitor accepts in the cookie banner. -->
   <script is:inline>
@@ -158,17 +179,22 @@ const graph = [
     let gaLoaded = false;
     function loadGA() {
       if (gaLoaded) return;
+      if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') return;
       gaLoaded = true;
       const script = document.createElement('script');
       script.src = 'https://www.googletagmanager.com/gtag/js?id=G-HH1KL43KHB';
       script.async = true;
       document.head.appendChild(script);
     }
+    const scheduleGA = () => {
+      if (window.__crDeferGA) setTimeout(loadGA, 2800);
+      else loadGA();
+    };
     // Loaded as soon as the page has finished loading (not after a fixed delay), so quick visits
     // are counted while GA still never competes with the page's own files for the first paint.
-    if (document.readyState === 'complete') loadGA();
-    else window.addEventListener('load', loadGA, {once: true});
-    ['scroll','mousemove','touchstart','keydown'].forEach(e => window.addEventListener(e, loadGA, {once: true, passive: true}));
+    if (document.readyState === 'complete') scheduleGA();
+    else window.addEventListener('load', scheduleGA, {once: true});
+    ['scroll','pointerdown','touchstart','keydown'].forEach(e => window.addEventListener(e, loadGA, {once: true, passive: true}));
   </script>
   <Clarity />
   <link rel="alternate" type="application/rss+xml" title="Clean Rows blog" href="/rss.xml" />
