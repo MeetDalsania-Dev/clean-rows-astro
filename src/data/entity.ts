@@ -15,6 +15,7 @@ export const ORG_SAME_AS = [
   "https://www.instagram.com/cleanrowsdata",
   "https://x.com/cleanrowsdata",
   "https://www.crunchbase.com/organization/clean-rows-3ac2",
+  "https://www.g2.com/sellers/clean-rows",
 ];
 
 // Optimised founder photo in public/images (AVIF, WebP and JPG at 400 and 800px).
