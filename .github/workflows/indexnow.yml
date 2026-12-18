@@ -1,6 +1,9 @@
-# Sends changed URLs to IndexNow (Bing, Yandex and partners) after every successful
-# Vercel Production deploy. A failed IndexNow call never fails anything else.
-# Manual resubmit: Actions > IndexNow > Run workflow, with space separated paths.
+# Sends changed page URLs to IndexNow (Bing, Yandex and partners) after every
+# successful Vercel Production deploy. Shared code changes do not resubmit the
+# whole sitemap; adding or removing a page also submits /sitemap.xml. A failed
+# IndexNow call never fails a deploy.
+# Manual resubmit: Actions > IndexNow > Run workflow, with space separated paths
+# or URLs, or set "all" to true to submit every URL in the live sitemap.xml.
 name: IndexNow
 
 on:
@@ -8,9 +11,14 @@ on:
   workflow_dispatch:
     inputs:
       urls:
-        description: "Space separated paths, e.g. / /pricing /llms.txt (empty = changes since the last Production deploy)"
+        description: "Space separated paths or URLs, e.g. / /pricing /llms.txt (empty = changes since the last Production deploy)"
         required: false
         default: ""
+      all:
+        description: "Submit every URL in the live sitemap.xml"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: read
@@ -36,6 +44,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           INPUT_URLS: ${{ github.event.inputs.urls }}
+          INPUT_ALL: ${{ github.event.inputs.all }}
           DEPLOY_SHA: ${{ github.event.deployment.sha }}
           DEPLOY_ID: ${{ github.event.deployment.id }}
         run: node .github/scripts/indexnow-urls.mjs
