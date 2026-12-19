@@ -3119,7 +3119,10 @@ rolePages.push({
         ["Senior care", "Assisted living and nursing homes", "Which types of facility count"],
         ["Outpatient centers", "Surgery, imaging or urgent care", "The center types you mean"],
       ],
-      close: ["One organization can run several settings, so tell us how to treat it. You can add organization size, location and roles to any setting."],
+      close: [
+        "One organization can run several settings, so tell us how to treat it. You can add organization size, location and roles to any setting.",
+        "For psychiatrists, psychologists, therapists and counselors see the [mental health professionals email list](/lists/mental-health-professionals-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -3759,7 +3762,7 @@ rolePages.push({
     title: "Pharmaceutical sales representatives email list",
     accent: "pharma and biotech sales teams",
     intro:
-      "A pharmaceutical sales representatives email list from Clean Rows gives you pharma and biotech sales reps, territory managers and district managers at the companies you choose, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the roles, therapy areas, company size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+      "A pharmaceutical sales representatives email list is a file of pharma and biotech sales reps, territory managers and district managers with verified work emails. Clean Rows builds it fresh to the therapy areas, roles and locations you set and delivers 10,000 contacts for $199, paid once, as a CSV or Google Sheet file.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -3863,6 +3866,9 @@ rolePages.push({
     ["Do you include biotech and medical device reps?", "Yes, when you ask for them. We add biotech and medical device sales titles as a separate rule in the same order."],
     ["How fresh is the data?", "Each pharmaceutical sales representatives email list is researched when you order, not pulled from a stored file. Two verification tools check each email and a person reads the pharmaceutical sales representatives email list before it ships. Reps move between companies, so plan to use the list soon after it arrives."],
     ["How much does a pharmaceutical sales representatives email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
+    ["Who buys a pharmaceutical sales representatives email list?", "Recruiters, sales training companies and software vendors that sell to pharma field teams buy it most. Clean Rows builds the list to the roles and therapy areas each buyer needs."],
+    ["Can I reach pharma sales managers and trainers too?", "Yes. Add regional sales directors, sales training managers and sales operations leads as separate rules. Clean Rows keeps each person once with their own title."],
+    ["Do you include prescriber or physician data?", "No. Clean Rows lists work contacts at pharma and biotech companies only. For doctors, order a physicians list as a separate brief."],
   ],
   closing: {
     heading: "Get a pharmaceutical sales representatives email list sample built to your brief",
@@ -8926,7 +8932,7 @@ rolePages.push({
       ["Regional Director, Rehab Group", "Leads several clinics", "You sell to multi site groups"],
     ],
     closing:
-      "Tell us which roles and settings count. Every physical therapist contact is reached at a business email; we never include personal emails. Owners and clinic directors can come from one order with two title rules.",
+      "Tell us which roles and settings count. Every physical therapist contact is reached at a business email; we never include personal emails. Owners and clinic directors can come from one order with two title rules. For psychiatrists, psychologists, therapists and counselors see the [mental health professionals email list](/lists/mental-health-professionals-email-list).",
   },
   count: {
     heading: "How many physical therapy contacts can you get?",

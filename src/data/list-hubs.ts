@@ -86,6 +86,8 @@ export const industryLists: HubCard[] = [
   ["/lists/travel-and-tourism-email-list", "Travel and tourism email list", "Leaders at travel agencies, tour operators and tourism companies."],
   ["/lists/agriculture-email-list", "Agriculture industry email list", "Leaders at farms, agribusinesses, co ops and ag suppliers."],
   ["/lists/architects-email-list", "Architects email list", "Principals, project architects and specifiers at architecture firms."],
+  ["/lists/business-mailing-lists", "Business mailing lists", "Decision makers with verified work emails for email outreach; no postal addresses."],
+  ["/lists/mental-health-professionals-email-list", "Mental health professionals email list", "Psychiatrists, psychologists, therapists, counselors and practice owners."],
 ];
 
 /** The hub a list page belongs to, for its breadcrumb. */

@@ -1,0 +1,416 @@
+---
+import { orgRef } from "../../data/entity";
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What is a business mailing list?",
+    "A business mailing list is a file of companies and the people who work there, used for outreach. Some lists hold postal addresses and others hold work emails. Clean Rows builds lists of business email, phone and LinkedIn data for decision makers to your brief, never postal addresses.",
+  ],
+  [
+    "Do you sell postal mailing lists?",
+    "No. Clean Rows never delivers postal mailing addresses. Each row has a verified business email, the company HQ phone and a LinkedIn URL.",
+  ],
+  [
+    "Where can I buy business mailing lists?",
+    "You can buy a prebuilt file from a database seller or order a list built to your brief. A built list is researched after you order against the roles you set. Compare both before you buy.",
+  ],
+  [
+    "Can I use a business mailing list for cold email?",
+    "Yes, if you send to work emails about a relevant offer and honour opt outs. Check the rules where you and your recipients are based before you send.",
+  ],
+  [
+    "How much does a business mailing lists cost?",
+    "10,000 business contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
+  ],
+  [
+    "Can I get a free sample first?",
+    "Yes. Send the industries, roles and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
+  ],
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Business mailing lists",
+  serviceType: "B2B lead list building",
+  provider: orgRef,
+  url: "https://www.cleanrowsdata.com/lists/business-mailing-lists",
+  description:
+    "Business mailing lists of decision makers with verified work emails, built to your brief for email outreach.",
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Growth: 10,000 business contacts",
+      price: "199",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+    {
+      "@type": "Offer",
+      name: "Scale: 50,000 business contacts",
+      price: "799",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+  ],
+};
+
+const packageRows: [string, string, string, string, string][] = [
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "About 3 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "24 hours"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "48 hours"],
+  ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
+];
+---
+
+<Layout
+  title="Business Mailing Lists for Email Outreach | Clean Rows"
+  description="Business mailing lists with work emails, phone and LinkedIn data, never postal addresses. 10,000 contacts for $199, one time, as a CSV or Google Sheet."
+  label="Business mailing lists"
+  faqs={faqs}
+  extraSchema={[serviceSchema]}
+>
+  <Hero
+    label="Business mailing lists"
+    kicker="Business mailing lists"
+    title="Business mailing lists"
+    accent="built for email outreach"
+    description="Business mailing lists from Clean Rows are lists of decision makers with exact titles, verified work emails, company HQ phone numbers, LinkedIn URLs and company details, built fresh to the industries, roles and locations you set. They hold business email, phone and LinkedIn data, never postal mailing addresses. We deliver 10,000 contacts for $199 as a CSV or Google Sheet file."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See packages"
+    secondaryHref="#packages"
+    proof="10,000 business contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "business_mailing_lists.csv",
+      subline: "10,000 contacts · 12 fields",
+      rows: [
+        { initials: "OW", title: "Owner, Founder, CEO" },
+        { initials: "DH", title: "Department head" },
+        { initials: "OM", title: "Office Manager" },
+      ],
+      chips: ["Verified emails", "CSV or Google Sheet"],
+    }}
+    strip={[
+      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
+      { strong: "CSV or Google Sheet", sub: "" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="bml-fields">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHAT YOU GET</p>
+          <h2 id="bml-fields">What is in every business mailing list</h2>
+        </div>
+        <p>Every row carries the same standard fields, so you know what you are buying before you pay. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="bml-fields-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every business mailing list" aria-describedby="bml-fields-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Field</th>
+              <th scope="col">What it contains</th>
+              <th scope="col">Coverage notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Operations Director</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
+            <tr><th scope="row">Company</th><td data-label="What it contains">Company name</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Roughly 50 to 60 percent of rows, marked per row</td></tr>
+            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Not included: tech stack data, so we cannot filter by the software an organization runs. Patient data, license numbers and NPI numbers are not fields either. We never include personal emails or consumer data.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="bml-titles">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE TITLE MAP</p>
+          <h2 id="bml-titles">Which roles business mailing lists can cover</h2>
+        </div>
+        <p>A business mailing list is only as useful as the roles on it. You choose the titles and seniority and we agree the title map before research starts.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="bml-titles-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which roles business mailing lists can cover" aria-describedby="bml-titles-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Title family</th>
+              <th scope="col">Who it usually is</th>
+              <th scope="col">Include when</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Owner, Founder, CEO</th><td data-label="Who it usually is">Decides at small and midsize companies</td><td data-label="Include when">You sell to the business as a whole</td></tr>
+            <tr><th scope="row">Department head</th><td data-label="Who it usually is">Runs sales, marketing, finance, HR or operations</td><td data-label="Include when">You sell to one function</td></tr>
+            <tr><th scope="row">Director, Manager</th><td data-label="Who it usually is">Runs a team and its budget</td><td data-label="Include when">You sell tools or services a team uses</td></tr>
+            <tr><th scope="row">Purchasing, Procurement</th><td data-label="Who it usually is">Chooses suppliers</td><td data-label="Include when">You sell supplies or services</td></tr>
+            <tr><th scope="row">Office Manager</th><td data-label="Who it usually is">Runs vendors at smaller offices</td><td data-label="Include when">You sell office services</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Browse role pages on the <a class="ed-inline" href="/lists/by-job-title">lists by job title page</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="bml-meaning">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHAT A MAILING LIST MEANS</p>
+          <h2 id="bml-meaning">Business mailing lists: postal, email or phone</h2>
+        </div>
+        <p>Sellers use “mailing list” for three different files. Check which one you are buying.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="bml-meaning-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Business mailing lists: postal, email or phone" aria-describedby="bml-meaning-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">List type</th>
+              <th scope="col">What it covers</th>
+              <th scope="col">Brief note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Email mailing list</th><td data-label="What it covers">Named contacts with work emails for email outreach</td><td data-label="Brief note">What Clean Rows delivers</td></tr>
+            <tr><th scope="row">Postal mailing list</th><td data-label="What it covers">Company or contact addresses for direct mail</td><td data-label="Brief note">Never included: no row holds a postal mailing address</td></tr>
+            <tr><th scope="row">Phone list</th><td data-label="What it covers">Company and direct phone numbers</td><td data-label="Brief note">Company HQ phone on every row; mobile where found</td></tr>
+            <tr><th scope="row">Prebuilt database file</th><td data-label="What it covers">A file gathered before you buy</td><td data-label="Brief note">Clean Rows researches after you order</td></tr>
+            <tr><th scope="row">List built to your brief</th><td data-label="What it covers">Contacts researched for one order</td><td data-label="Brief note">How every Clean Rows list is made</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Clean Rows never supplies postal mailing addresses. If you need them for direct mail, use a postal list provider and bring Clean Rows in for the email, phone and LinkedIn part.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="bml-count">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">STRAIGHT ANSWER</p>
+        <h2 id="bml-count">How many business contacts can you get?</h2>
+      </div>
+      <div>
+        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the industries, roles, company size and locations you set. The count is known only after the build runs.</p>
+        <p>Every list is built fresh to your ICP.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="bml-for">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHO IT IS FOR</p>
+        <h2 id="bml-for">Business mailing lists for agencies, SaaS and service companies</h2>
+      </div>
+      <div>
+        <p>Agencies use business mailing lists to fill outbound campaigns for clients. SaaS companies reach the department heads who buy their product. Service companies reach owners and managers in the industries they serve.</p>
+        <p>Want leads by industry? See the <a class="ed-inline" href="/lists/by-industry">lists by industry page</a>. Ready to buy? See <a class="ed-inline" href="/buy-b2b-leads">buy B2B email lists</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="bml-filters">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FILTERS YOU SET</p>
+          <h2 id="bml-filters">Business filters you set</h2>
+        </div>
+        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Business filters you set" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Filter</th>
+              <th scope="col">What you can set</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Industry</th><td data-label="What you can set">The industries you name</td></tr>
+            <tr><th scope="row">Role</th><td data-label="What you can set">Titles and seniority</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What you can set">Employee band</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">The locations you want</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Your clients, current customers or any companies to leave out</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="bml-built">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HOW IT IS BUILT</p>
+        <h2 id="bml-built">How each business mailing lists is built</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><p>Brief: you send industries, roles, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
+        <li><span>02</span><div><p>Research: we research every row fresh from public B2B sources when you order.</p></div></li>
+        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
+        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
+        <li><span>05</span><div><p>Human review: a person checks titles, companies and fit against your brief.</p></div></li>
+        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section" id="packages" aria-labelledby="bml-pricing">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
+          <h2 id="bml-pricing">Business mailing lists pricing</h2>
+        </div>
+        <p>10,000 business contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+      </div>
+      <div class="ed-plan-cards" id="plan-options">
+        {packageRows.map(([name, leads, price, rate, delivery]) => (
+          <article class:list={{ "ed-plan-growth": name === "Growth" }}>
+            <h3>{name}</h3>
+            <strong>{price}</strong>
+            <p>{leads} contacts</p>
+            <p class="ed-plan-rate">{rate}</p>
+            <p class="ed-plan-rate">Delivery {delivery.charAt(0).toLowerCase() + delivery.slice(1)}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="bml-prebuilt">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TWO WAYS TO BUY</p>
+          <h2 id="bml-prebuilt">Prebuilt business database or a list built to your brief</h2>
+        </div>
+        <p>Business contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="bml-prebuilt-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt business database or a list built to your brief" aria-describedby="bml-prebuilt-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Question</th>
+              <th scope="col">Prebuilt list</th>
+              <th scope="col">Clean Rows list built to your ICP</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">When is the data gathered?</th><td data-label="Prebuilt list">Before you buy, on the seller’s own refresh schedule</td><td data-label="Clean Rows list built to your ICP">For your order, after you brief us</td></tr>
+            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
+            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
+            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Industry, role, company size, location and exclusions</td></tr>
+            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">People change jobs often, so the date a file was gathered matters. A list built to your brief is researched after you order. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="bml-buyers">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHO USES IT</p>
+          <h2 id="bml-buyers">Who uses business mailing lists</h2>
+        </div>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Who uses business mailing lists" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Buyer</th>
+              <th scope="col">How they use the list</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Marketing and lead generation agencies</th><td data-label="How they use the list">Fill outbound campaigns for clients. See <a class="ed-inline" href="/for/agencies">B2B lead lists for agencies</a>.</td></tr>
+            <tr><th scope="row">SaaS sales teams</th><td data-label="How they use the list">Reach the department heads who buy. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
+            <tr><th scope="row">Recruiters</th><td data-label="How they use the list">Reach hiring managers. See <a class="ed-inline" href="/for/recruitment">B2B lead lists for recruiters</a>.</td></tr>
+            <tr><th scope="row">B2B service companies</th><td data-label="How they use the list">Reach owners and managers in their market.</td></tr>
+            <tr><th scope="row">Event and training companies</th><td data-label="How they use the list">Reach the roles that attend or book.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="ed-subhead">How to get replies from business owners and buyers</h3>
+      <ul class="ed-two-lists" role="list">
+        <li>Write to one role with one problem in mind.</li>
+        <li>Keep the first email under 100 words.</li>
+        <li>Send from a warmed domain at a steady daily volume.</li>
+        <li>Offer one clear next step.</li>
+        <li>Send one follow up at most.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="bml-sources">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
+        <h2 id="bml-sources">Data sources and compliance</h2>
+      </div>
+      <div>
+        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="Business mailing lists FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="bml-close">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+          <h2 id="bml-close">Get a business list sample built to your brief</h2>
+        </div>
+        <p>Send the industries, roles and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+      </div>
+      <p class="ed-note">Browse lists by <a class="ed-inline" href="/lists/by-industry">industry</a> or by <a class="ed-inline" href="/lists/by-job-title">job title</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
+    </div>
+  </section>
+
+  <Related
+    items={[
+      ["/buy-b2b-leads", "Buy B2B email lists", "How to buy B2B leads and every list by role and industry."],
+      ["/lead-lists", "Lead lists", "Lead lists built to your ICP, paid once, with 10,000 contacts for $199."],
+      ["/lists/by-industry", "Lists by industry", "Browse every sector list on one page."],
+    ]}
+  />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>
