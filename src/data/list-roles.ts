@@ -2718,7 +2718,10 @@ rolePages.push({
         ["Oral surgery", "Extractions, implants and surgery", "Whether implant focused general practices count"],
         ["Periodontics and endodontics", "Gum care and root canal work", "One or both"],
       ],
-      close: ["One practice can offer several specialties, so tell us how to treat those practices. You can add practice size, location and roles to any specialty."],
+      close: [
+        "One practice can offer several specialties, so tell us how to treat those practices. You can add practice size, location and roles to any specialty.",
+        "See also the [pediatric dentists email list](/lists/pediatric-dentists-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -3721,6 +3724,7 @@ rolePages.push({
       close: [
         "A practice can list several specialties, so tell us how to treat it. You can add role, practice size and location to any specialty.",
         "See also the [gynecologists email list](/lists/gynecologists-email-list).",
+        "See also the [urologists email list](/lists/urologists-email-list).",
       ],
     },
   ],

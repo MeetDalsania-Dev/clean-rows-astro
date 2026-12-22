@@ -32,6 +32,7 @@ export const jobTitleLists: HubCard[] = [
   ["/lists/cdo-email-list", "CDO email list", "Chief data officers or chief digital officers, you pick which."],
   ["/lists/hospital-cfo-email-list", "Hospital CFO email list", "Hospital CFOs, VPs of finance and revenue cycle leaders."],
   ["/lists/medical-office-managers-email-list", "Medical office managers email list", "Office managers, practice managers, practice administrators and billing leads."],
+  ["/lists/investor-email-list", "Investor email list", "Partners, principals and operations leaders at venture, angel, private equity and family office firms."],
 ];
 
 export const industryLists: HubCard[] = [
@@ -94,6 +95,9 @@ export const industryLists: HubCard[] = [
   ["/lists/anesthesiologists-email-list", "Anesthesiologists email list", "Anesthesiologists, chiefs of anesthesiology and anesthesia group leaders."],
   ["/lists/veterinarians-email-list", "Veterinarians email list", "Veterinarians, practice owners and practice managers at veterinary clinics and animal hospitals."],
   ["/lists/clinics-email-list", "Clinics email list", "Owners, medical directors, clinic managers and operations leaders at urgent care, outpatient and specialty clinics."],
+  ["/lists/urologists-email-list", "Urologists email list", "Urologists, practice owners and administrators."],
+  ["/lists/massage-therapist-email-list", "Massage therapist email list", "Massage therapists, clinic owners and spa managers."],
+  ["/lists/pediatric-dentists-email-list", "Pediatric dentists email list", "Pediatric dentists, practice owners and office managers at children's dental practices."],
 ];
 
 /** The hub a list page belongs to, for its breadcrumb. */
