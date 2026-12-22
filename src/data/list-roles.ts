@@ -433,7 +433,7 @@ rolePages.push({
     title: "CEO email list",
     accent: "CEOs, founders and owners",
     intro:
-      "A CEO email list is a file of company leaders, such as CEOs, founders, managing directors and owners, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds your CEO email list fresh to your ICP by company size, industry and location and delivers it as a CSV or Google Sheet in 24 hours. 10,000 contacts cost $199, paid once.",
+      "A CEO email list is a file of company leadership contact details: the name, exact title, verified business email and company phone number of each CEO, founder, managing director or owner. Clean Rows builds yours fresh to the company size, industry and location you set. 10,000 contacts cost $199, paid once, delivered as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -531,6 +531,9 @@ rolePages.push({
     ["How do I find out who the CEO of a company is?", "Check the company’s own website first, usually the about, leadership or press page. Public company filings and the leader’s LinkedIn profile can also show who holds the role today. At small companies the title may be Founder, Owner or Managing Director instead of CEO, so include those titles in your brief."],
     ["What subject line works for emailing a CEO?", "A short subject line that names one concrete topic from the CEO’s own business works well. Refer to something real, such as a new market, a hiring push or a product launch. Avoid hype and fake reply prefixes. Test two versions on a small batch before you send to everyone."],
     ["Can I import a CEO email list into my CRM?", "Yes. Your list arrives as a CSV or Google Sheet file with names, titles, emails and company details in columns. A CSV imports into most CRMs and outreach tools, so map each column to the matching field before you upload."],
+    ["Where is the CEO’s contact information on a company website?", "Start with the about, team or leadership page, then the press page and the contact page. You will usually find the name and title but not a direct email. Smaller companies are more likely to show the founder’s address."],
+    ["Can I get CEO phone numbers as well as emails?", "Yes. Every row includes the company’s main phone number where the company lists one and a mobile number appears on roughly 50 to 60 percent of rows, marked per row. We do not promise a mobile for every CEO."],
+    ["Can you look up the CEO email for one company?", "No. Clean Rows builds lists for outreach rather than single lookups. For one company, check the website and LinkedIn, work out the email pattern and verify the address before you send."],
   ],
 
   closing: {
@@ -591,6 +594,48 @@ rolePages.push({
         ["All three, every leader", "Every founder or owner still in the business", "You want a second route in when the first does not reply"],
       ],
       close: ["Former, fractional, interim and advisory titles are left out unless you ask for them. A person reviews the list to check the rule held before delivery."],
+    },
+    {
+      at: "afterExtra",
+      id: "ceo-website-research",
+      kicker: "DO IT YOURSELF",
+      heading: "How to find CEO and founder contact information on a company website",
+      intro: "Most company websites name the CEO or founder but few publish a direct email. These are the pages to check and what each one usually gives you.",
+      columns: ["Page to check", "What you usually find", "What is still missing"],
+      rows: [
+        ["About, Team or Leadership page", "Name, title and sometimes a LinkedIn link", "The email address"],
+        ["Press or newsroom page", "A quote from the CEO and a media contact", "A direct route to the CEO"],
+        ["Contact page", "The main phone number and a shared inbox", "The person’s name"],
+        ["Legal, imprint or terms page", "The registered company name and sometimes a director", "A work email"],
+        ["Author pages and event pages", "Founder profiles at smaller companies", "Proof they still run the company"],
+      ],
+      close: ["Once you have the name, work out the address from the pattern the company uses for other staff, then verify it before you send. That takes a few minutes for one company. For a few thousand companies it takes weeks, which is the job a built list does for you."],
+    },
+    {
+      at: "afterExtra",
+      id: "ceo-or-exec-team",
+      kicker: "ONE LEADER OR THE TEAM",
+      heading: "Owner contact information or the whole executive team",
+      intro: "One leader per company is enough at small businesses. At larger ones the owner or CEO passes your email to someone else, so it can pay to brief the executive team from the start.",
+      columns: ["What you need", "Rule to put in your brief", "What each company returns"],
+      rows: [
+        ["The owner only", "Owner, Founder or President, one per company", "One row"],
+        ["The CEO and a second route", "CEO plus the head of the team you sell to", "Two rows"],
+        ["The executive team", "CEO, CFO, COO and the other C level leaders", "Several rows, each with its own title"],
+        ["Every founder", "All founders still in the business", "One row per founder"],
+      ],
+      close: ["For the full leadership team at each company see the [C level executives email list](/lists/c-level-executives-email-list). For owners of small companies see the [small business email list](/lists/business-owners-email-list)."],
+    },
+  ],
+  extraSections: [
+    {
+      at: "afterExtra",
+      id: "ceo-phone-data",
+      kicker: "PHONE DATA",
+      heading: "CEO contact number: what phone data you get",
+      paragraphs: [
+        "Each row carries the company’s main phone number where one is listed. Roughly 50 to 60 percent of rows across our lists also have a mobile number, marked per row. A main number still works for a CEO: ask for the assistant or the executive office by name and mention the email you sent.",
+      ],
     },
   ],
   serviceSchema: serviceSchema(
@@ -3069,7 +3114,7 @@ rolePages.push({
       ["Clinical Director, Medical Director", "Leads clinical standards and care programs", "You sell clinical programs or training"],
     ],
     closing:
-      "Tell us which rows you want and which care settings count. Clinicians can be added as a separate rule; see the physicians and nurses lists for those roles. An administrator list and a purchasing list can come from one order with two title rules.",
+      "Tell us which rows you want and which care settings count. Clinicians can be added as a separate rule; see the physicians and nurses lists for those roles. An administrator list and a purchasing list can come from one order with two title rules. For doctors by specialty see the [doctors email list](/lists/physicians-email-list).",
   },
   count: {
     heading: "How many healthcare contacts can you get?",
@@ -3698,7 +3743,7 @@ rolePages.push({
     title: "Physicians email list",
     accent: "doctors, practice owners and medical directors",
     intro:
-      "A physicians email list from Clean Rows gives you doctors, physician practice owners and medical directors at the practices, clinics and hospitals you choose, with verified business emails and practice details, plus LinkedIn URLs where found. We build it to the specialties, roles, practice size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+      "A physician email list, also called a doctor email list, is a file of doctors, practice owners and medical directors with exact titles, verified work emails and practice details. Clean Rows builds your physicians email list fresh to the specialties, roles, practice size and locations you set. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -3801,6 +3846,10 @@ rolePages.push({
     ["Do you verify medical licenses?", "No. We match each doctor by the title and practice they list in public sources. We do not check licenses or credentials and the list holds business contact data only."],
     ["How fresh is the data?", "We research the physicians email list after you order instead of exporting an old file. Each address is verified twice and the physicians email list gets a human review before delivery."],
     ["How much does a physicians email list cost?", "10,000 contacts on your physicians email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
+    ["Where do doctor email addresses come from?", "They come from public B2B sources such as practice websites, professional profiles and public directories. Clean Rows researches them after you order and checks each address with two verification tools. We do not include personal emails."],
+    ["Can I get an osteopathic physicians email list?", "Yes. Ask for DO only or for DO and MD doctors together. We go by the degree letters shown on the doctor’s practice page or profile."],
+    ["Do physician email lists include NPI numbers?", "No. License numbers and NPI numbers are not fields in our files. You get the name, title, practice, verified work email, phone data and LinkedIn URLs where found."],
+    ["Is a doctors email list the same as a patient list?", "No. The list holds work contacts for doctors and practice leaders only. It never holds patient data."],
   ],
   closing: {
     heading: "Get a physicians email list sample built to your brief",
@@ -3855,6 +3904,47 @@ rolePages.push({
         "See also the [allergists immunologists email list](/lists/allergists-immunologists-email-list).",
         "See also the [rheumatologists email list](/lists/rheumatologists-email-list).",
         "See also the [endocrinologists email list](/lists/endocrinologists-email-list).",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "doctor-database-or-list",
+      kicker: "DATABASE OR LIST",
+      heading: "Doctors email database or a doctor email list: which one you need",
+      intro: "A doctors email database is something you search. A doctor email list is a file you own. The right one depends on how often you add new doctors to your campaign.",
+      columns: ["Question", "Doctors email database", "Doctor email list from Clean Rows"],
+      rows: [
+        ["How do you use it?", "Log in, filter and export", "Open the file and import it"],
+        ["Who checks the specialty?", "You do, row by row", "A person checks it against your brief"],
+        ["Where do doctor email addresses come from?", "The records held by that provider", "Public sources researched after you order"],
+        ["When does it suit you?", "You look up doctors every week", "You have one campaign and a defined specialty"],
+        ["How do you pay?", "Usually by seat or credit", "$199 for 10,000 contacts, one time"],
+      ],
+      close: ["Doctors change practices and groups merge, so ask any provider when its doctor emails were last checked."],
+    },
+    {
+      at: "afterExtra",
+      id: "osteopathic-physicians",
+      kicker: "DO AND MD",
+      heading: "Osteopathic physicians email list: DO and MD doctors",
+      intro: "Clean Rows can research osteopathic physicians as their own title rule. They use the letters DO after their name where allopathic doctors use MD and they work in every specialty, with many in family medicine.",
+      columns: ["Your offer", "Rule to put in your brief"],
+      rows: [
+        ["Hands on treatment tables, technique courses or osteopathic meetings", "DO only"],
+        ["Anything sold by specialty", "DO and MD together, filtered by specialty"],
+        ["Recruiting for a primary care group", "DO and MD in family and internal medicine"],
+      ],
+      close: ["We read the letters as the doctor shows them on a practice page or profile. A doctor who lists no degree letters is kept only if you ask for both."],
+    },
+  ],
+  extraSections: [
+    {
+      at: "afterExtra",
+      id: "physician-mailing-lists",
+      kicker: "EMAIL OR POST",
+      heading: "Physician mailing lists: email, not post",
+      paragraphs: [
+        "Sellers use the phrase physician mailing lists for both postal files and email files. Clean Rows delivers the email kind: work emails, phone numbers and LinkedIn URLs where found, never postal mailing addresses. If you plan to post samples or brochures, use a postal list provider for that part.",
       ],
     },
   ],
@@ -4814,7 +4904,7 @@ rolePages.push({
         ["CMO", "Marketing", "Whether VPs of marketing count"],
         ["CTO and CIO", "Technology and internal IT", "One or both"],
       ],
-      close: ["Some people hold two titles at once, so tell us how to treat them. You can add industry, company size and location to any title."],
+      close: ["Some people hold two titles at once, so tell us how to treat them. You can add industry, company size and location to any title.", "Only need the top leader? See the [CEO email list](/lists/ceo-email-list)."],
     },
   ],
   useCasesTable: {
@@ -6203,7 +6293,7 @@ rolePages.push({
       ["Operations Manager, Office Manager", "Handles suppliers and admin for the owner", "You sell office services and the owner delegates buying"],
     ],
     closing:
-      "Tell us which rows you want and whether one contact per company is enough. Most small business briefs ask for the owner only. We leave out staff roles unless you ask, so you reach the person who can say yes.",
+      "Tell us which rows you want and whether one contact per company is enough. Most small business briefs ask for the owner only. We leave out staff roles unless you ask, so you reach the person who can say yes. Selling to larger companies too? See the [CEO email list](/lists/ceo-email-list) for company leadership contact details.",
   },
   count: {
     heading: "How many small business contacts can you get?",
@@ -9000,7 +9090,7 @@ rolePages.push({
         ["Practice owners", "Own an independent practice", "Whether managing physicians count"],
         ["Medical directors", "Lead clinical care at a group", "The group sizes you want"],
       ],
-      close: ["Doctors can hold more than one of these titles, so tell us how to treat them. You can add practice type, location and size to any role."],
+      close: ["Doctors can hold more than one of these titles, so tell us how to treat them. You can add practice type, location and size to any role.", "Need other specialties as well? See the [physician email list](/lists/physicians-email-list)."],
     },
   ],
   extraSections: [
@@ -10797,7 +10887,7 @@ rolePages.push({
         ["Quality leaders", "Quality and safety", "Hospital or system level"],
         ["Medical directors", "One site or program", "Which service lines count"],
       ],
-      close: ["Some leaders hold two of these titles, so tell us how to label them. You can add organization type, location and size to any role."],
+      close: ["Some leaders hold two of these titles, so tell us how to label them. You can add organization type, location and size to any role.", "For practicing doctors see the [physicians email list](/lists/physicians-email-list)."],
     },
   ],
   useCasesTable: {
