@@ -36,6 +36,10 @@ export const jobTitleLists: HubCard[] = [
   ["/lists/event-organizers-email-list", "Event organizers email list", "Event planners, event agency owners, corporate meeting planners and venue event managers."],
   ["/lists/cosmetologists-email-list", "Cosmetologists email list", "Salon owners, managers and cosmetologists at hair, nail and beauty businesses."],
   ["/lists/cao-email-list", "CAO email list", "Chief accounting officers or chief administrative officers, you pick which."],
+  ["/lists/pharmacy-directors-email-list", "Pharmacy directors email list", "Directors of pharmacy, chief pharmacy officers and pharmacy managers."],
+  ["/lists/engineering-email-list", "Engineering email list", "Civil, mechanical, electrical and process engineers and their managers."],
+  ["/lists/interior-designers-email-list", "Interior designers email list", "Studio owners, commercial designers and furniture specifiers."],
+  ["/lists/purchasing-directors-email-list", "Purchasing directors email list", "Purchasing directors, category managers and senior buyers."],
 ];
 
 export const industryLists: HubCard[] = [
@@ -116,6 +120,7 @@ export const industryLists: HubCard[] = [
   ["/lists/automobile-industry-email-list", "Automobile industry email list", "Purchasing, quality and plant leaders at vehicle makers and parts suppliers."],
   ["/lists/auto-dealers-email-list", "Auto dealers email list", "Dealer principals, general managers and department managers."],
   ["/lists/optometrists-email-list", "Optometrist email list", "Optometrists, practice owners, opticians and optical managers."],
+  ["/lists/pharmaceutical-industry-email-list", "Pharmaceutical industry email list", "Regulatory, clinical, quality and manufacturing leaders at drug makers."],
 ];
 
 /** The hub a list page belongs to, for its breadcrumb. */

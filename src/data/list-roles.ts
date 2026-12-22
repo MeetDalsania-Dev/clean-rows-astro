@@ -3032,7 +3032,10 @@ rolePages.push({
         ["Roofing", "New roofs and repairs", "Residential, commercial or both"],
         ["Concrete and site work", "Foundations, paving and earthworks", "Whether civil contractors count"],
       ],
-      close: ["One contractor can list several trades, so tell us how to treat those companies. You can add sector, company size, location and roles to any trade."],
+      close: [
+        "One contractor can list several trades, so tell us how to treat those companies. You can add sector, company size, location and roles to any trade.",
+        "Selling finishes? See the [interior designers email list](/lists/interior-designers-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -3263,6 +3266,7 @@ rolePages.push({
         "[Endocrinologists email list](/lists/endocrinologists-email-list)",
         "[Social worker mailing list](/lists/social-workers-email-list)",
         "[Optometrist email list](/lists/optometrists-email-list)",
+        "[Pharmacy directors email list](/lists/pharmacy-directors-email-list)",
       ],
     },
   ],
@@ -4132,6 +4136,7 @@ rolePages.push({
         ["Training and coaching", "District Sales Managers and Sales Training Managers"],
         ["CRM, data and analytics", "Sales Operations and Commercial Operations leaders"],
       ],
+      close: ["Selling to head office teams? See the [pharmaceutical industry email list](/lists/pharmaceutical-industry-email-list)."],
     },
     {
       at: "afterExtra",
@@ -5697,7 +5702,10 @@ rolePages.push({
         ["Surgical instruments", "Instruments and surgical tools", "Whether single use products count"],
         ["Patient monitoring", "Monitors and connected devices", "Whether software only makers count"],
       ],
-      close: ["One company can make several categories, so tell us how to treat it. You can add role, company size and location to any category."],
+      close: [
+        "One company can make several categories, so tell us how to treat it. You can add role, company size and location to any category.",
+        "For drug makers and biotech companies see the [pharmaceutical industry email list](/lists/pharmaceutical-industry-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -5979,7 +5987,7 @@ rolePages.push({
       ["Quality Manager, EHS Manager", "Owns quality systems, audits and safety", "You sell testing, certification, training or safety products"],
     ],
     closing:
-      "Tell us which rows you want and whether you need one contact per site or several per company. We leave out shift supervisors, line operators and technicians unless you ask for them. A plant manager list for food producers and a procurement list for metal fabricators can come from one order with two title rules.",
+      "Tell us which rows you want and whether you need one contact per site or several per company. We leave out shift supervisors, line operators and technicians unless you ask for them. A plant manager list for food producers and a procurement list for metal fabricators can come from one order with two title rules. Selling materials or parts? See the [purchasing directors email list](/lists/purchasing-directors-email-list).",
   },
   count: {
     heading: "How many manufacturing contacts can you get?",
@@ -7091,7 +7099,7 @@ rolePages.push({
       ["DevOps, Platform, Data or [Machine Learning Engineer](/lists/ai-machine-learning-professionals-email-list)", "Engineers who run infrastructure, data or models", "You sell infrastructure, data or machine learning tools"],
     ],
     closing:
-      "Tell us which rows you want and how senior the engineers should be. We leave out interns, students and non engineering roles unless you ask. A staff engineer list for platform tools and an engineering manager list for recruiters can come from one order with two title rules.",
+      "Tell us which rows you want and how senior the engineers should be. We leave out interns, students and non engineering roles unless you ask. A staff engineer list for platform tools and an engineering manager list for recruiters can come from one order with two title rules. Need civil, mechanical or electrical engineers? See the [engineering email list](/lists/engineering-email-list).",
   },
   count: {
     heading: "How many software engineer contacts can you get?",
@@ -8381,7 +8389,7 @@ rolePages.push({
       ["Consultant Pharmacist", "Advises care homes or clinics on medication", "You sell to long term care"],
     ],
     closing:
-      "Tell us which roles and pharmacy types count. Every pharmacist contact is reached at a business email; we never include personal emails. Owners and hospital pharmacy leaders can come from one order with two title rules.",
+      "Tell us which roles and pharmacy types count. Every pharmacist contact is reached at a business email; we never include personal emails. Owners and hospital pharmacy leaders can come from one order with two title rules. Only need the leaders? See the [pharmacy directors email list](/lists/pharmacy-directors-email-list).",
   },
   count: {
     heading: "How many pharmacist contacts can you get?",
@@ -10484,6 +10492,7 @@ rolePages.push({
         ["System wide contracts", "VPs of Supply Chain"],
         ["Services under contract", "Contract and Sourcing Managers"],
       ],
+      close: ["For drug purchasing see the [pharmacy directors email list](/lists/pharmacy-directors-email-list)."],
     },
     {
       at: "afterExtra",
@@ -10500,7 +10509,10 @@ rolePages.push({
         ["Value analysis", "New product review", "Whether coordinators count"],
         ["Buyers", "Day to day orders", "Product categories"],
       ],
-      close: ["Titles vary between hospitals, so tell us which ones count. You can add hospital type, location and size to any level."],
+      close: [
+        "Titles vary between hospitals, so tell us which ones count. You can add hospital type, location and size to any level.",
+        "For buyers outside hospitals see the [purchasing directors email list](/lists/purchasing-directors-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -13246,6 +13258,7 @@ rolePages.push({
         ["Design software", "BIM managers and principals"],
         ["Business services", "Principals and practice managers"],
       ],
+      close: ["Selling to the engineers on the same projects? See the [engineering email list](/lists/engineering-email-list)."],
     },
     {
       at: "afterExtra",
@@ -13262,7 +13275,10 @@ rolePages.push({
         ["Education", "Schools and campuses", "Which levels count"],
         ["Interiors", "Fit outs and interiors", "Whether to include interior designers"],
       ],
-      close: ["One order can mix sectors. Tell us how to label each one so you can split the architects email list later."],
+      close: [
+        "One order can mix sectors. Tell us how to label each one so you can split the architects email list later.",
+        "For design studios and specifiers see the [interior designers email list](/lists/interior-designers-email-list).",
+      ],
     },
   ],
   useCasesTable: {
