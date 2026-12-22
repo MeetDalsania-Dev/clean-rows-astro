@@ -29,6 +29,11 @@ export const GET: APIRoute = async ({ site }) => {
   ]
     .map(({ loc, lastmod }) => `  <url><loc>${loc}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ""}</url>`)
     .join("\n");
+  // A page without a date means src/data/lastmod.json was not refreshed before the commit.
+  const undated = routes.filter((route) => !route.lastmod).map((route) => route.loc);
+  if (import.meta.env.PROD && undated.length > 0) {
+    throw new Error(`sitemap: no lastmod for ${undated.join(", ")}. Run npm run lastmod in a full clone and commit src/data/lastmod.json.`);
+  }
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries}\n</urlset>\n`;
   return new Response(xml, {
     headers: { "Content-Type": "application/xml; charset=utf-8" },

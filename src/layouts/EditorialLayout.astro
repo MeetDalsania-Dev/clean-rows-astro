@@ -70,7 +70,10 @@ const schema = [
         },
       ]
     : []),
-  ...extraSchema,
+  // An Offer needs a price to be valid, so quote only packages stay on the page and out of the schema.
+  ...extraSchema.map((node) =>
+    Array.isArray(node.offers) ? { ...node, offers: node.offers.filter((offer) => offer.price !== undefined) } : node,
+  ),
 ];
 ---
 
