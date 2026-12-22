@@ -3718,7 +3718,10 @@ rolePages.push({
         ["Orthopedics", "Bones, joints and injuries", "Whether sports medicine counts"],
         ["Pediatrics", "Care for children", "Whether group practices only"],
       ],
-      close: ["A practice can list several specialties, so tell us how to treat it. You can add role, practice size and location to any specialty."],
+      close: [
+        "A practice can list several specialties, so tell us how to treat it. You can add role, practice size and location to any specialty.",
+        "See also the [gynecologists email list](/lists/gynecologists-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -5682,6 +5685,7 @@ rolePages.push({
     notes: [
       "The ambulatory surgery centers email list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
       "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
+      "See also the [anesthesiologists email list](/lists/anesthesiologists-email-list).",
     ],
   },
   serviceSchema: serviceSchema(
@@ -8809,6 +8813,8 @@ rolePages.push({
     ["Do you verify medical licenses?", "No. We match each doctor by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
     ["How fresh is the data?", "Research starts when you order; nothing comes from a stored file. Emails go through two verification tools, then a person reviews the whole list."],
     ["How much does a general practitioners email list cost?", "Your general practitioners email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Do you build primary care physicians email lists?", "Yes. Name family medicine, internal medicine or general practice in your brief and we research doctors whose title or practice shows it. 10,000 contacts cost $199, paid once."],
+    ["Can I target primary care centers instead of doctors?", "Yes. Ask for owners, medical directors and practice managers at primary care centers. Each person is a separate row with their own title."],
   ],
   closing: {
     heading: "Get a general practitioners email list sample built to your brief",
@@ -11786,10 +11792,7 @@ rolePages.push({
         ["Parts suppliers", "Sales, purchasing and operations leaders", "Which parts they supply"],
         ["Flight schools", "Owners and chief flight instructors", "Whether to include them"],
       ],
-      close: [
-        "One order can mix company types. Tell us how to label each one so you can split the file later.",
-        "See also the [hospitality industry email list](/lists/hospitality-industry-email-list).",
-      ],
+      close: ["One order can mix company types. Tell us how to label each one so you can split the file later."],
     },
   ],
   useCasesTable: {
@@ -12181,10 +12184,7 @@ rolePages.push({
         ["Mining contractors", "Operations and project managers", "Which services they run"],
         ["Mining suppliers", "Sales and operations leaders", "What they supply"],
       ],
-      close: [
-        "One order can mix company types. Tell us how to label each one so you can split the file later.",
-        "See also the [hospitality industry email list](/lists/hospitality-industry-email-list).",
-      ],
+      close: ["One order can mix company types. Tell us how to label each one so you can split the file later."],
     },
   ],
   useCasesTable: {
@@ -14600,7 +14600,10 @@ rolePages.push({
         ["Clinics and urgent care", "Walk in clinics and urgent care centers", "Say whether franchise sites count"],
         ["Allied health practices", "Physical therapy, chiropractic and similar practices", "Brief as a separate rule if you want these practices"],
       ],
-      close: ["Dental offices are left out unless you ask; see the [dentists email list](/lists/dentists-email-list) for dental practices."],
+      close: [
+        "Dental offices are left out unless you ask; see the [dentists email list](/lists/dentists-email-list) for dental practices.",
+        "See also the [clinics email list](/lists/clinics-email-list).",
+      ],
     },
   ],
   serviceSchema: (() => {
