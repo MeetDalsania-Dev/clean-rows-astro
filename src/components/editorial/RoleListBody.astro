@@ -16,10 +16,14 @@ const sampleVisible = role.sample.rows.length > 0;
 const tablesAt = (at: string) => (role.tableSections || []).filter((t) => t.at === at);
 const afterTitles = tablesAt("afterTitles");
 const afterExtra = tablesAt("afterExtra");
+const beforeBuyers = tablesAt("beforeBuyers");
 const afterUseCases = tablesAt("afterUseCases");
+const textSectionsAt = (at: string) => (role.extraSections ?? []).filter((s) => s.at === at);
+const textAfterTitles = textSectionsAt("afterTitles");
+const textAfterExtra = textSectionsAt("afterExtra");
 const extraBlocks = [
   ...(role.extra ? [{ id: "role-extra", kicker: role.extra.kicker, heading: role.extra.heading, paragraphs: role.extra.paragraphs }] : []),
-  ...(role.extraSections ?? []),
+  ...(role.extraSections ?? []).filter((s) => !s.at),
 ];
 const primaryExtra = extraBlocks[0];
 const moreExtra = extraBlocks.slice(1);
@@ -34,15 +38,18 @@ const tFields = nextTint();
 const tPreview = role.preview ? nextTint() : false;
 const tTitles = nextTint();
 const tAfterTitles = afterTitles.map(() => nextTint());
+const tTextAfterTitles = textAfterTitles.map(() => nextTint());
 const tCount = nextTint();
 const tExtra = primaryExtra ? nextTint() : false;
 const tAfterExtra = afterExtra.map(() => nextTint());
+const tTextAfterExtra = textAfterExtra.map(() => nextTint());
 const tBriefProblems = role.briefProblems ? nextTint() : false;
 const tFilters = nextTint();
 const tBuilt = nextTint();
 const tPackages = nextTint();
 const tCost = role.costPerContact ? nextTint() : false;
 const tPrebuilt = nextTint();
+const tBeforeBuyers = beforeBuyers.map(() => nextTint());
 const tBuyers = nextTint();
 const tAfterUseCases = afterUseCases.map(() => nextTint());
 const tSources = nextTint();
@@ -249,6 +256,35 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
 
 {afterTitles.map((t, i) => <TableSection {...t} tint={tAfterTitles[i]} />)}
 
+{textAfterTitles.map((section, i) => (
+  <section class:list={["ed-section", { "ed-tint": tTextAfterTitles[i] }]} aria-labelledby={section.id}>
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">{section.kicker}</p>
+        <h2 id={section.id}>{section.heading}</h2>
+        {section.list && section.paragraphs.map((text) => (
+          <p><InlineLinks text={text} /></p>
+        ))}
+      </div>
+      {section.list ? (
+        <div class="ed-two-lists ed-one-list">
+          <ul role="list">
+            {section.list.map((item) => (
+              <li><InlineLinks text={item} /></li>
+            ))}
+          </ul>
+        </div>
+      ) : (
+        <div>
+          {section.paragraphs.map((text) => (
+            <p><InlineLinks text={text} /></p>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+))}
+
 <section class:list={["ed-section", { "ed-tint": tCount }]} aria-labelledby="role-count">
   <div class="ed-wrap ed-split">
     <div>
@@ -287,6 +323,35 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
 )}
 
 {afterExtra.map((t, i) => <TableSection {...t} tint={tAfterExtra[i]} />)}
+
+{textAfterExtra.map((section, i) => (
+  <section class:list={["ed-section", { "ed-tint": tTextAfterExtra[i] }]} aria-labelledby={section.id}>
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">{section.kicker}</p>
+        <h2 id={section.id}>{section.heading}</h2>
+        {section.list && section.paragraphs.map((text) => (
+          <p><InlineLinks text={text} /></p>
+        ))}
+      </div>
+      {section.list ? (
+        <div class="ed-two-lists ed-one-list">
+          <ul role="list">
+            {section.list.map((item) => (
+              <li><InlineLinks text={item} /></li>
+            ))}
+          </ul>
+        </div>
+      ) : (
+        <div>
+          {section.paragraphs.map((text) => (
+            <p><InlineLinks text={text} /></p>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+))}
 
 {role.briefProblems && (
   <section class:list={["ed-section", { "ed-tint": tBriefProblems }]} aria-labelledby="role-brief-problems">
@@ -457,6 +522,8 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
   </div>
 </section>
 
+{beforeBuyers.map((t, i) => <TableSection {...t} tint={tBeforeBuyers[i]} />)}
+
 <section class:list={["ed-section", { "ed-tint": tBuyers }]} aria-labelledby="role-buyers">
   <div class="ed-wrap">
     <div class="ed-section-head">
@@ -519,6 +586,7 @@ const accent = role.hero.accent ? role.hero.accent.charAt(0).toUpperCase() + rol
         <a class="button cta-secondary" href="#packages">See packages</a>
       </div>
     </div>
+    {role.useCases.close && <p class="ed-note"><InlineLinks text={role.useCases.close} /></p>}
   </div>
 </section>
 

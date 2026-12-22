@@ -46,6 +46,7 @@ export interface RolePage {
     rows: [string, string][];
     tipsHeading: string;
     tips: string[];
+    close?: string;
   };
   sources: { heading: string; p1: string; p2: string };
   faqs: [string, string][];
@@ -53,7 +54,7 @@ export interface RolePage {
   /** Optional section for secondary search terms, shown after the count section. */
   extra?: { kicker: string; heading: string; paragraphs: string[] };
   /** Optional additional H2 text blocks rendered in the same layout as extra. */
-  extraSections?: { id: string; kicker: string; heading: string; paragraphs: string[] }[];
+  extraSections?: { id: string; kicker: string; heading: string; paragraphs: string[]; at?: "afterTitles" | "afterExtra"; list?: string[] }[];
   /** Optional masked row layout card, shown after the fields section. Rows: initials, masked name, title · industry, masked email. */
   preview?: { heading: string; fileName: string; rows: [string, string, string, string][] };
   /** Optional brief checklist table, shown after the extra section. */
@@ -62,9 +63,9 @@ export interface RolePage {
   costPerContact?: { heading: string; lead: string; rows: [string, string, string, string][]; close: string };
   /** Optional where to buy section, shown after the prebuilt comparison. */
   whereToGet?: { heading: string; paragraphs: string[] };
-  /** Optional table sections placed after the title map, the extra section or the use cases. */
+  /** Optional table sections placed after the title map, the extra section, before buyers or after use cases. */
   tableSections?: {
-    at: "afterTitles" | "afterExtra" | "afterUseCases";
+    at: "afterTitles" | "afterExtra" | "beforeBuyers" | "afterUseCases";
     id: string;
     kicker: string;
     heading: string;
@@ -3132,6 +3133,34 @@ rolePages.push({
       ],
     },
   ],
+  extraSections: [
+    {
+      at: "afterExtra",
+      id: "more-healthcare",
+      kicker: "HEALTHCARE LISTS",
+      heading: "More healthcare email lists",
+      paragraphs: ["Brief one role or one care setting in depth:"],
+      list: [
+        "[Nursing homes email list](/lists/nursing-homes-email-list)",
+        "[Gynecologists email list](/lists/gynecologists-email-list)",
+        "[Anesthesiologists email list](/lists/anesthesiologists-email-list)",
+        "[Veterinarians email list](/lists/veterinarians-email-list)",
+        "[Clinics email list](/lists/clinics-email-list)",
+        "[Urologists email list](/lists/urologists-email-list)",
+        "[Massage therapist email list](/lists/massage-therapist-email-list)",
+        "[Pediatric dentists email list](/lists/pediatric-dentists-email-list)",
+        "[Physician assistants email list](/lists/physician-assistants-email-list)",
+        "[Podiatrist email list](/lists/podiatrist-email-list)",
+        "[Acupuncturist email list](/lists/acupuncturist-email-list)",
+        "[Pulmonologists email list](/lists/pulmonologists-email-list)",
+        "[Hematologists email list](/lists/hematologists-email-list)",
+        "[Allergists immunologists email list](/lists/allergists-immunologists-email-list)",
+        "[Orthodontist email list](/lists/orthodontist-email-list)",
+        "[Rheumatologists email list](/lists/rheumatologists-email-list)",
+        "[Endocrinologists email list](/lists/endocrinologists-email-list)",
+      ],
+    },
+  ],
   useCasesTable: {
     intro: "Medical suppliers, health software companies, staffing firms and service providers can all brief the same kind of list with different roles and filters.",
     columns: ["Buyer type", "What you offer providers", "Roles to put in your brief", "Filters that matter"],
@@ -3517,6 +3546,26 @@ rolePages.push({
       ],
     },
     {
+      at: "afterTitles",
+      id: "rn-specialty",
+      kicker: "BY SPECIALTY",
+      heading: "Registered nurses email list by specialty",
+      intro: "A registered nurses email list from Clean Rows can be built to one nursing specialty or several. Name the specialties and care settings in your brief and we research nurses whose title or employer shows them. 10,000 contacts cost $199 as a CSV or Google Sheet file.",
+      columns: ["Specialty", "Where they usually work", "Brief note"],
+      rows: [
+        ["Critical care nurses", "Intensive care and cardiac care units", "Ask for ICU nurse managers if you sell to the unit"],
+        ["Oncology nurses", "Cancer centers and infusion units", "Pairs with the oncologists list"],
+        ["Orthopedic nurses", "Orthopedic units, surgery centers and clinics", "Name surgical or clinic settings"],
+        ["Ambulatory care and office based nurses", "Physician offices, clinics and outpatient centers", "The widest group outside hospitals"],
+        ["Occupational health nurses", "Employer health programs and occupational clinics", "Brief by employer industry"],
+        ["Geriatric nurses", "Nursing homes, assisted living and home health", "Ask for directors of nursing too"],
+        ["Community and public health nurses", "Health departments and community health centers", "Say whether to include government employers"],
+        ["Nurse midwives", "Hospitals, birth centers and women’s health practices", "Kept separate from obstetricians"],
+        ["Dialysis and endocrinology nurses", "Dialysis centers and diabetes clinics", "Name the specialty in the brief"],
+      ],
+      close: ["We keep only rows with a verified business email. Staff nurses in some specialties list no public work email, so a specialty list can come out smaller than a general nurse list. Nurse leaders such as nurse managers and directors of nursing usually have one."],
+    },
+    {
       at: "afterExtra",
       id: "role-nursing-roles",
       kicker: "BY ROLE",
@@ -3532,6 +3581,18 @@ rolePages.push({
         ["Nurse educators", "Train and onboard staff", "Whether clinical educators count"],
       ],
       close: ["People can hold more than one of these titles, so tell us how to treat them. You can add care setting, location and organization size to any role."],
+    },
+  ],
+  extraSections: [
+    {
+      at: "afterTitles",
+      id: "travel-nurses-cnas",
+      kicker: "OTHER NURSING ROLES",
+      heading: "Travel nurses and certified nursing assistants",
+      paragraphs: [
+        "Clean Rows can research travel nurses and certified nursing assistants as a separate rule in a nurses list. Travel nurses move between assignments every few months and many nursing assistants have no public work email. We keep only rows with a verified business email, so these lists come out smaller than registered nurse lists.",
+        "Recruiters often reach the people who hire instead: directors of nursing and nurse managers at hospitals and care facilities. See the [hospitals email list](/lists/hospitals-email-list) and [B2B lead lists for recruiters](/for/recruitment).",
+      ],
     },
   ],
   useCasesTable: {
@@ -6145,6 +6206,7 @@ rolePages.push({
       "Call where a mobile is found. Many owners work away from a desk and answer the phone first.",
       "Make the next step small, such as a five minute call or a quick reply with one number.",
     ],
+    close: "See also the [cosmetologists email list](/lists/cosmetologists-email-list).",
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
@@ -6289,6 +6351,7 @@ rolePages.push({
       "For chain properties, ask who decides. Many purchases are made by the brand or the management group, not the hotel.",
       "Offer a short demo or a trial at one property before a group wide deal.",
     ],
+    close: "See also the [event organizers email list](/lists/event-organizers-email-list).",
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
@@ -8882,6 +8945,18 @@ rolePages.push({
       close: ["Doctors can hold more than one of these titles, so tell us how to treat them. You can add practice type, location and size to any role."],
     },
   ],
+  extraSections: [
+    {
+      at: "afterTitles",
+      id: "primary-care-physicians",
+      kicker: "PRIMARY CARE",
+      heading: "Primary care physicians email list",
+      paragraphs: [
+        "A primary care physicians email list from Clean Rows covers family medicine, internal medicine and general practice doctors, plus the primary care centers they work in. We build it fresh to the specialties, practice types and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet file.",
+        "Add pediatric primary care as a separate rule if you sell to children’s practices; see the [pediatricians email list](/lists/pediatricians-email-list). For the people who run primary care offices, see the [medical office managers email list](/lists/medical-office-managers-email-list).",
+      ],
+    },
+  ],
   useCasesTable: {
     intro: "Pharma companies, labs, software firms and staffing firms can all brief the same kind of list with different roles and filters.",
     columns: ["Buyer type", "What you offer GPs", "Roles to put in your brief", "Filters that matter"],
@@ -10065,6 +10140,21 @@ rolePages.push({
       close: [
         "One order can mix hospital types. Tell us how to label each one so you can split the file later.",
         "See also the [nursing homes email list](/lists/nursing-homes-email-list).",
+      ],
+    },
+    {
+      at: "beforeBuyers",
+      id: "hospital-decision-makers",
+      kicker: "DECISION MAKERS",
+      heading: "Hospital decision makers email list",
+      intro: "A hospital decision makers email list from Clean Rows covers the people who approve spend at hospitals: chief executives, chief financial officers, chief medical officers, purchasing leaders and department directors. We build it fresh to the roles, hospital types and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet file.",
+      columns: ["Decision", "Who usually makes it", "List"],
+      rows: [
+        ["Strategy and large contracts", "Chief Executive Officer, President", "[Hospital CEO email list](/lists/hospital-ceo-email-list)"],
+        ["Budgets and finance systems", "Chief Financial Officer, Controller", "[Hospital CFO email list](/lists/hospital-cfo-email-list)"],
+        ["Clinical products and standards", "Chief Medical Officer, Department Chair", "[Chief medical officer email list](/lists/chief-medical-officer-email-list)"],
+        ["Supplies and equipment", "Purchasing Director, Supply Chain Director", "[Hospital procurement email list](/lists/hospital-procurement-email-list)"],
+        ["Several of these at once", "The C suite across a health system", "[Healthcare executives email list](/lists/healthcare-executives-email-list)"],
       ],
     },
   ],
