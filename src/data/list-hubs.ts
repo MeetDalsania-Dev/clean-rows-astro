@@ -33,6 +33,8 @@ export const jobTitleLists: HubCard[] = [
   ["/lists/hospital-cfo-email-list", "Hospital CFO email list", "Hospital CFOs, VPs of finance and revenue cycle leaders."],
   ["/lists/medical-office-managers-email-list", "Medical office managers email list", "Office managers, practice managers, practice administrators and billing leads."],
   ["/lists/investor-email-list", "Investor email list", "Partners, principals and operations leaders at venture, angel, private equity and family office firms."],
+  ["/lists/event-organizers-email-list", "Event organizers email list", "Event planners, event agency owners, corporate meeting planners and venue event managers."],
+  ["/lists/cosmetologists-email-list", "Cosmetologists email list", "Salon owners, managers and cosmetologists at hair, nail and beauty businesses."],
 ];
 
 export const industryLists: HubCard[] = [
@@ -106,6 +108,9 @@ export const industryLists: HubCard[] = [
   ["/lists/hematologists-email-list", "Hematologists email list", "Hematologists, hematologist oncologists and hematology leaders."],
   ["/lists/allergists-immunologists-email-list", "Allergists immunologists email list", "Allergists and immunologists, practice owners and administrators."],
   ["/lists/orthodontist-email-list", "Orthodontist email list", "Orthodontists, practice owners, office managers and treatment coordinators at orthodontic practices."],
+  ["/lists/rheumatologists-email-list", "Rheumatologists email list", "Rheumatologists, practice owners and administrators."],
+  ["/lists/wine-industry-email-list", "Wine industry email list", "Winery owners, winemakers, distributors and wine retailers."],
+  ["/lists/endocrinologists-email-list", "Endocrinologists email list", "Endocrinologists, practice owners and administrators."],
 ];
 
 /** The hub a list page belongs to, for its breadcrumb. */

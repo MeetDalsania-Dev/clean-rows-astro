@@ -3734,6 +3734,8 @@ rolePages.push({
         "See also the [urologists email list](/lists/urologists-email-list).",
         "See also the [pulmonologists email list](/lists/pulmonologists-email-list).",
         "See also the [allergists immunologists email list](/lists/allergists-immunologists-email-list).",
+        "See also the [rheumatologists email list](/lists/rheumatologists-email-list).",
+        "See also the [endocrinologists email list](/lists/endocrinologists-email-list).",
       ],
     },
   ],
@@ -12009,7 +12011,10 @@ rolePages.push({
         ["Co packers", "Operations and sales leaders", "Which categories they pack"],
         ["Distributors", "Purchasing and logistics leaders", "Whether to include them"],
       ],
-      close: ["One order can mix company types. For the food and beverage industry email list, tell us how to label each one so you can split the file later."],
+      close: [
+        "One order can mix company types. For the food and beverage industry email list, tell us how to label each one so you can split the file later.",
+        "See also the [wine industry email list](/lists/wine-industry-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -12633,7 +12638,11 @@ rolePages.push({
       ["Hotels and attractions", "Rooms and activities", "Product and partnerships", "Travel focus"],
       ["Payments providers", "Payments and currency", "Owners and finance", "Company size"],
     ],
-    notes: ["Every contact is reached at a business email from public B2B sources. The travel and tourism email list holds no consumer emails.", "See [lead lists for agencies](/for/agencies) or the [business owners email list](/lists/business-owners-email-list)."],
+    notes: [
+      "Every contact is reached at a business email from public B2B sources. The travel and tourism email list holds no consumer emails.",
+      "See [lead lists for agencies](/for/agencies) or the [business owners email list](/lists/business-owners-email-list).",
+      "See also the [event organizers email list](/lists/event-organizers-email-list).",
+    ],
   },
   serviceSchema: serviceSchema(
     "Travel and tourism email list",
