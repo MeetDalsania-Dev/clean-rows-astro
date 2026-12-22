@@ -30,7 +30,7 @@ const CHROME = [
   /^src\/layouts\//,
   /^src\/lib\//,
   /^src\/components\/Contact\.astro$/,
-  /^src\/components\/editorial\/(Hero|FAQ|Related|InlineLinks|MaskedRows|TableSection)\.astro$/,
+  /^src\/components\/editorial\/(Hero|FAQ|Related|InlineLinks|MaskedRows|TableSection|RoleListBody)\.astro$/,
   /^src\/data\/entity\.ts$/,
 ];
 
@@ -78,7 +78,14 @@ function blocks(text) {
     firstStart = Math.min(firstStart, s);
     out.set(m[1], { start: s + 1, end: e + 1, text: lines.slice(s, e + 1).join("\n") });
   });
-  return { map: out, preambleEnd: firstStart, preamble: lines.slice(0, firstStart).join("\n") };
+  // Type definitions are not page copy, so the shared part starts after the last interface.
+  let sharedStart = 0;
+  for (let i = 0; i < firstStart; i++) {
+    if (!/^export interface /.test(lines[i])) continue;
+    while (i < firstStart && lines[i] !== "}") i++;
+    sharedStart = i + 1;
+  }
+  return { map: out, sharedStart, preambleEnd: firstStart, preamble: lines.slice(sharedStart, firstStart).join("\n") };
 }
 const rolesNow = blocks(readFileSync(join(ROOT, ROLES), "utf8"));
 let rolesHead = { map: new Map(), preamble: "" };
@@ -90,7 +97,7 @@ function rangeDate(start, end) {
   return out.split("\n")[0] || today;
 }
 const preambleDate =
-  rolesNow.preamble !== rolesHead.preamble ? today : rangeDate(1, Math.max(1, rolesNow.preambleEnd));
+  rolesNow.preamble !== rolesHead.preamble ? today : rangeDate(rolesNow.sharedStart + 1, Math.max(rolesNow.sharedStart + 1, rolesNow.preambleEnd));
 function roleDate(key) {
   const b = rolesNow.map.get(key);
   if (!b) return null;
