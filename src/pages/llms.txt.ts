@@ -24,6 +24,8 @@ const compare: Link[] = [
   ["/compare/apollo-pricing", "Apollo pricing", "Apollo plans, credits per reveal, annual seat costs and per list comparison."],
   ["/compare/lusha-pricing", "Lusha pricing", "Lusha plans, seats, credits, yearly totals and per list comparison."],
   ["/compare/clearbit-alternatives", "Clearbit alternatives", "Clearbit alternatives with prices compared now that Clearbit joined HubSpot."],
+  ["/compare/clay-pricing", "Clay pricing", "Clay plans, actions, data credits, yearly totals and per list comparison."],
+  ["/compare/clay-alternatives", "Clay alternatives", "Clay and other enrichment and email finding tools compared on pricing model, published prices and fit."],
   ["/b2b-contact-database", "B2B contact database", "B2B contact database providers compared by price model and per list fit."],
 ];
 

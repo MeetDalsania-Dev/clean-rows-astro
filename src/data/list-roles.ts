@@ -3471,6 +3471,10 @@ rolePages.push({
     ["Can I filter by specialty?", "Yes, where people name it in their title, such as ICU, pediatrics or oncology. You can also filter by care setting and organization size."],
     ["Do you verify nursing licenses?", "No. We match each person by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
     ["How much does a nurses email list cost?", "Your nurses email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Can I get a registered nurses email list for one specialty?", "Yes. Name the specialty you want, for example critical care. We then research registered nurses whose title or employer shows it. Each row keeps the specialty in the title where the source shows it."],
+    ["Is a registered nurses mailing list the same as an email list?", "No. We deliver work emails, not postal addresses. Each row has a verified business email plus the company HQ phone and a mobile number on roughly 50 to 60 percent of rows, marked per row."],
+    ["Can I get a travel nurses email list?", "Yes, as a rule inside a nurses list. We keep only travel nurses with a verified business email, so the list is smaller than a registered nurse list. Many recruiters add directors of nursing to reach the people who hire."],
+    ["Do you include certified nursing assistants?", "Yes, if you ask. Many nursing assistants have no public work email, so we keep only those we can verify. 10,000 contacts cost $199 for any mix of nursing roles."],
   ],
   closing: {
     heading: "Get a nurses email list sample built to your brief",
@@ -6218,6 +6222,7 @@ rolePages.push({
       "An email list of hotels starts with the properties: one or two decision makers at each hotel you target. A hospitality industry email list is wider and can add hospitality groups, management companies, resorts and serviced apartments. Tell us which you need and we set the brief to match.",
       "For a hotels email list split by property, choose independent hotels, chain and franchise properties or both, then set property size and location. Independent hotels usually buy through the owner or general manager, while chain properties often follow decisions made by the brand or the management group.",
       "If you also sell to small hospitality businesses such as guesthouses or restaurants, see the [small business email list](/lists/business-owners-email-list). For hotel marketing leaders at group level, see the [marketing directors email list](/lists/marketing-director-email-list). Prices are on the [B2B lead list pricing page](/pricing).",
+      "See also the [hospitality industry email list](/lists/hospitality-industry-email-list).",
     ],
   },
   filters: {
@@ -10028,7 +10033,10 @@ rolePages.push({
         ["Critical access hospitals", "Small rural hospitals", "Whether to include them"],
         ["Specialty hospitals", "Focus on one area of care", "Which specialties count"],
       ],
-      close: ["One order can mix hospital types. Tell us how to label each one so you can split the file later."],
+      close: [
+        "One order can mix hospital types. Tell us how to label each one so you can split the file later.",
+        "See also the [nursing homes email list](/lists/nursing-homes-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -11778,7 +11786,10 @@ rolePages.push({
         ["Parts suppliers", "Sales, purchasing and operations leaders", "Which parts they supply"],
         ["Flight schools", "Owners and chief flight instructors", "Whether to include them"],
       ],
-      close: ["One order can mix company types. Tell us how to label each one so you can split the file later."],
+      close: [
+        "One order can mix company types. Tell us how to label each one so you can split the file later.",
+        "See also the [hospitality industry email list](/lists/hospitality-industry-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -12170,7 +12181,10 @@ rolePages.push({
         ["Mining contractors", "Operations and project managers", "Which services they run"],
         ["Mining suppliers", "Sales and operations leaders", "What they supply"],
       ],
-      close: ["One order can mix company types. Tell us how to label each one so you can split the file later."],
+      close: [
+        "One order can mix company types. Tell us how to label each one so you can split the file later.",
+        "See also the [hospitality industry email list](/lists/hospitality-industry-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -12366,7 +12380,10 @@ rolePages.push({
         ["Cafes and bakeries", "Owners and managers", "Whether to include them"],
         ["Bars and pubs", "Owners and general managers", "Whether to include them"],
       ],
-      close: ["One order can mix restaurant types. Tell us how to label each one so you can split the file later."],
+      close: [
+        "One order can mix restaurant types. Tell us how to label each one so you can split the file later.",
+        "See also the [hospitality industry email list](/lists/hospitality-industry-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -12562,7 +12579,10 @@ rolePages.push({
         ["Attractions", "General managers and marketing leaders", "Attraction types"],
         ["Cruise and rail operators", "Sales and partnership leaders", "Whether to include them"],
       ],
-      close: ["One order can mix company types. Tell us how to label each one so you can split the file later."],
+      close: [
+        "One order can mix company types. Tell us how to label each one so you can split the file later.",
+        "See also the [hospitality industry email list](/lists/hospitality-industry-email-list).",
+      ],
     },
   ],
   useCasesTable: {

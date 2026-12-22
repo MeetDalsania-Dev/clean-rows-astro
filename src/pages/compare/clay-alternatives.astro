@@ -1,0 +1,264 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What is the main alternative to Clay?",
+    "It depends on the job. Apollo and Lusha are databases with credits, Hunter finds emails and FullEnrich enriches lists you already hold. Clean Rows delivers a finished list built to your ICP.",
+  ],
+  [
+    "Is there a cheaper alternative to Clay?",
+    "Yes. Apollo, Lusha and Hunter offer free plans and FullEnrich offers a free trial with 50 credits (checked December 2026). Clean Rows charges $199 for 10,000 contacts, paid once.",
+  ],
+  [
+    "Does Clean Rows replace Clay workflows?",
+    "No. Clean Rows does not run workflows or enrich records you already hold. It researches new lists to your brief, which covers the prospecting part for one campaign.",
+  ],
+  [
+    "Can I buy contact data without a subscription?",
+    "Yes. A Clean Rows order is a single purchase with no seats and no renewal. You send the brief, check a free sample and pay for the list you want.",
+  ],
+  [
+    "How much does Clay cost?",
+    "Clay has a Free plan, Flex at $50 a month, Launch at $185 a month or $167 a month billed annually and Growth at $495 a month (checked December 2026). Enterprise is custom. Every figure is on [Clay’s pricing page](https://www.clay.com/pricing).",
+  ],
+  [
+    "How do I test a list provider without a sales call?",
+    "Ask for a sample built on your own ICP. Clean Rows sends a free sample within 24 hours with no card, call or signup. Check titles, company fit and emails before you decide.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Clay Alternatives With Prices Compared | Clean Rows"
+  description="Compare Clay alternatives: Apollo, Lusha, Hunter, FullEnrich and a list built to your ICP, with linked prices, models and fit, checked December 2026."
+  modified="2026-12-22"
+  label="Clay alternatives"
+  crumb={crumb}
+  faqs={faqs}
+>
+  <Hero
+    crumb={crumb}
+    label="Clay alternatives"
+    kicker="Clay alternatives"
+    title="Clay alternatives for enrichment, email finding and ready lists"
+    description="The main Clay alternatives are Apollo, Lusha, Hunter, FullEnrich and Clean Rows. Clay is a workflow platform priced in actions and data credits, so the right alternative depends on the job you need done. If you need a list for a campaign rather than a workflow, Clean Rows builds it to your ICP: 10,000 contacts for $199, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the comparison table"
+    secondaryHref="#table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="clay-alt-pay">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BY PRICE MODEL</p>
+          <h2 id="clay-alt-pay">Choose by the way you want to pay</h2>
+        </div>
+      </div>
+      <div class="ed-cards">
+        <article>
+          <span class="ed-index">01</span>
+          <h3>You want a database with search and sequences</h3>
+          <p>Apollo and Lusha give you a searchable database with credits and seats. Each one publishes plan prices.</p>
+        </article>
+        <article>
+          <span class="ed-index">02</span>
+          <h3>You want to find or enrich emails</h3>
+          <p>Hunter finds and verifies work emails. FullEnrich enriches lists you already hold from several sources.</p>
+        </article>
+        <article>
+          <span class="ed-index">03</span>
+          <h3>You want a finished list</h3>
+          <p>Clean Rows researches a list to your brief and delivers a CSV or Google Sheet, with <a class="ed-inline" href="/pricing">package prices</a> on its site.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" id="table" aria-labelledby="clay-alt-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SIDE BY SIDE</p>
+          <h2 id="clay-alt-table">Clay alternatives compared</h2>
+        </div>
+        <p>Clay, four other options and Clean Rows side by side. Follow any price to the seller’s own pricing page, checked December 2026. A row marked “Quote on request” has no price on that page.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="clay-alt-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Clay alternatives compared" aria-describedby="clay-alt-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-compare ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Model</th>
+              <th scope="col">Pricing (checked December 2026)</th>
+              <th scope="col">Who it fits</th>
+              <th scope="col">Limits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Clay</th>
+              <td data-label="Model">Workflow and enrichment platform with actions and data credits</td>
+              <td data-label="Pricing (checked December 2026)"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">Free plan; Flex $50 a month; Launch $185 a month or $167 a month billed annually; Growth $495 a month; Enterprise custom</a></td>
+              <td data-label="Who it fits">Teams that build automated prospecting and enrichment workflows</td>
+              <td data-label="Limits">Usage counted in actions and data credits; setup takes time to learn</td>
+            </tr>
+            <tr>
+              <th scope="row">Apollo</th>
+              <td data-label="Model">Database subscription with sequences and a dialer</td>
+              <td data-label="Pricing (checked December 2026)"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Free plan with 900 credits; Basic $49 a seat a month billed annually with 30,000 credits</a></td>
+              <td data-label="Who it fits">Teams that prospect daily and want data and outreach in one tool</td>
+              <td data-label="Limits">Credit allowance set by plan; your team does the searching</td>
+            </tr>
+            <tr>
+              <th scope="row">Lusha</th>
+              <td data-label="Model">Contact lookup with a B2B database</td>
+              <td data-label="Pricing (checked December 2026)"><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Free plan with 40 credits a month; Starter $37.45 a month billed yearly with 4,800 credits a year</a></td>
+              <td data-label="Who it fits">Reps who look up contacts one at a time</td>
+              <td data-label="Limits">Credits set by plan; 1 seat on Starter</td>
+            </tr>
+            <tr>
+              <th scope="row">Hunter</th>
+              <td data-label="Model">Email finder and verifier with credits</td>
+              <td data-label="Pricing (checked December 2026)"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">Free plan with 50 credits a month; Starter $34 a month billed yearly ($408 a year) with 24,000 credits a year</a></td>
+              <td data-label="Who it fits">Teams that find and verify emails by domain or name</td>
+              <td data-label="Limits">Email focused; credits set by plan</td>
+            </tr>
+            <tr>
+              <th scope="row">FullEnrich</th>
+              <td data-label="Model">Enrichment from several data sources with credits</td>
+              <td data-label="Pricing (checked December 2026)"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">Free trial with 50 credits; Pro $55 a month at 1,000 credits a month</a></td>
+              <td data-label="Who it fits">Teams that enrich lists they already have</td>
+              <td data-label="Limits">A mobile number uses 10 credits; price changes with the credit tier</td>
+            </tr>
+            <tr>
+              <th scope="row">Clean Rows</th>
+              <td data-label="Model">List building service: one file per order</td>
+              <td data-label="Pricing (checked December 2026)"><a class="ed-inline" href="/pricing">10,000 contacts for $199, one time; free sample first</a></td>
+              <td data-label="Who it fits">A defined list for a campaign without a seat or subscription</td>
+              <td data-label="Limits">No database, intent data, tech stack data or outreach tools; research starts when you order</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Clay combines many providers in one workflow. Each alternative above does one part of that job. Decide which part you need before you compare prices.</p>
+      <p>You may also want the <a class="ed-inline" href="/compare/apollo-alternatives">Apollo alternatives</a> page, the <a class="ed-inline" href="/compare/zoominfo-alternatives">ZoomInfo alternatives</a> page or our guide to <a class="ed-inline" href="/compare/b2b-data-subscriptions">subscriptions and pay per list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="clay-alt-choose">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">BUYING CHECKLIST</p>
+        <h2 id="clay-alt-choose">How to choose a Clay alternative</h2>
+        <p>Write down what you used Clay for, then ask each option the same questions.</p>
+      </div>
+      <div class="ed-two-lists ed-one-list">
+        <ul role="list">
+          <li>Do you need new contacts, enrichment of records you hold or both?</li>
+          <li>Who will build and run the workflow?</li>
+          <li>What does one credit buy and how many do you use a month?</li>
+          <li>How many users are included?</li>
+          <li>Do you need CRM sync or only a file?</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="clay-alt-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HONEST FIT</p>
+        <h2 id="clay-alt-fit">Who Clean Rows suits and who it does not</h2>
+        <p>Clean Rows does one job: it builds a B2B lead list for each order. The research follows your roles, seniority, industries, company size and locations. Business emails go through two email verification tools and a person reviews the list. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> before you order.</p>
+        <p>If the finished file misses what we agreed, you get a free rebuild or a refund.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>Clean Rows suits</h3>
+          <ul>
+            <li>Teams that need new contacts that fit an ICP, without building a workflow</li>
+            <li>Teams with a campaign ready and no time to search</li>
+            <li>Agencies that bill data to a client project</li>
+            <li>Buyers who want the price in front of them before any call</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Clean Rows does not suit</h3>
+          <ul>
+            <li>Teams that want alerts when a contact changes jobs</li>
+            <li>Sales teams that rank accounts by buyer intent signals</li>
+            <li>Anyone who needs to enrich CRM records automatically</li>
+            <li>Callers who need a mobile on every row</li>
+            <li>Buyers who need technology stack data</li>
+            <li>People who want an immediate download</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Clay alternatives FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="clay-alt-sample">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="clay-alt-sample">Check a sample before you compare</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours and needs no card, call or signup. You then have a real file to set beside any plan or quote.</p>
+        <h3 class="ed-subhead">Sources</h3>
+        <ul class="ed-two-lists" role="list">
+          <li><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">Clay pricing</a>, checked December 2026</li>
+          <li><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a>, checked December 2026</li>
+          <li><a class="ed-inline" href="https://www.lusha.com/pricing" rel="noopener">Lusha pricing</a>, checked December 2026</li>
+          <li><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">Hunter pricing</a>, checked December 2026</li>
+          <li><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">FullEnrich pricing</a>, checked December 2026</li>
+          <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+
+  <Related
+    items={[
+      ["/compare/apollo-alternatives", "Apollo alternatives", "Six platforms plus Clean Rows, side by side."],
+      ["/compare/b2b-data-providers", "B2B data providers", "Providers compared by price model and published price."],
+      ["/whats-in-the-file", "See what’s in the file", "The standard fields and a CSV preview."],
+    ]}
+  />
+</Layout>

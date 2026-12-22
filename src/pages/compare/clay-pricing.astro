@@ -1,0 +1,289 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does Clay cost?",
+    "Clay has a Free plan, Flex at $50 a month and Launch at $185 a month or $167 a month billed annually. Growth costs $495 a month and Enterprise is custom. All figures are at the default tier on [Clay’s pricing page](https://www.clay.com/pricing) (checked December 2026).",
+  ],
+  [
+    "Is Clay free?",
+    "Yes, Clay has a Free plan with 500 actions and 100 data credits a month and unlimited seats (checked December 2026). Paid plans add actions, data credits and features such as phone enrichment.",
+  ],
+  [
+    "What is the difference between actions and data credits in Clay?",
+    "Data credits pay for data bought through Clay, such as emails and phone numbers. Actions pay for the platform work, such as running a table or an AI model. If you bring your own API key, you use actions only.",
+  ],
+  [
+    "Do unused Clay credits roll over?",
+    "Partly. Data credits roll over on Launch and Growth up to twice the monthly amount. Actions reset each billing cycle (checked December 2026).",
+  ],
+  [
+    "When is a one time list cheaper than Clay?",
+    "A one time list usually costs less when you need one list for a campaign and nobody will build workflows. Clean Rows charges $199 for 10,000 contacts, paid once, with the research included. Clay fits better when someone runs prospecting workflows every week.",
+  ],
+  [
+    "Can I test a list before I buy?",
+    "Yes. Clean Rows sends a free sample built to your ICP within 24 hours with no card, call or signup. Check titles, company fit and emails before you decide.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Clay Pricing: Plans, Actions and Data Credits | Clean Rows"
+  description="Clay pricing explained: Free, Flex, Launch, Growth and Enterprise plans, actions and data credits, yearly cost and when a one time list costs less."
+  modified="2026-12-22"
+  label="Clay pricing"
+  crumb={crumb}
+  faqs={faqs}
+>
+  <Hero
+    crumb={crumb}
+    label="Clay pricing"
+    kicker="Clay pricing"
+    title="Clay pricing: every plan, its actions and data credits"
+    description="Clay pricing has five plans: Free at $0, Flex at $50 a month, Launch at $185 a month or $167 a month billed annually, Growth at $495 a month and Enterprise on a custom contract, all from [Clay’s pricing page](https://www.clay.com/pricing) (checked December 2026). If you need one list for a campaign rather than a workflow platform, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See Clay plans"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="clay-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PLANS AND CREDITS</p>
+          <h2 id="clay-plans">Clay pricing plans</h2>
+        </div>
+        <p>Every figure below comes from Clay’s own pricing page at the default tier. Launch and Growth have higher tiers with more actions and credits. Follow any price to check it.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="clay-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Clay pricing plans" aria-describedby="clay-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Billed monthly (checked December 2026)</th>
+              <th scope="col">Billed annually (checked December 2026)</th>
+              <th scope="col">Actions and data credits at the default tier</th>
+              <th scope="col">Seats</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Free</th>
+              <td data-label="Billed monthly (checked December 2026)"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">$0</a></td>
+              <td data-label="Billed annually (checked December 2026)"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">$0</a></td>
+              <td data-label="Actions and data credits at the default tier">500 actions and 100 data credits a month</td>
+              <td data-label="Seats">Unlimited seats</td>
+            </tr>
+            <tr>
+              <th scope="row">Flex</th>
+              <td data-label="Billed monthly (checked December 2026)"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">$50 a month</a></td>
+              <td data-label="Billed annually (checked December 2026)">Monthly only</td>
+              <td data-label="Actions and data credits at the default tier">3,000 actions and 500 data credits a month</td>
+              <td data-label="Seats">Not stated on the card</td>
+            </tr>
+            <tr>
+              <th scope="row">Launch</th>
+              <td data-label="Billed monthly (checked December 2026)"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">$185 a month</a></td>
+              <td data-label="Billed annually (checked December 2026)"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">$167 a month</a></td>
+              <td data-label="Actions and data credits at the default tier">Monthly: 15,000 actions and 2,500 data credits a month. Annual: 180,000 actions and 30,000 data credits a year</td>
+              <td data-label="Seats">Not stated on the card</td>
+            </tr>
+            <tr>
+              <th scope="row">Growth</th>
+              <td data-label="Billed monthly (checked December 2026)"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">$495 a month</a></td>
+              <td data-label="Billed annually (checked December 2026)"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">Lower price shown when billed annually</a></td>
+              <td data-label="Actions and data credits at the default tier">40,000 actions and 6,000 data credits a month</td>
+              <td data-label="Seats">Not stated on the card</td>
+            </tr>
+            <tr>
+              <th scope="row">Enterprise</th>
+              <td data-label="Billed monthly (checked December 2026)"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">Custom</a></td>
+              <td data-label="Billed annually (checked December 2026)"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">Custom, annual commitment</a></td>
+              <td data-label="Actions and data credits at the default tier">Custom</td>
+              <td data-label="Seats">Not stated on the card</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Flex is sold monthly only. Launch and Growth offer a 14 day trial. Enterprise is priced through a demo with an annual commitment.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="clay-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">USAGE MODEL</p>
+          <h2 id="clay-credits">What Clay actions and data credits buy</h2>
+        </div>
+        <p>Clay counts usage two ways. Data credits pay for data from its marketplace, for example an email. They start at $0.05 each. Actions pay for the platform work, for example running a table. They start at less than $0.01 each (checked December 2026).</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="clay-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What Clay actions and data credits buy" aria-describedby="clay-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Usage</th>
+              <th scope="col">What it covers</th>
+              <th scope="col">Price on the page</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Data credit</th>
+              <td data-label="What it covers">Data bought through Clay’s marketplace: emails, phone numbers and company data</td>
+              <td data-label="Price on the page"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">From $0.05 each</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Action</th>
+              <td data-label="What it covers">Platform work: enriching, running a table, calling an AI model, exporting</td>
+              <td data-label="Price on the page"><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">From less than $0.01 each</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Own API key</th>
+              <td data-label="What it covers">Data from a provider you pay directly</td>
+              <td data-label="Price on the page">Uses actions only, no data credits</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Unused data credits roll over on Launch and Growth up to twice the monthly amount. Actions reset each billing cycle. If an enrichment returns no result, Clay says no credits or actions are charged.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="clay-year">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="clay-year">What a Clay plan costs in a year</h2>
+        </div>
+        <p>These totals multiply the default monthly figures above by 12 months. They do not include taxes or extra credits.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="clay-year-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What a Clay plan costs in a year" aria-describedby="clay-year-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Billed monthly, 12 months</th>
+              <th scope="col">Billed annually, 12 months</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Flex</th>
+              <td data-label="Billed monthly, 12 months">$600</td>
+              <td data-label="Billed annually, 12 months">Not offered</td>
+            </tr>
+            <tr>
+              <th scope="row">Launch</th>
+              <td data-label="Billed monthly, 12 months">$2,220</td>
+              <td data-label="Billed annually, 12 months">$2,004</td>
+            </tr>
+            <tr>
+              <th scope="row">Growth</th>
+              <td data-label="Billed monthly, 12 months">$5,940</td>
+              <td data-label="Billed annually, 12 months">See the pricing page</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">On the annual Launch plan, $2,004 buys 30,000 data credits a year at the default tier. How many contacts that covers depends on how many credits each enrichment uses.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="clay-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">LIST OR PLATFORM</p>
+        <h2 id="clay-fit">When a list built to your ICP costs less than a Clay plan</h2>
+        <p>Clay and a list are different purchases. Clay gives you a platform to build and run your own prospecting workflows. A list gives you a finished file for one brief. Which one costs less depends on how often you run workflows and who builds them.</p>
+        <p>A worked example with Clay’s published figures: Launch billed annually costs $2,004 a year for 30,000 data credits at the default tier, before anyone builds the workflow. A Clean Rows list of 10,000 contacts costs $199, paid once, with the research included and each business email checked with two verification tools.</p>
+        <p>Clean Rows builds each list fresh to your ICP from public B2B sources. Every business email passes two verification tools and a person reviews the file before delivery. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. You get a CSV or Google Sheet. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You need one list for one campaign to a clear ICP.</li>
+            <li>Nobody on the team has time to build and maintain workflows.</li>
+            <li>You want a finished CSV or Google Sheet, not a table to run.</li>
+            <li>You would cancel after the campaign.</li>
+            <li>You are an agency billing data to one client project.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>A Clay plan usually fits better when</h3>
+          <ul>
+            <li>A growth or operations person builds workflows every week.</li>
+            <li>You want to combine several data providers and AI research in one table.</li>
+            <li>You need CRM sync, webhooks or signals on a schedule.</li>
+            <li>You enrich and score records all year.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Clay pricing FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="clay-compare">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="clay-compare">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample</a> form. Your sample arrives within 24 hours and needs no card, call or signup. Set it beside the Clay plan you are weighing.</p>
+        <h3 class="ed-subhead">Sources</h3>
+        <ul class="ed-two-lists" role="list">
+          <li><a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">Clay pricing</a>, checked December 2026</li>
+          <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+
+  <Related
+    items={[
+      ["/compare/b2b-data-providers", "B2B data providers", "Providers compared by price model and published price."],
+      ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."],
+      ["/whats-in-the-file", "See what’s in the file", "The standard fields and a CSV preview."],
+    ]}
+  />
+</Layout>

@@ -136,7 +136,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
           <tbody>
             {rows.map(([provider, model, priceText, url, billing, freeOpt]) => (
               <tr>
-                <th scope="row">{provider}</th>
+                <th scope="row">{provider === "Clay" ? <a class="ed-inline" href="/compare/clay-pricing">{provider}</a> : provider}</th>
                 <td data-label="Pricing model">{model}</td>
                 <td data-label="Entry prices"><a class="ed-inline" href={url} rel={url.startsWith("/") ? undefined : "noopener"}>{priceText}</a></td>
                 <td data-label="Billing">{billing}</td>
