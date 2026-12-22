@@ -34,7 +34,7 @@ const CHROME = [
   /^src\/data\/entity\.ts$/,
 ];
 
-const git = (...args) => execFileSync("git", args, { cwd: ROOT, encoding: "utf8" }).trim();
+const git = (...args) => execFileSync("git", args, { cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }).trim();
 
 try {
   if (git("rev-parse", "--is-shallow-repository") !== "false") {
@@ -73,7 +73,8 @@ function blocks(text) {
     let s = i;
     while (s > 0 && !/^(rolePages\.push\(\{|\s{0,2}\{)\s*$/.test(lines[s])) s--;
     let e = i;
-    while (e < lines.length - 1 && !/^(\}\);|\s{0,2}\},?)\s*$/.test(lines[e])) e++;
+    const end = /^rolePages\.push/.test(lines[s]) ? /^\}\);\s*$/ : /^\s{0,2}\},?\s*$/;
+    while (e < lines.length - 1 && !end.test(lines[e])) e++;
     firstStart = Math.min(firstStart, s);
     out.set(m[1], { start: s + 1, end: e + 1, text: lines.slice(s, e + 1).join("\n") });
   });
