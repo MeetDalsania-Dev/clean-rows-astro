@@ -624,7 +624,7 @@ rolePages.push({
     title: "HR directors email list",
     accent: "built fresh to your ICP",
     intro:
-      "An HR directors email list is a file of HR leaders, such as HR Directors, Heads of People and CHROs, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
+      "You can get an HR directors email list from Clean Rows, built to the industries, company sizes and locations you set. It covers HR Directors, Heads of People and CHROs with verified business emails, company HQ phones and LinkedIn URLs where found. A list of 10,000 contacts costs $199, paid once. It arrives in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -706,6 +706,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I filter an HR directors email list by industry?", "Yes. Set one or many industries in your brief and name any sectors to leave out. You can add company size, location, target accounts and exclusions."],
+    ["How long does it take to get an HR directors email list?", "A list of 10,000 contacts takes 24 hours and a list of 50,000 takes 48 hours. Orders of 100,000 or more take 5 to 7 business days."],
+    ["Can I check an HR email list before I pay?", "Yes. Send your titles, industries, company sizes and locations and we send a free sample within 24 hours. No card, no call and no signup."],
     ["What is an HR Director email list?", "An HR Director email list is a file of HR leaders, such as HR Directors, Heads of People and CHROs, with verified business emails, titles and company details. Recruiters, HR tech companies and agencies use it to reach the people who own hiring and people budgets. Clean Rows builds each HR Director email list fresh to the buyer's ICP."],
     ["How much does an HR Director email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time, which is $19.90 per 1,000. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
     ["How many HR Directors will my list have?", "That depends on your ICP. We build every HR Director email list fresh rather than selling one fixed file."],
@@ -734,6 +737,23 @@ rolePages.push({
       "Package prices are on the [B2B lead list pricing page](/pricing). Or start with a free sample built to your brief."
     ]
   },
+
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-company-size",
+      kicker: "BY COMPANY SIZE",
+      heading: "Which HR titles to ask for by company size",
+      intro: "The person who owns the HR budget changes as a company grows. Use this as a starting title map and adjust it to your offer.",
+      columns: ["Company size", "Titles to start with", "Add when"],
+      rows: [
+        ["Smaller and fast growing companies", "Head of HR and Head of People", "You sell to day to day HR teams: add HR Manager"],
+        ["Mid market companies", "HR Director and Director of People", "You sell hiring tools: add Head of Talent Acquisition"],
+        ["Enterprise companies", "CHRO, Chief People Officer and VP of HR", "You sell to the team that runs the work: add HR Director"],
+      ],
+      close: ["Comparing sellers first? Read [where to buy B2B leads](/blog/where-to-buy-b2b-leads) and [what a lead list costs](/blog/b2b-lead-list-cost)."],
+    },
+  ],
 
   serviceSchema: serviceSchema(
     "HR Director email list",
@@ -1467,7 +1487,7 @@ rolePages.push({
     title: "Lawyers email list",
     accent: "by practice area and firm size",
     intro:
-      "A lawyers email list from Clean Rows gives you the managing partners, partners, attorneys and firm administrators at the law firms you choose, with verified business emails, phone numbers and firm details. We build it to your practice areas and firm sizes and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+      "You can buy a lawyers email list or law firm email list from Clean Rows, built to the practice areas, firm sizes and locations you set. It covers managing partners, partners, attorneys and firm administrators with verified business emails. A list of 10,000 contacts costs $199, paid once. You get a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -1565,6 +1585,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I buy a law firm email list without a subscription?", "Yes. Clean Rows charges once per list: $199 for 10,000 contacts and $799 for 50,000. There are no seats and nothing renews."],
+    ["Which law firm contacts should I ask for first?", "Ask for managing partners and founding partners if your offer changes how the firm runs. Ask for firm administrators if you sell software, IT or office services. At a small firm the founding attorney often does both jobs."],
+    ["How long does it take to get a law firm email list?", "A list of 10,000 contacts takes 24 hours and a list of 50,000 takes 48 hours. Orders of 100,000 or more take 5 to 7 business days. A free sample built to your brief arrives within 24 hours."],
     ["What is a lawyers email list?", "A lawyers email list is a file of attorneys and law firm decision makers with names, titles, verified business emails and firm details. Legal marketing agencies, legal software companies and litigation service firms use it for outreach. Clean Rows builds each list fresh to the practice areas and firm sizes you choose."],
     ["Can I get a personal injury lawyers email list?", "Yes. Choose personal injury as the practice area and we only include firms whose own website lists that work. You can add firm size, location and roles to narrow it further."],
     ["Is an attorney email list different from a law firms email list?", "Only in focus. An attorney list can include several lawyers at each firm, while a law firms list usually holds one or two decision makers per firm. Tell us which you need and we set the brief that way."],
@@ -1620,6 +1643,21 @@ rolePages.push({
     ]
   },
   tableSections: [
+    {
+      at: "afterUseCases",
+      id: "role-where-to-buy",
+      kicker: "WHERE TO BUY",
+      heading: "Where to buy a law firm email list: four kinds of seller",
+      intro: "Four kinds of seller offer law firm contacts. Ask each one the question in the last column before you pay.",
+      columns: ["Seller", "How you pay", "Ask before you pay"],
+      rows: [
+        ["List building service such as Clean Rows", "Per list, one time", "Can I set the practice area, firm size and role?"],
+        ["Database platform", "Per seat or per credit", "Can I filter by practice area and what does one credit buy?"],
+        ["Data marketplace", "Per file", "Who built this file and when?"],
+        ["Freelancer", "Per hour or per row", "How do you find and verify each email?"],
+      ],
+      close: ["See [where to buy B2B leads](/blog/where-to-buy-b2b-leads) for the full comparison and [what a lead list costs](/blog/b2b-lead-list-cost) for the price models."],
+    },
     {
       "at": "afterTitles",
       "id": "role-firm-size",
@@ -2778,7 +2816,7 @@ rolePages.push({
     title: "Construction companies email list",
     accent: "owners, project managers and estimators",
     intro:
-      "A construction companies email list from Clean Rows gives you owners, project managers, estimators and operations leaders at the contractors you choose, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the roles, trades, company size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+      "You can buy a construction companies email list from Clean Rows, built to the trades, company sizes and locations you set. It covers owners, project managers, estimators and operations leaders with verified business emails and company details. A list of 10,000 contacts costs $199, paid once. You get a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -2876,6 +2914,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Where can I buy a construction companies email list?", "You can buy one from Clean Rows, a list building service, as well as from list sellers and data platforms. Clean Rows builds yours to the trades, roles, company sizes and locations you set. You can check a free sample before you pay."],
+    ["Can I get a contractor email list by location?", "Yes. Name the areas the contractors work in and we research companies there. You can add trade, sector and company size to narrow the list."],
+    ["Can I buy a construction email list without a subscription?", "Yes. Clean Rows charges once per list: $199 for 10,000 contacts and $799 for 50,000. There are no seats and nothing renews."],
     ["What is a construction companies email list?", "A construction companies email list is a file of owners, project managers, estimators and operations leaders at contractors with names, titles, verified business emails and company details. Construction software, equipment and materials sellers use it for outreach. Clean Rows builds each list fresh to the roles and trades you choose."],
     ["Can I target one trade?", "Yes. Choose the trade (such as electrical, plumbing, HVAC or roofing) and we check each company's own website for that work. You can add sector, company size and location to narrow it further."],
     ["Can I target estimators only?", "Yes. Ask for estimators and chief estimators and we leave other roles out. Many buyers add project managers as a second title rule in the same order."],
@@ -2900,6 +2941,23 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {
+      at: "afterUseCases",
+      id: "role-brief-example",
+      kicker: "EXAMPLE BRIEF",
+      heading: "What to send when you order a construction email list",
+      intro: "Copy these lines into your brief and change them to fit your offer.",
+      columns: ["Brief line", "Example"],
+      rows: [
+        ["Trade", "Commercial electrical contractors"],
+        ["Role", "Owners and Chief Estimators"],
+        ["Company size", "50 to 200 staff"],
+        ["Sector", "Commercial work only"],
+        ["Location", "The areas where you sell"],
+        ["Exclusions", "Current customers and open deals"],
+      ],
+      close: ["Comparing sellers first? Read [where to buy B2B leads](/blog/where-to-buy-b2b-leads) and [what a lead list costs](/blog/b2b-lead-list-cost)."],
+    },
     {
       at: "afterTitles",
       id: "role-company-size",

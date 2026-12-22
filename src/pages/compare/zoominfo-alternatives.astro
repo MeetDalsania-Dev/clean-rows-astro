@@ -4,9 +4,22 @@ import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs = [
+  [
+    "What do I give up without a ZoomInfo subscription?",
+    "You give up on demand database search, intent data and account workflows in one platform. A one time list gives you a finished contact file and nothing to log in to. Clean Rows does not provide intent data or tech stack data.",
+  ],
+  [
+    "Can a small team replace ZoomInfo with a one time list?",
+    "Yes, if the team runs defined campaigns and does not search for contacts every day. Clean Rows charges $199 for 10,000 contacts with no seats. Keep a platform if several reps need daily lookups.",
+  ],
+  [
+    "How fast can I get contacts without a ZoomInfo subscription?",
+    "A Clean Rows list of 10,000 contacts takes 24 hours after you agree the brief. A free plan or credit pack lets you export sooner but you run the searches yourself.",
+  ],
   [
     "Is there a ZoomInfo alternative you pay for per list?",
     "Yes. Clean Rows charges once per list with no seats or subscription: 10,000 contacts for $199. We research the list to your brief and deliver a CSV or Google Sheet.",
@@ -64,7 +77,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
 <Layout
   title="ZoomInfo Alternatives: Pay Per List or Per Seat | Clean Rows"
   description="Compare ZoomInfo alternatives: Apollo, Cognism, Lusha, UpLead and Clean Rows, a pay per list option. Price models, linked prices and who each one fits."
-  modified="2026-11-28"
+  modified="2026-12-22"
   label="ZoomInfo alternatives"
   faqs={faqs}
   crumb={crumb}
@@ -74,7 +87,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="ZoomInfo alternatives"
     title="ZoomInfo alternatives, including one you pay for per list"
-    description="The main ZoomInfo alternatives are Apollo, Cognism, Lusha, UpLead and Clean Rows. Clean Rows is the one you pay for per list instead of per seat: 10,000 contacts for $199, one time, built fresh to your ICP."
+    description="ZoomInfo alternatives without a subscription include one time lists from Clean Rows, pay as you go credits from Bookyourdata and the free plans from Apollo and Lusha. Cognism and UpLead are paid platforms. Clean Rows builds each list to your ICP and charges $199 for 10,000 contacts, paid once with no seat and no renewal."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -126,6 +139,8 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       </div>
     </div>
   </section>
+
+  <TableSection {...{"id": "zi-situation", "kicker": "START FROM YOUR SITUATION", "heading": "Which ZoomInfo alternative fits your situation", "intro": "Find your row first, then read the comparison below.", "columns": ["Your situation", "Option to look at", "How you pay"], "rows": [["You need one list for one campaign", "Clean Rows", "Once per list"], ["You want to search a database now and then", "Bookyourdata", "Pay as you go credits"], ["You look up a few contacts a month", "Apollo Free or Lusha Free", "Free within the credit allowance"], ["Several reps prospect every day", "Apollo, Cognism, UpLead or ZoomInfo", "Subscription"]], "close": ["For entry prices across 25 providers, see the [B2B Data Pricing Index 2026](/b2b-data-pricing). For the four kinds of seller, see [where to buy B2B leads](/blog/where-to-buy-b2b-leads)."]}} />
 
   <section class="ed-section" aria-labelledby="zi-no-sub">
     <div class="ed-wrap">
