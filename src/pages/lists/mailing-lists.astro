@@ -1,0 +1,379 @@
+---
+import { orgRef } from "../../data/entity";
+import { hubCrumb } from "../../data/list-hubs";
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const crumb = hubCrumb("/lists/mailing-lists");
+
+const faqs: [string, string][] = [
+  [
+    "What is a mailing list?",
+    "A mailing list is a set of contacts you can send a message to. It can hold postal addresses, email subscribers or business contacts. The right kind depends on whether you plan to post, send a newsletter or start sales conversations.",
+  ],
+  [
+    "What are the three main types of mailing lists?",
+    "Postal lists, subscriber lists and B2B contact lists. Postal lists carry street addresses, subscriber lists carry people who opted in and B2B lists carry business emails, phones and job titles.",
+  ],
+  [
+    "Does Clean Rows sell postal mailing lists?",
+    "No. Clean Rows delivers business email, phone and LinkedIn data, never postal mailing addresses. For letters or postcards you need a direct mail supplier.",
+  ],
+  [
+    "How do I create a mailing list for my business?",
+    "Start with who you want to reach: roles, industries, company sizes and locations. Then collect sign ups, research contacts yourself or order a list built to that brief. Verify the emails before the first send whichever route you choose.",
+  ],
+  [
+    "How much do mailing lists cost?",
+    "Prices depend on the type of list and the seller. A B2B list from Clean Rows costs $199 for 10,000 contacts or $799 for 50,000, paid once. Database tools charge by seat or credit instead.",
+  ],
+  [
+    "Can I load the list into my email tool?",
+    "Yes. The file is a CSV or Google Sheet that you can import into a CRM or sequencing tool. Check the rules of your sending tool first, because newsletter platforms often accept only people who opted in.",
+  ],
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Mailing lists",
+  serviceType: "B2B lead list building",
+  provider: orgRef,
+  url: "https://www.cleanrowsdata.com/lists/mailing-lists",
+  description:
+    "B2B mailing lists with verified business email, phone and LinkedIn data, built to your brief. No postal addresses.",
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Growth: 10,000 business contacts",
+      price: "199",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+    {
+      "@type": "Offer",
+      name: "Scale: 50,000 business contacts",
+      price: "799",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+  ],
+};
+---
+
+<Layout
+  title="Mailing Lists for Business: Types and Prices | Clean Rows"
+  description="Mailing lists explained: the main types, how to build or buy one, what to check and B2B lists by industry or role. 10,000 contacts for $199, one time."
+  modified="2026-12-23"
+  label="Mailing lists"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[serviceSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Mailing lists"
+    title="Mailing lists: the main types, how to get one and what to check"
+    description="Mailing lists are lists of people you can contact, sorted by who they are and how you reach them. Some hold postal addresses, some hold subscriber emails and some hold business contacts. Clean Rows builds the third kind: B2B lists with verified business email, phone and LinkedIn data, never postal mailing addresses. 10,000 contacts cost $199, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See packages"
+    secondaryHref="#packages"
+    proof="10,000 business contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "mailing_lists.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "CF", title: "CFO" },
+      ],
+      chips: ["Verified emails", "CSV or Google Sheet"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every business email passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "A free rebuild or a refund if the list misses the agreed brief" },
+      { strong: "CSV or Google Sheet", sub: "Built fresh to your ICP and ready to import" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="ml-types">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">START HERE</p>
+          <h2 id="ml-types">The three main types of mailing lists</h2>
+        </div>
+        <p>People use the same two words for three different things. Work out which one you need before you compare sellers, because they come from different places and cost different amounts.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ml-types-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="The three main types of mailing lists" aria-describedby="ml-types-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Type</th>
+              <th scope="col">What is in it</th>
+              <th scope="col">Where it comes from</th>
+              <th scope="col">Use it for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Postal mailing list</th>
+              <td data-label="What is in it">Names and street addresses</td>
+              <td data-label="Where it comes from">Direct mail companies, address data firms</td>
+              <td data-label="Use it for">Letters, postcards and catalogs</td>
+            </tr>
+            <tr>
+              <th scope="row">Subscriber list</th>
+              <td data-label="What is in it">People who signed up to hear from you</td>
+              <td data-label="Where it comes from">Your website, checkout, events and content</td>
+              <td data-label="Use it for">Newsletters and offers to people who opted in</td>
+            </tr>
+            <tr>
+              <th scope="row">B2B contact list</th>
+              <td data-label="What is in it">Name, job title, company, business email, phone and LinkedIn URL</td>
+              <td data-label="Where it comes from">A database, a list seller or a list building service</td>
+              <td data-label="Use it for">Sales outreach and event invites to companies</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Clean Rows covers the last row only. If you are planning a postcard campaign, a direct mail company is the right supplier. If you want a newsletter audience, grow it from people who ask to join.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ml-routes">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BUILD OR BUY</p>
+          <h2 id="ml-routes">How to get a mailing list for your business</h2>
+        </div>
+        <p>There are four routes. The first two cost time. The last two cost money.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ml-routes-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How to get a mailing list for your business" aria-describedby="ml-routes-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Route</th>
+              <th scope="col">What you do</th>
+              <th scope="col">Works when</th>
+              <th scope="col">Watch for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Collect sign ups</th>
+              <td data-label="What you do">Add a form, a useful download or an event</td>
+              <td data-label="Works when">You can wait months for the list to grow</td>
+              <td data-label="Watch for">Slow start, small numbers</td>
+            </tr>
+            <tr>
+              <th scope="row">Research it yourself</th>
+              <td data-label="What you do">Look up companies and people, then find and verify emails</td>
+              <td data-label="Works when">You need a few dozen contacts</td>
+              <td data-label="Watch for">Hours per hundred rows</td>
+            </tr>
+            <tr>
+              <th scope="row">Use a database tool</th>
+              <td data-label="What you do">Pay for seats or credits and export matches</td>
+              <td data-label="Works when">Reps need new contacts every week</td>
+              <td data-label="Watch for">Unused credits and renewals</td>
+            </tr>
+            <tr>
+              <th scope="row">Order a list built to your brief</th>
+              <td data-label="What you do">Send titles, industries, sizes and locations</td>
+              <td data-label="Works when">You need one defined audience at once</td>
+              <td data-label="Watch for">Ask how emails are verified and what happens if the list is wrong</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Doing it by hand? Our guide on <a class="ed-inline" href="/blog/how-to-create-prospect-list">how to create a prospect list</a> has the steps. Comparing sellers? Start with <a class="ed-inline" href="/blog/where-to-buy-b2b-leads">where to buy B2B leads</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="ml-industry">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BROWSE BY INDUSTRY</p>
+          <h2 id="ml-industry">B2B mailing lists by industry</h2>
+        </div>
+        <p>Each page lists the roles we research, the filters you can set and the fields in the file.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ml-industry-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="B2B mailing lists by industry" aria-describedby="ml-industry-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Industry</th>
+              <th scope="col">Who is on the list</th>
+              <th scope="col">Page</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Healthcare</th><td data-label="Who is on the list">Practices, hospitals and clinics</td><td data-label="Page"><a class="ed-inline" href="/lists/healthcare-email-list">healthcare email list</a></td></tr>
+            <tr><th scope="row">Construction</th><td data-label="Who is on the list">Contractors, builders and trades</td><td data-label="Page"><a class="ed-inline" href="/lists/construction-companies-email-list">construction companies email list</a></td></tr>
+            <tr><th scope="row">Manufacturing</th><td data-label="Who is on the list">Plants, suppliers and OEMs</td><td data-label="Page"><a class="ed-inline" href="/lists/manufacturing-email-list">manufacturing email list</a></td></tr>
+            <tr><th scope="row">Real estate</th><td data-label="Who is on the list">Agents, brokers and teams</td><td data-label="Page"><a class="ed-inline" href="/lists/real-estate-agents-email-list">real estate agents email list</a></td></tr>
+            <tr><th scope="row">Law</th><td data-label="Who is on the list">Partners and firm managers</td><td data-label="Page"><a class="ed-inline" href="/lists/law-firms-email-list">law firms email list</a></td></tr>
+            <tr><th scope="row">Restaurants</th><td data-label="Who is on the list">Owners, operators and managers</td><td data-label="Page"><a class="ed-inline" href="/lists/restaurant-email-list">restaurant email list</a></td></tr>
+            <tr><th scope="row">Finance and banking</th><td data-label="Who is on the list">Banks and credit unions</td><td data-label="Page"><a class="ed-inline" href="/lists/banking-email-list">banking email list</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">The full set is on <a class="ed-inline" href="/lists/by-industry">lists by industry</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ml-roles">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BROWSE BY ROLE</p>
+          <h2 id="ml-roles">B2B mailing lists by job title</h2>
+        </div>
+        <p>Pick a role page when you sell one thing to the same person in many industries.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ml-roles-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="B2B mailing lists by job title" aria-describedby="ml-roles-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Role</th>
+              <th scope="col">Who is on the list</th>
+              <th scope="col">Page</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Owners</th><td data-label="Who is on the list">Owners and founders of smaller firms</td><td data-label="Page"><a class="ed-inline" href="/lists/business-owners-email-list">business owners email list</a></td></tr>
+            <tr><th scope="row">Chief executives</th><td data-label="Who is on the list">CEOs and presidents</td><td data-label="Page"><a class="ed-inline" href="/lists/ceo-email-list">CEO email list</a></td></tr>
+            <tr><th scope="row">Finance leaders</th><td data-label="Who is on the list">CFOs and finance directors</td><td data-label="Page"><a class="ed-inline" href="/lists/cfo-email-list">CFO email list</a></td></tr>
+            <tr><th scope="row">IT buyers</th><td data-label="Who is on the list">CIOs, IT directors and managers</td><td data-label="Page"><a class="ed-inline" href="/lists/it-decision-makers-email-list">IT decision makers email list</a></td></tr>
+            <tr><th scope="row">HR leaders</th><td data-label="Who is on the list">HR directors and heads of people</td><td data-label="Page"><a class="ed-inline" href="/lists/hr-director-email-list">HR director email list</a></td></tr>
+            <tr><th scope="row">Sales leaders</th><td data-label="Who is on the list">VPs and heads of sales</td><td data-label="Page"><a class="ed-inline" href="/lists/vp-of-sales-email-list">VP of sales email list</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">More roles are on <a class="ed-inline" href="/lists/by-job-title">lists by job title</a>. If you want every kind of company in one file, the <a class="ed-inline" href="/lists/business-mailing-lists">business mailing lists</a> page explains how we split a mixed audience.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="ml-fields">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHAT YOU GET</p>
+          <h2 id="ml-fields">What a Clean Rows mailing list contains</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ml-fields-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What a Clean Rows mailing list contains" aria-describedby="ml-fields-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Field group</th>
+              <th scope="col">What it holds</th>
+              <th scope="col">Coverage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Person</th><td data-label="What it holds">First name, last name and exact job title</td><td data-label="Coverage">Every row</td></tr>
+            <tr><th scope="row">Business email</th><td data-label="What it holds">Work address checked with two verification tools</td><td data-label="Coverage">Every row, no personal emails</td></tr>
+            <tr><th scope="row">Phone</th><td data-label="What it holds">Company HQ phone, plus a mobile where one is found</td><td data-label="Coverage">Mobile on roughly 50 to 60 percent of rows, marked</td></tr>
+            <tr><th scope="row">LinkedIn</th><td data-label="What it holds">Personal and company LinkedIn URLs</td><td data-label="Coverage">Where found in public sources</td></tr>
+            <tr><th scope="row">Company</th><td data-label="What it holds">Name, domain, size, industry and location</td><td data-label="Coverage">Matched to your brief</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Street addresses for direct mail are not part of the file. See <a class="ed-inline" href="/whats-in-the-file">the full field specification</a> for column formats.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ml-check">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">BEFORE YOU PAY</p>
+        <h2 id="ml-check">What to check from any mailing list company</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>Which kind of list it is: postal, subscriber or B2B contact.</li>
+            <li>Whether you own the file or rent it for one use.</li>
+            <li>How emails are verified and how recently the rows were researched.</li>
+            <li>Whether personal addresses are mixed in with business ones.</li>
+            <li>What the seller does if the list does not match what you asked for.</li>
+            <li>Whether you can see rows built to your own brief before paying.</li>
+          </ul>
+        </div>
+        <p>A list you may legally email depends on where your contacts are and how you write to them. Read <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a> before the first send.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="ml-pricing">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
+          <h2 id="ml-pricing">Mailing lists pricing at Clean Rows</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ml-pricing-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Mailing lists pricing at Clean Rows" aria-describedby="ml-pricing-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Package</th>
+              <th scope="col">Price</th>
+              <th scope="col">Usual delivery</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">10,000 contacts</th><td data-label="Price"><a class="ed-inline" href="/pricing">$199, one time</a></td><td data-label="Usual delivery">About 24 hours</td></tr>
+            <tr><th scope="row">50,000 contacts</th><td data-label="Price"><a class="ed-inline" href="/pricing">$799, one time</a></td><td data-label="Usual delivery">About 48 hours</td></tr>
+            <tr><th scope="row">100,000 or more</th><td data-label="Price"><a class="ed-inline" href="/pricing">Custom quote</a></td><td data-label="Usual delivery">5 to 7 business days</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">You pay once and there are no seats. If the list misses the agreed brief, we rebuild it free or refund you. Sizing an audience first? <a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator.</p>
+    </div>
+  </section>
+
+  <FAQ title="Mailing lists FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="ml-close">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+          <h2 id="ml-close">See rows for your own audience</h2>
+        </div>
+        <p>Send your target roles, industries and locations through the <a class="ed-inline" href="/free-sample">free sample form</a>. We reply with a free sample within 24 hours. No card, no call and no signup.</p>
+      </div>
+    </div>
+  </section>
+
+  <Related
+    items={[
+      ["/lists/business-mailing-lists", "Business mailing lists", "Decision makers with verified work emails for email outreach; no postal addresses."],
+      ["/lists/by-industry", "Lists by industry", "Browse every sector list on one page."],
+      ["/lists/by-job-title", "Lists by job title", "Browse every role list on one page."],
+    ]}
+  />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

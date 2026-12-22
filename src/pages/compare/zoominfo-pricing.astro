@@ -1,0 +1,295 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does ZoomInfo cost?",
+    "ZoomInfo Starter starts at $3K a year and Pro starts at $10K a year. Enterprise is priced by sales. The figures come from [ZoomInfo’s pricing page](https://www.zoominfo.com/pricing) (checked December 2026).",
+  ],
+  [
+    "How much does ZoomInfo cost per month?",
+    "ZoomInfo prints yearly prices only. Divided by 12, Starter starts at about $250 a month and Pro at about $833 a month. The contract is still yearly.",
+  ],
+  [
+    "Does ZoomInfo charge per user?",
+    "No. The plans include unlimited users, according to [ZoomInfo’s pricing questions](https://www.zoominfo.com/faqs/pricing) (checked December 2026). What you buy is credits, not seats.",
+  ],
+  [
+    "What does one ZoomInfo credit buy?",
+    "A ZoomInfo credit pays for contact or company data you add, with signals included. The page does not say how many credits one contact uses. Ask sales for that number before you compare quotes.",
+  ],
+  [
+    "Does ZoomInfo have a free trial?",
+    "Yes. The pricing page offers a free trial for Starter and Pro (checked December 2026). Use it to check records for your own titles and industries.",
+  ],
+  [
+    "When is a one time list cheaper than ZoomInfo?",
+    "A one time list is cheaper when you need a set number of contacts for one campaign. Clean Rows charges $199 for 10,000 contacts, paid once. ZoomInfo makes more sense when a whole team uses the data all year.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="ZoomInfo Pricing: Plans, Credits, Yearly Cost | Clean Rows"
+  description="ZoomInfo pricing explained: Starter, Pro and Enterprise plans, what ZoomInfo and Workflow credits buy, the yearly cost and when a one time list costs less."
+  modified="2026-12-23"
+  label="ZoomInfo pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="ZoomInfo pricing"
+    title="ZoomInfo pricing: plans, credits and what a year costs"
+    description="ZoomInfo pricing starts at $3K a year for Starter and $10K a year for Pro, while Enterprise goes through sales, all from [ZoomInfo’s pricing page](https://www.zoominfo.com/pricing) (checked December 2026). Every plan includes unlimited users. If you need one list for a campaign rather than a yearly platform, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See ZoomInfo plans"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="zi-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PLANS AND USERS</p>
+          <h2 id="zi-plans">ZoomInfo pricing plans</h2>
+        </div>
+        <p>ZoomInfo sells these plans under the name GTM One. The page prints starting prices, not fixed ones, so your quote can be higher.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="zi-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="ZoomInfo pricing plans" aria-describedby="zi-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Price (checked December 2026)</th>
+              <th scope="col">Billing</th>
+              <th scope="col">Users</th>
+              <th scope="col">Credits</th>
+              <th scope="col">What it adds</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Starter</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">Starting at $3K</a></td>
+              <td data-label="Billing">Per year</td>
+              <td data-label="Users">Unlimited</td>
+              <td data-label="Credits">List price for credits; amount agreed with sales</td>
+              <td data-label="What it adds">Every core capability, call recording and agents</td>
+            </tr>
+            <tr>
+              <th scope="row">Pro</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">Starting at $10K</a></td>
+              <td data-label="Billing">Per year</td>
+              <td data-label="Users">Unlimited</td>
+              <td data-label="Credits">Discounted credit price; credits for basic CRM enrichment</td>
+              <td data-label="What it adds">More Workflow credits for agents and call insights</td>
+            </tr>
+            <tr>
+              <th scope="row">Enterprise</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">Talk to sales</a></td>
+              <td data-label="Billing">Full annual plan</td>
+              <td data-label="Users">Unlimited</td>
+              <td data-label="Credits">Lowest credit price; amount agreed with sales</td>
+              <td data-label="What it adds">Auto provisioning, data region control and suppression lists</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">A free trial is offered. ZoomInfo also describes an unmetered option with no meter on daily work. When credits run out, tasks pause and there is no overage bill.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="zi-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT RULES</p>
+          <h2 id="zi-credits">What ZoomInfo credits buy</h2>
+        </div>
+        <p>ZoomInfo uses two kinds of credits. The page explains what each one pays for and does not print a price per credit or how many credits a plan holds.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="zi-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What ZoomInfo credits buy" aria-describedby="zi-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Credit type</th>
+              <th scope="col">What it pays for (checked December 2026)</th>
+              <th scope="col">Good to know</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">ZoomInfo credits</th>
+              <td data-label="What it pays for"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">Data you add: contacts and companies, with signals included</a></td>
+              <td data-label="Good to know">Pay for a record once, then view, update and sync it free for 12 months</td>
+            </tr>
+            <tr>
+              <th scope="row">Workflow credits</th>
+              <td data-label="What it pays for"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">Work done in the platform: drafting emails, researching accounts, running agents, pushing audiences to ads</a></td>
+              <td data-label="Good to know">Admins can set a limit for each user</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Once one person on the team has paid for a record, everyone on the account can use it at no extra cost.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="zi-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="zi-annual">What ZoomInfo costs in a year</h2>
+        </div>
+        <p>These totals use the starting prices above. A renewal can carry a different price, so ask for it in writing.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="zi-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What ZoomInfo costs in a year" aria-describedby="zi-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">One year at the starting price</th>
+              <th scope="col">Two years at the starting price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Starter</th>
+              <td data-label="One year at the starting price">$3,000</td>
+              <td data-label="Two years at the starting price">$6,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Pro</th>
+              <td data-label="One year at the starting price">$10,000</td>
+              <td data-label="Two years at the starting price">$20,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Enterprise</th>
+              <td data-label="One year at the starting price">By quote</td>
+              <td data-label="Two years at the starting price">By quote</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">To compare plans on cost per contact, ask sales one question: how many new contacts do the included ZoomInfo credits cover? Divide the yearly price by that number.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="zi-suits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">GOOD FIT</p>
+        <h2 id="zi-suits">Who ZoomInfo suits</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>Sales and marketing teams with a yearly data budget and many users.</li>
+            <li>Teams that want signals, call recording and workflows beside the contacts.</li>
+            <li>Companies that need CRM records enriched all year.</li>
+            <li>Buyers who need admin, suppression and compliance controls.</li>
+          </ul>
+        </div>
+        <p>It suits a single campaign less well, because the smallest plan is a yearly one.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="zi-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">PLAN OR LIST</p>
+        <h2 id="zi-fit">When a one time list costs less than ZoomInfo</h2>
+        <p>A worked example: Starter begins at $3,000 a year. One Clean Rows list of 10,000 contacts costs $199, so the starting price of Starter equals about 15 lists. If you run three campaigns a year with a new list each time, that is $597 in lists.</p>
+        <p>Clean Rows builds each list fresh to your ICP from public B2B sources. Every business email passes two verification tools and a person reviews the file before delivery. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. You get a CSV or Google Sheet. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You need one audience for one campaign.</li>
+            <li>You already have a CRM and a sending tool.</li>
+            <li>You are testing a new market and do not want a yearly contract yet.</li>
+            <li>You are an agency that bills data to a single client.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>ZoomInfo usually fits better when</h3>
+          <ul>
+            <li>Many people search for contacts every day.</li>
+            <li>You act on buying signals, not only on a fixed list.</li>
+            <li>You want records updated during the year without a new order.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="ZoomInfo pricing FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="zi-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="zi-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Send your ICP through the <a class="ed-inline" href="/free-sample">free sample form</a>. Your sample arrives within 24 hours and needs no card, call or signup. Put it next to the records you see in a ZoomInfo trial.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="zi-sources">
+    <div class="ed-wrap">
+      <h2 id="zi-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">ZoomInfo pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.zoominfo.com/faqs/pricing" rel="noopener">ZoomInfo pricing questions</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/zoominfo-alternatives", "ZoomInfo alternatives", "ZoomInfo and alternative platforms, side by side."], ["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."]]} />
+</Layout>

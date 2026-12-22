@@ -1,0 +1,513 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What is the easiest tool to find business decision makers?",
+    "LinkedIn is the easiest place to start because you can filter people by title and company without buying data. For work emails and phone numbers, add a contact database, a finder or a list built to your brief.",
+  ],
+  [
+    "How much do decision maker tools cost?",
+    "Entry paid plans run from [LeadIQ at $15 a month](https://leadiq.com/pricing) on annual billing to [ZoomInfo at $3K a year](https://www.zoominfo.com/pricing) (checked December 2026). Cognism works by quote. Clean Rows charges $199 once for 10,000 contacts and has no plan.",
+  ],
+  [
+    "Can I find decision makers for free?",
+    "Yes, for small numbers. Apollo, Lusha, Hunter, Kaspr and LeadIQ each show a free plan with a limited credit allowance (checked December 2026). Free plans suit testing, not a full campaign.",
+  ],
+  [
+    "How do I know if someone is really the decision maker?",
+    "Check three things: the title owns the budget for what you sell, the person still works there and the company is the right size for that title to decide. At small companies the owner often decides. At larger ones the head of the department usually does.",
+  ],
+  [
+    "Is it better to search myself or buy a list?",
+    "Search yourself when you need a few contacts a week or work named accounts. Buy a list when you need a whole audience at once and already know the titles. Many teams do both: a list for the campaign and LinkedIn for the replies.",
+  ],
+  [
+    "Does Clean Rows have a search tool?",
+    "No. Clean Rows builds the list for you after you send a brief, then delivers a CSV or Google Sheet. If you want to search a database yourself, one of the tools above fits better.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Tools to Find Business Decision Makers | Clean Rows"
+  description="Tools to find business decision makers compared: what each one does, its price, what one credit buys, the yearly cost and when a one time list costs less."
+  modified="2026-12-23"
+  label="Tools to find business decision makers"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="Decision maker tools"
+    title="Tools to find business decision makers, compared by price and output"
+    description="The main tools to find business decision makers fall into four groups: LinkedIn search, contact databases such as Apollo and ZoomInfo, email and phone finders such as Hunter and Kaspr and list building services such as Clean Rows. The first three give your team a place to search. A list building service sends you the finished file: [10,000 contacts for $199, one time](/pricing)."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the comparison table"
+    secondaryHref="#table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "decision_makers.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CF", title: "CFO" },
+        { initials: "CI", title: "CIO" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="dm-groups">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE FOUR GROUPS</p>
+          <h2 id="dm-groups">Pick the group before you pick the tool</h2>
+        </div>
+        <p>Most of these tools can show you a name and a title. They differ in who does the searching, how the price is counted and what you hold at the end.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="dm-groups-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Pick the group before you pick the tool" aria-describedby="dm-groups-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Group</th>
+              <th scope="col">How you find the decision maker</th>
+              <th scope="col">What you end up with</th>
+              <th scope="col">Fits when</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">LinkedIn search</th>
+              <td data-label="How you find the decision maker">You filter people by title, seniority and company inside LinkedIn</td>
+              <td data-label="What you end up with">Saved leads and accounts inside LinkedIn</td>
+              <td data-label="Fits when">You sell to a short list of named accounts</td>
+            </tr>
+            <tr>
+              <th scope="row">Contact database</th>
+              <td data-label="How you find the decision maker">You filter a large database, then spend credits to reveal people</td>
+              <td data-label="What you end up with">Contacts in the tool, your CRM or an export</td>
+              <td data-label="Fits when">Reps prospect every day</td>
+            </tr>
+            <tr>
+              <th scope="row">Email or phone finder</th>
+              <td data-label="How you find the decision maker">You already have a name or a company and look up the contact details</td>
+              <td data-label="What you end up with">Emails or numbers for the people you looked up</td>
+              <td data-label="Fits when">You know who you want and lack the address</td>
+            </tr>
+            <tr>
+              <th scope="row">List building service</th>
+              <td data-label="How you find the decision maker">You write a brief with titles, industries, sizes and locations</td>
+              <td data-label="What you end up with">A finished CSV or Google Sheet</td>
+              <td data-label="Fits when">You need the whole audience at once for a campaign</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" id="table" aria-labelledby="dm-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SIDE BY SIDE</p>
+          <h2 id="dm-table">Tools to find business decision makers side by side</h2>
+        </div>
+        <p>Prices are the entry paid plan on each provider’s own page, checked December 2026. Follow a price to check it.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="dm-table-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Tools to find business decision makers side by side" aria-describedby="dm-table-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">What it does for this job</th>
+              <th scope="col">Entry price (checked December 2026)</th>
+              <th scope="col">Included at that price</th>
+              <th scope="col">Who it suits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">LinkedIn Sales Navigator</th>
+              <td data-label="What it does for this job">Searches LinkedIn members with advanced lead and account filters</td>
+              <td data-label="Entry price"><a class="ed-inline" href="https://business.linkedin.com/sell/sales-navigator/compare-plans" rel="noopener">Core and Advanced prices open on a separate LinkedIn page; Advanced Plus by demo</a></td>
+              <td data-label="Included at that price">Lead and account search; CRM sync on Advanced Plus</td>
+              <td data-label="Who it suits">Sellers who work named accounts through LinkedIn</td>
+            </tr>
+            <tr>
+              <th scope="row">Apollo</th>
+              <td data-label="What it does for this job">Contact database with sequences and a dialer</td>
+              <td data-label="Entry price"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$49 per seat a month, billed annually</a></td>
+              <td data-label="Included at that price">30,000 credits a year</td>
+              <td data-label="Who it suits">Teams that prospect daily in one tool</td>
+            </tr>
+            <tr>
+              <th scope="row">Lusha</th>
+              <td data-label="What it does for this job">Contact lookup with a B2B database</td>
+              <td data-label="Entry price"><a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">$37.45 a month, billed yearly</a></td>
+              <td data-label="Included at that price">4,800 credits a year, 1 seat</td>
+              <td data-label="Who it suits">Reps who look people up one at a time</td>
+            </tr>
+            <tr>
+              <th scope="row">UpLead</th>
+              <td data-label="What it does for this job">Contact database with emails and mobile direct dials</td>
+              <td data-label="Entry price"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$99 a month</a></td>
+              <td data-label="Included at that price">170 credits a month, 1 user</td>
+              <td data-label="Who it suits">Small teams that build their own short lists</td>
+            </tr>
+            <tr>
+              <th scope="row">Hunter</th>
+              <td data-label="What it does for this job">Finds and verifies work emails by company domain or name</td>
+              <td data-label="Entry price"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$49 a month</a></td>
+              <td data-label="Included at that price">2,000 credits a month, unlimited team members</td>
+              <td data-label="Who it suits">Anyone who has the company and needs the email</td>
+            </tr>
+            <tr>
+              <th scope="row">Kaspr</th>
+              <td data-label="What it does for this job">Browser extension that reveals emails and phones from LinkedIn</td>
+              <td data-label="Entry price"><a class="ed-inline" href="https://www.kaspr.io/pricing" rel="noopener">$65 a month per user</a></td>
+              <td data-label="Included at that price">B2B emails under a fair use policy, 100 phone credits a month</td>
+              <td data-label="Who it suits">Callers who work from LinkedIn profiles</td>
+            </tr>
+            <tr>
+              <th scope="row">LeadIQ</th>
+              <td data-label="What it does for this job">People and company search with a browser extension</td>
+              <td data-label="Entry price"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">$20 a month; $15 when billed annually</a></td>
+              <td data-label="Included at that price">200 credits a month, 5 users included</td>
+              <td data-label="Who it suits">Small teams that want several users on one plan</td>
+            </tr>
+            <tr>
+              <th scope="row">D&amp;B Hoovers Essentials</th>
+              <td data-label="What it does for this job">Company and contact database from Dun &amp; Bradstreet</td>
+              <td data-label="Entry price"><a class="ed-inline" href="https://www.dnb.com/en-us/products/dnb-hoovers-smb.html" rel="noopener">$49 a month or $529 a year</a></td>
+              <td data-label="Included at that price">150 company and 150 contact credits a month</td>
+              <td data-label="Who it suits">Buyers who start from company records</td>
+            </tr>
+            <tr>
+              <th scope="row">ZoomInfo</th>
+              <td data-label="What it does for this job">Data platform with signals, workflows and unlimited users</td>
+              <td data-label="Entry price"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">From $3K a year</a></td>
+              <td data-label="Included at that price">Credits agreed with sales</td>
+              <td data-label="Who it suits">Larger teams with a yearly data budget</td>
+            </tr>
+            <tr>
+              <th scope="row">Cognism</th>
+              <td data-label="What it does for this job">Sales led data platform with 5 seats per package</td>
+              <td data-label="Entry price"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">By quote</a></td>
+              <td data-label="Included at that price">Credits per seat, amount agreed with sales</td>
+              <td data-label="Who it suits">Teams that want a managed contract</td>
+            </tr>
+            <tr>
+              <th scope="row">Clean Rows</th>
+              <td data-label="What it does for this job">Builds a list of decision makers to your brief</td>
+              <td data-label="Entry price"><a class="ed-inline" href="/pricing">10,000 contacts for $199, one time</a></td>
+              <td data-label="Included at that price">One finished file, reviewed by a person</td>
+              <td data-label="Who it suits">Teams that need the audience, not the tool</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="dm-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT RULES</p>
+          <h2 id="dm-credits">What one credit buys in each tool</h2>
+        </div>
+        <p>A credit is not the same thing everywhere. Compare what it returns before you compare the price of a plan.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="dm-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What one credit buys in each tool" aria-describedby="dm-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">What one credit buys (checked December 2026)</th>
+              <th scope="col">What that means for a decision maker</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Apollo</th>
+              <td data-label="What one credit buys"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">An email uses 1 credit and a phone number uses 8</a></td>
+              <td data-label="What that means for a decision maker">9 credits for both</td>
+            </tr>
+            <tr>
+              <th scope="row">UpLead</th>
+              <td data-label="What one credit buys"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">1 credit unlocks one contact, email and mobile direct dial</a></td>
+              <td data-label="What that means for a decision maker">1 credit for both</td>
+            </tr>
+            <tr>
+              <th scope="row">Hunter</th>
+              <td data-label="What one credit buys"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">1 credit for an email found, half a credit for an email verified</a></td>
+              <td data-label="What that means for a decision maker">Email only on this measure</td>
+            </tr>
+            <tr>
+              <th scope="row">LeadIQ</th>
+              <td data-label="What one credit buys"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">1 credit for an email, 10 for a phone number</a></td>
+              <td data-label="What that means for a decision maker">11 credits for both</td>
+            </tr>
+            <tr>
+              <th scope="row">D&amp;B Hoovers Essentials</th>
+              <td data-label="What one credit buys"><a class="ed-inline" href="https://www.dnb.com/en-us/products/dnb-hoovers-smb.html" rel="noopener">1 contact credit for one contact</a></td>
+              <td data-label="What that means for a decision maker">Company credits are counted separately</td>
+            </tr>
+            <tr>
+              <th scope="row">Cognism</th>
+              <td data-label="What one credit buys"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">1 credit reveals one contact</a></td>
+              <td data-label="What that means for a decision maker">Seen again at no charge unless the person changes jobs</td>
+            </tr>
+            <tr>
+              <th scope="row">Clean Rows</th>
+              <td data-label="What one credit buys">No credits</td>
+              <td data-label="What that means for a decision maker">$199 divided by 10,000 contacts is about 2 cents each</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="dm-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="dm-annual">What these tools cost in a year</h2>
+        </div>
+        <p>Yearly totals multiply the plan prices above by 12 months. Where a provider prints a yearly figure, we use that instead. Taxes and extra credits are left out.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="dm-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What these tools cost in a year" aria-describedby="dm-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Tool and plan</th>
+              <th scope="col">Yearly total</th>
+              <th scope="col">What the total covers</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">LeadIQ Pro, billed annually</th>
+              <td data-label="Yearly total">$180</td>
+              <td data-label="What the total covers">2,400 credits</td>
+            </tr>
+            <tr>
+              <th scope="row">Clean Rows, one list</th>
+              <td data-label="Yearly total">$199, paid once</td>
+              <td data-label="What the total covers">10,000 contacts in one file</td>
+            </tr>
+            <tr>
+              <th scope="row">Hunter Starter, billed yearly</th>
+              <td data-label="Yearly total"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$408</a></td>
+              <td data-label="What the total covers">24,000 credits</td>
+            </tr>
+            <tr>
+              <th scope="row">Lusha Starter, billed yearly</th>
+              <td data-label="Yearly total">$449.40</td>
+              <td data-label="What the total covers">4,800 credits, 1 seat</td>
+            </tr>
+            <tr>
+              <th scope="row">D&amp;B Hoovers Essentials, annual plan</th>
+              <td data-label="Yearly total"><a class="ed-inline" href="https://www.dnb.com/en-us/products/dnb-hoovers-smb.html" rel="noopener">$529</a></td>
+              <td data-label="What the total covers">1,800 company and 1,800 contact credits</td>
+            </tr>
+            <tr>
+              <th scope="row">Apollo Basic, 1 seat, billed annually</th>
+              <td data-label="Yearly total">$588</td>
+              <td data-label="What the total covers">30,000 credits</td>
+            </tr>
+            <tr>
+              <th scope="row">Kaspr Starter, 1 user</th>
+              <td data-label="Yearly total">$780</td>
+              <td data-label="What the total covers">1,200 phone credits and B2B emails under fair use</td>
+            </tr>
+            <tr>
+              <th scope="row">UpLead Essentials, billed annually</th>
+              <td data-label="Yearly total">$888</td>
+              <td data-label="What the total covers">2,040 credits</td>
+            </tr>
+            <tr>
+              <th scope="row">ZoomInfo Starter</th>
+              <td data-label="Yearly total">From $3,000</td>
+              <td data-label="What the total covers">Credits agreed with sales</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="dm-who">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TITLE MAP</p>
+          <h2 id="dm-who">Who counts as a decision maker</h2>
+        </div>
+        <p>A tool returns whoever matches your filter, so the title map matters more than the logo on the tool. One purchase usually has a person who feels the problem, a person who owns the budget and a person who can block it.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="dm-who-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Who counts as a decision maker" aria-describedby="dm-who-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">What you sell</th>
+              <th scope="col">Who usually decides</th>
+              <th scope="col">Who else to include</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Software for a sales team</th>
+              <td data-label="Who usually decides">VP of Sales, Head of Revenue Operations</td>
+              <td data-label="Who else to include">Sales Director, CRM owner</td>
+            </tr>
+            <tr>
+              <th scope="row">IT and security</th>
+              <td data-label="Who usually decides">CIO, IT Director</td>
+              <td data-label="Who else to include">IT Manager at smaller companies</td>
+            </tr>
+            <tr>
+              <th scope="row">Finance tools and services</th>
+              <td data-label="Who usually decides">CFO, Finance Director</td>
+              <td data-label="Who else to include">Controller, Accounting Manager</td>
+            </tr>
+            <tr>
+              <th scope="row">HR and benefits</th>
+              <td data-label="Who usually decides">HR Director, Chief People Officer</td>
+              <td data-label="Who else to include">Office Manager at small companies</td>
+            </tr>
+            <tr>
+              <th scope="row">Marketing services</th>
+              <td data-label="Who usually decides">CMO, Marketing Director</td>
+              <td data-label="Who else to include">Head of Growth, founder at small companies</td>
+            </tr>
+            <tr>
+              <th scope="row">Anything sold to small firms</th>
+              <td data-label="Who usually decides">Owner or founder</td>
+              <td data-label="Who else to include">General Manager</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Ready title sets sit on the <a class="ed-inline" href="/lists/it-decision-makers-email-list">IT decision makers email list</a>, the <a class="ed-inline" href="/lists/c-level-executives-email-list">C level executives email list</a> and the <a class="ed-inline" href="/lists/business-owners-email-list">business owners email list</a> pages. Browse the rest on <a class="ed-inline" href="/lists/by-job-title">lists by job title</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="dm-steps">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">STEP BY STEP</p>
+        <h2 id="dm-steps">How to find a decision maker step by step</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><p>Write the company filter first: industry, employee range and location.</p></div></li>
+        <li><span>02</span><div><p>Name two or three titles that own the budget, then the title that would block the purchase.</p></div></li>
+        <li><span>03</span><div><p>Drop titles that sound senior and do not decide, such as Executive Assistant to the CEO.</p></div></li>
+        <li><span>04</span><div><p>Pull ten records by hand and check each person still holds the title.</p></div></li>
+        <li><span>05</span><div><p>Only then spend credits or order the full list.</p></div></li>
+        <li><span>06</span><div><p>Verify every email before you send, because people move. Our guide on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> covers the steps.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="dm-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">LIST OR TOOL</p>
+        <h2 id="dm-fit">When a one time list costs less than a tool</h2>
+        <p>A worked example: 10,000 decision maker emails use 10,000 Apollo credits. On Basic billed monthly at <a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$65 a seat with 2,500 credits</a> that is four months or $260. Phone numbers use 8 credits each on top. A Clean Rows list of 10,000 contacts costs $199, paid once.</p>
+        <p>Clean Rows is a list building service, not a database you log in to. Each list is researched to your brief from public B2B sources. Two verification tools check every business email and a person reviews the file. Rows carry name, exact job title, company, domain, verified business email, company HQ phone and LinkedIn URLs where found, with a mobile on roughly 50 to 60 percent of rows, marked. See <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list usually costs less when</h3>
+          <ul>
+            <li>You already know the titles, industries and sizes you want.</li>
+            <li>You need thousands of decision makers in one file.</li>
+            <li>The campaign has an end date and the tool would sit unused afterwards.</li>
+            <li>Nobody has hours to search, reveal and export.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>A tool usually fits better when</h3>
+          <ul>
+            <li>Reps look for new people every working day.</li>
+            <li>You sell to a short list of accounts and need many people in each one.</li>
+            <li>You want alerts, sequences or CRM sync in the same place.</li>
+            <li>You only need a few contacts a week.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="Questions about decision maker tools" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="dm-sample">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="dm-sample">Check a sample of your own decision makers</h2>
+      </div>
+      <div>
+        <p>Send your titles and company filters through the <a class="ed-inline" href="/free-sample">free sample form</a>. A sample built to your brief arrives within 24 hours with no card, call or signup. Look at the titles first: that is where a weak list shows.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="dm-sources">
+    <div class="ed-wrap">
+      <h2 id="dm-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">Lusha pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">UpLead pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">Hunter pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.kaspr.io/pricing" rel="noopener">Kaspr pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">LeadIQ pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.dnb.com/en-us/products/dnb-hoovers-smb.html" rel="noopener">D&amp;B Hoovers Essentials</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">ZoomInfo pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">Cognism pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://business.linkedin.com/sell/sales-navigator/compare-plans" rel="noopener">LinkedIn Sales Navigator plans</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."], ["/lists/by-job-title", "Lists by job title", "Browse every role list on one page."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."]]} />
+</Layout>

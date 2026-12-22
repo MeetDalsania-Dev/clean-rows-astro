@@ -1,0 +1,309 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does Seamless AI cost?",
+    "Seamless.AI does not publish a price. Its [pricing page](https://seamless.ai/pricing) opens an inquiry form (checked December 2026). Basic, Pro and larger packages are quoted by sales.",
+  ],
+  [
+    "Is Seamless AI free?",
+    "There is a free license with 50 credits. Those credits do not refresh, according to its [help center](https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types) (checked December 2026). It is enough to test a few searches.",
+  ],
+  [
+    "How many credits does a Seamless AI contact use?",
+    "An email uses 1 credit and a phone number uses 5. Email, phone and the full profile together use 6 credits a contact.",
+  ],
+  [
+    "How many credits come with Seamless AI Pro?",
+    "A Pro license includes 10,000 credits a month for each user. They refresh monthly on the contract date.",
+  ],
+  [
+    "Does Seamless AI sell a monthly plan?",
+    "The pricing page does not say. Credits refresh monthly, which is not the same as a monthly contract. Ask for the contract length on the first call.",
+  ],
+  [
+    "What is a cheaper way to get one list?",
+    "A one time list avoids the license. Clean Rows charges $199 for 10,000 contacts, paid once, built to your brief. A license is the better buy when reps search every day.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Seamless AI Pricing: Plans, Credits and Cost | Clean Rows"
+  description="Seamless AI pricing explained: Free, Basic, Pro and Enterprise access, what one credit buys, how to work out a year and when a one time list costs less."
+  modified="2026-12-23"
+  label="Seamless AI pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="Seamless AI pricing"
+    title="Seamless AI pricing: licenses, credits and how to work out the cost"
+    description="Seamless AI pricing is by quote: its [pricing page](https://seamless.ai/pricing) opens a pricing inquiry form and prints no dollar amounts (checked December 2026). Its help center does publish the credits: 50 on Free, 250 a month on Basic and 10,000 a month on Pro. If you need one list rather than a license, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See Seamless AI licenses"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="sa-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">LICENSES AND CREDITS</p>
+          <h2 id="sa-plans">Seamless AI pricing by license</h2>
+        </div>
+        <p>Prices below are shown exactly as Seamless.AI presents them. Credit amounts come from its <a class="ed-inline" href="https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types" rel="noopener">credit and license article</a>.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="sa-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Seamless AI pricing by license" aria-describedby="sa-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">License</th>
+              <th scope="col">Price (checked December 2026)</th>
+              <th scope="col">Credits included</th>
+              <th scope="col">When credits refresh</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Free</th>
+              <td data-label="Price"><a class="ed-inline" href="https://seamless.ai/pricing" rel="noopener">Free signup</a></td>
+              <td data-label="Credits included"><a class="ed-inline" href="https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types" rel="noopener">50 credits</a></td>
+              <td data-label="When credits refresh">They do not refresh</td>
+            </tr>
+            <tr>
+              <th scope="row">Basic</th>
+              <td data-label="Price"><a class="ed-inline" href="https://seamless.ai/pricing" rel="noopener">By quote</a></td>
+              <td data-label="Credits included"><a class="ed-inline" href="https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types" rel="noopener">250 credits a month</a></td>
+              <td data-label="When credits refresh">Monthly, on the contract date</td>
+            </tr>
+            <tr>
+              <th scope="row">Pro</th>
+              <td data-label="Price"><a class="ed-inline" href="https://seamless.ai/pricing" rel="noopener">By quote</a></td>
+              <td data-label="Credits included"><a class="ed-inline" href="https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types" rel="noopener">10,000 credits a month per user</a></td>
+              <td data-label="When credits refresh">Monthly, on the contract date</td>
+            </tr>
+            <tr>
+              <th scope="row">Bulk credit pool</th>
+              <td data-label="Price"><a class="ed-inline" href="https://seamless.ai/pricing" rel="noopener">By quote</a></td>
+              <td data-label="Credits included"><a class="ed-inline" href="https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types" rel="noopener">A set amount shared by the organization</a></td>
+              <td data-label="When credits refresh">They do not refresh; more can be bought</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">An older Pro license with 1,000 credits a day applies only to eligible accounts created before April 2026 and is no longer sold. Buyer intent is counted in topics, not credits.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="sa-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT RULES</p>
+          <h2 id="sa-credits">What one Seamless AI credit buys</h2>
+        </div>
+        <p>Seamless.AI now uses one type, called Universal Credits. The number a contact uses depends on what you ask for.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="sa-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What one Seamless AI credit buys" aria-describedby="sa-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">What you pull for one contact</th>
+              <th scope="col">Credits used (checked December 2026)</th>
+              <th scope="col">Contacts from 10,000 credits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Email only</th>
+              <td data-label="Credits used"><a class="ed-inline" href="https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types" rel="noopener">1 credit</a></td>
+              <td data-label="Contacts from 10,000 credits">10,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Phone only</th>
+              <td data-label="Credits used"><a class="ed-inline" href="https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types" rel="noopener">5 credits</a></td>
+              <td data-label="Contacts from 10,000 credits">2,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Email, phone and full profile</th>
+              <td data-label="Credits used"><a class="ed-inline" href="https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types" rel="noopener">6 credits</a></td>
+              <td data-label="Contacts from 10,000 credits">About 1,666</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">The same rates apply to contact search, data enrichment and Autopilot. AI prompts use credits too, with the amount shown before you run them.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="sa-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL CREDIT MATH</p>
+          <h2 id="sa-annual">How to work out a year of Seamless AI</h2>
+        </div>
+        <p>No public price means the yearly total has to come from your quote. The credit side can be worked out now.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="sa-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How to work out a year of Seamless AI" aria-describedby="sa-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">License</th>
+              <th scope="col">Credits in a year</th>
+              <th scope="col">Email only contacts</th>
+              <th scope="col">Email and phone contacts</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Basic, 1 user</th>
+              <td data-label="Credits in a year">3,000</td>
+              <td data-label="Email only contacts">3,000</td>
+              <td data-label="Email and phone contacts">500</td>
+            </tr>
+            <tr>
+              <th scope="row">Pro, 1 user</th>
+              <td data-label="Credits in a year">120,000</td>
+              <td data-label="Email only contacts">120,000</td>
+              <td data-label="Email and phone contacts">20,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Pro, 3 users</th>
+              <td data-label="Credits in a year">360,000</td>
+              <td data-label="Email only contacts">360,000</td>
+              <td data-label="Email and phone contacts">60,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Take the yearly figure on your quote and divide it by the contacts you will really use, not by the most the license allows. Then ask these four questions.</p>
+      <div class="ed-two-lists ed-one-list">
+        <ul>
+          <li>Is the contract yearly and what notice does it need to end?</li>
+          <li>What does an extra block of credits cost?</li>
+          <li>Do unused credits carry over at the refresh date?</li>
+          <li>Which features on the demo are add ons?</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="sa-suits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">GOOD FIT</p>
+        <h2 id="sa-suits">Who Seamless AI suits</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>Reps who search and pull contacts all day.</li>
+            <li>Teams that want AI research, enrichment and an API on one credit balance.</li>
+            <li>Companies that prefer a sales led contract with several licenses.</li>
+          </ul>
+        </div>
+        <p>A buyer who wants to see a price before talking to anyone will find the page less useful.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="sa-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">LICENSE OR LIST</p>
+        <h2 id="sa-fit">When a one time list costs less than a license</h2>
+        <p>A worked example: 10,000 contacts with email and phone use 60,000 credits. That is six months of credits on one Pro license or 20 years on one Basic license. A Clean Rows list of 10,000 contacts costs $199, paid once.</p>
+        <p>Your brief sets the titles, industries, sizes and locations. Clean Rows researches the people after you order, runs each business email through two verification tools and has a person review the file. Mobiles appear on roughly 50 to 60 percent of rows, marked, so not every row has one. Read <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and see the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You need a fixed number of contacts for a launch or an event.</li>
+            <li>You want a price today without a sales call.</li>
+            <li>You need email and phone together, which uses 6 credits a contact.</li>
+            <li>Your team has no time to pull contacts one search at a time.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>A Seamless AI license usually fits better when</h3>
+          <ul>
+            <li>Prospecting is a daily job for several people.</li>
+            <li>You want to enrich records already in your CRM.</li>
+            <li>You need a live search tool during calls.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="Seamless AI pricing FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="sa-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="sa-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Pull a few contacts with the free credits, then send the same ICP through the <a class="ed-inline" href="/free-sample">free sample form</a>. Our sample arrives within 24 hours with no card, call or signup.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="sa-sources">
+    <div class="ed-wrap">
+      <h2 id="sa-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://seamless.ai/pricing" rel="noopener">Seamless.AI pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types" rel="noopener">Seamless.AI credit and license types</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/seamless-ai-alternatives", "Seamless AI alternatives", "Quoted and published prices, side by side."], ["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."], ["/whats-in-the-file", "See what’s in the file", "The standard fields and a CSV preview."]]} />
+</Layout>

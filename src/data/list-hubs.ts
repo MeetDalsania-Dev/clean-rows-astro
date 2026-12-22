@@ -97,6 +97,7 @@ export const industryLists: HubCard[] = [
   ["/lists/agriculture-email-list", "Agriculture industry email list", "Leaders at farms, agribusinesses, co ops and ag suppliers."],
   ["/lists/architects-email-list", "Architects email list", "Principals, project architects and specifiers at architecture firms."],
   ["/lists/business-mailing-lists", "Business mailing lists", "Decision makers with verified work emails for email outreach; no postal addresses."],
+  ["/lists/mailing-lists", "Mailing lists", "The three types of mailing lists, ways to get one and links to B2B lists by industry and role. Business email, phone and LinkedIn data, no postal addresses."],
   ["/lists/mental-health-professionals-email-list", "Mental health professionals email list", "Psychiatrists, psychologists, therapists, counselors and practice owners."],
   ["/lists/nursing-homes-email-list", "Nursing homes email list", "Administrators, directors of nursing and business office managers at nursing homes and assisted living facilities."],
   ["/lists/hospitality-industry-email-list", "Hospitality industry email list", "Owners, general managers and department heads at hotels, restaurants, venues and travel businesses."],

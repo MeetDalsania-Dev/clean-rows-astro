@@ -7727,6 +7727,7 @@ rolePages.push({
       "Offer your security documents early. IT purchases often pass a security review before a contract.",
       "Ask for one small next step in the first email, like a 15 minute demo.",
     ],
+    close: "Prefer to search yourself? Compare the [tools to find business decision makers](/compare/tools-to-find-business-decision-makers).",
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
