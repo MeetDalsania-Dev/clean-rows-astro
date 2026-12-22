@@ -2692,7 +2692,7 @@ rolePages.push({
       ["DSO Procurement, Clinical Director", "Chooses suppliers and clinical standards across offices", "You sell supplies or clinical programs at scale"],
     ],
     closing:
-      "Tell us which rows you want and whether hygienists or front desk staff count. We leave them out by default. An owner list for equipment and an office manager list for software can come from one order with two title rules.",
+      "Tell us which rows you want and whether hygienists or front desk staff count. We leave them out by default. An owner list for equipment and an office manager list for software can come from one order with two title rules. For the hygiene team see the [dental hygienist specialists email list](/lists/dental-hygienists-email-list).",
   },
   count: {
     heading: "How many dental practice contacts can you get?",
@@ -3272,6 +3272,10 @@ rolePages.push({
         "[Optometrist email list](/lists/optometrists-email-list)",
         "[Pharmacy directors email list](/lists/pharmacy-directors-email-list)",
         "[Assisted living facilities email list](/lists/assisted-living-facilities-email-list)",
+        "[Hospital department chiefs email list](/lists/hospital-department-chiefs-email-list)",
+        "[Occupational therapist email list](/lists/occupational-therapists-email-list)",
+        "[Dental hygienist specialists email list](/lists/dental-hygienists-email-list)",
+        "[Lab director email list](/lists/lab-directors-email-list)",
       ],
     },
   ],
@@ -8895,6 +8899,7 @@ rolePages.push({
         ["Surgery centers", "Surgeons with cases at the center and Medical Directors"],
         ["Private practices", "Surgical Practice Owners"],
       ],
+      close: ["For chiefs of surgery see the [hospital department chiefs email list](/lists/hospital-department-chiefs-email-list)."],
     },
     {
       at: "afterExtra",
@@ -9305,6 +9310,7 @@ rolePages.push({
         ["Multi site rehab groups", "Clinic Directors and Regional Directors"],
         ["Hospitals and senior care", "Directors of Rehabilitation"],
       ],
+      close: ["For daily living and hand therapy see the [occupational therapist email list](/lists/occupational-therapists-email-list)."],
     },
     {
       at: "afterExtra",
@@ -9705,6 +9711,7 @@ rolePages.push({
         ["Independent reference labs", "Lab Directors and Clinical Pathologists"],
         ["Pathology groups", "Practice Managers and Anatomic Pathologists"],
       ],
+      close: ["For the managers who run the lab see the [lab director email list](/lists/lab-directors-email-list)."],
     },
     {
       at: "afterExtra",
@@ -10289,6 +10296,10 @@ rolePages.push({
         ["Software", "IT plus the department head who owns the workflow"],
         ["Staffing", "Nursing and human resources"],
         ["Building and energy services", "Facilities and plant operations"],
+      ],
+      close: [
+        "For rehab departments see the [occupational therapist email list](/lists/occupational-therapists-email-list).",
+        "For hospital laboratories see the [lab director email list](/lists/lab-directors-email-list).",
       ],
     },
     {
@@ -10896,6 +10907,7 @@ rolePages.push({
         ["Pharma and device companies", "Chief Medical Officers and VPs of Medical Affairs"],
         ["Digital health companies", "Chief Medical Officers and Chief Clinical Officers"],
       ],
+      close: ["For the chief of one department see the [hospital department chiefs email list](/lists/hospital-department-chiefs-email-list)."],
     },
     {
       at: "afterExtra",
@@ -13292,6 +13304,7 @@ rolePages.push({
       close: [
         "One order can mix sectors. Tell us how to label each one so you can split the architects email list later.",
         "For design studios and specifiers see the [interior designers email list](/lists/interior-designers-email-list).",
+        "Selling to the schools themselves? See the [schools email list](/lists/schools-email-list).",
       ],
     },
   ],
@@ -14921,6 +14934,7 @@ rolePages.push({
       close: [
         "Dental offices are left out unless you ask; see the [dentists email list](/lists/dentists-email-list) for dental practices.",
         "See also the [clinics email list](/lists/clinics-email-list).",
+        "For dental practices see the [dental hygienist specialists email list](/lists/dental-hygienists-email-list).",
       ],
     },
   ],

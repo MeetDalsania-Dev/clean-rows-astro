@@ -40,6 +40,8 @@ export const jobTitleLists: HubCard[] = [
   ["/lists/engineering-email-list", "Engineering email list", "Civil, mechanical, electrical and process engineers and their managers."],
   ["/lists/interior-designers-email-list", "Interior designers email list", "Studio owners, commercial designers and furniture specifiers."],
   ["/lists/purchasing-directors-email-list", "Purchasing directors email list", "Purchasing directors, category managers and senior buyers."],
+  ["/lists/hospital-department-chiefs-email-list", "Hospital department chiefs email list", "Chiefs of anesthesiology, surgery, pediatrics and other departments."],
+  ["/lists/lab-directors-email-list", "Lab director email list", "Laboratory directors and managers at clinical, research and industrial labs."],
 ];
 
 export const industryLists: HubCard[] = [
@@ -126,6 +128,9 @@ export const industryLists: HubCard[] = [
   ["/lists/call-centers-email-list", "Call center industry email list", "Contact center directors, workforce and quality managers."],
   ["/lists/transportation-industry-email-list", "Transportation industry email list", "Owners, fleet managers and safety directors at carriers and operators."],
   ["/lists/telecom-industry-email-list", "Telecom industry email list", "Network, operations and wholesale leaders at carriers and internet providers."],
+  ["/lists/schools-email-list", "Schools email list", "Principals, superintendents and district office leaders."],
+  ["/lists/occupational-therapists-email-list", "Occupational therapist email list", "Occupational therapists, hand therapists and rehab directors."],
+  ["/lists/dental-hygienists-email-list", "Dental hygienist specialists email list", "Dental hygienists by area of care, lead hygienists and educators."],
 ];
 
 /** The hub a list page belongs to, for its breadcrumb. */
