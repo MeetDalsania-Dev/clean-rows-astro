@@ -2322,7 +2322,10 @@ rolePages.push({
         ["Rentals and property management", "Rental homes and apartments", "Whether property managers count"],
         ["New construction", "New homes sold for builders", "Whether builder sales staff count"],
       ],
-      close: ["One brokerage can cover several of these, so tell us how to treat those offices. You can add brokerage size, location and roles to any focus."],
+      close: [
+        "One brokerage can cover several of these, so tell us how to treat those offices. You can add brokerage size, location and roles to any focus.",
+        "See also the [property managers email list](/lists/property-managers-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -3322,7 +3325,10 @@ rolePages.push({
         ["Rehabilitation", "Recovery after injury or surgery", "Whether clinics with physical therapy count"],
         ["Wellness", "Ongoing care and prevention", "Whether clinics that sell memberships count"],
       ],
-      close: ["One clinic can list several of these, so tell us how to treat it. You can add clinic size, location and roles to any focus."],
+      close: [
+        "One clinic can list several of these, so tell us how to treat it. You can add clinic size, location and roles to any focus.",
+        "See also the [acupuncturist email list](/lists/acupuncturist-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -3725,6 +3731,7 @@ rolePages.push({
         "A practice can list several specialties, so tell us how to treat it. You can add role, practice size and location to any specialty.",
         "See also the [gynecologists email list](/lists/gynecologists-email-list).",
         "See also the [urologists email list](/lists/urologists-email-list).",
+        "See also the [pulmonologists email list](/lists/pulmonologists-email-list).",
       ],
     },
   ],
@@ -7560,7 +7567,7 @@ rolePages.push({
       ["Lead Nurse Practitioner, NP Director", "Leads a group of NPs", "You sell to the person who chooses tools for the team"],
     ],
     closing:
-      "Tell us which focus areas count and whether NP leads should be included. Every contact is reached at a business email; we never include personal emails. NPs in different specialties can come from one order with several title rules.",
+      "Tell us which focus areas count and whether NP leads should be included. Every contact is reached at a business email; we never include personal emails. NPs in different specialties can come from one order with several title rules. See also the [physician assistants email list](/lists/physician-assistants-email-list).",
   },
   count: {
     heading: "How many nurse practitioner contacts can you get?",
@@ -8072,7 +8079,10 @@ rolePages.push({
         ["Hand and upper extremity", "Hand, wrist and elbow", "Whether plastic surgeons who do hand surgery count"],
         ["Foot and ankle", "Foot and ankle", "Whether podiatric surgeons count"],
       ],
-      close: ["Some surgeons list more than one subspecialty, so tell us how to treat them. You can add practice type, location and size to any subspecialty."],
+      close: [
+        "Some surgeons list more than one subspecialty, so tell us how to treat them. You can add practice type, location and size to any subspecialty.",
+        "See also the [podiatrist email list](/lists/podiatrist-email-list).",
+      ],
     },
   ],
   useCasesTable: {
