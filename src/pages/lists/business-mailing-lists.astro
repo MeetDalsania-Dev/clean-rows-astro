@@ -1,5 +1,6 @@
 ---
 import { orgRef } from "../../data/entity";
+import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
@@ -66,9 +67,11 @@ const packageRows: [string, string, string, string, string][] = [
   ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "48 hours"],
   ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
 ];
+const crumb = hubCrumb("/lists/business-mailing-lists");
 ---
 
 <Layout
+  crumb={crumb}
   title="Business Mailing Lists for Email Outreach | Clean Rows"
   description="Business mailing lists with work emails, phone and LinkedIn data, never postal addresses. 10,000 contacts for $199, one time, as a CSV or Google Sheet."
   label="Business mailing lists"
@@ -76,6 +79,7 @@ const packageRows: [string, string, string, string, string][] = [
   extraSchema={[serviceSchema]}
 >
   <Hero
+    crumb={crumb}
     label="Business mailing lists"
     kicker="Business mailing lists"
     title="Business mailing lists"

@@ -1,5 +1,6 @@
 ---
 import { orgRef } from "../../data/entity";
+import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
@@ -73,9 +74,11 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
   Scale: { badge: "SAVE 36%", cta: "Choose Scale", value: "50000" },
   Enterprise: { badge: "TAILORED QUOTE", cta: "Request a quote", value: "100000+" },
 };
+const crumb = hubCrumb("/lists/urologists-email-list");
 ---
 
 <Layout
+  crumb={crumb}
   title="Urologists Email List | Clean Rows"
   description="Urologists email list built to your brief: urologists, urologic surgeons, practice owners and administrators. 10,000 contacts for $199, one time."
   label="Urologists email list"
@@ -83,6 +86,7 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
   extraSchema={[serviceSchema]}
 >
   <Hero
+    crumb={crumb}
     label="Urologists email list"
     kicker="Urologists email list"
     title="Urologists email list"

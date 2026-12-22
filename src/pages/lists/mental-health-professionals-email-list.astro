@@ -1,5 +1,6 @@
 ---
 import { orgRef } from "../../data/entity";
+import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
@@ -73,9 +74,11 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
   Scale: { badge: "SAVE 36%", cta: "Choose Scale", value: "50000" },
   Enterprise: { badge: "TAILORED QUOTE", cta: "Request a quote", value: "100000+" },
 };
+const crumb = hubCrumb("/lists/mental-health-professionals-email-list");
 ---
 
 <Layout
+  crumb={crumb}
   title="Mental Health Professionals Email List | Clean Rows"
   description="Mental health professionals email list built to your brief: psychiatrists, psychologists, therapists and counselors. 10,000 contacts for $199."
   label="Mental health professionals email list"
@@ -83,6 +86,7 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
   extraSchema={[serviceSchema]}
 >
   <Hero
+    crumb={crumb}
     label="Mental health professionals email list"
     kicker="Mental health professionals email list"
     title="Mental health professionals email list"
