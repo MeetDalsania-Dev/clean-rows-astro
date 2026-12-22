@@ -35,6 +35,7 @@ export const jobTitleLists: HubCard[] = [
   ["/lists/investor-email-list", "Investor email list", "Partners, principals and operations leaders at venture, angel, private equity and family office firms."],
   ["/lists/event-organizers-email-list", "Event organizers email list", "Event planners, event agency owners, corporate meeting planners and venue event managers."],
   ["/lists/cosmetologists-email-list", "Cosmetologists email list", "Salon owners, managers and cosmetologists at hair, nail and beauty businesses."],
+  ["/lists/cao-email-list", "CAO email list", "Chief accounting officers or chief administrative officers, you pick which."],
 ];
 
 export const industryLists: HubCard[] = [
@@ -111,6 +112,10 @@ export const industryLists: HubCard[] = [
   ["/lists/rheumatologists-email-list", "Rheumatologists email list", "Rheumatologists, practice owners and administrators."],
   ["/lists/wine-industry-email-list", "Wine industry email list", "Winery owners, winemakers, distributors and wine retailers."],
   ["/lists/endocrinologists-email-list", "Endocrinologists email list", "Endocrinologists, practice owners and administrators."],
+  ["/lists/social-workers-email-list", "Social worker mailing list", "Clinical, medical and school social workers and their directors."],
+  ["/lists/automobile-industry-email-list", "Automobile industry email list", "Purchasing, quality and plant leaders at vehicle makers and parts suppliers."],
+  ["/lists/auto-dealers-email-list", "Auto dealers email list", "Dealer principals, general managers and department managers."],
+  ["/lists/optometrists-email-list", "Optometrist email list", "Optometrists, practice owners, opticians and optical managers."],
 ];
 
 /** The hub a list page belongs to, for its breadcrumb. */

@@ -1029,7 +1029,7 @@ rolePages.push({
       ["Head of FP&A, Treasurer", "Owns planning and cash", "You sell planning, forecasting or treasury tools"],
     ],
     closing:
-      "Tell us which rows you want. We leave out the titles you do not want, such as accountants, analysts, bookkeepers and payables clerks. A Head of Finance list for startups and a CFO list for large companies can be the same order with two title rules.",
+      "Tell us which rows you want. We leave out the titles you do not want, such as accountants, analysts, bookkeepers and payables clerks. A Head of Finance list for startups and a CFO list for large companies can be the same order with two title rules. For the person who runs the books see the [CAO email list](/lists/cao-email-list).",
   },
   count: {
     heading: "How many CFO contacts can you get?",
@@ -3261,6 +3261,8 @@ rolePages.push({
         "[Orthodontist email list](/lists/orthodontist-email-list)",
         "[Rheumatologists email list](/lists/rheumatologists-email-list)",
         "[Endocrinologists email list](/lists/endocrinologists-email-list)",
+        "[Social worker mailing list](/lists/social-workers-email-list)",
+        "[Optometrist email list](/lists/optometrists-email-list)",
       ],
     },
   ],
@@ -4904,7 +4906,7 @@ rolePages.push({
         ["CMO", "Marketing", "Whether VPs of marketing count"],
         ["CTO and CIO", "Technology and internal IT", "One or both"],
       ],
-      close: ["Some people hold two titles at once, so tell us how to treat them. You can add industry, company size and location to any title.", "Only need the top leader? See the [CEO email list](/lists/ceo-email-list)."],
+      close: ["Some people hold two titles at once, so tell us how to treat them. You can add industry, company size and location to any title.", "Only need the top leader? See the [CEO email list](/lists/ceo-email-list).", "Need chief accounting or chief administrative officers? See the [CAO email list](/lists/cao-email-list)."],
     },
   ],
   useCasesTable: {
@@ -5990,7 +5992,7 @@ rolePages.push({
     paragraphs: [
       "Manufacturing covers very different businesses, so a single manufacturing email list for every factory rarely works. A supplier of food grade packaging needs food and beverage producers, while a CNC tooling company needs machine shops and metal fabricators. We build the list around the sub sectors you name.",
       "Common sub sectors in our briefs are [food and beverage](/lists/food-and-beverage-email-list), industrial machinery, metal fabrication, plastics and rubber, electronics, automotive parts, chemicals, building products and packaging. Name yours, add company size and location and we check each company's own website before it goes in the file.",
-      "If the owner signs off every purchase at the companies you target, add the [CEO email list](/lists/ceo-email-list) titles to the same brief. For finance approval, see the [CFO email list](/lists/cfo-email-list). Selling to farms and growers too? See the [agriculture industry email list](/lists/agriculture-email-list). Every package is listed on the [B2B lead list pricing page](/pricing).",
+      "If the owner signs off every purchase at the companies you target, add the [CEO email list](/lists/ceo-email-list) titles to the same brief. For finance approval, see the [CFO email list](/lists/cfo-email-list). Selling to farms and growers too? See the [agriculture industry email list](/lists/agriculture-email-list). Selling to vehicle makers or parts suppliers? See the [automobile industry email list](/lists/automobile-industry-email-list). Every package is listed on the [B2B lead list pricing page](/pricing).",
     ],
   },
   filters: {
@@ -6595,7 +6597,7 @@ rolePages.push({
     paragraphs: [
       "Retail email lists work well when they follow how your buyer shops for suppliers. A brand pitching new products needs category buyers, while a point of sale company needs the owner of a single shop or the operations head of a chain. So we split the brief by category, store count and channel before research starts.",
       "Common categories in our retail briefs are apparel and footwear, grocery and [specialty food](/lists/food-and-beverage-email-list), home and furniture, beauty and personal care, sporting goods, electronics, pet supplies and gift shops. You can ask for store based retailers, online only retailers or both.",
-      "Selling to online stores built on Shopify? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to small local shops of every kind? See the [small business email list](/lists/business-owners-email-list). Selling to the growers who supply grocery stores? See the [agriculture industry email list](/lists/agriculture-email-list). Prices for every package sit on the [B2B lead list pricing page](/pricing).",
+      "Selling to online stores built on Shopify? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to small local shops of every kind? See the [small business email list](/lists/business-owners-email-list). Selling to the growers who supply grocery stores? See the [agriculture industry email list](/lists/agriculture-email-list). For car dealerships see the [auto dealers email list](/lists/auto-dealers-email-list). Prices for every package sit on the [B2B lead list pricing page](/pricing).",
     ],
   },
   filters: {
@@ -7980,7 +7982,7 @@ rolePages.push({
       ["Medical Director", "Leads clinical care at a practice or surgery center", "You sell to the person who sets clinical standards"],
     ],
     closing:
-      "Tell us which subspecialties count and whether owners and medical directors should be included. Every contact is reached at a business email; we never include personal emails. Surgeons and practice owners can come from one order with two title rules.",
+      "Tell us which subspecialties count and whether owners and medical directors should be included. Every contact is reached at a business email; we never include personal emails. Surgeons and practice owners can come from one order with two title rules. For eye exams and optical stores see the [optometrist email list](/lists/optometrists-email-list).",
   },
   count: {
     heading: "How many ophthalmologist contacts can you get?",
@@ -9894,7 +9896,7 @@ rolePages.push({
         ["Hearing instrument specialists", "Fit and service devices", "Whether to include them"],
         ["Practice managers", "Run clinic operations", "Clinic size"],
       ],
-      close: ["Many owners are also practicing audiologists, so tell us how to label them. You can add clinic type, location and size to any role."],
+      close: ["Many owners are also practicing audiologists, so tell us how to label them. You can add clinic type, location and size to any role.", "Selling to eye care practices too? See the [optometrist email list](/lists/optometrists-email-list)."],
     },
   ],
   useCasesTable: {
@@ -10167,7 +10169,7 @@ rolePages.push({
       ["Director of Facilities, Plant Operations Manager", "Runs buildings and equipment", "You sell maintenance, energy or building services"],
     ],
     closing:
-      "Tell us which departments count. One order can hold several departments, each labeled, so you can write one message per department.",
+      "Tell us which departments count. One order can hold several departments, each labeled, so you can write one message per department. For care management teams see the [social worker mailing list](/lists/social-workers-email-list).",
   },
   count: {
     heading: "How many hospital contacts can you get?",
@@ -14570,7 +14572,7 @@ rolePages.push({
       ["Fleet Service Manager", "Runs repairs for business and delivery fleets", "You sell fleet services or want fleet work for the shop"],
     ],
     closing:
-      "Tell us which roles you want and how senior people should be. Technicians are left out unless you ask. At owner run shops the owner is often the only listed contact, so we include them first.",
+      "Tell us which roles you want and how senior people should be. Technicians are left out unless you ask. At owner run shops the owner is often the only listed contact, so we include them first. Selling to dealerships as well? See the [auto dealers email list](/lists/auto-dealers-email-list).",
   },
   count: {
     heading: "How many auto repair shop contacts can you get?",
@@ -14681,7 +14683,7 @@ rolePages.push({
         ["Tire and service centers", "Tires, alignment and quick service", "Say whether franchise locations count"],
         ["Fleet repair", "Repairs for business, delivery and work vehicle fleets", "Brief as a separate rule if you want these shops"],
       ],
-      close: ["Dealership service departments are not repair shops and are left out unless you ask. A shop that lists several types is kept once."],
+      close: ["Dealership service departments are not repair shops and are left out unless you ask. A shop that lists several types is kept once.", "Selling to parts makers instead of garages? See the [automobile industry email list](/lists/automobile-industry-email-list)."],
     },
   ],
   serviceSchema: (() => {
