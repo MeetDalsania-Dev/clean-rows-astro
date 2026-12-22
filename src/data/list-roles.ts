@@ -2724,6 +2724,7 @@ rolePages.push({
       close: [
         "One practice can offer several specialties, so tell us how to treat those practices. You can add practice size, location and roles to any specialty.",
         "See also the [pediatric dentists email list](/lists/pediatric-dentists-email-list).",
+        "See also the [orthodontist email list](/lists/orthodontist-email-list).",
       ],
     },
   ],
@@ -3732,6 +3733,7 @@ rolePages.push({
         "See also the [gynecologists email list](/lists/gynecologists-email-list).",
         "See also the [urologists email list](/lists/urologists-email-list).",
         "See also the [pulmonologists email list](/lists/pulmonologists-email-list).",
+        "See also the [allergists immunologists email list](/lists/allergists-immunologists-email-list).",
       ],
     },
   ],
@@ -9276,7 +9278,10 @@ rolePages.push({
         ["Gynecologic oncology", "Cancers of the reproductive system", "Practice or hospital setting"],
         ["Pediatric oncology", "Cancer care for children", "Children's hospitals only or all settings"],
       ],
-      close: ["Some doctors list two subspecialties, so tell us how to treat them. You can add setting, location and size to any subspecialty."],
+      close: [
+        "Some doctors list two subspecialties, so tell us how to treat them. You can add setting, location and size to any subspecialty.",
+        "See also the [hematologists email list](/lists/hematologists-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -10006,6 +10011,8 @@ rolePages.push({
     ["Can I target health systems rather than single hospitals?", "Yes. Set ownership to health systems and we focus on system level leaders or on the hospitals inside the systems you name."],
     ["Do you include patient data?", "No. The hospitals email list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
     ["How much does a hospitals email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
+    ["What is a hospital decision makers email list?", "It is a file of the hospital leaders who approve spend, with names, exact titles, verified work emails and hospital details. Clean Rows builds it fresh to the roles you choose, from chief executives to purchasing directors."],
+    ["Can I mix several decision roles in one list?", "Yes. Brief every role you want in one order. Each person is a separate row with their own title, so you can write to each role differently."],
   ],
   closing: {
     heading: "Get a hospitals email list sample built to your brief",
@@ -12546,6 +12553,8 @@ rolePages.push({
     ["Can I reach corporate travel management companies?", "Yes. Set the travel focus to corporate and the company type to travel agencies or travel management companies. We check each company's website for its focus before adding contacts."],
     ["Do you include hotels in a travel list?", "Only if you ask. Hotels are usually a separate segment. The hotel email list covers owners and general managers. You can add them to one order as their own labeled group."],
     ["How much does a travel and tourism email list cost?", "Your travel and tourism email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
+    ["Can I get a travel agents email list?", "Yes. Name the agency types and roles you want and we research travel agency owners and advisors with verified business emails. 10,000 contacts cost $199, paid once."],
+    ["Do you include corporate travel managers?", "Yes, if you ask. Corporate travel management companies and in house travel managers can be added as a separate rule with their own titles."],
   ],
   closing: {
     heading: "Get a travel and tourism email list sample built to your brief",
@@ -12597,6 +12606,22 @@ rolePages.push({
         "One order can mix company types. Tell us how to label each one so you can split the file later.",
         "See also the [hospitality industry email list](/lists/hospitality-industry-email-list).",
       ],
+    },
+    {
+      at: "afterExtra",
+      id: "travel-agents",
+      kicker: "TRAVEL AGENTS",
+      heading: "Travel agents email list",
+      intro: "A travel agents email list from Clean Rows covers travel agency owners, managers and travel advisors, including corporate travel and luxury travel specialists. We build it fresh to the agency types, roles and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet file.",
+      columns: ["Agency type", "Who to ask for", "Brief note"],
+      rows: [
+        ["Independent leisure agencies", "Owner, travel advisor", "The widest group"],
+        ["Host agency members", "Independent travel advisors", "Only those with a verified business email"],
+        ["Corporate travel management companies", "Account director, travel manager", "Brief as a separate rule"],
+        ["Luxury and specialty agencies", "Owner, senior travel advisor", "Name the specialty, such as cruises or safaris"],
+        ["Agency groups and consortia", "Director of supplier relations", "Ask for partnership roles"],
+      ],
+      close: ["Many home based advisors have no public business email, so we keep only rows with a verified one."],
     },
   ],
   useCasesTable: {

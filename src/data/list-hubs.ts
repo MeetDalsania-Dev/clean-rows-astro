@@ -103,6 +103,9 @@ export const industryLists: HubCard[] = [
   ["/lists/property-managers-email-list", "Property managers email list", "Property managers, management company owners and maintenance leaders."],
   ["/lists/acupuncturist-email-list", "Acupuncturist email list", "Licensed acupuncturists, clinic owners and practice managers."],
   ["/lists/pulmonologists-email-list", "Pulmonologists email list", "Pulmonologists, practice owners and administrators."],
+  ["/lists/hematologists-email-list", "Hematologists email list", "Hematologists, hematologist oncologists and hematology leaders."],
+  ["/lists/allergists-immunologists-email-list", "Allergists immunologists email list", "Allergists and immunologists, practice owners and administrators."],
+  ["/lists/orthodontist-email-list", "Orthodontist email list", "Orthodontists, practice owners, office managers and treatment coordinators at orthodontic practices."],
 ];
 
 /** The hub a list page belongs to, for its breadcrumb. */
