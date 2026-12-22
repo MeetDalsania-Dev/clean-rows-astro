@@ -121,6 +121,11 @@ export const industryLists: HubCard[] = [
   ["/lists/auto-dealers-email-list", "Auto dealers email list", "Dealer principals, general managers and department managers."],
   ["/lists/optometrists-email-list", "Optometrist email list", "Optometrists, practice owners, opticians and optical managers."],
   ["/lists/pharmaceutical-industry-email-list", "Pharmaceutical industry email list", "Regulatory, clinical, quality and manufacturing leaders at drug makers."],
+  ["/lists/assisted-living-facilities-email-list", "Assisted living facilities email list", "Executive directors, care leaders and operators of assisted living communities."],
+  ["/lists/financial-services-email-list", "Financial services email list", "Compliance, operations and advisory leaders across finance sectors."],
+  ["/lists/call-centers-email-list", "Call center industry email list", "Contact center directors, workforce and quality managers."],
+  ["/lists/transportation-industry-email-list", "Transportation industry email list", "Owners, fleet managers and safety directors at carriers and operators."],
+  ["/lists/telecom-industry-email-list", "Telecom industry email list", "Network, operations and wholesale leaders at carriers and internet providers."],
 ];
 
 /** The hub a list page belongs to, for its breadcrumb. */

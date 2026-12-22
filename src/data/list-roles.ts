@@ -2607,7 +2607,10 @@ rolePages.push({
         ["Life and health", "Life, health and Medicare policies", "Whether brokers who only sell health count"],
         ["Employee benefits", "Group health and benefits for employers", "The size of employer clients you mean"],
       ],
-      close: ["One agency can write several lines, so tell us how to treat those agencies. You can add agency size, location and roles to any line."],
+      close: [
+        "One agency can write several lines, so tell us how to treat those agencies. You can add agency size, location and roles to any line.",
+        "Selling to carriers and other finance firms? See the [financial services email list](/lists/financial-services-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -2895,7 +2898,7 @@ rolePages.push({
       ["Safety Manager, Procurement Manager", "Owns safety programs or buying", "You sell safety training, PPE or supply contracts"],
     ],
     closing:
-      "Tell us which rows you want and whether field roles such as foremen count. We leave them out by default. An owner list and an estimator list can come from one order with two title rules.",
+      "Tell us which rows you want and whether field roles such as foremen count. We leave them out by default. An owner list and an estimator list can come from one order with two title rules. For fiber builders see the [telecom industry email list](/lists/telecom-industry-email-list).",
   },
   count: {
     heading: "How many construction company contacts can you get?",
@@ -3236,6 +3239,7 @@ rolePages.push({
       close: [
         "One organization can run several settings, so tell us how to treat it. You can add organization size, location and roles to any setting.",
         "For psychiatrists, psychologists, therapists and counselors see the [mental health professionals email list](/lists/mental-health-professionals-email-list).",
+        "For senior living communities see the [assisted living facilities email list](/lists/assisted-living-facilities-email-list).",
       ],
     },
   ],
@@ -3267,6 +3271,7 @@ rolePages.push({
         "[Social worker mailing list](/lists/social-workers-email-list)",
         "[Optometrist email list](/lists/optometrists-email-list)",
         "[Pharmacy directors email list](/lists/pharmacy-directors-email-list)",
+        "[Assisted living facilities email list](/lists/assisted-living-facilities-email-list)",
       ],
     },
   ],
@@ -3653,6 +3658,7 @@ rolePages.push({
         ["Clinics and practices", "Nurse Practitioners and Nurse Managers"],
         ["Home care and senior care", "Directors of Nursing"],
       ],
+      close: ["For resident care directors see the [assisted living facilities email list](/lists/assisted-living-facilities-email-list)."],
     },
     {
       at: "afterTitles",
@@ -4697,6 +4703,7 @@ rolePages.push({
       "Operations leadership shifts with company headcount. Larger companies often have both a COO and a VP of Operations, mid sized companies rely on a VP of Operations or Head of Operations and smaller firms hand daily operations to a Director of Operations.",
       "You can keep your brief focused on VPs of Operations or combine Heads of Operations and Directors of Operations in the same file. Selling to the executive suite or site level leaders as well? See the [COO email list](/lists/coo-email-list), [general managers email list](/lists/general-managers-email-list) and [VP of Sales email list](/lists/vp-of-sales-email-list).",
       "Package prices are on the [B2B lead list pricing page](/pricing). Or start with a free sample built to your brief.",
+      "For site and contact center directors see the [call center industry email list](/lists/call-centers-email-list).",
     ],
   },
   preview: {
@@ -5306,7 +5313,10 @@ rolePages.push({
         ["Downstream", "Refining and distribution", "Whether fuel distributors count"],
         ["Oilfield services", "Equipment, crews and services for operators", "The service types you mean"],
       ],
-      close: ["One company can work in several segments, so tell us how to treat it. You can add role, company size and location to any segment."],
+      close: [
+        "One company can work in several segments, so tell us how to treat it. You can add role, company size and location to any segment.",
+        "For tanker carriers see the [transportation industry email list](/lists/transportation-industry-email-list).",
+      ],
     },
   ],
   useCasesTable: {
@@ -6799,7 +6809,7 @@ rolePages.push({
       ["CIO, CTO, CISO, IT Director", "Owns core systems, digital banking and security", "You sell software, security or IT services that must connect to the core"],
     ],
     closing:
-      "Tell us which rows you want and whether branch staff below manager level count. We leave out tellers and loan officers unless you ask for them. A compliance list for community banks and a branch manager list for credit unions can come from one order with two title rules.",
+      "Tell us which rows you want and whether branch staff below manager level count. We leave out tellers and loan officers unless you ask for them. A compliance list for community banks and a branch manager list for credit unions can come from one order with two title rules. For wealth, lending and payment firms see the [financial services email list](/lists/financial-services-email-list).",
   },
   count: {
     heading: "How many banking contacts can you get?",
@@ -7651,7 +7661,7 @@ rolePages.push({
       ["Head of Security, [CISO](/lists/cso-email-list)", "Owns security tools, risk and audits", "You sell security software, audits or compliance services"],
     ],
     closing:
-      "Tell us which roles to include and how many people per company you want. Help desk staff, developers and technicians stay out unless you ask for them. One brief can ask for the IT Director at mid sized companies and the CIO at larger ones.",
+      "Tell us which roles to include and how many people per company you want. Help desk staff, developers and technicians stay out unless you ask for them. One brief can ask for the IT Director at mid sized companies and the CIO at larger ones. Selling to carriers and internet providers? See the [telecom industry email list](/lists/telecom-industry-email-list).",
   },
   count: {
     heading: "How many IT decision maker contacts can you get?",
@@ -7665,6 +7675,7 @@ rolePages.push({
       "Common industry choices for an IT brief are healthcare, financial services and insurance, manufacturing, retail and ecommerce, logistics, education and professional services such as law and accounting firms. Name the industries you sell into and leave out the ones you do not.",
       "Industry changes who decides. In healthcare and financial services, security and compliance leaders often hold a veto, so add the Head of Security to the brief. In manufacturing and logistics, infrastructure and operations systems matter more, so the Head of Infrastructure and the IT Director are the usual first contacts.",
       "Selling only to the top IT executive? See the [CIO email list](/lists/cio-email-list). Selling developer tools or engineering services? See the [CTO email list](/lists/cto-email-list). Selling AI tools? See the [AI and machine learning professionals email list](/lists/ai-machine-learning-professionals-email-list). Package details and prices are on the [B2B lead list pricing page](/pricing).",
+      "For contact centers see the [call center industry email list](/lists/call-centers-email-list).",
     ],
   },
   filters: {
@@ -12067,7 +12078,10 @@ rolePages.push({
         ["Parts suppliers", "Sales, purchasing and operations leaders", "Which parts they supply"],
         ["Flight schools", "Owners and chief flight instructors", "Whether to include them"],
       ],
-      close: ["One order can mix company types. Tell us how to label each one so you can split the file later."],
+      close: [
+        "One order can mix company types. Tell us how to label each one so you can split the file later.",
+        "For trucking, rail and ports see the [transportation industry email list](/lists/transportation-industry-email-list).",
+      ],
     },
   ],
   useCasesTable: {
