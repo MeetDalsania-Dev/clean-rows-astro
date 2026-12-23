@@ -1,0 +1,258 @@
+---
+import Layout from "../layouts/EditorialLayout.astro";
+import Hero from "../components/editorial/Hero.astro";
+import FAQ from "../components/editorial/FAQ.astro";
+import Related from "../components/editorial/Related.astro";
+import Contact from "../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "Which email finder has the largest free plan?",
+    "Prospeo, Clay, Datagma and People Data Labs each show 100 free credits or records a month. They do not buy the same thing. Clay blocks phone enrichment on the free plan and People Data Labs hides contact data.",
+  ],
+  [
+    "Do free email finder plans need a credit card?",
+    "18 of the 37 tools say no card is needed. Anymail Finder asks for a card on its trial. Swordfish places a temporary $5 hold.",
+  ],
+  [
+    "Can I export contacts on a free plan?",
+    "11 of the 37 tools confirm it, including Apollo, Lusha, Hunter, Kaspr and Prospeo. Six block or restrict exports. The rest do not say on the pricing page.",
+  ],
+  [
+    "Do free plans include phone numbers?",
+    "Many do, but a phone number costs more credits than an email. Lusha takes 5 credits a number and Prospeo takes 10. Adapt and Clay do not include phone numbers on the free plan.",
+  ],
+  [
+    "What is the difference between a free plan and a trial?",
+    "A free plan stays open and its credits usually renew. A trial ends after a set number of days. In this table 21 tools have a free plan and 7 offer a timed trial.",
+  ],
+  [
+    "How many contacts can I collect for free?",
+    "The median plan gives 50 credits a month, so about 50 emails if each one costs 1 credit. A list of 1,000 would take 20 months on one plan. Paid plans or a one time list suit larger campaigns.",
+  ],
+];
+
+const rows: [string, string, string, string, string, string, string, string, string][] = [
+  ["Apollo", "Renews monthly", "75 credits a month (900 a year, granted monthly)", "https://www.apollo.io/pricing", "Yes, 8 credits a number", "Yes, CSV", "not published", "Dialer. Capped at 2 sequences and basic filters", "Dec 2026"],
+  ["Lusha", "Renews monthly", "40 credits a month", "https://www.lusha.com/pricing/", "Yes, 5 credits a number", "Yes, CSV and CRM", "No", "Bulk and CSV enrichment, API, waterfall enrichment and CRM auto sync", "Dec 2026"],
+  ["Hunter", "Renews monthly", "50 credits a month", "https://hunter.io/pricing", "not published", "Yes, CSV", "not published", "Auto verification, lead enrichment, email account rotation and A/B testing", "Dec 2026"],
+  ["Snov.io", "Renews monthly", "50 credits a month, 100 recipients", "https://snov.io/pricing", "Yes, cost not published", "No", "not published", "Export, integrations, bulk search, bulk verification, teamwork, A/B testing, API and webhooks", "Dec 2026"],
+  ["Kaspr", "Renews monthly", "15 B2B email, 5 phone and 5 direct email credits a month", "https://www.kaspr.io/pricing", "Yes, 5 a month", "Yes, up to 100", "not published", "Kaspr on Sales Navigator and shared credits", "Dec 2026"],
+  ["LeadIQ", "Reset not published", "50 credits", "https://leadiq.com/pricing", "Yes, 10 credits a number", "Yes", "not published", "AI account prospecting and CSV file enrichment. Database search is limited", "Dec 2026"],
+  ["ContactOut", "Renews daily", "5 emails, 5 phones and 5 exports a day", "https://contactout.com/pricing", "Yes, 5 a day", "Yes, 5 a day", "not published", "Email campaigns, list builder and data enrichment", "Dec 2026"],
+  ["SignalHire", "Renews monthly", "5 credits a month, 10 with the extension", "https://www.signalhire.com/pricing", "Yes, in the same credit", "not published", "No", "not published", "Dec 2026"],
+  ["Prospeo", "Renews monthly", "100 credits a month", "https://prospeo.io/pricing", "Yes, 10 credits a number", "Yes, CSV, 25 rows at a time", "not published", "CSV enrichment, API, Google Sheets add on, CRM integration and some filters", "Dec 2026"],
+  ["Wiza", "Reset not published", "20 emails and 5 phone numbers", "https://wiza.co/pricing", "Yes, 5 numbers", "not published", "not published", "Team analytics and CRM integrations", "Dec 2026"],
+  ["Adapt", "Renews monthly", "25 email credits and 25 enrichment credits a month", "https://www.adapt.io/pricing", "No", "No", "No", "Phone credits and CSV export. Capped at 25 contacts a day", "Dec 2026"],
+  ["Clay", "Renews monthly", "100 data credits and 500 actions a month", "https://www.clay.com/pricing", "No", "not published", "No", "Phone enrichment, HTTP API, CRM sync and advanced search", "Dec 2026"],
+  ["Skrapp", "Reset not published", "50 credits", "https://skrapp.io/pricing", "not published", "No", "not published", "List exports, list saver, CRM sync and AI enrichment", "Dec 2026"],
+  ["GetProspect", "Renews monthly", "50 valid emails a month plus $1 of wallet credit once", "https://getprospect.com/pricing", "Yes, $0.12 a number from the wallet", "Yes, CSV and XLSX", "No", "not published", "Dec 2026"],
+  ["Tomba", "Renews monthly", "25 searches a month", "https://tomba.io/pricing", "Yes, 5 search credits a lookup", "not published", "No", "Verification credits. Capped at 5 requests a day and 10 results a domain", "Dec 2026"],
+  ["Enrow", "Renews monthly", "50 credits a month", "https://enrow.io/en/pricing", "Yes, 40 credits a number", "not published", "No", "not published", "Dec 2026"],
+  ["Surfe", "Renews monthly", "20 work emails and 5 mobile numbers a month, 400 searches", "https://www.surfe.com/pricing", "Yes, 5 a month", "No, Google Sheets export is on paid plans", "No", "Signals, CRM sync and Google Sheets export. API is limited", "Dec 2026"],
+  ["Datagma", "Renews monthly", "100 credits a month", "https://datagma.com/en/pricing", "Yes, 30 credits a number", "not published", "No", "not published", "Dec 2026"],
+  ["People Data Labs", "Renews monthly", "Up to 100 records a month", "https://www.peopledatalabs.com/pricing/person", "No, contact data is hidden", "No, CSV enrichment is on Pro", "not published", "Emails, phones and addresses are hidden. Premium fields", "Dec 2026"],
+  ["Minelead", "Renews monthly", "25 credits a month", "https://minelead.io/pricing/", "not published", "not published", "No", "Full results and campaigns", "Dec 2026"],
+  ["Persana", "Reset not published", "50 credits", "https://persana.ai/pricing", "Yes, 10 credits a number", "Yes, CSV", "not published", "Capped at 500 people or companies a search", "Dec 2026"],
+  ["RocketReach", "One time", "3 lookups", "https://rocketreach.co/pricing", "not published", "not published", "No", "not published", "Dec 2026"],
+  ["BookYourData", "One time", "10 credits", "https://www.bookyourdata.com/pricing", "Yes, in the same credit", "Yes, Excel or CRM", "No", "not published", "Dec 2026"],
+  ["Findymail", "One time", "10 credits", "https://www.findymail.com/pricing/", "Yes, 10 credits a number", "not published", "No", "not published", "Dec 2026"],
+  ["FullEnrich", "One time", "50 credits", "https://fullenrich.com/pricing", "Yes, 10 credits a number", "not published", "No", "not published", "Dec 2026"],
+  ["Dropcontact", "One time", "50 credits", "https://www.dropcontact.com/pricing", "not published", "not published", "not published", "not published", "Dec 2026"],
+  ["VoilaNorbert", "One time", "50 credits", "https://www.voilanorbert.com/pricing/", "not published", "not published", "not published", "not published", "Dec 2026"],
+  ["Icypeas", "One time", "50 credits", "https://www.icypeas.com/pricing", "Yes, 20 credits a number", "not published", "not published", "not published", "Dec 2026"],
+  ["BetterContact", "One time", "50 credits", "https://bettercontact.rocks/pricing/", "Yes, 10 credits a number", "not published", "No", "not published", "Dec 2026"],
+  ["AeroLeads", "One time", "10 credits", "https://aeroleads.com/pricing", "Yes, 5 credits on top of the contact", "not published", "No", "not published", "Dec 2026"],
+  ["UpLead", "Timed trial", "5 credits for 7 days", "https://www.uplead.com/pricing/", "Yes, in the same credit", "not published", "not published", "not published", "Dec 2026"],
+  ["Lead411", "Timed trial", "50 exports for 7 days", "https://www.lead411.com/pricing/", "Yes, direct numbers included", "Yes, up to 50", "not published", "not published", "Dec 2026"],
+  ["FindThatLead", "Timed trial", "50 email and 2 mobile credits for 7 days", "https://findthatlead.com/pricing", "Yes, 2 credits", "Restricted", "No", "Export is restricted", "Dec 2026"],
+  ["Anymail Finder", "Timed trial", "100 credits for 7 days", "https://anymailfinder.com/pricing", "not published", "not published", "Yes", "The trial is not offered with yearly billing", "Dec 2026"],
+  ["Datanyze", "Timed trial", "10 credits a month for 90 days", "https://www.datanyze.com/pricing", "Yes, in the same credit", "not published", "No", "Access to revealed contacts ends with the trial", "Dec 2026"],
+  ["Swordfish", "Timed trial", "10 credits for 7 days", "https://swordfish.ai/pricing", "Yes", "not published", "Yes, $5 temporary hold", "not published", "Dec 2026"],
+  ["Coresignal", "Timed trial", "2,000 credits for 7 days", "https://coresignal.com/pricing/", "not published", "not published", "not published", "not published", "Dec 2026"],
+];
+
+const datasetSchema = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  name: "Email Finder Free Plan Limits 2027: 37 B2B Data Tools",
+  description: "Email Finder Free Plan Limits 2027: free credits, exports, phone access, card and blocked features of 37 B2B data tools, checked 22 December 2026.",
+  url: "https://www.cleanrowsdata.com/email-finder-free-plan-limits",
+  dateModified: "2026-12-22",
+  temporalCoverage: "2026-12",
+  isAccessibleForFree: true,
+  creator: {
+    "@type": "Organization",
+    name: "Clean Rows",
+    url: "https://www.cleanrowsdata.com",
+  },
+  variableMeasured: ["Tool", "Free allowance", "Phone access", "Exports", "Card needed", "Blocked features"],
+};
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Email Finder Free Plan Limits 2027: 37 Tools Compared"
+  description="Email finder free plan limits for 37 B2B data tools: credits a month, exports, phone access, card needed and what is blocked. Checked in December 2026."
+  modified="2026-12-22"
+  label="Free Plan Limits"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[datasetSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Free Plan Limits"
+    title="Email Finder Free Plan Limits 2027: 37 B2B Data Tools"
+    description="Clean Rows builds 10,000 contacts for $199, paid once. If you only need a few contacts, a free plan may be enough. This page lists the email finder free plan limits of 37 B2B data tools so you can pick one that fits. Each limit comes from the tool's own pricing page, read on 22 December 2026. If the page does not state a limit, the table says not published."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the 37 tools"
+    secondaryHref="#limits-table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "free_plan_limits_2027.csv",
+      subline: "37 tools · checked 22 December 2026",
+      rows: [
+        { initials: "37", title: "37 tools" },
+        { initials: "50", title: "50 credits a month at the median" },
+        { initials: "18", title: "18 need no card" },
+      ],
+      chips: ["Checked 22 December 2026"],
+    }}
+    strip={[
+      { strong: "37 tools checked", sub: "Every allowance links to the tool’s own pricing page" },
+      { strong: "Exports checked", sub: "Shows which free plans let you export" },
+      { strong: "No card needed", sub: "18 of the 37 tools state no card is required" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="fpl-findings">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">KEY FINDINGS</p>
+        <h2 id="fpl-findings">Five findings</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><h3>21 of 37 tools have a free plan</h3><p>17 of them state that credits renew every month or every day. Four show a free number without a reset period. Another 9 give credits once and 7 offer a timed trial.</p></div></li>
+        <li><span>02</span><div><h3>The median free plan gives 50 credits a month</h3><p>This covers the 16 plans with a published monthly number. They range from 5 at SignalHire to 100 at Prospeo, Clay, Datagma and People Data Labs. At 50 credits a month, 1,000 emails would take 20 months.</p></div></li>
+        <li><span>03</span><div><h3>18 of 37 tools say no card is needed</h3><p>Two ask for one: Anymail Finder checks a card for its trial and Swordfish places a temporary $5 hold. The other 17 do not say on the pricing page.</p></div></li>
+        <li><span>04</span><div><h3>A monthly free plan gives 5 phone numbers at the median</h3><p>This covers 9 plans that publish a phone cost or allowance. The range runs from 1 number at Enrow to 10 at Prospeo. ContactOut works by the day and allows 5 phones a day.</p></div></li>
+        <li><span>05</span><div><h3>11 of 37 tools confirm exports on the free plan</h3><p>Six block or restrict them: Snov.io, Adapt, Skrapp, Surfe, People Data Labs and FindThatLead. The other 20 do not say on the pricing page.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section" id="limits-table" aria-labelledby="fpl-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FREE PLAN LIMITS</p>
+          <h2 id="fpl-table">Email finder free plan limits by tool</h2>
+        </div>
+        <p>Each free allowance links to the page it came from. Checked 22 December 2026.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="fpl-table-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Email finder free plan limits by tool" aria-describedby="fpl-table-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>37 B2B data tools compared on free allowance, phone access, exports, card requirement and blocked features, checked 22 December 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Type</th>
+              <th scope="col">Free allowance</th>
+              <th scope="col">Phone access</th>
+              <th scope="col">Exports</th>
+              <th scope="col">Card needed</th>
+              <th scope="col">Blocked or limited</th>
+              <th scope="col">Checked</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(([tool, type, allowance, url, phones, exports, card, blocked, checked]) => (
+              <tr>
+                <th scope="row">{tool}</th>
+                <td data-label="Type">{type}</td>
+                <td data-label="Free allowance"><a class="ed-inline" href={url} rel="noopener">{allowance}</a></td>
+                <td data-label="Phone access">{phones}</td>
+                <td data-label="Exports">{exports}</td>
+                <td data-label="Card needed">{card}</td>
+                <td data-label="Blocked or limited">{blocked}</td>
+                <td data-label="Checked">{checked}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="fpl-choose">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CHOOSING A PLAN</p>
+        <h2 id="fpl-choose">How to choose a free plan</h2>
+      </div>
+      <div class="ed-two-lists ed-one-list">
+        <ul>
+          <li>For steady small use, pick a plan that renews every month.</li>
+          <li>For calling, check the credits a phone number costs. A plan with 100 credits returns 10 numbers when each one costs 10.</li>
+          <li>For a CRM or spreadsheet, check exports first. A free plan without exports means copying each contact by hand.</li>
+          <li>For one test, a one time credit pack is enough.</li>
+          <li>For a full campaign, compare paid plans in the <a class="ed-inline" href="/b2b-data-pricing">B2B data pricing index</a>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="fpl-method">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">METHOD</p>
+        <h2 id="fpl-method">Method</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>We opened the public pricing page of each tool on 22 December 2026.</li>
+            <li>Credits a month is counted only when the page says the allowance renews monthly. Apollo gives 900 credits a year granted monthly, which is 75 a month.</li>
+            <li>Phone numbers a month is the free allowance divided by the published phone cost, rounded down.</li>
+            <li>Card needed is taken from the pricing page only. We did not open accounts.</li>
+            <li>Ten rows were picked at random and checked a second time. Every fix is listed in the raw data sheet.</li>
+          </ul>
+        </div>
+        <p><strong>Date checked:</strong> 22 December 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="fpl-cite">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CITE</p>
+        <h2 id="fpl-cite">Cite this page</h2>
+      </div>
+      <div>
+        <p>Copy this line to credit the data:</p>
+        <p><strong id="cite-free-limits">Clean Rows, Email Finder Free Plan Limits 2027: 37 tools checked on 22 December 2026. https://www.cleanrowsdata.com/email-finder-free-plan-limits</strong></p>
+        <div class="section-cta">
+          <button type="button" class="button cta-secondary" data-copy-cite="cite-free-limits" data-copy-status="cite-free-status" aria-label="Copy citation line">Copy citation</button>
+          <span id="cite-free-status" role="status" aria-live="polite" class="ed-note"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="Questions and answers" items={faqs} />
+
+  <Related tint items={[["/b2b-data-pricing", "B2B data pricing index", "47 B2B data providers checked 22 December 2026."], ["/cold-email-tool-pricing", "Cold email tool pricing", "18 sending and 12 verification tools compared."], ["/compare/apollo-alternatives", "Apollo alternatives", "Six platforms plus Clean Rows, side by side."], ["/compare/b2b-data-providers", "B2B data providers", "Eight providers by price model and published price."]]} />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

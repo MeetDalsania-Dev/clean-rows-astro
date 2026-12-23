@@ -1,0 +1,296 @@
+---
+import Layout from "../layouts/EditorialLayout.astro";
+import Hero from "../components/editorial/Hero.astro";
+import FAQ from "../components/editorial/FAQ.astro";
+import Related from "../components/editorial/Related.astro";
+import Contact from "../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does a cold email tool cost?",
+    "Entry plans in this table start at $5.99 a month at Mailmeteor. Many sending tools start between $29 and $69 a month. The better measure is cost per 1,000 emails, which is $6.50 at the median.",
+  ],
+  [
+    "Which cold email tools have no email limit?",
+    "Reply.io, GMass and Snov.io show unlimited emails on the entry plan. Each has another limit: active contacts at Reply.io, the Gmail account limit at GMass and 5,000 recipients a month at Snov.io.",
+  ],
+  [
+    "How much does email verification cost?",
+    "Checking 10,000 emails once costs between $14 and $129 at the 11 tools that publish the price. The median is $4.99 per 1,000. Small packs often cost more for each check.",
+  ],
+  [
+    "Do cold email tools charge for each inbox?",
+    "11 of the 18 sending tools include unlimited inboxes on the entry plan. Mailshake, Mailmeteor and Hunter set a number. Yesware, Manyreach and PlusVibe do not publish one on the pricing page.",
+  ],
+  [
+    "Is there a free cold email tool?",
+    "Mailmeteor has a free plan with 50 emails a day. Yesware, Snov.io and Hunter also have free plans with small limits. Several others offer a trial of 7 or 14 days.",
+  ],
+  [
+    "Does the tool price include contacts?",
+    "Usually the contact list is separate. Some plans add a small number of lead credits. Clean Rows builds the list itself: 10,000 contacts for $199, checked with two verification tools and reviewed by a person.",
+  ],
+];
+
+const sendingRows: [string, string, string, string, string, string, string, string, string][] = [
+  ["Instantly", "Growth", "$47 a month", "https://instantly.ai/pricing", "5,000 emails a month, 1,000 contacts", "Unlimited", "$9.40", "not published", "Dec 2026"],
+  ["Smartlead", "Base", "$39 a month billed monthly, $32 billed yearly", "https://www.smartlead.ai/pricing", "6,000 emails a month, 2,000 contacts", "Unlimited", "$6.50", "Free trial, no card", "Dec 2026"],
+  ["Lemlist", "Email", "$69 a month billed monthly, $55 billed yearly", "https://www.lemlist.com/pricing", "50,000 emails a month", "Unlimited", "$1.38", "Free trial, length not published", "Dec 2026"],
+  ["Woodpecker", "Email", "$39 a month", "https://woodpecker.co/pricing/", "5,000 emails a month", "Unlimited", "$7.80", "14 day trial, no card", "Dec 2026"],
+  ["Saleshandy", "Starter", "$41 a month billed monthly, $34 billed yearly", "https://www.saleshandy.com/pricing/", "6,000 emails a month, 2,000 active prospects", "Unlimited", "$6.83", "7 day trial", "Dec 2026"],
+  ["Mailshake", "Starter", "$29 a month billed monthly, $25 billed yearly", "https://mailshake.com/pricing/", "1,500 emails a month", "1", "$19.33", "No free trial", "Dec 2026"],
+  ["QuickMail", "Starter", "$49 a month", "https://quickmail.com/pricing", "5,000 emails a month, 1,000 contacts", "Unlimited", "$9.80", "14 day trial", "Dec 2026"],
+  ["Reply.io", "Email Volume", "$49 per user a month billed yearly", "https://reply.io/pricing/", "Unlimited emails, 1,000 active contacts a month", "Unlimited", "not published", "Free sign up, limits not published", "Dec 2026"],
+  ["GMass", "Standard", "$29.95 a month billed monthly, $20 billed yearly", "https://www.gmass.co/pricing", "Unlimited emails, subject to the Gmail account limit", "1 Gmail account, rotation starts on Professional", "not published", "Free trial, no card", "Dec 2026"],
+  ["Mailmeteor", "Starter", "$5.99 per user a month", "https://mailmeteor.com/pricing", "5,000 emails a month, 250 a day", "1", "$1.20", "Free plan, 50 emails a day", "Dec 2026"],
+  ["Yesware", "Pro", "$19 per seat a month", "https://www.yesware.com/plans-and-pricing", "20 campaign recipients a month", "not published", "not published", "Free plan, 10 campaign recipients a month", "Dec 2026"],
+  ["Klenty", "Starter", "$50 a month billed yearly", "https://www.klenty.com/email-outreach/pricing/", "75,000 emails and 15,000 contacts", "Unlimited for 1 domain", "$0.67", "14 day trial", "Dec 2026"],
+  ["SmartReach", "Email Outreach Basic", "$29 a month", "https://smartreach.io/pricing/solutions/email_outreach/", "10,000 emails a month, 1,000 active prospects", "Unlimited", "$2.90", "Free trial, length not published", "Dec 2026"],
+  ["Manyreach", "Pay as you go", "$199 for 100,000 credits", "https://www.manyreach.com/pricing", "1 credit sends 1 campaign email", "not published", "$1.99", "250 free credits", "Dec 2026"],
+  ["PlusVibe", "Personal", "$37 a month billed monthly, $30.80 billed yearly", "https://plusvibe.ai/plans", "25,000 emails a month, 30,000 active leads", "not published", "$1.48", "14 day trial, no card", "Dec 2026"],
+  ["Salesforge", "Pro", "$48 a month", "https://www.salesforge.ai/pricing", "5,000 emails a month", "Unlimited", "$9.60", "14 day trial on Growth", "Dec 2026"],
+  ["Snov.io", "Starter", "$49 a month billed monthly, $36.75 billed yearly", "https://snov.io/pricing", "Unlimited emails to 5,000 recipients a month", "Unlimited", "not published", "Free plan, 100 recipients a month", "Dec 2026"],
+  ["Hunter", "Starter", "$49 a month billed monthly, $34 billed yearly", "https://hunter.io/pricing", "2,500 recipients a sequence, monthly email cap not published", "3", "not published", "Free plan, 500 recipients a sequence", "Dec 2026"],
+];
+
+const verifyRows: [string, string, string, string, string, string, string][] = [
+  ["ZeroBounce", "$39 for 2,000 credits", "https://www.zerobounce.net/pricing", "$129", "$12.90", "100 checks a month", "Dec 2026"],
+  ["NeverBounce", "$8 for 1,000 credits", "https://www.neverbounce.com/pricing", "not published", "not published", "Free start, amount not published", "Dec 2026"],
+  ["MillionVerifier", "$39 for 10,000 credits", "https://www.millionverifier.com/", "$39", "$3.90", "100 credits once", "Dec 2026"],
+  ["Bouncer", "$8 for 1,000 credits", "https://www.usebouncer.com/pricing/", "$60", "$6.00", "100 credits once", "Dec 2026"],
+  ["Kickbox", "$5 for 500 credits", "https://kickbox.com/pricing/", "$70", "$7.00", "100 checks once", "Dec 2026"],
+  ["EmailListVerify", "$5 for 1,000 credits", "https://emaillistverify.com/pricing", "$27", "$2.70", "not published", "Dec 2026"],
+  ["DeBounce", "$15 for 5,000 credits", "https://debounce.com/pricing/", "$25", "$2.50", "100 credits once", "Dec 2026"],
+  ["Clearout", "$40 for 5,000 credits", "https://clearout.io/pricing/", "$65", "$6.50", "100 credits once", "Dec 2026"],
+  ["Emailable", "$38 for 5,000 credits", "https://emailable.com/pricing/", "$60", "$6.00", "250 credits once", "Dec 2026"],
+  ["MyEmailVerifier", "$4 for 1,000 credits", "https://myemailverifier.com/pricing", "$15", "$1.50", "100 credits a day", "Dec 2026"],
+  ["Truelist", "$1.40 per 1,000 up to 10,000", "https://truelist.io/pricing", "$14", "$1.40", "100 checks once", "Dec 2026"],
+  ["Verifalia", "$7.90 for 1,000 credits", "https://verifalia.com/pricing", "$49.90", "$4.99", "Free plan with daily credits, amount not published", "Dec 2026"],
+];
+
+const datasetSchema = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  name: "Cold Email Tool Pricing 2027: 30 Sending and Verification Tools",
+  description: "Cold Email Tool Pricing 2027: entry price, sending limit, inboxes and cost per 1,000 emails for 18 sending and 12 verification tools, checked 22 December 2026.",
+  url: "https://www.cleanrowsdata.com/cold-email-tool-pricing",
+  dateModified: "2026-12-22",
+  temporalCoverage: "2026-12",
+  isAccessibleForFree: true,
+  creator: {
+    "@type": "Organization",
+    name: "Clean Rows",
+    url: "https://www.cleanrowsdata.com",
+  },
+  variableMeasured: ["Tool", "Entry price", "Sending limit", "Inboxes", "Cost per 1,000 emails", "Cost per 1,000 checks"],
+};
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Cold Email Tool Pricing 2027: 30 Tools and Their Limits"
+  description="Cold email tool pricing for 18 sending and 12 verification tools: entry price, monthly limit, inboxes and cost per 1,000 emails. Checked December 2026."
+  modified="2026-12-22"
+  label="Cold Email Tool Pricing"
+  faqs={faqs}
+  crumb={crumb}
+  extraSchema={[datasetSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Cold Email Tool Pricing"
+    title="Cold Email Tool Pricing 2027: 30 Sending and Verification Tools"
+    description="A cold email campaign needs three things: a list, a verification tool and a sending tool. Clean Rows covers the list with 10,000 contacts for $199, paid once. This page covers cold email tool pricing for the other two: 18 sending tools and 12 verification tools. Each price comes from the tool's own page, read on 22 December 2026. If a page does not show a value, the table says not published."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See sending tools"
+    secondaryHref="#sending-table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "cold_email_pricing_2027.csv",
+      subline: "30 tools · checked 22 December 2026",
+      rows: [
+        { initials: "30", title: "30 tools" },
+        { initials: "$6.5", title: "$6.50 per 1,000 emails at the median" },
+        { initials: "$4.9", title: "$4.99 per 1,000 checks at the median" },
+      ],
+      chips: ["Checked 22 December 2026"],
+    }}
+    strip={[
+      { strong: "18 sending tools", sub: "Entry price, limit, inboxes and cost per 1,000 emails" },
+      { strong: "12 verification tools", sub: "One time price for 10,000 checks side by side" },
+      { strong: "Checked 22 Dec 2026", sub: "Every figure links to the seller’s own pricing page" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="cet-findings">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">KEY FINDINGS</p>
+        <h2 id="cet-findings">Five findings</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><h3>The median entry plan costs $6.50 per 1,000 emails</h3><p>This covers the 13 sending tools with a numeric monthly limit, used in full. The range runs from $0.67 at Klenty to $19.33 at Mailshake.</p></div></li>
+        <li><span>02</span><div><h3>The next plan up cuts the cost per email by 6 times</h3><p>That is the median of the 7 tools with a numeric limit on two plans. Instantly shows the widest gap: $9.40 per 1,000 on Growth and $0.86 on Hypergrowth, which is 11 times lower.</p></div></li>
+        <li><span>03</span><div><h3>11 of 18 sending tools include unlimited inboxes</h3><p>The limit is on emails or contacts instead. Klenty is counted here and allows unlimited mailboxes on one domain. Mailshake Starter includes 1 address and Hunter Starter includes 3.</p></div></li>
+        <li><span>04</span><div><h3>8 of 18 entry plans stop at 6,000 emails a month or fewer</h3><p>That is about 200 emails a day over 30 days. Count follow ups as well as first emails when you compare limits.</p></div></li>
+        <li><span>05</span><div><h3>Checking 10,000 emails costs between $14 and $129</h3><p>This is the price when bought once at the 11 verification tools that publish it. The median is $4.99 per 1,000. The highest price is 9 times the lowest.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section" id="sending-table" aria-labelledby="cet-sending">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SENDING TOOLS</p>
+          <h2 id="cet-sending">Cold email tool pricing: sending tools</h2>
+        </div>
+        <p>Each price links to the page it came from. Checked 22 December 2026.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cet-sending-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Cold email tool pricing: sending tools" aria-describedby="cet-sending-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>18 cold email sending tools compared on entry price, limits, inboxes and cost per 1,000 emails, checked 22 December 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Entry plan</th>
+              <th scope="col">Entry price</th>
+              <th scope="col">Sending limit</th>
+              <th scope="col">Inboxes</th>
+              <th scope="col">Cost per 1,000 emails</th>
+              <th scope="col">Free option</th>
+              <th scope="col">Checked</th>
+            </tr>
+          </thead>
+          <tbody>
+            {sendingRows.map(([tool, plan, priceText, url, limit, inboxes, per1k, freeOpt, checked]) => (
+              <tr>
+                <th scope="row">{tool}</th>
+                <td data-label="Entry plan">{plan}</td>
+                <td data-label="Entry price"><a class="ed-inline" href={url} rel="noopener">{priceText}</a></td>
+                <td data-label="Sending limit">{limit}</td>
+                <td data-label="Inboxes">{inboxes}</td>
+                <td data-label="Cost per 1,000 emails">{per1k}</td>
+                <td data-label="Free option">{freeOpt}</td>
+                <td data-label="Checked">{checked}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" id="verify-table" aria-labelledby="cet-verify">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">VERIFICATION TOOLS</p>
+          <h2 id="cet-verify">Email verification tool pricing</h2>
+        </div>
+        <p>Each price links to the page it came from. Checked 22 December 2026.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cet-verify-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Email verification tool pricing" aria-describedby="cet-verify-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <caption>12 email verification tools compared on smallest pack, 10,000 checks once and free allowance, checked 22 December 2026.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Smallest pack</th>
+              <th scope="col">10,000 checks bought once</th>
+              <th scope="col">Cost per 1,000 at 10,000</th>
+              <th scope="col">Free allowance</th>
+              <th scope="col">Checked</th>
+            </tr>
+          </thead>
+          <tbody>
+            {verifyRows.map(([tool, smallest, url, tenK, per1k, freeOpt, checked]) => (
+              <tr>
+                <th scope="row">{tool}</th>
+                <td data-label="Smallest pack"><a class="ed-inline" href={url} rel="noopener">{smallest}</a></td>
+                <td data-label="10,000 checks bought once">{tenK}</td>
+                <td data-label="Cost per 1,000 at 10,000">{per1k}</td>
+                <td data-label="Free allowance">{freeOpt}</td>
+                <td data-label="Checked">{checked}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cet-compare">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">COST CHECK</p>
+        <h2 id="cet-compare">How to compare the cost</h2>
+      </div>
+      <div class="ed-two-lists ed-one-list">
+        <ul>
+          <li>Start with the number of emails you send in a month, follow ups included.</li>
+          <li>Divide the plan price by the monthly limit, then multiply by 1,000.</li>
+          <li>Check the next plan. Paying more a month can cost less for each email.</li>
+          <li>Add verification if your list has not been checked yet.</li>
+          <li>Add inboxes and domains. Our post on <a class="ed-inline" href="/blog/cold-email-infrastructure-cost">cold email infrastructure cost</a> covers them.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cet-method">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">METHOD</p>
+        <h2 id="cet-method">Method</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>We opened the public pricing page of each tool on 22 December 2026.</li>
+            <li>Cost per 1,000 emails is the entry price divided by the monthly email limit, times 1,000. It assumes you use the full limit.</li>
+            <li>Tools without a numeric email limit show not published in that column.</li>
+            <li>The monthly billing price is used when the page shows one. Klenty and Reply.io show the entry price on yearly billing. Manyreach sells credits once.</li>
+            <li>GMass, Mailmeteor, Woodpecker and Verifalia show rupees to visitors in India. The table uses dollar prices.</li>
+            <li>Seasonal discount codes are not used in any figure.</li>
+            <li>Ten rows were picked at random and checked a second time. Every fix is listed in the raw data sheet.</li>
+          </ul>
+        </div>
+        <p><strong>Date checked:</strong> 22 December 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cet-cite">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CITE</p>
+        <h2 id="cet-cite">Cite this page</h2>
+      </div>
+      <div>
+        <p>Copy this line to credit the data:</p>
+        <p><strong id="cite-cold-email">Clean Rows, Cold Email Tool Pricing 2027: 30 tools checked on 22 December 2026. https://www.cleanrowsdata.com/cold-email-tool-pricing</strong></p>
+        <div class="section-cta">
+          <button type="button" class="button cta-secondary" data-copy-cite="cite-cold-email" data-copy-status="cite-cold-status" aria-label="Copy citation line">Copy citation</button>
+          <span id="cite-cold-status" role="status" aria-live="polite" class="ed-note"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Questions and answers" items={faqs} />
+
+  <Related items={[["/b2b-data-pricing", "B2B data pricing index", "47 B2B data providers checked 22 December 2026."], ["/email-finder-free-plan-limits", "Email finder free plan limits", "37 B2B data tools checked 22 December 2026."], ["/blog/cold-email-infrastructure-cost", "Cold email infrastructure cost", "Domains, inboxes and tools to budget."], ["/blog/cold-email-sending-limits-per-domain", "Sending limits per domain", "Safe daily volume and ramp rules."]]} />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

@@ -186,4 +186,18 @@
       message.textContent = 'Select and copy the email above to invite us.';
     }
   });
+
+  document.querySelectorAll('[data-copy-cite]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const target = document.getElementById(btn.getAttribute('data-copy-cite'));
+      const status = document.getElementById(btn.getAttribute('data-copy-status'));
+      if (!target) return;
+      try {
+        await navigator.clipboard.writeText(target.textContent.trim());
+        if (status) status.textContent = 'Citation copied.';
+      } catch {
+        if (status) status.textContent = 'Select and copy the citation line above.';
+      }
+    });
+  });
 })();
