@@ -2284,7 +2284,7 @@ rolePages.push({
     title: "Real estate agents email list",
     accent: "agents, brokers and brokerage owners",
     intro:
-      "A real estate agents email list from Clean Rows gives you agents, brokers, team leads and brokerage owners at the brokerages you choose, with verified business emails and brokerage details, plus LinkedIn URLs where found. We build it to the roles, residential or commercial focus, brokerage size and locations you set and deliver the file as a CSV or Google Sheet, with 10,000 contacts for $199 in 24 hours.",
+      "A real estate agents email list is a file of agents, brokers and brokerage owners with exact titles, verified business emails and brokerage details. Clean Rows builds yours fresh by role, property focus, brokerage size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet that is ready in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -2382,6 +2382,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Is a realtor email list the same as a real estate agent email list?", "Almost. Every Realtor is an agent or broker, but not every agent is a member of the association that owns the name. If membership matters to your offer, say so in the brief."],
+    ["Can I get real estate companies instead of single agents?", "Yes. Ask for one contact per brokerage, such as the owner or managing broker. This works better for software and services bought for a whole office."],
     ["What is a real estate agents email list?", "A real estate agents email list is a file of agents, brokers, team leads and brokerage owners with names, titles, verified business emails and brokerage details. Proptech, mortgage and title companies use it for outreach. Clean Rows builds each list fresh to the roles and markets you choose."],
     ["Can I target brokers and brokerage owners only?", "Yes. Ask for managing brokers and brokerage owners and we leave individual agents out. You can narrow further by brokerage size and market."],
     ["Can I get commercial real estate brokers?", "Yes. Choose commercial as the focus and we only include brokers whose title or brokerage lists commercial property. Residential agents are left out unless you add them."],
@@ -2406,6 +2408,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-re-roles", "kicker": "AGENT, REALTOR OR BROKER", "heading": "Realtor email list, agent list or broker list", "intro": "The titles sound alike but they buy different things.", "columns": ["Title", "What it means", "A good fit when you sell"], "rows": [["Real estate agent", "Licensed to help people buy and sell", "Lead tools, signs, photos or training"], ["Realtor", "An agent or broker who is a member of the National Association of Realtors", "The same offers as agents"], ["Broker", "Licensed to run a brokerage and supervise agents", "Software or services for the office"], ["Brokerage owner", "Owns the business", "Finance, recruiting or full office systems"], ["Property manager", "Runs rented buildings for owners", "Maintenance, tenant tools or insurance"]], "close": ["A mortgage broker is a different job. For lenders and loan officers see the [mortgage brokers email list](/lists/mortgage-brokers-email-list). For agents who sell policies see the [insurance agents email list](/lists/insurance-agents-email-list).", "For builders and developers see the [construction companies email list](/lists/construction-companies-email-list). For lawyers who handle closings see the [law firm email list](/lists/law-firms-email-list)."]},
     {
       at: "afterTitles",
       id: "role-brokerage-size",
@@ -2486,7 +2489,7 @@ rolePages.push({
     title: "Insurance agents email list",
     accent: "independent agents, producers and agency owners",
     intro:
-      "An insurance agents email list from Clean Rows gives you independent agents, agency owners, principals and producers at the agencies you choose, with verified business emails and agency details, plus LinkedIn URLs where found. We build it to the roles, lines of business, agency size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+      "An insurance agents email list is a file of agents, producers and agency owners with exact titles, verified business emails and agency details. Clean Rows builds yours fresh by line of business, agency size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet that is ready to use in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -2584,6 +2587,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get an insurance company email list?", "Yes, as its own brief. Name carriers as the company type and choose the departments, such as claims, underwriting or IT. Keep carriers and agencies in separate files because they buy in different ways."],
+    ["Can I get a list of insurance agency owners?", "Yes. Ask for Agency Owner, Principal or President as the only titles. We return one owner per agency unless you want partners too."],
     ["What is an insurance agents email list?", "An insurance agents email list is a file of independent agents, agency owners and producers with names, titles, verified business emails and agency details. Carriers, wholesalers and insurtech companies use it for outreach. Clean Rows builds each list fresh to the roles and lines of business you choose."],
     ["Can I target independent agents only?", "Yes. We include independent agencies by default and leave captive agents out unless you ask for them. You can narrow further by line of business and agency size."],
     ["Can I filter by line of business?", "Yes. Choose commercial lines, personal lines, life and health or benefits and we check each agency's own website for that work. Agencies that write several lines can be included or left out."],
@@ -2608,6 +2613,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-ins-kind", "kicker": "INSURANCE INDUSTRY LISTS", "heading": "Insurance industry email list: agents, agencies or carriers", "intro": "Insurance industry can mean three groups. Choose one so your message fits.", "columns": ["Group", "Who it includes", "Reach them when you sell"], "rows": [["Independent agents", "People who sell for several carriers", "Leads, quoting tools or training"], ["Captive agents", "People who sell for one carrier", "Local marketing or office services"], ["Agency owners", "The person who runs the agency", "Management systems, staffing or finance"], ["Brokers", "Advisers who act for the buyer", "Benefits, risk or claims services"], ["Carriers", "The insurance companies", "Data, software or claims services"]], "close": ["For banks that also sell insurance see the [banking industry email list](/lists/banking-email-list). For employers that buy benefits see the [HR directors email list](/lists/hr-director-email-list)."]},
     {
       at: "afterTitles",
       id: "role-agency-size",
@@ -3114,7 +3120,7 @@ rolePages.push({
     title: "Healthcare email list",
     accent: "clinics, hospitals and care providers",
     intro:
-      "A healthcare email list from Clean Rows gives you practice owners, administrators and operations and purchasing leaders at the clinics, hospitals and care providers you choose, with verified business emails and organization details, plus LinkedIn URLs where found. We build it to the roles, care settings, organization size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+      "A healthcare email list is a file of people who run clinics, hospitals and care providers, with exact titles, verified business emails and organization details. Clean Rows builds yours fresh by role, care setting, size and location. It holds work contacts only and no patient data. 10,000 contacts cost $199, paid once, in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -3212,6 +3218,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get telemedicine or medical billing companies?", "Yes. Name the company type and the roles you want, such as founder, CEO or head of operations. We research companies that offer that service and leave clinics out."],
+    ["Can I get a case management director list?", "Yes. Ask for Director of Case Management or Care Management Director at hospitals and health plans. Add social work leaders if discharge planning matters to your product."],
     ["What is a healthcare email list?", "A healthcare email list is a file of practice owners, administrators and operations and purchasing leaders at care providers with names, titles, verified business emails and organization details. Medical suppliers, health software and staffing companies use it for outreach. Clean Rows builds each healthcare email list fresh to the roles and care settings you choose."],
     ["Which care settings can I choose?", "You can choose clinics, group practices, hospitals, home care, senior care or outpatient centers. We check each organization's own website for the settings you name."],
     ["Does the healthcare email list include patient data?", "No. The list holds business contact data from public B2B sources only, such as names, titles, work emails and organization details. It never includes patient data or personal emails."],
@@ -3236,6 +3244,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-hc-which", "kicker": "CHOOSE THE RIGHT LIST", "heading": "Which healthcare list do you need?", "intro": "Healthcare is too wide for one message. Start with the buyer you have in mind.", "columns": ["You want to reach", "Order this list"], "rows": [["Hospital chief executives and administrators", "[Hospital CEO email list](/lists/hospital-ceo-email-list)"], ["Executives across health systems and provider groups", "[Healthcare executives email list](/lists/healthcare-executives-email-list)"], ["Doctors in every specialty", "[Physicians email list](/lists/physicians-email-list)"], ["Managers who run a practice", "[Medical office managers email list](/lists/medical-office-managers-email-list)"], ["Purchasing teams at hospitals", "[Hospital procurement email list](/lists/hospital-procurement-email-list)"], ["A mix of settings in one file", "This page, with each setting labeled"]], "close": ["Case managers, billing companies, telehealth providers and home care agencies can be briefed here by name."]},
     {
       at: "afterTitles",
       id: "role-health-size",
@@ -6490,7 +6499,7 @@ rolePages.push({
     title: "Hotel email list",
     accent: "independent and chain properties",
     intro:
-      "A hotel email list from Clean Rows gives you the general managers, directors of sales, revenue managers, owners and group executives at the hotels you target, with verified business emails, phone numbers and property details. We build it to your property types, sizes and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+      "A hotel email list is a file of the people who run and own hotels, with exact titles, verified business emails and property details. Clean Rows builds yours fresh by property type, size and location, from independent hotels to chains. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet file in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -6590,6 +6599,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Is a hotel contact database better than a list?", "A database suits teams that search every day. A list suits a campaign with a clear target, since it arrives ready to use. Clean Rows builds the list and there is nothing to log in to."],
+    ["Can I get email addresses of hotels instead of people?", "We research named people first because shared inboxes get many sales emails. If a small hotel lists only one public business address, tell us if you want to keep it or skip the hotel."],
     ["What is a hotel email list?", "A hotel email list is a file of hotel decision makers, such as general managers, directors of sales, revenue managers and owners, with verified business emails and property details. Hotel software companies, hospitality suppliers and event companies use it for outreach. Clean Rows builds each list fresh to the property types and locations you choose."],
     ["Can I target independent hotels only?", "Yes. Choose independent hotels in your brief and we leave out chain and franchise properties. You can add property size, property type and location to narrow it further."],
     ["Who should I contact at a hotel?", "Contact the general manager for anything used at the property and the director of sales for marketing, booking and event services. Contact the revenue manager for pricing and distribution tools. For chain hotels, add the management group, which often makes the decision."],
@@ -6604,6 +6615,9 @@ rolePages.push({
     body: "Send the property types, sizes, locations and hotel roles you want. We build a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to small hospitality businesses too? See the [small business email list](/lists/business-owners-email-list). Selling to food and drink makers? See the [food and beverage industry email list](/lists/food-and-beverage-email-list). Selling to marketing leaders at hotel groups? See the [marketing directors email list](/lists/marketing-director-email-list). Selling to travel agencies and tour operators? See the [travel and tourism email list](/lists/travel-and-tourism-email-list).",
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-hotel-own", "kicker": "OWNER, OPERATOR OR BRAND", "heading": "Email list of hotels: who runs the property", "intro": "One hotel can have an owner, a management company and a brand. Only one of them signs your contract.", "columns": ["Who", "Decides on", "Ask for"], "rows": [["Independent owner", "Everything at the property", "Owner, General Manager"], ["Management company", "Suppliers across the hotels it runs", "VP of Operations, Regional Director"], ["Brand", "Standards every hotel must follow", "Procurement or Brand Standards Director"], ["On site team", "Daily purchases within a budget", "General Manager, Chief Engineer, Executive Housekeeper"]], "close": ["Selling food and drink? See the [restaurant email list](/lists/restaurant-email-list). Selling to general managers in more industries? See the [general managers email list](/lists/general-managers-email-list).", "For operations leaders at management companies see the [VP of Operations email list](/lists/vp-of-operations-email-list)."]},
+  ],
   serviceSchema: serviceSchema(
     "Hotel email list",
     "Hotel email lists built fresh to the buyer's brief by property type, independent or chain, property size and location from public B2B sources. Emails checked with two verification tools and every hotel email list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -12063,7 +12077,7 @@ rolePages.push({
     title: "Aviation industry email list",
     accent: "airlines, airports and MRO shops",
     intro:
-      "An aviation industry email list from Clean Rows gives you the operations, maintenance, procurement and executive leaders at the airlines, airports, maintenance shops and aviation suppliers you choose. You set the company types and roles. We research each contact fresh for your order. Each row has a verified business email and company details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+      "An aviation industry email list is a file of leaders at airlines, airports, maintenance shops and aviation suppliers, with exact titles, verified business emails and company details. Clean Rows builds yours fresh by company type, role and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet file in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -12161,6 +12175,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get an aviation and aerospace email list in one order?", "Yes. Brief both sides and we label each company by type. You can then write one message for operators and another for makers."],
+    ["Is an aviation industry mailing list made of postal addresses?", "Ours is not. You get work emails, exact titles and company details, with the company HQ phone where one is public. Company location is on every row."],
     ["What is an aviation industry email list?", "An aviation industry email list is a file of leaders at airlines, airports, maintenance shops and aviation suppliers with names, titles, verified business emails and company details. Parts, software and services companies use it for outreach. Clean Rows builds each aviation industry email list fresh to the company types and roles you choose."],
     ["Can I target maintenance shops only?", "Yes. Set the company type to MRO shops and the roles to maintenance and quality leaders. We leave airlines and airports out unless you add them."],
     ["Do you include pilots and crew?", "Only when they hold a leadership title, such as chief pilot or director of flight operations. The list is built for B2B outreach to people who buy or approve purchases."],
@@ -12185,6 +12201,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-av-aero", "kicker": "AVIATION AND AEROSPACE", "heading": "Aviation and aerospace email list: which side do you sell to?", "intro": "Aviation companies fly and service aircraft. Aerospace companies design and build them. Name the side in your brief.", "columns": ["Company type", "Side", "Titles to ask for"], "rows": [["Airlines and charter operators", "Aviation", "VP of Flight Operations, Director of Maintenance"], ["Airports and ground handlers", "Aviation", "Airport Manager, Ground Operations Manager"], ["Repair and overhaul shops", "Aviation", "General Manager, Quality Manager"], ["Aircraft and engine makers", "Aerospace", "Supply Chain Director, Engineering Manager"], ["Parts makers", "Aerospace", "Owner, Sales Director, Purchasing Manager"]], "close": ["Selling to parts makers in other industries too? See the [manufacturing industry email list](/lists/manufacturing-email-list). Selling to travel companies? See the [travel and tourism email list](/lists/travel-and-tourism-email-list).", "For fuel suppliers see the [oil and gas email list](/lists/oil-and-gas-email-list). For operations leaders in every industry see the [VP of Operations email list](/lists/vp-of-operations-email-list)."]},
     {
       at: "afterTitles",
       id: "role-aviation-offer",

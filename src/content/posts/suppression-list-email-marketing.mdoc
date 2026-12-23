@@ -6,9 +6,19 @@ description: >-
   What is a suppression list in email marketing? A list of addresses you must
   never email again: opt outs, bounces and complaints. How to build and use one.
 publishedDate: 2026-12-03
+updatedDate: 2026-12-23
 author: meet-dalsania
 category: data-quality
 faqs:
+  - question: Is a suppression list needed under the GDPR?
+    answer: >-
+      In practice, yes. When someone objects to marketing you must stop, so you need a record of who objected. Keep only what you need to recognize that person, such as the email address.
+  - question: Do tools such as Mailchimp keep a suppression list for me?
+    answer: >-
+      Most email tools keep one for opt outs and bounces inside your account. It does not follow you when you switch tools. Export it and load it into the new tool before your first send.
+  - question: What does email suppression mean?
+    answer: >-
+      Email suppression means leaving an address out of a send on purpose. An opt out is permanent. Current clients may be left out of one campaign only.
   - question: What is a suppression list in email marketing?
     answer: >-
       A suppression list is a list of email addresses you must not send to,
@@ -38,7 +48,7 @@ faqs:
       such as by subscribing through your form. Hard bounces can be retested
       after a long time, but keep complaints suppressed.
 ---
-What is a suppression list in email marketing? It is a list of email addresses you must not send to, whatever other list they appear on. A suppression list usually holds four kinds of address: people who opted out, addresses that hard bounced, people who reported your email as spam and anyone who asked for their data to be removed. Before every send, you check the send list against the suppression list and remove any match. It is the one list in email marketing that only ever grows.
+A suppression list in email marketing is a list of addresses you must not email, even if they appear on another list. It holds people who opted out, addresses that hard bounced, people who marked you as spam and anyone who asked for removal. Your sending tool checks every campaign against it and skips the matches.
 
 {% takeaways %}
 - A suppression list blocks addresses from every send, not just one campaign.
@@ -75,6 +85,20 @@ Soft bounces, such as a full mailbox, usually do not belong on the list straight
 {% callout type="note" title="Suppress the address, not just the contact" %}
 Store the email address itself, in lowercase, rather than a contact record ID. A person can appear in different tools with different IDs, but the address is the same everywhere.
 {% /callout %}
+
+## Suppression list, unsubscribe list and block list
+
+The three names get mixed up. This is how they differ.
+
+| List | What goes on it | Who adds the address |
+| --- | --- | --- |
+| Suppression list | Every address you must not email, for any reason | You, your tool and the reader |
+| Unsubscribe list | People who clicked opt out | The reader |
+| Bounce list | Addresses that do not exist | Your sending tool |
+| Block list | Senders or domains that mailbox providers do not trust | An outside organization |
+| Do not contact list | People and companies you choose to leave alone, such as clients | You |
+
+An unsubscribe list is one part of a suppression list. Send your do not contact list with every order when you [buy a B2B email list](/blog/buy-b2b-email-list), so those people are left out before delivery. Our [cold email checker](/tools/cold-email-checker) helps with the email itself.
 
 ## What the law says about opt outs
 
