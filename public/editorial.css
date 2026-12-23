@@ -3101,3 +3101,13 @@ html:has(body.editorial) {
   padding-block: 11px;
   margin-block: -11px;
 }
+
+/* Space between a table or list block and the text that follows it */
+.editorial .ed-table-scroll + .ed-two-lists,
+.editorial .ed-table-scroll + .ed-subhead,
+.editorial .ed-table-scroll + p,
+.editorial .ed-two-lists + p,
+.editorial .ed-two-lists + .ed-table-scroll,
+.editorial .ed-sources ul + p {
+  margin-top: 28px;
+}
