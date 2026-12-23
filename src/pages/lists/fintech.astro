@@ -5,6 +5,7 @@ import { INDUSTRY_HUB } from "../../data/list-hubs";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 const subsectors = [
   {
     name: "Payments",
@@ -38,6 +39,18 @@ const subsectors = [
   },
 ];
 const faqs = [
+  [
+    "Is a fintech directory the same as a fintech email list?",
+    "No. A directory lists companies and often a website. An email list names the person to contact, with title and verified business email. Use a directory to pick companies and send us the names if you want contacts for them.",
+  ],
+  [
+    "How much does a fintech companies email list cost?",
+    "10,000 contacts cost $199 at Clean Rows, paid once with no seats. 50,000 cost $799. You can ask for a free sample built to your subsectors first.",
+  ],
+  [
+    "Can I get fintech vendors and banks in one order?",
+    "Yes, as two labeled groups. Fintechs build financial products while banks use many of them. A separate message for each group works better.",
+  ],
   [
     "What is a fintech contact list?",
     "A fintech contact list is a B2B prospect list of decision makers at financial technology companies, defined by subsector, company size and location, with business emails and company details, plus LinkedIn profiles where found.",
@@ -86,7 +99,7 @@ const faqs = [
     kicker={INDUSTRY_HUB[1]}
     title="Fintech companies email list, built by subsector"
     accent="Companies first. Then contacts."
-    description="Selling to fintech companies? We build a custom list of fintech companies by subsector (payments, lending, banking software, insurtech, crypto infrastructure) and add verified contacts for founders, partnerships and sales leaders. One time price, no seats, CSV delivery. This is B2B prospecting data, not customer support for fintech apps."
+    description="A fintech companies email list is a file of decision makers at financial technology companies, with exact titles, verified business emails and company details. Clean Rows builds yours fresh by subsector, company size and location, from payments and lending to insurtech. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours."
     cta="Brief a fintech sample"
     secondary="Define your subsectors"
     secondaryHref="#approach"
@@ -131,6 +144,8 @@ const faqs = [
       </div>
     </div>
   </section>
+  <TableSection {...{"id": "fintech-contacts", "kicker": "CONTACTS BY COMPANY SIZE", "heading": "Fintech sector contacts: who to ask for by company size", "intro": "A ten person startup and a large payments firm share a label and little else. Set the size first.", "columns": ["Company size", "Who usually decides", "Ask for"], "rows": [["Under 20 staff", "The founders", "Founder, CEO, CTO"], ["20 to 100 staff", "Heads of each team", "Head of Growth, Head of Partnerships, [CTO](/lists/cto-email-list)"], ["100 to 500 staff", "Directors and VPs", "VP of Sales, Director of Risk, [CFO](/lists/cfo-email-list)"], ["Over 500 staff", "Department leaders with a purchasing team", "Chief Compliance Officer, Procurement Manager"]], "close": ["These are common patterns, so tell us if your buyer sits elsewhere. A fintech directory lists companies. This list gives you named people with work emails."]}} />
+
   <section class="ed-sample-path ed-steps-band" aria-labelledby="fintech-order">
     <div class="ed-wrap">
       <p id="fintech-order" class="ed-kicker">COMPANIES BEFORE CONTACTS</p>

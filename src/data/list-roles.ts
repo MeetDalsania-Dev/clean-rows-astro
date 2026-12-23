@@ -993,9 +993,9 @@ rolePages.push({
   key: "cfo",
   slug: "cfo-email-list",
   meta: {
-    title: "CFO Email List: 10,000 Contacts for $199 | Clean Rows",
+    title: "CFO Email List and VP of Finance Contacts | Clean Rows",
     description:
-      "Buy a CFO email list built to your ICP: CFOs, VPs of Finance and finance directors. A chief financial officer email list at $199 per 10,000, paid once.",
+      "Buy a CFO email list built to your ICP: chief financial officers, VPs of Finance and finance directors by industry and size. 10,000 for $199, paid once.",
     label: "CFO email list",
     serviceName: "CFO email list",
     audience: "B2B teams selling to finance leaders",
@@ -1004,7 +1004,7 @@ rolePages.push({
     title: "CFO email list",
     accent: "built fresh to your ICP",
     intro:
-      "A CFO email list is a file of finance leaders, such as CFOs, VPs of Finance and Finance Directors, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
+      "A CFO email list is a file of finance leaders with exact titles, verified business emails and company details. Clean Rows builds yours fresh by industry, company size and location and can add VPs of Finance, finance directors and controllers to the same file. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -1086,6 +1086,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I buy a VP of Finance email list on its own?", "Yes. Brief VP of Finance as the only title and we leave CFOs out. You can also ask for VPs of Finance only at companies that have no CFO."],
+    ["What does a VP of Finance do that a CFO does not?", "A VP of Finance usually runs planning, reporting and the finance team day to day. The CFO sets strategy and answers to the CEO and the board. For software used by the team the VP of Finance is often the better first contact."],
+    ["Can I include chief accounting officers?", "Yes. Add Chief Accounting Officer or VP of Accounting to the title map. These roles sit mostly at larger companies, so set a higher company size for them."],
     ["What is a CFO email list?", "A CFO email list is a file of finance leaders, such as CFOs, VPs of Finance and Finance Directors, with verified business emails, titles and company details. Finance software companies, advisers and agencies use it to reach the people who own budgets and spending decisions. Clean Rows builds each CFO email list fresh to the buyer's ICP."],
     ["How much does a CFO email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time, which is $19.90 per 1,000. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
     ["How many CFOs will my list have?", "That depends on your ICP. We build every CFO email list fresh rather than selling one fixed file."],
@@ -1133,6 +1136,9 @@ rolePages.push({
       "Credits and finished lists are different products, so compare what you receive as well as the price.",
     ],
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-vp-finance", "kicker": "VP OF FINANCE LIST", "heading": "VP of Finance email list or CFO list: which one to order", "intro": "Many mid sized companies have a VP of Finance or a finance director and no CFO. Use company size to pick the title.", "columns": ["Company size", "Senior finance title you usually find", "What to put in the brief"], "rows": [["Under 50 staff", "Owner, Controller or outsourced CFO", "Owner plus Controller"], ["50 to 200 staff", "Finance Director, Controller or VP of Finance", "All three titles, one contact per company"], ["200 to 1,000 staff", "CFO or VP of Finance", "Both titles, CFO first"], ["Over 1,000 staff", "CFO with several VPs of Finance", "CFO, VP of Finance and Treasurer as separate rows"]], "close": ["These are common patterns, not fixed rules, so we check the title at each company. Selling to accounting firms instead of finance teams? See the [accountants email list](/lists/accountants-email-list). Selling to hospitals? See the [hospital CFO email list](/lists/hospital-cfo-email-list).", "For finance leaders inside banks see the [banking industry email list](/lists/banking-email-list)."]},
+  ],
   serviceSchema: serviceSchema(
     "CFO email list",
     "CFO email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every CFO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -5983,7 +5989,7 @@ rolePages.push({
     title: "Manufacturing industry email list",
     accent: "plant, operations and procurement leaders",
     intro:
-      "A manufacturing industry email list from Clean Rows gives you the plant managers, operations directors, procurement and supply chain heads and owners at the manufacturers you target, with verified business emails, phone numbers and company details. We research it to your sub sectors and company sizes and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+      "A manufacturing industry email list is a file of owners, plant managers, operations directors and purchasing leaders at manufacturers, with verified business emails and company details. Clean Rows builds yours fresh by sub sector, company size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet file in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -6081,6 +6087,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a manufacturing directors and managers list?", "Yes. Name the departments and we match directors and managers in each one. Each row shows the exact title, so you can split the file by level."],
+    ["Can you build a list for packaging or printing companies?", "Yes. Name the sub sector, such as packaging, printing or machinery. We research companies in that sub sector only and note the industry on every row."],
+    ["Can I get the CEO of each manufacturing company?", "Yes. Ask for the CEO, president or owner as one contact per company. At smaller manufacturers the owner is often the buyer too."],
     ["What is a manufacturing industry email list?", "A manufacturing industry email list is a file of decision makers at manufacturers, such as plant managers, operations directors, procurement heads and owners, with verified business emails and company details. Equipment suppliers, software vendors and logistics firms use it for outreach. Clean Rows builds each list fresh to the sub sectors and company sizes you choose."],
     ["Can you split a manufacturing email list by sub sector?", "Yes. We recommend it. Name the sub sectors you sell to (such as food and beverage or metal fabrication) and we check each company's website to confirm what it makes. You can also leave out sub sectors you do not serve."],
     ["Do you separate manufacturers from distributors?", "Yes. Industry codes often mix producers with wholesalers and resellers, so a person checks whether each company makes products itself. Tell us if you want distributors included as a separate group."],
@@ -6121,6 +6130,9 @@ rolePages.push({
     ],
     close: "Send those answers with company size and locations, then check the free sample before you pay. If the delivered list misses the agreed brief, we rebuild it free or refund you.",
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-mfg-directors", "kicker": "DIRECTORS AND MANAGERS", "heading": "Manufacturing directors email list: titles by department", "intro": "Plants split decisions across departments. Ask for the one that will use or pay for your product.", "columns": ["Department", "Titles to ask for", "Usually decides on"], "rows": [["Production", "Director of Manufacturing, Production Manager", "Machines, tooling and line software"], ["Plant", "Plant Manager, Facility Manager", "Site services, energy and maintenance contracts"], ["Quality", "Quality Director, Quality Control Manager", "Inspection tools and test services"], ["Supply chain", "Supply Chain Director, Logistics Manager", "Freight, storage and planning software"], ["Maintenance", "Maintenance Manager, Reliability Engineer", "Parts, sensors and repair services"]], "close": ["Selling to food plants? See the [food and beverage industry email list](/lists/food-and-beverage-email-list). Selling to makers of medical products? See the [medical device manufacturers email list](/lists/medical-device-manufacturers-email-list).", "For one leader per plant see the [general managers email list](/lists/general-managers-email-list). For the builders who buy from these plants see the [construction companies email list](/lists/construction-companies-email-list)."]},
+  ],
   serviceSchema: serviceSchema(
     "Manufacturing industry email list",
     "Manufacturing industry email lists built fresh to the buyer's brief by sub sector, company size and location from public B2B sources. Emails checked with two verification tools and every manufacturing industry email list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -7670,7 +7682,7 @@ rolePages.push({
     title: "IT decision makers email list",
     accent: "the whole IT buying group",
     intro:
-      "An IT decision makers email list from Clean Rows gives you the CIOs, CTOs, VPs of IT, IT Directors, IT Managers and the heads of infrastructure and security at the companies you target, with verified business emails, phone numbers and company details. We research it to your industries, company sizes and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+      "An IT decision makers email list is a file of the people who choose and approve technology: CIOs, CTOs, VPs of IT, IT directors and security leaders. Each row has an exact title, a verified business email and company details. Clean Rows builds yours fresh to your ICP. 10,000 contacts cost $199, paid once, in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -7771,6 +7783,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a mailing list of IT directors?", "Yes. Brief IT Director as the only title or add IT Managers for smaller companies. Every row shows the exact title and company size."],
+    ["Is a decision makers email list only for IT?", "No. The same service covers finance, HR, operations and marketing leaders. Name the department in your brief and we set the title map for it."],
+    ["How many IT contacts should I ask for per company?", "Two or three is a sensible start for mid sized companies: one leader, one technical owner and one budget holder. Ask for one per company if your message is the same for all of them."],
     ["What is an IT decision makers email list?", "An IT decision makers email list is a file of the people who approve and shape IT purchases, such as CIOs, CTOs, VPs of IT, IT Directors and heads of infrastructure and security, with verified business emails and company details. Vendors of software, security and IT services use it to reach the whole buying group. Clean Rows builds each list fresh to your brief."],
     ["Which roles count as IT decision makers?", "The roles that approve, evaluate or can block an IT purchase: CIO, CTO, VP of IT, IT Director, IT Manager, Head of Infrastructure and Head of Security. You choose which ones go in your file and we match the titles to your brief before research starts."],
     ["Is this different from the CIO email list?", "Yes. The CIO email list focuses on the top IT executive, while this list covers the whole IT buying group at each company. Use the CIO list for executive outreach and this list when several people take part in the decision."],
@@ -7783,6 +7798,9 @@ rolePages.push({
     body: "Send the IT roles, industries, company size and locations you want. A free sample built to that brief arrives within 24 hours. No card, no call and no signup.",
     crossLink: "Need only the most senior IT leader at each company? See the [CIO email list](/lists/cio-email-list). Selling to product and engineering teams? See the [CTO email list](/lists/cto-email-list). Selling to data leaders? See the [CDO email list](/lists/cdo-email-list).",
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-itdm-sell", "kicker": "PICK BY WHAT YOU SELL", "heading": "Which IT decision maker to contact by product", "intro": "More than one person takes part in an IT purchase. Start with the one who feels the problem.", "columns": ["You sell", "Start with", "Copy or add"], "rows": [["Managed IT services", "IT Director or IT Manager", "[CFO](/lists/cfo-email-list) at smaller companies"], ["Security tools", "Head of Security, CISO", "CIO for budget"], ["Cloud and hosting", "Head of Infrastructure", "[CTO](/lists/cto-email-list) at software companies"], ["Business software", "CIO or VP of IT", "The head of the team that will use it"], ["Hardware and telecom", "IT Manager, Procurement Manager", "IT Director for contracts"]], "close": ["Selling only to the top IT job? Order the [CIO email list](/lists/cio-email-list). It is the same order with one title rule.", "For leaders who own process and tools see the [VP of Operations email list](/lists/vp-of-operations-email-list)."]},
+  ],
   serviceSchema: serviceSchema(
     "IT decision makers email list",
     "IT decision maker email lists built fresh to the buyer's brief by role, industry, company size and location from public B2B sources. Emails checked with two verification tools and every IT decision makers email list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -10421,7 +10439,7 @@ rolePages.push({
     title: "Hospital procurement email list",
     accent: "purchasing, supply chain and materials",
     intro:
-      "A hospital procurement email list from Clean Rows gives you the purchasing directors, supply chain leaders, materials managers and value analysis leads at the hospitals and health systems you choose. These are the people who run the buying process for products and services. Each row has a verified business email and hospital details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+      "A hospital procurement email list is a file of the people who buy for hospitals: supply chain VPs, purchasing directors, materials managers and value analysis leads. Each row has an exact title, a verified business email and hospital details. Clean Rows builds yours fresh to your brief. 10,000 contacts cost $199, paid once, in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -10519,6 +10537,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["How do I find the email address of a hospital procurement VP?", "Start with the hospital or health system leadership page to get the name and title. Then verify the business email with a checking tool before you write. Clean Rows does this for a whole list of hospitals at once."],
+    ["Do hospitals buy through group purchasing organizations?", "Many do. A group purchasing organization agrees prices for its members, while each hospital still chooses which products to use. Purchasing directors and value analysis leads remain the people to convince."],
+    ["Can I get purchasing and procurement contacts outside hospitals?", "Yes, as a separate brief. Name the industries and the purchasing titles you want. Keep hospital buyers in their own file, since their buying steps differ."],
     ["What is a hospital procurement email list?", "A hospital procurement email list is a file of hospital purchasing, supply chain and materials management leaders with names, titles, verified business emails and hospital details. Supply, device and services companies use it for outreach. Clean Rows builds each hospital procurement email list fresh to the roles and hospital types you choose."],
     ["Do you include value analysis committee members?", "Yes, where a hospital lists a value analysis role in public sources. Ask for value analysis coordinators and managers as their own title rule."],
     ["Can I reach health system supply chain leaders only?", "Yes. Set ownership to health systems and the level to supply chain executives. We leave single hospital buyers out."],
@@ -10542,6 +10563,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-proc-vp", "kicker": "WHO SIGNS WHAT", "heading": "Hospital procurement VP, director or buyer: who to email", "intro": "Large health systems buy as a group. Single hospitals often buy on their own. Match the level to the size of your deal.", "columns": ["Level", "Title to ask for", "Email this person about"], "rows": [["System", "VP of Supply Chain, Chief Supply Chain Officer", "Contracts that cover every hospital in the system"], ["Hospital", "Director of Purchasing, Procurement Director", "Products used across one hospital"], ["Department", "Materials Manager, Operating Room Director", "Supplies one department runs through each week"], ["Review", "Value Analysis Manager", "Evidence for a new product before a trial"], ["Order desk", "Buyer, Purchasing Agent", "Quotes and repeat orders"]], "close": ["Send clinical proof to value analysis and price terms to purchasing. For surgery centers outside hospitals see the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list). For the executives above procurement see the [hospital CEO email list](/lists/hospital-ceo-email-list)."]},
     {
       at: "afterTitles",
       id: "role-proc-offer",
@@ -11387,9 +11409,9 @@ rolePages.push({
   key: "pediatricians",
   slug: "pediatricians-email-list",
   meta: {
-    title: "Pediatrician Email List: 10,000 for $199 | Clean Rows",
+    title: "Pediatrician Email List with Neonatologists | Clean Rows",
     description:
-      "Pediatrician email list built to your brief: general pediatricians, pediatric subspecialists and practice owners, with verified business emails.",
+      "Pediatrician email list built to your brief: general pediatricians, neonatologists and practice owners by setting and location. 10,000 contacts for $199.",
     label: "Pediatrician email list",
     serviceName: "Pediatrician email list",
     audience: "Pharma, vaccine, device, software and services companies selling to pediatric practices and children's hospitals",
@@ -11398,7 +11420,7 @@ rolePages.push({
     title: "Pediatrician email list",
     accent: "general pediatrics and subspecialists",
     intro:
-      "A pediatrician email list from Clean Rows gives you general pediatricians, pediatric subspecialists and pediatric practice owners at the practices, children's hospitals and clinics you choose. Teams that need a pediatricians email list for one subspecialty brief it the same way. Each row has a verified business email and practice details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+      "A pediatrician email list is a file of doctors who treat children, with exact titles, verified business emails and practice details. Clean Rows builds yours fresh by specialty, care setting and location, from general pediatricians to neonatologists and practice owners. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -11496,6 +11518,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I buy a neonatologist email list on its own?", "Yes. Brief neonatologists as the only specialty and add NICU directors if you want more contacts per hospital. We keep only rows with a verified business email."],
+    ["What is the difference between a pediatrician and a neonatologist?", "A pediatrician treats children from birth to the teenage years, often in a practice. A neonatologist treats newborns who are ill or born early, usually in a hospital unit. The two groups buy different products."],
+    ["Can I get a chief of pediatrics email list?", "Yes. Ask for Chief of Pediatrics or Chair of Pediatrics. These roles sit at hospitals and medical schools, so choose hospitals as the setting."],
     ["What is a pediatrician email list?", "A pediatrician email list is a file of pediatricians and pediatric practice leaders with names, titles, verified business emails and practice details. Pharma, device and practice services companies use it for outreach. Clean Rows builds each list fresh to the specialties and settings you choose."],
     ["Can I order pediatric subspecialists only?", "Yes. Name the subspecialties, such as pediatric cardiology or neonatology. We leave general pediatricians out."],
     ["Can I target independent pediatric practices?", "Yes. Set the care setting to private and group practices and we leave children's hospitals out. You can name groups to exclude as well."],
@@ -11519,6 +11544,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-neonatologists", "kicker": "NEONATOLOGIST LIST", "heading": "Neonatologist email list and newborn care contacts", "intro": "Newborn care is a small hospital based field. Choose the role before you brief it.", "columns": ["Role", "Where they work", "Ask for them when you sell"], "rows": [["Neonatologist", "Neonatal intensive care units", "Clinical products for newborns"], ["NICU Medical Director", "The same unit, with budget input", "Monitoring systems or unit software"], ["NICU Nurse Manager", "Nursing team and daily supplies", "Feeding, skin care and unit supplies"], ["Chief of Pediatrics", "The whole department", "Department wide programs or contracts"], ["Neonatal Nurse Practitioner", "Bedside care", "Training or clinical tools"]], "close": ["There are far fewer neonatologists than general pediatricians, so plan for a smaller list. For other advanced practice nurses see the [nurse practitioners email list](/lists/nurse-practitioners-email-list). For hospital buyers see the [hospital procurement email list](/lists/hospital-procurement-email-list)."]},
     {
       at: "afterTitles",
       id: "role-peds-setting",

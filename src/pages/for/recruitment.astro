@@ -4,7 +4,20 @@ import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 const faqs = [
+  [
+    "Can I get a list of companies with HR contact details?",
+    "Yes. Tell us the sector, size and region and we research companies that match. Each row has the company, the HR contact, the title and a verified business email. The company HQ phone is included where it is public.",
+  ],
+  [
+    "Can I get HR phone numbers of companies?",
+    "You get the company HQ phone where one is public and a mobile where one is found. We mark mobiles on the row. We do not promise a direct line for every HR contact.",
+  ],
+  [
+    "Is this list for job seekers?",
+    "No. It is built for agencies that sell recruitment services to employers. Job seekers will do better with the careers page of each company.",
+  ],
   [
     "Is this a candidate database?",
     "No. Clean Rows builds business development lists of employers and the people who hire for them. Candidate CVs and profiles for placement are not included.",
@@ -33,8 +46,8 @@ const faqs = [
 ---
 
 <Layout
-  title="HR Contact Lists for Recruitment Agencies | Clean Rows"
-  description="Win clients with employer lists by sector, size and region, with verified HR and hiring manager contacts. No candidate data. Built fresh, one time price."
+  title="HR Contact Details of Companies for Recruiters | Clean Rows"
+  description="HR contact details of companies for recruitment agencies: HR, talent and hiring managers by sector, size and region. No candidate data. 10,000 for $199."
   label="For recruitment"
   serviceName="Employer prospect lists for recruitment agencies"
   audience="Recruitment agencies prospecting for employer clients"
@@ -46,7 +59,7 @@ const faqs = [
     label="For recruitment agencies"
     title="Employer and HR contact lists for recruitment agencies"
     accent="Employers, not candidates."
-    description="Recruitment agencies use our lists to win new clients. Tell us the desk (sector, region, company size) and we build a list of employers with verified HR, talent acquisition and hiring manager contacts. One time price, CSV delivery and a free sample to check fit. We don't sell candidate data or clean your ATS."
+    description="Clean Rows builds lists of companies with HR contact details for recruitment agencies that want new clients. Each row names the HR, talent or hiring manager, with title, verified business email and company details. You set the sector, size and region. 10,000 contacts cost $199, paid once. No candidate data and no ATS cleaning."
     cta="Brief a desk sample"
     secondary="Check a contact’s relevance"
     secondaryHref="#approach"
@@ -120,6 +133,8 @@ const faqs = [
       </div>
     </div>
   </section>
+  <TableSection {...{"id": "recruitment-hr", "kicker": "HR CONTACTS BY COMPANY", "heading": "HR contact details of companies: who to ask for", "intro": "The right HR contact depends on company size. Small companies often have no HR team at all.", "columns": ["Company size", "Who handles hiring", "Ask for"], "rows": [["Under 50 staff", "Owner or office manager", "[Business owner](/lists/business-owners-email-list), Office Manager"], ["50 to 200 staff", "One HR person", "HR Manager"], ["200 to 1,000 staff", "HR plus a recruiter", "Talent Acquisition Manager, [HR Director](/lists/hr-director-email-list)"], ["Over 1,000 staff", "A hiring team for each division", "Head of Talent Acquisition, hiring manager by department"]], "close": ["Hiring managers often reply faster than HR because the empty seat is their problem. Ask for both when you have room. To sell to other agencies instead see the [recruiters email list](/lists/recruiters-email-list)."]}} />
+
   <section class="ed-section ed-tint" aria-labelledby="recruitment-roles">
     <div class="ed-wrap">
       <div class="ed-section-head">

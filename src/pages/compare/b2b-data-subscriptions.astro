@@ -4,11 +4,24 @@ import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import FeatureChart from "../../components/editorial/FeatureChart.astro";
 import PriceDrivers from "../../components/editorial/PriceDrivers.astro";
 const stateOfSales =
   "https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/";
 const faqs = [
+  [
+    "How is a B2B data subscription priced?",
+    "Most plans charge per seat, per credit or both. Larger platforms often give a quote instead of a public price. Add up seats, credits and contract length for a full year before you compare.",
+  ],
+  [
+    "Can I cancel a B2B data subscription early?",
+    "It depends on the contract. Monthly plans usually stop at the end of the month, while annual contracts often run to the end date. Ask for the cancellation and renewal terms in writing.",
+  ],
+  [
+    "What is the difference between a data subscription and a one time list?",
+    "A subscription gives you access to search for as long as you pay. A one time list is a file you receive once and keep. With a list you do not pay again until you need new contacts.",
+  ],
   [
     "What is a B2B data subscription?",
     "A B2B data subscription is software that gives your team access to a shared B2B contact database. Users search it, export or reveal contacts with credits and usually pay per seat or on an annual contract.",
@@ -47,7 +60,7 @@ const faqs = [
 <Layout
   title="B2B Data Subscription or Pay Per List? | Clean Rows"
   description="Do you need a B2B data subscription? Compare per seat data platforms with pay per list B2B data providers: pricing, commitment and when each one fits."
-  modified="2026-11-09"
+  modified="2026-12-23"
   label="Clean Rows vs B2B data subscriptions"
   faqs={faqs}
 >
@@ -55,7 +68,7 @@ const faqs = [
     label="Clean Rows vs B2B data subscriptions"
     title="B2B data subscription or pay per list?"
     accent="Clean Rows vs data platforms"
-    description="Clean Rows sells B2B lead lists one price per list with no subscription and no seats: 10,000 leads for $199 or 1,000 for $25, paid once and delivered as CSV or Google Sheet, with a free sample in 24 hours. A B2B data subscription gives your team a shared B2B contact database to search, usually priced per seat. Clean Rows researches one list to your brief and delivers the file, priced per list. Different tools for different jobs."
+    description="A B2B data subscription is a monthly or annual plan that lets your team search a contact database, usually priced per seat or per credit. It suits teams that prospect every day. If you run a few campaigns a year, paying per list can cost less. Clean Rows charges $199 for 10,000 contacts, paid once."
     cta="Compare side by side"
     href="#comparison"
     secondary="When a subscription fits better"
@@ -140,6 +153,8 @@ const faqs = [
       </div>
     </div>
   </section>
+  <TableSection {...{"id": "subs-terms", "kicker": "BEFORE YOU SIGN", "heading": "B2B data subscription terms to check before you sign", "intro": "The monthly price is only part of the cost. Read these terms on the order form.", "columns": ["Term", "Question to ask", "Why it matters"], "rows": [["Contract length", "Is it monthly or a year paid up front?", "A yearly plan costs the same in quiet months"], ["Credits", "Do unused credits expire?", "Expired credits raise the real price per contact"], ["Seats", "What does each extra user cost?", "A second user can double the bill"], ["Renewal", "How much notice do I need to give?", "Missing the date can lock in another year"], ["Export rights", "Can I keep the data after I cancel?", "Some plans limit use after the contract ends"]], "close": ["Compare plans side by side on [B2B data pricing](/b2b-data-pricing). To see every kind of seller read [where to buy B2B leads](/blog/where-to-buy-b2b-leads). Prefer no contract? See how [custom B2B lists](/services/custom-lists) work."]}} />
+
   <section class="ed-section" id="approach" aria-labelledby="who-searches">
     <div class="ed-wrap">
       <div class="ed-section-head">
