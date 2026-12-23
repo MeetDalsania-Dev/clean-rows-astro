@@ -1,0 +1,275 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does Data Axle cost?",
+    "Data Axle prints prices for Salesgenie: Basic from $99 a month, Pro at $149 a month and Team at $299. Other Data Axle data and services are priced by quote. The figures are on the [Salesgenie packages page](https://www.salesgenie.com/product/packages-overview/) (checked December 2026).",
+  ],
+  [
+    "Is Salesgenie part of Data Axle?",
+    "Yes. Salesgenie is a Data Axle product. Its older list site also moved to Salesgenie in January 2026.",
+  ],
+  [
+    "Is there a contract for Salesgenie?",
+    "Yes. The subscription lasts 12 months and is charged each month. After that it renews month to month and you can cancel at any time.",
+  ],
+  [
+    "Do Salesgenie plans include downloads?",
+    "Basic does not include exports. Pro and Team let you export with credits, which you can add at any time. The page does not show what a credit costs.",
+  ],
+  [
+    "Does Data Axle sell postal mailing lists?",
+    "Yes. Its site lists business and consumer mailing lists. Clean Rows does not sell postal data, so Data Axle is the better match for direct mail.",
+  ],
+  [
+    "When is a one time B2B list cheaper than Data Axle?",
+    "A one time list is cheaper when you need one file of business contacts and no yearly term. Clean Rows charges $199 for 10,000 contacts, paid once. Data Axle fits better for consumer data or weekly local lists.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Data Axle Pricing: Salesgenie Plans and Cost | Clean Rows"
+  description="Data Axle pricing explained: Salesgenie Basic, Pro and Team plans, what credits are for, what a year costs and when a one time B2B list costs less."
+  modified="2026-12-23"
+  label="Data Axle pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="Data Axle pricing"
+    title="Data Axle pricing: Salesgenie plans, credits and yearly cost"
+    description="Data Axle pricing is public for one product, Salesgenie: Basic starts at $99 a month, Pro is $149 a month and Team is $299, all from the [Salesgenie packages page](https://www.salesgenie.com/product/packages-overview/) (checked December 2026). Other Data Axle services are quoted. If you need one B2B list rather than a 12 month plan, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See Salesgenie plans"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="da-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SALESGENIE PLANS</p>
+          <h2 id="da-plans">Data Axle pricing for Salesgenie</h2>
+        </div>
+        <p>Data Axle owns Salesgenie. Its older list site <a class="ed-inline" href="https://www.dataaxleusa.com/" rel="noopener">says it moved to Salesgenie</a> in January 2026, so Salesgenie is where small and mid size buyers now see prices.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="da-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Data Axle pricing for Salesgenie" aria-describedby="da-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Price (checked December 2026)</th>
+              <th scope="col">User licenses</th>
+              <th scope="col">Exports</th>
+              <th scope="col">Email addresses</th>
+              <th scope="col">Email and direct mail sending</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Basic</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.salesgenie.com/product/packages-overview/" rel="noopener">Starting at $99 a month</a></td>
+              <td data-label="User licenses">1</td>
+              <td data-label="Exports">Not included</td>
+              <td data-label="Email addresses">Not included</td>
+              <td data-label="Email and direct mail sending">Not included</td>
+            </tr>
+            <tr>
+              <th scope="row">Pro</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.salesgenie.com/product/packages-overview/" rel="noopener">$149 a month</a></td>
+              <td data-label="User licenses">1</td>
+              <td data-label="Exports">Use credits</td>
+              <td data-label="Email addresses">Use credits</td>
+              <td data-label="Email and direct mail sending">Included</td>
+            </tr>
+            <tr>
+              <th scope="row">Team</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.salesgenie.com/product/packages-overview/" rel="noopener">$299</a></td>
+              <td data-label="User licenses">5 included</td>
+              <td data-label="Exports">Use credits</td>
+              <td data-label="Email addresses">Use credits</td>
+              <td data-label="Email and direct mail sending">Included</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Basic is for viewing only: it has no exports and no email addresses. If you want a list to take away, start from Pro. The Team card prints $299 without a billing period beside it. Buyer intent is <a class="ed-inline" href="https://www.salesgenie.com/product/packages-overview/" rel="noopener">an add on at $50 a month</a> on each plan. Quotes can also vary with users, credits and the databases you add.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="da-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT RULES</p>
+          <h2 id="da-credits">What Data Axle credits buy</h2>
+        </div>
+        <p>You can view prospects inside Salesgenie without credits. Credits are for taking data out on Pro and Team.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="da-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What Data Axle credits buy" aria-describedby="da-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Action</th>
+              <th scope="col">Credits (checked December 2026)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">View business and consumer records in the app</th><td data-label="Credits"><a class="ed-inline" href="https://www.salesgenie.com/product/packages-overview/" rel="noopener">Unlimited views</a></td></tr>
+            <tr><th scope="row">Export records</th><td data-label="Credits"><a class="ed-inline" href="https://www.salesgenie.com/product/packages-overview/" rel="noopener">Uses credits on Pro and Team; not on Basic</a></td></tr>
+            <tr><th scope="row">Get email addresses</th><td data-label="Credits"><a class="ed-inline" href="https://www.salesgenie.com/product/packages-overview/" rel="noopener">Uses credits on Pro and Team; not on Basic</a></td></tr>
+            <tr><th scope="row">Add more credits</th><td data-label="Credits"><a class="ed-inline" href="https://www.salesgenie.com/product/packages-overview/" rel="noopener">Any number, at any time</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">The page does not print the price of a credit or how many come with a plan. Ask for both, because a plan price without them does not tell you what 10,000 exported records cost.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="da-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="da-annual">What Data Axle costs in a year</h2>
+        </div>
+        <p>A Salesgenie subscription runs for 12 months, is charged every month and then renews month to month. These totals leave out credits.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="da-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What Data Axle costs in a year" aria-describedby="da-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">12 months</th>
+              <th scope="col">12 months with buyer intent</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Basic</th><td data-label="12 months">From $1,188</td><td data-label="12 months with buyer intent">From $1,788</td></tr>
+            <tr><th scope="row">Pro</th><td data-label="12 months">$1,788</td><td data-label="12 months with buyer intent">$2,388</td></tr>
+            <tr><th scope="row">Team, if $299 is monthly</th><td data-label="12 months">$3,588</td><td data-label="12 months with buyer intent">$4,188</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="da-suits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">GOOD FIT</p>
+        <h2 id="da-suits">Who Data Axle suits</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>Local and consumer businesses that sell to households as well as companies.</li>
+            <li>Teams that send postcards and letters, since Data Axle sells postal lists.</li>
+            <li>Buyers who want to browse records with no limit before they export.</li>
+            <li>Companies that want an advisor on the phone.</li>
+          </ul>
+        </div>
+        <p>Clean Rows does not cover those first two needs. We deliver business email, phone and LinkedIn data, never consumer records or postal addresses.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="da-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">PLAN OR LIST</p>
+        <h2 id="da-fit">When a one time list costs less than a 12 month plan</h2>
+        <p>A worked example: Pro is the first plan that lets you export. It costs $1,788 over its 12 month term before any export credits. That is close to the price of nine Clean Rows lists of 10,000 contacts at $199 each.</p>
+        <p>Clean Rows starts work when you order. We research companies and people from public B2B sources, check each business email with two verification tools and have a person review the result. Roughly 50 to 60 percent of rows carry a mobile, marked per row. Look at <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You sell to businesses and need work emails and job titles.</li>
+            <li>You want one file and no 12 month term.</li>
+            <li>You need to know the full price before you order.</li>
+            <li>You would export once and then stop using the platform.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Data Axle usually fits better when</h3>
+          <ul>
+            <li>You need consumer or postal data.</li>
+            <li>You build small local lists every week.</li>
+            <li>You want direct mail and email sending from the same supplier.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="Data Axle pricing FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="da-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="da-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Use the Salesgenie demo to see how many matches it shows for your market. Then send the same brief through the <a class="ed-inline" href="/free-sample">free sample form</a>. A sample of your own audience arrives within 24 hours with no card, call or signup.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="da-sources">
+    <div class="ed-wrap">
+      <h2 id="da-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.salesgenie.com/product/packages-overview/" rel="noopener">Salesgenie packages</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.dataaxleusa.com/" rel="noopener">Data Axle list site</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."], ["/lists/business-mailing-lists", "Business mailing lists", "Decision makers with verified work emails for email outreach; no postal addresses."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."]]} />
+</Layout>

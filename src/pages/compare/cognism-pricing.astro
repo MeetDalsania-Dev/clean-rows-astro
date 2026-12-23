@@ -1,0 +1,289 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does Cognism cost per year?",
+    "Cognism does not publish a yearly price. Standard, Pro and CRM Enrichment are all priced by quote, according to its [pricing page](https://www.cognism.com/pricing) (checked December 2026). The total depends on seats, credits and add ons.",
+  ],
+  [
+    "How many seats come with Cognism?",
+    "Both Standard and Pro include 5 seats. Ask what an extra seat costs if your team is larger.",
+  ],
+  [
+    "What does one Cognism credit buy?",
+    "One credit reveals one contact. Your team can keep using that record for the length of the contract. A second credit is used only if the contact changes jobs.",
+  ],
+  [
+    "What is the difference between Cognism Standard and Pro?",
+    "Standard covers contact and company data for daily prospecting. Pro adds intent data, on demand mobile verification and enhanced dashboards.",
+  ],
+  [
+    "Does Cognism have a free plan?",
+    "The pricing page does not show a free plan or a price for a trial (checked December 2026). You start with a demo. Ask for sample records in your own market.",
+  ],
+  [
+    "Is a one time list cheaper than Cognism?",
+    "For a single campaign it usually is, because there is no contract or seat fee. Clean Rows charges $199 for 10,000 contacts, paid once. Cognism makes more sense for a calling team that needs data all year.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Cognism Pricing: Standard, Pro and Credits | Clean Rows"
+  description="Cognism pricing explained: what Standard and Pro include, what one credit buys, how to work out the yearly cost and when a one time list costs less."
+  modified="2026-12-23"
+  label="Cognism pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="Cognism pricing"
+    title="Cognism pricing: what Standard and Pro include and how to price a year"
+    description="Cognism pricing is by quote. Its [pricing page](https://www.cognism.com/pricing) lists two packages for sales prospecting, Standard and Pro, with 5 seats included in each. It shows no amounts (checked December 2026). If you need one list for a campaign rather than a team contract, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See Cognism packages"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="cg-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PACKAGES AND SEATS</p>
+          <h2 id="cg-plans">Cognism pricing by package</h2>
+        </div>
+        <p>Cognism says its price depends on the product, your team setup and how you plan to use the platform. This is what the page does state.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cg-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Cognism pricing by package" aria-describedby="cg-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Package</th>
+              <th scope="col">Price (checked December 2026)</th>
+              <th scope="col">Seats</th>
+              <th scope="col">Credits</th>
+              <th scope="col">What is in it</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Standard</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">By quote</a></td>
+              <td data-label="Seats">5 included</td>
+              <td data-label="Credits">An allocation per seat; more can be bought</td>
+              <td data-label="What is in it">Contact and company data, CSV enrichment, MCP and API access, AI research</td>
+            </tr>
+            <tr>
+              <th scope="row">Pro</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">By quote</a></td>
+              <td data-label="Seats">5 included</td>
+              <td data-label="Credits">An allocation per seat; more can be bought</td>
+              <td data-label="What is in it">Standard plus premium mobile data, on demand mobile verification, buying intent and enhanced dashboards</td>
+            </tr>
+            <tr>
+              <th scope="row">CRM Enrichment</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">By quote</a></td>
+              <td data-label="Seats">Not stated</td>
+              <td data-label="Credits">Not stated</td>
+              <td data-label="What is in it">Bought alone or as an add on</td>
+            </tr>
+            <tr>
+              <th scope="row">Data as a Service</th>
+              <td data-label="Price"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">By quote</a></td>
+              <td data-label="Seats">Not stated</td>
+              <td data-label="Credits">Not stated</td>
+              <td data-label="What is in it">Priced on usage and delivery needs</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">The two packages carry the same seat count, so the choice between them is about intent data and mobile checks rather than team size.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cg-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT RULES</p>
+          <h2 id="cg-credits">What one Cognism credit buys</h2>
+        </div>
+        <p>One credit is used each time a contact record is revealed. The same credits work in the platform, in enrichment and through the API.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cg-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What one Cognism credit buys" aria-describedby="cg-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Action</th>
+              <th scope="col">Credits used (checked December 2026)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Reveal a contact for the first time</th>
+              <td data-label="Credits used"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">1 credit</a></td>
+            </tr>
+            <tr>
+              <th scope="row">View a contact the team already revealed</th>
+              <td data-label="Credits used"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">No charge for the length of the contract</a></td>
+            </tr>
+            <tr>
+              <th scope="row">The contact changes jobs and is revealed again</th>
+              <td data-label="Credits used"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">1 credit</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">The page does not say how many credits a seat includes. That figure decides your real cost per contact, so get it in writing.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cg-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">QUOTE CHECKLIST</p>
+          <h2 id="cg-annual">How to work out what Cognism costs in a year</h2>
+        </div>
+        <p>With no public price, build the yearly cost from the quote. Fill in this table on the call.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cg-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How to work out what Cognism costs in a year" aria-describedby="cg-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Line on the quote</th>
+              <th scope="col">What to ask</th>
+              <th scope="col">Why it matters</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Package fee</th><td data-label="What to ask">Is it for 5 seats and for 12 months?</td><td data-label="Why it matters">A smaller team still gets a 5 seat package</td></tr>
+            <tr><th scope="row">Extra seats</th><td data-label="What to ask">What does seat 6 cost?</td><td data-label="Why it matters">Growth during the year changes the total</td></tr>
+            <tr><th scope="row">Credits</th><td data-label="What to ask">How many per seat and do unused ones carry over?</td><td data-label="Why it matters">Sets the most contacts you can reveal</td></tr>
+            <tr><th scope="row">Extra credits</th><td data-label="What to ask">What is the price per block?</td><td data-label="Why it matters">Heavy months can add cost</td></tr>
+            <tr><th scope="row">Add ons</th><td data-label="What to ask">Is CRM Enrichment included?</td><td data-label="Why it matters">It is sold separately</td></tr>
+            <tr><th scope="row">Renewal</th><td data-label="What to ask">What notice ends the contract and can the price rise?</td><td data-label="Why it matters">Protects the second year</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Then divide the total by the contacts your team will reveal in a year. That gives a cost per contact you can set beside any other option.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cg-suits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">GOOD FIT</p>
+        <h2 id="cg-suits">Who Cognism suits</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>Teams of about five or more who call prospects every day.</li>
+            <li>Companies that want verified mobiles and intent topics in one contract.</li>
+            <li>Buyers with a compliance review who prefer a sales led setup.</li>
+            <li>CRM owners who want records enriched during the year.</li>
+          </ul>
+        </div>
+        <p>A solo founder or a one person sales team pays for a package sized for five.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cg-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">PLAN OR LIST</p>
+        <h2 id="cg-fit">When a one time list costs less than Cognism</h2>
+        <p>A worked example: 10,000 contacts use 10,000 Cognism credits on first reveal, whatever your quote says those credits cost. The same number of contacts from Clean Rows costs $199, paid once and shown on our site before you speak to anyone.</p>
+        <p>What arrives is a finished CSV or Google Sheet. We research the people for your brief, check every business email with two verification tools and have a person read through the file. Expect a mobile on roughly 50 to 60 percent of rows, each one marked. The columns are listed under <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the cost under <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>One or two people sell and five seats would sit empty.</li>
+            <li>You want a fixed price you can approve today.</li>
+            <li>The campaign needs one audience, not a year of lookups.</li>
+            <li>You already pay for a CRM and a dialer.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Cognism usually fits better when</h3>
+          <ul>
+            <li>Your callers need fresh mobiles checked on request.</li>
+            <li>Intent topics decide who gets called first.</li>
+            <li>Several people reveal contacts every day all year.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="Cognism pricing FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="cg-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="cg-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Ask Cognism for sample records in the demo and ask us for the same audience through the <a class="ed-inline" href="/free-sample">free sample form</a>. Ours arrives within 24 hours with no card, call or signup.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="cg-sources">
+    <div class="ed-wrap">
+      <h2 id="cg-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">Cognism pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/cognism-alternatives", "Cognism alternatives", "Quoted enterprise seats and pay per list compared."], ["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."]]} />
+</Layout>

@@ -1,0 +1,305 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does Hunter cost?",
+    "Hunter costs $49 a month for Starter, $149 for Growth and $299 for Scale when billed monthly. Yearly billing brings them to $34, $104 and $209 a month. All prices are on [Hunter’s pricing page](https://hunter.io/pricing) (checked December 2026).",
+  ],
+  [
+    "Is Hunter free?",
+    "Yes, there is a Free plan with 50 credits a month and one connected email account. It is enough to find up to 50 emails or verify up to 100.",
+  ],
+  [
+    "What does one Hunter credit buy?",
+    "One credit finds one email. Verifying an email uses half a credit. If a search finds nothing, no credit is used.",
+  ],
+  [
+    "Does Hunter charge per user?",
+    "No. All plans include unlimited team members (checked December 2026). Plans differ by credits, connected email accounts and recipients per sequence.",
+  ],
+  [
+    "Can I pay for Hunter for one month only?",
+    "Yes. You can subscribe monthly, use the credits and cancel. Yearly billing costs less per month but is paid upfront.",
+  ],
+  [
+    "Should I use Hunter or buy a list?",
+    "Use Hunter when you already know the companies and need emails. Buy a list when you want the companies, people, titles and contact details researched for you. Clean Rows charges $199 for 10,000 contacts, paid once.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Hunter Pricing: Plans, Credits and Yearly Cost | Clean Rows"
+  description="Hunter pricing explained: Free, Starter, Growth, Scale and Enterprise, what one credit buys, what a year costs and when a one time list costs less."
+  modified="2026-12-23"
+  label="Hunter pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="Hunter pricing"
+    title="Hunter pricing: every plan, what a credit buys and what a year costs"
+    description="Hunter pricing has five plans: Free at $0, Starter at $49 a month, Growth at $149 a month, Scale at $299 a month and Enterprise on a custom price, all from [Hunter’s pricing page](https://hunter.io/pricing) (checked December 2026). Paying yearly lowers those to $34, $104 and $209 a month. If you need one finished list rather than an email finder, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See Hunter plans"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="hu-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PLANS AND CREDITS</p>
+          <h2 id="hu-plans">Hunter pricing plans</h2>
+        </div>
+        <p>Hunter charges for credits, not seats. Every plan has unlimited team members.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="hu-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Hunter pricing plans" aria-describedby="hu-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Billed monthly (checked December 2026)</th>
+              <th scope="col">Billed yearly (checked December 2026)</th>
+              <th scope="col">Credits</th>
+              <th scope="col">Email accounts</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Free</th>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$0</a></td>
+              <td data-label="Billed yearly"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$0</a></td>
+              <td data-label="Credits">50 a month</td>
+              <td data-label="Email accounts">1</td>
+            </tr>
+            <tr>
+              <th scope="row">Starter</th>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$49 a month</a></td>
+              <td data-label="Billed yearly"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$34 a month, $408 a year</a></td>
+              <td data-label="Credits">2,000 a month or 24,000 a year</td>
+              <td data-label="Email accounts">3</td>
+            </tr>
+            <tr>
+              <th scope="row">Growth</th>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$149 a month</a></td>
+              <td data-label="Billed yearly"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$104 a month, $1,248 a year</a></td>
+              <td data-label="Credits">10,000 a month or 120,000 a year</td>
+              <td data-label="Email accounts">10</td>
+            </tr>
+            <tr>
+              <th scope="row">Scale</th>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$299 a month</a></td>
+              <td data-label="Billed yearly"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$209 a month, $2,508 a year</a></td>
+              <td data-label="Credits">25,000 a month or 300,000 a year</td>
+              <td data-label="Email accounts">20</td>
+            </tr>
+            <tr>
+              <th scope="row">Enterprise</th>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">Custom</a></td>
+              <td data-label="Billed yearly"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">Custom</a></td>
+              <td data-label="Credits">Custom</td>
+              <td data-label="Email accounts">Custom</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Campaign size is capped too: 500 recipients per sequence on Free, 2,500 on Starter, 5,000 on Growth and 15,000 on Scale. A separate Data Platform tab sells API only access.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="hu-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT RULES</p>
+          <h2 id="hu-credits">What one Hunter credit buys</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="hu-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What one Hunter credit buys" aria-describedby="hu-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Action</th>
+              <th scope="col">Credits used (checked December 2026)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Find one email with Email Finder, Domain Search or Bulk Email Finder</th><td data-label="Credits used"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">1 credit</a></td></tr>
+            <tr><th scope="row">Bulk Domain Search</th><td data-label="Credits used"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">1 credit for up to 10 emails</a></td></tr>
+            <tr><th scope="row">Verify one email</th><td data-label="Credits used"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">Half a credit</a></td></tr>
+            <tr><th scope="row">A search that finds nothing</th><td data-label="Credits used"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">No charge</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">So 2,000 Starter credits can find up to 2,000 emails or verify up to 4,000 that you already have.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="hu-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="hu-annual">What Hunter costs in a year</h2>
+        </div>
+        <p>Monthly totals are 12 payments. Yearly totals are printed on the page. Price per credit is the total divided by the credits.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="hu-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What Hunter costs in a year" aria-describedby="hu-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">12 monthly payments</th>
+              <th scope="col">Billed yearly</th>
+              <th scope="col">Yearly price per credit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Starter</th><td data-label="12 monthly payments">$588</td><td data-label="Billed yearly">$408</td><td data-label="Yearly price per credit">1.7 cents</td></tr>
+            <tr><th scope="row">Growth</th><td data-label="12 monthly payments">$1,788</td><td data-label="Billed yearly">$1,248</td><td data-label="Yearly price per credit">About 1 cent</td></tr>
+            <tr><th scope="row">Scale</th><td data-label="12 monthly payments">$3,588</td><td data-label="Billed yearly">$2,508</td><td data-label="Yearly price per credit">Under 1 cent</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">You can also take one month, use the credits and cancel.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="hu-suits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">GOOD FIT</p>
+        <h2 id="hu-suits">Who Hunter suits</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>People who know the company and need the right email.</li>
+            <li>Teams that want finding, verifying and sending in one place.</li>
+            <li>Groups of users who would pay per seat elsewhere.</li>
+            <li>Developers who want an email finder API.</li>
+          </ul>
+        </div>
+        <p>It suits you less if you have not worked out which companies and people to contact, because that choice stays with you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="hu-fit">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PLAN OR LIST</p>
+          <h2 id="hu-fit">When a one time list costs less than Hunter</h2>
+        </div>
+        <p>On credits alone, Hunter can cost less than a list. One month of Growth is $149 for 10,000 credits, which is $50 below a Clean Rows list of 10,000 contacts. The difference is what each one hands you.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="hu-fit-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="One month of Hunter Growth compared with a Clean Rows list" aria-describedby="hu-fit-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">What you need</th>
+              <th scope="col">One month of Hunter Growth</th>
+              <th scope="col">Clean Rows list</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Price</th><td data-label="One month of Hunter Growth">$149</td><td data-label="Clean Rows list">$199, paid once</td></tr>
+            <tr><th scope="row">Who picks the companies and people</th><td data-label="One month of Hunter Growth">You</td><td data-label="Clean Rows list">We do, from your brief</td></tr>
+            <tr><th scope="row">Emails</th><td data-label="One month of Hunter Growth">Up to 10,000 found, if you run the searches</td><td data-label="Clean Rows list">Verified business email on every row</td></tr>
+            <tr><th scope="row">Phones</th><td data-label="One month of Hunter Growth">No phone credit is listed on the page</td><td data-label="Clean Rows list">Company HQ phone, plus a mobile on roughly 50 to 60 percent of rows, marked</td></tr>
+            <tr><th scope="row">Review</th><td data-label="One month of Hunter Growth">You check the results</td><td data-label="Clean Rows list">A person reviews the file</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You count the hours spent choosing companies and running searches.</li>
+            <li>You would need Starter for five months to collect 10,000 credits, which comes to $245.</li>
+            <li>You want phones and exact titles in the same file.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Hunter usually fits better when</h3>
+          <ul>
+            <li>You already hold a list of companies and only miss the emails.</li>
+            <li>You look up a few addresses each day.</li>
+            <li>You want to verify a list you own.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="ed-note">Every Clean Rows email passes two verification tools before delivery and you get a CSV or Google Sheet. See <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+    </div>
+  </section>
+
+  <FAQ title="Hunter pricing FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="hu-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="hu-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Use the free Hunter credits on ten companies you know. Then send the same ICP through the <a class="ed-inline" href="/free-sample">free sample form</a> and compare the two. Our sample arrives within 24 hours with no card, call or signup.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="hu-sources">
+    <div class="ed-wrap">
+      <h2 id="hu-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">Hunter pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."], ["/compare/b2b-data-providers", "B2B data providers", "Eight providers by price model and published price."], ["/blog/how-to-verify-clean-b2b-email-list", "How to verify and clean a B2B email list", "Layered checks before you send."]]} />
+</Layout>

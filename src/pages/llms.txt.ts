@@ -29,6 +29,10 @@ const compare: Link[] = [
   ["/compare/tools-to-find-business-decision-makers", "Tools to find business decision makers", "LinkedIn, contact databases, finders and list building services compared on price, credits and yearly cost."],
   ["/compare/zoominfo-pricing", "ZoomInfo pricing", "ZoomInfo Starter, Pro and Enterprise prices, credit types, yearly totals and per list comparison."],
   ["/compare/seamless-ai-pricing", "Seamless AI pricing", "Seamless.AI licenses, credits per contact, how to work out a year and per list comparison. Prices are by quote."],
+  ["/compare/cognism-pricing", "Cognism pricing", "Cognism Standard and Pro packages, seats, credit rules, a quote checklist and per list comparison. Prices are by quote."],
+  ["/compare/hunter-pricing", "Hunter pricing", "Hunter Free, Starter, Growth, Scale and Enterprise prices, credit rules, yearly totals and per list comparison."],
+  ["/compare/data-axle-pricing", "Data Axle pricing", "Data Axle Salesgenie Basic, Pro and Team prices, credits, 12 month totals and per list comparison."],
+  ["/compare/d-b-hoovers-pricing", "D&B Hoovers pricing", "D&B Hoovers Essentials monthly and annual prices, company and contact credits, yearly totals and per list comparison."],
   ["/b2b-contact-database", "B2B contact database", "B2B contact database providers compared by price model and per list fit."],
 ];
 
