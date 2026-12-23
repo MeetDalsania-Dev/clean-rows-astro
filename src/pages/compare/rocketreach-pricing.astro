@@ -1,0 +1,253 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does RocketReach cost?",
+    "In dollars, RocketReach costs $399 a year for Essentials, $899 for Pro and $1,699 for Ultimate. Month to month the plans are $69, $119 and $209. The prices are on [its pricing page](https://rocketreach.co/pricing) (checked December 2026).",
+  ],
+  [
+    "What is the difference between a lookup and an export?",
+    "A lookup reveals a contact inside RocketReach. An export takes the contact out to a file, a CRM or the API. Each plan has its own limit for exports.",
+  ],
+  [
+    "Does RocketReach Essentials include phone numbers?",
+    "No. Essentials covers emails only. Phone numbers start with Pro.",
+  ],
+  [
+    "Is RocketReach free?",
+    "You can open a free account with a few lookups. Paid plans start with Essentials. The free account is enough to test a handful of names.",
+  ],
+  [
+    "How much does RocketReach cost for a team?",
+    "Packages for larger teams start at $6K a year, according to [RocketReach](https://rocketreach.co/pricing) (checked December 2026). Smaller teams can add seats to the individual plans.",
+  ],
+  [
+    "When is a one time list cheaper than RocketReach?",
+    "A list is cheaper when you need thousands of contacts in a file. Clean Rows charges $199 for 10,000 contacts, paid once. RocketReach fits better for looking up named people all year.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="RocketReach Pricing: Plans, Exports and Cost | Clean Rows"
+  description="RocketReach pricing explained: Essentials, Pro and Ultimate, how lookups and exports work, the yearly cost and when a one time list costs less than a plan."
+  modified="2026-12-23"
+  label="RocketReach pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="RocketReach pricing"
+    title="RocketReach pricing: plans, lookups, exports and what a year costs"
+    description="RocketReach pricing in dollars is $399 a year for Essentials, $899 for Pro and $1,699 for Ultimate. Month to month the plans are $69, $119 and $209, from [RocketReach’s pricing page](https://rocketreach.co/pricing) (checked December 2026). The page can show another currency depending on where you open it. If you need one list rather than a plan, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See RocketReach plans"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="rr-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PLANS AND EXPORTS</p>
+          <h2 id="rr-plans">RocketReach pricing plans</h2>
+        </div>
+        <p>The plans differ in two ways: Essentials has emails only and annual billing changes how lookups are counted.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="rr-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="RocketReach pricing plans" aria-describedby="rr-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Billed annually (checked December 2026)</th>
+              <th scope="col">Billed monthly (checked December 2026)</th>
+              <th scope="col">Data</th>
+              <th scope="col">Exports</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Essentials</th><td data-label="Billed annually"><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">$33 a month, $399 a year</a></td><td data-label="Billed monthly"><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">$69 a month</a></td><td data-label="Data">Emails</td><td data-label="Exports">1,200 a year or 100 a month</td></tr>
+            <tr><th scope="row">Pro</th><td data-label="Billed annually"><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">$75 a month, $899 a year</a></td><td data-label="Billed monthly"><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">$119 a month</a></td><td data-label="Data">Emails and phone numbers</td><td data-label="Exports">3,600 a year or 250 a month</td></tr>
+            <tr><th scope="row">Ultimate</th><td data-label="Billed annually"><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">$142 a month, $1,699 a year</a></td><td data-label="Billed monthly"><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">$209 a month</a></td><td data-label="Data">Emails and phone numbers, intent and healthcare data</td><td data-label="Exports">20,000 a year or 1,000 a month</td></tr>
+            <tr><th scope="row">Larger teams</th><td data-label="Billed annually"><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">From $6K a year</a></td><td data-label="Billed monthly">Not offered</td><td data-label="Data">Custom</td><td data-label="Exports">Custom</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Prices are for one seat. Adding seats lowers the price per seat slightly.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="rr-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">LOOKUPS AND EXPORTS</p>
+          <h2 id="rr-credits">What a RocketReach lookup and an export buy</h2>
+        </div>
+        <p>RocketReach counts two things. A lookup shows you a contact. An export lets you take that contact out.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="rr-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What a RocketReach lookup and an export buy" aria-describedby="rr-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Credit</th>
+              <th scope="col">What it covers</th>
+              <th scope="col">Annual plans</th>
+              <th scope="col">Monthly plans</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Lookup</th><td data-label="What it covers"><a class="ed-inline" href="https://knowledgebase.rocketreach.co/hc/en-us/articles/23024457785243" rel="noopener">One person’s verified contact details</a></td><td data-label="Annual plans">Unlimited, under a fair use limit</td><td data-label="Monthly plans">100, 250 or 1,000 a month</td></tr>
+            <tr><th scope="row">Export</th><td data-label="What it covers"><a class="ed-inline" href="https://knowledgebase.rocketreach.co/hc/en-us/articles/23024457785243" rel="noopener">One contact sent to a file, a CRM, the API or an integration</a></td><td data-label="Annual plans">1,200, 3,600 or 20,000 a year</td><td data-label="Monthly plans">100, 250 or 1,000 a month</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">No lookup is used when nothing verified is found, according to its <a class="ed-inline" href="https://knowledgebase.rocketreach.co/hc/en-us/articles/23024457785243" rel="noopener">help article on credits</a>. Exporting the same person again does not use another export.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="rr-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="rr-annual">What RocketReach costs in a year</h2>
+        </div>
+        <p>If you want contacts in your CRM or a file, exports are the number to plan around.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="rr-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What RocketReach costs in a year" aria-describedby="rr-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">12 monthly payments</th>
+              <th scope="col">Billed annually</th>
+              <th scope="col">Exports on the annual plan</th>
+              <th scope="col">Price per export</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Essentials</th><td data-label="12 monthly payments">$828</td><td data-label="Billed annually">$399</td><td data-label="Exports on the annual plan">1,200</td><td data-label="Price per export">About 33 cents</td></tr>
+            <tr><th scope="row">Pro</th><td data-label="12 monthly payments">$1,428</td><td data-label="Billed annually">$899</td><td data-label="Exports on the annual plan">3,600</td><td data-label="Price per export">About 25 cents</td></tr>
+            <tr><th scope="row">Ultimate</th><td data-label="12 monthly payments">$2,508</td><td data-label="Billed annually">$1,699</td><td data-label="Exports on the annual plan">20,000</td><td data-label="Price per export">About 8.5 cents</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="rr-suits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">GOOD FIT</p>
+        <h2 id="rr-suits">Who RocketReach suits</h2>
+      </div>
+      <div class="ed-two-lists ed-one-list">
+        <ul>
+          <li>Recruiters and sellers who look up people one at a time.</li>
+          <li>Users who read contact details on screen and export few of them.</li>
+          <li>Teams that need an API or CRM sync with a modest number of exports.</li>
+          <li>Healthcare sellers who want its healthcare data on the top plan.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="rr-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">PLAN OR LIST</p>
+        <h2 id="rr-fit">When a one time list costs less than RocketReach</h2>
+        <p>A worked example: 10,000 contacts in a file need 10,000 exports. Essentials and Pro do not reach that in a year, so you need Ultimate at $1,699. A Clean Rows list of 10,000 contacts costs $199, paid once.</p>
+        <p>Our list is researched after you order, from public B2B sources. Business emails pass two verification tools, a person reviews the file and roughly 50 to 60 percent of rows have a mobile, marked. Nothing in it is a personal email. See <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You need thousands of contacts in a file.</li>
+            <li>Your plan would hit its export limit in the first month.</li>
+            <li>You need the list for one campaign, not for a year.</li>
+            <li>You prefer to send a brief and skip the search.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>RocketReach usually fits better when</h3>
+          <ul>
+            <li>You look up named people all through the year.</li>
+            <li>Unlimited lookups matter more than exports.</li>
+            <li>You need a browser extension on every profile you visit.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="RocketReach pricing FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="rr-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="rr-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Look up a few people with a free RocketReach account. Then send your ICP through the <a class="ed-inline" href="/free-sample">free sample form</a> and compare the rows. The sample arrives within 24 hours with no card, call or signup.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="rr-sources">
+    <div class="ed-wrap">
+      <h2 id="rr-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">RocketReach pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://knowledgebase.rocketreach.co/hc/en-us/articles/23024457785243" rel="noopener">RocketReach help article on credits</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/rocketreach-alternatives", "RocketReach alternatives", "Contact lookup subscriptions and delivered lists."], ["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."]]} />
+</Layout>

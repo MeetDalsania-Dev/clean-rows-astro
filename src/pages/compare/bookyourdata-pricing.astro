@@ -1,0 +1,275 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does Bookyourdata cost?",
+    "Bookyourdata packs start at $99 for 250 credits. 1,000 credits cost $299 and 10,000 credits cost $999. The full table is on [its pricing page](https://www.bookyourdata.com/pricing) (checked December 2026).",
+  ],
+  [
+    "What does one Bookyourdata credit buy?",
+    "One credit buys one contact. The email and the mobile come on the same credit.",
+  ],
+  [
+    "Does Bookyourdata have a subscription?",
+    "No. You buy credits when you need them and they do not expire. That suits teams that buy a few times a year.",
+  ],
+  [
+    "Is there a free version of Bookyourdata?",
+    "There is a Free Pack with 10 credits at $0. Use it to check a few contacts in your own market.",
+  ],
+  [
+    "What is Bookyourdata BeSpoke?",
+    "BeSpoke is its private list building service. It starts at $499 for 1,000 records and takes up to 3 business days (checked December 2026).",
+  ],
+  [
+    "Is Clean Rows cheaper than Bookyourdata?",
+    "At 10,000 contacts, yes: $199 for a Clean Rows list and $999 for a Bookyourdata pack. The products differ, since a pack is self serve access to a database and a Clean Rows list is researched after you order.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Bookyourdata Pricing: Packs and Cost per Row | Clean Rows"
+  description="Bookyourdata pricing explained: pay as you go packs from $99, what one credit buys, the cost over a year and when a list built to your ICP costs less."
+  modified="2026-12-23"
+  label="Bookyourdata pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="Bookyourdata pricing"
+    title="Bookyourdata pricing: every pack, the cost per contact and a year of use"
+    description="Bookyourdata pricing is pay as you go: packs run from $99 for 250 credits to $24,999 for 2,500,000, with no subscription, all on [Bookyourdata’s pricing page](https://www.bookyourdata.com/pricing) (checked December 2026). One credit is one contact. Both Bookyourdata and Clean Rows charge once. The difference is who builds the list: with Clean Rows you send an ICP and get 10,000 contacts for $199, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See pack prices"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="byd-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT PACKS</p>
+          <h2 id="byd-plans">Bookyourdata pricing by pack</h2>
+        </div>
+        <p>Larger packs lower the price per contact. The page lists more sizes in between; these are the main steps.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="byd-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Bookyourdata pricing by pack" aria-describedby="byd-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Credits</th>
+              <th scope="col">Pack price (checked December 2026)</th>
+              <th scope="col">Price per contact</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">250</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$99</a></td><td data-label="Price per contact">About 39.6 cents</td></tr>
+            <tr><th scope="row">500</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$159</a></td><td data-label="Price per contact">About 31.8 cents</td></tr>
+            <tr><th scope="row">1,000</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$299</a></td><td data-label="Price per contact">About 29.9 cents</td></tr>
+            <tr><th scope="row">2,500</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$599</a></td><td data-label="Price per contact">About 24 cents</td></tr>
+            <tr><th scope="row">5,000</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$799</a></td><td data-label="Price per contact">About 16 cents</td></tr>
+            <tr><th scope="row">10,000</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$999</a></td><td data-label="Price per contact">About 10 cents</td></tr>
+            <tr><th scope="row">25,000</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$2,099</a></td><td data-label="Price per contact">About 8.4 cents</td></tr>
+            <tr><th scope="row">50,000</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$3,699</a></td><td data-label="Price per contact">About 7.4 cents</td></tr>
+            <tr><th scope="row">100,000</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$5,499</a></td><td data-label="Price per contact">About 5.5 cents</td></tr>
+            <tr><th scope="row">250,000</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$8,699</a></td><td data-label="Price per contact">About 3.5 cents</td></tr>
+            <tr><th scope="row">500,000</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$11,999</a></td><td data-label="Price per contact">About 2.4 cents</td></tr>
+            <tr><th scope="row">1,000,000</th><td data-label="Pack price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$15,999</a></td><td data-label="Price per contact">About 1.6 cents</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">A Free Pack gives 10 credits at $0. Credits never expire.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="byd-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT RULES</p>
+          <h2 id="byd-credits">What one Bookyourdata credit buys</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="byd-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What one Bookyourdata credit buys" aria-describedby="byd-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Question</th>
+              <th scope="col">Answer on the page (checked December 2026)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">What does a credit return?</th><td data-label="Answer on the page"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">One contact, email plus mobile for the same credit</a></td></tr>
+            <tr><th scope="row">Do credits expire?</th><td data-label="Answer on the page"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">No</a></td></tr>
+            <tr><th scope="row">Is there a seat or monthly fee?</th><td data-label="Answer on the page"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">No subscription</a></td></tr>
+            <tr><th scope="row">Is there a build service?</th><td data-label="Answer on the page"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">BeSpoke lists from $499 for 1,000 records, up to 3 business days</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">With credits you search and export from the existing database. BeSpoke is the option where its team builds a private list for you.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="byd-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">A YEAR OF USE</p>
+          <h2 id="byd-annual">What Bookyourdata costs over a year</h2>
+        </div>
+        <p>No subscription means the yearly cost is the packs you buy. Buying one large pack early costs less than several small ones, since credits do not expire.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="byd-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What Bookyourdata costs over a year" aria-describedby="byd-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">How you buy over 12 months</th>
+              <th scope="col">Contacts</th>
+              <th scope="col">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">One pack of 1,000 each quarter</th><td data-label="Contacts">4,000</td><td data-label="Total">$1,196</td></tr>
+            <tr><th scope="row">One pack of 2,500 each quarter</th><td data-label="Contacts">10,000</td><td data-label="Total">$2,396</td></tr>
+            <tr><th scope="row">One pack of 10,000 at the start</th><td data-label="Contacts">10,000</td><td data-label="Total">$999</td></tr>
+            <tr><th scope="row">One pack of 50,000 at the start</th><td data-label="Contacts">50,000</td><td data-label="Total">$3,699</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="byd-suits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">GOOD FIT</p>
+        <h2 id="byd-suits">Who Bookyourdata suits</h2>
+      </div>
+      <div class="ed-two-lists ed-one-list">
+        <ul>
+          <li>Buyers who want to search, filter and choose rows themselves.</li>
+          <li>Teams with uneven needs, since credits wait until used.</li>
+          <li>Anyone who wants a few hundred contacts and no plan.</li>
+          <li>Users who buy a few times a year and dislike renewals.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="byd-fit">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PACK OR BUILT LIST</p>
+          <h2 id="byd-fit">When a built list costs less than a pack</h2>
+        </div>
+        <p>Both are one time purchases, so the comparison is direct.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="byd-fit-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Bookyourdata compared with Clean Rows" aria-describedby="byd-fit-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Volume</th>
+              <th scope="col">Bookyourdata pack</th>
+              <th scope="col">Bookyourdata BeSpoke</th>
+              <th scope="col">Clean Rows list</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">1,000 contacts</th><td data-label="Bookyourdata pack"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$299</a></td><td data-label="Bookyourdata BeSpoke"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">From $499</a></td><td data-label="Clean Rows list">See the pricing page</td></tr>
+            <tr><th scope="row">10,000 contacts</th><td data-label="Bookyourdata pack"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$999</a></td><td data-label="Bookyourdata BeSpoke">By request</td><td data-label="Clean Rows list"><a class="ed-inline" href="/pricing">$199</a></td></tr>
+            <tr><th scope="row">50,000 contacts</th><td data-label="Bookyourdata pack"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$3,699</a></td><td data-label="Bookyourdata BeSpoke">By request</td><td data-label="Clean Rows list"><a class="ed-inline" href="/pricing">$799</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You need 10,000 contacts or more.</li>
+            <li>You want the titles agreed first and the people researched for your order.</li>
+            <li>You can wait about 24 hours for 10,000 rows.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>A Bookyourdata pack usually fits better when</h3>
+          <ul>
+            <li>You want to search and export on your own today.</li>
+            <li>You want to pick single records.</li>
+            <li>Your need is small and may repeat in small amounts.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="ed-note">Clean Rows has no database to search. The work starts after your brief: research in public B2B sources, two verification tools on every business email, duplicates removed and a person reading the file. You get a mobile on roughly 50 to 60 percent of rows, marked. If the list misses the agreed brief, we rebuild it free or refund you. See <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+    </div>
+  </section>
+
+  <FAQ title="Bookyourdata pricing FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="byd-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="byd-try">Compare the two on your own market</h2>
+      </div>
+      <div>
+        <p>Use the Free Pack for ten contacts, then send the same filters through our <a class="ed-inline" href="/free-sample">free sample form</a>. The sample arrives within 24 hours with no card, call or signup. Put the two files side by side and check the titles.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="byd-sources">
+    <div class="ed-wrap">
+      <h2 id="byd-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">Bookyourdata pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/bookyourdata-alternatives", "Bookyourdata alternatives", "Credit packs and per list pricing compared."], ["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."], ["/whats-in-the-file", "See what’s in the file", "The standard fields and a CSV preview."]]} />
+</Layout>

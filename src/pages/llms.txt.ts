@@ -37,6 +37,10 @@ const compare: Link[] = [
   ["/compare/instantly-alternatives", "Instantly alternatives", "Alternatives to Instantly for sending and for lead data, with entry prices, credit rules and yearly cost."],
   ["/compare/fullenrich-pricing", "FullEnrich pricing", "All FullEnrich Pro tiers by month and year, credit costs for emails and mobiles, yearly totals and per list comparison."],
   ["/compare/snov-io-pricing", "Snov.io pricing", "Snov.io Starter, Pro and Ultra prices by month and year, credits, recipients, tokens and per list comparison."],
+  ["/compare/uplead-pricing", "UpLead pricing", "UpLead Essentials, Plus and Professional prices, price per credit, yearly totals and per list comparison."],
+  ["/compare/bookyourdata-pricing", "Bookyourdata pricing", "Bookyourdata credit packs, price per contact, BeSpoke lists, a year of use and per list comparison."],
+  ["/compare/leadiq-alternatives", "LeadIQ alternatives", "LeadIQ plans and six alternatives compared on email and phone cost, users and yearly price, plus a one time list."],
+  ["/compare/rocketreach-pricing", "RocketReach pricing", "RocketReach Essentials, Pro and Ultimate prices, lookup and export limits, yearly totals and per list comparison."],
   ["/b2b-contact-database", "B2B contact database", "B2B contact database providers compared by price model and per list fit."],
 ];
 

@@ -1,0 +1,302 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What are the main LeadIQ alternatives?",
+    "Apollo, Lusha, Kaspr, UpLead, Hunter and Cognism are the usual ones. Apollo is broader, Lusha and Kaspr are close in use, UpLead bundles email and mobile, Hunter covers emails only and Cognism is sold by contract.",
+  ],
+  [
+    "How much does LeadIQ cost?",
+    "LeadIQ Pro costs $20 a month for 200 credits or $15 a month on annual billing with 2,400 credits a year. Up to 5 users are included. The slider on [LeadIQ’s pricing page](https://leadiq.com/pricing) shows larger amounts (checked December 2026).",
+  ],
+  [
+    "How many credits does a phone number use in LeadIQ?",
+    "A phone number uses 10 credits and an email uses 1. Both together use 11 credits.",
+  ],
+  [
+    "Which alternative is better for phone numbers?",
+    "Compare UpLead and Kaspr first. UpLead includes the mobile with the email on one credit and Kaspr Starter includes 100 phone credits a month. Cognism Pro adds mobile checks on request for calling teams.",
+  ],
+  [
+    "Is LeadIQ free?",
+    "There is a Free plan with 1 user and 50 credits. The page also offers a 30 day trial of any plan.",
+  ],
+  [
+    "Can Clean Rows replace LeadIQ?",
+    "It can replace the list building, not the daily lookup. Clean Rows delivers 10,000 contacts for $199, paid once. Keep a lookup tool if reps save new people every day.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="LeadIQ Alternatives: Prices per Contact | Clean Rows"
+  description="LeadIQ alternatives compared: Apollo, Lusha, Kaspr, UpLead, Hunter and Cognism by price, credits and yearly cost, plus when a one time list costs less."
+  modified="2026-12-23"
+  label="LeadIQ alternatives"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="LeadIQ alternatives"
+    title="LeadIQ alternatives compared by what an email and a phone cost"
+    description="The LeadIQ alternatives worth a look are Apollo for an all in one tool, Lusha and Kaspr for lookups while you browse, UpLead for email and mobile on one credit, Hunter for emails only and Cognism for a team contract. LeadIQ itself starts at a low price, so the real test is what phones cost. If you want the whole list built, Clean Rows delivers [10,000 contacts for $199, one time](/pricing)."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See alternatives compared"
+    secondaryHref="#table"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="lq-cost">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CURRENT PRICING</p>
+          <h2 id="lq-cost">What LeadIQ costs today</h2>
+        </div>
+        <p>LeadIQ has one paid public plan, Pro, with a slider for credits. Up to 5 users are included. These are steps we read on <a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">LeadIQ’s pricing page</a> (checked December 2026).</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="lq-cost-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What LeadIQ costs today" aria-describedby="lq-cost-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Price (checked December 2026)</th>
+              <th scope="col">Credits</th>
+              <th scope="col">12 months</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Free</th><td data-label="Price"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">$0</a></td><td data-label="Credits">50 credits, 1 user</td><td data-label="12 months">$0</td></tr>
+            <tr><th scope="row">Pro, billed monthly</th><td data-label="Price"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">$20 a month</a></td><td data-label="Credits">200 a month</td><td data-label="12 months">$240</td></tr>
+            <tr><th scope="row">Pro, billed annually</th><td data-label="Price"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">$15 a month</a></td><td data-label="Credits">2,400 a year</td><td data-label="12 months">$180</td></tr>
+            <tr><th scope="row">Pro, billed annually</th><td data-label="Price"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">$22.50 a month</a></td><td data-label="Credits">6,000 a year</td><td data-label="12 months">$270</td></tr>
+            <tr><th scope="row">Pro, billed annually</th><td data-label="Price"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">$37.50 a month</a></td><td data-label="Credits">12,000 a year</td><td data-label="12 months">$450</td></tr>
+            <tr><th scope="row">Enterprise</th><td data-label="Price"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">Contact sales</a></td><td data-label="Credits">Custom</td><td data-label="12 months">By quote</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="ed-subhead">What one LeadIQ credit buys</h3>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="What one LeadIQ credit buys" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Action</th>
+              <th scope="col">Credits (checked December 2026)</th>
+              <th scope="col">People covered by 12,000 credits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Email</th><td data-label="Credits"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">1 credit</a></td><td data-label="People covered">12,000</td></tr>
+            <tr><th scope="row">Phone number</th><td data-label="Credits"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">10 credits</a></td><td data-label="People covered">1,200</td></tr>
+            <tr><th scope="row">Email and phone number</th><td data-label="Credits"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">11 credits</a></td><td data-label="People covered">About 1,090</td></tr>
+            <tr><th scope="row">Account enrichment</th><td data-label="Credits"><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">3 credits</a></td><td data-label="People covered">4,000 accounts</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">So LeadIQ is inexpensive for emails, while an email and phone together use 11 credits instead of 1. Weigh the alternatives with that in mind.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" id="table" aria-labelledby="lq-table">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SIDE BY SIDE</p>
+          <h2 id="lq-table">LeadIQ alternatives side by side</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="lq-table-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="LeadIQ alternatives side by side" aria-describedby="lq-table-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Entry price (checked December 2026)</th>
+              <th scope="col">Email and phone cost</th>
+              <th scope="col">Users</th>
+              <th scope="col">Who it suits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Apollo</th><td data-label="Entry price"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$49 a seat a month, billed annually</a></td><td data-label="Email and phone cost">1 credit an email, 8 a phone number; 30,000 credits a year</td><td data-label="Users">Per seat</td><td data-label="Who it suits">Teams that also want sequences and a dialer</td></tr>
+            <tr><th scope="row">Lusha</th><td data-label="Entry price"><a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">$37.45 a month, billed yearly</a></td><td data-label="Email and phone cost">4,800 credits a year; rates not shown on the page</td><td data-label="Users">1 on Starter</td><td data-label="Who it suits">Reps who look people up while browsing</td></tr>
+            <tr><th scope="row">Kaspr</th><td data-label="Entry price"><a class="ed-inline" href="https://www.kaspr.io/pricing" rel="noopener">$65 a month per user</a></td><td data-label="Email and phone cost">B2B emails under a fair use policy, 100 phone credits a month</td><td data-label="Users">Per user</td><td data-label="Who it suits">Callers who work from LinkedIn</td></tr>
+            <tr><th scope="row">UpLead</th><td data-label="Entry price"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$99 a month</a></td><td data-label="Email and phone cost">1 credit for email and mobile together; 170 a month</td><td data-label="Users">1</td><td data-label="Who it suits">Small batches that need both</td></tr>
+            <tr><th scope="row">Hunter</th><td data-label="Entry price"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$49 a month</a></td><td data-label="Email and phone cost">1 credit an email; 2,000 a month</td><td data-label="Users">Unlimited</td><td data-label="Who it suits">Email only outreach</td></tr>
+            <tr><th scope="row">Cognism</th><td data-label="Entry price"><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">By quote</a></td><td data-label="Email and phone cost">1 credit reveals a contact</td><td data-label="Users">5 included</td><td data-label="Who it suits">Calling teams with a yearly budget</td></tr>
+            <tr><th scope="row">Clean Rows</th><td data-label="Entry price"><a class="ed-inline" href="/pricing">$199 once</a></td><td data-label="Email and phone cost">No credits; mobile on roughly 50 to 60 percent of rows, marked</td><td data-label="Users">No seats</td><td data-label="Who it suits">A full list for one campaign</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="lq-each">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ONE BY ONE</p>
+          <h2 id="lq-each">The alternatives one by one</h2>
+        </div>
+      </div>
+      <div class="ed-cards ed-cards-two">
+        <article>
+          <h3>Apollo</h3>
+          <p>Apollo adds sending, calling and CRM tools to the data. Each user needs a seat, so five people on Basic cost $245 a month where LeadIQ Pro includes five. See <a class="ed-inline" href="/compare/apollo-pricing">Apollo pricing</a>.</p>
+        </article>
+        <article>
+          <h3>Lusha</h3>
+          <p>Lusha grants a year of credits upfront on paid plans. Starter has one seat, Pro has two. The page does not say how many credits a phone uses, so ask. See <a class="ed-inline" href="/compare/lusha-pricing">Lusha pricing</a>.</p>
+        </article>
+        <article>
+          <h3>Kaspr</h3>
+          <p>Kaspr works from LinkedIn through a browser extension. Starter has 100 phone credits a month, Business has 200 at $99 a user. Unused monthly credits roll over to the next month.</p>
+        </article>
+        <article>
+          <h3>UpLead</h3>
+          <p>UpLead has the plainest rule: one credit, one contact, email and mobile. The price per contact is higher, from about 37 cents on annual Plus. See <a class="ed-inline" href="/compare/uplead-pricing">UpLead pricing</a>.</p>
+        </article>
+        <article>
+          <h3>Hunter</h3>
+          <p>Hunter is about emails. It suits you if phones do not matter and several people share one account. See <a class="ed-inline" href="/compare/hunter-pricing">Hunter pricing</a>.</p>
+        </article>
+        <article>
+          <h3>Cognism</h3>
+          <p>Cognism is a contract through sales with 5 seats per package. Mobile checks on request and intent data sit in Pro. See <a class="ed-inline" href="/compare/cognism-pricing">Cognism pricing</a>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="lq-year">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="lq-year">What each option costs in a year</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="lq-year-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What each option costs in a year" aria-describedby="lq-year-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Tool and plan</th>
+              <th scope="col">One user</th>
+              <th scope="col">Five users</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">LeadIQ Pro, 2,400 credits</th><td data-label="One user">$180</td><td data-label="Five users">$180</td></tr>
+            <tr><th scope="row">Apollo Basic, billed annually</th><td data-label="One user">$588</td><td data-label="Five users">$2,940</td></tr>
+            <tr><th scope="row">Lusha Starter, billed yearly</th><td data-label="One user">$449.40</td><td data-label="Five users">Needs a larger plan</td></tr>
+            <tr><th scope="row">Kaspr Starter</th><td data-label="One user">$780</td><td data-label="Five users">$3,900</td></tr>
+            <tr><th scope="row">UpLead Essentials, billed annually</th><td data-label="One user">$888</td><td data-label="Five users">Needs Professional</td></tr>
+            <tr><th scope="row">Hunter Starter, billed yearly</th><td data-label="One user"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$408</a></td><td data-label="Five users"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$408</a></td></tr>
+            <tr><th scope="row">Clean Rows, one list</th><td data-label="One user">$199, paid once</td><td data-label="Five users">$199, paid once</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="lq-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">LIST OR TOOL</p>
+        <h2 id="lq-fit">When a one time list costs less than LeadIQ</h2>
+        <p>For emails alone it often does not. 12,000 LeadIQ credits cost $450 for a year and the smallest annual tier is $180. A list costs less in these cases.</p>
+        <p>Clean Rows takes a brief and returns a file. Every business email goes through two verification tools, duplicates come out and a person reviews the list. You get a CSV or Google Sheet with the columns shown in <a class="ed-inline" href="/whats-in-the-file">what is in the file</a>. Costs are under <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list costs less when</h3>
+          <ul>
+            <li>You need phones for many people: 6,000 numbers would use 60,000 LeadIQ credits.</li>
+            <li>You need all the rows now, not spread over months.</li>
+            <li>You do not have time to find and save people one by one.</li>
+            <li>You want job titles and company fit reviewed before the file reaches you.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>LeadIQ or a similar tool fits better when</h3>
+          <ul>
+            <li>Reps save contacts to a CRM all day.</li>
+            <li>You want alerts when a champion changes jobs.</li>
+            <li>You need a few emails each day.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="LeadIQ alternatives FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="lq-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="lq-try">Check a sample before you switch</h2>
+      </div>
+      <div>
+        <p>Send the ICP you use in LeadIQ through the <a class="ed-inline" href="/free-sample">free sample form</a>. Compare the rows with people you already saved. The sample arrives within 24 hours with no card, call or signup.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="lq-sources">
+    <div class="ed-wrap">
+      <h2 id="lq-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://leadiq.com/pricing" rel="noopener">LeadIQ pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">Lusha pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.kaspr.io/pricing" rel="noopener">Kaspr pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">UpLead pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">Hunter pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">Cognism pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/apollo-alternatives", "Apollo alternatives", "Six platforms plus Clean Rows, side by side."], ["/compare/lusha-alternatives", "Lusha alternatives", "Pay per list or per credit, compared."], ["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."]]} />
+</Layout>

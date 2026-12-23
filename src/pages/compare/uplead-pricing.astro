@@ -1,0 +1,254 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does UpLead cost?",
+    "UpLead Essentials costs $99 a month and Plus costs $199 a month. On annual billing they come to $74 and $149 a month. The prices are on [UpLead’s pricing page](https://www.uplead.com/pricing/) (checked December 2026).",
+  ],
+  [
+    "What does one UpLead credit buy?",
+    "One credit buys one contact with the email and the mobile direct dial. Essentials has 170 credits a month and Plus has 400.",
+  ],
+  [
+    "How much are extra UpLead credits?",
+    "Extra credits cost $0.60 each on Essentials and $0.50 each on Plus (checked December 2026). Larger volumes are part of the Professional quote.",
+  ],
+  [
+    "Is there a free UpLead plan?",
+    "There is a 7 day free trial with 5 credits. The pricing page does not show a free plan that continues after the trial.",
+  ],
+  [
+    "Can I cancel UpLead?",
+    "Monthly plans have no contract, so you can stop after a month. Annual plans are paid for the year and Professional is annual only.",
+  ],
+  [
+    "When is a one time list cheaper than UpLead?",
+    "A list is cheaper once you need more than a few hundred contacts at the same time. Clean Rows charges $199 for 10,000 contacts, paid once. UpLead fits better for small batches you choose yourself.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="UpLead Pricing: Plans, Credits and Yearly Cost | Clean Rows"
+  description="UpLead pricing explained: Free Trial, Essentials, Plus and Professional, what one credit buys, the yearly cost and when a one time list costs less."
+  modified="2026-12-23"
+  label="UpLead pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="UpLead pricing"
+    title="UpLead pricing: every plan, the price of a credit and yearly cost"
+    description="UpLead pricing has two public paid plans: Essentials at $99 a month and Plus at $199 a month. Annual billing brings them to $74 and $149 a month, according to [UpLead’s pricing page](https://www.uplead.com/pricing/) (checked December 2026). Professional is quoted. If you need one list for a campaign rather than a monthly allowance, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See UpLead plans"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="up-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PLANS AND CREDITS</p>
+          <h2 id="up-plans">UpLead pricing plans</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="up-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="UpLead pricing plans" aria-describedby="up-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Billed monthly (checked December 2026)</th>
+              <th scope="col">Billed annually (checked December 2026)</th>
+              <th scope="col">Credits</th>
+              <th scope="col">Users</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Free Trial</th><td data-label="Billed monthly"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$0 for 7 days</a></td><td data-label="Billed annually">Not offered</td><td data-label="Credits">5 credits</td><td data-label="Users">Not stated</td></tr>
+            <tr><th scope="row">Essentials</th><td data-label="Billed monthly"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$99 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$74 a month</a></td><td data-label="Credits">170 a month or 2,040 a year</td><td data-label="Users">1 user</td></tr>
+            <tr><th scope="row">Plus</th><td data-label="Billed monthly"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$199 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$149 a month</a></td><td data-label="Credits">400 a month or 4,800 a year</td><td data-label="Users">1 user</td></tr>
+            <tr><th scope="row">Professional</th><td data-label="Billed monthly">Annual only</td><td data-label="Billed annually"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">By quote</a></td><td data-label="Credits">Custom</td><td data-label="Users">Custom seats</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Essentials covers emails, mobiles and CRM integration. Plus adds data enrichment, email patterns, technographics, advanced filters and suppression uploads. Professional adds intent data, all filters and full API access. Monthly plans have no contract.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="up-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT RULES</p>
+          <h2 id="up-credits">What one UpLead credit buys</h2>
+        </div>
+        <p>One credit gives you one contact, with both the email and the mobile direct dial. That makes the price per contact easy to read.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="up-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What one UpLead credit buys" aria-describedby="up-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Way to buy</th>
+              <th scope="col">Price (checked December 2026)</th>
+              <th scope="col">Price per contact</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Essentials, monthly</th><td data-label="Price"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$99 for 170 credits</a></td><td data-label="Price per contact">About 58 cents</td></tr>
+            <tr><th scope="row">Essentials, annual</th><td data-label="Price"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$888 for 2,040 credits</a></td><td data-label="Price per contact">About 44 cents</td></tr>
+            <tr><th scope="row">Plus, monthly</th><td data-label="Price"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$199 for 400 credits</a></td><td data-label="Price per contact">About 50 cents</td></tr>
+            <tr><th scope="row">Plus, annual</th><td data-label="Price"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$1,788 for 4,800 credits</a></td><td data-label="Price per contact">About 37 cents</td></tr>
+            <tr><th scope="row">Extra credits on Essentials</th><td data-label="Price"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$0.60 each</a></td><td data-label="Price per contact">60 cents</td></tr>
+            <tr><th scope="row">Extra credits on Plus</th><td data-label="Price"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$0.50 each</a></td><td data-label="Price per contact">50 cents</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="up-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="up-annual">What UpLead costs in a year</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="up-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What UpLead costs in a year" aria-describedby="up-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">12 monthly payments</th>
+              <th scope="col">Billed annually</th>
+              <th scope="col">Contacts included</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Essentials</th><td data-label="12 monthly payments">$1,188</td><td data-label="Billed annually">$888</td><td data-label="Contacts included">2,040</td></tr>
+            <tr><th scope="row">Plus</th><td data-label="12 monthly payments">$2,388</td><td data-label="Billed annually">$1,788</td><td data-label="Contacts included">4,800</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">These are totals for one user. The two public plans are sold for a single user, so a second person means a talk about Professional.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="up-suits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">GOOD FIT</p>
+        <h2 id="up-suits">Who UpLead suits</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>A solo seller or founder who needs up to about 400 contacts a month.</li>
+            <li>People who want email and mobile on one credit.</li>
+            <li>Buyers who like a public price and a monthly exit.</li>
+            <li>Teams that filter by the technology a company uses.</li>
+          </ul>
+        </div>
+        <p>That last point is something we do not offer. If technology data drives your targeting, UpLead is the better route.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="up-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">PLAN OR LIST</p>
+        <h2 id="up-fit">When a one time list costs less than UpLead</h2>
+        <p>A worked example: 10,000 contacts on Plus in one month means 400 included credits and 9,600 extra credits at $0.50. That is $199 plus $4,800, which comes to $4,999. A Clean Rows list of 10,000 contacts costs $199, paid once.</p>
+        <p>The two products differ. UpLead gives you a mobile with a contact where it has one and lets you pick each record. Clean Rows researches the list after you order, checks every business email with two verification tools and marks a mobile on roughly 50 to 60 percent of rows. A person reviews the file before it goes out. See <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You need more than a few hundred contacts at once.</li>
+            <li>A campaign needs thousands of rows on day one.</li>
+            <li>You want someone else to choose the matching people.</li>
+            <li>You would pay for extra credits most months.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>UpLead usually fits better when</h3>
+          <ul>
+            <li>You pull small batches as you go.</li>
+            <li>You want to pick each record yourself.</li>
+            <li>You need technology or intent filters.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="UpLead pricing FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="up-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="up-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Spend the five trial credits on accounts you know well. Then send the same ICP through the <a class="ed-inline" href="/free-sample">free sample form</a> and compare titles and company fit. Our sample arrives within 24 hours with no card, call or signup.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="up-sources">
+    <div class="ed-wrap">
+      <h2 id="up-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">UpLead pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/uplead-alternatives", "UpLead alternatives", "Credit plans and a pay per list option."], ["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."]]} />
+</Layout>
