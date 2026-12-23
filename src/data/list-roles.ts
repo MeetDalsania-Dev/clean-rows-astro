@@ -1170,7 +1170,7 @@ rolePages.push({
     title: "CTO email list",
     accent: "built fresh to your ICP",
     intro:
-      "A CTO email list is a file of technology leaders, such as CTOs, VPs of Engineering and IT Directors, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
+      "A CTO email list is a file of the people who lead technology at a company, with exact titles, verified business emails and company details. Clean Rows builds yours fresh by industry, company size and location and can add VPs of Engineering. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -1252,6 +1252,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a chief and VP of engineering email list?", "Yes. Ask for CTOs, chief engineers and VPs of Engineering in one brief. We label each row with the exact title so you can write to each level."],
+    ["Can I buy a CTO mailing list for one industry?", "Yes. Name the industry, such as software, healthcare or finance. Add a size range and any companies to leave out and we research CTOs who match."],
     ["What is a CTO email list?", "A CTO email list is a file of technology leaders, such as CTOs, VPs of Engineering and IT Directors, with verified business emails, titles and company details. Developer tool companies, IT services firms and agencies use it to reach the people who approve technical spend. Clean Rows builds each CTO email list fresh to the buyer's ICP."],
     ["Where can I buy a CTO email list?", "You can buy one from list sellers, data platforms or a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. A 10,000 contact list arrives within 24 hours."],
     ["How much does a CTO email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time, which is $19.90 per 1,000. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
@@ -1306,6 +1308,7 @@ rolePages.push({
     ]
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-cto-stage", "kicker": "CTO BY COMPANY STAGE", "heading": "Who leads technology by company size", "intro": "The CTO title means something different at each stage. Match the size to what you sell.", "columns": ["Company size", "Who usually leads technology", "What they decide"], "rows": [["Under 20 staff", "Technical cofounder with the CTO title", "Every tool the team uses"], ["20 to 100 staff", "CTO or Head of Engineering", "Tools, hiring and outside developers"], ["100 to 500 staff", "CTO plus VP of Engineering", "Platform choices. The VP runs the team"], ["Over 500 staff", "CTO, VP of Engineering and directors", "Standards. Directors choose team tools"]], "close": ["These are common patterns, so tell us if your buyer sits elsewhere. Selling to the engineers themselves? See the [software engineers email list](/lists/software-engineers-email-list). Selling to every IT buyer at once? See the [IT decision makers email list](/lists/it-decision-makers-email-list).", "Hiring for these teams or selling to those who do? See the [recruiters email list](/lists/recruiters-email-list). Selling to the top title in every function? See the [C level executives email list](/lists/c-level-executives-email-list)."]},
     {
       "at": "afterTitles",
       "id": "role-cto-cio",
@@ -4978,7 +4981,7 @@ rolePages.push({
   key: "mortgage-brokers",
   slug: "mortgage-brokers-email-list",
   meta: {
-    title: "Mortgage Brokers Email List: 10,000 for $199 | Clean Rows",
+    title: "Mortgage Brokers Email List and Loan Officers | Clean Rows",
     description:
       "A mortgage brokers email list built to your brief: brokers, loan officers and brokerage owners by loan focus, brokerage size and area. 10,000 for $199.",
     label: "Mortgage brokers email list",
@@ -4989,7 +4992,7 @@ rolePages.push({
     title: "Mortgage brokers email list",
     accent: "brokers, loan officers and brokerage owners",
     intro:
-      "A mortgage brokers email list from Clean Rows gives you mortgage brokers, loan officers and brokerage owners at the firms you choose, with verified business emails and firm details, plus LinkedIn URLs where found. Need a loan officer email list on its own? We build it to the roles, loan focus, brokerage size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+      "A mortgage brokers email list is a file of brokers, loan officers and brokerage owners with exact titles, verified business emails and firm details. Clean Rows builds yours fresh by role, loan focus, firm size and location. A loan officer email list is the same order with one title rule. 10,000 contacts cost $199, paid once, in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -5087,6 +5090,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["What is the difference between a loan officer and a mortgage broker?", "A loan officer works for one lender and offers its loans. A mortgage broker works between borrowers and several lenders. Both help people get a mortgage, so many sellers target both."],
+    ["Can I look up a loan officer in a public register?", "Yes. NMLS Consumer Access is a free public register of licensed mortgage professionals. It helps you confirm a license. It is not an outreach list with work emails."],
+    ["Can I get mortgage broker email addresses for one area?", "Yes. Set the area and the loan focus in your brief. We research brokers who match and note the location on every row."],
     ["What is a mortgage brokers email list?", "A mortgage brokers email list is a file of mortgage brokers, loan officers and brokerage owners with names, titles, verified business emails and firm details. Lenders, mortgage software and lead companies use it for outreach. Clean Rows builds each mortgage brokers email list fresh to the roles and areas you choose."],
     ["Can I get a loan officer email list on its own?", "Yes. Loan officers at brokerages and independent mortgage firms are included by default and can be built on their own or combined with brokers. Loan officers at banks are added only when you ask."],
     ["Can I filter by loan focus?", "Yes. Choose residential purchase, refinance, commercial or reverse mortgages and we check each firm's own website for that work."],
@@ -5111,6 +5117,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-loan-officer", "kicker": "LOAN OFFICER LIST", "heading": "Loan officer email list or mortgage broker list", "intro": "A broker and a loan officer do similar work for different employers. The employer decides who can buy.", "columns": ["Contact", "Works for", "Reach them when you sell"], "rows": [["Mortgage broker", "A brokerage that places loans with several lenders", "Lead sources, rate tools or wholesale loans"], ["Loan officer", "One bank, credit union or lender", "Marketing help, training or a new position"], ["Commercial loan officer", "A bank or commercial lender", "Business finance data or services"], ["Brokerage owner", "Their own firm", "Software and services for the whole firm"], ["Branch manager", "A lender or a brokerage branch", "Local events, hiring or office services"]], "close": ["Loan officers at banks follow bank purchasing rules. For the leaders who set those rules see the [banking industry email list](/lists/banking-email-list). For agents who refer buyers see the [real estate agents email list](/lists/real-estate-agents-email-list).", "For lawyers who handle property sales see the [law firm email list](/lists/law-firms-email-list). For signing agents who close loans see the [notary signing agents email list](/lists/notary-signing-agents-email-list)."]},
     {
       at: "afterTitles",
       id: "role-mortgage-size",
@@ -6153,9 +6160,9 @@ rolePages.push({
   key: "accountants",
   slug: "accountants-email-list",
   meta: {
-    title: "Accountants Email List: 10,000 for $199 | Clean Rows",
+    title: "Accountants Email List and CPA Email List | Clean Rows",
     description:
-      "An accountants email list built to your brief: CPAs, partners and firm owners by firm size, services and location. A CPA email list at $199 per 10,000.",
+      "An accountants email list built to your brief: CPAs, partners and firm owners by firm size, service and location. A CPA email list at $199 per 10,000.",
     label: "Accountants email list",
     serviceName: "Accountants email list",
     audience: "B2B teams selling software and services to accounting firms and finance teams",
@@ -6164,7 +6171,7 @@ rolePages.push({
     title: "Accountants email list",
     accent: "CPAs, partners and firm owners",
     intro:
-      "An accountants email list from Clean Rows gives you the CPAs, partners and owners of the accounting firms you target, plus finance controllers where you need them, with verified business emails, phone numbers and firm details. We build it to your firm sizes, services and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+      "An accountants email list is a file of CPAs, partners and accounting firm owners with verified business emails, phone numbers where found and firm details. Clean Rows builds yours fresh by firm size, service and location. A CPA email list is the same order with a stricter title rule. 10,000 contacts cost $199, paid once, in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -6262,6 +6269,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Do you check that every contact holds a CPA license?", "No. We match the title and the public profile. License status sits with the state boards, so check there if your offer depends on it."],
+    ["Can I get an accountants mailing list by firm size?", "Yes. Set a range, such as 1 to 10 staff or 50 and over. We research firms in that range and note the size on every row."],
+    ["Can you build a list of accounting clerks?", "Yes, if you name the titles, such as accounts payable clerk. Fewer junior staff have a public work email, so the list can come out smaller than a partner list. We keep only rows with a verified business email."],
     ["What is an accountants email list?", "An accountants email list is a file of CPAs, partners and accounting firm owners with names, titles, verified business emails and firm details. Accounting software companies, outsourcing firms and financial service providers use it for outreach. Clean Rows builds each list fresh to the firm sizes, services and locations you choose."],
     ["Is a CPA email list the same as an accountants email list?", "Not quite. A CPA email list keeps to licensed accountants, while an accountants email list can also include bookkeepers, enrolled agents and practice managers. Tell us which titles count and we match the titles to your brief before research starts."],
     ["Can I filter accounting firms by the services they offer?", "Yes. Choose tax, audit, bookkeeping, payroll, advisory or outsourced CFO work and we check each firm's own website for those services. You can also leave out firms that only offer services you do not support."],
@@ -6276,6 +6286,9 @@ rolePages.push({
     body: "Send the firm sizes, services, locations and roles you want. We send a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to finance leaders inside companies? See the [CFO email list](/lists/cfo-email-list). Selling to other professional firms? See the [lawyers email list](/lists/law-firms-email-list). Need more than one industry? See [business mailing lists](/lists/business-mailing-lists).",
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-acct-types", "kicker": "CPA AND ACCOUNTING LISTS", "heading": "Accountant and CPA email lists by role", "intro": "Accounting covers firms and in house teams. Pick the row that matches what you sell.", "columns": ["List", "Who is in it", "A good fit when you sell"], "rows": [["CPA email list", "People with CPA in their title or profile", "Tax software, courses or licensed services"], ["Accounting firm owners", "Managing partners, founders and sole owners", "Practice software or services to the firm"], ["Bookkeepers and payroll", "Bookkeeping firm owners, payroll managers", "Payroll, invoicing or banking tools"], ["Accounting clerks", "Accounts payable and accounts receivable staff", "Training, staffing or daily use tools"], ["In house finance", "Controllers and accounting managers at companies", "Finance software for one company"]], "close": ["Selling to finance leaders above the controller? See the [CFO email list](/lists/cfo-email-list). Selling to owners of small firms in every trade? See the [small business email list](/lists/business-owners-email-list).", "For the lenders accountants work with see the [banking industry email list](/lists/banking-email-list)."]},
+  ],
   serviceSchema: serviceSchema(
     "Accountants email list",
     "Accountant and CPA email lists built fresh to the buyer's brief by firm size, services offered and location from public B2B sources. Emails checked with two verification tools and every accountants email list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -6606,7 +6619,7 @@ rolePages.push({
     title: "Retail industry email list",
     accent: "store, buying and ecommerce leaders",
     intro:
-      "A retail industry email list from Clean Rows gives you the owners, operations and store directors, merchandising and buying heads and ecommerce leaders at the retailers you target, with verified business emails, phone numbers and company details. We build it to your categories, store counts and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+      "A retail industry email list is a file of the people who run stores, buying and ecommerce, with verified business emails and company details. Clean Rows builds yours fresh by store type, store count and location, from independent shops to chains. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -6704,6 +6717,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a list of store managers?", "Yes. Ask for store managers as the only title or add them to head office roles. Many store managers share one store inbox, so we keep only those with a named and verified business email."],
+    ["Can you cover convenience stores and general merchandise stores?", "Yes. Name the store types and we research only those. Independent stores usually mean the owner. Chains usually mean a buyer or category manager."],
+    ["Is a retail contact list the same as a retail mailing list?", "Most buyers use the two names for the same file. Ours holds work emails and company details, not shopper data or postal addresses."],
     ["What is a retail industry email list?", "A retail industry email list is a file of decision makers at retailers, such as owners, directors of stores, buyers and ecommerce heads, with verified business emails and company details. Brands, wholesalers and retail software companies use it for outreach. Clean Rows builds each list fresh to the categories and store counts you choose."],
     ["Can I filter retailers by store count?", "Yes. Choose single store retailers, small chains or larger chains and we check each retailer's store locator or website for the count."],
     ["Can I reach retail buyers for my products?", "Yes. Ask for merchandising heads, buying directors and category managers in your product category. Larger chains usually have a buyer per category, while smaller retailers leave buying to the owner."],
@@ -6782,6 +6798,9 @@ rolePages.push({
     ],
     "close": "There are no seats and no credits. To weigh this against a plan, see [B2B data subscription or pay per list](/compare/b2b-data-subscriptions)."
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-retail-types", "kicker": "RETAIL LISTS BY STORE TYPE", "heading": "Retail email lists by store type", "intro": "Name the store type in your brief. Each one buys through a different person.", "columns": ["Store type", "Who to ask for", "Note for the brief"], "rows": [["Grocery and convenience stores", "Owner, Category Manager, Store Manager", "Say if you want chains, independents or both"], ["Apparel and footwear stores", "Buying Director, Head of Merchandising", "Brands and stores can be split into two groups"], ["General merchandise stores", "Buyer, Operations Director", "Set a store count range"], ["Home, furniture and electronics", "Owner, Merchandising Manager", "Name the product category you sell"], ["Online retailers", "Founder, Head of Ecommerce", "Ask for [Shopify store owners](/lists/shopify-store-owners-email-list) if the platform matters"]], "close": ["Selling food products? The [food and beverage industry email list](/lists/food-and-beverage-email-list) covers makers and distributors.", "For one manager per store see the [general managers email list](/lists/general-managers-email-list). For several industries in one order see [business mailing lists](/lists/business-mailing-lists)."]},
+  ],
   serviceSchema: serviceSchema(
     "Retail industry email list",
     "Retail industry email lists built fresh to the buyer's brief by category, store count, channel and location from public B2B sources. Emails checked with two verification tools and every retail industry email list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -7462,7 +7481,7 @@ rolePages.push({
     title: "Shopify store owners email list",
     accent: "owners and ecommerce managers",
     intro:
-      "A Shopify store owners email list from Clean Rows gives you the owners, founders and ecommerce managers of the Shopify stores you target, with verified business emails, phone numbers, store URLs and company details. We build it to your product categories, store sizes and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+      "A Shopify store owners list is a file of the people behind Shopify stores, with the owner name, verified business email, store URL and company details. Clean Rows builds yours fresh by product category, store size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -7560,6 +7579,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a Shopify store email list with phone numbers?", "Yes. Each row has a verified business email and the company HQ phone where one is public. A mobile number is added where one is found and marked on the row."],
+    ["Do you cover WooCommerce or other platforms?", "This page is for Shopify stores. For owners of online stores on any platform ask for ecommerce owners in your brief and we skip the platform check."],
     ["What is a Shopify store owners email list?", "A Shopify store owners email list is a file of the owners, founders and ecommerce managers of stores built on Shopify, with verified business emails, store URLs and company details. App developers, ecommerce agencies and suppliers use it for outreach. Clean Rows builds each list fresh to the product categories and store sizes you choose."],
     ["How do you know a store runs on Shopify?", "Each store is checked during research before it goes in the list. Platform is a targeting rule in the brief, not a tech stack column in the file."],
     ["Is the store URL included?", "Yes. On this list the domain field is the store URL, so every row links to the storefront. You can open it before you write your first line."],
@@ -7614,6 +7635,7 @@ rolePages.push({
     ]
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-shop-stage", "kicker": "OWNERS BY STORE STAGE", "heading": "Shopify store owners by store stage", "intro": "The right contact changes as a store grows. Tell us the stage you serve.", "columns": ["Store stage", "Who to ask for", "What they often need"], "rows": [["New store", "Founder", "Design, product photos or first ads"], ["Growing store", "Owner or Head of Ecommerce", "Email marketing, shipping or stock tools"], ["Established brand", "Head of Ecommerce, Marketing Manager", "Agency services, analytics or wholesale"], ["Retailer with shops and a Shopify site", "Ecommerce Manager, Operations Manager", "Tools that link stores and online sales"]], "close": ["We confirm that the store runs on Shopify when we research it. That check is part of this list only. Selling to physical stores too? See the [retail industry email list](/lists/retail-email-list). Run an agency? See [lead lists for agencies](/for/agencies).", "For lists by industry instead of platform see [business mailing lists](/lists/business-mailing-lists). For marketing leads at larger brands see the [marketing directors email list](/lists/marketing-director-email-list)."]},
     {
       "at": "afterExtra",
       "id": "role-find-owners",
@@ -8626,7 +8648,7 @@ rolePages.push({
     title: "Plastic surgeons email list",
     accent: "plastic, cosmetic and reconstructive surgeons",
     intro:
-      "A plastic surgeons email list from Clean Rows gives you plastic surgeons, cosmetic surgeons, practice owners and medical directors at the practices, surgery centers and hospitals you choose, with verified business emails and practice details, plus LinkedIn URLs where found. We build it to the focus, practice types, size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+      "A plastic surgeons email list is a file of plastic, cosmetic and reconstructive surgeons with exact titles, verified business emails and practice details. Clean Rows builds yours fresh by focus, practice type and location and can add practice owners. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -8724,6 +8746,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a cosmetic surgeons email list?", "Yes. Ask for cosmetic surgeons and we match the title or the services listed by the practice. Some hold a plastic surgery title and some do not, so tell us if you want both."],
+    ["Can you find laser surgeons?", "Yes, by service instead of title. Few doctors use laser surgeon as a job title. We look for surgeons and skin doctors whose practice lists laser treatment."],
     ["What is a plastic surgeons email list?", "A plastic surgeons email list is a file of plastic and cosmetic surgeons, practice owners and med spa medical directors with names, titles, verified business emails and practice details. Aesthetic device, marketing and software companies use it for outreach. Clean Rows builds each list fresh to the focus and roles you choose."],
     ["Do you include cosmetic surgeons?", "Yes. Ask for cosmetic surgeons and we include people who list that title, kept apart from plastic surgeons in the file so you can tell them apart."],
     ["Can I include med spas?", "Yes. Add med spa medical directors and owners as a separate title rule in the same order. We match each person by the title and employer they list."],
@@ -8748,6 +8772,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-ps-types", "kicker": "COSMETIC OR RECONSTRUCTIVE", "heading": "Cosmetic surgeons and plastic surgeons: which to ask for", "intro": "The two terms overlap but they are not the same. Your product decides which one fits.", "columns": ["Group", "Typical work", "A good fit when you sell"], "rows": [["Cosmetic surgeons", "Procedures patients choose and pay for", "Patient financing, marketing or aesthetic devices"], ["Reconstructive surgeons", "Repair after injury, illness or surgery", "Implants, wound care or hospital supplies"], ["Laser and skin practices", "Laser and light treatments", "Laser devices, skin care or training"], ["Hand and microsurgery", "Fine repair of nerves and vessels", "Instruments and optics"]], "close": ["Laser treatments are also done by skin doctors. Add the [dermatologist email list](/lists/dermatologists-email-list) if you sell laser devices. Most cosmetic work happens outside hospitals, so sellers also use the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list).", "For the person who runs the practice see the [medical office managers email list](/lists/medical-office-managers-email-list). For doctors in every specialty see the [physicians email list](/lists/physicians-email-list)."]},
     {
       at: "afterTitles",
       id: "role-plastic-sell",
@@ -9235,7 +9260,7 @@ rolePages.push({
     title: "Physical therapist email list",
     accent: "clinic owners, directors and PTs",
     intro:
-      "A physical therapist email list from Clean Rows gives you physical therapy clinic owners, clinic directors and physical therapists at the outpatient clinics, hospitals and rehab providers you choose, with verified business emails and clinic details, plus LinkedIn URLs where found. We build it to the roles, care settings, size and locations you set and deliver 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+      "A physical therapist email list is a file of clinic owners, directors and therapists with exact titles, verified business emails and clinic details. Clean Rows builds yours fresh by role, care setting and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet that is ready to use in about 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -9333,6 +9358,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a physical therapy directors email list?", "Yes. Ask for Director of Physical Therapy, Clinic Director and Rehabilitation Director. We leave staff therapists out unless you add them."],
+    ["Is a physiotherapist the same as a physical therapist?", "Yes. Physiotherapist is the usual word in many countries and physical therapist is the usual word in the United States. We search for both titles."],
     ["What is a physical therapist email list?", "A physical therapist email list is a file of PT clinic owners, clinic directors and physical therapists with names, titles, verified business emails and clinic details. Rehab equipment, software and staffing companies use it for outreach. Clean Rows builds each physical therapist email list fresh to the roles and care settings you choose."],
     ["Can I target clinic owners only?", "Yes. Ask for owners and founders and we leave staff therapists out. You can add clinic directors as a second title rule in the same order."],
     ["Can I filter by care setting?", "Yes. Choose outpatient clinics, hospitals, home health or sports clinics and we check each employer's own website. You can add clinic size and location."],
@@ -9357,6 +9384,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-pt-director", "kicker": "DIRECTORS AND OWNERS", "heading": "Physical therapy directors email list: who runs the clinic", "intro": "Therapists use a product. Owners and directors pay for it. Pick the row that fits your offer.", "columns": ["Title", "Runs", "Ask for it when you sell"], "rows": [["Clinic Owner", "An independent clinic", "Any purchase for the clinic"], ["Director of Physical Therapy", "The therapy team at a hospital or clinic", "Equipment, software or staffing"], ["Regional Director", "Several clinics in one group", "One contract for all sites"], ["Rehabilitation Director", "Therapy at a nursing or rehab facility", "Rehab equipment or contract therapy"], ["Physical Therapist", "Their own patients", "Courses, small tools or new positions"]], "close": ["A physiatrist is a doctor who specializes in rehabilitation, not a physical therapist. For doctors see the [physicians email list](/lists/physicians-email-list). For spine and joint care see the [chiropractors email list](/lists/chiropractors-email-list).", "For therapy teams inside hospitals see the [hospitals email list](/lists/hospitals-email-list)."]},
     {
       at: "afterTitles",
       id: "role-pt-setting",
@@ -9439,7 +9467,7 @@ rolePages.push({
     title: "Oncologist email list",
     accent: "medical, radiation and surgical oncology",
     intro:
-      "An oncologist email list from Clean Rows gives you medical oncologists, radiation oncologists, surgical oncologists and cancer center leaders at the practices, hospitals and cancer centers you choose. Each row has a verified business email and employer details, plus LinkedIn URLs where found. We build it to the subspecialties, care settings and locations you set and deliver it as a CSV or Google Sheet.",
+      "An oncologist email list is a file of cancer doctors and cancer center leaders with exact titles, verified business emails and employer details. Clean Rows builds yours fresh by subspecialty, care setting and location. An oncology email list can also include practice administrators. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -9537,6 +9565,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a head of oncology email list?", "Yes. Ask for Head of Oncology, Chief of Oncology and Oncology Services Director. We research the person in that role at each hospital or cancer center in your brief."],
+    ["Can I order surgical oncologists only?", "Yes. Name the subspecialty and we keep other oncologists out. Surgical oncologists are a smaller group, so a wider location helps if you need volume."],
     ["What is an oncologist email list?", "An oncologist email list is a file of cancer doctors and cancer center leaders with names, titles, verified business emails and employer details. Pharma, device and software companies use it for outreach. Clean Rows builds each oncologist email list fresh to the subspecialties and settings you choose."],
     ["Can I order radiation oncologists only?", "Yes. Set radiation oncology as the only subspecialty and we leave medical and surgical oncologists out. You can add care setting and location to narrow it further."],
     ["Do you include cancer center administrators?", "Only if you ask. We add them as a separate title rule, so doctors and administrators stay labeled apart in the file."],
@@ -9561,6 +9591,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-onc-dept", "kicker": "ONCOLOGY SERVICE LEADERS", "heading": "Oncology department and service directors", "intro": "Doctors choose treatments. Department leaders choose equipment, software and staff. Ask for both when you sell to a cancer center.", "columns": ["Title", "Runs", "Ask for it when you sell"], "rows": [["Head of Oncology, Chief of Oncology", "The medical team in one hospital", "Clinical products and studies"], ["Oncology Services Director", "The whole cancer program", "Software, planning tools or consulting"], ["Radiation Oncology Manager", "Radiation rooms and schedules", "Equipment, service contracts or training"], ["Infusion Center Manager", "Treatment chairs and nursing staff", "Infusion supplies or staffing"], ["Practice Administrator", "A private oncology group", "Billing, scheduling or patient tools"]], "close": ["Selling to hospital leaders above the department? See the [hospital CEO email list](/lists/hospital-ceo-email-list). Selling to nurses who work in cancer care? See the [nurse practitioners email list](/lists/nurse-practitioners-email-list)."]},
     {
       at: "afterTitles",
       id: "role-onc-setting",
@@ -9637,7 +9668,7 @@ rolePages.push({
     title: "Pathologist email list",
     accent: "anatomic, clinical and lab leadership",
     intro:
-      "A pathologist email list from Clean Rows gives you anatomic pathologists, clinical pathologists, laboratory medical directors and lab managers at the hospital labs, reference labs and pathology groups you choose. Each row has a verified business email and employer details, plus LinkedIn URLs where found. We build it to the roles, lab types and locations you set and deliver it as a CSV or Google Sheet.",
+      "A pathologist email list is a file of doctors who read tissue and lab samples, with exact titles, verified business emails and lab details. Clean Rows builds yours fresh by specialty, lab type and location. A pathology email list can also include lab directors. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -9735,6 +9766,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a cytopathologist email list?", "Yes. Name cytopathology as the specialty and we research doctors whose title or profile shows it. It is a small field, so a wide location works better."],
+    ["Does the list include speech language pathologists?", "No. Speech language pathologists treat speech and swallowing and are not lab doctors. If you need them, name that role in a separate brief."],
     ["What is a pathologist email list?", "A pathologist email list is a file of pathologists and lab leaders with names, titles, verified business emails and employer details. Lab equipment, diagnostics and software companies use it for outreach. Clean Rows builds each list fresh to the roles and lab types you choose."],
     ["Can I reach lab managers as well as pathologists?", "Yes. Lab managers and laboratory medical directors are separate title rules in the brief. We label each row so you can split the file by role."],
     ["Can I target reference labs only?", "Yes. Set independent reference labs as the lab type and we leave hospital labs and private groups out."],
@@ -9758,6 +9791,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-path-types", "kicker": "PATHOLOGY EMAIL LIST", "heading": "Cytopathologist, clinical and anatomic pathologist lists", "intro": "Pathology has several fields. Name the one that uses your product.", "columns": ["Specialty", "Works with", "Ask for it when you sell"], "rows": [["Anatomic pathologists", "Tissue samples and slides", "Slide scanners, stains or image software"], ["Clinical pathologists", "Blood and fluid tests", "Analyzers, reagents or lab systems"], ["Cytopathologists", "Single cells, such as smears", "Cell preparation or screening tools"], ["Forensic pathologists", "Cause of death cases", "Case software or specialist equipment"], ["Molecular pathologists", "Gene and protein tests", "Sequencing and test kits"]], "close": ["Doctors who hold both anatomic and clinical training are often listed as AP and CP. Ask for both words in the brief to include them. Selling to imaging doctors too? See the [radiologist email list](/lists/radiologists-email-list). Selling to hospital leaders? See the [chief medical officer email list](/lists/chief-medical-officer-email-list)."]},
     {
       at: "afterTitles",
       id: "role-path-lab",
@@ -11617,7 +11651,7 @@ rolePages.push({
     title: "Radiologist email list",
     accent: "diagnostic, interventional and imaging leaders",
     intro:
-      "A radiologist email list from Clean Rows gives you diagnostic radiologists, interventional radiologists, radiology group leaders and imaging center directors at the groups, hospitals and imaging centers you choose. Each row has a verified business email and employer details, plus LinkedIn URLs where found. We build it to the subspecialties, settings and locations you set and deliver it as a CSV or Google Sheet.",
+      "A radiologist email list is a file of doctors who read medical images, with exact titles, verified business emails and employer details. Clean Rows builds yours fresh by subspecialty, setting and location and can add imaging directors. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet that is ready in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -11715,6 +11749,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a radiology directors email list?", "Yes. Ask for Director of Radiology, Imaging Director and Radiology Manager. These are usually managers, not doctors, so tell us if you want radiologists in the same file."],
+    ["Can I get diagnostic or pediatric radiologists only?", "Yes. Name the subspecialty and we match it to the title or profile. Pediatric radiologists work mostly at children's hospitals, so include those in the brief."],
     ["What is a radiologist email list?", "A radiologist email list is a file of radiologists and imaging leaders with names, titles, verified business emails and employer details. Imaging equipment, software and teleradiology companies use it for outreach. Clean Rows builds each radiologist email list fresh to the subspecialties and settings you choose."],
     ["Can I target interventional radiologists only?", "Yes. Set interventional radiology as the only subspecialty and we leave diagnostic radiologists out. You can add setting and location."],
     ["Do you include radiologic technologists?", "Only if you ask. Technologists run the scanners rather than read the images, so we add them as a separate title rule and label them in the file."],
@@ -11738,6 +11774,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-rad-directors", "kicker": "RADIOLOGY DIRECTORS LIST", "heading": "Radiology directors email list: doctors or department leaders", "intro": "A radiologist reads the scan. A director runs the department and its budget.", "columns": ["Title", "Role", "Ask for it when you sell"], "rows": [["Radiology Director, Imaging Director", "Runs staff, rooms and spending", "Scanners, service contracts or software"], ["Chair of Radiology", "Leads the doctors", "Clinical tools or research"], ["Diagnostic Radiologist", "Reads scans each day", "Reading software or remote work"], ["Pediatric Radiologist", "Reads scans of children", "Products for children's hospitals"], ["Imaging Center Manager", "Runs one outpatient site", "Scheduling, billing or patient tools"]], "close": ["Ultrasound and x ray staff are technologists, not doctors. Add them by title if you need them. For the hospital buying team see the [hospital procurement email list](/lists/hospital-procurement-email-list). For doctors who treat what the scan finds see the [oncologist email list](/lists/oncologists-email-list).", "For the companies that make the scanners see the [medical device manufacturers email list](/lists/medical-device-manufacturers-email-list). For hospital department contacts see the [hospitals email list](/lists/hospitals-email-list)."]},
     {
       at: "afterTitles",
       id: "role-rad-setting",
