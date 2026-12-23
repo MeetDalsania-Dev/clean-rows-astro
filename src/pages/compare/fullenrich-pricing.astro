@@ -1,0 +1,264 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does FullEnrich cost?",
+    "FullEnrich Pro starts at $29 a month for 500 credits. The 1,000 credit tier is $55 a month or $49 on annual billing. All tiers are listed on [its pricing page](https://fullenrich.com/pricing) (checked December 2026).",
+  ],
+  [
+    "What does one FullEnrich credit buy?",
+    "One credit buys one work email. A mobile number uses 10 credits and a personal email uses 3. Nothing is charged when no verified result is found.",
+  ],
+  [
+    "Does FullEnrich charge per user?",
+    "No. Users are unlimited on the trial and on Pro. The price depends only on the number of credits.",
+  ],
+  [
+    "Do FullEnrich credits roll over?",
+    "Yes. Credits roll over for 3 months on monthly billing and for 12 months on yearly billing.",
+  ],
+  [
+    "Is there a free FullEnrich plan?",
+    "There is a free trial with 50 credits and no card. It is a trial, not a monthly free plan. More credits can be earned by inviting team members.",
+  ],
+  [
+    "When is a one time list the better buy?",
+    "A list is the better buy when you do not have the names yet. Clean Rows charges $199 for 10,000 contacts, paid once. FullEnrich fits better when you hold the names and need the missing emails or mobiles.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="FullEnrich Pricing: Every Tier and Credit | Clean Rows"
+  description="FullEnrich pricing explained: all 11 Pro tiers by month and by year, what one credit buys, the price per email and when a one time list costs less."
+  modified="2026-12-23"
+  label="FullEnrich pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="FullEnrich pricing"
+    title="FullEnrich pricing: every Pro tier, what a credit buys and yearly cost"
+    description="FullEnrich pricing starts at $29 a month for 500 credits and reaches $3,500 a month for 100,000 credits on one plan, Pro. All tiers come from [FullEnrich’s pricing page](https://fullenrich.com/pricing) (checked December 2026). A free trial gives 50 credits. If you need the people as well as their contact details, Clean Rows builds the list to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See Pro tiers"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="fe-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ALL CREDIT TIERS</p>
+          <h2 id="fe-plans">FullEnrich pricing by credit tier</h2>
+        </div>
+        <p>There is one paid plan with 11 sizes. Features stay the same and users are unlimited, so credits are the only thing that moves the price.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="fe-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="FullEnrich pricing by credit tier" aria-describedby="fe-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Credits a month</th>
+              <th scope="col">Billed monthly (checked December 2026)</th>
+              <th scope="col">Billed annually (checked December 2026)</th>
+              <th scope="col">Total for the year on annual billing</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">500</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$29 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$26 a month</a></td><td data-label="Total for the year"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$312</a></td></tr>
+            <tr><th scope="row">750</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$42.75 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$39 a month</a></td><td data-label="Total for the year"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$468</a></td></tr>
+            <tr><th scope="row">1,000</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$55 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$49 a month</a></td><td data-label="Total for the year"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$588</a></td></tr>
+            <tr><th scope="row">1,500</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$79.50 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$71 a month</a></td><td data-label="Total for the year"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$852</a></td></tr>
+            <tr><th scope="row">2,000</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$104 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$94 a month</a></td><td data-label="Total for the year"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$1,128</a></td></tr>
+            <tr><th scope="row">5,000</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$255 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$232 a month</a></td><td data-label="Total for the year"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$2,784</a></td></tr>
+            <tr><th scope="row">10,000</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$499 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$454 a month</a></td><td data-label="Total for the year"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$5,448</a></td></tr>
+            <tr><th scope="row">15,000</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$720 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$655 a month</a></td><td data-label="Total for the year"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$7,860</a></td></tr>
+            <tr><th scope="row">25,000</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$1,150 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$1,046 a month</a></td><td data-label="Total for the year"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$12,552</a></td></tr>
+            <tr><th scope="row">50,000</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$1,950 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$1,769 a month</a></td><td data-label="Total for the year"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$21,228</a></td></tr>
+            <tr><th scope="row">100,000</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$3,500 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$3,150 a month</a></td><td data-label="Total for the year"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$37,800</a></td></tr>
+            <tr><th scope="row">More than 100,000</th><td data-label="Billed monthly"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">Enterprise, custom</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">Enterprise, custom</a></td><td data-label="Total for the year">By quote</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="fe-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT RULES</p>
+          <h2 id="fe-credits">What one FullEnrich credit buys</h2>
+        </div>
+        <p>FullEnrich looks up a person across several data sources in turn. You pay when it finds a verified result.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="fe-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What one FullEnrich credit buys" aria-describedby="fe-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Result</th>
+              <th scope="col">Credits (checked December 2026)</th>
+              <th scope="col">Cost at the 1,000 tier, billed monthly</th>
+              <th scope="col">Cost at the 10,000 tier, billed monthly</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Work email</th><td data-label="Credits"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">1 credit</a></td><td data-label="Cost at the 1,000 tier">5.5 cents</td><td data-label="Cost at the 10,000 tier">About 5 cents</td></tr>
+            <tr><th scope="row">Mobile phone number</th><td data-label="Credits"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">10 credits</a></td><td data-label="Cost at the 1,000 tier">55 cents</td><td data-label="Cost at the 10,000 tier">About 50 cents</td></tr>
+            <tr><th scope="row">Personal email</th><td data-label="Credits"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">3 credits</a></td><td data-label="Cost at the 1,000 tier">16.5 cents</td><td data-label="Cost at the 10,000 tier">About 15 cents</td></tr>
+            <tr><th scope="row">Reverse email lookup</th><td data-label="Credits"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">1 credit</a></td><td data-label="Cost at the 1,000 tier">5.5 cents</td><td data-label="Cost at the 10,000 tier">About 5 cents</td></tr>
+            <tr><th scope="row">Profile and company data on its own</th><td data-label="Credits"><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">A quarter of a credit</a></td><td data-label="Cost at the 1,000 tier">About 1.4 cents</td><td data-label="Cost at the 10,000 tier">About 1.2 cents</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Unused credits roll over for 3 months on monthly billing and 12 months on yearly billing. Landlines are not charged.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="fe-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="fe-annual">What FullEnrich costs in a year</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="fe-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What FullEnrich costs in a year" aria-describedby="fe-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Tier</th>
+              <th scope="col">12 monthly payments</th>
+              <th scope="col">Billed annually</th>
+              <th scope="col">Work emails in a year at that tier</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">500 credits</th><td data-label="12 monthly payments">$348</td><td data-label="Billed annually">$312</td><td data-label="Work emails in a year">Up to 6,000</td></tr>
+            <tr><th scope="row">1,000 credits</th><td data-label="12 monthly payments">$660</td><td data-label="Billed annually">$588</td><td data-label="Work emails in a year">Up to 12,000</td></tr>
+            <tr><th scope="row">5,000 credits</th><td data-label="12 monthly payments">$3,060</td><td data-label="Billed annually">$2,784</td><td data-label="Work emails in a year">Up to 60,000</td></tr>
+            <tr><th scope="row">10,000 credits</th><td data-label="12 monthly payments">$5,988</td><td data-label="Billed annually">$5,448</td><td data-label="Work emails in a year">Up to 120,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Mobiles change the sum quickly. A person with both a work email and a mobile uses 11 credits, so 1,000 credits cover about 90 people.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="fe-suits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">GOOD FIT</p>
+        <h2 id="fe-suits">Who FullEnrich suits</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>Teams with a list of names or LinkedIn profiles and gaps in the emails or phones.</li>
+            <li>Operations people who push enrichment through an API or a CRM.</li>
+            <li>Groups of any size, since users are free.</li>
+            <li>Callers who only want to pay for mobiles that are found.</li>
+          </ul>
+        </div>
+        <p>You bring the names or search for them in the tool. The choice of who belongs on the list stays with you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="fe-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">PLAN OR LIST</p>
+        <h2 id="fe-fit">When a one time list costs less than FullEnrich</h2>
+        <p>A worked example: 10,000 work emails use 10,000 credits, which is the $499 monthly tier. A Clean Rows list of 10,000 contacts costs $199, paid once, with the people chosen for you from a brief.</p>
+        <p>Clean Rows finds the companies and people first, then their details. Two verification tools check every business email and a person reviews the file. We never include personal emails. Mobiles are on roughly 50 to 60 percent of rows, marked. Read <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You start from a market, not from a list of names.</li>
+            <li>You need thousands of work emails in one go.</li>
+            <li>You want titles and companies checked by a person.</li>
+            <li>Credits for one project would push you up several tiers.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>FullEnrich usually fits better when</h3>
+          <ul>
+            <li>You already have the people and lack an email or phone.</li>
+            <li>A mobile matters more to you than the full row.</li>
+            <li>Enrichment has to run inside your own workflow.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="FullEnrich pricing FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="fe-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="fe-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>Run the 50 trial credits on people you know. Then send your ICP through the <a class="ed-inline" href="/free-sample">free sample form</a> and see who we find. The sample arrives within 24 hours with no card, call or signup.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="fe-sources">
+    <div class="ed-wrap">
+      <h2 id="fe-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">FullEnrich pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."], ["/blog/b2b-contact-data-explained", "B2B contact data explained", "Fields, sources and checks in a contact file."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."]]} />
+</Layout>

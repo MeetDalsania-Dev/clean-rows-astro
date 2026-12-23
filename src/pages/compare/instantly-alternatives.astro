@@ -1,0 +1,360 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What is a good alternative to Instantly for cold email?",
+    "Smartlead is the closest match because it also prices by contacts and sends. Saleshandy adds lead credits to the plan and lemlist adds LinkedIn, calls and SMS. Pick by the channel you need.",
+  ],
+  [
+    "How much does Instantly cost?",
+    "Instantly Outreach starts at $47 a month and lead credits start at $47 a month on the pricing page as a separate plan. Yearly billing lowers both to $37.60 a month. See [Instantly’s pricing page](https://instantly.ai/pricing) (checked December 2026).",
+  ],
+  [
+    "Does Instantly include leads?",
+    "Not in the Outreach plans. Leads come through Instantly Credits, which is its own subscription. Finding a work email uses about 1.5 credits on average.",
+  ],
+  [
+    "Do Instantly credits expire?",
+    "Yes. Credits expire 2 months after purchase on monthly plans and 1 year after purchase on annual plans if you do not use them.",
+  ],
+  [
+    "Is there a cheaper way to get leads for Instantly?",
+    "For a full campaign, a one time list can cost less than credits. Clean Rows charges $199 for 10,000 contacts and you import the file into Instantly. For small weekly top ups, credits are simpler.",
+  ],
+  [
+    "Which alternative suits an agency?",
+    "Agencies usually need many inboxes, separate client lists and one bill. Compare Smartlead and Instantly on sending, then order a separate list for each client. That keeps the data cost tied to the client who uses it.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Instantly Alternatives: Sending and Lead Data | Clean Rows"
+  description="Instantly alternatives compared for sending and for lead data: prices, what one credit buys, the yearly cost and when a one time list costs less."
+  modified="2026-12-23"
+  label="Instantly alternatives"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="Instantly alternatives"
+    title="Instantly alternatives for cold email and for lead data"
+    description="Instantly alternatives split into two jobs. To replace the sending, look at Smartlead, Saleshandy or lemlist. To replace the lead database, look at Apollo, UpLead or a list built for you. Instantly sells the two jobs as separate plans, so you can swap one and keep the other. For the lead side, Clean Rows builds a list to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See sending alternatives"
+    secondaryHref="#sending"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "CM", title: "Marketing Director" },
+      ],
+      chips: ["Verified emails", "CSV or Google Sheet"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="ins-cost">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CURRENT PRICING</p>
+          <h2 id="ins-cost">What Instantly charges for each job</h2>
+        </div>
+        <p>Outreach plans pay for sending. Instantly Credits pay for leads and AI work. Both come from <a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">Instantly’s pricing page</a> (checked December 2026).</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ins-cost-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What Instantly charges for each job" aria-describedby="ins-cost-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Billed monthly</th>
+              <th scope="col">On yearly billing</th>
+              <th scope="col">12 months, billed monthly</th>
+              <th scope="col">12 months, billed yearly</th>
+              <th scope="col">Limit each month</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Outreach Growth</th>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">$47</a></td>
+              <td data-label="On yearly billing"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">$37.60</a></td>
+              <td data-label="12 months, billed monthly">$564</td>
+              <td data-label="12 months, billed yearly">$451.20</td>
+              <td data-label="Limit each month">1,000 contacts, 5,000 emails</td>
+            </tr>
+            <tr>
+              <th scope="row">Outreach Hypergrowth</th>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">$107</a></td>
+              <td data-label="On yearly billing"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">$85.58</a></td>
+              <td data-label="12 months, billed monthly">$1,284</td>
+              <td data-label="12 months, billed yearly">$1,026.96</td>
+              <td data-label="Limit each month">25,000 contacts, 125,000 emails</td>
+            </tr>
+            <tr>
+              <th scope="row">Outreach Light Speed</th>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">$358</a></td>
+              <td data-label="On yearly billing"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">$286.30</a></td>
+              <td data-label="12 months, billed monthly">$4,296</td>
+              <td data-label="12 months, billed yearly">$3,435.60</td>
+              <td data-label="Limit each month">100,000 contacts, 500,000 emails</td>
+            </tr>
+            <tr>
+              <th scope="row">Credits Growth</th>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">$47</a></td>
+              <td data-label="On yearly billing"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">$37.60</a></td>
+              <td data-label="12 months, billed monthly">$564</td>
+              <td data-label="12 months, billed yearly">$451.20</td>
+              <td data-label="Limit each month">1,500 to 2,000 credits</td>
+            </tr>
+            <tr>
+              <th scope="row">Credits Supersonic</th>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">$97</a></td>
+              <td data-label="On yearly billing"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">$87.30</a></td>
+              <td data-label="12 months, billed monthly">$1,164</td>
+              <td data-label="12 months, billed yearly">$1,047.60</td>
+              <td data-label="Limit each month">5,000 to 7,500 credits</td>
+            </tr>
+            <tr>
+              <th scope="row">Hyper Credits</th>
+              <td data-label="Billed monthly"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">From $197</a></td>
+              <td data-label="On yearly billing"><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">From $177.30</a></td>
+              <td data-label="12 months, billed monthly">From $2,364</td>
+              <td data-label="12 months, billed yearly">From $2,127.60</td>
+              <td data-label="Limit each month">10,000 to 200,000 credits</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">A team that wants entry level sending and entry level leads pays for two plans, so $94 a month before extra credits.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ins-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDIT RULES</p>
+          <h2 id="ins-credits">What one Instantly credit buys</h2>
+        </div>
+        <p>Instantly’s <a class="ed-inline" href="https://instantly.ai/pricing.md" rel="noopener">plain text price list</a> gives average rates (checked December 2026).</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ins-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What one Instantly credit buys" aria-describedby="ins-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Action</th>
+              <th scope="col">Credits used</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Find a work email for one lead</th><td data-label="Credits used"><a class="ed-inline" href="https://instantly.ai/pricing.md" rel="noopener">About 1.5 credits</a></td></tr>
+            <tr><th scope="row">Other enrichment tasks for one lead</th><td data-label="Credits used"><a class="ed-inline" href="https://instantly.ai/pricing.md" rel="noopener">About half a credit</a></td></tr>
+            <tr><th scope="row">One lead from the AI Sales Agent</th><td data-label="Credits used"><a class="ed-inline" href="https://instantly.ai/pricing.md" rel="noopener">5 credits</a></td></tr>
+            <tr><th scope="row">One reply from the AI Reply Agent</th><td data-label="Credits used"><a class="ed-inline" href="https://instantly.ai/pricing.md" rel="noopener">5 credits</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Unused credits expire 2 months after purchase on monthly plans and 1 year after purchase on annual plans.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" id="sending" aria-labelledby="ins-send">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FOR SENDING</p>
+          <h2 id="ins-send">Instantly alternatives for sending</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ins-send-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Instantly alternatives for sending" aria-describedby="ins-send-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Tool</th>
+              <th scope="col">Entry price (checked December 2026)</th>
+              <th scope="col">Contacts and emails at that price</th>
+              <th scope="col">What is different</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Smartlead</th><td data-label="Entry price"><a class="ed-inline" href="https://www.smartlead.ai/pricing" rel="noopener">$39 a month</a></td><td data-label="Contacts and emails">2,000 contacts, 6,000 emails</td><td data-label="What is different">Contacts are unlimited from the $174 plan</td></tr>
+            <tr><th scope="row">Saleshandy</th><td data-label="Entry price"><a class="ed-inline" href="https://www.saleshandy.com/pricing" rel="noopener">$41 a month</a></td><td data-label="Contacts and emails">2,000 active prospects, 6,000 emails</td><td data-label="What is different">Lead finder credits come with the plan</td></tr>
+            <tr><th scope="row">lemlist</th><td data-label="Entry price"><a class="ed-inline" href="https://www.lemlist.com/pricing" rel="noopener">$69 a month</a></td><td data-label="Contacts and emails">50,000 emails, unlimited users</td><td data-label="What is different">LinkedIn, calls and SMS on the Multichannel plan</td></tr>
+            <tr><th scope="row">Snov.io</th><td data-label="Entry price"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$49 a month</a></td><td data-label="Contacts and emails">5,000 recipients, unlimited emails</td><td data-label="What is different">Finder and verifier credits in the same plan</td></tr>
+            <tr><th scope="row">Reply</th><td data-label="Entry price"><a class="ed-inline" href="https://reply.io/pricing/" rel="noopener">From $49 a user a month, billed annually</a></td><td data-label="Contacts and emails">1,000 active contacts, unlimited emails</td><td data-label="What is different">Calls, SMS and LinkedIn can be added</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">All five publish a price. Set the contact limit beside your list size before you compare the monthly fee.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ins-data">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FOR LEAD DATA</p>
+          <h2 id="ins-data">Instantly alternatives for lead data</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ins-data-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Instantly alternatives for lead data" aria-describedby="ins-data-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Option</th>
+              <th scope="col">Entry price (checked December 2026)</th>
+              <th scope="col">What it buys</th>
+              <th scope="col">Who does the searching</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Apollo</th><td data-label="Entry price"><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">$49 a seat a month, billed annually</a></td><td data-label="What it buys">30,000 credits a year; 1 credit an email, 8 a phone number</td><td data-label="Who does the searching">You</td></tr>
+            <tr><th scope="row">UpLead</th><td data-label="Entry price"><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$99 a month</a></td><td data-label="What it buys">170 contacts a month with email and mobile direct dial</td><td data-label="Who does the searching">You</td></tr>
+            <tr><th scope="row">Hunter</th><td data-label="Entry price"><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">$49 a month</a></td><td data-label="What it buys">2,000 credits a month; 1 credit an email</td><td data-label="Who does the searching">You</td></tr>
+            <tr><th scope="row">Bookyourdata</th><td data-label="Entry price"><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$99 once for 250 credits</a></td><td data-label="What it buys">1 contact a credit, credits never expire</td><td data-label="Who does the searching">You</td></tr>
+            <tr><th scope="row">Clean Rows</th><td data-label="Entry price"><a class="ed-inline" href="/pricing">$199 once</a></td><td data-label="What it buys">10,000 contacts in a finished file</td><td data-label="Who does the searching">We do, from your brief</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="ins-list">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDITS OR A LIST</p>
+          <h2 id="ins-list">When a one time list costs less than lead credits</h2>
+        </div>
+        <p>At about 1.5 credits an email, 10,000 emails take around 15,000 credits.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="ins-list-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Way to get 10,000 emails" aria-describedby="ins-list-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Way to get 10,000 emails</th>
+              <th scope="col">What it takes</th>
+              <th scope="col">Cost</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Instantly Credits Supersonic</th><td data-label="What it takes">3 months at 5,000 credits</td><td data-label="Cost">$291</td></tr>
+            <tr><th scope="row">Hyper Credits</th><td data-label="What it takes">2 months at 10,000 credits</td><td data-label="Cost">$394</td></tr>
+            <tr><th scope="row">Clean Rows list</th><td data-label="What it takes">One order</td><td data-label="Cost">$199, paid once</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list usually costs less when</h3>
+          <ul>
+            <li>You load a full campaign at the start.</li>
+            <li>You send for clients and bill each list to a project.</li>
+            <li>Credits keep expiring before you use them.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Instantly Credits usually fit better when</h3>
+          <ul>
+            <li>You want leads to move straight into a campaign.</li>
+            <li>You run AI research on each row.</li>
+            <li>You top up with small batches every week.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="ed-note">Clean Rows replaces the data side only. It has no inboxes, warmup or sequences. We research each contact for your brief from public B2B sources, run business emails through two verification tools and have a person check the file. Roughly 50 to 60 percent of rows include a mobile, marked. Import the CSV or Google Sheet into Instantly or any sender. See <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="ins-switch">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">SWITCH OR STAY</p>
+        <h2 id="ins-switch">Who should switch and who should stay</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>Stay if sending works, inboxes are healthy and only the leads run short. Change the lead source first.</li>
+            <li>Switch the sender if you need LinkedIn or calls in the same sequence.</li>
+            <li>Switch both if one user pays for two plans and uses little of either.</li>
+            <li>Agencies: price each option for all clients together, not for one.</li>
+          </ul>
+        </div>
+        <p>More detail on the senders sits on <a class="ed-inline" href="/compare/lemlist-alternatives">lemlist alternatives</a>. Agencies can also read about <a class="ed-inline" href="/for/agencies">B2B lead lists for agencies</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Instantly alternatives FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="ins-test">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="ins-test">Try new data in your current sender</h2>
+      </div>
+      <div>
+        <p>Before you move inboxes, test the list. Send your ICP through the <a class="ed-inline" href="/free-sample">free sample form</a> and import the rows. The sample arrives within 24 hours with no card, call or signup.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint ed-sources" aria-labelledby="ins-sources">
+    <div class="ed-wrap">
+      <h2 id="ins-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://instantly.ai/pricing" rel="noopener">Instantly pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://instantly.ai/pricing.md" rel="noopener">Instantly price list in plain text</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.smartlead.ai/pricing" rel="noopener">Smartlead pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.saleshandy.com/pricing" rel="noopener">Saleshandy pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.lemlist.com/pricing" rel="noopener">lemlist pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">Snov.io pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://reply.io/pricing/" rel="noopener">Reply pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.apollo.io/pricing" rel="noopener">Apollo pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">UpLead pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">Hunter pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">Bookyourdata pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/lemlist-alternatives", "lemlist alternatives", "lemlist plans and five alternatives compared."], ["/for/agencies", "B2B lead lists for agencies", "One brief and file per client campaign."], ["/blog/how-to-find-leads-for-cold-email", "How to find leads for cold email", "Free and paid lead sources compared."]]} />
+</Layout>

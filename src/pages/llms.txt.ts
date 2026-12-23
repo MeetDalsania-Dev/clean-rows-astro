@@ -33,6 +33,10 @@ const compare: Link[] = [
   ["/compare/hunter-pricing", "Hunter pricing", "Hunter Free, Starter, Growth, Scale and Enterprise prices, credit rules, yearly totals and per list comparison."],
   ["/compare/data-axle-pricing", "Data Axle pricing", "Data Axle Salesgenie Basic, Pro and Team prices, credits, 12 month totals and per list comparison."],
   ["/compare/d-b-hoovers-pricing", "D&B Hoovers pricing", "D&B Hoovers Essentials monthly and annual prices, company and contact credits, yearly totals and per list comparison."],
+  ["/compare/lemlist-alternatives", "lemlist alternatives", "lemlist plans and five alternatives compared on channels, entry price, credits and yearly cost, plus a one time list."],
+  ["/compare/instantly-alternatives", "Instantly alternatives", "Alternatives to Instantly for sending and for lead data, with entry prices, credit rules and yearly cost."],
+  ["/compare/fullenrich-pricing", "FullEnrich pricing", "All FullEnrich Pro tiers by month and year, credit costs for emails and mobiles, yearly totals and per list comparison."],
+  ["/compare/snov-io-pricing", "Snov.io pricing", "Snov.io Starter, Pro and Ultra prices by month and year, credits, recipients, tokens and per list comparison."],
   ["/b2b-contact-database", "B2B contact database", "B2B contact database providers compared by price model and per list fit."],
 ];
 

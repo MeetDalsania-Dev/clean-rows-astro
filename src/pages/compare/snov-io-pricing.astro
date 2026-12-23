@@ -1,0 +1,263 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "How much does Snov.io cost per month?",
+    "Snov.io Starter is $49 a month and Pro plans run from $119 to $799 a month. Annual billing takes 25 percent off. The prices are on [Snov.io’s pricing page](https://snov.io/pricing) (checked December 2026).",
+  ],
+  [
+    "Is Snov.io free?",
+    "There is a trial plan at $0 that renews every month with 50 credits and 100 recipients. It leaves out exports, bulk search and API access.",
+  ],
+  [
+    "What does one Snov.io credit buy?",
+    "One credit pays for one email search or one email verification. Bulk Domain Search uses 2 credits for each domain where emails are found.",
+  ],
+  [
+    "Does Snov.io charge per user?",
+    "No. Paid Sales Suite plans include unlimited team seats. The plans differ by credits, recipients and tokens.",
+  ],
+  [
+    "Do Snov.io credits roll over?",
+    "Yes, as long as the plan keeps renewing. Recipients and plan tokens do not roll over.",
+  ],
+  [
+    "Is a one time list cheaper than Snov.io?",
+    "It can be when you need thousands of contacts once. Clean Rows charges $199 for 10,000 contacts, paid once. Snov.io fits better when you find and email new leads every week.",
+  ],
+];
+
+const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
+---
+
+<Layout
+  title="Snov.io Pricing: Plans, Credits and Yearly Cost | Clean Rows"
+  description="Snov.io pricing explained: Starter, Pro S, M, L and Ultra, what one credit buys, monthly and annual totals and when a one time list costs less."
+  modified="2026-12-23"
+  label="Snov.io pricing"
+  faqs={faqs}
+  crumb={crumb}
+>
+  <Hero
+    crumb={crumb}
+    label="Snov.io pricing"
+    title="Snov.io pricing: every plan, what a credit buys and what a year costs"
+    description="Snov.io pricing starts at $49 a month for Starter or $36.75 a month on annual billing, with Pro plans from $119 to $799 a month, all from [Snov.io’s pricing page](https://snov.io/pricing) (checked December 2026). Seats are unlimited. If you need a finished list rather than a finder, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See Snov.io plans"
+    secondaryHref="#plans"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "b2b_leads.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VS", title: "VP of Sales" },
+        { initials: "CE", title: "CEO" },
+        { initials: "HR", title: "HR Director" },
+      ],
+      chips: ["Verified emails", "LinkedIn where found"],
+    }}
+    strip={[
+      { strong: "Two email checks", sub: "Every address passes two verification tools" },
+      { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
+      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="plans" aria-labelledby="sn-plans">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SALES SUITE PLANS</p>
+          <h2 id="sn-plans">Snov.io pricing plans</h2>
+        </div>
+        <p>These are the Sales Suite plans. LinkedIn Automation and Phone and Data Enrichment have their own tabs and their own prices.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="sn-plans-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Snov.io pricing plans" aria-describedby="sn-plans-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Billed monthly (checked December 2026)</th>
+              <th scope="col">Billed annually (checked December 2026)</th>
+              <th scope="col">Credits a month</th>
+              <th scope="col">Recipients a month</th>
+              <th scope="col">Enrichment tokens</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Trial</th><td data-label="Billed monthly"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$0</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$0</a></td><td data-label="Credits a month">50</td><td data-label="Recipients a month">100</td><td data-label="Enrichment tokens">25</td></tr>
+            <tr><th scope="row">Starter</th><td data-label="Billed monthly"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$49 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$36.75 a month</a></td><td data-label="Credits a month">1,500</td><td data-label="Recipients a month">5,000</td><td data-label="Enrichment tokens">100</td></tr>
+            <tr><th scope="row">Pro S</th><td data-label="Billed monthly"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$119 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$89.25 a month</a></td><td data-label="Credits a month">5,000</td><td data-label="Recipients a month">25,000</td><td data-label="Enrichment tokens">150</td></tr>
+            <tr><th scope="row">Pro M</th><td data-label="Billed monthly"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$219 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$164.25 a month</a></td><td data-label="Credits a month">20,000</td><td data-label="Recipients a month">50,000</td><td data-label="Enrichment tokens">300</td></tr>
+            <tr><th scope="row">Pro L</th><td data-label="Billed monthly"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$419 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$314.25 a month</a></td><td data-label="Credits a month">50,000</td><td data-label="Recipients a month">100,000</td><td data-label="Enrichment tokens">500</td></tr>
+            <tr><th scope="row">Ultra</th><td data-label="Billed monthly"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$799 a month</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">$599.25 a month</a></td><td data-label="Credits a month">100,000</td><td data-label="Recipients a month">200,000</td><td data-label="Enrichment tokens">750</td></tr>
+            <tr><th scope="row">Custom Ultra</th><td data-label="Billed monthly"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">Custom</a></td><td data-label="Billed annually"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">Custom</a></td><td data-label="Credits a month">From 200,000</td><td data-label="Recipients a month">From 400,000</td><td data-label="Enrichment tokens">From 750</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">A 3 month option sits between monthly and annual billing.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="sn-credits">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CREDITS AND LIMITS</p>
+          <h2 id="sn-credits">What Snov.io credits buy</h2>
+        </div>
+        <p>Snov.io meters three things: credits for finding and checking emails, recipients for sending and tokens for other enrichment. The rates are in its <a class="ed-inline" href="https://snov.io/knowledgebase/quotas-overview/" rel="noopener">guide to plan limits</a>.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="sn-credits-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What Snov.io credits buy" aria-describedby="sn-credits-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Action</th>
+              <th scope="col">What it uses (checked December 2026)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">One email search or one email verification</th><td data-label="What it uses"><a class="ed-inline" href="https://snov.io/knowledgebase/quotas-overview/" rel="noopener">1 credit</a></td></tr>
+            <tr><th scope="row">LinkedIn email search, email found and verified</th><td data-label="What it uses"><a class="ed-inline" href="https://snov.io/knowledgebase/quotas-overview/" rel="noopener">1 credit per person</a></td></tr>
+            <tr><th scope="row">Bulk Domain Search</th><td data-label="What it uses"><a class="ed-inline" href="https://snov.io/knowledgebase/quotas-overview/" rel="noopener">2 credits per domain where emails are found</a></td></tr>
+            <tr><th scope="row">Deliverability check</th><td data-label="What it uses"><a class="ed-inline" href="https://snov.io/knowledgebase/quotas-overview/" rel="noopener">50 credits</a></td></tr>
+            <tr><th scope="row">First message to a lead in a campaign</th><td data-label="What it uses"><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">1 recipient; follow ups in the same period are free</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Finding an email and verifying it later are separate actions. Credits roll over while your plan keeps renewing. Recipients do not.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="sn-annual">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ANNUAL TOTALS</p>
+          <h2 id="sn-annual">What Snov.io costs in a year</h2>
+        </div>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="sn-annual-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What Snov.io costs in a year" aria-describedby="sn-annual-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">12 monthly payments</th>
+              <th scope="col">Annual billing</th>
+              <th scope="col">Credits in 12 months</th>
+              <th scope="col">Price per credit, annual</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Starter</th><td data-label="12 monthly payments">$588</td><td data-label="Annual billing">$441</td><td data-label="Credits in 12 months">18,000</td><td data-label="Price per credit, annual">About 2.5 cents</td></tr>
+            <tr><th scope="row">Pro S</th><td data-label="12 monthly payments">$1,428</td><td data-label="Annual billing">$1,071</td><td data-label="Credits in 12 months">60,000</td><td data-label="Price per credit, annual">About 1.8 cents</td></tr>
+            <tr><th scope="row">Pro M</th><td data-label="12 monthly payments">$2,628</td><td data-label="Annual billing">$1,971</td><td data-label="Credits in 12 months">240,000</td><td data-label="Price per credit, annual">Under 1 cent</td></tr>
+            <tr><th scope="row">Pro L</th><td data-label="12 monthly payments">$5,028</td><td data-label="Annual billing">$3,771</td><td data-label="Credits in 12 months">600,000</td><td data-label="Price per credit, annual">Under 1 cent</td></tr>
+            <tr><th scope="row">Ultra</th><td data-label="12 monthly payments">$9,588</td><td data-label="Annual billing">$7,191</td><td data-label="Credits in 12 months">1.2 million</td><td data-label="Price per credit, annual">Under 1 cent</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">The jump that matters is Pro S to Pro M: less than twice the price for four times the credits.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="sn-suits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">GOOD FIT</p>
+        <h2 id="sn-suits">Who Snov.io suits</h2>
+      </div>
+      <div>
+        <div class="ed-two-lists ed-one-list">
+          <ul>
+            <li>Small teams that want finder, verifier, warmup and campaigns in one login.</li>
+            <li>Groups that would pay per seat elsewhere.</li>
+            <li>Users who work from company domains or LinkedIn profiles.</li>
+            <li>Agencies that send a lot and want recipients and credits on one bill.</li>
+          </ul>
+        </div>
+        <p>If phone numbers are what you need, look at its separate enrichment tab before you choose a plan, because credits here are for email.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="sn-fit">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">PLAN OR LIST</p>
+        <h2 id="sn-fit">When a one time list costs less than Snov.io</h2>
+        <p>A worked example: 10,000 email searches need 10,000 credits. That takes seven months of Starter at $343 or one month of Pro M at $219. A Clean Rows list of 10,000 contacts costs $199, paid once and arrives as a finished file.</p>
+        <p>The file has a name, exact title, company, domain, verified business email, company HQ phone and LinkedIn URLs where found. A mobile is there on roughly 50 to 60 percent of rows, marked. Two verification tools and a human review come before delivery. See <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+      </div>
+      <div class="ed-two-lists">
+        <article>
+          <h3>A list built to your ICP usually costs less when</h3>
+          <ul>
+            <li>You need one large audience, then nothing for a while.</li>
+            <li>Nobody has time to search domain by domain.</li>
+            <li>You already pay for a sending tool.</li>
+            <li>Phones and exact titles matter as much as emails.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Snov.io usually fits better when</h3>
+          <ul>
+            <li>You find leads and email them in the same week, every week.</li>
+            <li>You want warmup and a small CRM with the finder.</li>
+            <li>You check lists you already own.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FAQ title="Snov.io pricing FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="sn-try">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+        <h2 id="sn-try">Compare with a real file</h2>
+      </div>
+      <div>
+        <p>The 50 trial credits show you how the finder handles your market. For the same audience as a finished list, use the <a class="ed-inline" href="/free-sample">free sample form</a>. It arrives within 24 hours with no card, call or signup.</p>
+        <div class="section-cta">
+          <div class="cta-pair">
+            <a class="button cta-primary" data-sample href="#contact">Get a free sample</a>
+            <a class="button cta-secondary" href="/pricing">See packages</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-sources" aria-labelledby="sn-sources">
+    <div class="ed-wrap">
+      <h2 id="sn-sources" class="ed-kicker">SOURCES</h2>
+      <ul>
+        <li><a class="ed-inline" href="https://snov.io/pricing" rel="noopener">Snov.io pricing</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="https://snov.io/knowledgebase/quotas-overview/" rel="noopener">Snov.io plan limits</a><span>Checked December 2026</span></li>
+        <li><a class="ed-inline" href="/pricing">Clean Rows pricing</a><span>Standard packages, one time, no seat fees.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+  <Related items={[["/compare/lemlist-alternatives", "lemlist alternatives", "lemlist plans and five alternatives compared."], ["/b2b-data-pricing", "B2B data pricing by provider", "Providers compared on entry prices and billing."], ["/blog/how-to-verify-clean-b2b-email-list", "How to verify and clean a B2B email list", "Layered checks before you send."]]} />
+</Layout>
