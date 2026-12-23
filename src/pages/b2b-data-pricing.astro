@@ -27,7 +27,7 @@ const faqs: [string, string][] = [
   ],
   [
     "How often is this index checked?",
-    "The date of the last check is shown on the page. This version was checked on 22 December 2026. Providers change prices without notice, so open the linked page before you buy.",
+    "The date of the last check is shown on the page. This version was checked on 23 December 2026. Providers change prices without notice, so open the linked page before you buy.",
   ],
 ];
 
@@ -51,7 +51,7 @@ const providerLinks: Record<string, string> = {
 const rows: [string, string, string, string, string, string, string, string, string][] = [
   ["Apollo", "Basic", "$65 per seat a month billed monthly, $49 billed yearly", "https://www.apollo.io/pricing", "Monthly or yearly", "2,500 a month on monthly billing, 30,000 a year on yearly billing", "Priced per seat", "Free plan, 900 credits a year granted monthly", "Dec 2026"],
   ["ZoomInfo", "Starter", "From $3,000 a year", "https://www.zoominfo.com/pricing", "Yearly", "not published", "not published", "Free trial, length and credits not published", "Dec 2026"],
-  ["Lusha", "Starter", "$37.45 a month billed yearly", "https://www.lusha.com/pricing/", "Yearly", "4,800 a year", "1", "Free plan, 40 credits a month", "Dec 2026"],
+  ["Lusha", "Starter", "$49.90 a month billed monthly, $37.45 billed yearly", "https://www.lusha.com/pricing/", "Monthly or yearly", "400 a month, 4,800 a year", "1", "Free plan, 40 credits a month", "Dec 2026"],
   ["Cognism", "not published", "By quote", "https://www.cognism.com/pricing", "By quote", "Allocation per seat, amount not published", "5 included", "None shown", "Dec 2026"],
   ["UpLead", "Essentials", "$99 a month billed monthly, $74 billed yearly", "https://www.uplead.com/pricing/", "Monthly or yearly", "170 a month, 2,040 a year", "1", "7 day trial, 5 credits", "Dec 2026"],
   ["RocketReach", "Essentials", "$69 a month billed monthly, $33 billed yearly ($399 a year)", "https://rocketreach.co/pricing", "Monthly or yearly", "100 exports a month, 1,200 a year on yearly billing", "Priced per seat", "Free account, 3 lookups", "Dec 2026"],
@@ -68,9 +68,9 @@ const rows: [string, string, string, string, string, string, string, string, str
   ["Prospeo", "Starter", "$49 per user a month billed monthly, $37 billed yearly", "https://prospeo.io/pricing", "Monthly or yearly", "2,000 a month", "Priced per user", "Free plan, 100 credits a month", "Dec 2026"],
   ["Wiza", "Starter", "$49 per user a month", "https://wiza.co/pricing", "Monthly", "100 emails and 100 phone numbers a month", "Priced per user", "Free plan, 20 emails and 5 phone numbers", "Dec 2026"],
   ["Findymail", "Individual", "$99 a month", "https://www.findymail.com/pricing/", "Monthly", "No fixed count, usage windows of 5 hours and 7 days", "1", "10 free credits", "Dec 2026"],
-  ["FullEnrich", "Pro", "From $29 a month", "https://fullenrich.com/pricing", "Monthly", "500 a month", "Unlimited", "50 free credits", "Dec 2026"],
-  ["Dropcontact", "Starter", "From €29 a month", "https://www.dropcontact.com/pricing", "Monthly", "500 a month", "not published", "50 free credits", "Dec 2026"],
-  ["Adapt", "Starter", "$49 a month", "https://www.adapt.io/pricing", "Monthly", "500 email credits and 500 enrichment credits", "Not limited by user licence", "Free plan, 25 email and 25 enrichment credits a month", "Dec 2026"],
+  ["FullEnrich", "Pro", "From $29 a month billed monthly, $26 billed yearly", "https://fullenrich.com/pricing", "Monthly or yearly", "500 a month", "Unlimited", "50 free credits", "Dec 2026"],
+  ["Dropcontact", "Starter", "From €29 a month billed monthly, €24 billed yearly", "https://www.dropcontact.com/pricing", "Monthly or yearly", "500 a month", "not published", "50 free credits", "Dec 2026"],
+  ["Adapt", "Starter", "$49 a month, $490 a year", "https://www.adapt.io/pricing", "Monthly or yearly", "500 email credits and 500 enrichment credits", "Not limited by user licence", "Free plan, 25 email and 25 enrichment credits a month", "Dec 2026"],
   ["Datanyze", "Nyze Pro 1", "$29 a month billed monthly, $21 billed yearly", "https://www.datanyze.com/pricing", "Monthly or yearly", "80 a month, 960 a year", "not published", "90 day trial, 10 credits a month", "Dec 2026"],
   ["Clay", "Flex", "$50 a month", "https://www.clay.com/pricing", "Monthly", "500 data credits and 3,000 actions a month", "Unlimited", "Free plan, 100 data credits and 500 actions a month", "Dec 2026"],
   ["Skrapp", "Professional", "$39 a month billed monthly, $29 billed yearly", "https://skrapp.io/pricing", "Monthly or yearly", "2,000 a month", "2", "Free plan, 50 credits", "Dec 2026"],
@@ -78,21 +78,21 @@ const rows: [string, string, string, string, string, string, string, string, str
   ["Tomba", "Basic", "$49 a month billed monthly, $37 billed yearly", "https://tomba.io/pricing", "Monthly or yearly", "2,500 searches and 2,500 verifications a month", "not published", "Free plan, 25 searches a month", "Dec 2026"],
   ["VoilaNorbert", "Valet", "$49 a month billed monthly, $39 billed yearly", "https://www.voilanorbert.com/pricing/", "Monthly or yearly", "1,000 leads a month", "Unlimited", "50 free credits", "Dec 2026"],
   ["FindThatLead", "Starter", "$49 a month billed monthly, $37 billed yearly", "https://findthatlead.com/pricing", "Monthly or yearly", "2,000 email and 50 mobile credits a month", "1", "7 day trial, 50 email and 2 mobile credits", "Dec 2026"],
-  ["Anymail Finder", "Entry plan", "$29 a month", "https://anymailfinder.com/pricing", "Monthly", "400 a month", "Unlimited", "7 day trial, 100 credits", "Dec 2026"],
-  ["Icypeas", "Basic", "$19 a month", "https://www.icypeas.com/pricing", "Monthly", "1,000 a month", "not published", "50 free credits", "Dec 2026"],
-  ["BetterContact", "Starter", "$15 a month", "https://bettercontact.rocks/pricing/", "Monthly", "200 a month", "not published", "50 free credits", "Dec 2026"],
+  ["Anymail Finder", "Entry plan", "$29 a month, $228 a year", "https://anymailfinder.com/pricing", "Monthly or yearly", "400 a month", "Unlimited", "7 day trial, 100 credits", "Dec 2026"],
+  ["Icypeas", "Basic", "$19 a month, $190 a year", "https://www.icypeas.com/pricing", "Monthly or yearly", "1,000 a month", "not published", "50 free credits", "Dec 2026"],
+  ["BetterContact", "Starter", "$15 a month, $150 a year", "https://bettercontact.rocks/pricing/", "Monthly or yearly", "200 a month", "not published", "50 free credits", "Dec 2026"],
   ["Enrow", "Start", "$17 a month", "https://enrow.io/en/pricing", "Monthly", "1,000 a month", "No seat fees", "Free plan, 50 credits a month", "Dec 2026"],
-  ["LeadMagic", "Essential", "$99 a month billed monthly, $990 a year", "https://leadmagic.io/pricing", "Monthly or yearly", "5,000 a month", "1, extra users $20 a month each", "None shown", "Dec 2026"],
+  ["LeadMagic", "Essential", "$99 a month billed monthly, $990 a year", "https://leadmagic.io/pricing", "Monthly or yearly", "5,000 a month", "1, extra users $20 a month each", "7 day trial for approved workspaces, 250 or 750 credits", "Dec 2026"],
   ["Surfe", "Essential", "$49 per user a month billed monthly, $39 billed yearly", "https://www.surfe.com/pricing", "Monthly or yearly", "150 work emails and 50 mobile numbers a month", "Priced per user", "Free plan, 20 work emails and 5 mobile numbers a month", "Dec 2026"],
-  ["Evaboot", "Entry plan", "$9 a month", "https://evaboot.com/pricing", "Monthly", "100 a month", "Unlimited", "None shown", "Dec 2026"],
+  ["Evaboot", "Entry plan", "$9 a month, $90 a year", "https://evaboot.com/pricing", "Monthly or yearly", "100 a month", "Unlimited", "None shown", "Dec 2026"],
   ["AeroLeads", "Take Off", "$49 a month", "https://aeroleads.com/pricing", "Monthly", "2,000 a month", "not published", "10 free credits", "Dec 2026"],
   ["Datagma", "Regular", "$49 a month billed monthly, $39 billed yearly", "https://datagma.com/en/pricing", "Monthly or yearly", "3,000 a month", "1", "Free plan, 100 credits a month", "Dec 2026"],
-  ["People Data Labs", "Pro", "From $98 a month", "https://www.peopledatalabs.com/pricing/person", "Monthly", "350 records a month", "not published", "Free plan, up to 100 records a month", "Dec 2026"],
-  ["Minelead", "Starter", "$39 a month", "https://minelead.io/pricing/", "Monthly", "1,000 a month", "not published", "Free plan, 25 credits a month", "Dec 2026"],
-  ["Persana", "Starter", "$85 a month billed monthly, $68 billed yearly", "https://persana.ai/pricing", "Monthly or yearly", "2,000 a month, 24,000 a year", "Unlimited", "Free plan, 50 credits", "Dec 2026"],
-  ["A-Leads", "Ignite", "$60 a month", "https://a-leads.co/pricing/", "Monthly", "5,000 a month", "not published", "3 day trial, credits not published", "Dec 2026"],
+  ["People Data Labs", "Pro", "From $98 a month, $940 a year", "https://www.peopledatalabs.com/pricing/person", "Monthly or yearly", "350 records a month", "not published", "Free plan, up to 100 records a month", "Dec 2026"],
+  ["Minelead", "Starter", "$39 a month billed monthly, $29 billed yearly", "https://minelead.io/pricing/", "Monthly or yearly", "1,000 a month", "not published", "Free plan, 25 credits a month", "Dec 2026"],
+  ["Persana", "Starter", "$85 a month", "https://persana.ai/pricing", "Monthly", "2,000 a month", "Unlimited", "Free plan, 50 credits", "Dec 2026"],
+  ["A-Leads", "Ignite", "$60 a month billed monthly, $50 billed yearly", "https://a-leads.co/pricing/", "Monthly or yearly", "5,000 a month", "not published", "3 day trial, credits not published", "Dec 2026"],
   ["Coresignal", "Mini", "$49 a month", "https://coresignal.com/pricing/", "Monthly", "2,500 a month", "not published", "7 day trial, 2,000 credits", "Dec 2026"],
-  ["Crunchbase", "Pro", "$99 a month billed monthly, $49 billed yearly", "https://www.crunchbase.com/buy/select-product", "Monthly or yearly", "2,000 export rows a month", "1", "Free trial, length not published", "Dec 2026"],
+  ["Crunchbase", "Pro", "$99 a month billed monthly, $49 billed yearly in the first year", "https://www.crunchbase.com/buy/select-product", "Monthly or yearly", "2,000 export rows a month", "1", "Free trial, length not published", "Dec 2026"],
   ["LinkedIn Sales Navigator", "Core", "No price on the page", "https://business.linkedin.com/sell/sales-navigator/compare-plans", "Not stated", "not published", "not published", "Free trial, length not published on this page", "Dec 2026"],
   ["SalesIntel", "not published", "By quote", "https://salesintel.io/pricing/", "By quote", "Unlimited", "Unlimited", "None shown", "Dec 2026"],
   ["Crustdata", "not published", "By quote", "https://crustdata.com/pricing", "By quote", "Credit based, amount not published", "not published", "None shown", "Dec 2026"],
@@ -102,9 +102,9 @@ const datasetSchema = {
   "@context": "https://schema.org",
   "@type": "Dataset",
   name: "B2B Data Pricing Index 2027: 47 Providers in One Table",
-  description: "B2B Data Pricing Index 2027: entry price, billing, credits, seats and free plan of 47 B2B data providers, checked 22 December 2026.",
+  description: "B2B Data Pricing Index 2027: entry price, billing, credits, seats and free plan of 47 B2B data providers, checked 23 December 2026.",
   url: "https://www.cleanrowsdata.com/b2b-data-pricing",
-  dateModified: "2026-12-22",
+  dateModified: "2026-12-23",
   temporalCoverage: "2026-12",
   isAccessibleForFree: true,
   creator: {
@@ -121,7 +121,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
 <Layout
   title="B2B Data Pricing Index 2027: 47 Providers | Clean Rows"
   description="B2B data pricing for 47 providers in one table: entry price, billing, credits, seats and free plan, all read from the provider's own page in December 2026."
-  modified="2026-12-22"
+  modified="2026-12-23"
   label="Pricing Index"
   faqs={faqs}
   crumb={crumb}
@@ -131,7 +131,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="Pricing Index"
     title="B2B Data Pricing Index 2027: 47 Providers in One Table"
-    description="Clean Rows builds 10,000 contacts for $199, paid once. Most B2B data pricing works another way: you pay every month and the plan gives you credits. This index puts 47 providers in one table so you can compare them before you speak to anyone. Every price comes from the provider's own page, read on 22 December 2026. Nothing is estimated. If a page does not show a value, the table says not published."
+    description="Clean Rows builds 10,000 contacts for $199, paid once. Most B2B data pricing works another way: you pay every month and the plan gives you credits. This index puts 47 providers in one table so you can compare them before you speak to anyone. Every price comes from the provider's own page, read on 23 December 2026. Nothing is estimated. If a page does not show a value, the table says not published."
     cta="Get a free sample"
     href="#contact"
     secondary="See the 47 providers"
@@ -139,13 +139,13 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     proof="10,000 contacts for $199. One time. No seats."
     filePanel={{
       fileName: "b2b_data_pricing_2027.csv",
-      subline: "47 providers · checked 22 December 2026",
+      subline: "47 providers · checked 23 December 2026",
       rows: [
         { initials: "47", title: "47 providers" },
         { initials: "42", title: "42 with a public price" },
         { initials: "$49", title: "$49 a month median entry price" },
       ],
-      chips: ["Checked 22 December 2026"],
+      chips: ["Checked 23 December 2026"],
     }}
     strip={[
       { strong: "47 providers checked", sub: "Every figure links to the seller’s own pricing page" },
@@ -163,9 +163,9 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       <ol class="ed-checklist">
         <li><span>01</span><div><h3>42 of 47 providers publish an entry price</h3><p>Four ask you to request a quote: Cognism, Seamless.AI, SalesIntel and Crustdata. LinkedIn Sales Navigator shows no price on its plan comparison page.</p></div></li>
         <li><span>02</span><div><h3>The median entry price is $49 a month</h3><p>This covers 39 plans priced in dollars. The range runs from $9 at Evaboot to $250 at ZoomInfo, which sells by the year from $3,000. 27 of the 39 start at $50 a month or less.</p></div></li>
-        <li><span>03</span><div><h3>21 of 47 providers have a free plan</h3><p>Another 9 give free credits once and 11 offer a timed trial. One has a free sign up with no published limits. Five show no free option on the page.</p></div></li>
+        <li><span>03</span><div><h3>21 of 47 providers have a free plan</h3><p>Another 9 give free credits once and 12 offer a timed trial. One has a free sign up with no published limits. Four show no free option on the page.</p></div></li>
         <li><span>04</span><div><h3>A phone number costs 10 times as many credits as an email</h3><p>That is the median of the 14 providers that publish both costs. The lowest is 5 times at Lusha, Tomba and AeroLeads. The highest is 40 times at Enrow.</p></div></li>
-        <li><span>05</span><div><h3>Yearly billing lowers the monthly price by 25 percent</h3><p>That is the median of the 21 providers where both prices are shown. The saving runs from 17 percent at Lead411 and LeadMagic to 52 percent at RocketReach.</p></div></li>
+        <li><span>05</span><div><h3>Yearly billing lowers the monthly price by 24 percent</h3><p>That is the median of the 31 providers where both prices are shown. The saving runs from 10 percent at FullEnrich to 52 percent at RocketReach.</p></div></li>
       </ol>
     </div>
   </section>
@@ -177,12 +177,12 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
           <p class="ed-kicker">PRICING INDEX</p>
           <h2 id="idx-table">B2B data pricing by provider</h2>
         </div>
-        <p>Each price links to the page it came from. Checked 22 December 2026.</p>
+        <p>Each price links to the page it came from. Checked 23 December 2026.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="idx-table-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="B2B data pricing by provider" aria-describedby="idx-table-hint" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
-          <caption>47 B2B data providers side by side. Prices from each provider’s own pricing page, checked 22 December 2026.</caption>
+          <caption>47 B2B data providers side by side. Prices from each provider’s own pricing page, checked 23 December 2026.</caption>
           <thead>
             <tr>
               <th scope="col">Provider</th>
@@ -259,15 +259,15 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       <div>
         <div class="ed-two-lists ed-one-list">
           <ul>
-            <li>We opened the public pricing page of each provider on 22 December 2026.</li>
+            <li>We opened the public pricing page of each provider on 23 December 2026.</li>
             <li>The entry price is the lowest paid plan with a price on the page. When a page has a monthly and yearly switch, both prices are recorded.</li>
             <li>Prices stay in the currency shown. The two euro plans are not converted and are left out of the dollar median.</li>
             <li>RocketReach, Anymail Finder and AeroLeads show rupees to visitors in India. The table uses the price shown in the United States.</li>
             <li>Credits are not ranked against each other because one credit buys different things at each provider.</li>
-            <li>Ten rows were picked at random and checked a second time. Every fix is listed in the raw data sheet.</li>
+            <li>Every row was checked a second time on 23 December 2026. Every fix is listed in the raw data sheet.</li>
           </ul>
         </div>
-        <p><strong>Date checked:</strong> 22 December 2026</p>
+        <p><strong>Date checked:</strong> 23 December 2026</p>
       </div>
     </div>
   </section>
@@ -280,7 +280,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       </div>
       <div>
         <p>Copy this line to credit the data:</p>
-        <p><strong id="cite-pricing-index">Clean Rows, B2B Data Pricing Index 2027: 47 providers checked on 22 December 2026. https://www.cleanrowsdata.com/b2b-data-pricing</strong></p>
+        <p><strong id="cite-pricing-index">Clean Rows, B2B Data Pricing Index 2027: 47 providers checked on 23 December 2026. https://www.cleanrowsdata.com/b2b-data-pricing</strong></p>
         <div class="section-cta">
           <button type="button" class="button cta-secondary" data-copy-cite="cite-pricing-index" data-copy-status="cite-pricing-status" aria-label="Copy citation line">Copy citation</button>
           <span id="cite-pricing-status" role="status" aria-live="polite" class="ed-note"></span>

@@ -33,19 +33,19 @@ const faqs: [string, string][] = [
 ];
 
 const sendingRows: [string, string, string, string, string, string, string, string, string][] = [
-  ["Instantly", "Growth", "$47 a month", "https://instantly.ai/pricing", "5,000 emails a month, 1,000 contacts", "Unlimited", "$9.40", "not published", "Dec 2026"],
+  ["Instantly", "Growth", "$47 a month billed monthly, $37.60 billed yearly", "https://instantly.ai/pricing", "5,000 emails a month, 1,000 contacts", "Unlimited", "$9.40", "not published", "Dec 2026"],
   ["Smartlead", "Base", "$39 a month billed monthly, $32 billed yearly", "https://www.smartlead.ai/pricing", "6,000 emails a month, 2,000 contacts", "Unlimited", "$6.50", "Free trial, no card", "Dec 2026"],
   ["Lemlist", "Email", "$69 a month billed monthly, $55 billed yearly", "https://www.lemlist.com/pricing", "50,000 emails a month", "Unlimited", "$1.38", "Free trial, length not published", "Dec 2026"],
   ["Woodpecker", "Email", "$39 a month", "https://woodpecker.co/pricing/", "5,000 emails a month", "Unlimited", "$7.80", "14 day trial, no card", "Dec 2026"],
   ["Saleshandy", "Starter", "$41 a month billed monthly, $34 billed yearly", "https://www.saleshandy.com/pricing/", "6,000 emails a month, 2,000 active prospects", "Unlimited", "$6.83", "7 day trial", "Dec 2026"],
   ["Mailshake", "Starter", "$29 a month billed monthly, $25 billed yearly", "https://mailshake.com/pricing/", "1,500 emails a month", "1", "$19.33", "No free trial", "Dec 2026"],
   ["QuickMail", "Starter", "$49 a month", "https://quickmail.com/pricing", "5,000 emails a month, 1,000 contacts", "Unlimited", "$9.80", "14 day trial", "Dec 2026"],
-  ["Reply.io", "Email Volume", "$49 per user a month billed yearly", "https://reply.io/pricing/", "Unlimited emails, 1,000 active contacts a month", "Unlimited", "not published", "Free sign up, limits not published", "Dec 2026"],
+  ["Reply.io", "Email Volume", "$59 per user a month billed monthly, $49 billed yearly", "https://reply.io/pricing/", "Unlimited emails, 1,000 active contacts a month", "Unlimited", "not published", "Free sign up, limits not published", "Dec 2026"],
   ["GMass", "Standard", "$29.95 a month billed monthly, $20 billed yearly", "https://www.gmass.co/pricing", "Unlimited emails, subject to the Gmail account limit", "1 Gmail account, rotation starts on Professional", "not published", "Free trial, no card", "Dec 2026"],
-  ["Mailmeteor", "Starter", "$5.99 per user a month", "https://mailmeteor.com/pricing", "5,000 emails a month, 250 a day", "1", "$1.20", "Free plan, 50 emails a day", "Dec 2026"],
-  ["Yesware", "Pro", "$19 per seat a month", "https://www.yesware.com/plans-and-pricing", "20 campaign recipients a month", "not published", "not published", "Free plan, 10 campaign recipients a month", "Dec 2026"],
+  ["Mailmeteor", "Starter", "$5.99 per user a month, $53.99 a year", "https://mailmeteor.com/pricing", "5,000 emails a month, 250 a day", "1", "$1.20", "Free plan, 50 emails a day", "Dec 2026"],
+  ["Yesware", "Pro", "$19 per seat a month billed monthly, $15 billed yearly", "https://www.yesware.com/plans-and-pricing", "20 campaign recipients a month", "not published", "not published", "Free plan, 10 campaign recipients a month", "Dec 2026"],
   ["Klenty", "Starter", "$50 a month billed yearly", "https://www.klenty.com/email-outreach/pricing/", "75,000 emails and 15,000 contacts", "Unlimited for 1 domain", "$0.67", "14 day trial", "Dec 2026"],
-  ["SmartReach", "Email Outreach Basic", "$29 a month", "https://smartreach.io/pricing/solutions/email_outreach/", "10,000 emails a month, 1,000 active prospects", "Unlimited", "$2.90", "Free trial, length not published", "Dec 2026"],
+  ["SmartReach", "Email Outreach Basic", "$29 a month billed monthly, $26 billed yearly", "https://smartreach.io/pricing/solutions/email_outreach/", "10,000 emails a month, 1,000 active prospects", "Unlimited", "$2.90", "Free trial, length not published", "Dec 2026"],
   ["Manyreach", "Pay as you go", "$199 for 100,000 credits", "https://www.manyreach.com/pricing", "1 credit sends 1 campaign email", "not published", "$1.99", "250 free credits", "Dec 2026"],
   ["PlusVibe", "Personal", "$37 a month billed monthly, $30.80 billed yearly", "https://plusvibe.ai/plans", "25,000 emails a month, 30,000 active leads", "not published", "$1.48", "14 day trial, no card", "Dec 2026"],
   ["Salesforge", "Pro", "$48 a month", "https://www.salesforge.ai/pricing", "5,000 emails a month", "Unlimited", "$9.60", "14 day trial on Growth", "Dec 2026"],
@@ -65,16 +65,16 @@ const verifyRows: [string, string, string, string, string, string, string][] = [
   ["Emailable", "$38 for 5,000 credits", "https://emailable.com/pricing/", "$60", "$6.00", "250 credits once", "Dec 2026"],
   ["MyEmailVerifier", "$4 for 1,000 credits", "https://myemailverifier.com/pricing", "$15", "$1.50", "100 credits a day", "Dec 2026"],
   ["Truelist", "$1.40 per 1,000 up to 10,000", "https://truelist.io/pricing", "$14", "$1.40", "100 checks once", "Dec 2026"],
-  ["Verifalia", "$7.90 for 1,000 credits", "https://verifalia.com/pricing", "$49.90", "$4.99", "Free plan with daily credits, amount not published", "Dec 2026"],
+  ["Verifalia", "$7.90 for 1,000 credits", "https://verifalia.com/pricing", "$49.90", "$4.99", "25 credits a day", "Dec 2026"],
 ];
 
 const datasetSchema = {
   "@context": "https://schema.org",
   "@type": "Dataset",
   name: "Cold Email Tool Pricing 2027: 30 Sending and Verification Tools",
-  description: "Cold Email Tool Pricing 2027: entry price, sending limit, inboxes and cost per 1,000 emails for 18 sending and 12 verification tools, checked 22 December 2026.",
+  description: "Cold Email Tool Pricing 2027: entry price, sending limit, inboxes and cost per 1,000 emails for 18 sending and 12 verification tools, checked 23 December 2026.",
   url: "https://www.cleanrowsdata.com/cold-email-tool-pricing",
-  dateModified: "2026-12-22",
+  dateModified: "2026-12-23",
   temporalCoverage: "2026-12",
   isAccessibleForFree: true,
   creator: {
@@ -91,7 +91,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
 <Layout
   title="Cold Email Tool Pricing 2027: 30 Tools and Their Limits"
   description="Cold email tool pricing for 18 sending and 12 verification tools: entry price, monthly limit, inboxes and cost per 1,000 emails. Checked December 2026."
-  modified="2026-12-22"
+  modified="2026-12-23"
   label="Cold Email Tool Pricing"
   faqs={faqs}
   crumb={crumb}
@@ -101,7 +101,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="Cold Email Tool Pricing"
     title="Cold Email Tool Pricing 2027: 30 Sending and Verification Tools"
-    description="A cold email campaign needs three things: a list, a verification tool and a sending tool. Clean Rows covers the list with 10,000 contacts for $199, paid once. This page covers cold email tool pricing for the other two: 18 sending tools and 12 verification tools. Each price comes from the tool's own page, read on 22 December 2026. If a page does not show a value, the table says not published."
+    description="A cold email campaign needs three things: a list, a verification tool and a sending tool. Clean Rows covers the list with 10,000 contacts for $199, paid once. This page covers cold email tool pricing for the other two: 18 sending tools and 12 verification tools. Each price comes from the tool's own page, read on 23 December 2026. If a page does not show a value, the table says not published."
     cta="Get a free sample"
     href="#contact"
     secondary="See sending tools"
@@ -109,13 +109,13 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     proof="10,000 contacts for $199. One time. No seats."
     filePanel={{
       fileName: "cold_email_pricing_2027.csv",
-      subline: "30 tools · checked 22 December 2026",
+      subline: "30 tools · checked 23 December 2026",
       rows: [
         { initials: "30", title: "30 tools" },
         { initials: "$6.5", title: "$6.50 per 1,000 emails at the median" },
         { initials: "$4.9", title: "$4.99 per 1,000 checks at the median" },
       ],
-      chips: ["Checked 22 December 2026"],
+      chips: ["Checked 23 December 2026"],
     }}
     strip={[
       { strong: "18 sending tools", sub: "Entry price, limit, inboxes and cost per 1,000 emails" },
@@ -147,12 +147,12 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
           <p class="ed-kicker">SENDING TOOLS</p>
           <h2 id="cet-sending">Cold email tool pricing: sending tools</h2>
         </div>
-        <p>Each price links to the page it came from. Checked 22 December 2026.</p>
+        <p>Each price links to the page it came from. Checked 23 December 2026.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="cet-sending-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Cold email tool pricing: sending tools" aria-describedby="cet-sending-hint" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
-          <caption>18 cold email sending tools compared on entry price, limits, inboxes and cost per 1,000 emails, checked 22 December 2026.</caption>
+          <caption>18 cold email sending tools compared on entry price, limits, inboxes and cost per 1,000 emails, checked 23 December 2026.</caption>
           <thead>
             <tr>
               <th scope="col">Tool</th>
@@ -191,12 +191,12 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
           <p class="ed-kicker">VERIFICATION TOOLS</p>
           <h2 id="cet-verify">Email verification tool pricing</h2>
         </div>
-        <p>Each price links to the page it came from. Checked 22 December 2026.</p>
+        <p>Each price links to the page it came from. Checked 23 December 2026.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="cet-verify-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Email verification tool pricing" aria-describedby="cet-verify-hint" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
-          <caption>12 email verification tools compared on smallest pack, 10,000 checks once and free allowance, checked 22 December 2026.</caption>
+          <caption>12 email verification tools compared on smallest pack, 10,000 checks once and free allowance, checked 23 December 2026.</caption>
           <thead>
             <tr>
               <th scope="col">Tool</th>
@@ -251,16 +251,16 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       <div>
         <div class="ed-two-lists ed-one-list">
           <ul>
-            <li>We opened the public pricing page of each tool on 22 December 2026.</li>
+            <li>We opened the public pricing page of each tool on 23 December 2026.</li>
             <li>Cost per 1,000 emails is the entry price divided by the monthly email limit, times 1,000. It assumes you use the full limit.</li>
             <li>Tools without a numeric email limit show not published in that column.</li>
-            <li>The monthly billing price is used when the page shows one. Klenty and Reply.io show the entry price on yearly billing. Manyreach sells credits once.</li>
+            <li>The monthly billing price is used when the page shows one. Klenty shows the entry price on yearly billing. Manyreach sells credits once.</li>
             <li>GMass, Mailmeteor, Woodpecker and Verifalia show rupees to visitors in India. The table uses dollar prices.</li>
             <li>Seasonal discount codes are not used in any figure.</li>
-            <li>Ten rows were picked at random and checked a second time. Every fix is listed in the raw data sheet.</li>
+            <li>Every row was checked a second time on 23 December 2026. Every fix is listed in the raw data sheet.</li>
           </ul>
         </div>
-        <p><strong>Date checked:</strong> 22 December 2026</p>
+        <p><strong>Date checked:</strong> 23 December 2026</p>
       </div>
     </div>
   </section>
@@ -273,7 +273,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       </div>
       <div>
         <p>Copy this line to credit the data:</p>
-        <p><strong id="cite-cold-email">Clean Rows, Cold Email Tool Pricing 2027: 30 tools checked on 22 December 2026. https://www.cleanrowsdata.com/cold-email-tool-pricing</strong></p>
+        <p><strong id="cite-cold-email">Clean Rows, Cold Email Tool Pricing 2027: 30 tools checked on 23 December 2026. https://www.cleanrowsdata.com/cold-email-tool-pricing</strong></p>
         <div class="section-cta">
           <button type="button" class="button cta-secondary" data-copy-cite="cite-cold-email" data-copy-status="cite-cold-status" aria-label="Copy citation line">Copy citation</button>
           <span id="cite-cold-status" role="status" aria-live="polite" class="ed-note"></span>
@@ -284,7 +284,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
 
   <FAQ tint title="Questions and answers" items={faqs} />
 
-  <Related items={[["/b2b-data-pricing", "B2B data pricing index", "47 B2B data providers checked 22 December 2026."], ["/email-finder-free-plan-limits", "Email finder free plan limits", "37 B2B data tools checked 22 December 2026."], ["/blog/cold-email-infrastructure-cost", "Cold email infrastructure cost", "Domains, inboxes and tools to budget."], ["/blog/cold-email-sending-limits-per-domain", "Sending limits per domain", "Safe daily volume and ramp rules."]]} />
+  <Related items={[["/b2b-data-pricing", "B2B data pricing index", "47 B2B data providers checked 23 December 2026."], ["/email-finder-free-plan-limits", "Email finder free plan limits", "37 B2B data tools checked 23 December 2026."], ["/blog/cold-email-infrastructure-cost", "Cold email infrastructure cost", "Domains, inboxes and tools to budget."], ["/blog/cold-email-sending-limits-per-domain", "Sending limits per domain", "Safe daily volume and ramp rules."]]} />
 
   <Contact
     sampleOnly
