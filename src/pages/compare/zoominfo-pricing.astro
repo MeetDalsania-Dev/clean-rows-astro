@@ -8,11 +8,11 @@ import Contact from "../../components/Contact.astro";
 const faqs: [string, string][] = [
   [
     "How much does ZoomInfo cost?",
-    "ZoomInfo Starter starts at $3K a year and Pro starts at $10K a year. Enterprise is priced by sales. The figures come from [ZoomInfo’s pricing page](https://www.zoominfo.com/pricing) (checked December 2026).",
+    "ZoomInfo Starter starts at $3K a year. Enterprise is priced by sales. The figures come from [ZoomInfo’s pricing page](https://www.zoominfo.com/pricing) (checked December 2026).",
   ],
   [
     "How much does ZoomInfo cost per month?",
-    "ZoomInfo prints yearly prices only. Divided by 12, Starter starts at about $250 a month and Pro at about $833 a month. The contract is still yearly.",
+    "ZoomInfo prints yearly prices only. Divided by 12, Starter starts at about $250 a month. The contract is still yearly.",
   ],
   [
     "Does ZoomInfo charge per user?",
@@ -24,7 +24,7 @@ const faqs: [string, string][] = [
   ],
   [
     "Does ZoomInfo have a free trial?",
-    "Yes. The pricing page offers a free trial for Starter and Pro (checked December 2026). Use it to check records for your own titles and industries.",
+    "Yes. The pricing page offers a free trial to see it on your own accounts (checked December 2026). Use it to check records for your own titles and industries.",
   ],
   [
     "When is a one time list cheaper than ZoomInfo?",
@@ -37,7 +37,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
 
 <Layout
   title="ZoomInfo Pricing: Plans, Credits, Yearly Cost | Clean Rows"
-  description="ZoomInfo pricing explained: Starter, Pro and Enterprise plans, what ZoomInfo and Workflow credits buy, the yearly cost and when a one time list costs less."
+  description="ZoomInfo pricing explained: Starter and Enterprise plans, what ZoomInfo and Workflow credits buy, the yearly cost and when a one time list costs less."
   modified="2026-12-23"
   label="ZoomInfo pricing"
   faqs={faqs}
@@ -47,7 +47,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="ZoomInfo pricing"
     title="ZoomInfo pricing: plans, credits and what a year costs"
-    description="ZoomInfo pricing starts at $3K a year for Starter and $10K a year for Pro, while Enterprise goes through sales, all from [ZoomInfo’s pricing page](https://www.zoominfo.com/pricing) (checked December 2026). Every plan includes unlimited users. If you need one list for a campaign rather than a yearly platform, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    description="ZoomInfo pricing starts at $3K a year for Starter, while Enterprise goes through sales, both from [ZoomInfo’s pricing page](https://www.zoominfo.com/pricing) (checked December 2026). Every plan includes unlimited users. If you need one list for a campaign rather than a yearly platform, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
     cta="Get a free sample"
     href="#contact"
     secondary="See ZoomInfo plans"
@@ -98,23 +98,15 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
               <td data-label="Price"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">Starting at $3K</a></td>
               <td data-label="Billing">Per year</td>
               <td data-label="Users">Unlimited</td>
-              <td data-label="Credits">List price for credits; amount agreed with sales</td>
+              <td data-label="Credits">Agreed with sales</td>
               <td data-label="What it adds">Every core capability, call recording and agents</td>
-            </tr>
-            <tr>
-              <th scope="row">Pro</th>
-              <td data-label="Price"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">Starting at $10K</a></td>
-              <td data-label="Billing">Per year</td>
-              <td data-label="Users">Unlimited</td>
-              <td data-label="Credits">Discounted credit price; credits for basic CRM enrichment</td>
-              <td data-label="What it adds">More Workflow credits for agents and call insights</td>
             </tr>
             <tr>
               <th scope="row">Enterprise</th>
               <td data-label="Price"><a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">Talk to sales</a></td>
               <td data-label="Billing">Full annual plan</td>
               <td data-label="Users">Unlimited</td>
-              <td data-label="Credits">Lowest credit price; amount agreed with sales</td>
+              <td data-label="Credits">Agreed with sales</td>
               <td data-label="What it adds">Auto provisioning, data region control and suppression lists</td>
             </tr>
           </tbody>
@@ -185,11 +177,6 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
               <th scope="row">Starter</th>
               <td data-label="One year at the starting price">$3,000</td>
               <td data-label="Two years at the starting price">$6,000</td>
-            </tr>
-            <tr>
-              <th scope="row">Pro</th>
-              <td data-label="One year at the starting price">$10,000</td>
-              <td data-label="Two years at the starting price">$20,000</td>
             </tr>
             <tr>
               <th scope="row">Enterprise</th>

@@ -29,7 +29,7 @@ const compare: Link[] = [
   ["/compare/clay-pricing", "Clay pricing", "Clay plans, actions, data credits, yearly totals and per list comparison."],
   ["/compare/clay-alternatives", "Clay alternatives", "Clay and other enrichment and email finding tools compared on pricing model, published prices and fit."],
   ["/compare/tools-to-find-business-decision-makers", "Tools to find business decision makers", "LinkedIn, contact databases, finders and list building services compared on price, credits and yearly cost."],
-  ["/compare/zoominfo-pricing", "ZoomInfo pricing", "ZoomInfo Starter, Pro and Enterprise prices, credit types, yearly totals and per list comparison."],
+  ["/compare/zoominfo-pricing", "ZoomInfo pricing", "ZoomInfo Starter and Enterprise prices, credit types, yearly totals and per list comparison."],
   ["/compare/seamless-ai-pricing", "Seamless AI pricing", "Seamless.AI licenses, credits per contact, how to work out a year and per list comparison. Prices are by quote."],
   ["/compare/cognism-pricing", "Cognism pricing", "Cognism Standard and Pro packages, seats, credit rules, a quote checklist and per list comparison. Prices are by quote."],
   ["/compare/hunter-pricing", "Hunter pricing", "Hunter Free, Starter, Growth, Scale and Enterprise prices, credit rules, yearly totals and per list comparison."],
