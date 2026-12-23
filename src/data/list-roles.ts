@@ -196,9 +196,9 @@ rolePages.push({
   key: "vp-of-sales",
   slug: "vp-of-sales-email-list",
   meta: {
-    title: "VP of Sales Email List: 10,000 for $199 | Clean Rows",
+    title: "VP of Sales Email List and VP Contact List | Clean Rows",
     description:
-      "Buy a VP of Sales email list built to your ICP: sales VPs, CROs and chief sales officers. 10,000 contacts for $199, one time, CSV in 24 hours.",
+      "Buy a VP of Sales email list built to your ICP: sales VPs, SVPs and chief sales officers. Other VP functions on request. 10,000 contacts for $199.",
     label: "VP of Sales email list",
     serviceName: "VP of Sales email list",
     audience: "B2B teams selling to sales leadership",
@@ -207,7 +207,7 @@ rolePages.push({
     title: "VP of Sales email list",
     accent: "built fresh to your ICP",
     intro:
-      "A VP of Sales email list is a file of sales leaders with their exact job titles, verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
+      "A VP of Sales email list is a file of sales leaders, such as VPs of Sales, Heads of Sales and chief sales officers, with exact titles, verified business emails and company details. Clean Rows builds yours fresh by industry, company size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -289,6 +289,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can one VP email list cover several functions?", "Yes. Name each function in the brief and we label every row with the exact title. You can then sort the file by function and write a separate email for each group."],
+    ["Do you include SVPs and EVPs?", "Yes, if you ask. In large companies an SVP or EVP often runs the function and VPs report to them. Tell us the highest and lowest title you want."],
+    ["Can I get a chief and VP of sales email list?", "Yes. Ask for chief sales officers, chief revenue officers and VPs of Sales in one brief. Small companies usually have only one of these roles. For chief sales officers alone see the [CSO email list](/lists/cso-email-list)."],
     ["What is a VP of Sales email list?", "A VP of Sales email list is a file of sales leaders with names, exact titles, verified business emails and company details. Sales teams and agencies use it for cold email, calls and LinkedIn outreach to the people who own the sales number. Clean Rows builds each VP of Sales email list fresh to the buyer's ICP."],
     ["How much does a VP of Sales email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time, which is $19.90 per 1,000. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["Is it legal to buy a VP of Sales email list?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you email people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
@@ -364,6 +367,7 @@ rolePages.push({
     ]
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-vp-list", "kicker": "VP EMAIL LIST BY FUNCTION", "heading": "VP email list: which vice presidents to ask for", "intro": "A VP email list can cover one function or several. Choose by the budget your product comes from.", "columns": ["Function", "Titles to ask for", "Where to start"], "rows": [["Sales", "VP of Sales, Sales Director, VP of Business Development", "This page"], ["Finance", "VP of Finance, VP of Accounting", "[CFO email list](/lists/cfo-email-list)"], ["Marketing", "VP of Marketing, VP of Demand Generation", "[CMO email list](/lists/cmo-email-list)"], ["Operations", "VP of Operations, VP of Supply Chain", "[VP of Operations email list](/lists/vp-of-operations-email-list)"], ["Technology", "VP of Engineering, VP of IT", "[CTO email list](/lists/cto-email-list)"], ["Quality and purchasing", "VP of Quality, VP of Purchasing", "Name the title in your brief"]], "close": ["In large companies VP is a senior rank. In banks and some smaller firms many people hold it, so give us a company size and a function as well as the title.", "For VPs of HR see the [HR directors email list](/lists/hr-director-email-list). For the top title in every function see the [C level executives email list](/lists/c-level-executives-email-list)."]},
     {
       "at": "afterUseCases",
       "id": "role-signals",
@@ -831,7 +835,7 @@ rolePages.push({
     title: "Marketing directors email list",
     accent: "built fresh to your ICP",
     intro:
-      "A marketing directors email list, also called a Marketing Director email list, is a file of marketing leaders, such as Marketing Directors, Heads of Marketing and VPs of Marketing, with verified business emails, phone numbers and company details, ready to load into your outreach tool. Clean Rows builds yours fresh to your ICP and delivers it as a CSV or Google Sheet in 24 hours.",
+      "A marketing directors email list is a file of people who run marketing at a company, with exact titles, verified business emails and company details. Clean Rows builds yours by industry, company size and location, with Heads of Marketing or VPs added if you ask. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -913,6 +917,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["What is the difference between a marketing director and a marketing manager?", "A marketing director sets the plan and the budget. A marketing manager runs campaigns inside that plan and often reports to the director. Add managers to your brief when you sell a tool they would use every day."],
+    ["Can I get a marketing directors mailing list for one industry?", "Yes. Name the industry, the company size and any companies to leave out. We research marketing directors at companies that match and note the industry on every row."],
     ["What is a Marketing Director email list?", "A Marketing Director email list is a file of marketing leaders, such as CMOs, VPs of Marketing and Marketing Directors, with verified business emails, titles and company details. Agencies, martech companies and media sellers use it to reach the people who own marketing budgets. Clean Rows builds each Marketing Director email list fresh to the buyer's ICP."],
     ["How much does a Marketing Director email list cost?", "At Clean Rows, the 10,000 contact package costs $199, one time, which is $19.90 per 1,000. For the Marketing Director email list, the 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["How many Marketing Directors will my list have?", "That depends on your ICP. We build every Marketing Director email list fresh rather than selling one fixed file."],
@@ -964,6 +970,9 @@ rolePages.push({
     ],
     close: "There are no seats and no credits. To weigh this against a plan, see [per list vs per seat pricing compared](/compare/b2b-data-subscriptions).",
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-md-types", "kicker": "MARKETING DIRECTOR TYPES", "heading": "Types of marketing director you can ask for", "intro": "Marketing director is a family of titles. Ask for the type that owns the budget you sell into.", "columns": ["Type", "Owns", "Ask for it when you sell"], "rows": [["Marketing Director", "The full marketing plan at a small or mid sized company", "Agency services or tools for the whole team"], ["Digital Marketing Director", "Website, paid search and paid social", "Ad platforms, landing page or search services"], ["Demand Generation Director", "Pipeline from campaigns", "Lead data, automation or event services"], ["Brand Director", "Positioning, creative and media", "Design, video or media buying"], ["Product Marketing Director", "Launches and sales materials", "Research, content or sales enablement"]], "close": ["Need the top title only? Order the [CMO email list](/lists/cmo-email-list). Looking for sales directors or VPs of Sales? They are on the [VP of Sales email list](/lists/vp-of-sales-email-list).", "At small companies the owner often does this job. See the [small business email list](/lists/business-owners-email-list). Selling to store brands? See the [retail industry email list](/lists/retail-email-list)."]},
+  ],
   serviceSchema: serviceSchema(
     "Marketing Director email list",
     "Marketing Director email lists built fresh to the buyer's ICP from public B2B sources. Emails checked with two verification tools and every Marketing Director email list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -1853,7 +1862,7 @@ rolePages.push({
     title: "Recruiters email list",
     accent: "agency, search and in house talent teams",
     intro:
-      "A recruiters email list from Clean Rows gives you agency recruiters, recruitment consultants, staffing firm owners, executive search partners and in house talent acquisition leaders at the companies you choose, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the roles, seniority, staffing focus and company sizes you set and deliver the file as a CSV or Google Sheet, with 10,000 contacts for $199 in 24 hours.",
+      "A recruiter email list is a file of agency recruiters, staffing firm owners, search partners and in house talent leaders, with exact titles, verified business emails and company details. Clean Rows builds yours fresh by role, staffing focus, company size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -1951,6 +1960,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["What is a recruiter email list?", "A recruiter email list is a file of people who hire for a living, with names, exact titles, verified business emails and company details. HR software firms, job boards and training companies use it for outreach. Clean Rows builds each one to your brief."],
+    ["Can I get healthcare recruiters or technical recruiters only?", "Yes. Name the staffing focus and we match it to the recruiter title or the firm. Both groups can come in one order as two labeled sets."],
+    ["Can job seekers use this list?", "It is built for B2B outreach, not job applications. If you are looking for work, a company careers page will serve you better than a cold email to a recruiter you do not know."],
     ["Can I target agency recruiters only?", "Yes. Ask for agency recruiters and we only include people at staffing firms, recruitment agencies and search firms. In house talent teams are left out unless you add them. You can narrow further by role, seniority and staffing focus."],
     ["Do you include in house talent teams?", "Yes, when you ask for them. We add talent acquisition managers, heads of talent and technical recruiters who hire for their own company. You can order them alone or with agency recruiters, using two title rules in one order."],
     ["How fresh is the data?", "Rows are gathered for your order, not copied from a database. Every business email passes two verification tools and a person reviews the recruiters email list before delivery. Recruiters change jobs, so plan to use the list soon after it arrives."],
@@ -1975,6 +1987,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-rec-who", "kicker": "WHO SHOULD YOU EMAIL", "heading": "Recruiter, staffing owner or HR leader: who to contact", "intro": "Three groups get mixed up in recruiter lists. Each one buys for a different reason.", "columns": ["Group", "Works for", "Contact them when you sell"], "rows": [["Agency recruiters", "A staffing or search firm", "Sourcing tools, job boards or training"], ["Staffing firm owners", "Their own agency", "Software, finance or leads for the whole firm"], ["In house recruiters", "One employer", "Hiring tools or employer branding"], ["HR leaders", "One employer", "Benefits, payroll or HR software. See the [HR directors email list](/lists/hr-director-email-list)"]], "close": ["A recruiter fills roles. An HR leader owns policy and budget. Selling to owners of small companies in every trade? See the [small business email list](/lists/business-owners-email-list).", "For candidates in technical roles see the [software engineers email list](/lists/software-engineers-email-list). For clinics and hospitals that hire see the [healthcare email list](/lists/healthcare-email-list)."]},
     {
       at: "afterTitles",
       id: "role-team-type",
@@ -5767,7 +5780,7 @@ rolePages.push({
     title: "Ambulatory surgery centers email list",
     accent: "ASC administrators, medical directors and owners",
     intro:
-      "An ambulatory surgery centers email list from Clean Rows gives you ASC administrators, medical directors, owners and clinical directors at the surgery centers you choose, with verified business emails and center details, plus LinkedIn URLs where found. We build it to the roles, specialties, center size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+      "An ambulatory surgery centers email list is a file of the people who run outpatient surgery centers: administrators, medical directors, nursing leaders and physician owners. Each row has a verified business email and center details. Clean Rows builds yours fresh by specialty, center size and location. 10,000 contacts cost $199, paid once, in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -5865,6 +5878,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get an operating room director email list?", "Yes. Ask for Operating Room Director, Director of Surgical Services and OR Nurse Manager. Say if you want surgery centers, hospitals or both, because hospitals have more of these roles."],
+    ["What is the difference between a surgery center and an outpatient department?", "A surgery center is its own facility that does same day procedures. An outpatient department belongs to a hospital and follows its purchasing rules. We mark which one each contact works for."],
     ["What is an ambulatory surgery centers email list?", "An ambulatory surgery centers email list is a file of ASC administrators, medical directors, clinical directors and owners with names, titles, verified business emails and center details. Surgical supply, software and staffing companies use it for outreach. Clean Rows builds each ambulatory surgery centers email list fresh to the roles and specialties you choose."],
     ["Can I filter by specialty?", "Yes. Choose orthopedics, ophthalmology, gastroenterology, pain management or multi specialty and we check each center's own website for that work."],
     ["Do you include physician owners?", "Yes, when you ask for them. We add physician owners and managing partners as a separate title rule."],
@@ -5889,6 +5904,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-asc-owner", "kicker": "WHO OWNS THE CENTER", "heading": "Surgery center email list by ownership type", "intro": "Ownership tells you who can say yes. Name the type in your brief.", "columns": ["Ownership", "Who usually decides", "What to write about"], "rows": [["Physician owned", "Physician owner and administrator", "Time saved in the operating room and cost per case"], ["Joint venture with a hospital", "Administrator plus hospital supply chain", "Fit with contracts already in place"], ["Part of a management company", "Regional operations director", "One rollout across several centers"], ["Hospital outpatient department", "Director of Surgical Services", "Hospital purchasing rules"]], "close": ["Operating room directors and surgical services directors can be added to any row. Selling to surgeons as well? See the [surgeons email list](/lists/surgeons-email-list). Selling to buyers inside hospitals? See the [hospital procurement email list](/lists/hospital-procurement-email-list).", "For cosmetic procedures see the [plastic surgeons email list](/lists/plastic-surgeons-email-list)."]},
     {
       at: "afterTitles",
       id: "role-asc-offer",
@@ -6272,9 +6288,9 @@ rolePages.push({
     text: "See masked plumbing company sample rows",
   },
   meta: {
-    title: "Small Business Email List: 10,000 for $199 | Clean Rows",
+    title: "Small Business Email List of Business Owners | Clean Rows",
     description:
-      "A small business email list built to your brief: owners, founders and presidents of small firms and local service businesses. 10,000 for $199, paid once.",
+      "A small business email list built to your brief: owner name, verified email and company details by industry, size and location. 10,000 for $199, paid once.",
     label: "Small business email list",
     serviceName: "Small business email list",
     audience: "B2B teams selling to the owners of small companies",
@@ -6283,7 +6299,7 @@ rolePages.push({
     title: "Small business email list",
     accent: "the owner of every company, by name",
     intro:
-      "A small business email list from Clean Rows gives you the owners, founders, presidents and managing directors of the small companies you target, with their names, verified business emails, phone numbers and company details. We build it to your industries, company sizes and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+      "A small business email list is a file of the people who own small companies, with the owner name, verified business email, phone and company details. Clean Rows builds yours fresh by industry, company size and location, one owner per company if you ask. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -6382,6 +6398,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a list of companies with owner name and email address?", "Yes. Every row has the company, the owner name and a verified business email. Set the industry, size and location and we research the owners who match."],
+    ["Can I get 10,000 company email addresses?", "Yes. The 10,000 contact package costs $199, paid once and takes about 24 hours. Each email belongs to a named person, not a shared inbox such as info or sales."],
+    ["Do you include self employed people?", "Yes, if they run a business with a public work email. Tell us if one person companies count or if you want a minimum team size."],
     ["What is a small business email list?", "A small business email list is a file of owners and founders of small companies with names, titles, verified business emails and company details. Agencies, software companies and business service providers use it to reach the person who makes every buying decision. Clean Rows researches each list to the business types and locations you choose."],
     ["Does the list give me the company owner name and email?", "Yes. Each row names the owner or the most senior leader we can confirm, with their verified business email. You set the owner titles in the brief before research starts."],
     ["Can I target local service businesses?", "Yes. Name the trades or business types (such as plumbers, HVAC companies, dental practices or salons) and set the locations you serve. We check each business's own website before it goes in the list."],
@@ -6396,6 +6415,9 @@ rolePages.push({
     body: "Send the business types, company size, locations and owner titles you want. You get a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the CEOs of larger companies? See the [CEO email list](/lists/ceo-email-list). Selling to the people who run operations? See the [general managers email list](/lists/general-managers-email-list). Selling to principals at design firms? See the [architects email list](/lists/architects-email-list). Selling to online stores? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to hotels? See the [hotel email list](/lists/hotel-email-list). Selling to travel agencies? See the [travel and tourism email list](/lists/travel-and-tourism-email-list).",
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-smb-types", "kicker": "OWNERS BY BUSINESS TYPE", "heading": "Email list of business owners by type", "intro": "Small business is a wide label. Choose the type of owner and we research only that group.", "columns": ["Type of business", "Who the owner usually is", "Related list"], "rows": [["Local service trades", "Owner operator", "HVAC contractors, [plumbers](/lists/plumbers-email-list) or [electricians](/lists/electricians-email-list)"], ["Food and hospitality", "Owner or managing partner", "[Restaurants](/lists/restaurant-email-list) or [hotels](/lists/hotel-email-list)"], ["Professional firms", "Managing partner or principal", "[Law firms](/lists/law-firms-email-list), accountants or [architects](/lists/architects-email-list)"], ["Online stores", "Founder or cofounder of an online [retail](/lists/retail-email-list) brand", "Shopify store owners"], ["Owner led companies in any trade", "Owner, president or managing director", "This page, with a size limit you set"]], "close": ["Tell us the largest company you still call small. Common limits are 10, 20 or 50 staff."]},
+  ],
   serviceSchema: serviceSchema(
     "Small business email list",
     "Small business owner email lists built fresh to the buyer's brief by business type, company size and location from public B2B sources. Emails checked with two verification tools and every small business email list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -6768,9 +6790,9 @@ rolePages.push({
   key: "banking",
   slug: "banking-email-list",
   meta: {
-    title: "Banking Industry Email List: 10,000 for $199 | Clean Rows",
+    title: "Banking Industry Email List and Bank Tellers | Clean Rows",
     description:
-      "A banking industry email list built to your brief: bank and credit union executives, branch managers and compliance, risk and IT leaders. $199 per 10,000.",
+      "A banking industry email list built to your brief: bank and credit union executives, branch managers, compliance leaders and tellers. 10,000 for $199.",
     label: "Banking industry email list",
     serviceName: "Banking industry email list",
     audience: "B2B teams selling software, services and advice to banks and credit unions",
@@ -6779,7 +6801,7 @@ rolePages.push({
     title: "Banking industry email list",
     accent: "banks and credit unions",
     intro:
-      "A banking industry email list from Clean Rows gives you the executives, branch and regional managers and compliance, risk and IT leaders at the banks and credit unions you target, with verified business emails, phone numbers and institution details. We build it to your institution types, sizes and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+      "A banking email list gives you contacts at banks and credit unions, from executives and compliance leaders to branch managers and bank tellers, with verified business emails and institution details. Clean Rows builds yours fresh to the institution types, roles and locations you set. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -6888,6 +6910,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Who buys a bank teller email list?", "Recruiters, training companies and firms that sell branch tools are the usual buyers. If you sell software or services to the bank itself, ask for branch managers and heads of retail banking instead. They approve the spend."],
+    ["What is the difference between a bank email list and a banking and finance email list?", "A bank email list stays with banks and credit unions. A banking and finance list is wider and can add lenders, wealth managers and payment companies. Tell us which one you want and we set the brief to match."],
+    ["Can I order community banks and credit unions only?", "Yes. Name the institution types and the size range you want. We research only those institutions and leave out the rest."],
     ["What is a banking industry email list?", "A banking industry email list is a file of decision makers at banks and credit unions, such as executives, branch managers and compliance, risk and IT leaders, with verified business emails and institution details. Banking software vendors, compliance firms and consultants use it for outreach. Clean Rows researches each list fresh to the institution types and sizes you choose."],
     ["Do you include credit unions?", "Yes. Choose credit unions, banks or both in your brief. Credit unions often have smaller teams, so the CEO or a senior manager may cover several roles."],
     ["Can I target compliance and risk officers only?", "Yes. Ask for Chief Compliance Officers, BSA Officers and Chief Risk Officers and we leave other roles out."],
@@ -6904,6 +6929,9 @@ rolePages.push({
     body: "Send the institution types, sizes, locations and roles you want. We deliver a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to fintech companies too? See the [fintech companies email list](/lists/fintech). Selling to finance leaders outside banking? See the [CFO email list](/lists/cfo-email-list).",
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-teller-titles", "kicker": "BANK TELLER LIST", "heading": "Bank teller email list: branch titles to ask for", "intro": "Tellers serve customers and rarely choose vendors. Use this table to decide if you need tellers or the people who manage them.", "columns": ["Branch title", "What the person does", "Ask for it when"], "rows": [["Bank Teller, Head Teller", "Handles deposits, cash and account questions at the counter", "You recruit tellers or sell training for them"], ["Personal Banker, Member Services Representative", "Opens accounts and helps customers choose products", "You sell coaching or tools used at the desk"], ["Branch Manager", "Runs one branch, its staff and its local spend", "You sell to each branch"], ["Head of Retail Banking, Regional Manager", "Sets branch standards across a region", "You sell to the whole network"], ["Training Manager, HR Director", "Buys courses and hiring services", "You sell to the people who manage teller staff"]], "close": ["Many tellers have no public work email. We keep only rows with a verified business email, so a teller list can come out smaller than a branch manager list. For HR and training buyers outside banking see the [HR directors email list](/lists/hr-director-email-list). For staffing firms that place tellers see the [recruiters email list](/lists/recruiters-email-list)."]},
+  ],
   serviceSchema: serviceSchema(
     "Banking industry email list",
     "Banking industry email lists built fresh to the buyer's brief by institution type, size and location from public B2B sources. Emails checked with two verification tools and every banking industry email list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -6935,7 +6963,7 @@ rolePages.push({
     title: "General managers email list",
     accent: "the people who run the day to day",
     intro:
-      "A general managers email list from Clean Rows gives you the general managers, COOs, operations directors and operations managers at the companies you target, with verified business emails, phone numbers and company details. We research it to your industries, company sizes and sites and deliver 10,000 contacts as a CSV or Google Sheet within 24 hours.",
+      "A general managers email list is a file of the people who run a site, branch or business unit, with exact titles, verified business emails and company details. Clean Rows builds yours fresh by industry, company size and location, adds operations directors or COOs if you ask and delivers 10,000 contacts for $199 in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -7033,6 +7061,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["What is the difference between a general manager and an operations manager?", "A general manager runs a whole site, branch or business unit and usually answers for its results. An operations manager runs the daily work inside it and often reports to the general manager. Ask for both titles if your product touches budget and daily use."],
+    ["Do general managers choose suppliers?", "Often, yes. At hotels, dealerships, restaurants and plants the general manager signs off many site level purchases, while head office handles group contracts. Tell us if you sell per site or per group and we set the title rule to match."],
+    ["Is a general managers mailing list the same as an email list?", "People use both names for the same thing. We deliver work emails, not postal addresses. Each row also has the company HQ phone and a mobile number where one is found."],
     ["What is a general managers email list?", "A general managers email list is a file of general managers, COOs and operations leaders with names, exact titles, verified business emails and company details. Operations software companies and B2B service providers use it to reach the people who run the business day to day. Clean Rows builds each list fresh to the industries and company sizes you choose."],
     ["Should I contact the general manager or the CEO?", "Contact the general manager for anything used in daily operations, such as services, equipment or operations software. Contact the CEO for company wide decisions or when the company is small enough that the CEO runs operations. You can include both in one brief."],
     ["Can I get an operations directors email list too?", "Yes. Add Operations Directors, VPs of Operations and COOs to the same brief and we match the titles to your brief before research starts. Many buyers order both levels together."],
@@ -7048,6 +7079,9 @@ rolePages.push({
     body: "Send the industries, company size, locations and operations titles you want. Your free sample arrives within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the CEO as well? See the [CEO email list](/lists/ceo-email-list). Selling to mine and quarry managers? See the [mining industry email list](/lists/mining-industry-email-list). Selling to owners of small companies? See the [small business email list](/lists/business-owners-email-list). Selling to airline and airport leaders? See the [aviation industry email list](/lists/aviation-industry-email-list).",
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-gm-industry", "kicker": "GM BY INDUSTRY", "heading": "General manager titles by industry", "intro": "The same title means a different job in each industry. Pick the industry first, then the title.", "columns": ["Industry", "Title to ask for", "What this person usually runs"], "rows": [["[Hotels](/lists/hotel-email-list)", "Hotel General Manager, Managing Director", "One property, its staff and its suppliers"], ["Car dealerships", "General Manager, General Sales Manager", "Sales, service and parts at one store"], ["[Restaurants](/lists/restaurant-email-list)", "General Manager, Area Manager", "One restaurant or a small group of sites"], ["Manufacturing", "Plant Manager, Site General Manager", "Output, people and suppliers at one plant"], ["Large companies", "General Manager of a business unit", "A product line or region with its own budget"]], "close": ["Name one industry per brief if you want a clear message. Two industries can come in one order as two labeled groups. Need the leader above several sites? See the [VP of Operations email list](/lists/vp-of-operations-email-list)."]},
+  ],
   serviceSchema: serviceSchema(
     "General managers email list",
     "General manager and operations leader email lists built fresh to the buyer's brief by industry, company size and location from public B2B sources. Emails checked with two verification tools and every general managers email list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -7079,7 +7113,7 @@ rolePages.push({
     title: "Software engineers email list",
     accent: "for tech recruiters and developer tools",
     intro:
-      "A software engineers email list from Clean Rows gives you software engineers, senior and staff engineers and engineering managers at the companies you target, with exact titles, verified work emails and company details, plus LinkedIn URLs where found. We build it to your specialties, seniority and locations and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+      "A software engineers email list is a file of developers, senior engineers and engineering managers with exact titles, verified work emails and company details. Clean Rows builds yours fresh by specialty, seniority, industry and location for recruiters and developer tool companies. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -7177,6 +7211,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a software developers email list?", "Yes. Developer and software engineer are treated as the same group unless you say otherwise. Add front end, back end or mobile to the title rule if you need one specialty."],
+    ["Can I get software engineering directors only?", "Yes. Brief Director of Software Engineering and Head of Engineering as the only titles. There are fewer directors than engineers, so widen the industry or location if you need volume."],
+    ["Do you cover mechanical or civil engineers here?", "No. This page is for software roles. For other disciplines name them in a separate brief so the two groups never mix."],
     ["What is a software engineers email list?", "A software engineers email list is a file of engineers and engineering managers with names, exact titles, verified work emails, LinkedIn URLs where found and company details. Technical recruiters and developer tool companies use it for outreach. Clean Rows builds each list fresh to the specialties and seniority you choose."],
     ["Is this a candidate database?", "No. The software engineers email list holds work contacts for outreach: names, titles, work emails and company details. It has no CVs, candidate profiles or personal emails."],
     ["Do you include personal or GitHub emails?", "No. We only include verified business emails at the engineer's current company. LinkedIn URLs are included where found in public sources, so you can also reach engineers there."],
@@ -7191,6 +7228,9 @@ rolePages.push({
     body: "Send the specialties, seniority, company types and locations you want. We deliver a free sample in 24 hours. No card, no call and no signup.",
     crossLink: "Selling to the person who signs for engineering tools? See the [CTO email list](/lists/cto-email-list). Selling data tools? See the [CDO email list](/lists/cdo-email-list). Recruiting? See [B2B lead lists for recruiters](/for/recruitment).",
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-se-directors", "kicker": "ENGINEERS OR THEIR MANAGERS", "heading": "Software engineering directors, managers or engineers", "intro": "Decide who should read your email before you brief the list.", "columns": ["Level", "Titles to ask for", "Good reason to write"], "rows": [["Engineers", "Software Developer, Senior Software Engineer", "A role to fill or a tool they can try alone"], ["Leads", "Staff Engineer, Tech Lead", "A technical product that needs a sponsor"], ["Managers", "Software Engineering Manager", "Hiring help or a tool for the whole team"], ["Directors", "Director of Software Engineering, Head of Engineering", "A contract or a change of platform"], ["Executives", "VP of Engineering, [CTO](/lists/cto-email-list)", "A company wide decision"]], "close": ["We do not match on tech stack. Titles such as Java Developer or iOS Engineer can be used as a title rule. Recruiting for client companies? See [HR contacts for recruitment agencies](/for/recruitment).", "Selling to internal IT instead of product teams? See the [IT decision makers email list](/lists/it-decision-makers-email-list). For engineers at financial technology companies see the [fintech companies email list](/lists/fintech)."]},
+  ],
   serviceSchema: serviceSchema(
     "Software engineers email list",
     "Software engineer and engineering manager email lists built fresh to the buyer's brief by specialty, seniority and location from public B2B sources. Work emails checked with two verification tools and every list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -13340,7 +13380,7 @@ rolePages.push({
   key: "cso",
   slug: "cso-email-list",
   meta: {
-    title: "CSO Email List: 10,000 for $199 | Clean Rows",
+    title: "CSO and Chief Sales Officer Email List | Clean Rows",
     description:
       "CSO email list built to your brief: chief sales or chief security officers, you pick which, with verified business emails and LinkedIn URLs where found.",
     label: "CSO email list",
@@ -13351,7 +13391,7 @@ rolePages.push({
     title: "CSO email list",
     accent: "chief sales or chief security officers",
     intro:
-      "A CSO email list from Clean Rows gives you chief sales officers or chief security officers at the companies you choose. CSO stands for both titles, so you pick which one you want in the brief. You can also order both as two labeled groups. Each CSO row has a verified business email and company details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+      "A CSO email list gives you chief sales officers or chief security officers, because CSO stands for both. You pick the meaning and Clean Rows builds the list fresh by industry, company size and location, with exact titles and verified business emails. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -13449,6 +13489,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I buy a chief sales officer email list only?", "Yes. Say chief sales officer in the brief and we leave security roles out. Add chief revenue officers if you sell to software companies, where that title is common."],
+    ["Can I get a chief and VP of security email list?", "Yes. Ask for Chief Security Officer, CISO and VP of Security. We label each row with the exact title, so physical security and information security stay apart."],
     ["What does CSO mean on this list?", "CSO can mean chief sales officer or chief security officer. You pick which one in your brief. Both can also come as two labeled groups in one order. We match each row to the meaning you chose."],
     ["What is a CSO email list?", "A CSO email list is a file of chief sales officers or chief security officers with names, titles, verified business emails and company details. Sales tech and security companies use it for outreach. Clean Rows builds each CSO email list fresh to the meaning and filters you choose."],
     ["Can I add chief revenue officers or CISOs?", "Yes. Add them as close titles in your brief. Each CSO row is labeled so you can tell the exact title apart from the close ones."],
@@ -13473,6 +13515,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-cso-sales", "kicker": "CHIEF SALES OFFICER LIST", "heading": "Chief sales officer email list: titles that count", "intro": "Many companies have a sales leader and no one called chief sales officer. These titles do the same job.", "columns": ["Title", "Where you find it", "Include it when"], "rows": [["Chief Sales Officer", "Mid sized and large companies", "You want the top sales title only"], ["Chief Revenue Officer", "Software and subscription companies", "Your product touches sales and marketing"], ["EVP or SVP of Sales", "Large companies", "There is no chief sales officer"], ["Head of Sales, [VP of Sales](/lists/vp-of-sales-email-list)", "Small and mid sized companies", "You sell to teams under about 200 staff"]], "close": ["For the security meaning ask for Chief Security Officer or CISO and see the [CIO email list](/lists/cio-email-list) for the IT leaders they work with.", "For the marketing side of the same budget see the [marketing directors email list](/lists/marketing-director-email-list). For the people who hire sales teams see the [HR directors email list](/lists/hr-director-email-list)."]},
     {
       at: "afterTitles",
       id: "role-cso-meaning",
