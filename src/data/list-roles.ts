@@ -1378,7 +1378,7 @@ rolePages.push({
     title: "CIO email list",
     accent: "for the people who buy IT",
     intro:
-      "A CIO email list from Clean Rows gives you the CIOs, VPs of IT, IT Directors and Heads of IT at the companies you target, with exact titles, verified business emails, phone numbers and company details. We research it fresh to your brief and deliver 10,000 contacts as a CSV or Google Sheet in 24 hours.",
+      "A CIO email list is a file of the people who run IT at a company, with exact titles, verified business emails and company details. Clean Rows builds yours by industry, company size and location and can add VPs of IT, IT directors and CISOs. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -1476,6 +1476,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can you find chief investment officers?", "Yes. CIO also means Chief Investment Officer at funds, endowments and insurers. Tell us you want that meaning and we leave IT leaders out."],
+    ["Do small companies have a CIO?", "Few do. Under about 200 staff the senior IT person is often an IT Director or IT Manager. Add those titles if you sell to small and mid sized companies."],
+    ["Can I get CIOs and CISOs in one file?", "Yes. Brief both titles and each person comes as a separate row with their own title. You can then send different messages to IT and to security."],
     ["What is a CIO email list?", "A CIO email list is a file of Chief Information Officers and other IT leaders with names, exact titles, verified business emails and company details. Vendors of infrastructure, security and business software use it to reach the people who approve IT spend. Clean Rows researches each list fresh to the buyer's brief."],
     ["What is the difference between a CIO list and a CTO list?", "A CIO runs internal IT for the whole company, so they buy infrastructure, security tools and business systems. A CTO usually leads engineering at a software company and buys tools for the product team. If you sell to IT departments, start with the CIO list; if you sell to developers, see the CTO list."],
     ["Can a CIO email list include other IT leaders?", "Yes. Add VPs of IT, IT Directors, Heads of IT and security or infrastructure heads to the same brief. We match the titles to your brief before research, so the file only holds the IT roles you want."],
@@ -1515,6 +1518,9 @@ rolePages.push({
     ],
     close: "There are no seats and no credits. To weigh this against a plan, see [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
+  tableSections: [
+    {"at": "afterTitles", "id": "role-cio-meanings", "kicker": "ONE SHORT FORM, SEVERAL JOBS", "heading": "CIO, CTO, CISO or CDO: which title you need", "intro": "These short forms get mixed up in ready made files. Say which one you mean in the brief.", "columns": ["Title", "Runs", "Pick it when you sell"], "rows": [["Chief Information Officer", "Internal IT, systems and suppliers", "IT services, business software or hardware"], ["Chief Technology Officer", "The product and the engineers who build it", "Developer tools. See the [CTO email list](/lists/cto-email-list)"], ["Chief Information Security Officer", "Security policy, tools and risk", "Security products. See the [CSO email list](/lists/cso-email-list)"], ["Chief Data Officer or Chief Digital Officer", "Data programs or digital change", "Data tools. See the [CDO email list](/lists/cdo-email-list)"], ["Chief Investment Officer", "Investments at a fund or institution", "Fund services. Ask for this meaning by name"]], "close": ["We treat CIO as Chief Information Officer unless your brief says otherwise.", "For IT leaders at banks see the [banking industry email list](/lists/banking-email-list). For IT leaders at hospitals see the [hospitals email list](/lists/hospitals-email-list)."]},
+  ],
   serviceSchema: serviceSchema(
     "CIO email list",
     "CIO and IT leader email lists built fresh to the buyer's brief from public B2B sources. Emails checked with two verification tools and every CIO email list reviewed by a person. Delivered as a CSV or Google Sheet.",
@@ -4233,7 +4239,7 @@ rolePages.push({
     title: "CMO email list",
     accent: "CMOs, VPs and heads of marketing",
     intro:
-      "A CMO email list from Clean Rows gives you chief marketing officers, VPs of marketing and heads of marketing at the companies you choose, with verified business emails and company details, plus LinkedIn URLs where found. We build it to the titles, industries, company size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+      "A CMO email list is a file of chief marketing officers with exact titles, verified business emails and company details. Clean Rows builds yours fresh by industry, company size and location and can add VPs and heads of marketing at companies with no CMO. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -4331,6 +4337,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["What is a chief marketing officer list?", "A chief marketing officer list is a file of the top marketing leader at each company, with name, exact title, verified business email and company details. It is the same thing as a CMO list. Agencies, media sellers and software firms use it for outreach."],
+    ["Is a CMO the same as a chief brand officer?", "Not always. A CMO usually owns all marketing, including budget and pipeline. A chief brand officer looks after brand and creative. Ask for both if you sell design, media or research."],
     ["What is a CMO email list?", "A CMO email list is a file of chief marketing officers, VPs of marketing and heads of marketing with names, titles, verified business emails and company details. Martech companies, agencies and media sellers use it for outreach. Clean Rows builds each CMO email list fresh to the titles and industries you choose."],
     ["Do you include VPs and heads of marketing?", "Yes. Most companies below enterprise size have no CMO, so we add VPs of marketing and heads of marketing unless you ask for CMOs only. You set the titles in your brief."],
     ["Can I filter by industry and company size?", "Yes. Set the industries and employee bands in your brief and every company is checked against them. You can add locations and a list of target accounts."],
@@ -4355,6 +4363,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-cmo-title", "kicker": "CMO OR ANOTHER TITLE", "heading": "Chief marketing officer list: when there is no CMO", "intro": "Many companies give the job another name. This table shows what to add so you do not miss them.", "columns": ["Company", "Top marketing title you may find", "What to add to the brief"], "rows": [["Startup", "Head of Growth, Head of Marketing", "Both titles, one contact per company"], ["Mid sized company", "VP of Marketing, [marketing director](/lists/marketing-director-email-list)", "VP first, director as second choice"], ["Large company", "CMO, Chief Brand Officer", "CMO plus VPs by region or product"], ["Consumer brand", "CMO, VP of Brand", "Brand and media titles"], ["Company led by sales", "Chief Commercial Officer, [CSO](/lists/cso-email-list)", "The commercial title"]], "close": ["A first choice and a second choice title in the brief keeps one contact per company.", "For companies where the founder still runs marketing see the [CEO email list](/lists/ceo-email-list)."]},
     {
       at: "afterTitles",
       id: "role-cmo-size",
@@ -4627,7 +4636,7 @@ rolePages.push({
     title: "VP of Operations email list",
     accent: "built fresh to your ICP",
     intro:
-      "A VP of Operations email list is a file of operations leaders, covering VP of Operations, Head of Operations and Director of Operations roles with exact job titles, verified business emails, phone numbers and company details, ready for outreach. Clean Rows builds yours fresh to your ICP and delivers 10,000 contacts for $199 as a CSV or Google Sheet in 24 hours.",
+      "A VP of Operations email list is a file of operations leaders, such as VPs, Heads and Directors of Operations, with exact titles, verified business emails and company details. Clean Rows builds yours fresh by industry, company size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet file in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -4708,6 +4717,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a head of operations email list?", "Yes. Head of Operations is treated as the same level as VP of Operations unless you say otherwise. It is common at startups and mid sized companies."],
+    ["Can I get VP of Operations email addresses for my target accounts?", "Yes. Send your company names or domains and we research the operations leader at each one. If a company has no VP of Operations, we use the next title you choose."],
     ["What is a VP of Operations email list?", "A VP of Operations email list is a file of senior operations leaders, including VPs of Operations, Heads of Operations and Directors of Operations, with verified business emails and company details. Software vendors, logistics providers, consultants and agencies use it to reach buyers who own internal process and delivery budgets. Clean Rows researches each list fresh to the buyer's ICP."],
     ["How much does a VP of Operations email list cost?", "At Clean Rows, the 10,000 contact package costs $199, paid once, which works out to $19.90 per 1,000 contacts. The 50,000 contact package costs $799 and orders from 100,000 contacts up get a custom quote. No seats or subscriptions apply."],
     ["Is it legal to buy a VP of Operations email list?", "Buying business contact data from public B2B sources is legal in most places, while outreach laws govern how you email people. US rules require honest sender details, honest subjects, a postal address and a working opt out; in the UK and EU, GDPR also applies and outreach usually relies on legitimate interests with an easy opt out. This is general information, not legal advice."],
@@ -4744,6 +4755,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-ops-levels", "kicker": "OPERATIONS LISTS BY LEVEL", "heading": "Operations email list: VP, director, COO or general manager", "intro": "Four titles run operations. Company size tells you which one to order.", "columns": ["Level", "Usually found at", "Order this list"], "rows": [["Chief Operating Officer", "Large and mid sized companies", "[COO email list](/lists/coo-email-list)"], ["VP or Head of Operations", "Mid sized companies and business units", "This page"], ["Director of Operations", "Companies with several sites or teams", "This page, with directors added"], ["General Manager", "One site, store or plant", "[General managers email list](/lists/general-managers-email-list)"], ["Operations Manager", "Small companies and single teams", "Name the title in your brief"]], "close": ["One order can hold two levels. We label each row with the exact title so you can split the file.", "For plant and production leaders see the [manufacturing industry email list](/lists/manufacturing-email-list). For the people who buy the tools they use see the [IT decision makers email list](/lists/it-decision-makers-email-list)."]},
     {
       at: "afterUseCases",
       id: "role-vp-ops-signals",
@@ -5394,7 +5406,7 @@ rolePages.push({
     title: "Hospital CEO email list",
     accent: "CEOs, presidents and administrators",
     intro:
-      "A hospital CEO email list from Clean Rows gives you hospital CEOs, presidents and administrators at the hospitals you choose, with verified business emails and hospital details, plus LinkedIn URLs where found. We build it to the roles, hospital type, size and locations you set and send 10,000 contacts for $199 as a CSV or Google Sheet within 24 hours.",
+      "A hospital CEO email list is a file of the people who lead hospitals: chief executives, presidents and administrators, with verified business emails and hospital details. Clean Rows builds yours fresh by hospital type, size and location and can add the COO or CFO. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -5492,6 +5504,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get a hospital COO or hospital CIO email list?", "Yes. Both can be ordered on their own or with the CEO. Each row shows the exact title and the hospital, so you can write to each role separately."],
+    ["What is the difference between a hospital CEO and a hospital administrator?", "At many hospitals they are the same job under different names. In larger systems an administrator can run one site while the CEO leads the whole organization. Ask for both titles to cover smaller hospitals."],
+    ["Is a hospital CEO mailing list sold by hospital size?", "You choose the size. Give us a bed range or a staff range and we research hospitals inside it. The price depends on the number of contacts, not on hospital size."],
     ["What is a hospital CEO email list?", "A hospital CEO email list is a file of hospital CEOs, presidents and administrators with names, titles, verified business emails and hospital details. Health software, consulting and staffing companies use it for outreach. Clean Rows builds each list fresh to the titles and hospital types you choose."],
     ["Do you include hospital administrators?", "Yes. Smaller and rural hospitals often have an administrator instead of a CEO, so we include them unless you ask for CEOs only."],
     ["Can I add other hospital executives?", "Yes. Add COOs, CFOs, CNOs or regional presidents as separate title rules and we build one hospital executives email list in the same order. Every row shows the exact job title, so you can split the file by role."],
@@ -5516,6 +5531,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-hosp-exec", "kicker": "ONE HOSPITAL, SEVERAL LEADERS", "heading": "Hospital CEO, CFO, CIO or COO: who to email first", "intro": "The CEO is rarely the only reader. Use the subject of your offer to choose the first contact.", "columns": ["Your offer is about", "Email first", "List to order"], "rows": [["Growth, partnerships or reputation", "CEO or President", "This page"], ["Cost, billing or finance systems", "CFO", "[Hospital CFO email list](/lists/hospital-cfo-email-list)"], ["Software, data or security", "CIO", "Ask for hospital CIO in your brief"], ["Daily operations and facilities", "COO", "Ask for hospital COO in your brief"], ["Clinical quality", "Chief Medical Officer", "[Chief medical officer email list](/lists/chief-medical-officer-email-list)"], ["Several of these at once", "The whole executive team", "[Healthcare executives email list](/lists/healthcare-executives-email-list)"]], "close": ["At a health system each hospital can have its own president under one system CEO. Tell us which level you want.", "For the team that buys supplies see the [hospital procurement email list](/lists/hospital-procurement-email-list)."]},
     {
       at: "afterTitles",
       id: "role-hospital-type",
@@ -7854,7 +7870,7 @@ rolePages.push({
     title: "Nurse practitioners email list",
     accent: "NPs by specialty and practice type",
     intro:
-      "A nurse practitioners email list from Clean Rows gives you nurse practitioners at the clinics, practices and hospitals you choose, with verified business emails and employer details, plus LinkedIn URLs where found. We build it to the specialties, practice types, organization size and locations you set and the 10,000 contact package ($199) arrives as a CSV or Google Sheet in 24 hours.",
+      "A nurse practitioners email list is a file of advanced practice nurses with exact titles, verified business emails and employer details. Clean Rows builds yours fresh by specialty, practice type and location, from family to acute care nurse practitioners. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet that is ready in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -7952,6 +7968,9 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Can I get an acute care or emergency nurse practitioner list?", "Yes. Name the specialty and choose hospitals as the setting. We match it to the title or the department shown in public sources."],
+    ["Can I get women's health nurse practitioners?", "Yes. Brief women's health and add clinic types such as gynecology or family planning. It is a smaller group than family nurse practitioners, so keep the location wide."],
+    ["Can nurse practitioners prescribe medicine?", "Yes, but the rules depend on the state. Some states let them practice without a doctor and others require an agreement with one. Check the state rules if your offer depends on prescribing."],
     ["What is a nurse practitioners email list?", "A nurse practitioners email list is a file of NPs with names, titles, verified business emails and employer details. Pharma, device, software and education companies use it for outreach. Clean Rows builds each list fresh to the specialties and practice types you choose."],
     ["Can I filter by NP specialty?", "Yes, where the NP names it in their title, such as family, pediatric or psychiatric mental health. You can also filter by practice type and organization size."],
     ["Do you include NPs who own a practice?", "Yes. Ask for NP owners and we include people who list an owner or founder title at their practice. You can order them alone or with staff NPs in one order."],
@@ -7976,6 +7995,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-np-spec", "kicker": "NP LISTS BY SPECIALTY", "heading": "Nurse practitioner email lists by specialty", "intro": "Most nurse practitioners train for one patient group. Use that group as your first filter.", "columns": ["Specialty", "Where they work", "Often contacted about"], "rows": [["Family", "Primary care and walk in clinics", "Medicines, tests and practice tools"], ["Acute care and emergency", "Hospitals and emergency departments", "Devices, staffing or training"], ["Women's health", "Gynecology and family planning clinics", "Screening, contraception or patient education"], ["Pediatric", "Pediatric practices and school clinics", "Vaccines, nutrition or parent tools"], ["Psychiatric", "Mental health clinics and telehealth", "Telehealth tools, courses or new roles"]], "close": ["Selling to the doctors they work with? See the [physicians email list](/lists/physicians-email-list). Selling to therapists and counselors? See the [mental health professionals email list](/lists/mental-health-professionals-email-list).", "For doctors who treat children see the [pediatrician email list](/lists/pediatricians-email-list). For clinic managers see the [medical office managers email list](/lists/medical-office-managers-email-list)."]},
     {
       at: "afterTitles",
       id: "role-np-setting",
@@ -12836,7 +12856,7 @@ rolePages.push({
     title: "Travel and tourism email list",
     accent: "travel agencies, tour operators and attractions",
     intro:
-      "A travel and tourism email list from Clean Rows gives you the owners, executives, sales leaders and marketing leaders at the travel agencies, tour operators, attractions and tourism companies you choose. You set the company types and roles. Every contact is researched fresh for your order. Each row has a verified business email and company details, plus LinkedIn URLs where found, delivered as a CSV or Google Sheet.",
+      "A travel and tourism email list is a file of owners, sales leaders and marketing leaders at travel agencies, tour operators and attractions, with verified business emails and company details. Clean Rows builds yours fresh by company type, role and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in 24 hours.",
     proof: "10,000 contacts for $199. One time. No seats.",
   },
   heroFile: {
@@ -12934,6 +12954,8 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Is a travel industry email list the same as a tourism list?", "Mostly, yes. Travel usually points to agencies, tour operators and transport. Tourism adds attractions and tourism boards. Name the company types you want and the label stops mattering."],
+    ["Can I reach tourism boards?", "Yes. Ask for tourism boards or visitor bureaus as a company type. The marketing director or partnerships manager is usually the right first contact."],
     ["What is a travel and tourism email list?", "A travel and tourism email list is a file of leaders at travel agencies, tour operators and tourism companies with names, titles, verified business emails and company details. Software, marketing and payments companies use it for outreach. Clean Rows builds each travel and tourism email list fresh to the company types and roles you choose."],
     ["Can I target tour operators only?", "Yes. Set the company type to tour operators and add a travel focus if you want. We check each company's own website for what it sells before adding contacts."],
     ["Does the list include travelers?", "No. The list holds business contacts at travel companies only. It never holds travelers or other consumer emails."],
@@ -12960,6 +12982,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-tt-sectors", "kicker": "TRAVEL SECTORS", "heading": "Travel industry email list by sector and buyer", "intro": "Travel sectors buy at different levels. Pick the sector first and the role second.", "columns": ["Sector", "Who usually buys", "Common purchases"], "rows": [["Travel agencies", "Agency owner or manager", "Booking systems, payments or insurance"], ["Tour operators", "Director of Operations, Product Manager", "Transport, guides or reservation software"], ["Attractions", "General Manager, Marketing Director", "Ticketing, signage or visitor marketing"], ["Tourism boards", "Marketing Director, Partnerships Manager", "Campaigns, research or events"], ["Cruise and tour brands", "Head of Sales, Procurement Manager", "Supplies, training or media"]], "close": ["Hotels and airlines are large enough to order on their own. See the [hotel email list](/lists/hotel-email-list) and the [aviation industry email list](/lists/aviation-industry-email-list).", "For managers of single sites see the [general managers email list](/lists/general-managers-email-list). For marketing leads in every industry see the [marketing directors email list](/lists/marketing-director-email-list)."]},
     {
       at: "afterTitles",
       id: "role-travel-offer",
