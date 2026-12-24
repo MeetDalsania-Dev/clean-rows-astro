@@ -6,7 +6,7 @@ export const plans = [
     price: "$25",
     volume: "1,000 verified leads",
     rate: "$25.00 per 1,000 leads",
-    delivery: "Delivery about 3 hours",
+    delivery: "Delivery within 24 hours",
     features: [
       "Standard prospect and company fields",
       "Built to your agreed ICP",
@@ -23,7 +23,7 @@ export const plans = [
     price: "$199",
     volume: "10,000 verified leads",
     rate: "$19.90 per 1,000 leads",
-    delivery: "Delivery in 24 hours",
+    delivery: "Delivery in about 2 days",
     features: [
       "Standard prospect and company fields",
       "Built to your agreed ICP",
@@ -40,7 +40,7 @@ export const plans = [
     price: "$799",
     volume: "50,000 verified leads",
     rate: "$15.98 per 1,000 leads",
-    delivery: "Delivery in 48 hours",
+    delivery: "Delivery in about 5 days",
     features: [
       "Standard prospect and company fields",
       "Built to your agreed ICP",

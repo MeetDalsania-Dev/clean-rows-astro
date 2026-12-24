@@ -62,9 +62,9 @@ const serviceSchema = {
 };
 
 const packageRows: [string, string, string, string, string][] = [
-  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "About 3 hours"],
-  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "24 hours"],
-  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "48 hours"],
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "Within 24 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "About 2 days"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "About 5 days"],
   ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
 ];
 
@@ -139,7 +139,7 @@ const crumb = hubCrumb("/lists/interior-designers-email-list");
             <tr><th scope="row">Company</th><td data-label="What it contains">Studio, firm or company name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
             <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Roughly 50 to 60 percent of rows, marked per row</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Not on every row; marked where present</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
             <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
@@ -272,6 +272,7 @@ const crumb = hubCrumb("/lists/interior-designers-email-list");
       <div>
         <p>Furniture and lighting brands use it to invite studios to a trade program. Flooring, tile and paint companies use it to reach the specifier before the schedule is fixed. Rendering and studio management software companies use it to reach owners who do their own admin.</p>
         <p>Selling to the hotels themselves? See the <a class="ed-inline" href="/lists/hotel-email-list">hotel email list</a> for general managers and owners.</p>
+        <p>Fitting out resorts or travel shops? See the <a class="ed-inline" href="/lists/travel-and-tourism-email-list">travel and tourism companies list</a>. Selling home staging? Agents who sell the homes are on the <a class="ed-inline" href="/lists/real-estate-agents-email-list">real estate agent email list</a>. Selling store fittings? See the <a class="ed-inline" href="/lists/retail-email-list">retailers email list</a>.</p>
       </div>
     </div>
   </section>

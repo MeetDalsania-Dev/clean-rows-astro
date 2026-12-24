@@ -62,9 +62,9 @@ const serviceSchema = {
 };
 
 const packageRows: [string, string, string, string, string][] = [
-  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "About 3 hours"],
-  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "24 hours"],
-  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "48 hours"],
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "Within 24 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "About 2 days"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "About 5 days"],
   ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
 ];
 
@@ -139,7 +139,7 @@ const crumb = hubCrumb("/lists/cao-email-list");
             <tr><th scope="row">Company</th><td data-label="What it contains">Company or organization name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
             <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Roughly 50 to 60 percent of rows, marked per row</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Some rows only, marked per row</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
             <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
@@ -448,6 +448,7 @@ const crumb = hubCrumb("/lists/cao-email-list");
         <p>Send which CAO you mean, the industries and the company sizes you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
       </div>
       <p class="ed-note">Selling to finance leaders more widely? See the <a class="ed-inline" href="/lists/cfo-email-list">CFO email list</a> or every role on the <a class="ed-inline" href="/lists/by-job-title">lists by job title page</a>.</p>
+      <p>Selling to accounting leaders at banks? See the <a class="ed-inline" href="/lists/banking-email-list">banking industry contacts list</a>. Need outside firms instead of in house teams? See the <a class="ed-inline" href="/lists/accountants-email-list">accounting firm email list</a>.</p>
     </div>
   </section>
 

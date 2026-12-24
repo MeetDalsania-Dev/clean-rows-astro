@@ -10,6 +10,14 @@ import TableSection from "../../components/editorial/TableSection.astro";
 
 const faqs = [
   [
+    "How much do custom list building services cost?",
+    "It depends on how they charge. Some bill by the hour, some by the row and some per month as part of outreach. Clean Rows has fixed packages: 10,000 contacts cost $199, paid once, with the brief, email checks and human review included.",
+  ],
+  [
+    "Can I order a second custom list later?",
+    "Yes. Each order is separate and there is no plan to keep running. Send the first file back as an exclusion list and we leave those contacts out of the next one.",
+  ],
+  [
     "Which companies build custom B2B lead lists?",
     "List building services build custom B2B lead lists, while data platforms sell access to a database that you search. Clean Rows is a list building service and researches each list after you send a brief. A list of 10,000 contacts costs $199, paid once.",
   ],
@@ -39,11 +47,11 @@ const faqs = [
   ],
   [
     "What does 10,000 contacts for $199 include?",
-    "The 10,000 contact package is one time, $19.90 per 1,000 contacts, delivered in 24 hours. Every row carries the standard fields: name, exact job title, company, domain, verified business email, mobile where public sources show one, company phone, personal and company LinkedIn where found, company size, industry and location. If the list misses the agreed brief, we rebuild it free or refund you.",
+    "The 10,000 contact package is one time, $19.90 per 1,000 contacts, delivered in about 2 days. Every row carries the standard fields: name, exact job title, company, domain, verified business email, mobile where public sources show one, company phone, personal and company LinkedIn where found, company size, industry and location. If the list misses the agreed brief, we rebuild it free or refund you.",
   ],
   [
     "How long does a list take?",
-    "About 3 hours for 1,000 contacts, 24 hours for 10,000 and 48 hours for 50,000. Orders of 100,000 or more take 5 to 7 business days. The exact date is agreed before you pay.",
+    "Within 24 hours for 1,000 contacts, about 2 days for 10,000 and about 5 days for 50,000. Orders of 100,000 or more take 5 to 7 business days. The time starts after payment and a clear brief. The exact date is agreed before you pay.",
   ],
   [
     "What if the list misses my brief?",
@@ -59,7 +67,7 @@ const faqs = [
   ],
   [
     "Do your email list building services include phone numbers?",
-    "Yes, where we find them. Mobiles are found for roughly 50 to 60 percent of rows and marked. Every row also has the company HQ phone.",
+    "Yes, where we find them. You get a mobile number wherever a public source lists one, marked so you can filter by it. Every row also has the company HQ phone.",
   ],
   [
     "Do I need to buy every month?",
@@ -99,9 +107,9 @@ const processSteps: [string, string][] = [
 ];
 
 const deliveryRows: [string, string][] = [
-  ["1,000 contacts", "About 3 hours"],
-  ["10,000 contacts", "24 hours"],
-  ["50,000 contacts", "48 hours"],
+  ["1,000 contacts", "Within 24 hours"],
+  ["10,000 contacts", "About 2 days"],
+  ["50,000 contacts", "About 5 days"],
   ["100,000+ contacts", "5 to 7 business days"],
 ];
 
@@ -111,7 +119,7 @@ const fieldRows: [string, string, string][] = [
   ["Company", "Company name", "Every row"],
   ["Domain", "The company website domain, useful for CRM matching", "Every row"],
   ["Verified business email", "Work email checked with two verification tools. No personal emails", "Every row"],
-  ["Mobile", "Direct mobile where one is found in public sources", "Roughly 50 to 60 percent of rows, marked per row"],
+  ["Mobile", "Direct mobile where one is found in public sources", "Some rows only, marked per row"],
   ["Company HQ phone", "The main company number, a second route when no mobile is found", "Every row"],
   ["Personal LinkedIn URL", "The person's own profile, for research and LinkedIn outreach", "Where found in public sources"],
   ["Company LinkedIn URL", "The company page, for a quick read on headcount and hiring", "Where found in public sources"],
@@ -121,9 +129,9 @@ const fieldRows: [string, string, string][] = [
 ];
 
 const packageRows: [string, string, string, string, string][] = [
-  ["Starter", "1,000", "$25", "$25.00 per 1,000", "About 3 hours"],
-  ["Growth", "10,000", "$199", "$19.90 per 1,000", "24 hours"],
-  ["Scale", "50,000", "$799", "$15.98 per 1,000", "48 hours"],
+  ["Starter", "1,000", "$25", "$25.00 per 1,000", "Within 24 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000", "About 2 days"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000", "About 5 days"],
   ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
 ];
 ---
@@ -161,7 +169,7 @@ const packageRows: [string, string, string, string, string][] = [
     strip={[
       { strong: "Two email checks", sub: "Every address passes two verification tools" },
       { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
-      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+      { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
 
@@ -274,7 +282,7 @@ const packageRows: [string, string, string, string, string][] = [
             <span>04</span>
             <div>
               <h3>Deliver</h3>
-              <p>You get a CSV or Google Sheet with 10 standard field groups: about 3 hours for 1,000 contacts, 24 hours for 10,000, 48 hours for 50,000 and 5 to 7 business days for 100,000+.</p>
+              <p>You get a CSV or Google Sheet with 10 standard field groups: within 24 hours for 1,000 contacts, about 2 days for 10,000, about 5 days for 50,000 and 5 to 7 business days for 100,000+.</p>
             </div>
           </li>
         </ol>
@@ -338,7 +346,7 @@ const packageRows: [string, string, string, string, string][] = [
   </section>
 
   <!-- 2. Process -->
-  <TableSection {...{"id": "ls-brief-copy", "kicker": "COPY THIS BRIEF", "heading": "A list building brief you can copy", "intro": "Copy these lines into an email and fill in each one.", "columns": ["Brief line", "What to write"], "rows": [["Roles and seniority", "The titles you want and the levels to leave out"], ["Industries", "Sectors to include and sectors to leave out"], ["Company size", "Employee bands"], ["Locations", "Where the companies or people should be"], ["Named accounts", "Company names or domains to build from"], ["Exclusions", "Current customers, open deals and domains to leave out"], ["Fields", "The fields you need. Mobiles appear on roughly 50 to 60 percent of rows"], ["File splits", "By client, territory or campaign"], ["Use", "Your CRM or outreach tool and your channels"]], "close": ["Send it to sales@cleanrowsdata.com. We send a free sample within 24 hours so you can check the fit before you pay. 10,000 contacts cost $199, paid once."]}} />
+  <TableSection {...{"id": "ls-brief-copy", "kicker": "COPY THIS BRIEF", "heading": "A list building brief you can copy", "intro": "Copy these lines into an email and fill in each one.", "columns": ["Brief line", "What to write"], "rows": [["Roles and seniority", "The titles you want and the levels to leave out"], ["Industries", "Sectors to include and sectors to leave out"], ["Company size", "Employee bands"], ["Locations", "Where the companies or people should be"], ["Named accounts", "Company names or domains to build from"], ["Exclusions", "Current customers, open deals and domains to leave out"], ["Fields", "The fields you need. Mobiles only where a public source lists one"], ["File splits", "By client, territory or campaign"], ["Use", "Your CRM or outreach tool and your channels"]], "close": ["Send it to sales@cleanrowsdata.com. We send a free sample within 24 hours so you can check the fit before you pay. 10,000 contacts cost $199, paid once."]}} />
 
   <section class="ed-section" id="process" aria-labelledby="ls-process">
     <div class="ed-wrap">
@@ -502,6 +510,7 @@ const packageRows: [string, string, string, string, string][] = [
           list needs to match a specific brief and nobody on the team wants
           to own a database. Four teams use it the most.
         </p>
+        <p>One brief can also cover a whole field, such as a <a class="ed-inline" href="/lists/travel-and-tourism-email-list">travel and tourism email list</a>. It can cover one profession too, such as an <a class="ed-inline" href="/lists/accountants-email-list">accountants email list</a>.</p>
       </div>
       <div class="ed-two-lists">
         <article>
@@ -531,7 +540,7 @@ const packageRows: [string, string, string, string, string][] = [
         <article>
           <h3>Founders and early stage teams</h3>
           <ul>
-            <li>The 1,000 contact package as a first market test, about 3 hours</li>
+            <li>The 1,000 contact package as a first market test, within 24 hours</li>
             <li>A free sample first, so the list is judged before anything is paid</li>
             <li>One list at a time, which suits a budget that grows with the team</li>
           </ul>
@@ -607,6 +616,8 @@ const packageRows: [string, string, string, string, string][] = [
   <TableSection {...{"id": "ls-examples", "kicker": "EXAMPLE BRIEFS", "heading": "Custom B2B lead lists you can order", "intro": "Each row is a brief we can build. Follow the link to see the titles, filters and fields for that audience.", "columns": ["Audience", "Example brief", "See the list"], "rows": [["Law firms", "Managing partners at personal injury firms", "[Lawyers email list](/lists/law-firms-email-list)"], ["Contractors", "Owners and estimators at commercial electrical firms", "[Construction companies email list](/lists/construction-companies-email-list)"], ["Operations leaders", "VPs of Operations at mid sized companies", "[VP of Operations email list](/lists/vp-of-operations-email-list)"], ["Several audiences", "Decision makers across the industries you name", "[Business mailing lists](/lists/business-mailing-lists)"]], "close": ["Not sure a built list is right for you? See [where to buy B2B leads](/blog/where-to-buy-b2b-leads)."]}} />
 
   <!-- 6. Comparison -->
+  <TableSection {...{"id": "ls-agree", "kicker": "BEFORE WORK STARTS", "heading": "What to agree with a custom list building service", "intro": "Six small decisions prevent most bad lists. Settle them in writing before the research begins.", "columns": ["Decide", "Why it matters", "A line you can use"], "rows": [["Exclusions", "Customers and open deals should not get a cold email", "Leave out every domain in the attached file"], ["Titles that do not count", "Search tools mix managers with assistants", "No assistants, interns or consultants"], ["Contacts per company", "Ten people at one firm look like spam", "Two contacts per company at most"], ["Edge cases", "Some companies half fit", "Include agencies with fewer than ten staff"], ["One segment or several", "Each segment needs its own message", "Label rows as group A or group B"], ["The date you send", "Old rows bounce", "We send on the first Monday of the month"]], "close": ["Need a pattern to follow? See how [lead lists](/lead-lists) are set up by goal or how [agencies brief one list per client](/for/agencies)."]}} />
+
   <section class="ed-section" aria-labelledby="ls-vs">
     <div class="ed-wrap">
       <div class="ed-section-head">
@@ -677,7 +688,7 @@ const packageRows: [string, string, string, string, string][] = [
             </tr>
             <tr>
               <th scope="row">Time to a usable list of 10,000</th>
-              <td>24 hours, confirmed before you pay</td>
+              <td>About 2 days after payment and a clear brief</td>
               <td>Days to weeks, depending on how many people are doing it</td>
               <td>Depends on filtering, exporting and cleaning inside the tool</td>
             </tr>

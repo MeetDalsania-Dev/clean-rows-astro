@@ -4,8 +4,17 @@ import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 
 const faqs: [string, string][] = [
+  [
+    "Is Clearbit owned by HubSpot?",
+    "Yes. Clearbit’s own pricing page now opens a page that says it has joined HubSpot. If you do not use HubSpot, choose a replacement that connects to the CRM you have.",
+  ],
+  [
+    "Can one tool replace everything Clearbit did?",
+    "Sometimes, but check each job on its own. Enrichment, form lookup and website visitor data are often separate products. Many teams replace the one job they use and drop the rest.",
+  ],
   [
     "What happened to Clearbit?",
     "Clearbit’s site says Clearbit has joined HubSpot. Its pricing address opens that page with no prices (checked December 2026). The page shows a login button for existing customers.",
@@ -81,7 +90,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     strip={[
       { strong: "Two email checks", sub: "Every address passes two verification tools" },
       { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
-      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+      { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
 
@@ -192,6 +201,8 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     </div>
   </section>
 
+  <TableSection {...{"id": "cb-job", "kicker": "START WITH THE JOB", "heading": "What did you use Clearbit for? Pick the replacement by job", "intro": "Clearbit did several jobs. Few tools replace all of them, so start with the one you miss most.", "columns": ["What you used it for", "What to look for now", "Does a list help?"], "rows": [["Filling in missing CRM fields", "An enrichment tool that updates records", "No"], ["Shorter forms on your website", "A form tool that looks up the company from the email", "No"], ["Seeing which companies visit your site", "A visitor identification tool", "No"], ["Scoring and routing new leads", "Company size and industry data inside your CRM", "No"], ["Finding new people to contact", "A contact platform or a list built to your ICP", "Yes, this is what [lead lists](/lead-lists) do"]], "close": ["Write down which fields your forms and reports still use before you switch. For contact platforms compare [B2B data providers](/compare/b2b-data-providers), [Apollo alternatives](/compare/apollo-alternatives) and [Lusha alternatives](/compare/lusha-alternatives).", "For enrichment tools start with [Clay pricing](/compare/clay-pricing) and the [Clay alternatives](/compare/clay-alternatives)."]}} />
+
   <section class="ed-section ed-tint" aria-labelledby="cb-replace">
     <div class="ed-wrap ed-split">
       <div>
@@ -219,7 +230,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       <div>
         <p class="ed-kicker">CLEAN ROWS IN THE SAME FORMAT</p>
         <h2 id="cb-us">Who Clean Rows suits and who it does not</h2>
-        <p>Clean Rows does one job: it builds a B2B lead list for each order. The research follows your roles, seniority, industries, company size and locations. Business emails go through two email verification tools and a person reviews the list. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> before you order.</p>
+        <p>Clean Rows does one job: it builds a B2B lead list for each order. The research follows your roles, seniority, industries, company size and locations. Business emails go through two email verification tools and a person reviews the list. Mobile numbers are included where a public source lists one and each one is marked. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> before you order.</p>
       </div>
       <div>
         <div class="ed-two-lists">

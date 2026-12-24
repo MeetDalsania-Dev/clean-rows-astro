@@ -11,7 +11,15 @@ import TableSection from "../components/editorial/TableSection.astro";
 // Page 02 "Buy B2B leads" (v2 doc): the hub with 301 from /lists. Browse table
 // and ItemList carry all six new role pages plus the existing list rows.
 const faqs = [
-  ["Where can I buy B2B leads?", "You can buy B2B leads from database platforms that sell seat or credit access, from ready made list sellers and marketplaces, from freelancers or from a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. 10,000 contacts cost $199 and arrive within 24 hours."],
+  [
+    "What are B2B email leads?",
+    "They are business contacts with a work email that match the kind of company and role you sell to. They have not asked to hear from you. Send short, relevant messages and make it easy to opt out.",
+  ],
+  [
+    "Can I buy business contacts once without a contract?",
+    "Yes. A one time list has no contract, no seats and no renewal. At Clean Rows 10,000 contacts cost $199, paid once. You keep the file.",
+  ],
+  ["Where can I buy B2B leads?", "You can buy B2B leads from database platforms that sell seat or credit access, from ready made list sellers and marketplaces, from freelancers or from a list building service like Clean Rows. With Clean Rows, every list is built fresh to your ICP. 10,000 contacts cost $199 and arrive in about 2 days."],
   ["What is a B2B email list?", "A B2B email list is a file of people at the companies you sell to, with exact job titles, verified business emails and company details. Clean Rows builds each one to your ICP and delivers it as a CSV or Google Sheet."],
   ["How much does B2B data cost?", "It depends on the model. List sellers charge per file or record, data platforms charge per seat or by credits and list building services charge per list. At Clean Rows, 10,000 verified contacts cost $199 one time, which is $19.90 per 1,000."],
   ["Is it legal to buy B2B leads?", "Buying business contact data from public B2B sources is legal in most places; the rules cover how you contact people. US rules require honest sender details and subject lines, a postal address and a working opt out. In the UK and EU, GDPR also applies and B2B outreach usually relies on legitimate interest with a clear opt out. This is general information, not legal advice."],
@@ -19,14 +27,14 @@ const faqs = [
   ["What is a B2B lead list?", "A B2B lead list is a file of people at companies you want to sell to, with their job titles, business emails, phone numbers and company details. Sales teams and agencies load it into a CRM or outreach tool to run cold email, calls and LinkedIn outreach. A good list matches your ideal customer profile on both the person and the company."],
   ["How fresh is the data?", "Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before delivery."],
   ["What if the list misses my brief?", "We rebuild it free or refund you. The brief you agree before payment is the standard we check the list against."],
-  ["How fast is delivery?", "10,000 contacts arrive within 24 hours and 50,000 within 48 hours. 1,000 contacts take about 3 hours and 100,000 or more take 5 to 7 business days."],
+  ["How fast is delivery?", "10,000 contacts arrive in about 2 days and 50,000 in about 5 days, after payment and a clear brief. 1,000 contacts take up to 24 hours and 100,000 or more take 5 to 7 business days."],
   ["Is a B2B mailing list the same as a B2B email list?", "Not always. A B2B mailing list can mean postal addresses, while a B2B email list is built for email and LinkedIn outreach. Our lists carry business emails and company details, plus LinkedIn URLs where found, with company HQ phones on every row."],
   ["What is a B2B lead?", "A B2B lead is a person at a business who could buy what you sell, usually because their role, company size and industry fit your ideal customer profile. A lead becomes qualified once they show interest, for example by replying or booking a call."],
   ["What is a B2B data provider?", "A B2B data provider is a company that supplies business contact and company data for sales and marketing. Some sell files, some sell access to a searchable platform and some, like Clean Rows, build a list to your brief."],
   ["How do I build a B2B lead list myself?", "Define your ICP, list the target companies, find the right person at each one on LinkedIn or the company website, then find and verify their business email. It works for a few dozen accounts but takes days at scale. For thousands of contacts, a list built to your brief saves that time."],
   ["Can I get B2B leads for free?", "You can collect leads free from company websites, LinkedIn and the free tiers of data tools, but you pay in research time. Clean Rows offers a free sample built to your own brief within 24 hours, so you can judge the data before you spend anything."],
   ["How many leads should I buy?", "Divide the meetings you want by the share of contacts that become meetings. For example, 50 meetings at 1 in 200 needs about 10,000 contacts. Use your own past rates where you have them."],
-  ["Does every lead include a mobile number?", "No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. Every row has the company HQ phone field as a second route."],
+  ["Does every lead include a mobile number?", "No. How many rows carry a mobile differs from list to list. Each one comes from a public source and is marked. Every row has the company HQ phone field as a second route."],
   ["What do I need to send to order a B2B email list?", "Send a short brief with the roles, seniority, industries, company sizes and locations you want. Add target accounts and exclusions if you have them. A short form or an email to sales@cleanrowsdata.com is enough."],
   ["How quickly does B2B contact data go out of date?", "It starts aging as soon as it is collected, because people change jobs and companies change names or domains. The pace differs by role and industry, so do not rely on one figure. Verify an older file again before you send."],
   ["How do I verify an email list before I send?", "Run every address through an email verification tool and remove the ones that fail. Check for duplicates and spot check that titles and companies still match. Then send a small batch first and watch bounces before you send the rest."],
@@ -90,9 +98,9 @@ const serviceSchema = {
 };
 
 const packageRows: [string, string, string, string, string][] = [
-  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "About 3 hours"],
-  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "24 hours"],
-  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "48 hours"],
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "Within 24 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "About 2 days"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "About 5 days"],
   ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
 ];
 ---
@@ -106,9 +114,9 @@ const packageRows: [string, string, string, string, string][] = [
 >
   <Hero
     label="Buy B2B leads"
-    title="Buy B2B email lists"
+    title="Buy B2B leads"
     accent="built fresh to your ICP"
-    description="To buy B2B leads, choose a seller whose data fits your ICP, then check its sources, record age, email verification and guarantee before you pay. Clean Rows builds [B2B lead lists](https://www.cleanrowsdata.com/) fresh to your ICP: decision makers with exact job titles, verified business emails and company details. When you buy a B2B email list from us, 10,000 contacts cost $199, paid once, delivered as a CSV or Google Sheet in 24 hours."
+    description="To buy B2B leads, choose a seller whose data fits your ICP, then check its sources, record age, email verification and guarantee before you pay. Clean Rows builds [B2B lead lists](https://www.cleanrowsdata.com/) fresh to your ICP: decision makers with exact job titles, verified business emails and company details. When you buy a B2B email list from us, 10,000 contacts cost $199, paid once, delivered as a CSV or Google Sheet in about 2 days."
     cta="Get a free sample"
     href="#contact"
     secondary="See packages"
@@ -127,7 +135,7 @@ const packageRows: [string, string, string, string, string][] = [
     strip={[
       { strong: "Two email checks", sub: "Every address passes two verification tools" },
       { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
-      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+      { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
 
@@ -148,6 +156,7 @@ const packageRows: [string, string, string, string, string][] = [
       </div>
       <h3 class="ed-subhead" id="bl-by-title">Lists by job title</h3>
       <p>The six roles B2B teams order most often from this page. See every role in <a class="ed-inline" href="/lists/by-job-title">B2B email lists by job title</a>.</p>
+      <p>Selling to property professionals? Order a <a class="ed-inline" href="/lists/real-estate-agents-email-list">real estate agent email list</a>.</p>
       <div class="ed-related-grid">
         <a href="/lists/ceo-email-list"><span aria-hidden="true">↗</span><h3>CEO email list</h3><p>CEOs, founders and owners, for anything the top of the company signs off.</p></a>
         <a href="/lists/vp-of-sales-email-list"><span aria-hidden="true">↗</span><h3>VP of Sales email list</h3><p>Sales leaders and CROs, for sales tools, training and hiring services.</p></a>
@@ -200,7 +209,7 @@ const packageRows: [string, string, string, string, string][] = [
             <tr><th scope="row">2. Age</th><td>When was each record gathered?</td><td>Researched for your order after you send the brief</td></tr>
             <tr><th scope="row">3. Verification</th><td>How are emails verified and when?</td><td>Two verification tools before delivery, then a human review</td></tr>
             <tr><th scope="row">4. ICP fit</th><td>Can I set titles, seniority, industries, company size and locations?</td><td>Yes, plus target accounts and exclusions</td></tr>
-            <tr><th scope="row">5. Fields</th><td>Which fields do I get and how complete is each one?</td><td>Standard fields on every row; mobile on roughly 50 to 60 percent, marked</td></tr>
+            <tr><th scope="row">5. Fields</th><td>Which fields do I get and how complete is each one?</td><td>Standard fields on every row; mobile where a public source lists one, marked</td></tr>
             <tr><th scope="row">6. Count</th><td>How many contacts match my ICP? Will I know before I pay?</td><td>The count is known after the build runs. Check a free sample before you pay</td></tr>
             <tr><th scope="row">7. Price model</th><td>Am I paying per list, per seat or per credit?</td><td>Per list, one time: 10,000 contacts for $199</td></tr>
             <tr><th scope="row">8. Guarantee</th><td>What happens if the list misses what I asked for?</td><td>Free rebuild or refund</td></tr>
@@ -219,6 +228,8 @@ const packageRows: [string, string, string, string, string][] = [
 
   <!-- 2. Provider types -->
   <TableSection {...{"id": "bl-routes", "kicker": "WHERE ROWS COME FROM", "heading": "Where the contacts in a B2B list can come from", "intro": "Ask any seller where the rows come from before you pay. These are common routes and a question to ask about each.", "columns": ["Route", "Question to ask"], "rows": [["Research on public web sources", "When was each record gathered?"], ["A stored database", "When was it last refreshed?"], ["Email addresses worked out from a company pattern", "Was each address verified?"], ["Data shared by users of a tool", "Did people agree to share it and how old is it?"]], "close": ["Clean Rows researches rows from public B2B sources after you send your brief, checks business emails with two verification tools and has a person review the list. 10,000 contacts cost $199, paid once."]}} />
+
+  <TableSection {...{"id": "bl-words", "kicker": "WORDS SELLERS USE", "heading": "B2B email leads, sales leads and lead lists: what you get", "intro": "Sellers use the word lead for five different products. Ask which one you are paying for.", "columns": ["What it is called", "What you receive", "Ask the seller"], "rows": [["B2B email leads", "Names with work emails that fit a profile", "When was each email checked?"], ["Lead list", "A file of contacts built or filtered to a brief", "Is it built now or taken from stock?"], ["Sales qualified lead", "A person who agreed to talk", "Who qualified them and how?"], ["Booked meeting", "A slot in your calendar", "Do we pay if nobody turns up?"], ["Intent lead", "A company that has looked into the topic", "What did they do and when?"]], "close": ["Clean Rows sells the first two as one product: [lead lists](/lead-lists) built to your brief. For the places that sell each kind see [where to buy B2B leads](/blog/where-to-buy-b2b-leads). For a wider file see the [B2B email database](/b2b-email-database)."]}} />
 
   <section class="ed-section" aria-labelledby="bl-providers">
     <div class="ed-wrap">
@@ -279,7 +290,7 @@ const packageRows: [string, string, string, string, string][] = [
             <tr><th scope="row">Company</th><td data-label="What it contains">Company name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
             <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Roughly 50 to 60 percent of rows, marked per row</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Not on every row; marked where present</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
             <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
             <tr><th scope="row">Company size and industry</th><td data-label="What it contains">Employee range and the company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
@@ -323,7 +334,7 @@ const packageRows: [string, string, string, string, string][] = [
             <tr><th scope="row">First name, last name and exact job title</th><td>Every row</td></tr>
             <tr><th scope="row">Company and domain</th><td>Every row</td></tr>
             <tr><th scope="row">Verified business email (two verification tools)</th><td>Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td>Roughly 50 to 60 percent of rows, marked per row</td></tr>
+            <tr><th scope="row">Mobile number</th><td>Varies by list; each one marked</td></tr>
             <tr><th scope="row">Company HQ phone</th><td>Main company number</td></tr>
             <tr><th scope="row">Personal LinkedIn URL and company LinkedIn URL</th><td>Where found in public sources</td></tr>
             <tr><th scope="row">Company size, industry and location</th><td>Every row, matched to your brief</td></tr>

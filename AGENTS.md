@@ -4,9 +4,9 @@ These rules apply to every session that touches copy, pages or marketing content
 
 ### Company facts (use only these in copy, never invent)
 - Clean Rows builds B2B lead lists fresh to each client's ICP (roles, seniority, industries, company size, locations). A service, not a database or software.
-- Fields: first and last name, exact job title, company, domain, verified business email, mobile (roughly 50 to 60 percent of rows, marked), company HQ phone, personal and company LinkedIn URLs, company size, industry, location. No tech stack data.
+- Fields: first and last name, exact job title, company, domain, verified business email, mobile (only where a public source lists one, marked; never write a percentage), company HQ phone, personal and company LinkedIn URLs, company size, industry, location. No tech stack data.
 - Two email verification tools, a person reviews every list, duplicates removed. Public B2B sources only, no personal emails, removal requests honored.
-- Packages, one time, no seats: 1,000 $25, 10,000 $199, 50,000 $799, 100,000+ custom quote. Delivery about 3 hours, 24 hours, 48 hours, 5 to 7 business days. CSV or Google Sheet.
+- Packages, one time, no seats: 1,000 $25, 10,000 $199, 50,000 $799, 100,000+ custom quote. Delivery within 24 hours for 1,000, about 2 days for 10,000, about 5 days for 50,000 and 5 to 7 business days for 100,000+, after payment and a clear brief. CSV or Google Sheet.
 - Free sample within 24 hours, no card, no call, no signup. Free rebuild or refund if the list misses the brief. Founder Meet Dalsania. Public email sales@cleanrowsdata.com (never show meet@ publicly except the existing About page).
 
 ### Copy rules (visible text, titles, meta)

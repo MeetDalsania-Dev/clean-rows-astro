@@ -11,6 +11,14 @@ import TableSection from "../../components/editorial/TableSection.astro";
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs = [
   [
+    "How do I compare the data quality of B2B data providers?",
+    "Give each one the same 50 companies and the same job title. Check how many contacts still work there and how many emails pass a verification tool. Your own market matters more than any number on a sales page.",
+  ],
+  [
+    "What are the alternatives to People Data Labs?",
+    "People Data Labs suits developers who want data through an API. If you want contacts for outreach instead, look at a platform with a search screen such as Apollo or UpLead. If you want a finished file, order a list built to your ICP.",
+  ],
+  [
     "Which B2B data provider suits a small business?",
     "It depends on how often you need contacts. A free plan from Apollo or Lusha suits a few lookups a month. A one time list from Clean Rows suits a campaign, with 10,000 contacts for $199, paid once.",
   ],
@@ -108,7 +116,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     strip={[
       { strong: "Two email checks", sub: "Every address passes two verification tools" },
       { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
-      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+      { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
 
@@ -420,6 +428,8 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
   </section>
 
   <!-- 5. Fit -->
+  <TableSection {...{"id": "bdp-test", "kicker": "TEST BEFORE YOU PAY", "heading": "How to test B2B data providers on the same 50 companies", "intro": "Vendor claims are hard to compare. A small test on your own market is not.", "columns": ["Step", "What to do", "What it tells you"], "rows": [["1. Pick the companies", "Take 50 companies you would like as customers", "If the provider covers your market at all"], ["2. Ask for one role", "Request the same job title at each company", "If titles match the brief or only come close"], ["3. Open ten profiles", "Look up ten of the people yourself", "How many still have that job"], ["4. Check the emails", "Run the addresses through a verification tool", "How many would bounce"], ["5. Count the cost", "Add credits, seats and months for the full list", "The price for each contact you can use"]], "close": ["Most platforms have a trial or free plan that is large enough for this. Clean Rows sends a free sample for it. The [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) guide explains step four.", "Looking at a tool that pulls from several providers? See [Clay pricing](/compare/clay-pricing) and the [Clay alternatives](/compare/clay-alternatives)."]}} />
+
   <section class="ed-section ed-tint" aria-labelledby="bdp-fit">
     <div class="ed-wrap">
       <div class="ed-section-head">

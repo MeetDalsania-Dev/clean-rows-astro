@@ -4,8 +4,17 @@ import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 
 const faqs: [string, string][] = [
+  [
+    "How much is Apollo per month?",
+    "Basic is $65 a seat and Professional is $99 a seat when you pay by the month. With annual billing they are $49 and $79. All four prices are on [Apollo’s pricing page](https://www.apollo.io/pricing) (checked December 2026).",
+  ],
+  [
+    "How much does Apollo cost for a team of five?",
+    "Five Basic seats cost $2,940 a year with annual billing or $3,900 when you pay by the month. Five Professional seats cost $4,740 or $5,940. Extra credits come on top if the team reveals many phone numbers.",
+  ],
   [
     "How much does Apollo cost?",
     "Apollo has a Free plan at $0, Basic at $49 per seat per month billed annually or $65 billed monthly and Professional at $79 or $99. Organization is custom pricing billed annually. All figures are from [Apollo’s pricing page](https://www.apollo.io/pricing) (checked December 2026).",
@@ -66,7 +75,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     strip={[
       { strong: "Two email checks", sub: "Every address passes two verification tools" },
       { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
-      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+      { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
 
@@ -219,6 +228,8 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     </div>
   </section>
 
+  <TableSection {...{"id": "ap-budget", "kicker": "BUDGET FOR THESE", "heading": "Apollo costs to plan for besides the seat", "intro": "The seat price is the start of the bill. These items decide the rest.", "columns": ["Cost", "How it adds up", "Example"], "rows": [["Phone numbers", "8 credits each against 1 for an email", "500 phone numbers use 4,000 credits"], ["More people", "Each person needs a seat", "Three Basic seats cost $1,764 a year billed annually"], ["Paying by the month", "The monthly price is higher", "One Basic seat costs $192 more over twelve months"], ["Inboxes to send from", "Sequences need warmed up inboxes", "See [how many domains and inboxes you need](/blog/domains-and-inboxes-for-cold-email)"], ["Time", "Someone has to search, check and export", "Two hours a week is about 100 hours a year"]], "close": ["The figures come from the plan and credit tables on this page. To compare the same costs elsewhere see [Lusha pricing](/compare/lusha-pricing), [SignalHire pricing](/compare/signalhire-pricing) and [Clay pricing](/compare/clay-pricing)."]}} />
+
   <section class="ed-section" aria-labelledby="ap-fit">
     <div class="ed-wrap ed-split">
       <div>
@@ -226,7 +237,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
         <h2 id="ap-fit">When a list built to your ICP costs less than an Apollo seat</h2>
         <p>A seat and a list are different purchases. A seat gives your team a tool to search, reveal and send. A list gives you a finished file for one brief. Which one costs less depends on how often you prospect and who does the research.</p>
         <p>A worked example with Apollo’s published figures: on Basic billed monthly, one seat costs $65 a month with 2,500 credits, so revealing 10,000 emails takes four months of credits. That is $260 for one seat before anyone has searched and checked the rows. A Clean Rows list of 10,000 contacts costs $199, paid once, with the research included.</p>
-        <p>Clean Rows builds each list fresh to your ICP from public B2B sources. Every business email passes two verification tools and a person reviews the file before delivery. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. You get a CSV or Google Sheet. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
+        <p>Clean Rows builds each list fresh to your ICP from public B2B sources. Every business email passes two verification tools and a person reviews the file before delivery. How many rows carry a mobile differs from list to list. Each one comes from a public source and is marked. You get a CSV or Google Sheet. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> and the <a class="ed-inline" href="/pricing">Clean Rows package prices</a>.</p>
       </div>
       <div class="ed-two-lists">
         <article>

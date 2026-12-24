@@ -43,7 +43,7 @@ Whoever you buy from, ask these eight questions before you pay. The third column
 | 2\. Age | When was each record gathered? | Researched for your order after you send the brief |
 | 3\. Verification | How are emails verified and when? | Two verification tools before delivery, then a human review |
 | 4\. ICP fit | Can I set titles, seniority, industries, company size and locations? | Yes, plus target accounts and exclusions |
-| 5\. Fields | Which fields do I get and how complete is each one? | Standard fields on every row; mobile on roughly 50 to 60 percent, marked |
+| 5\. Fields | Which fields do I get and how complete is each one? | Standard fields on every row. How many rows carry a mobile differs from list to list. Each one comes from a public source and is marked.|
 | 6\. Count | How many contacts match my ICP? Will I know before I pay? | Exact count confirmed before payment |
 | 7\. Price model | Am I paying per list, per seat or per credit? | Per list, one time: 10,000 contacts for \$199 |
 | 8\. Guarantee | What happens if the list misses what I asked for? | Free rebuild or refund |
@@ -85,7 +85,7 @@ Six steps from brief to file. You see the exact count and price before you pay a
 | First name, last name and exact job title | Every row |
 | Company and domain | Every row |
 | Verified business email (two verification tools) | Every row. No personal emails |
-| Mobile number | Roughly 50 to 60 percent of rows, marked per row |
+| Mobile number | You get a mobile number wherever a public source lists one, marked so you can filter by it.|
 | Company HQ phone | Main company number |
 | Personal LinkedIn URL and company LinkedIn URL | Per row |
 | Company size, industry and location | Every row, matched to your brief |
@@ -187,7 +187,7 @@ Each list is researched for your order after you send the brief, not exported fr
 
 #### **\[H3\] Does every lead include a mobile number?**
 
-No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. Every row has the company HQ phone field as a second route.
+No. Mobiles are marked per row and only appear where a public source lists one. Every row has the company HQ phone field as a second route.
 
 #### **\[H3\] What if the list misses my brief?**
 
@@ -226,7 +226,7 @@ Divide the meetings you want by the share of contacts that become meetings. For 
 **Q10. How fresh is the data?**  
 Each list is researched for your order after you send the brief, not exported from a stored database. Every email is checked with two verification tools before delivery.  
 **Q11. Does every lead include a mobile number?**  
-No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. Every row has the company HQ phone field as a second route.  
+No. A row gets a mobile only when a public source shows one and that row is marked. Every row has the company HQ phone field as a second route.  
 **Q12. What if the list misses my brief?**  
 We rebuild it free or refund you. The brief you agree before payment is the standard we check the list against.  
 **Q13. How fast is delivery?**  

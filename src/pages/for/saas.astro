@@ -4,7 +4,20 @@ import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 const faqs = [
+  [
+    "What is an ICP for B2B SaaS?",
+    "It is a short description of the company that gets the most value from your software and stays. It names company size, industry, the problem and the person who signs. A user persona describes the person who logs in, which is not always the buyer.",
+  ],
+  [
+    "Can I get a SaaS companies email list?",
+    "Yes, if software companies are your market. Tell us the size, the kind of software and the roles you want, such as founders or heads of sales. We research software companies in the same way as any other industry.",
+  ],
+  [
+    "Which job titles buy B2B software?",
+    "The head of the department that uses it usually starts the purchase. Finance and IT join when the price or the data risk goes up. List the user’s boss first, then add one finance or IT title for larger companies.",
+  ],
   [
     "Can you build prospect lists by sales territory?",
     "Yes. Territories can be defined by country, region or state. Set in your brief whether a territory follows the company’s headquarters or the contact’s own location before research starts.",
@@ -37,8 +50,8 @@ const faqs = [
 ---
 
 <Layout
-  title="B2B SaaS Prospect Lists by ICP & Territory | Clean Rows"
-  description="Custom prospect lists for B2B SaaS founders, sales leaders and SDR teams. Buyer roles, company fit and exclusions agreed upfront. Start with a free sample."
+  title="B2B SaaS Lead Lists With ICP Examples | Clean Rows"
+  description="B2B SaaS lead lists built from your ICP, with six ICP examples to copy. Buyer roles, company size and exclusions agreed first. 10,000 contacts for $199."
   label="For B2B SaaS"
   serviceName="B2B prospect lists for SaaS companies"
   audience="B2B SaaS founders, sales leaders, SDR and growth teams"
@@ -50,7 +63,7 @@ const faqs = [
     label="For B2B SaaS"
     title="B2B lead lists for SaaS sales teams"
     accent="Built around your buyer."
-    description="For founders testing a market, sales leaders assigning territories and SDR teams working target accounts. Agree the companies and buying roles, then import the file into the tools you already use."
+    description="B2B SaaS lead lists are files of the people who buy your software, researched from your ICP. Clean Rows finds the companies and buying roles you name, checks each business email with two tools and sends a CSV that you import into your own CRM. Founders, sales leaders and SDR teams get 10,000 contacts for $199, paid once."
     cta="Brief a market test"
     secondary="Define the buyer"
     secondaryHref="#approach"
@@ -174,6 +187,7 @@ const faqs = [
           </tbody>
         </table>
       </div>
+      <p class="ed-note">Selling developer tools? Start with the <a class="ed-inline" href="/lists/software-engineers-email-list">software engineers email list</a>. Selling to IT at larger companies? Start with the <a class="ed-inline" href="/lists/cio-email-list">CIO email list</a>.</p>
     </div>
   </section>
   <section class="ed-section" aria-labelledby="saas-fit">
@@ -212,6 +226,8 @@ const faqs = [
       </div>
     </div>
   </section>
+  <TableSection {...{"id": "saas-icp", "kicker": "ICP EXAMPLES", "heading": "ICP examples for B2B SaaS lead lists", "intro": "An ICP is the kind of company and person that gets the most from your product. Copy the row closest to yours and change the details.", "columns": ["What your software does", "Companies", "Titles", "Leave out"], "rows": [["HR and hiring", "100 to 1,000 staff, hiring now", "Head of People, [HR Director](/lists/hr-director-email-list)", "Staffing agencies"], ["Finance and spend control", "50 to 500 staff", "[CFO](/lists/cfo-email-list), Controller", "Firms with an outside accountant only"], ["Sales and revenue tools", "Teams with several sales reps", "[VP of Sales](/lists/vp-of-sales-email-list), Head of RevOps", "Companies that sell only through stores"], ["Clinic scheduling", "Private practices with a few locations", "[Office Manager](/lists/medical-office-managers-email-list), Practice Owner", "Hospitals"], ["Job site and field apps", "Contractors with crews", "Owner, Operations Manager. See [construction companies](/lists/construction-companies-email-list)", "Sole traders"], ["Store and retention apps", "Online stores with steady orders", "[Shopify Store Owner](/lists/shopify-store-owners-email-list), Head of Ecommerce", "Stores with no recent products"]], "close": ["Your current customers are the quickest source for an ICP. Take the ten you would most like to repeat and write down what they share."]}} />
+
   <section class="ed-section ed-tint" aria-labelledby="saas-workflow">
     <div class="ed-wrap ed-split">
       <div>

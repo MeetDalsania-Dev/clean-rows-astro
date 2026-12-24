@@ -188,7 +188,7 @@ const {
         When do you need it?
         <select name="timeline">
           <option>Just exploring</option>
-          <option>ASAP, within 24h</option>
+          <option value="ASAP, within 24h">As soon as possible</option>
           <option>This week</option>
           <option>This month</option>
         </select>
@@ -201,6 +201,16 @@ const {
           rows="2"
           placeholder="Suppression lists, custom columns, per client splits…"
         ></textarea>
+      </label>
+      <label>
+        What did you ask ChatGPT or Google to find us? (optional)
+        <input
+          name="found_by"
+          type="text"
+          maxlength="300"
+          autocomplete="off"
+          placeholder="The words you typed"
+        />
       </label>
     </fieldset>
     <div class="form-step-actions">

@@ -1,5 +1,7 @@
 ---
 import InlineLinks from "./InlineLinks.astro";
+import { changedOn, longDate, showsByline } from "../../lib/changed";
+import { AUTHOR_PATH } from "../../data/entity";
 interface PanelProps {
   fileName: string;
   subline: string;
@@ -55,6 +57,7 @@ const {
   crumb,
 } = Astro.props;
 const avatarClasses = ["a0", "a1", "a2"];
+const changed = showsByline(Astro.url.pathname) ? changedOn(Astro.url.pathname) : undefined;
 ---
 
 <section class="ed-hero" id="top">
@@ -79,6 +82,13 @@ const avatarClasses = ["a0", "a1", "a2"];
         <h1>{title}</h1>
         {accent && <p class="ed-accent">{accent}</p>}
         <p class="ed-intro"><InlineLinks text={description} /></p>
+        {changed && (
+        <p class="blog-meta">
+          <span>By <a href={AUTHOR_PATH} rel="author">Meet Dalsania</a>, founder of Clean Rows</span>
+          <span aria-hidden="true">·</span>
+          <span>Updated <time datetime={changed}>{longDate(changed)}</time></span>
+        </p>
+        )}
         {answer && answer.length > 0 && !answerBelow && (
         <div class="ed-answer">
           {answer.map((line) => (

@@ -4,9 +4,17 @@ import { asset } from '../../lib/asset';
 import { orgRef } from '../../data/entity';
 const origin = Astro.site || new URL('https://www.cleanrowsdata.com');
 const toolUrl = new URL('/tools/cold-email-checker', origin).href;
-const toolTitle = 'Email Spam Checker: Free Cold Email Test | Clean Rows';
-const toolDesc = 'A free email spam checker for cold emails: paste your copy for a score out of 100 from 19 checks, with specific fixes. A quick email spam test, no signup.';
+const toolTitle = 'Cold Email Spam Checker: Free Score and Fixes | Clean Rows';
+const toolDesc = 'Free cold email spam checker: paste your email for a score out of 100 from 19 checks with a fix for each one. It runs in your browser with no signup.';
 const helpFaqs = [
+  [
+    'Do spam trigger words send a cold email to spam?',
+    'Not by themselves. One word such as free rarely matters on its own. Many of them together, with capitals and several links, make a message look like bulk mail.',
+  ],
+  [
+    'Is a cold email spam checker the same as an inbox placement test?',
+    'No. A spam checker reads the text before you send. An inbox placement test sends a real message to test accounts and reports where it lands. Use the checker while you write and the placement test before a large campaign.',
+  ],
   [
     'Is this a real spam filter score?',
     'No. The score is a pattern check: it starts at 100 and subtracts weighted points for the 19 checks in the table above. It is not a prediction from Gmail or Outlook.',
@@ -346,6 +354,30 @@ const appSchema = {
       ready, see the <a class="tool-link" href="/lists/vp-of-sales-email-list">VP of Sales email list</a> or the <a class="tool-link" href="/lists/marketing-director-email-list">marketing directors email list</a>,
       check <a class="tool-link" href="/pricing">B2B lead list pricing</a> or <a class="tool-link" href="/#contact" data-sample>request a free sample built to your brief</a>.
     </p>
+  </div>
+</section>
+
+<!-- WHAT ELSE DECIDES INBOX OR SPAM -->
+<section class="tool-section" id="inbox-factors">
+  <div class="tool-help-inner">
+    <p class="tool-kicker">Beyond the words</p>
+    <h2>What decides inbox or spam besides your words</h2>
+    <p class="tool-help-lead">This cold email spam checker reads your copy. Mail providers also look at who sends it and who receives it.</p>
+    <div class="tool-help-table-wrap" role="region" aria-label="What decides inbox or spam besides your words" tabindex="0">
+      <table class="tool-help-table">
+        <thead>
+          <tr><th scope="col">Signal</th><th scope="col">What providers see</th><th scope="col">Where to fix it</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Authentication</th><td>Whether SPF, DKIM and DMARC match your domain</td><td>Your domain settings</td></tr>
+          <tr><th scope="row">Sending volume</th><td>A new inbox that suddenly sends hundreds of emails</td><td><a class="tool-link" href="/blog/cold-email-sending-limits-per-domain">Sending limits per domain</a></td></tr>
+          <tr><th scope="row">Bounces</th><td>Many addresses that do not exist</td><td><a class="tool-link" href="/blog/how-to-verify-clean-b2b-email-list">How to verify an email list</a></td></tr>
+          <tr><th scope="row">Complaints</th><td>Readers who press the spam button</td><td>A tighter list and an easy way to opt out</td></tr>
+          <tr><th scope="row">Replies</th><td>People who answer you</td><td>One clear question that fits the reader</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Fix the copy first because it takes five minutes. Then work down the table.</p>
   </div>
 </section>
 

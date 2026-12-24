@@ -4,8 +4,17 @@ import Hero from "../components/editorial/Hero.astro";
 import FAQ from "../components/editorial/FAQ.astro";
 import Related from "../components/editorial/Related.astro";
 import Contact from "../components/Contact.astro";
+import TableSection from "../components/editorial/TableSection.astro";
 
 const faqs: [string, string][] = [
+  [
+    "Is a CRM a contact database?",
+    "Not in the way sellers use the term. A CRM stores the people your team already deals with. A B2B contact database sells access to people you have not met yet. You export from the database and import into the CRM.",
+  ],
+  [
+    "How can I find B2B contacts without a database?",
+    "Start with company websites, professional profiles and industry directories. That works for a few dozen people. For more, order a list built to your ICP and import it into your CRM.",
+  ],
   [
     "What is a B2B contact database?",
     "A B2B contact database is a searchable store of company and contact records, such as names, titles, work emails and phone numbers, sold on a subscription. Apollo, ZoomInfo, Lusha, UpLead and Cognism are examples. Your team searches it and exports the contacts it needs.",
@@ -24,7 +33,7 @@ const faqs: [string, string][] = [
   ],
   [
     "What fields does a Clean Rows list include?",
-    "Every row has name, exact title, company, domain, a verified business email, company HQ phone, LinkedIn URLs where found, company size, industry and location. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked.",
+    "Every row has name, exact title, company, domain, a verified business email, company HQ phone, LinkedIn URLs where found, company size, industry and location. Each mobile number in the file comes from a public source and is marked, so you can see which rows have one.",
   ],
   [
     "Can I test a list before I buy?",
@@ -81,7 +90,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     strip={[
       { strong: "Two email checks", sub: "Every address passes two verification tools" },
       { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
-      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+      { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
 
@@ -192,6 +201,8 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     </div>
   </section>
 
+  <TableSection {...{"id": "bcd-crm", "kicker": "THREE THINGS PEOPLE MIX UP", "heading": "Contact database, CRM and lead list: what each one does", "intro": "They all hold names and emails. They do different jobs and most teams need two of them.", "columns": ["Question", "Contact database", "CRM", "Lead list"], "rows": [["Who is in it?", "People you do not know yet", "People you already talk to", "People picked for one campaign"], ["Who fills it?", "The provider", "Your team", "A researcher or your team"], ["What do you do with it?", "Search and export", "Track deals and notes", "Send and then import"], ["How do you pay?", "Seats or credits", "Seats", "Once for the file"], ["What goes wrong?", "Old records in small niches", "Duplicates and missing fields", "It ages after the campaign"]], "close": ["A common setup is a CRM plus one list for each campaign. A database earns its price when someone searches it most days. See [B2B data providers](/compare/b2b-data-providers) for the platforms, [Apollo pricing](/compare/apollo-pricing) or [Clay pricing](/compare/clay-pricing) for examples and [lead lists](/lead-lists) for the file route."]}} />
+
   <section class="ed-section ed-tint" aria-labelledby="bcd-compare">
     <div class="ed-wrap ed-split">
       <div>
@@ -219,7 +230,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       <div>
         <p class="ed-kicker">CLEAN ROWS IN THE SAME FORMAT</p>
         <h2 id="bcd-us">Who Clean Rows suits and who it does not</h2>
-        <p>Clean Rows does one job: it builds a B2B lead list for each order. The research follows your roles, seniority, industries, company size and locations. Business emails go through two email verification tools and a person reviews the list. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> before you order.</p>
+        <p>Clean Rows does one job: it builds a B2B lead list for each order. The research follows your roles, seniority, industries, company size and locations. Business emails go through two email verification tools and a person reviews the list. We add a mobile number when a public source shows one and mark every row that has it. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> before you order.</p>
       </div>
       <div>
         <div class="ed-two-lists">

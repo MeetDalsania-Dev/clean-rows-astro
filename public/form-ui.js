@@ -159,6 +159,14 @@
     pending.set(key, id);
     try { sessionStorage.setItem(key, id); } catch {}
     body.set('request_id', id);
+    // The answer travels inside the notes, so the lead sheet, the email and the portal
+    // show it without a change on their side. Notes that are already full stay as they are.
+    const foundBy = String(formData.get('found_by') || '').trim().slice(0, 300);
+    body.delete('found_by');
+    if (foundBy) {
+      const notes = [String(formData.get('notes') || '').trim(), 'Asked ChatGPT or Google: ' + foundBy].filter(Boolean).join('\n\n');
+      if (notes.length <= 5000) body.set('notes', notes);
+    }
     form.dataset.portal = '';
     delete form.dataset.track;
     delete form.dataset.pay;

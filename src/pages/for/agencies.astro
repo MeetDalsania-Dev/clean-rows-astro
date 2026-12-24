@@ -5,7 +5,16 @@ import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import PlanStrip from "../../components/editorial/PlanStrip.astro";
 import Contact from "../../components/Contact.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 const faqs = [
+  [
+    "How do I keep client lists separate?",
+    "Give each client its own brief, file name and exclusion file. Never send one client’s contacts for another client, even in the same industry. If two clients share a market, tell us before you order and we agree in writing how to split the contacts between the two files.",
+  ],
+  [
+    "Can I use a list to find clients for my own agency?",
+    "Yes. Brief it like any client campaign. Ask for the owner or the marketing leader at the kind of company you serve and exclude your current clients. Many agencies start with one industry where they already have results.",
+  ],
   [
     "Can you build a separate list for each agency client?",
     "Yes. Each client gets its own brief and its own export. Splits by client or campaign are agreed before you order.",
@@ -63,7 +72,7 @@ const faqs = [
     label="For agencies"
     title="B2B prospect lists for lead generation agencies"
     accent="One brief per client."
-    description="You run outbound for several clients and each one sells to a different buyer. Brief every client separately and receive a white label file built for that campaign."
+    description="B2B lead lists for agencies work client by client: one brief, one file and one price for each campaign. You send the client’s ICP and exclusions. Clean Rows builds a white label list with verified business emails for that client’s campaign. 10,000 contacts cost $199, paid once, with no seats for your team."
     cta="Brief a client sample"
     secondary="How client briefs work"
     secondaryHref="#approach"
@@ -260,8 +269,11 @@ const faqs = [
           </dl>
         </article>
       </div>
+      <p class="ed-note">Client in travel? See the <a class="ed-inline" href="/lists/travel-and-tourism-email-list">travel and tourism email list</a>. Client that sells to lawyers? See the <a class="ed-inline" href="/lists/law-firms-email-list">lawyers email list</a>. Looking for clients of your own? Many agencies start with a <a class="ed-inline" href="/lists/marketing-director-email-list">marketing directors email list</a>.</p>
     </div>
   </section>
+  <TableSection {...{"id": "ag-stages", "kicker": "CLIENT BY CLIENT", "heading": "What list to order at each stage of a client account", "intro": "A client in week one needs a different list from a client in month six.", "columns": ["Stage", "What to order", "Put this in the brief"], "rows": [["Pitch", "A free sample in the prospect’s market", "The client you hope to win and who they sell to"], ["Onboarding", "The first full list", "The client’s customers and open deals as exclusions"], ["Live campaign", "The next segment before the first one runs out", "What got replies: titles, industries or sizes"], ["Replies slow down", "A new job title at the same kind of company", "Everyone already contacted as exclusions"], ["Renewal", "A fresh list in a new market", "The segment the client wants to try next"]], "close": ["Keep one exclusion file per client and update it after each campaign. The [suppression list guide](/blog/suppression-list-email-marketing) shows how. To price list data into a retainer see [how much a cold email agency costs](/blog/cold-email-agency-cost)."]}} />
+
   <section class="ed-section ed-tint" aria-labelledby="agency-delivery">
     <div class="ed-wrap ed-split">
       <div>

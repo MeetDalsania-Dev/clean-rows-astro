@@ -9,6 +9,14 @@ import TableSection from "../../components/editorial/TableSection.astro";
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs: [string, string][] = [
   [
+    "Is Apollo or RocketReach the right tool for outreach?",
+    "Apollo is, if you want to send from the same tool, because it includes sequences and a dialer. RocketReach focuses on finding contact details. If you already have a sending tool, compare the two on lookups and exports only.",
+  ],
+  [
+    "Who are the main RocketReach competitors?",
+    "Apollo, ZoomInfo, Lusha, SignalHire, UpLead and Cognism are often compared with RocketReach. A list building service such as Clean Rows does a different job, since you receive a file and do not search.",
+  ],
+  [
     "How much does RocketReach cost?",
     "RocketReach lists three individual plans billed monthly or annually and team plans that start at $6K a year, on its pricing page (checked December 2026). Individual plan prices are shown in local currency, so check the current figure for your location on that page.",
   ],
@@ -91,7 +99,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     strip={[
       { strong: "Two email checks", sub: "Every address passes two verification tools" },
       { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
-      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+      { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
 
@@ -217,6 +225,8 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     close={["The same page lists unlimited lookups on all three plans when billed annually and a free account with 3 lookups. If you plan to email everyone you find, compare exports rather than lookups. A 10,000 contact campaign is above the yearly export figure on Essentials and Pro and inside the figure on Ultimate."]}
   />
 
+  <TableSection {...{"id": "rr-versus", "kicker": "ROCKETREACH COMPETITORS", "heading": "RocketReach vs Apollo, ZoomInfo, Lusha and SignalHire", "intro": "Decide what you do after you find a contact. That usually picks the tool.", "columns": ["Comparison", "RocketReach is the closer fit when", "The other is the closer fit when"], "rows": [["RocketReach vs Apollo", "You only look people up", "You also send sequences and make calls. See [Apollo alternatives](/compare/apollo-alternatives)"], ["RocketReach vs ZoomInfo", "You need a few names a week", "You research companies and plan territories. See [ZoomInfo alternatives](/compare/zoominfo-alternatives)"], ["RocketReach vs Lusha", "You search by person or company", "You want details while you browse a profile. See [Lusha pricing](/compare/lusha-pricing)"], ["RocketReach vs SignalHire", "You sell and need work emails", "You recruit and need phone numbers. See [SignalHire pricing](/compare/signalhire-pricing)"], ["RocketReach vs Clean Rows", "You look up single people", "You need thousands of contacts that match one brief"]], "close": ["Check the export limit as well as the lookup limit in the RocketReach plan table higher up this page before you plan a campaign. If you want to enrich a list instead of looking up names see the [Clay alternatives](/compare/clay-alternatives)."]}} />
+
   <section class="ed-section" aria-labelledby="rr-compare">
     <div class="ed-wrap ed-split">
       <div>
@@ -245,7 +255,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       <div>
         <p class="ed-kicker">CLEAN ROWS IN THE SAME FORMAT</p>
         <h2 id="rr-us">Who Clean Rows suits and who it does not</h2>
-        <p>Clean Rows does one job: it builds a B2B lead list for each order. The research follows your roles, seniority, industries, company size and locations. Business emails go through two email verification tools and a person reviews the list. Mobile numbers appear on roughly 50 to 60 percent of rows and each one is marked. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> before you order.</p>
+        <p>Clean Rows does one job: it builds a B2B lead list for each order. The research follows your roles, seniority, industries, company size and locations. Business emails go through two email verification tools and a person reviews the list. Where a public source lists a mobile number we add it and mark the row. Check <a class="ed-inline" href="/whats-in-the-file">what is in the file</a> before you order.</p>
       </div>
       <div>
         <div class="ed-two-lists">

@@ -55,7 +55,7 @@ A tight brief researches faster. Named accounts, title variations and exclusions
 | Company | Company name | Every row |
 | Domain | The company website domain, useful for CRM matching | Every row |
 | Verified business email | Work email checked with two verification tools. No personal emails | Every row |
-| Mobile | Direct mobile where one is found in public sources | Roughly 50 to 60 percent of rows, marked per row |
+| Mobile | Direct mobile where one is found in public sources | Mobile numbers are included where a public source lists one and each one is marked.|
 | Company HQ phone | The main company number, a second route when no mobile is found | Every row |
 | Personal LinkedIn URL | The leader's own profile, for research and LinkedIn outreach | Where public |
 | Company LinkedIn URL | The company page, for a quick read on headcount and hiring | Where public |

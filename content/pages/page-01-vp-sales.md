@@ -51,7 +51,7 @@ Every row carries the same standard fields, so you know what you are buying befo
 | Company | Company name | Every row |
 | Domain | The company website domain | Every row, useful for CRM matching |
 | Verified business email | Work email checked with two verification tools | Every row. No personal emails |
-| Mobile number | Direct mobile where one is found in public sources | Roughly 50 to 60 percent of rows, marked per row |
+| Mobile number | Direct mobile where one is found in public sources | Mobiles are marked per row and only appear where a public source lists one.|
 | Company HQ phone | The main company number | A second route when no mobile is found |
 | Personal LinkedIn URL | Link to the leader's own profile | For research and LinkedIn outreach |
 | Company LinkedIn URL | Link to the company page | For a quick read on headcount and hiring |
@@ -193,7 +193,7 @@ Every email is checked with two separate verification tools, then a person revie
 
 #### **\[H3\] Does every contact include a mobile number?**
 
-No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route.
+No. A row gets a mobile only when a public source shows one and that row is marked. The company HQ phone field gives you a second route.
 
 #### **\[H3\] What if the list misses my brief?**
 
@@ -247,7 +247,7 @@ Each list is researched for your order after you send the brief, not exported fr
 **Q7. How do you verify the emails?**  
 Every email is checked with two separate verification tools, then a person reviews the whole list before delivery. Duplicates are removed before the file reaches you.  
 **Q8. Does every contact include a mobile number?**  
-No. We find mobile numbers for roughly 50 to 60 percent of rows and mark clearly which rows have one. The company HQ phone field gives you a second route.  
+No. Some rows carry a mobile number from a public source and those rows are marked. The company HQ phone field gives you a second route.  
 **Q9. What if the list misses my brief?**  
 We rebuild it free or refund you. The brief you agree before payment is the standard we check against, so titles, industries, company size and locations must match it.  
 **Q10. Should I contact the VP of Sales or the VP of Sales Operations?**  

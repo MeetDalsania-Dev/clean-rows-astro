@@ -1,9 +1,13 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
 import { plans } from "../data/plans";
+import { changedOn, showsByline } from "../lib/changed";
+import { personRef } from "../data/entity";
 const { title, description, label, faqs = [], service = false, serviceName, audience, planHref, serviceOffers = true, pageType = "WebPage", modified, extraSchema = [], crumb, mainEntity } = Astro.props;
 const origin = Astro.site || new URL("https://www.cleanrowsdata.com");
 const url = new URL(Astro.url.pathname.replace(/\/$/, "") || "/", origin).href;
+// The date from git wins, so a hand written date can never fall behind the page.
+const dateModified = changedOn(Astro.url.pathname) ?? modified;
 const schema = [
   {
     "@type": pageType,
@@ -12,7 +16,8 @@ const schema = [
     name: title,
     description,
     inLanguage: "en-US",
-    ...(modified ? { dateModified: modified } : {}),
+    ...(dateModified ? { dateModified } : {}),
+    ...(showsByline(Astro.url.pathname) ? { author: personRef } : {}),
     ...(mainEntity ? { mainEntity } : {}),
     isPartOf: { "@id": new URL("/#website", origin).href },
   },

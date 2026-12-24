@@ -9,6 +9,14 @@ import TableSection from "../../components/editorial/TableSection.astro";
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs = [
   [
+    "Is UpLead cheaper than ZoomInfo?",
+    "They are sold in different ways, so compare a full year. UpLead prints monthly plans with a set number of credits. ZoomInfo sells yearly packages. Work out how many contacts you will export in twelve months and price that number on both.",
+  ],
+  [
+    "Is RocketReach or ZoomInfo the right tool for finding emails?",
+    "RocketReach is built around looking up one person at a time. ZoomInfo is a wider sales platform with company data around each contact. If you only need emails for a known list of names, a lookup tool is usually enough.",
+  ],
+  [
     "What do I give up without a ZoomInfo subscription?",
     "You give up on demand database search, intent data and account workflows in one platform. A one time list gives you a finished contact file and nothing to log in to. Clean Rows does not provide intent data or tech stack data.",
   ],
@@ -18,7 +26,7 @@ const faqs = [
   ],
   [
     "How fast can I get contacts without a ZoomInfo subscription?",
-    "A Clean Rows list of 10,000 contacts takes 24 hours after you agree the brief. A free plan or credit pack lets you export sooner but you run the searches yourself.",
+    "A Clean Rows list of 10,000 contacts takes about 2 days after payment and a clear brief. A free plan or credit pack lets you export sooner but you run the searches yourself.",
   ],
   [
     "Is there a ZoomInfo alternative you pay for per list?",
@@ -106,7 +114,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     strip={[
       { strong: "Two email checks", sub: "Every address passes two verification tools" },
       { strong: "Free rebuild or refund", sub: "If the list misses the agreed brief" },
-      { strong: "CSV in 24 hours", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
+      { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
 
@@ -294,6 +302,8 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
   </section>
 
   <!-- 3. Price models -->
+  <TableSection {...{"id": "zi-versus", "kicker": "ZOOMINFO COMPETITORS", "heading": "ZoomInfo vs UpLead, Apollo, Lusha and RocketReach", "intro": "Two names on your list? Read only that row.", "columns": ["Comparison", "ZoomInfo is the closer fit when", "The other is the closer fit when"], "rows": [["ZoomInfo vs UpLead", "A larger team wants company data, contacts and intent in one place", "A small team builds and exports its own lists month by month. See [UpLead alternatives](/compare/uplead-alternatives)"], ["ZoomInfo vs Apollo", "You already have a sending tool and need deeper company data", "You want data and sequences in one tool with a free plan to start. See [Apollo pricing](/compare/apollo-pricing)"], ["ZoomInfo vs Lusha", "You plan territories and research accounts", "Reps need one phone number or email while they browse. See [Lusha pricing](/compare/lusha-pricing)"], ["ZoomInfo vs RocketReach", "You research companies as well as people", "You mostly look up single people. See [RocketReach alternatives](/compare/rocketreach-alternatives)"], ["ZoomInfo vs Seamless.AI", "You want a starting price on the page", "You want to try a free sign up first. See [Seamless.AI alternatives](/compare/seamless-ai-alternatives)"]], "close": ["If you only need contacts for one campaign, none of these pairs matters. A one time list does that job.", "Adding Clay to the comparison? See the [Clay alternatives](/compare/clay-alternatives)."]}} />
+
   <section class="ed-section ed-tint" aria-labelledby="zi-models">
     <div class="ed-wrap">
       <div class="ed-section-head">
