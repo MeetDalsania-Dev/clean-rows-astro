@@ -1,41 +1,61 @@
 ---
 // Homepage only. Shows from 24 December 2026 to 3 January 2027 by the visitor's clock, then hides itself.
+// The lights hang from the sticky header, so they stay in view while the page scrolls.
 // Without JavaScript the normal line stays, so nothing can be left behind.
 const n = 26;
 const W = 1500;
+const COLORS = ['#007f5b', '#34d399', '#baf4ce'];
 const bulbs = Array.from({ length: n }, (_, i) => {
   const x = ((i + 0.5) / n) * W;
   const span = W / 5;
   const t = (x % span) / span;
-  const y = 3 + 4 * 15 * t * (1 - t);
-  return { x, y, c: i % 3 };
+  return { x, y: 2 + 4 * 15 * t * (1 - t), color: COLORS[i % 3], phase: (i * 3) % 4 };
 });
-const wire = Array.from({ length: 5 }, (_, i) => `${i ? '' : 'M0 3'}q${W / 10} 30 ${W / 5} 0`).join('');
+const wire = Array.from({ length: 5 }, (_, i) => `${i ? '' : 'M0 2'}q${W / 10} 30 ${W / 5} 0`).join('');
+const shape = 'M0 4c5 3.2 6.4 7 6.4 10.2a6.4 6.4 0 0 1-12.8 0c0-3.2 1.4-7 6.4-10.2Z';
 ---
-<svg class="holiday-lights" viewBox={`0 0 ${W} 40`} width={W} height="40" aria-hidden="true" focusable="false" hidden>
-  <path d={wire} fill="none" stroke="#b9cbc1" stroke-width="1.5" />
+<div class="holiday-lights" aria-hidden="true" hidden>
+<svg viewBox={`0 0 ${W} 48`} width={W} height="48" focusable="false">
+  <defs>
+    <radialGradient id="holiday-glow">
+      <stop offset="0" stop-color="#34d399" stop-opacity=".75" />
+      <stop offset=".45" stop-color="#34d399" stop-opacity=".28" />
+      <stop offset="1" stop-color="#34d399" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <path d={wire} fill="none" stroke="#8fa89b" stroke-width="1.5" />
   {bulbs.map((b) => (
-    <g class={`bulb b${b.c}`} transform={`translate(${b.x.toFixed(1)} ${b.y.toFixed(1)})`}>
-      <rect x="-2.5" y="-1" width="5" height="5" rx="1" fill="#152b26" />
-      <path d="M0 3.5c4 2.6 5 5.6 5 8.2a5 5 0 0 1-10 0c0-2.6 1-5.6 5-8.2Z" />
+    <g transform={`translate(${b.x.toFixed(1)} ${b.y.toFixed(1)})`}>
+      <path d={shape} fill="#e4ede8" stroke="#a9beb3" stroke-width="1" />
+      <rect x="-3" y="-1" width="6" height="6" rx="1" fill="#152b26" />
+    </g>
+  ))}
+  {[0, 1, 2, 3].map((p) => (
+    <g class={`on p${p}`}>
+      {bulbs.filter((b) => b.phase === p).map((b) => (
+        <g transform={`translate(${b.x.toFixed(1)} ${b.y.toFixed(1)})`}>
+          <circle cy="13" r="20" fill="url(#holiday-glow)" />
+          <path d={shape} fill={b.color} stroke="#007f5b" stroke-width="1" />
+        </g>
+      ))}
     </g>
   ))}
 </svg>
+</div>
 <style is:inline>
-  .home .hero{position:relative}
-  .holiday-lights{position:absolute;top:0;left:50%;transform:translateX(-50%);width:1500px;max-width:none;height:40px;pointer-events:none}
+  .holiday-lights{position:absolute;top:100%;left:0;right:0;z-index:-1;height:48px;overflow:hidden;pointer-events:none;background:linear-gradient(#fffffff0,#ffffffc7 55%,#fff0)}
+  .holiday-lights svg{position:absolute;top:0;left:50%;width:1500px;max-width:none;height:48px;margin-left:-750px}
+  @media(min-width:1500px){.holiday-lights svg{left:0;width:100%;height:auto;margin-left:0}.holiday-lights{height:64px}}
   .holiday-lights[hidden]{display:none}
-  .holiday-lights .b0>path{fill:#007f5b}
-  .holiday-lights .b1>path{fill:#baf4ce}
-  .holiday-lights .b2>path{fill:#34d399}
   .hero.is-holiday .announcement-tag{white-space:nowrap}
-  @media(max-width:700px){.hero.is-holiday{padding-top:48px}}
-  @media(prefers-reduced-motion:no-preference){
-    .holiday-lights .bulb>path{animation:holiday-glow 4.8s ease-in-out infinite}
-    .holiday-lights .b1>path{animation-delay:-1.6s}
-    .holiday-lights .b2>path{animation-delay:-3.2s}
-  }
-  @keyframes holiday-glow{0%,100%{opacity:1}50%{opacity:.6}}
+  .hero.is-holiday{padding-top:62px}
+  .holiday-lights .on{animation:holiday-twinkle 1.6s ease-in-out infinite}
+  .holiday-lights .p1{animation-delay:-.4s}
+  .holiday-lights .p2{animation-delay:-.8s}
+  .holiday-lights .p3{animation-delay:-1.2s}
+  @media(max-width:700px){.hero.is-holiday{padding-top:56px}}
+  @media(prefers-reduced-motion:reduce){.holiday-lights .on{animation:holiday-twinkle 6s ease-in-out infinite!important}.holiday-lights .p1{animation-delay:-1.5s!important}.holiday-lights .p2{animation-delay:-3s!important}.holiday-lights .p3{animation-delay:-4.5s!important}}
+  @keyframes holiday-twinkle{0%,38%{opacity:1}58%,82%{opacity:0}100%{opacity:1}}
 </style>
 <script is:inline>
   (function () {
@@ -46,10 +66,13 @@ const wire = Array.from({ length: 5 }, (_, i) => `${i ? '' : 'M0 3'}q${W / 10} 3
     var newYear = preview ? preview[1] === 'newyear' : day > 20261226;
     var hero = document.getElementById('top');
     var line = hero && hero.querySelector('.announcement');
-    if (!line) return;
+    var header = document.querySelector('.header');
+    var lights = document.querySelector('.holiday-lights');
+    if (!line || !header || !lights) return;
     line.querySelector('.announcement-tag').textContent = newYear ? 'HAPPY NEW YEAR' : 'MERRY CHRISTMAS';
     line.querySelector('.announcement-text').textContent = 'Get your January list ready';
-    hero.querySelector('.holiday-lights').removeAttribute('hidden');
+    header.appendChild(lights);
+    lights.removeAttribute('hidden');
     hero.classList.add('is-holiday');
   })();
 </script>
