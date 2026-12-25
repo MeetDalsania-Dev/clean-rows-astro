@@ -5,9 +5,11 @@ import Layout from "../../layouts/EditorialLayout.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["How many veterinary clinics are in Florida?", "Florida had 2,585 veterinary clinics in 2023. They belong to 2,100 companies. 71 percent of the clinics are part of companies with fewer than 20 staff. Practice owners are the right contact there and practice managers for the rest."],
   [
     "What is a veterinarians email list?",
     "A veterinarians email list is a file of veterinarians, practice owners and practice managers with names, exact titles, verified work emails and clinic details. Animal health, supply and software companies use it for outreach. Clean Rows builds each list fresh to the roles and practice types you choose.",
@@ -230,7 +232,9 @@ const crumb = hubCrumb("/lists/veterinarians-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="vet-for">
+  <TableSection tint {...{"id": "vet-states", "kicker": "VETERINARY CLINICS BY STATE", "heading": "Veterinary clinics in ten states", "intro": "A vet can own a clinic or work for a company that owns ten. So the table shows clinics and companies side by side for the whole market. None of the rows is an offer or an estimate of your list.", "columns": ["State", "Firms", "Locations", "Locations per firm in the state"], "rows": [["California", "2,622", "3,467", "1.32"], ["Texas", "2,000", "2,816", "1.41"], ["Florida", "2,100", "2,585", "1.23"], ["New York", "1,079", "1,484", "1.38"], ["Pennsylvania", "1,007", "1,270", "1.26"], ["North Carolina", "890", "1,223", "1.37"], ["Ohio", "933", "1,199", "1.29"], ["Illinois", "855", "1,159", "1.36"], ["Georgia", "774", "1,045", "1.35"], ["Michigan", "795", "1,021", "1.28"]], "close": ["In Texas 2,000 veterinary companies run 2,816 clinics, the most clinics per company in this table, so check who owns the clinic before you write to the vet.", "Data year 2023, publisher Census Bureau, file: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html). Clinics per company is our calculation. Mobile vets without staff are missing. Montana and the other states outside the top ten are in the [data for each state](/businesses-by-industry-and-state)."]}} />
+
+  <section class="ed-section" aria-labelledby="vet-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -243,7 +247,7 @@ const crumb = hubCrumb("/lists/veterinarians-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="vet-filters">
+  <section class="ed-section ed-tint" aria-labelledby="vet-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -272,7 +276,7 @@ const crumb = hubCrumb("/lists/veterinarians-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="vet-built">
+  <section class="ed-section" aria-labelledby="vet-built">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">HOW IT IS BUILT</p>
@@ -289,7 +293,7 @@ const crumb = hubCrumb("/lists/veterinarians-email-list");
     </div>
   </section>
 
-  <section class="ed-section" id="packages" aria-labelledby="vet-pricing">
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="vet-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -321,7 +325,7 @@ const crumb = hubCrumb("/lists/veterinarians-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="vet-prebuilt">
+  <section class="ed-section" aria-labelledby="vet-prebuilt">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -354,7 +358,7 @@ const crumb = hubCrumb("/lists/veterinarians-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="vet-buyers">
+  <section class="ed-section ed-tint" aria-labelledby="vet-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -390,7 +394,7 @@ const crumb = hubCrumb("/lists/veterinarians-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="vet-sources">
+  <section class="ed-section" aria-labelledby="vet-sources">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
@@ -403,9 +407,9 @@ const crumb = hubCrumb("/lists/veterinarians-email-list");
     </div>
   </section>
 
-  <FAQ title="Veterinarians email list FAQ" items={faqs} />
+  <FAQ tint title="Veterinarians email list FAQ" items={faqs} />
 
-  <section class="ed-section ed-tint" aria-labelledby="vet-close">
+  <section class="ed-section" aria-labelledby="vet-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>

@@ -18,6 +18,9 @@ const faqs = [
     "Can I target one state or one metro area?",
     "Yes. Brief by state, metro area or region. You can also brief the whole country by industry and title. The free sample shows how your mix of location and industry looks before you pay.",
   ],
+  ["What does an email list for one state cost?", "The price depends on the number of contacts and not on the state. You pay $199 once for 10,000 contacts. If the state is too small for that number, choose 1,000 contacts for $25 or add a neighboring state."],
+  ["How many contacts can I get in one state?", "That depends on the state, the industry, the company size and the titles. The table on this page shows the size of the business market in each state and is not a contact count. Nobody can give you an exact number before the research is done."],
+  ["Should I filter by head office or by branch?", "Use the head office when one person buys for the whole company. Use branches when each site can sign, such as clinics, dealers or restaurants. Write it in the brief, because the two lists hold different people."],
   [
     "Do I need to know NAICS codes to order?",
     "No. Describe the industry in plain words and we map it to NAICS or SIC codes in the brief. If you already target by code, send the codes and we use them as the filter.",
@@ -58,6 +61,76 @@ const faqs = [
     "Does the list include postal mailing addresses?",
     "No, postal addresses are not part of the standard fields. The fields include business email, company domain, company phone and location. Use the list for email, phone and LinkedIn outreach.",
   ],
+];
+// Census Bureau, Statistics of U.S. Businesses 2023: state, firms, business locations.
+const stateRows: [string, string, string][] = [
+  ["Alabama", "78,577", "105,720"],
+  ["Alaska", "18,131", "22,178"],
+  ["Arizona", "127,376", "162,845"],
+  ["Arkansas", "53,604", "70,452"],
+  ["California", "850,048", "1,029,689"],
+  ["Colorado", "150,625", "182,486"],
+  ["Connecticut", "70,910", "89,234"],
+  ["Delaware", "24,788", "29,706"],
+  ["District of Columbia", "19,038", "23,801"],
+  ["Florida", "534,300", "645,575"],
+  ["Georgia", "205,819", "261,320"],
+  ["Hawaii", "25,954", "32,911"],
+  ["Idaho", "49,258", "58,100"],
+  ["Illinois", "257,591", "322,415"],
+  ["Indiana", "115,370", "155,692"],
+  ["Iowa", "63,704", "83,321"],
+  ["Kansas", "58,879", "76,139"],
+  ["Kentucky", "69,233", "94,402"],
+  ["Louisiana", "83,524", "108,561"],
+  ["Maine", "35,728", "43,345"],
+  ["Maryland", "114,115", "142,967"],
+  ["Massachusetts", "147,936", "183,767"],
+  ["Michigan", "178,288", "229,564"],
+  ["Minnesota", "121,457", "154,455"],
+  ["Mississippi", "45,469", "60,465"],
+  ["Missouri", "115,261", "151,475"],
+  ["Montana", "36,616", "42,566"],
+  ["Nebraska", "45,247", "56,503"],
+  ["Nevada", "62,508", "77,297"],
+  ["New Hampshire", "31,887", "39,298"],
+  ["New Jersey", "198,822", "237,968"],
+  ["New Mexico", "35,409", "44,861"],
+  ["New York", "461,374", "541,313"],
+  ["North Carolina", "200,348", "258,169"],
+  ["North Dakota", "20,371", "25,402"],
+  ["Ohio", "187,218", "255,049"],
+  ["Oklahoma", "75,224", "96,402"],
+  ["Oregon", "99,481", "122,451"],
+  ["Pennsylvania", "234,465", "307,065"],
+  ["Rhode Island", "25,065", "29,510"],
+  ["South Carolina", "95,092", "122,958"],
+  ["South Dakota", "24,039", "29,106"],
+  ["Tennessee", "109,043", "150,129"],
+  ["Texas", "510,455", "670,878"],
+  ["Utah", "80,692", "95,494"],
+  ["Vermont", "17,880", "20,841"],
+  ["Virginia", "163,133", "210,842"],
+  ["Washington", "165,412", "202,177"],
+  ["West Virginia", "25,896", "35,839"],
+  ["Wisconsin", "110,674", "144,774"],
+  ["Wyoming", "20,734", "23,865"],
+];
+const stateSteps: [string, string][] = [
+  ["Name the state", "One state, a few neighbors or your sales territory. Say which comes first if you want them in separate files."],
+  ["Say what must be there", "The head office, any branch or the person. This line decides which companies count."],
+  ["Add industry and size", "More than six in ten firms have fewer than five staff, so set a floor if such companies cannot buy from you."],
+  ["Pick titles and exclusions", "Start with two or three titles. Send your customers as a list and we leave them out."],
+  ["Check the free sample", "It arrives within 24 hours. Read the location column first and then the titles."],
+  ["Order the list", "The price is $199 once for 10,000 contacts, in one state or in all of them. Delivery takes about 2 days after payment and a clear brief."],
+];
+const stateFilters: [string, string, string][] = [
+  ["Head office or branch", "A chain has branches in many states but often buys from one office", "Head office in Ohio"],
+  ["Place of work", "Some people work for a company in one state and live in another", "The person works in the state, the company can be anywhere"],
+  ["Metro area", "State lines cut through metro areas", "New York City with northern New Jersey"],
+  ["Industry", "The mix differs a lot. Construction is 17 percent of all business locations in Idaho and 7 percent in Mississippi", "Construction, specialty trades only"],
+  ["Company size", "A high floor leaves few companies in a small state. Vermont has 17,880 firms of every size", "10 to 200 staff"],
+  ["Contacts per company", "More titles for each company give you more rows when the state is small", "Owner plus operations lead"],
 ];
 const naics: [string, string][] = [
   ["11", "Agriculture, forestry, fishing and hunting"],
@@ -284,6 +357,58 @@ const schema = [
         remote sales, where location matters less than fit. Tell us how your
         team sells and we shape the geography around it.
       </p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="usa-states">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">EVERY STATE</p>
+          <h2 id="usa-states">Email list by state: how many businesses each state has</h2>
+        </div>
+        <p>You can order a list for any state in this table. The counts are official market data for 2023 and cover businesses with paid staff. They do not show how many contacts a Clean Rows list will hold.</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Businesses in every state" tabindex="0">
+        <table class="ed-table ed-table-wrap" style="min-width:0">
+          <thead><tr><th scope="col">State</th><th scope="col">Firms</th><th scope="col">Business locations</th></tr></thead>
+          <tbody>
+            {stateRows.map(([state, firms, locations]) => (
+              <tr><th scope="row">{state}</th><td>{firms}</td><td>{locations}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>California alone has more business locations than the 22 smallest rows of this table together, so a rule that works for a large state can leave you with too few companies in a small one.</p>
+      <p>Source: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html" rel="noopener">Census Bureau firm tables for 2023</a>. A company that works in three states is a firm in each of them, so do not add up the first column. The leading states for 20 industries are on our page about <a class="ed-inline" href="/businesses-by-industry-and-state">businesses by state and industry</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="usa-one-state">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ONE STATE</p>
+          <h2 id="usa-one-state">How to order an email list for one state</h2>
+        </div>
+        <p>A list for one state needs a sharper brief than a national one, because there are fewer companies to choose from.</p>
+      </div>
+      <ol class="ed-checklist">
+        {stateSteps.map(([head, text], i) => (
+          <li><span>{String(i + 1).padStart(2, "0")}</span><div><h3>{head}</h3><p>{text}</p></div></li>
+        ))}
+      </ol>
+      <h3 class="ed-subhead" style="margin-top:44px">Filters that matter when you target one state</h3>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Filters that matter when you target one state" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Filter</th><th scope="col">Why it matters</th><th scope="col">Example for your brief</th></tr></thead>
+          <tbody>
+            {stateFilters.map(([filter, why, example]) => (
+              <tr><th scope="row">{filter}</th><td data-label="Why it matters">{why}</td><td data-label="Example for your brief">{example}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 

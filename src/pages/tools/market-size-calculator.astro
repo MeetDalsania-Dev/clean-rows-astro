@@ -1,0 +1,260 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { asset } from '../../lib/asset';
+import { orgRef } from '../../data/entity';
+const origin = Astro.site || new URL('https://www.cleanrowsdata.com');
+const url = new URL('/tools/market-size-calculator', origin).href;
+const title = "B2B Market Size Calculator by Industry, State and Size";
+const desc = "Free B2B market size calculator. Pick an industry, a state and a company size, see how many companies and locations exist and copy a sourced sentence.";
+const census = "https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html";
+// Group, then: NAICS code, name on the page, word for its locations, Census name, list page.
+const groups: [string, string[][]][] = [
+  ["Whole sectors", [
+    ["--","All industries","business locations","All industries in the table","business-owners"],
+    ["23","Construction companies","construction locations","Construction","construction-companies"],
+    ["31-33","Manufacturers","manufacturing sites","Manufacturing","manufacturing"],
+    ["42","Wholesalers","wholesale locations","Wholesale Trade",""],
+    ["44-45","Retailers","retail stores and online shops","Retail Trade","retail"],
+    ["48-49","Transportation and warehousing companies","transportation and warehousing locations","Transportation and Warehousing","transportation-industry"],
+    ["51","Information companies","information and media locations","Information",""],
+    ["52","Finance and insurance companies","finance and insurance offices","Finance and Insurance","financial-services"],
+    ["53","Real estate and rental companies","real estate and rental offices","Real Estate and Rental and Leasing",""],
+    ["54","Professional service firms","professional service offices","Professional, Scientific, and Technical Services",""],
+    ["61","Private education providers","private education locations","Educational Services","schools"],
+    ["62","Healthcare and social assistance providers","healthcare and social assistance locations","Health Care and Social Assistance","healthcare"],
+    ["71","Arts and recreation businesses","arts and recreation locations","Arts, Entertainment, and Recreation",""],
+    ["21","Mining and oil and gas companies","mining and oil and gas sites","Mining, Quarrying, and Oil and Gas Extraction","mining-industry"],
+    ["22","Utilities","utility locations","Utilities",""],
+  ]],
+  ["Construction and home services", [
+    ["2361","Home builders and remodelers","home building offices","Residential Building Construction",""],
+    ["2362","Commercial builders","commercial building offices","Nonresidential Building Construction",""],
+    ["238210","Electrical contractors","electrical contractor locations","Electrical Contractors and Other Wiring Installation Contractors","electricians"],
+    ["238220","Plumbing and HVAC contractors","plumbing and HVAC locations","Plumbing, Heating, and Air-Conditioning Contractors","plumbers"],
+    ["238160","Roofing contractors","roofing locations","Roofing Contractors",""],
+    ["238320","Painting contractors","painting contractor locations","Painting and Wall Covering Contractors",""],
+    ["238330","Flooring contractors","flooring contractor locations","Flooring Contractors",""],
+    ["238910","Site preparation contractors","site preparation locations","Site Preparation Contractors",""],
+    ["2373","Road and bridge builders","road and bridge building locations","Highway, Street, and Bridge Construction",""],
+    ["561730","Landscaping companies","landscaping locations","Landscaping Services",""],
+    ["561720","Janitorial companies","janitorial service locations","Janitorial Services",""],
+    ["561710","Pest control companies","pest control locations","Exterminating and Pest Control Services",""],
+  ]],
+  ["Manufacturing", [
+    ["311","Food manufacturers","food manufacturing sites","Food Manufacturing","food-and-beverage"],
+    ["312130","Wineries","wineries","Wineries","wine-industry"],
+    ["312120","Breweries","breweries","Breweries",""],
+    ["325","Chemical manufacturers","chemical manufacturing sites","Chemical Manufacturing",""],
+    ["3254","Pharmaceutical manufacturers","pharmaceutical manufacturing sites","Pharmaceutical and Medicine Manufacturing","pharmaceutical-industry"],
+    ["3261","Plastics manufacturers","plastics manufacturing sites","Plastics Product Manufacturing",""],
+    ["332","Metal product manufacturers","metal product manufacturing sites","Fabricated Metal Product Manufacturing",""],
+    ["332710","Machine shops","machine shops","Machine Shops",""],
+    ["333","Machinery manufacturers","machinery manufacturing sites","Machinery Manufacturing",""],
+    ["334","Computer and electronics manufacturers","computer and electronics manufacturing sites","Computer and Electronic Product Manufacturing",""],
+    ["336","Vehicle and aircraft manufacturers","vehicle and aircraft manufacturing sites","Transportation Equipment Manufacturing",""],
+    ["337","Furniture manufacturers","furniture manufacturing sites","Furniture and Related Product Manufacturing",""],
+    ["3391","Medical device manufacturers","medical device manufacturing sites","Medical Equipment and Supplies Manufacturing","medical-device-manufacturers"],
+    ["323","Printing companies","printing locations","Printing and Related Support Activities",""],
+  ]],
+  ["Wholesale", [
+    ["4238","Machinery and equipment wholesalers","machinery and equipment wholesale locations","Machinery, Equipment, and Supplies Merchant Wholesalers",""],
+    ["423450","Medical equipment wholesalers","medical equipment wholesale locations","Medical, Dental, and Hospital Equipment and Supplies Merchant Wholesalers",""],
+    ["4244","Grocery wholesalers","grocery wholesale locations","Grocery and Related Product Merchant Wholesalers",""],
+    ["4246","Chemical wholesalers","chemical wholesale locations","Chemical and Allied Products Merchant Wholesalers",""],
+    ["423610","Electrical supply wholesalers","electrical supply wholesale locations","Electrical Apparatus and Equipment, Wiring Supplies, and Related Equipment Merchant Wholesalers",""],
+  ]],
+  ["Retail", [
+    ["441110","New car dealers","new car dealerships","New Car Dealers","auto-dealers"],
+    ["441120","Used car dealers","used car lots","Used Car Dealers","auto-dealers"],
+    ["445110","Supermarkets and grocery stores","supermarkets and grocery stores","Supermarkets and Other Grocery (except Convenience) Stores",""],
+    ["446110","Pharmacies","pharmacies","Pharmacies and Drug Stores","pharmacists"],
+    ["442110","Furniture stores","furniture stores","Furniture Stores",""],
+    ["444130","Hardware stores","hardware stores","Hardware Stores",""],
+    ["448","Clothing and shoe stores","clothing and shoe stores","Clothing and Clothing Accessories Stores",""],
+    ["448310","Jewelry stores","jewelry stores","Jewelry Stores",""],
+    ["453110","Florists","flower shops","Florists",""],
+    ["453910","Pet stores","pet stores","Pet and Pet Supplies Stores",""],
+    ["454110","Online and mail order retailers","online and mail order retail locations","Electronic Shopping and Mail-Order Houses",""],
+    ["447","Gas stations","gas stations","Gasoline Stations",""],
+  ]],
+  ["Food and hospitality", [
+    ["7225","Restaurants and other eating places","restaurants and other eating places","Restaurants and Other Eating Places","restaurant"],
+    ["722511","Full service restaurants","full service restaurants","Full-Service Restaurants","restaurant"],
+    ["722410","Bars","bars","Drinking Places (Alcoholic Beverages)",""],
+    ["722320","Caterers","catering locations","Caterers",""],
+    ["721110","Hotels and motels","hotels and motels","Hotels (except Casino Hotels) and Motels","hotel"],
+    ["561510","Travel agencies","travel agency offices","Travel Agencies","travel-and-tourism"],
+  ]],
+  ["Transport and logistics", [
+    ["484","Trucking companies","trucking locations","Truck Transportation",""],
+    ["488510","Freight brokers and forwarders","freight broker offices","Freight Transportation Arrangement",""],
+    ["493","Warehouses","warehouses","Warehousing and Storage",""],
+    ["492","Couriers","courier locations","Couriers and Messengers",""],
+  ]],
+  ["Technology and media", [
+    ["511210","Software publishers","software publisher offices","Software Publishers",""],
+    ["5415","IT service and software development firms","IT service offices","Computer Systems Design and Related Services",""],
+    ["518210","Hosting and data processing companies","hosting and data processing locations","Data Processing, Hosting, and Related Services",""],
+    ["517","Telecom companies","telecom locations","Telecommunications","telecom-industry"],
+    ["541810","Advertising agencies","advertising agency offices","Advertising Agencies",""],
+    ["541820","PR agencies","PR agency offices","Public Relations Agencies",""],
+    ["541430","Graphic design studios","graphic design studios","Graphic Design Services",""],
+    ["512110","Film and video producers","film and video production locations","Motion Picture and Video Production",""],
+  ]],
+  ["Finance and real estate", [
+    ["522110","Commercial banks","bank branches and offices","Commercial Banking","banking"],
+    ["522130","Credit unions","credit union branches and offices","Credit Unions",""],
+    ["522310","Mortgage and loan brokers","mortgage and loan broker offices","Mortgage and Nonmortgage Loan Brokers","mortgage-brokers"],
+    ["524210","Insurance agencies","insurance agency offices","Insurance Agencies and Brokerages","insurance-agents"],
+    ["5241","Insurance carriers","insurance carrier offices","Insurance Carriers",""],
+    ["523930","Investment advisers","investment adviser offices","Investment Advice",""],
+    ["531210","Real estate brokerages","real estate brokerage offices","Offices of Real Estate Agents and Brokers","real-estate-agents"],
+    ["5313","Property managers and real estate services","property management and real estate service offices","Activities Related to Real Estate","property-managers"],
+  ]],
+  ["Professional and business services", [
+    ["541110","Law firms","law offices","Offices of Lawyers","law-firms"],
+    ["5412","Accounting and payroll firms","accounting and payroll offices","Accounting, Tax Preparation, Bookkeeping, and Payroll Services","accountants"],
+    ["541211","CPA firms","CPA offices","Offices of Certified Public Accountants","accountants"],
+    ["541310","Architecture firms","architecture offices","Architectural Services","architects"],
+    ["541330","Engineering firms","engineering offices","Engineering Services","engineering"],
+    ["541611","Management consulting firms","management consulting offices","Administrative Management and General Management Consulting Services",""],
+    ["541613","Marketing consulting firms","marketing consulting offices","Marketing Consulting Services",""],
+    ["541612","HR consulting firms","HR consulting offices","Human Resources Consulting Services",""],
+    ["541410","Interior design firms","interior design offices","Interior Design Services","interior-designers"],
+    ["5613","Staffing and employment companies","staffing and employment offices","Employment Services","recruiters"],
+    ["561320","Temporary staffing agencies","temporary staffing offices","Temporary Help Services","recruiters"],
+    ["561612","Security guard companies","security guard company offices","Security Guards and Patrol Services",""],
+  ]],
+  ["Healthcare", [
+    ["621111","Physician offices","physician offices","Offices of Physicians (except Mental Health Specialists)","physicians"],
+    ["621210","Dental offices","dental offices","Offices of Dentists","dentists"],
+    ["621310","Chiropractic offices","chiropractic offices","Offices of Chiropractors","chiropractors"],
+    ["621320","Optometry offices","optometry offices","Offices of Optometrists","optometrists"],
+    ["621330","Mental health practices","mental health practice offices","Offices of Mental Health Practitioners (except Physicians)","mental-health-professionals"],
+    ["621340","Physical, occupational and speech therapy offices","physical, occupational and speech therapy offices","Offices of Physical, Occupational and Speech Therapists, and Audiologists","physical-therapists"],
+    ["621493","Surgery and emergency centers","surgery and emergency centers","Freestanding Ambulatory Surgical and Emergency Centers","ambulatory-surgery-centers"],
+    ["622","Hospitals","hospitals","Hospitals","hospitals"],
+    ["6216","Home health agencies","home health agency offices","Home Health Care Services",""],
+    ["623110","Nursing homes","nursing homes","Nursing Care Facilities (Skilled Nursing Facilities)","nursing-homes"],
+    ["623312","Assisted living facilities","assisted living facilities","Assisted Living Facilities for the Elderly","assisted-living-facilities"],
+    ["6215","Medical and diagnostic labs","medical and diagnostic labs","Medical and Diagnostic Laboratories","lab-directors"],
+    ["541940","Veterinary clinics","veterinary clinics","Veterinary Services","veterinarians"],
+  ]],
+  ["Education and care", [
+    ["6111","Private schools","private schools","Elementary and Secondary Schools","schools"],
+    ["6113","Private colleges and universities","private college campuses and offices","Colleges, Universities, and Professional Schools",""],
+    ["624410","Child care centers","child care centers","Child Day Care Services",""],
+    ["611620","Sports and recreation schools","sports and recreation schools","Sports and Recreation Instruction",""],
+  ]],
+  ["Personal services and leisure", [
+    ["8111","Auto repair shops and car washes","auto repair shops and car washes","Automotive Repair and Maintenance","auto-repair-shop"],
+    ["812112","Beauty salons","beauty salons","Beauty Salons","cosmetologists"],
+    ["812111","Barber shops","barber shops","Barber Shops",""],
+    ["812113","Nail salons","nail salons","Nail Salons",""],
+    ["713940","Gyms and fitness centers","gyms and fitness centers","Fitness and Recreational Sports Centers",""],
+    ["812210","Funeral homes","funeral homes","Funeral Homes and Funeral Services",""],
+    ["812910","Pet care businesses","pet care locations","Pet Care (except Veterinary) Services",""],
+    ["812320","Dry cleaners","dry cleaning locations","Drycleaning and Laundry Services (except Coin-Operated)",""],
+  ]],
+  ["Nonprofits", [
+    ["813110","Religious organizations","places of worship and religious offices","Religious Organizations",""],
+    ["8132","Foundations and fundraising organizations","foundation and fundraising offices","Grantmaking and Giving Services",""],
+    ["813910","Business associations","business association offices","Business Associations",""],
+  ]],
+];
+const states: [string, string][] = [["US","All 50 states and DC"],["AL","Alabama"],["AK","Alaska"],["AZ","Arizona"],["AR","Arkansas"],["CA","California"],["CO","Colorado"],["CT","Connecticut"],["DE","Delaware"],["DC","District of Columbia"],["FL","Florida"],["GA","Georgia"],["HI","Hawaii"],["ID","Idaho"],["IL","Illinois"],["IN","Indiana"],["IA","Iowa"],["KS","Kansas"],["KY","Kentucky"],["LA","Louisiana"],["ME","Maine"],["MD","Maryland"],["MA","Massachusetts"],["MI","Michigan"],["MN","Minnesota"],["MS","Mississippi"],["MO","Missouri"],["MT","Montana"],["NE","Nebraska"],["NV","Nevada"],["NH","New Hampshire"],["NJ","New Jersey"],["NM","New Mexico"],["NY","New York"],["NC","North Carolina"],["ND","North Dakota"],["OH","Ohio"],["OK","Oklahoma"],["OR","Oregon"],["PA","Pennsylvania"],["RI","Rhode Island"],["SC","South Carolina"],["SD","South Dakota"],["TN","Tennessee"],["TX","Texas"],["UT","Utah"],["VT","Vermont"],["VA","Virginia"],["WA","Washington"],["WV","West Virginia"],["WI","Wisconsin"],["WY","Wyoming"]];
+const sizes: [string, string, string][] = [["any","Any size",""],["1-4","Fewer than 5 employees","fewer than 5"],["5-9","5 to 9 employees","5 to 9"],["10-19","10 to 19 employees","10 to 19"],["20-99","20 to 99 employees","20 to 99"],["100-499","100 to 499 employees","100 to 499"],["500-up","500 or more employees","500 or more"],["1-19","Fewer than 20 employees","fewer than 20"],["1-499","Fewer than 500 employees","fewer than 500"],["20-up","20 or more employees","20 or more"],["100-up","100 or more employees","100 or more"]];
+const bySize: string[][] = [["Fewer than 5","45,437","45,610"],["5 to 9","41,448","41,889"],["10 to 19","25,328","26,972"],["20 to 99","6,382","9,941"],["100 to 499","389","2,694"],["500 or more","154","8,559"]];
+const topStates: string[][] = [["California","20,957","22,757"],["Texas","10,461","11,902"],["Florida","7,517","9,039"],["New York","7,404","8,001"],["Illinois","5,132","5,781"]];
+const examples: string[][] = [
+  ["Law firms","New York","20 to 99 employees","576","716","#industry=541110&state=NY&size=20-99"],
+  ["Dental offices","Texas","Any size","10,461","11,902","#industry=621210&state=TX&size=any"],
+  ["Manufacturers","Ohio","100 to 499 employees","967","1,335","#industry=31-33&state=OH&size=100-499"],
+  ["Nursing homes","All 50 states and DC","Any size","10,890","18,126","#industry=623110&state=US&size=any"],
+  ["IT service and software development firms","California","20 or more employees","1,768","2,895","#industry=5415&state=CA&size=20-up"],
+  ["Trucking companies","Illinois","Any size","14,393","15,020","#industry=484&state=IL&size=any"],
+  ["Full service restaurants","Florida","500 or more employees","146","2,323","#industry=722511&state=FL&size=500-up"],
+  ["Construction companies","Texas","10 to 19 employees","5,489","5,512","#industry=23&state=TX&size=10-19"],
+  ["Hotels and motels","Nevada","Any size","352","424","#industry=721110&state=NV&size=any"],
+  ["Staffing and employment companies","Georgia","20 to 99 employees","209","226","#industry=5613&state=GA&size=20-99"],
+];
+const faqs: [string, string][] = [
+  ["How do I calculate the size of a B2B market?","Count the companies that fit your offer. Then multiply that number by what one customer pays you in a year. The calculator gives you the first number. The second one is your own price."],
+  ["Where do the numbers come from?","From one public table: the 2023 SUSB Annual Data Tables by Establishment Industry from the U.S. Census Bureau. SUSB stands for Statistics of U.S. Businesses. Census published the 2023 figures in December 2026."],
+  ["What is the difference between a company and a location?","A company can run many locations. A dental group with ten offices is one company and ten locations. Use companies when one person decides for all sites. Use locations when each site decides for itself."],
+  ["Does company size mean the office or the whole company?","The whole company. A shop with five people that belongs to a large chain sits in the largest size. This is how Census sorts the table."],
+  ["Why do I see no number for some choices?","Census leaves a line out when it has fewer than 3 companies. The calculator does not guess the missing number. Try a wider size or pick all states."],
+  ["Can I add up the companies of two states?","Not safely. A company with sites in both states is counted once in each of them, so the sum is too high. Locations can be added because every site has one address."],
+  ["Can I use a number in an article or a report?","Yes. Copy the sentence under the result. It names the Census Bureau, the table and the year. If you use the version with links, your readers can open the source and run the count again."],
+  ["Does the count tell me how many contacts a list can have?","No. It counts companies and sites. It does not count people or email addresses. A list depends on the job titles you need and on what public sources show."],
+  ["Is the calculator free?","Yes. There is no signup and no form. The calculator sets no cookie of its own and does not save what you pick."],
+];
+const schema = [
+  { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description: desc, isPartOf: { '@id': new URL('/#website', origin).href }, mainEntity: { '@id': `${url}#app` }, publisher: orgRef },
+  { '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: origin.href },
+    { '@type': 'ListItem', position: 2, name: 'Market size calculator', item: url },
+  ] },
+  { '@type': 'WebApplication', '@id': `${url}#app`, name: 'Clean Rows B2B Market Size Calculator', description: desc, url, applicationCategory: 'BusinessApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', isAccessibleForFree: true, isBasedOn: census, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, provider: orgRef },
+  { '@type': 'FAQPage', mainEntity: faqs.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) },
+];
+---
+<BaseLayout bodyClass="tools-page" scripts="none" title={title} description={desc} schema={schema}>
+<link slot="head" rel="stylesheet" href={asset('/tools.css')} />
+<section class="tool-hero" id="top"><div class="tool-hero-inner">
+<p class="tool-kicker">Free. No form. No signup.</p><h1>B2B market size calculator</h1><p class="tool-hero-desc">This B2B market size calculator tells you how many companies exist in an industry, a state and a size. You also get the number of their locations and one sentence with the source that you can copy into an article or a plan.</p><p class="tool-hero-note">Every number comes from one public Census table for 2023.</p>
+</div></section>
+<section class="tool-section" id="calculator" data-src={asset('/market-size-2023.json')}><div class="ms-wrap">
+<div class="ms-card" role="group" aria-labelledby="ms-pick"><h2 id="ms-pick">Pick your market</h2><div class="ms-fields">
+<label class="ms-f" for="ms-industry"><span>Industry</span><select id="ms-industry" autocomplete="off">{groups.map(([g, items]) => (<optgroup label={g}>{items.map(([c, name, place, official, list]) => (<option value={c} data-place={place} data-official={official} data-list={list || undefined} selected={c === '621210'}>{name}</option>))}</optgroup>))}</select></label>
+<label class="ms-f" for="ms-state"><span>State</span><select id="ms-state" autocomplete="off">{states.map(([c, name]) => (<option value={c} selected={c === 'US'}>{name}</option>))}</select></label>
+<label class="ms-f" for="ms-size"><span>Company size</span><select id="ms-size" autocomplete="off" aria-describedby="ms-size-note">{sizes.map(([c, name, words]) => (<option value={c} data-words={words} selected={c === 'any'}>{name}</option>))}</select><small id="ms-size-note">Employees of the whole company in all its locations.</small></label>
+</div><noscript><p class="ms-note">The calculator needs JavaScript. The result here and the ten counts below work without it.</p></noscript>
+</div>
+<div class="ms-card ms-result" id="ms-result"><div>
+<h2 id="ms-line">Dental offices in all 50 states and DC</h2>
+<dl class="ms-big"><div><dt>Companies</dt><dd id="ms-firms">119,138</dd></div><div><dt>Locations</dt><dd id="ms-locs">135,665</dd></div></dl>
+<p class="ms-note" id="ms-why" hidden></p>
+<p class="ms-note">Source: U.S. Census Bureau, <a class="tool-link" href={census} rel="noopener" target="_blank">2023 SUSB Annual Data Tables by Establishment Industry</a>, table U.S. &amp; states, 6-digit NAICS. Industry line: <span id="ms-official">Offices of Dentists, NAICS 621210</span>.</p>
+<p class="ms-note" id="ms-list">Do you need the people who work there? See the <a class="tool-link" id="ms-list-link" href="/lists/dentists-email-list">dentists email list</a>.</p>
+</div><div>
+<div id="ms-quote"><h3>A sentence you can copy</h3><p class="ms-sentence" id="ms-sentence">The U.S. Census Bureau counted 119,138 companies with paid staff that ran 135,665 dental offices in the United States in 2023 (2023 SUSB Annual Data Tables by Establishment Industry, NAICS 621210).</p>
+<div class="ms-actions"><button type="button" class="ms-btn ms-main" id="ms-copy">Copy the sentence</button><button type="button" class="ms-btn" id="ms-copy-html">Copy it with links</button><button type="button" class="ms-btn" id="ms-copy-link">Copy a link to this result</button></div></div>
+<p class="ms-status" id="ms-status" role="status"></p>
+</div></div></div>
+<div class="ms-wrap ms-tables">
+<div class="ms-card"><h3 id="ms-size-head">By company size: dental offices in all 50 states and DC</h3><table class="ms-table"><thead><tr><th scope="col">Employees</th><th scope="col">Companies</th><th scope="col">Locations</th></tr></thead><tbody id="ms-size-rows">{bySize.map(([a, b, c]) => (<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>))}</tbody></table></div>
+<div class="ms-card"><h3 id="ms-top-head">States with the most companies: dental offices of any size</h3><table class="ms-table" id="ms-top"><thead><tr><th scope="col">State</th><th scope="col">Companies</th><th scope="col">Locations</th></tr></thead><tbody id="ms-top-rows">{topStates.map(([a, b, c]) => (<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>))}</tbody></table><p class="ms-note" id="ms-top-note" hidden></p></div>
+</div></section>
+<section class="tool-section" id="use"><div class="tool-help-inner"><p class="tool-kicker">How to use it</p><h2>From a company count to a market size</h2><ol class="tool-help-steps"><li><strong>Pick the industry that is closest to your buyer.</strong> The result shows the name Census uses, so you can see what is inside.</li><li><strong>Set the smallest company that can pay you.</strong> Most companies are very small. Over all industries, about nine in ten have fewer than 20 employees.</li><li><strong>Choose companies or locations.</strong> Take companies if one person buys for all sites. Take locations if every site buys on its own.</li><li><strong>Multiply by your yearly price.</strong> 6,382 companies with dental offices have 20 to 99 employees. If each of them paid $3,000 a year, the market would be worth $19,146,000 a year.</li></ol></div></section>
+<section class="tool-section" id="examples"><div class="tool-help-inner"><p class="tool-kicker">Ready counts</p><h2>Ten market counts to start from</h2><p class="tool-help-lead">Open one of them in the calculator and change one thing at a time.</p><div class="tool-help-table-wrap" tabindex="0" role="region" aria-label="Ten market counts"><table class="tool-help-table"><thead><tr><th scope="col">Industry</th><th scope="col">State</th><th scope="col">Company size</th><th scope="col">Companies</th><th scope="col">Locations</th><th scope="col">Calculator</th></tr></thead><tbody>{examples.map(([a, b, c, d, e, h]) => (<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td><td>{d}</td><td>{e}</td><td><a class="tool-link ms-open" href={h} aria-label={`Open ${a} in the calculator`}>Open</a></td></tr>))}</tbody></table></div><p class="tool-help-hint">Source: the same Census table for 2023. On a phone the table scrolls sideways.</p></div></section>
+<section class="tool-section" id="limits"><div class="tool-help-inner"><p class="tool-kicker">Before you quote it</p><h2>What the count leaves out</h2><p><strong>Businesses without paid staff.</strong> A person who works alone and has no payroll is not in the table.</p><p><strong>Some industries.</strong> Farms that grow crops or raise animals, railroads, the postal service, private households and most government offices are left out. Census lists them on its <a class="tool-link" href="https://www.census.gov/programs-surveys/susb/technical-documentation/methodology.html" rel="noopener" target="_blank">methodology page</a>.</p><p><strong>Very small groups.</strong> A line with fewer than 3 companies is not published. The calculator says so and shows no number.</p><p><strong>Newer changes.</strong> 2023 is the newest year in this table. A company that opened or closed after that is not reflected.</p></div></section>
+<section class="tool-section" id="which"><div class="tool-help-inner"><p class="tool-kicker">Pick the right page</p><h2>Which Clean Rows page answers your question?</h2><div class="tool-help-table-wrap" tabindex="0" role="region" aria-label="Which page answers which question"><table class="tool-help-table"><thead><tr><th scope="col">Your question</th><th scope="col">Page</th></tr></thead><tbody><tr><th scope="row">How many companies are there in my industry, state and size?</th><td>This calculator</td></tr><tr><th scope="row">What does a list cost each month next to a subscription?</th><td><a class="tool-link" href="/calculator">Lead cost calculator</a></td></tr><tr><th scope="row">How many people hold a job title?</th><td><a class="tool-link" href="/b2b-market-size">60 counts by industry and job title</a></td></tr><tr><th scope="row">How do all 50 states compare?</th><td><a class="tool-link" href="/businesses-by-industry-and-state">Businesses by industry and state</a></td></tr><tr><th scope="row">How do I write the brief for a list?</th><td><a class="tool-link" href="/tools/icp-brief-builder">Free ICP builder</a></td></tr></tbody></table></div></div></section>
+<section class="tool-section" id="faq"><div class="tool-help-inner"><p class="tool-kicker">Straight answers</p><h2>Market size questions</h2><div class="tool-faq">{faqs.map(([q, a]) => (<details class="tool-faq-item"><summary>{q}</summary><div class="tool-faq-answer"><p>{a}</p></div></details>))}</div></div></section>
+<section class="tool-cta-strip"><div class="tool-cta-inner"><h2>Need the people behind the count?</h2><p>The calculator counts companies. A list from Clean Rows names people who work there with job title and business email. 10,000 contacts cost $199, paid once.</p><div class="tool-cta-actions"><a class="tool-btn-primary" href="/free-sample">Get 100 free leads</a><a class="tool-btn-ghost" href="/pricing">See the prices</a></div></div></section>
+</BaseLayout>
+<script is:inline defer src={asset('/market-size-calculator.js')}></script>
+<style is:global>
+.ms-wrap{max-width:1120px;margin:0 auto;padding:0 5%;display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:start}
+.ms-tables{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:24px}.ms-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.ms-result{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.ms-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;min-width:0}
+.tools-page .ms-card h2{font-family:Manrope,"Manrope Fallback",Inter,sans-serif;font-size:1.375rem;font-weight:600;letter-spacing:-.02em;line-height:1.3;margin:0 0 18px;color:var(--ink)}
+.tools-page .ms-card h3{font-size:1rem;font-weight:600;line-height:1.4;margin:0 0 12px;color:var(--ink)}
+.ms-f{display:block;margin:0}.ms-f span{display:block;font-size:.875rem;font-weight:600;margin-bottom:7px;color:var(--ink)}
+.ms-f select{width:100%;box-sizing:border-box;min-height:48px;border:1px solid #b9cbbf;border-radius:10px;padding:11px 12px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.ms-f small{display:block;color:var(--muted);font-size:.8125rem;margin-top:6px;line-height:1.5}
+.ms-card :focus-visible{outline:3px solid #7cc9ab;outline-offset:2px}
+.ms-result{scroll-margin-top:110px}#calculator{scroll-margin-top:90px}
+.ms-big{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 16px}.ms-big div{background:var(--mint);border-radius:12px;padding:16px 18px}.ms-big dt{font-size:.875rem;color:var(--ink);margin:0 0 4px}.ms-big dd{margin:0;font-family:Manrope,"Manrope Fallback",Inter,sans-serif;font-size:clamp(1.625rem,4vw,2.5rem);font-weight:600;letter-spacing:-.03em;line-height:1.15;color:var(--green-dark);font-variant-numeric:tabular-nums}
+.ms-big dd.ms-none{font-size:1.25rem;letter-spacing:-.01em;color:var(--muted);line-height:1.6}
+.tools-page .ms-note{font-size:.875rem;line-height:1.6;color:var(--muted);margin:0 0 14px}.ms-note .tool-link{color:var(--green-dark);text-decoration:underline;text-underline-offset:3px}
+.tools-page .ms-sentence{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 12px;font-size:.9375rem;line-height:1.65;color:var(--ink);overflow-wrap:anywhere}
+.ms-actions{display:flex;flex-wrap:wrap;gap:10px}.ms-btn{min-height:44px;border:1px solid var(--green);background:#fff;color:var(--green-dark);border-radius:9px;padding:10px 15px;font:inherit;font-size:.9375rem;cursor:pointer;flex:1 1 auto}.ms-btn:hover{background:var(--mint)}.ms-btn.ms-main{background:var(--ink);border-color:var(--ink);color:#fff}.ms-btn.ms-main:hover{background:var(--green)}
+.tools-page .ms-status{min-height:1.5em;margin:10px 0 0;font-size:.875rem;color:var(--green-dark)}
+.tools-page .ms-table{width:100%;min-width:0;border-collapse:collapse;font-size:.9375rem;margin:0}.tools-page .ms-table th,.tools-page .ms-table td{width:auto;min-width:0;background:none;text-align:right;padding:10px 6px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;color:var(--ink)}.tools-page .ms-table th:first-child{text-align:left;font-weight:500}.tools-page .ms-table thead th{font-size:.8125rem;color:var(--muted);font-weight:600}
+#examples .tool-help-lead{text-align:center;margin-left:auto;margin-right:auto}#which .tool-help-table{min-width:0}
+.ms-open{display:inline-block;padding:10px 0;margin:-10px 0}.tools-page [hidden]{display:none!important}
+@media(max-width:900px){.ms-tables,.ms-result{grid-template-columns:minmax(0,1fr)}.ms-result{gap:20px}}
+@media(max-width:700px){.ms-fields{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.ms-card{padding:20px 16px}.ms-wrap{padding:0 16px}.ms-big div{padding:14px}.ms-btn{flex:1 1 100%}}
+</style>

@@ -5,9 +5,11 @@ import Layout from "../../layouts/EditorialLayout.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["How many physician offices are in Pennsylvania?", "Pennsylvania had 7,854 physician offices in 2023 but only 3,127 companies that run them. No other state in the table has so many offices for each company. One regional administrator can therefore cover several addresses."],
   [
     "What is a clinics email list?",
     "A clinics email list is a file of owners, medical directors, clinic managers and operations leaders at urgent care, outpatient and specialty clinics with names, exact titles, verified work emails and clinic details. Supply, software and staffing companies use it for outreach. Clean Rows builds each list fresh to the clinic types and roles you choose.",
@@ -230,7 +232,9 @@ const crumb = hubCrumb("/lists/clinics-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cl-for">
+  <TableSection tint {...{"id": "cl-states", "kicker": "PHYSICIAN OFFICES BY STATE", "heading": "Physician offices by state and how many are small", "intro": "Only offices of physicians are in this table. Dental, eye and therapy clinics have their own counts. It is there to judge a regional market and it cannot tell you how many contacts a list will have.", "columns": ["State", "Firms", "Locations", "Share run by companies with fewer than 20 staff"], "rows": [["California", "25,142", "29,615", "81 percent"], ["Texas", "15,607", "21,500", "66 percent"], ["Florida", "13,845", "19,994", "63 percent"], ["New York", "9,762", "12,412", "70 percent"], ["Pennsylvania", "3,127", "7,854", "33 percent"], ["New Jersey", "4,975", "7,335", "61 percent"], ["Georgia", "4,862", "7,199", "58 percent"], ["Illinois", "4,054", "6,775", "52 percent"], ["Michigan", "3,517", "6,412", "47 percent"], ["Ohio", "2,573", "5,551", "39 percent"]], "close": ["In California 81 percent of physician offices belong to companies with fewer than 20 staff and in Pennsylvania only 33 percent, so write to owners in California and to group administrators in Pennsylvania.", "Offices for mental health only are not counted. The year is 2023, the source is the [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) and the shares are ours. Other fields of care are listed under [health and business locations by state](/businesses-by-industry-and-state)."]}} />
+
+  <section class="ed-section" aria-labelledby="cl-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -244,7 +248,7 @@ const crumb = hubCrumb("/lists/clinics-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cl-filters">
+  <section class="ed-section ed-tint" aria-labelledby="cl-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -273,7 +277,7 @@ const crumb = hubCrumb("/lists/clinics-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cl-built">
+  <section class="ed-section" aria-labelledby="cl-built">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">HOW IT IS BUILT</p>
@@ -290,7 +294,7 @@ const crumb = hubCrumb("/lists/clinics-email-list");
     </div>
   </section>
 
-  <section class="ed-section" id="packages" aria-labelledby="cl-pricing">
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="cl-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -322,7 +326,7 @@ const crumb = hubCrumb("/lists/clinics-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cl-prebuilt">
+  <section class="ed-section" aria-labelledby="cl-prebuilt">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -355,7 +359,7 @@ const crumb = hubCrumb("/lists/clinics-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cl-buyers">
+  <section class="ed-section ed-tint" aria-labelledby="cl-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -391,7 +395,7 @@ const crumb = hubCrumb("/lists/clinics-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cl-sources">
+  <section class="ed-section" aria-labelledby="cl-sources">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
@@ -404,9 +408,9 @@ const crumb = hubCrumb("/lists/clinics-email-list");
     </div>
   </section>
 
-  <FAQ title="Clinics email list FAQ" items={faqs} />
+  <FAQ tint title="Clinics email list FAQ" items={faqs} />
 
-  <section class="ed-section ed-tint" aria-labelledby="cl-close">
+  <section class="ed-section" aria-labelledby="cl-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>

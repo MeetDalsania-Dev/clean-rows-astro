@@ -8,6 +8,14 @@ import TableSection from "../components/editorial/TableSection.astro";
 
 const faqs: [string, string][] = [
   [
+    "Is there a B2B contact database with no yearly contract?",
+    "Yes. Apollo offers [monthly billing that you can cancel at any time](https://www.apollo.io/pricing) and UpLead sells [a monthly plan at $99](https://www.uplead.com/pricing/) (checked December 2026). Monthly billing costs more for each month than annual billing.",
+  ],
+  [
+    "What does one contact cost in a B2B contact database?",
+    "It depends on the plan. UpLead Essentials works out at about 58 cents a credit and [Lusha Starter](https://www.lusha.com/pricing/) at about 12 cents an email (checked December 2026). Clean Rows works out at about 2 cents a contact at 10,000.",
+  ],
+  [
     "Is a CRM a contact database?",
     "Not in the way sellers use the term. A CRM stores the people your team already deals with. A B2B contact database sells access to people you have not met yet. You export from the database and import into the CRM.",
   ],
@@ -20,8 +28,8 @@ const faqs: [string, string][] = [
     "A B2B contact database is a searchable store of company and contact records, such as names, titles, work emails and phone numbers, sold on a subscription. Apollo, ZoomInfo, Lusha, UpLead and Cognism are examples. Your team searches it and exports the contacts it needs.",
   ],
   [
-    "How much does a B2B contact database cost?",
-    "Prices differ by model. Apollo, Lusha and UpLead publish plan prices on their pricing pages, ZoomInfo starts at $3K a year and Cognism prices through sales (checked December 2026). See our [guide to subscriptions and pay per list](/compare/b2b-data-subscriptions) for the cost over a year.",
+    "What does a contact database price leave out?",
+    "It leaves out extra credits, extra seats and your own hours. UpLead charges [$0.60 for each extra credit](https://www.uplead.com/pricing/) on Essentials (checked December 2026). Add those lines before you compare it with a finished list.",
   ],
   [
     "Is Clean Rows a B2B contact database?",
@@ -71,7 +79,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="B2B contact database"
     title="B2B contact database options and when a list built to your ICP fits better"
-    description="The main B2B contact database providers are Apollo, ZoomInfo, Lusha, UpLead and Cognism, each sold as a subscription you search yourself. If you need one list for a campaign rather than database access, Clean Rows builds it to your ICP for $199 per 10,000 contacts, one time."
+    description="A B2B contact database costs from $0 to more than $3,000 a year. [Apollo](https://www.apollo.io/pricing) starts at $49 a seat a month billed annually, [Lusha](https://www.lusha.com/pricing/) at $49.90 a month and [ZoomInfo](https://www.zoominfo.com/pricing) at $3,000 a year (checked December 2026). If you need one list and no database, Clean Rows charges $199 for 10,000 contacts, paid once."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -93,6 +101,19 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
+
+  <section class="ed-section" aria-labelledby="bcd-cost">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">THE PRICE OF ONE CONTACT</p>
+        <h2 id="bcd-cost">What a contact costs in a database</h2>
+      </div>
+      <div>
+        <p>Divide the plan price by its credits. Lusha Starter has <a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">400 credits for $49.90 a month</a>, about 12 cents for each email. UpLead Essentials has <a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">170 credits for $99 a month</a>, about 58 cents for each contact (checked December 2026).</p>
+        <p>A database also takes your time, since your team does the searching. If you need one audience, a list costs <a class="ed-inline" href="/pricing">$199 for 10,000 contacts</a>, about 2 cents each.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="bcd-pay">
     <div class="ed-wrap">

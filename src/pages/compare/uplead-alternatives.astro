@@ -9,6 +9,18 @@ import TableSection from "../../components/editorial/TableSection.astro";
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs = [
   [
+    "What does an extra UpLead credit cost?",
+    "An extra credit costs [$0.60 on Essentials and $0.50 on Plus](https://www.uplead.com/pricing/) (checked December 2026). At $0.50 each, 1,000 more contacts cost $500. Check your monthly volume before you choose a plan.",
+  ],
+  [
+    "Can I export 10,000 contacts from UpLead?",
+    "You can, but not on a self serve plan alone. Plus includes [4,800 credits a year](https://www.uplead.com/pricing/) on annual billing (checked December 2026), so 10,000 contacts need extra credits or a Professional quote. A one time list covers that volume in one order.",
+  ],
+  [
+    "Who should stay with UpLead?",
+    "Stay if you like to filter and export your own contacts in small batches. UpLead gives you a search screen and a published price. Clean Rows does not offer a search screen.",
+  ],
+  [
     "Who are the main UpLead competitors?",
     "Apollo, Lusha, Cognism, ZoomInfo and Seamless.AI are the platforms most often compared with UpLead. Clean Rows competes in a different way, since it delivers a list and has no platform to log in to.",
   ],
@@ -61,7 +73,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="UpLead alternatives"
     title="UpLead alternatives for teams that buy contact data"
-    description="The main UpLead alternatives are Apollo, Lusha, Cognism, ZoomInfo, Seamless.AI and one time lists from Clean Rows. Pick a platform if your team exports contacts every week. Pick a list if you need one audience and do not want a plan. Clean Rows researches the list to your ICP and charges $199 for 10,000 contacts."
+    description="The UpLead alternative that costs less for a whole list is a one time file. [UpLead](https://www.uplead.com/pricing/) charges $99 a month for 170 credits and $0.60 for each extra credit (checked December 2026). Clean Rows charges $199 once for 10,000 contacts. Keep UpLead if you export small batches yourself. Choose Apollo or Lusha if you want a free plan."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -83,6 +95,19 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
+
+  <section class="ed-section" aria-labelledby="up-volume">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">THE COST OF VOLUME</p>
+        <h2 id="up-volume">What a whole list costs on UpLead</h2>
+      </div>
+      <div>
+        <p>UpLead works well for small exports. Essentials gives you <a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">170 credits a month for $99</a> and each extra credit costs $0.60 (checked December 2026).</p>
+        <p>A campaign list is a different size. Plus on annual billing costs $1,788 for a year and includes <a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">4,800 credits</a>. The remaining 5,200 credits of a 10,000 contact list would cost $2,600 at $0.50 each. Clean Rows charges <a class="ed-inline" href="/pricing">$199 for 10,000 contacts</a>, paid once.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="up-start">
     <div class="ed-wrap ed-split">

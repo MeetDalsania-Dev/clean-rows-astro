@@ -5,9 +5,11 @@ import Layout from "../../layouts/EditorialLayout.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["How many engineering firms are in Texas?", "Engineering services in Texas came from 4,553 firms with 5,772 offices in 2023. The state gained 112 offices in one year. Tell us the discipline you want, because civil and process engineers buy different things."],
   [
     "Which engineers are on this list?",
     "Civil, structural, mechanical, electrical, chemical, process, industrial and environmental engineers, plus engineering managers. You choose the disciplines. Software engineers are kept on a separate list.",
@@ -263,7 +265,9 @@ const crumb = hubCrumb("/lists/engineering-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="eng-for">
+  <TableSection {...{"id": "eng-states", "kicker": "ENGINEERING FIRMS BY STATE", "heading": "Engineering firms by state", "intro": "This is about consulting firms that sell engineering. Engineers on the payroll of a manufacturer are not in it. The figures show the market for engineering services and are not taken from any list of ours.", "columns": ["State", "Firms", "Locations", "Staff per location"], "rows": [["California", "7,485", "8,898", "16.0"], ["Texas", "4,553", "5,772", "21.8"], ["Florida", "4,248", "5,260", "14.6"], ["New York", "2,128", "2,486", "18.5"], ["Colorado", "2,073", "2,375", "17.2"], ["Virginia", "1,548", "2,309", "31.7"], ["Pennsylvania", "1,753", "2,243", "21.6"], ["Georgia", "1,650", "1,862", "16.3"], ["Michigan", "1,528", "1,807", "41.3"], ["North Carolina", "1,476", "1,779", "17.7"]], "close": ["Michigan has fewer engineering offices than Georgia but an average of 41 people in each against 16, so ask for department managers in Michigan and for principals in Georgia.", "Where it comes from: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), reference year 2023, averages worked out by Clean Rows. Offices of one firm in the same state count as several locations. Look up the remaining states under [business counts by state](/businesses-by-industry-and-state)."]}} />
+
+  <section class="ed-section ed-tint" aria-labelledby="eng-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -277,7 +281,7 @@ const crumb = hubCrumb("/lists/engineering-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="eng-filters">
+  <section class="ed-section" aria-labelledby="eng-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -307,7 +311,7 @@ const crumb = hubCrumb("/lists/engineering-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="eng-built">
+  <section class="ed-section ed-tint" aria-labelledby="eng-built">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">HOW IT IS BUILT</p>
@@ -324,7 +328,7 @@ const crumb = hubCrumb("/lists/engineering-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" id="packages" aria-labelledby="eng-pricing">
+  <section class="ed-section" id="packages" aria-labelledby="eng-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -356,7 +360,7 @@ const crumb = hubCrumb("/lists/engineering-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="eng-prebuilt">
+  <section class="ed-section ed-tint" aria-labelledby="eng-prebuilt">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -389,7 +393,7 @@ const crumb = hubCrumb("/lists/engineering-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="eng-buyers">
+  <section class="ed-section" aria-labelledby="eng-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -425,7 +429,7 @@ const crumb = hubCrumb("/lists/engineering-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="eng-sources">
+  <section class="ed-section ed-tint" aria-labelledby="eng-sources">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
@@ -438,9 +442,9 @@ const crumb = hubCrumb("/lists/engineering-email-list");
     </div>
   </section>
 
-  <FAQ tint title="Engineering email list FAQ" items={faqs} />
+  <FAQ title="Engineering email list FAQ" items={faqs} />
 
-  <section class="ed-section" aria-labelledby="eng-close">
+  <section class="ed-section ed-tint" aria-labelledby="eng-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>

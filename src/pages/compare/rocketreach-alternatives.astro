@@ -9,6 +9,18 @@ import TableSection from "../../components/editorial/TableSection.astro";
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs: [string, string][] = [
   [
+    "Which RocketReach plan covers a list of 10,000 contacts?",
+    "Of the three individual plans, only Ultimate does. It lists [20,000 exports a year](https://rocketreach.co/pricing) on annual billing, while Pro lists 3,600 and Essentials 1,200 (checked December 2026). A one time list of 10,000 contacts covers the same campaign in one order.",
+  ],
+  [
+    "Does RocketReach Essentials include phone numbers?",
+    "No. Its pricing page lists [emails only on Essentials](https://rocketreach.co/pricing) and adds phone numbers from Pro (checked December 2026). If you call as well as write, compare the Pro price with the other options.",
+  ],
+  [
+    "When should I keep RocketReach?",
+    "Keep it if you look up a few named people each week. A lookup tool gives you an answer in seconds. A list service such as Clean Rows needs a brief and about 2 days for 10,000 contacts.",
+  ],
+  [
     "Is Apollo or RocketReach the right tool for outreach?",
     "Apollo is, if you want to send from the same tool, because it includes sequences and a dialer. RocketReach focuses on finding contact details. If you already have a sending tool, compare the two on lookups and exports only.",
   ],
@@ -80,7 +92,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="RocketReach alternatives"
     title="RocketReach alternatives with the price model for each"
-    description="The main RocketReach alternatives are Apollo, Lusha, UpLead, Cognism and Clean Rows. Apollo adds outreach to a contact database, Lusha is for single lookups, UpLead is for building lists yourself and Cognism is sold to teams by quote. Clean Rows is for one finished list built to your ICP: 10,000 contacts for $199, one time."
+    description="Use a one time list instead of RocketReach when you need thousands of contacts at once. On monthly billing [RocketReach](https://rocketreach.co/pricing) allows 100 exports on Essentials and 250 on Pro (checked December 2026). Clean Rows charges $199 for 10,000 contacts, paid once. Keep RocketReach to look up one person at a time. Choose Apollo if you also send sequences."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -102,6 +114,19 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
+
+  <section class="ed-section" aria-labelledby="rr-exports">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">COUNT THE EXPORTS</p>
+        <h2 id="rr-exports">How many contacts you can take out of RocketReach</h2>
+      </div>
+      <div>
+        <p>Exports decide how large a list you can build. On monthly billing RocketReach lists <a class="ed-inline" href="https://rocketreach.co/pricing" rel="noopener">100 exports on Essentials, 250 on Pro and 1,000 on Ultimate</a> (checked December 2026).</p>
+        <p>At 250 a month, a list of 10,000 contacts would take 40 months. If you need that list for one campaign, see <a class="ed-inline" href="/lead-lists">lead lists built to your ICP</a>. Clean Rows charges $199 for 10,000 contacts.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="rr-pay">
     <div class="ed-wrap">

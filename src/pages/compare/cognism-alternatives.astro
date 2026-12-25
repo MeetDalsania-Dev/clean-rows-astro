@@ -8,6 +8,18 @@ import Contact from "../../components/Contact.astro";
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs: [string, string][] = [
   [
+    "Is Cognism a fit for one person?",
+    "Probably not. Both of its prospecting plans [include 5 seats](https://www.cognism.com/pricing) and are sold by quote (checked December 2026). One person is usually better served by a plan or list with a public price.",
+  ],
+  [
+    "Does Cognism charge a credit each time I open a contact?",
+    "No. Its page says a contact you already revealed [costs nothing to view again](https://www.cognism.com/pricing) (checked December 2026). A credit is used again only if that person changes jobs.",
+  ],
+  [
+    "What can I buy today without talking to sales?",
+    "You can start an Apollo or Lusha plan online. You can also order a Clean Rows list by sending a brief, with no call. All three show the price before you share a card.",
+  ],
+  [
     "How much does Cognism cost?",
     "Cognism shows no prices on its pricing page and asks buyers to talk to sales (checked December 2026). The page lists Standard and Pro plans with 5 seats included in each. Ask for the total price, term and credit allowance in writing.",
   ],
@@ -63,7 +75,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="Cognism alternatives"
     title="Cognism alternatives with the price model for each"
-    description="The main Cognism alternatives are Apollo, Lusha, UpLead, RocketReach and Clean Rows. Cognism prices by quote. If you want to see the price before you talk to anyone, Clean Rows publishes it: 10,000 contacts for $199, one time, with the list researched to your ICP."
+    description="If you do not want a sales call, choose a seller with public prices. [Apollo Basic](https://www.apollo.io/pricing) is $49 a seat a month billed annually and [Lusha Starter](https://www.lusha.com/pricing/) is $49.90 a month (checked December 2026). Clean Rows charges $199 for 10,000 contacts. [Cognism](https://www.cognism.com/pricing) prices by quote with 5 seats in each plan, so it suits teams more than one person."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -85,6 +97,19 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
+
+  <section class="ed-section" aria-labelledby="cg-call">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">BEFORE YOU BOOK A CALL</p>
+        <h2 id="cg-call">What Cognism shows without a call</h2>
+      </div>
+      <div>
+        <p>Cognism says its price depends on your product, team and use. Its Standard and Pro plans <a class="ed-inline" href="https://www.cognism.com/pricing" rel="noopener">both include 5 seats</a> and one credit opens one contact (checked December 2026). No figure is shown.</p>
+        <p>You can see these prices today: Lusha Starter at <a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">$49.90 a month for 400 credits</a> and a Clean Rows list at <a class="ed-inline" href="/pricing">$199 for 10,000 contacts</a>. Book the Cognism call if five people will use it.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="cg-pay">
     <div class="ed-wrap">

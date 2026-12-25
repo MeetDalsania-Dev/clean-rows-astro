@@ -6,16 +6,19 @@ description: >-
   How to verify and clean a B2B email list: syntax, domain and MX, mailbox
   checks, catch all domains, role addresses, duplicates and bounce thresholds.
 publishedDate: 2026-12-02
-updatedDate: 2026-12-05
+updatedDate: 2026-12-26
 author: meet-dalsania
 category: data-quality
 faqs:
-  - question: How do I verify a B2B email list?
+  - question: What should I do with catch all emails?
     answer: >-
-      Run each address through layered checks: syntax, domain and MX records,
-      then a mailbox check with the receiving server. Flag catch all domains and
-      role addresses, then remove duplicates. Send first to the addresses that
-      passed every check.
+      Keep them in their own group and send to them last. The server accepts every address, so no tool can prove the person is there. Send a small batch first and stop if messages bounce.
+  - question: What is a null MX record?
+    answer: >-
+      It is a note in a domain’s settings that says it [accepts no mail](https://www.rfc-editor.org/rfc/rfc7505.html). The rule is an internet standard from 2015. Remove every address at such a domain, because it will always fail.
+  - question: How long does a verified list stay good?
+    answer: >-
+      Plan for a few weeks. In the United States [20.6 percent of workers](https://www.bls.gov/news.release/tenure.nr0.htm) had been with their employer for a year or less in January 2026, so some addresses close every month. Run the checks again on the day you send.
   - question: What is a catch all email domain?
     answer: >-
       A catch all domain accepts mail for any address, even ones that do not exist. It routes all of it to one mailbox. Google Workspace describes this as a
@@ -50,7 +53,7 @@ faqs:
       info@ or sales@ reach a shared inbox, not the person in your ICP. Keep them
       in a separate segment if you want to contact the company in general.
 ---
-To verify and clean a B2B email list, check every address in layers: syntax, then the domain and its MX records, then the mailbox itself. Flag catch all domains and role addresses, remove duplicates and keep your bounce rate low by sending first to the addresses that passed every check. Then re clean the list before each campaign, because B2B contact data goes out of date every month.
+Verify a B2B email list in three checks: the format, the domain with its mail servers and the mailbox. Then remove duplicates, set aside catch all and role addresses and send to the safest rows first. Google asks senders to keep spam reports [below 0.10 percent](https://support.google.com/mail/answer/81126). Clean Rows runs two verification tools on every list: 10,000 contacts cost $199.
 
 This guide explains what each check does, where it stops working and how often to run it again. Every technical point links to the standard or provider page it comes from.
 
@@ -187,6 +190,8 @@ Mailbox providers watch how your mail performs. Google's [email sender guideline
 ## How often to re clean your list
 
 People change jobs, get promoted and leave companies. Companies merge and change domains. [HubSpot](https://www.hubspot.com/database-decay) cites older MarketingSherpa research that puts B2B data decay at about 2.1% a month, so treat it as a rough guide. Our post on [B2B data decay](/blog/b2b-data-decay) shows what that means for a list after three, six and twelve months.
+
+Official data shows how much people move. In January 2026 about one worker in five in the United States ([20.6 percent](https://www.bls.gov/news.release/tenure.nr0.htm)) had been with their employer for a year or less.
 
 Use this routine:
 

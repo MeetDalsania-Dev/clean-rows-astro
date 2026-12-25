@@ -1,0 +1,169 @@
+---
+import Layout from "../layouts/EditorialLayout.astro";
+import Hero from "../components/editorial/Hero.astro";
+import FAQ from "../components/editorial/FAQ.astro";
+import TableSection from "../components/editorial/TableSection.astro";
+import InlineLinks from "../components/editorial/InlineLinks.astro";
+import Contact from "../components/Contact.astro";
+import { orgRef } from "../data/entity";
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs: [string, string][] = [
+  [
+    "How many law firms are there?",
+    "There are 154,570 law firms with paid staff in the 2023 Census count. 114,835 of them have fewer than 5 staff and 1,154 have 100 or more. Lawyers with no employees are not in this number."
+  ],
+  [
+    "How many restaurants are there?",
+    "Census counted 457,827 restaurant companies with paid staff in 2023 and they ran 618,476 locations. The group covers full service, fast food, snack and coffee places. Bars are counted apart, with 39,560 companies."
+  ],
+  [
+    "How many doctors are there?",
+    "AAMC counted 1,044,078 active physicians in 2025. Internal medicine is the largest specialty with 131,124. The count leaves out retired doctors and those still in training."
+  ],
+  [
+    "How many construction companies are there?",
+    "There were 795,543 construction companies with paid staff in 2023. Specialty trades such as plumbing and electrical work make up 510,141 of them. Only 9,014 have 100 or more staff."
+  ],
+  [
+    "How many hospitals are there?",
+    "Census counted 3,071 hospital organizations in 2023 and they ran 7,523 locations. General medical and surgical sites make up 5,777 of those locations. One organization can own many hospitals, so use the first number for head office contacts."
+  ],
+  [
+    "How many CEOs are there?",
+    "Chief executives held 291,600 jobs in 2025 and 27 percent were self employed. BLS places some COOs and CFOs in the same group. Many small firms have an owner and no CEO title, so the number of companies is far higher."
+  ]
+];
+
+const datasetSchema = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "B2B Market Size Data: 60 Counts by Industry and Job Title",
+  "description": "How many companies and decision makers are there? 60 sourced counts by job, industry and healthcare field, each with its year and a link to the source.",
+  "url": "https://www.cleanrowsdata.com/b2b-market-size",
+  "dateModified": "2026-12-23",
+  "temporalCoverage": "2023/2026",
+  "isAccessibleForFree": true,
+  "variableMeasured": [
+    "Role or industry",
+    "What is counted",
+    "Figure",
+    "Year",
+    "Source"
+  ],
+  "creator": orgRef
+};
+---
+
+<Layout
+  title="B2B Market Size Data: 60 Counts by Industry and Job Title"
+  description="How many companies and decision makers are there? 60 sourced counts by job, industry and healthcare field, each with its year and a link to the source."
+  label="B2B Market Size"
+  faqs={faqs}
+  extraSchema={[datasetSchema]}
+>
+  <Hero
+    label="B2B Market Size"
+    title="How many companies and decision makers are there? B2B market size data in 60 counts"
+    description="There are 6,437,889 companies with paid staff in the latest Census count. Chief executives hold 291,600 jobs and general managers hold about 3.6 million. The tables below give 60 sourced counts by job, industry and healthcare field. These numbers describe the market and are not the size of any Clean Rows list."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the tables"
+    secondaryHref="#ms-jobs"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{"fileName": "b2b_market_size.csv", "subline": "60 counts · 6 sources", "rows": [{"initials": "60", "title": "60 sourced counts"}, {"initials": "20", "title": "20 rows for each table"}, {"initials": "6", "title": "6 official sources"}], "chips": ["Checked 23 December 2026"]}}
+    strip={[{"strong": "Every figure has a source", "sub": "Each row links to the page the number comes from"}, {"strong": "Year in every row", "sub": "Census, BLS, AAMC, MedPAC, FDIC and USDA"}, {"strong": "Market data only", "sub": "Not the size of any Clean Rows list"}]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="ms-ten">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WORTH QUOTING</p>
+        <h2 id="ms-ten">Ten figures worth quoting</h2>
+      </div>
+      <ol class="ed-checklist">
+        {[["01", "6,437,889 companies have paid staff.", "Census, 2023."], ["02", "89 percent of them have fewer than 20 staff.", "That is 5,750,397 firms. Census, 2023."], ["03", "21,685 companies have 500 or more staff.", "Census, 2023."], ["04", "General and operations managers hold about 3.6 million jobs.", "BLS, 2025."], ["05", "Computer and information systems managers hold 685,800 jobs.", "The group includes CIOs and CTOs. BLS, 2025."], ["06", "795,543 construction companies have paid staff.", "Census, 2023."], ["07", "457,827 restaurant companies run 618,476 locations.", "Census, 2023."], ["08", "154,570 law firms have paid staff and 114,835 of them have fewer than 5.", "Census, 2023."], ["09", "1,044,078 physicians are active.", "AAMC, 2025."], ["10", "3,071 hospital organizations run 7,523 hospital locations.", "Census, 2023."]].map(([no, head, text]) => (<li><span>{no}</span><div><h3>{head}</h3><p><InlineLinks text={text} /></p></div></li>))}
+      </ol>
+    </div>
+  </section>
+  <TableSection {...{"id": "ms-jobs", "kicker": "JOBS BY ROLE", "heading": "How many people hold each job?", "intro": "Use this table when you sell to a role. The last column opens our list page for that role.", "columns": ["Role", "What is counted", "Figure", "Year", "Source", "Our list page"], "rows": [["General and operations managers", "Jobs", "3,599,000", "2025", "[BLS top executives](https://www.bls.gov/ooh/management/top-executives.htm)", "[General managers list](/lists/general-managers-email-list)"], ["Software developers", "Jobs", "1,717,800", "2025", "[BLS software developers](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)", "[Software engineers list](/lists/software-engineers-email-list)"], ["Accountants and auditors", "Jobs", "1,595,200", "2025", "[BLS accountants](https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm)", "[Accountants list](/lists/accountants-email-list)"], ["Financial managers", "Jobs", "879,700", "2025", "[BLS financial managers](https://www.bls.gov/ooh/management/financial-managers.htm)", "[CFO list](/lists/cfo-email-list)"], ["Lawyers", "Jobs", "863,700", "2025", "[BLS lawyers](https://www.bls.gov/ooh/legal/lawyers.htm)", "[Law firms list](/lists/law-firms-email-list)"], ["Computer and information systems managers", "Jobs, a group that includes CIOs and CTOs", "685,800", "2025", "[BLS IT managers](https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm)", "[CIO list](/lists/cio-email-list)"], ["Sales managers", "Jobs", "650,100", "2025", "[BLS sales managers](https://www.bls.gov/ooh/management/sales-managers.htm)", "[VP of Sales list](/lists/vp-of-sales-email-list)"], ["Construction managers", "Jobs", "609,100", "2025", "[BLS construction managers](https://www.bls.gov/ooh/management/construction-managers.htm)", "[Construction list](/lists/construction-companies-email-list)"], ["Hairdressers and cosmetologists", "Jobs, hairstylists included", "595,000", "2025", "[BLS cosmetologists](https://www.bls.gov/ooh/personal-care-and-service/barbers-hairstylists-and-cosmetologists.htm)", "[Cosmetologists list](/lists/cosmetologists-email-list)"], ["Buyers and purchasing agents", "Jobs", "516,100", "2025", "[BLS purchasing jobs](https://www.bls.gov/ooh/business-and-financial/purchasing-managers-buyers-and-purchasing-agents.htm)", "[Purchasing directors list](/lists/purchasing-directors-email-list)"], ["Plumbers, pipefitters and steamfitters", "Jobs", "510,600", "2025", "[BLS plumbers](https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm)", "[Plumbers list](/lists/plumbers-email-list)"], ["Property and community association managers", "Jobs", "460,400", "2025", "[BLS property managers](https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm)", "[Property managers list](/lists/property-managers-email-list)"], ["Real estate sales agents", "Jobs", "427,000", "2025", "[BLS real estate agents](https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm)", "[Real estate agents list](/lists/real-estate-agents-email-list)"], ["Marketing managers", "Jobs", "421,600", "2025", "[BLS marketing managers](https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm)", "[Marketing directors list](/lists/marketing-director-email-list)"], ["Food service managers", "Jobs", "344,300", "2025", "[BLS food service managers](https://www.bls.gov/ooh/management/food-service-managers.htm)", "[Restaurants list](/lists/restaurant-email-list)"], ["Chief executives", "Jobs, some COOs and CFOs included", "291,600", "2025", "[BLS top executives](https://www.bls.gov/ooh/management/top-executives.htm)", "[CEO list](/lists/ceo-email-list)"], ["Industrial production managers", "Jobs", "252,100", "2025", "[BLS production managers](https://www.bls.gov/ooh/management/industrial-production-managers.htm)", "[Manufacturing list](/lists/manufacturing-email-list)"], ["Human resources managers", "Jobs", "224,900", "2025", "[BLS HR managers](https://www.bls.gov/ooh/management/human-resources-managers.htm)", "[HR directors list](/lists/hr-director-email-list)"], ["Meeting, convention and event planners", "Jobs", "172,100", "2025", "[BLS event planners](https://www.bls.gov/ooh/business-and-financial/meeting-convention-and-event-planners.htm)", "[Event organizers list](/lists/event-organizers-email-list)"], ["Architects", "Jobs", "124,600", "2025", "[BLS architects](https://www.bls.gov/ooh/architecture-and-engineering/architects.htm)", "[Architects list](/lists/architects-email-list)"]], "close": ["Source area: United States. BLS counts jobs, self employed people included."], "tint": false}} />
+  <TableSection {...{"id": "ms-ind", "kicker": "COMPANIES BY INDUSTRY", "heading": "How many companies are there in each industry?", "intro": "Use this table when you sell to a company. Each figure counts whole companies and not branches unless the second column says otherwise.", "columns": ["Industry", "What is counted", "Figure", "Year", "Source", "Our list page"], "rows": [["All industries", "Firms with paid staff", "6,437,889", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Business owners list](/lists/business-owners-email-list)"], ["Farms and ranches", "Farms", "1,865,000", "2025", "[USDA farms report](https://esmis.nal.usda.gov/sites/default/release-files/795776/fnlo0226.txt)", "[Agriculture list](/lists/agriculture-email-list)"], ["Construction", "Firms with paid staff", "795,543", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Construction list](/lists/construction-companies-email-list)"], ["Retail", "Firms with paid staff", "641,438", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Retail list](/lists/retail-email-list)"], ["Restaurants and other eating places", "Firms with paid staff", "457,827", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Restaurants list](/lists/restaurant-email-list)"], ["Manufacturing", "Firms with paid staff", "236,707", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Manufacturing list](/lists/manufacturing-email-list)"], ["Law firms", "Firms with paid staff", "154,570", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Law firms list](/lists/law-firms-email-list)"], ["Real estate brokerages", "Firms with paid staff", "149,281", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Real estate agents list](/lists/real-estate-agents-email-list)"], ["Plumbing, heating and cooling contractors", "Firms with paid staff", "108,481", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Plumbers list](/lists/plumbers-email-list)"], ["Beauty salons", "Firms with paid staff", "73,853", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Cosmetologists list](/lists/cosmetologists-email-list)"], ["Investment and securities firms", "Firms with paid staff", "71,028", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Investors list](/lists/investor-email-list)"], ["Property management companies", "Firms with paid staff", "56,499", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Property managers list](/lists/property-managers-email-list)"], ["CPA firms", "Firms with paid staff", "50,134", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Accountants list](/lists/accountants-email-list)"], ["Hotels and motels, casino hotels left out", "Firms with paid staff", "44,704", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Hotels list](/lists/hotel-email-list)"], ["Food manufacturers", "Firms with paid staff", "26,064", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Food and beverage list](/lists/food-and-beverage-email-list)"], ["Architecture firms", "Firms with paid staff", "21,323", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Architects list](/lists/architects-email-list)"], ["Wineries", "Firms with paid staff", "4,325", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Wine industry list](/lists/wine-industry-email-list)"], ["Banks and savings institutions", "FDIC insured institutions", "4,205", "September 2026", "[FDIC quarterly profile](https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf)", "[Banking list](/lists/banking-email-list)"], ["Mining companies, oil and gas left out", "Firms with paid staff", "3,520", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Mining list](/lists/mining-industry-email-list)"], ["Air transportation companies", "Firms with paid staff", "2,693", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Aviation list](/lists/aviation-industry-email-list)"]], "close": ["Source area: United States. Census counts firms with at least one paid employee. Farms come from USDA because Census leaves farms out of this file.", "To see where these companies are, open [businesses by state and industry](/businesses-by-industry-and-state)."], "tint": true}} />
+  <TableSection {...{"id": "ms-hc", "kicker": "HEALTHCARE", "heading": "How many healthcare providers are there?", "intro": "Healthcare mixes people, practices and facilities. The second column tells you which one a row counts.", "columns": ["Role or facility", "What is counted", "Figure", "Year", "Source", "Our list page"], "rows": [["Physicians, all specialties", "Active physicians", "1,044,078", "2025", "[AAMC physician dashboard](https://www.aamc.org/data-reports/report/us-physician-workforce-data-dashboard)", "[Physicians list](/lists/physicians-email-list)"], ["Medical and health services managers", "Jobs", "640,400", "2025", "[BLS health managers](https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm)", "[Healthcare executives list](/lists/healthcare-executives-email-list)"], ["Physical therapists", "Jobs", "283,700", "2025", "[BLS physical therapists](https://www.bls.gov/ooh/healthcare/physical-therapists.htm)", "[Physical therapists list](/lists/physical-therapists-email-list)"], ["Physician assistants", "Jobs", "168,900", "2025", "[BLS physician assistants](https://www.bls.gov/ooh/healthcare/physician-assistants.htm)", "[Physician assistants list](/lists/physician-assistants-email-list)"], ["Offices of physicians, mental health left out", "Firms with paid staff", "135,141", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Clinics list](/lists/clinics-email-list)"], ["Veterinarians", "Jobs", "91,100", "2025", "[BLS veterinarians](https://www.bls.gov/ooh/healthcare/veterinarians.htm)", "[Veterinarians list](/lists/veterinarians-email-list)"], ["Pediatrics", "Active physicians", "62,767", "2025", "[AAMC physician dashboard](https://www.aamc.org/data-reports/report/us-physician-workforce-data-dashboard)", "[Pediatricians list](/lists/pediatricians-email-list)"], ["Anesthesiology", "Active physicians", "43,664", "2025", "[AAMC physician dashboard](https://www.aamc.org/data-reports/report/us-physician-workforce-data-dashboard)", "[Anesthesiologists list](/lists/anesthesiologists-email-list)"], ["Cardiovascular disease", "Active physicians", "23,072", "2025", "[AAMC physician dashboard](https://www.aamc.org/data-reports/report/us-physician-workforce-data-dashboard)", "[Cardiologists list](/lists/cardiologists-email-list)"], ["Ophthalmology", "Active physicians", "19,978", "2025", "[AAMC physician dashboard](https://www.aamc.org/data-reports/report/us-physician-workforce-data-dashboard)", "[Ophthalmologists list](/lists/ophthalmologists-email-list)"], ["Orthopedic surgery", "Active physicians", "19,116", "2025", "[AAMC physician dashboard](https://www.aamc.org/data-reports/report/us-physician-workforce-data-dashboard)", "[Orthopedic surgeons list](/lists/orthopedic-surgeons-email-list)"], ["Hematology and oncology", "Active physicians", "19,053", "2025", "[AAMC physician dashboard](https://www.aamc.org/data-reports/report/us-physician-workforce-data-dashboard)", "[Oncologists list](/lists/oncologists-email-list)"], ["Neurology", "Active physicians", "14,836", "2025", "[AAMC physician dashboard](https://www.aamc.org/data-reports/report/us-physician-workforce-data-dashboard)", "[Neurologists list](/lists/neurologists-email-list)"], ["Skilled nursing facilities", "Medicare certified facilities", "14,518", "2025", "[MedPAC March 2026 report](https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch7_MedPAC_Report_To_Congress_SEC.pdf)", "[Nursing homes list](/lists/nursing-homes-email-list)"], ["Audiologists", "Jobs", "14,200", "2025", "[BLS audiologists](https://www.bls.gov/ooh/healthcare/audiologists.htm)", "[Audiologists list](/lists/audiologists-email-list)"], ["Dermatology", "Active physicians", "13,739", "2025", "[AAMC physician dashboard](https://www.aamc.org/data-reports/report/us-physician-workforce-data-dashboard)", "[Dermatologists list](/lists/dermatologists-email-list)"], ["Otolaryngology (ENT)", "Active physicians", "10,306", "2025", "[AAMC physician dashboard](https://www.aamc.org/data-reports/report/us-physician-workforce-data-dashboard)", "[ENT specialists list](/lists/ent-specialists-email-list)"], ["Plastic surgery", "Active physicians", "7,710", "2025", "[AAMC physician dashboard](https://www.aamc.org/data-reports/report/us-physician-workforce-data-dashboard)", "[Plastic surgeons list](/lists/plastic-surgeons-email-list)"], ["Ambulatory surgery centers", "Medicare certified centers", "6,436", "2024", "[MedPAC March 2026 report](https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch11_MedPAC_Report_To_Congress_SEC.pdf)", "[Surgery centers list](/lists/ambulatory-surgery-centers-email-list)"], ["Hospital organizations", "Firms with paid staff", "3,071", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)", "[Hospitals list](/lists/hospitals-email-list)"]], "close": ["Source area: United States. AAMC counts physicians, BLS counts jobs, Census counts firms and MedPAC counts facilities. Check the second column before you compare two rows."], "tint": false}} />
+  <section class="ed-section ed-tint" aria-labelledby="ms-how">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">SOURCES</p>
+        <h2 id="ms-how">How each source counts</h2>
+      </div>
+      <div>
+        {[["Jobs: Bureau of Labor Statistics (BLS)", "BLS counts jobs. The totals in these tables include self employed people. Its state and industry tables leave them out, so they are lower. A job is not a person and it is not a contact."], ["Firms and locations: Census Bureau", "A firm is the whole company under common ownership. A location, which Census calls an establishment, is one physical site. The [Census glossary](https://www.census.gov/programs-surveys/susb/about/glossary.html) sets out both. Businesses with no employees are left out."], ["Physicians: Association of American Medical Colleges (AAMC)", "AAMC counts licensed physicians who work more than 20 hours a week. Retired doctors and doctors still in training are left out. The specialty is the main one each physician reports. See the [AAMC methods page](https://www.aamc.org/data-reports/data/us-physician-workforce-data-dashboard-methods)."], ["Facilities and institutions: MedPAC and FDIC", "MedPAC counts facilities certified to treat Medicare patients. FDIC counts insured banks and savings institutions. A facility outside those programs is not in the figure."], ["Farms: Department of Agriculture (USDA)", "A farm is any place that sold $1,000 or more of farm products in the year or normally would have. Many are very small: 48 percent sold less than $10,000 in 2025."]].map(([head, text]) => (<><h3>{head}</h3><p><InlineLinks text={text} /></p></>))}
+      </div>
+    </div>
+  </section>
+  <section class="ed-section" aria-labelledby="ms-diff">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">READ WITH CARE</p>
+        <h2 id="ms-diff">Why can two official numbers differ?</h2>
+      </div>
+      <div>
+        {[["They count different things.", "There are 457,827 restaurant companies and 618,476 restaurant locations. Both are right. One counts owners and the other counts doors."], ["They include different people.", "AAMC lists 19,978 ophthalmologists. BLS shows 9,700 ophthalmologist jobs because it leaves out pediatric ophthalmologists and counts jobs in a different way."], ["They cover different years.", "Census firm data here is for 2023 and BLS job data is for 2025. Read the year column first."], ["Some businesses have no staff.", "The Small Business Administration counted 36,207,130 small businesses for 2022 and 29,811,495 of them had no employees. Census firm tables leave that second group out. See the [SBA report](https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf)."]].map(([head, text]) => (<><h3>{head}</h3><p><InlineLinks text={text} /></p></>))}
+      </div>
+    </div>
+  </section>
+  <section class="ed-section ed-tint" aria-labelledby="ms-brief">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FROM NUMBER TO BRIEF</p>
+        <h2 id="ms-brief">How to turn a market number into a list brief</h2>
+      </div>
+      <ol class="ed-checklist">
+        {[["01", "Pick the right row.", "Use a firm count when you sell to companies. Use a job count when you sell to a person."], ["02", "Cut by size.", "154,570 law firms becomes 7,413 when you ask for 20 or more staff. The [market size calculator](/tools/market-size-calculator) makes this cut for more than 100 industries."], ["03", "Decide contacts per company.", "Two contacts at each of those 7,413 firms gives 14,826 people. Treat that as the ceiling of the market and not as a promise."], ["04", "Write titles, not a department.", "Name the person who signs and one backup title."], ["05", "Send the brief.", "Give us industry, titles, company size, location and exclusions. We build the list fresh to that brief. A finished list costs $199 for 10,000 contacts, paid once. [See pricing](/pricing) or [start with a free sample](/free-sample)."]].map(([no, head, text]) => (<li><span>{no}</span><div><h3>{head}</h3><p><InlineLinks text={text} /></p></div></li>))}
+      </ol>
+    </div>
+  </section>
+  <section class="ed-section" aria-labelledby="ms-cite">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CITE</p>
+        <h2 id="ms-cite">How to cite this page</h2>
+      </div>
+      <div>
+        <p>Copy this line to credit the data. Please link to the page and name the original source of the figure as well.</p>
+        <p><strong id="ms-cite-line">Clean Rows, B2B Market Size Data: 60 counts by industry and job title, checked on 23 December 2026. https://www.cleanrowsdata.com/b2b-market-size</strong></p>
+        <div class="section-cta">
+          <button type="button" class="button cta-secondary" data-copy-cite="ms-cite-line" data-copy-status="ms-cite-status" aria-label="Copy citation line">Copy citation</button>
+          <span id="ms-cite-status" role="status" aria-live="polite" class="ed-note"></span>
+        </div>
+        <p><strong>Date checked:</strong> 23 December 2026</p>
+      </div>
+    </div>
+  </section>
+  <FAQ tint title="Questions and answers" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="ms-rel">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">KEEP READING</p>
+          <h2 id="ms-rel">Related pages</h2>
+        </div>
+      </div>
+      <div class="ed-related-grid">
+        <a href="/b2b-data-pricing"><span aria-hidden="true">↗</span><h3>B2B data pricing index</h3><p>Entry price, billing and credits of 47 providers.</p></a>
+        <a href="/businesses-by-industry-and-state"><span aria-hidden="true">↗</span><h3>Businesses by industry and state</h3><p>Firms and locations for every state and 20 industries.</p></a>
+        <a href="/lists/by-industry"><span aria-hidden="true">↗</span><h3>Email lists by industry</h3><p>Pick the industry you sell to.</p></a>
+        <a href="/lists/by-job-title"><span aria-hidden="true">↗</span><h3>Email lists by job title</h3><p>Pick the role you want to reach.</p></a>
+        <a href="/data-sources"><span aria-hidden="true">↗</span><h3>Where our data comes from</h3><p>The public B2B sources behind every list.</p></a>
+        <a href="/b2b-contact-database"><span aria-hidden="true">↗</span><h3>B2B contact database</h3><p>Database providers compared with one time lists.</p></a>
+      </div>
+    </div>
+  </section>
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

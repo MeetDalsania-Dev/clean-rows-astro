@@ -19,5 +19,14 @@ export default defineMarkdocConfig({
     steps: { render: component('./src/components/blog/Steps.astro') },
     checklist: { render: component('./src/components/blog/Checklist.astro') },
     cta: { render: component('./src/components/blog/Cta.astro') },
+    bars: {
+      render: component('./src/components/blog/Bars.astro'),
+      attributes: {
+        title: { type: String, required: true },
+        note: { type: String, required: true },
+        max: { type: Number, required: true },
+        rows: { type: Array, required: true },
+      },
+    },
   },
 });

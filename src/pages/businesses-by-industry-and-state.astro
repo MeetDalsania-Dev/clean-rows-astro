@@ -1,0 +1,179 @@
+---
+import Layout from "../layouts/EditorialLayout.astro";
+import Hero from "../components/editorial/Hero.astro";
+import FAQ from "../components/editorial/FAQ.astro";
+import TableSection from "../components/editorial/TableSection.astro";
+import InlineLinks from "../components/editorial/InlineLinks.astro";
+import Contact from "../components/Contact.astro";
+import { orgRef } from "../data/entity";
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs: [string, string][] = [
+  [
+    "Which state has the most businesses?",
+    "California has the most with 850,048 firms and 1,029,689 locations in 2023. By locations Texas is second with 670,878. By firms Florida is second with 534,300 and Texas is third with 510,455."
+  ],
+  [
+    "Which state has the most businesses per person?",
+    "Wyoming has 40.8 business locations for every 1,000 residents. Montana follows with 37.6. West Virginia has the lowest rate of all states with 20.2. We divided the 2023 locations by the 2023 population estimate."
+  ],
+  [
+    "Which industry has the most businesses?",
+    "By firms it is professional, scientific and technical services with 885,217. By locations it is retail with 1,043,373, just ahead of health care and social assistance with 1,003,398. Both are 2023 Census counts for whole sectors."
+  ],
+  [
+    "How many businesses have fewer than 20 employees?",
+    "There were 5,750,397 firms with fewer than 20 employees in 2023. That is 89 percent of all firms with paid staff. They had 22,093,104 employees, which is 16 percent of the total."
+  ],
+  [
+    "Why do the state firm counts add up to more than the national total?",
+    "The 51 rows add up to 6,652,068 firms and the national count is 6,437,889. A company with staff in several states is counted once in each state. The location counts do add up to the national total."
+  ],
+  [
+    "Is there newer data than 2023?",
+    "Not for firms by state and size. The Bureau of Labor Statistics publishes [newer location counts](https://www.bls.gov/charts/county-employment-and-wages/percent-change-est-by-state.htm) by state but it counts in another way, so the two sources should not be mixed in one table."
+  ]
+];
+
+const datasetSchema = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Number of Businesses by State and Industry, 2023",
+  "description": "How many businesses are in each state? Firms and locations for all 50 states and DC, 20 industries with their top five states and six company size bands.",
+  "url": "https://www.cleanrowsdata.com/businesses-by-industry-and-state",
+  "dateModified": "2026-12-23",
+  "temporalCoverage": "2023",
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "isAccessibleForFree": true,
+  "isBasedOn": [
+    "https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html",
+    "https://www.census.gov/data/tables/2022/econ/susb/2022-susb-annual.html",
+    "https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html"
+  ],
+  "variableMeasured": [
+    "Firms with paid staff",
+    "Business locations",
+    "Locations per 1,000 residents",
+    "Change in locations since 2022",
+    "Firms by company size"
+  ],
+  "creator": orgRef
+};
+---
+
+<Layout
+  title="Number of Businesses by State and Industry: 2023 Census Data"
+  description="How many businesses are in each state? Firms and locations for all 50 states and DC, 20 industries with their top five states and six company size bands."
+  label="Businesses by State"
+  faqs={faqs}
+  extraSchema={[datasetSchema]}
+>
+  <Hero
+    label="Businesses by State"
+    title="Number of businesses by state and industry"
+    description="California has the most business locations with 1,029,689. Texas follows with 670,878 and Florida with 645,575. In total, 6,437,889 firms with paid staff run 8,361,342 locations. These 2023 counts were released by the Census Bureau in December 2026. The tables below cover every state, 20 industries and six company sizes."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See the tables"
+    secondaryHref="#bs-state"
+    proof="10,000 contacts for $199. One time. No seats."
+    filePanel={{"fileName": "businesses_by_state_2023.csv", "subline": "51 state rows · 20 industries", "rows": [{"initials": "51", "title": "51 state rows"}, {"initials": "20", "title": "20 industries"}, {"initials": "6", "title": "6 company size bands"}], "chips": ["Census 2023", "Checked 23 December 2026"]}}
+    strip={[{"strong": "Official counts", "sub": "Census Bureau, Statistics of U.S. Businesses 2023"}, {"strong": "Firms and locations", "sub": "Two counts, because head offices and branches buy in different ways"}, {"strong": "Market data only", "sub": "Not the size of any Clean Rows list"}]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="bs-ten">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WORTH QUOTING</p>
+        <h2 id="bs-ten">Ten figures worth quoting</h2>
+      </div>
+      <ol class="ed-checklist">
+        {[["01", "6,437,889 firms with paid staff run 8,361,342 locations.", "2023."], ["02", "California has 1,029,689 business locations, about one in eight of the total.", "2023."], ["03", "Five states hold 38 percent of all locations.", "They are California, Texas, Florida, New York and Illinois. 2023."], ["04", "Wyoming has the most locations for its population.", "It has 40.8 for every 1,000 residents. The national figure is 24.8. 2023."], ["05", "Vermont has the fewest locations of any state with 20,841.", "2023."], ["06", "89 percent of firms have fewer than 20 staff.", "That is 5,750,397 firms. 2023."], ["07", "21,685 firms have 500 or more staff.", "They are 0.3 percent of firms and run 17 percent of locations. 2023."], ["08", "California ranks first in all 20 industries in Table 2.", "Texas or Florida is second in 19 of them. 2023."], ["09", "The number of locations grew by 62,780 in one year.", "That is 0.8 percent more than in 2022."], ["10", "Texas added 13,516 locations and Missouri lost 2,292.", "These are the largest gain and the largest drop between 2022 and 2023."]].map(([no, head, text]) => (<li><span>{no}</span><div><h3>{head}</h3><p><InlineLinks text={text} /></p></div></li>))}
+      </ol>
+    </div>
+  </section>
+  <TableSection {...{"id": "bs-state", "kicker": "BY STATE", "heading": "How many businesses are in each state?", "intro": "These figures describe the market. They are not the size of any Clean Rows list. The first column to read is locations, because it adds up without double counting. The rate per 1,000 residents shows where businesses are dense and not just where people are.", "columns": ["State", "Firms", "Locations", "Locations per 1,000 residents", "Change in locations since 2022"], "rows": [["Alabama", "78,577", "105,720", "20.7", "up 649"], ["Alaska", "18,131", "22,178", "30.2", "up 96"], ["Arizona", "127,376", "162,845", "21.9", "up 2,988"], ["Arkansas", "53,604", "70,452", "22.9", "up 818"], ["California", "850,048", "1,029,689", "26.3", "up 6,508"], ["Colorado", "150,625", "182,486", "30.9", "up 523"], ["Connecticut", "70,910", "89,234", "24.5", "down 59"], ["Delaware", "24,788", "29,706", "28.7", "up 511"], ["District of Columbia", "19,038", "23,801", "34.9", "down 73"], ["Florida", "534,300", "645,575", "28.2", "up 12,222"], ["Georgia", "205,819", "261,320", "23.6", "up 2,943"], ["Hawaii", "25,954", "32,911", "22.9", "up 48"], ["Idaho", "49,258", "58,100", "29.5", "up 891"], ["Illinois", "257,591", "322,415", "25.5", "up 66"], ["Indiana", "115,370", "155,692", "22.6", "up 1,944"], ["Iowa", "63,704", "83,321", "25.9", "down 239"], ["Kansas", "58,879", "76,139", "25.8", "up 148"], ["Kentucky", "69,233", "94,402", "20.7", "up 853"], ["Louisiana", "83,524", "108,561", "23.6", "up 400"], ["Maine", "35,728", "43,345", "30.9", "up 160"], ["Maryland", "114,115", "142,967", "23.0", "up 486"], ["Massachusetts", "147,936", "183,767", "26.0", "up 848"], ["Michigan", "178,288", "229,564", "22.8", "up 1,694"], ["Minnesota", "121,457", "154,455", "26.8", "up 141"], ["Mississippi", "45,469", "60,465", "20.5", "down 4"], ["Missouri", "115,261", "151,475", "24.4", "down 2,292"], ["Montana", "36,616", "42,566", "37.6", "up 551"], ["Nebraska", "45,247", "56,503", "28.4", "up 184"], ["Nevada", "62,508", "77,297", "24.1", "up 904"], ["New Hampshire", "31,887", "39,298", "28.0", "down 50"], ["New Jersey", "198,822", "237,968", "25.3", "up 469"], ["New Mexico", "35,409", "44,861", "21.2", "up 11"], ["New York", "461,374", "541,313", "27.4", "up 1,042"], ["North Carolina", "200,348", "258,169", "23.7", "up 3,533"], ["North Dakota", "20,371", "25,402", "32.3", "up 304"], ["Ohio", "187,218", "255,049", "21.6", "up 455"], ["Oklahoma", "75,224", "96,402", "23.7", "up 654"], ["Oregon", "99,481", "122,451", "28.8", "up 54"], ["Pennsylvania", "234,465", "307,065", "23.6", "down 620"], ["Rhode Island", "25,065", "29,510", "26.8", "up 20"], ["South Carolina", "95,092", "122,958", "22.8", "up 2,189"], ["South Dakota", "24,039", "29,106", "31.7", "up 249"], ["Tennessee", "109,043", "150,129", "21.0", "up 2,205"], ["Texas", "510,455", "670,878", "21.8", "up 13,516"], ["Utah", "80,692", "95,494", "27.7", "up 1,788"], ["Vermont", "17,880", "20,841", "32.2", "down 27"], ["Virginia", "163,133", "210,842", "24.1", "up 1,598"], ["Washington", "165,412", "202,177", "25.8", "up 172"], ["West Virginia", "25,896", "35,839", "20.2", "up 309"], ["Wisconsin", "110,674", "144,774", "24.4", "up 331"], ["Wyoming", "20,734", "23,865", "40.8", "up 669"], ["Total of the rows", "6,652,068", "8,361,342", "24.8", "up 62,780"], ["National count", "6,437,889", "8,361,342", "24.8", "up 62,780"]], "close": ["Sources: [Census firm tables 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), [Census firm tables 2022](https://www.census.gov/data/tables/2022/econ/susb/2022-susb-annual.html) and [Census state population estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html). The District of Columbia is listed with the states. The locations add up to the national total. The firms do not, because a firm that works in three states is counted once in each of them.", "To order contacts in one of these states, see how an [email list by state](/b2b-data/usa) works."], "tint": false}} />
+  <TableSection {...{"id": "bs-ind", "kicker": "BY INDUSTRY", "heading": "Which states lead in 20 industries?", "intro": "California is first in every row. The order after that changes: New York is second for architects, Colorado is fourth for real estate brokerages and Ohio is fourth for nursing homes.", "columns": ["Industry", "Firms", "Locations", "Top five states by locations", "Our list page"], "rows": [["Construction companies", "795,543", "814,557", "California 86,763, Florida 68,008, Texas 56,287, New York 51,349, Illinois 29,457", "[Construction list](/lists/construction-companies-email-list)"], ["Manufacturers", "236,707", "284,452", "California 35,300, Texas 21,034, Florida 14,341, New York 13,837, Ohio 13,307", "[Manufacturing list](/lists/manufacturing-email-list)"], ["Retailers", "641,438", "1,043,373", "California 106,675, Texas 84,369, Florida 75,988, New York 71,941, Pennsylvania 40,238", "[Retail list](/lists/retail-email-list)"], ["Transportation and warehousing", "234,099", "291,155", "California 39,439, Texas 25,135, Florida 20,621, Illinois 20,586, New York 14,547", "[Transportation list](/lists/transportation-industry-email-list)"], ["Restaurants and other eating places", "457,827", "618,476", "California 79,696, Texas 53,191, New York 44,870, Florida 39,216, Illinois 23,334", "[Restaurant list](/lists/restaurant-email-list)"], ["Hotels and motels", "44,704", "55,895", "California 6,020, Texas 5,643, Florida 3,546, New York 2,362, Georgia 2,157", "[Hotel list](/lists/hotel-email-list)"], ["Law firms", "154,570", "165,491", "California 22,821, Florida 17,261, Texas 13,833, New York 11,745, Illinois 6,918", "[Law firm list](/lists/law-firms-email-list)"], ["Accounting, tax and payroll firms", "120,926", "137,069", "California 18,655, Florida 12,917, Texas 11,224, New York 9,056, Illinois 5,146", "[Accountants list](/lists/accountants-email-list)"], ["Engineering firms", "45,746", "63,233", "California 8,898, Texas 5,772, Florida 5,260, New York 2,486, Colorado 2,375", "[Engineering list](/lists/engineering-email-list)"], ["Architecture firms", "21,323", "22,805", "California 3,723, New York 2,099, Florida 1,741, Texas 1,641, Illinois 944", "[Architects list](/lists/architects-email-list)"], ["Real estate brokerages", "149,281", "163,894", "California 22,558, Florida 21,144, Texas 11,405, Colorado 7,456, North Carolina 6,880", "[Real estate list](/lists/real-estate-agents-email-list)"], ["Insurance agencies and brokerages", "117,921", "133,728", "California 13,919, Texas 12,210, Florida 10,837, New York 6,336, Illinois 5,679", "[Insurance agents list](/lists/insurance-agents-email-list)"], ["Commercial banks", "4,028", "82,989", "California 7,361, Texas 6,553, Florida 4,896, New York 4,087, Illinois 3,843", "[Banking list](/lists/banking-email-list)"], ["Physician offices", "135,141", "204,617", "California 29,615, Texas 21,500, Florida 19,994, New York 12,412, Pennsylvania 7,854", "[Clinics list](/lists/clinics-email-list)"], ["Dental offices", "119,138", "135,665", "California 22,757, Texas 11,902, Florida 9,039, New York 8,001, Illinois 5,781", "[Dentists list](/lists/dentists-email-list)"], ["Veterinary practices", "26,060", "34,296", "California 3,467, Texas 2,816, Florida 2,585, New York 1,484, Pennsylvania 1,270", "[Veterinarians list](/lists/veterinarians-email-list)"], ["Nursing homes", "10,890", "18,126", "California 1,955, Texas 1,546, Florida 1,052, Ohio 961, Illinois 793", "[Nursing homes list](/lists/nursing-homes-email-list)"], ["Auto repair shops", "148,835", "169,572", "California 19,778, Texas 13,817, Florida 11,099, New York 9,335, Pennsylvania 7,585", "[Auto repair list](/lists/auto-repair-shop-email-list)"], ["Plumbing, heating and cooling contractors", "108,481", "111,207", "California 11,686, Florida 9,353, Texas 8,966, New York 7,061, Pennsylvania 4,154", "[Plumbers list](/lists/plumbers-email-list)"], ["Beauty salons", "73,853", "84,176", "California 8,733, Florida 7,534, New York 7,124, Texas 5,740, Pennsylvania 4,846", "[Cosmetologists list](/lists/cosmetologists-email-list)"]], "close": ["Source: Census Bureau, Statistics of U.S. Businesses, 2023. States are ranked by locations. Banks show many locations for few firms because each branch counts. Physician offices leave out offices for mental health only. The groups are Census industry classes."], "tint": true}} />
+  <TableSection {...{"id": "bs-size", "kicker": "BY COMPANY SIZE", "heading": "How large are these companies?", "intro": "Most firms are tiny and most jobs are at large ones. Fewer than 22,000 firms employ more than half of all staff.", "columns": ["Paid staff in the whole company", "Firms", "Share of firms (percent)", "Locations", "Share of locations (percent)", "Employees", "Share of employees (percent)"], "rows": [["Fewer than 5", "4,054,568", "63.0", "4,062,256", "48.6", "6,341,503", "4.5"], ["5 to 9", "1,031,237", "16.0", "1,045,491", "12.5", "6,796,728", "4.9"], ["10 to 19", "664,592", "10.3", "700,697", "8.4", "8,954,873", "6.4"], ["20 to 99", "570,276", "8.9", "756,706", "9.1", "22,347,199", "16.0"], ["100 to 499", "95,531", "1.5", "389,827", "4.7", "18,705,241", "13.4"], ["500 or more", "21,685", "0.3", "1,406,365", "16.8", "76,686,198", "54.8"], ["All firms", "6,437,889", "100", "8,361,342", "100", "139,831,742", "100"]], "close": ["Source: Census Bureau, Statistics of U.S. Businesses, 2023. The size is the size of the whole company. A small branch of a large chain is in the 500 or more row. Shares are our calculation and may not add up to exactly 100."], "tint": false}} />
+  <TableSection {...{"id": "bs-change", "kicker": "ONE YEAR", "heading": "What changed since 2022?", "intro": "", "columns": ["What is counted", "2022", "2023", "Change", "Change in percent"], "rows": [["Firms with paid staff", "6,395,635", "6,437,889", "up 42,254", "0.7 percent"], ["Business locations", "8,298,562", "8,361,342", "up 62,780", "0.8 percent"], ["Paid employees", "135,748,407", "139,831,742", "up 4,083,335", "3.0 percent"]], "close": ["We opened both years. Locations rose in 43 of the 51 rows. Texas added 13,516, Florida 12,222 and California 6,508. The largest drops were in Missouri with 2,292 and in Pennsylvania with 620. Read small changes with care. Census adds a little noise to protect single businesses and it updates its records between years."], "tint": true}} />
+  <section class="ed-section" aria-labelledby="bs-words">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">TWO WORDS</p>
+        <h2 id="bs-words">Firm or location: what is the difference?</h2>
+      </div>
+      <div>
+        {[["Firm", "A firm is one company under common ownership or control. A coffee chain with 40 shops in one state is one firm in that state."], ["Location", "A location is one physical place where work is done. Census calls it an establishment. The same coffee chain has 40 locations."], ["Which one should you use?", "Use firms when the head office signs. Use locations when each branch, shop or office can buy for itself. The [Census glossary](https://www.census.gov/programs-surveys/susb/about/glossary.html) has both definitions in full."]].map(([head, text]) => (<><h3>{head}</h3><p><InlineLinks text={text} /></p></>))}
+      </div>
+    </div>
+  </section>
+  <section class="ed-section ed-tint" aria-labelledby="bs-how">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">METHOD</p>
+        <h2 id="bs-how">How the Census Bureau counts</h2>
+      </div>
+      <div>
+        {[["Paid staff only", "A business is counted when it had employees at any time in the year. People who work alone are left out. For all small businesses including those without staff, see our [B2B market size data](/b2b-market-size)."], ["What is left out", "Farms, railroads, private households and most government offices are outside this count. That is why agriculture is not in Table 2. Details are in the [Census methodology](https://www.census.gov/programs-surveys/susb/technical-documentation/methodology.html)."], ["How size is set", "Size bands follow the number of employees in the pay period that includes 12 March."], ["Why 2023?", "This is the newest year that Census has published for firms by state and size. The file came out in December 2026."]].map(([head, text]) => (<><h3>{head}</h3><p><InlineLinks text={text} /></p></>))}
+      </div>
+    </div>
+  </section>
+  <section class="ed-section" aria-labelledby="bs-use">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">FROM COUNT TO BRIEF</p>
+        <h2 id="bs-use">How to use a state count in a list brief</h2>
+      </div>
+      <ol class="ed-checklist">
+        {[["01", "Start with the state and the industry.", "Dental offices in Texas have 11,902 locations. That is the market before any other filter."], ["02", "Choose firms or locations.", "Ask for one contact per firm when the owner decides. Ask for one per location when you sell to branch managers."], ["03", "Cut by company size.", "More than six in ten firms have fewer than 5 staff. Leave them out if your product needs a team. The [market size calculator](/tools/market-size-calculator) shows each size for more than 100 industries."], ["04", "Send the brief.", "Give us industry, state, size and job titles. We build the list fresh to that brief. A finished list costs $199 for 10,000 contacts, paid once. [See pricing](/pricing) or [start with a free sample](/free-sample)."]].map(([no, head, text]) => (<li><span>{no}</span><div><h3>{head}</h3><p><InlineLinks text={text} /></p></div></li>))}
+      </ol>
+    </div>
+  </section>
+  <section class="ed-section ed-tint" aria-labelledby="bs-cite">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">CITE</p>
+        <h2 id="bs-cite">How to cite this page</h2>
+      </div>
+      <div>
+        <p>Copy this line to credit the data. Please link to the page and name the original source of the figure as well.</p>
+        <p><strong id="bs-cite-line">Clean Rows, Number of Businesses by State and Industry, based on Census Bureau data for 2023, checked on 23 December 2026. https://www.cleanrowsdata.com/businesses-by-industry-and-state</strong></p>
+        <div class="section-cta">
+          <button type="button" class="button cta-secondary" data-copy-cite="bs-cite-line" data-copy-status="bs-cite-status" aria-label="Copy citation line">Copy citation</button>
+          <span id="bs-cite-status" role="status" aria-live="polite" class="ed-note"></span>
+        </div>
+        <p><strong>Date checked:</strong> 23 December 2026</p>
+      </div>
+    </div>
+  </section>
+  <FAQ title="Questions and answers" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="bs-rel">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">KEEP READING</p>
+          <h2 id="bs-rel">Related pages</h2>
+        </div>
+      </div>
+      <div class="ed-related-grid">
+        <a href="/b2b-market-size"><span aria-hidden="true">↗</span><h3>How many companies and decision makers are there?</h3><p>60 counts by industry and job title.</p></a>
+        <a href="/lists/by-industry"><span aria-hidden="true">↗</span><h3>Email lists by industry</h3><p>Pick the industry you sell to.</p></a>
+        <a href="/b2b-data-pricing"><span aria-hidden="true">↗</span><h3>B2B data pricing index</h3><p>Entry price, billing and credits of 47 providers.</p></a>
+        <a href="/data-sources"><span aria-hidden="true">↗</span><h3>Where our data comes from</h3><p>The public B2B sources behind every list.</p></a>
+        <a href="/lists/business-owners-email-list"><span aria-hidden="true">↗</span><h3>Business owners email list</h3><p>Reach the owners of smaller companies.</p></a>
+        <a href="/tools/icp-brief-builder"><span aria-hidden="true">↗</span><h3>Free ICP builder</h3><p>Ten questions and a one page brief.</p></a>
+      </div>
+    </div>
+  </section>
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

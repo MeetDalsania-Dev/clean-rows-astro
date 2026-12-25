@@ -5,9 +5,11 @@ import Layout from "../../layouts/EditorialLayout.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["How many beauty salons are in New Jersey?", "New Jersey had 3,727 beauty salons with paid staff in 2023. 3,594 companies own them, so almost every owner has a single salon in the state. Write to the owner by name."],
   [
     "What is a cosmetologists email list?",
     "A cosmetologists email list is a file of salon owners, salon managers and cosmetologists with names, exact titles, verified work emails and business details. Beauty brands, software companies and educators use it for outreach. Clean Rows builds each list fresh to the roles and salon types you choose.",
@@ -230,7 +232,9 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cos-for">
+  <TableSection tint {...{"id": "cos-states", "kicker": "SALONS BY STATE", "heading": "Beauty salons by state and per resident", "intro": "Salon density tells you more than the plain count. A brand that sends reps can plan shorter routes in dense states. We quote the salon market and not a number of salons that you would receive.", "columns": ["State", "Firms", "Locations", "Locations per 100,000 residents"], "rows": [["California", "7,926", "8,733", "22.3"], ["Florida", "6,842", "7,534", "32.9"], ["New York", "6,892", "7,124", "36.0"], ["Texas", "4,852", "5,740", "18.7"], ["Pennsylvania", "4,164", "4,846", "37.2"], ["New Jersey", "3,594", "3,727", "39.7"], ["Illinois", "2,975", "3,346", "26.5"], ["Ohio", "2,081", "2,718", "23.0"], ["Virginia", "2,300", "2,602", "29.8"], ["Massachusetts", "2,411", "2,569", "36.3"]], "close": ["New Jersey has 40 salons for every 100,000 residents, more than any other state and twice as many as Texas with 19.", "The numbers are for 2023 and stand in the [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) and the [Census population estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html). Nail salons and barbershops are separate groups. Stylists who rent a chair are not employees and do not count. Salon totals for all states: [open the state data](/businesses-by-industry-and-state)."]}} />
+
+  <section class="ed-section" aria-labelledby="cos-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -244,7 +248,7 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cos-filters">
+  <section class="ed-section ed-tint" aria-labelledby="cos-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -273,7 +277,7 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cos-built">
+  <section class="ed-section" aria-labelledby="cos-built">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">HOW IT IS BUILT</p>
@@ -290,7 +294,7 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" id="packages" aria-labelledby="cos-pricing">
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="cos-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -322,7 +326,7 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cos-prebuilt">
+  <section class="ed-section" aria-labelledby="cos-prebuilt">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -355,7 +359,7 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cos-buyers">
+  <section class="ed-section ed-tint" aria-labelledby="cos-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -391,7 +395,7 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cos-sources">
+  <section class="ed-section" aria-labelledby="cos-sources">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
@@ -404,9 +408,9 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
     </div>
   </section>
 
-  <FAQ title="Cosmetologists email list FAQ" items={faqs} />
+  <FAQ tint title="Cosmetologists email list FAQ" items={faqs} />
 
-  <section class="ed-section ed-tint" aria-labelledby="cos-close">
+  <section class="ed-section" aria-labelledby="cos-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>

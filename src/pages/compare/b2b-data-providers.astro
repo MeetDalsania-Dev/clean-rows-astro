@@ -11,6 +11,22 @@ import TableSection from "../../components/editorial/TableSection.astro";
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs = [
   [
+    "When should a small business not buy B2B data?",
+    "Skip it if you sell to a few dozen companies you can name. Look those people up by hand and spend the money on the offer. Data starts to pay when you need more contacts than you can find in a day.",
+  ],
+  [
+    "What does B2B data cost a small business for a year?",
+    "It runs from $0 to a few thousand dollars. A free plan covers a few lookups, one [Apollo Basic](https://www.apollo.io/pricing) seat costs $588 for a year and [ZoomInfo](https://www.zoominfo.com/pricing) starts at $3K (checked December 2026). One Clean Rows list costs $199.",
+  ],
+  [
+    "Which B2B database should I use for email marketing?",
+    "It depends on what you send. For cold sales email use a database such as Apollo or UpLead or order one list built to your ICP from Clean Rows. For a newsletter do not use bought data. Google tells senders [not to purchase email addresses](https://support.google.com/mail/answer/81126) and to write only to people who signed up.",
+  ],
+  [
+    "Which B2B data provider has no yearly contract?",
+    "On the pricing pages we read in December 2026, [Apollo](https://www.apollo.io/pricing), [Lusha](https://www.lusha.com/pricing) and [UpLead](https://www.uplead.com/pricing/) all sell a plan with monthly billing. [Bookyourdata](https://www.bookyourdata.com/pricing) sells credits that never expire. Clean Rows sells one list at a time and nothing renews.",
+  ],
+  [
     "How do I compare the data quality of B2B data providers?",
     "Give each one the same 50 companies and the same job title. Check how many contacts still work there and how many emails pass a verification tool. Your own market matters more than any number on a sales page.",
   ],
@@ -40,7 +56,7 @@ const faqs = [
   ],
   [
     "Is there a free B2B contact database?",
-    "Several providers publish a free plan with a small monthly allowance, including Apollo, Lusha and People Data Labs. Free plans suit testing and single lookups more than a full campaign. Clean Rows offers a free sample built to your brief instead.",
+    "Yes, with small limits. Apollo lists [900 free credits](https://www.apollo.io/pricing) and Lusha lists [40 a month](https://www.lusha.com/pricing/). People Data Labs has a free plan for developers, but [contact data is not included](https://www.peopledatalabs.com/pricing/person) in it (checked December 2026).",
   ],
   [
     "How much does B2B data cost?",
@@ -97,7 +113,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     label="B2B data providers"
     title="B2B data providers compared: 8 options by price model"
     accent="Databases, lookup tools, APIs and delivered lists"
-    description="The B2B data providers that suit a small business depend on how often you need contacts. Apollo and Lusha have free plans for a few lookups. UpLead publishes monthly plans for teams that build lists themselves. Clean Rows suits one campaign at a time because you pay per list: 10,000 contacts for $199, paid once."
+    description="Four B2B data providers to compare first for a small business are Clean Rows for one finished list, Apollo for daily prospecting, Lusha for single lookups and UpLead for exports you build yourself. [Clean Rows](/pricing) charges $199 for 10,000 contacts, paid once. [Apollo](https://www.apollo.io/pricing) and [Lusha](https://www.lusha.com/pricing/) have a free plan. [UpLead](https://www.uplead.com/pricing/) costs $99 a month on monthly billing (checked December 2026)."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -120,7 +136,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     ]}
   />
 
-  <TableSection {...{"id": "bdp-small", "kicker": "FOR SMALL TEAMS", "heading": "B2B data providers for a small business", "intro": "Start from the job you need done. Each provider here has a way to test before you pay.", "columns": ["What you need", "Provider", "Kind", "How to test it"], "rows": [["One list for one campaign", "Clean Rows", "List building service", "Free sample built to your brief"], ["Daily prospecting in one tool", "Apollo", "Database platform with outreach tools", "Free plan"], ["A few single lookups", "Lusha", "Lookup tool with a database", "Free plan, 40 credits a month"], ["Building lists yourself", "UpLead", "Database platform", "7 day trial with 5 credits"]], "close": ["Plans checked December 2026. Prices for all eight providers are in the table further down. New to buying data? Read [where to buy B2B leads](/blog/where-to-buy-b2b-leads)."]}} />
+  <TableSection {...{"id": "bdp-small", "kicker": "FOR SMALL TEAMS", "heading": "B2B data providers for a small business", "intro": "Start from the job you need done. Then compare the first published price and the way to test it.", "columns": ["What you need", "Provider", "First published price", "How to test it"], "rows": [["One finished list for one campaign", "Clean Rows", "[10,000 contacts for $199, paid once](/pricing)", "Free sample built to your brief"], ["Daily prospecting and email sequences in one tool", "Apollo", "[Basic $49 a seat a month billed annually](https://www.apollo.io/pricing)", "Free plan with 900 credits"], ["A few single lookups", "Lusha", "[Starter $49.90 a month billed monthly](https://www.lusha.com/pricing)", "Free plan, 40 credits a month"], ["Lists you filter and export yourself", "UpLead", "[Essentials $99 a month billed monthly](https://www.uplead.com/pricing/)", "7 day trial with 5 credits"], ["Contact data inside your own software", "People Data Labs", "[Pro from $98 a month](https://www.peopledatalabs.com/pricing)", "Free plan, contact data hidden"], ["Data and workflows for a larger team", "ZoomInfo", "[From $3K a year](https://www.zoominfo.com/pricing)", "Free trial"]], "close": ["Plans checked December 2026. Prices for all eight providers are in the table further down. New to buying data? Read [where to buy B2B leads](/blog/where-to-buy-b2b-leads)."]}} />
 
   <!-- 1. Four kinds of provider -->
   <section class="ed-section ed-tint" aria-labelledby="bdp-kinds">
@@ -366,6 +382,19 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
   </section>
 
   <!-- 4. Five questions -->
+  <section class="ed-section" aria-labelledby="bdp-free">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">READ THE FREE PLAN</p>
+        <h2 id="bdp-free">What a free plan gives a small business</h2>
+      </div>
+      <div>
+        <p>Free does not always mean contacts. People Data Labs offers up to 100 free records a month, but its page says <a class="ed-inline" href="https://www.peopledatalabs.com/pricing/person" rel="noopener">contact data is not included</a> (checked December 2026).</p>
+        <p>Lusha is the simplest to test. Its free plan has <a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">40 credits a month</a> and an email uses one credit (checked December 2026). That is enough to check your market, not to fill a campaign. For a full audience see <a class="ed-inline" href="/lead-lists">lead lists by role and industry</a>.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="ed-section" aria-labelledby="bdp-choose">
     <div class="ed-wrap">
       <div class="ed-section-head">
@@ -485,6 +514,19 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     title="B2B data providers, answered"
     items={faqs}
   />
+
+  <section class="ed-section" aria-labelledby="bdp-method">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HOW WE COMPARED</p>
+        <h2 id="bdp-method">How we compared these B2B data providers</h2>
+      </div>
+      <div>
+        <p>Clean Rows sells lists, so it is one of the eight providers here. It stands last in the comparison table. For every provider we read its own pricing page in December 2026 and wrote down four things: the first paid plan, how it is billed, the free plan or trial and who does the research.</p>
+        <p>We did not score accuracy and we do not repeat accuracy claims from sales pages. Accuracy depends on your market, so run the check with 50 companies on this page before you pay anyone. The prices of 47 providers stand in the <a class="ed-inline" href="/b2b-data-pricing">pricing index</a>.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="ed-section ed-sources" aria-labelledby="bdp-sources">
     <div class="ed-wrap">

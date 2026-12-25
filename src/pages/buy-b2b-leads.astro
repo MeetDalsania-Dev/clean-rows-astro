@@ -12,6 +12,18 @@ import TableSection from "../components/editorial/TableSection.astro";
 // and ItemList carry all six new role pages plus the existing list rows.
 const faqs = [
   [
+    "Do B2B leads expire after I buy them?",
+    "The file does not expire, but the people in it move. About [20.6 percent of workers](https://www.bls.gov/news.release/tenure.nr0.htm) in the United States had been with their employer for a year or less in January 2026. Use a list within a few weeks and verify it again if you wait.",
+  ],
+  [
+    "Do I pay again when I use the same leads twice?",
+    "No. A Clean Rows list is paid once and there is no fee for each send. You pay again only when you order a new list.",
+  ],
+  [
+    "When should I not buy B2B leads?",
+    "Do not buy a list if you sell to a few dozen companies you can already name. Finding those people by hand is cheaper. A list also cannot help if you have no offer ready to send.",
+  ],
+  [
     "What are B2B email leads?",
     "They are business contacts with a work email that match the kind of company and role you sell to. They have not asked to hear from you. Send short, relevant messages and make it easy to opt out.",
   ],
@@ -116,7 +128,7 @@ const packageRows: [string, string, string, string, string][] = [
     label="Buy B2B leads"
     title="Buy B2B leads"
     accent="built fresh to your ICP"
-    description="To buy B2B leads, choose a seller whose data fits your ICP, then check its sources, record age, email verification and guarantee before you pay. Clean Rows builds [B2B lead lists](https://www.cleanrowsdata.com/) fresh to your ICP: decision makers with exact job titles, verified business emails and company details. When you buy a B2B email list from us, 10,000 contacts cost $199, paid once, delivered as a CSV or Google Sheet in about 2 days."
+    description="To buy B2B leads without a subscription, order a one time list or buy credits that do not expire. Clean Rows builds a list to your ICP: 10,000 contacts for $199, paid once, delivered in about 2 days. [Bookyourdata](https://www.bookyourdata.com/pricing) sells 250 credits for $99 (checked December 2026). A yearly platform makes sense only if your team searches every day."
     cta="Get a free sample"
     href="#contact"
     secondary="See packages"
@@ -140,6 +152,20 @@ const packageRows: [string, string, string, string, string][] = [
   />
 
   <!-- 0. Hub: lists by job title and by industry -->
+  <section class="ed-section ed-tint" aria-labelledby="bl-once">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">PAY ONCE</p>
+        <h2 id="bl-once">Two ways to buy B2B leads with no contract</h2>
+      </div>
+      <div>
+        <p>A one time list is researched for you. You send a brief and receive a file. Clean Rows charges <a class="ed-inline" href="/pricing">$199 for 10,000 contacts</a> and there is nothing to cancel.</p>
+        <p>Pay as you go credits are for people who like to search. Bookyourdata sells <a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">250 credits for $99 and 10,000 for $999</a> and says its credits never expire (checked December 2026). You run the filters and the export.</p>
+        <p>Order close to the day you send. In January 2026 about one in five workers in the United States (<a class="ed-inline" href="https://www.bls.gov/news.release/tenure.nr0.htm" rel="noopener">20.6 percent</a>) had been with their employer for a year or less.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="ed-section" aria-labelledby="bl-hub">
     <div class="ed-wrap">
       <div class="ed-section-head">

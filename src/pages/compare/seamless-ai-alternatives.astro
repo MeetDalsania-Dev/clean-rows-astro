@@ -9,6 +9,14 @@ import TableSection from "../../components/editorial/TableSection.astro";
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs = [
   [
+    "What should I ask Seamless.AI before I agree to a price?",
+    "Ask for the yearly total, the number of credits and the notice period. Its page offers [special pricing for unlimited users and bulk credits](https://seamless.ai/pricing-inquiry) but shows no figure (checked December 2026). Get every number in writing before you sign.",
+  ],
+  [
+    "How do I compare a Seamless.AI quote with a list price?",
+    "Divide the yearly total by the contacts you will use in that year. Do the same for each option. Clean Rows comes to about 2 cents a contact at $199 for 10,000.",
+  ],
+  [
     "Who are the main Seamless.AI competitors?",
     "ZoomInfo, Apollo, Lusha, UpLead and Cognism are the platforms most often compared with Seamless.AI. A list building service such as Clean Rows is an option when you need a finished file and not a search tool.",
   ],
@@ -25,8 +33,8 @@ const faqs = [
     "Seamless.AI offers a free sign up (checked November 2026). Its pricing page gives no price for paid plans. Check the free allowance and the paid terms with the company before you rely on it."
   ],
   [
-    "Which Seamless AI alternative publishes its prices?",
-    "Apollo, UpLead, Lusha and Clean Rows all publish prices on their pricing pages. Cognism prices by quote (checked November 2026). Clean Rows charges per list: 10,000 contacts for $199, one time."
+    "Which Seamless AI alternative has a free plan?",
+    "Apollo and Lusha both have one. Apollo lists [900 free credits](https://www.apollo.io/pricing) and Lusha lists [40 credits a month](https://www.lusha.com/pricing/) (checked December 2026). UpLead has a 7 day trial instead.",
   ],
   [
     "Can I buy contact data without a subscription?",
@@ -65,7 +73,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="Seamless AI alternatives"
     title="Seamless AI alternatives with the price model for each"
-    description="The main Seamless AI alternatives are Apollo, UpLead, Lusha, Cognism and Clean Rows. If you want to know the price before you talk to anyone, Clean Rows publishes it: 10,000 contacts for $199, one time, with the list researched to your ICP."
+    description="Apollo, UpLead, Lusha and Clean Rows publish their prices. [Seamless.AI](https://seamless.ai/pricing-inquiry) asks you to send a pricing inquiry. [Apollo Basic](https://www.apollo.io/pricing) is $49 a seat a month billed annually, [Lusha Starter](https://www.lusha.com/pricing/) is $49.90 a month and [UpLead Essentials](https://www.uplead.com/pricing/) is $99 a month (checked December 2026). Clean Rows charges $199 for 10,000 contacts, paid once."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -87,6 +95,19 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
+
+  <section class="ed-section" aria-labelledby="sa-public">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">PRICES YOU CAN SEE</p>
+        <h2 id="sa-public">Prices you can read before a call</h2>
+      </div>
+      <div>
+        <p>Seamless.AI has a <a class="ed-inline" href="https://seamless.ai/pricing-inquiry" rel="noopener">pricing inquiry form</a> and no plan prices on the page (checked December 2026). That suits a buyer who wants terms for a whole team.</p>
+        <p>Other sellers show the number first. Lusha Starter is <a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">$49.90 a month for 400 credits</a> and UpLead Essentials is <a class="ed-inline" href="https://www.uplead.com/pricing/" rel="noopener">$99 a month for 170 credits</a> (checked December 2026). For one audience, a Clean Rows list costs <a class="ed-inline" href="/pricing">$199 for 10,000 contacts</a>.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="sa-pay">
     <div class="ed-wrap">

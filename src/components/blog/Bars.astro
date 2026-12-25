@@ -1,0 +1,24 @@
+---
+// {% bars %}: the bar chart of the homepage inside a blog post. It uses the funnel-chart styles
+// of site.css as they are. One color, one scale and the number next to every bar.
+interface Props {
+  title: string;
+  note: string;
+  max: number;
+  rows: { label: string; value: number; text: string; href?: string }[];
+}
+const { title, note, max, rows } = Astro.props;
+---
+<figure class="funnel-chart" style="position:static;width:auto;max-width:none;margin:1.8em 0 0;color:#eff7f1">
+  <div style="margin-bottom:22px;font-weight:600;line-height:1.5">{title}</div>
+  {rows.map(({ label, value, text, href }) => (
+    <div class="funnel-stage in-view">
+      <div style="font-size:0.875rem">
+        {href ? <a href={href} rel="noopener" style="color:inherit">{label}</a> : <span>{label}</span>}
+        <strong style="font-size:0.9375rem;color:inherit">{text}</strong>
+      </div>
+      <div class="funnel-track" aria-hidden="true"><i style={`--width:${((value / max) * 100).toFixed(1)}%`}></i></div>
+    </div>
+  ))}
+  <figcaption style="margin-top:22px;font-size:0.8125rem;line-height:1.6;color:#a4c2af">{note}</figcaption>
+</figure>

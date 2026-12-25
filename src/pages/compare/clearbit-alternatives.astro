@@ -8,6 +8,18 @@ import TableSection from "../../components/editorial/TableSection.astro";
 
 const faqs: [string, string][] = [
   [
+    "How much does it cost to enrich 1,000 records without Clearbit?",
+    "It starts at about $55 a month for work emails. FullEnrich sells [1,000 credits a month for $55](https://fullenrich.com/pricing) and a work email uses one credit (checked December 2026). A mobile number uses 10 credits, so phone data costs far more.",
+  ],
+  [
+    "Should I enrich old records or order a new list?",
+    "Enrich them if they are customers or open deals you need to keep. Order a new list if the old rows are cold and many people have moved. Fixing a stale list can take longer than replacing it.",
+  ],
+  [
+    "Who does not need a Clearbit replacement?",
+    "Teams that only used it to find new prospects. They can order a list for each campaign and skip the enrichment tool. Teams that score website sign ups do need an enrichment tool and Clean Rows cannot fill that gap.",
+  ],
+  [
     "Is Clearbit owned by HubSpot?",
     "Yes. Clearbit’s own pricing page now opens a page that says it has joined HubSpot. If you do not use HubSpot, choose a replacement that connects to the CRM you have.",
   ],
@@ -71,7 +83,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="Clearbit alternatives"
     title="Clearbit alternatives now that Clearbit has joined HubSpot"
-    description="The main Clearbit alternatives are Apollo, Lusha, Hunter, FullEnrich and Clean Rows. Clearbit’s pricing page now opens a page saying it has joined HubSpot. If you need a list for a campaign rather than enrichment, Clean Rows builds it to your ICP: 10,000 contacts for $199, one time."
+    description="What replaces Clearbit depends on the job you used it for. To enrich records you already hold, choose [FullEnrich](https://fullenrich.com/pricing) at $55 a month for 1,000 credits or Clay. To find emails, choose [Hunter](https://hunter.io/pricing) at $49 a month (checked December 2026). To get new contacts, order a list. Clean Rows charges $199 for 10,000 contacts, paid once."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -93,6 +105,19 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
+
+  <section class="ed-section" aria-labelledby="cb-now">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHAT CHANGED</p>
+        <h2 id="cb-now">What you find at Clearbit today and what the new tools charge</h2>
+      </div>
+      <div>
+        <p>The old pricing address now opens a page titled <a class="ed-inline" href="https://clearbit.com/pricing" rel="noopener">Clearbit has joined HubSpot</a> and shows no prices (checked December 2026).</p>
+        <p>FullEnrich charges <a class="ed-inline" href="https://fullenrich.com/pricing" rel="noopener">$55 a month for 1,000 credits</a>. A work email uses 1 credit and a mobile number uses 10 (checked December 2026). For new contacts and no enrichment, a <a class="ed-inline" href="/services/custom-lists">custom B2B list</a> costs $199 for 10,000 contacts.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="cb-pay">
     <div class="ed-wrap">

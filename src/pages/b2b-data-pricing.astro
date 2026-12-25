@@ -19,7 +19,7 @@ const faqs: [string, string][] = [
   ],
   [
     "Why do phone numbers cost more than emails?",
-    "Providers set a higher credit cost for a mobile number. Across the 14 that publish both costs, a phone takes 10 credits for every 1 spent on an email at the median. Check this figure first if your team calls.",
+    "Providers set a higher credit cost for a mobile number. Across the 16 that set a separate phone cost, a phone takes 10 credits for every 1 spent on an email at the median. Check this figure first if your team calls.",
   ],
   [
     "Is a list cheaper than a subscription?",
@@ -46,6 +46,30 @@ const providerLinks: Record<string, string> = {
   Apollo: "/compare/apollo-pricing",
   Lusha: "/compare/lusha-pricing",
   SignalHire: "/compare/signalhire-pricing",
+};
+
+// Credits for one phone number, read on each pricing page on 24 December 2026. No entry means the page shows no figure.
+const phoneCredits: Record<string, string> = {
+  Apollo: "8",
+  Lusha: "5",
+  LeadIQ: "10",
+  Prospeo: "10",
+  Findymail: "10",
+  FullEnrich: "10",
+  Tomba: "5 a lookup, 1 with the company domain",
+  Icypeas: "20",
+  BetterContact: "10",
+  Enrow: "40",
+  LeadMagic: "5",
+  Surfe: "10",
+  AeroLeads: "5 on top of 1 for the contact",
+  Datagma: "30",
+  Persana: "10",
+  "A-Leads": "15",
+  Cognism: "1 per contact",
+  UpLead: "1 per contact",
+  BookYourData: "1 per contact",
+  Datanyze: "1 per contact",
 };
 
 const rows: [string, string, string, string, string, string, string, string, string][] = [
@@ -82,7 +106,7 @@ const rows: [string, string, string, string, string, string, string, string, str
   ["Icypeas", "Basic", "$19 a month, $190 a year", "https://www.icypeas.com/pricing", "Monthly or yearly", "1,000 a month", "not published", "50 free credits", "Dec 2026"],
   ["BetterContact", "Starter", "$15 a month, $150 a year", "https://bettercontact.rocks/pricing/", "Monthly or yearly", "200 a month", "not published", "50 free credits", "Dec 2026"],
   ["Enrow", "Start", "$17 a month", "https://enrow.io/en/pricing", "Monthly", "1,000 a month", "No seat fees", "Free plan, 50 credits a month", "Dec 2026"],
-  ["LeadMagic", "Essential", "$99 a month billed monthly, $990 a year", "https://leadmagic.io/pricing", "Monthly or yearly", "5,000 a month", "1, extra users $20 a month each", "7 day trial for approved workspaces, 250 or 750 credits", "Dec 2026"],
+  ["LeadMagic", "Basic", "$49.99 a month billed monthly, $490 a year", "https://leadmagic.io/pricing", "Monthly or yearly", "2,000 a month, 24,000 a year", "not published", "7 day trial for approved workspaces, 250 or 750 credits", "Dec 2026"],
   ["Surfe", "Essential", "$49 per user a month billed monthly, $39 billed yearly", "https://www.surfe.com/pricing", "Monthly or yearly", "150 work emails and 50 mobile numbers a month", "Priced per user", "Free plan, 20 work emails and 5 mobile numbers a month", "Dec 2026"],
   ["Evaboot", "Entry plan", "$9 a month, $90 a year", "https://evaboot.com/pricing", "Monthly or yearly", "100 a month", "Unlimited", "None shown", "Dec 2026"],
   ["AeroLeads", "Take Off", "$49 a month", "https://aeroleads.com/pricing", "Monthly", "2,000 a month", "not published", "10 free credits", "Dec 2026"],
@@ -112,7 +136,7 @@ const datasetSchema = {
     name: "Clean Rows",
     url: "https://www.cleanrowsdata.com",
   },
-  variableMeasured: ["Provider", "Entry price", "Billing", "Credits", "Seats", "Free option"],
+  variableMeasured: ["Provider", "Entry price", "Billing", "Credits", "Phone cost in credits", "Seats", "Free option"],
 };
 
 const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
@@ -162,9 +186,9 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       </div>
       <ol class="ed-checklist">
         <li><span>01</span><div><h3>42 of 47 providers publish an entry price</h3><p>Four ask you to request a quote: Cognism, Seamless.AI, SalesIntel and Crustdata. LinkedIn Sales Navigator shows no price on its plan comparison page.</p></div></li>
-        <li><span>02</span><div><h3>The median entry price is $49 a month</h3><p>This covers 39 plans priced in dollars. The range runs from $9 at Evaboot to $250 at ZoomInfo, which sells by the year from $3,000. 27 of the 39 start at $50 a month or less.</p></div></li>
+        <li><span>02</span><div><h3>The median entry price is $49 a month</h3><p>This covers 39 plans priced in dollars. The range runs from $9 at Evaboot to $250 at ZoomInfo, which sells by the year from $3,000. 28 of the 39 start at $50 a month or less.</p></div></li>
         <li><span>03</span><div><h3>21 of 47 providers have a free plan</h3><p>Another 9 give free credits once and 12 offer a timed trial. One has a free sign up with no published limits. Four show no free option on the page.</p></div></li>
-        <li><span>04</span><div><h3>A phone number costs 10 times as many credits as an email</h3><p>That is the median of the 14 providers that publish both costs. The lowest is 5 times at Lusha, Tomba and AeroLeads. The highest is 40 times at Enrow.</p></div></li>
+        <li><span>04</span><div><h3>A phone number costs 10 times as many credits as an email</h3><p>That is the median of the 16 providers that set a separate phone cost. The lowest is 5 times at Lusha, Tomba, AeroLeads and LeadMagic. The highest is 40 times at Enrow. The table shows the phone cost of each provider.</p></div></li>
         <li><span>05</span><div><h3>Yearly billing lowers the monthly price by 24 percent</h3><p>That is the median of the 31 providers where both prices are shown. The saving runs from 10 percent at FullEnrich to 52 percent at RocketReach.</p></div></li>
       </ol>
     </div>
@@ -190,6 +214,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
               <th scope="col">Entry price</th>
               <th scope="col">Billing</th>
               <th scope="col">Credits or records</th>
+              <th scope="col">Phone cost in credits</th>
               <th scope="col">Seats</th>
               <th scope="col">Free option</th>
               <th scope="col">Checked</th>
@@ -203,6 +228,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
                 <td data-label="Entry price"><a class="ed-inline" href={url} rel="noopener">{priceText}</a></td>
                 <td data-label="Billing">{billing}</td>
                 <td data-label="Credits or records">{credits}</td>
+                <td data-label="Phone cost in credits">{phoneCredits[provider] ?? "not published"}</td>
                 <td data-label="Seats">{seats}</td>
                 <td data-label="Free option">{freeOpt}</td>
                 <td data-label="Checked">{checked}</td>
@@ -211,6 +237,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
           </tbody>
         </table>
       </div>
+      <p class="ed-note">What does one contact cost on these plans? Read the report <a class="ed-inline" href="/blog/what-b2b-data-costs-2027">What B2B data costs in 2027</a>.</p>
       <p class="ed-note">Clean Rows is not counted in the findings because it is our own service. For reference: 10,000 contacts for $199 or 50,000 for $799, paid once, no seats.</p>
     </div>
   </section>
@@ -292,6 +319,8 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
             <li>Prices stay in the currency shown. The two euro plans are not converted and are left out of the dollar median.</li>
             <li>RocketReach, Anymail Finder and AeroLeads show rupees to visitors in India. The table uses the price shown in the United States.</li>
             <li>Credits are not ranked against each other because one credit buys different things at each provider.</li>
+            <li>The phone cost is the number of credits for one phone number. We read it on the same pricing pages on 24 December 2026. An email costs 1 credit at each of the 16 providers that set a separate phone cost.</li>
+            <li>1 per contact means that one credit opens the whole contact. Not published means that the page shows no phone cost in credits. Some of those plans include phone numbers or sell them apart from credits.</li>
             <li>Every row was checked a second time on 23 December 2026. Every fix is listed in the raw data sheet.</li>
           </ul>
         </div>

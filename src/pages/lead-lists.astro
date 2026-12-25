@@ -9,6 +9,14 @@ import TableSection from "../components/editorial/TableSection.astro";
 
 const faqs: [string, string][] = [
   [
+    "What is not in a Clean Rows lead list?",
+    "It has no intent data, no tech stack data and no personal email addresses. Mobile numbers are added where public sources show one and each one is marked. If you need those extra signals, choose a data platform.",
+  ],
+  [
+    "How soon should I use a lead list after it arrives?",
+    "Use it within a few weeks. In the United States [20.6 percent of workers](https://www.bls.gov/news.release/tenure.nr0.htm) had been with their employer for a year or less in January 2026, so contacts age quickly. Verify the emails again if you wait longer.",
+  ],
+  [
     "How do I create a lead list?",
     "Write down who buys, find companies that match, add the right person at each one and verify the email. Keep one row per person with the same columns. Our guide on [how to create a prospect list](/blog/how-to-create-prospect-list) has a template.",
   ],
@@ -17,8 +25,8 @@ const faqs: [string, string][] = [
     "A lead list is for sales outreach to people you picked by role and company. A mailing list usually means people who signed up or postal addresses for direct mail. Sellers mix the words, so ask what is in the file.",
   ],
   [
-    "What is a lead list?",
-    "A lead list is a file of people who fit your ideal customer profile, with names, titles, work emails and company details for outreach. Clean Rows builds each lead list fresh to the roles, industries and locations you choose.",
+    "Is ordering a lead list cheaper than buying credits?",
+    "For a full list, it can be. Bookyourdata charges [$999 for 10,000 credits](https://www.bookyourdata.com/pricing) (checked December 2026) and Clean Rows charges $199 for 10,000 contacts. Credits suit you better if you want to search and export the same minute.",
   ],
   [
     "How much does a lead list cost?",
@@ -118,6 +126,19 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
       { strong: "CSV or Google Sheet", sub: "Built fresh to your ICP and ready to import" },
     ]}
   />
+
+  <section class="ed-section" aria-labelledby="ll-order">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">BEFORE YOU ORDER</p>
+        <h2 id="ll-order">Order it, then use it soon</h2>
+      </div>
+      <div>
+        <p>You pay once and keep the file. The same number of contacts costs <a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">$999 in credits at Bookyourdata</a> (checked December 2026) and <a class="ed-inline" href="/pricing">$199 at Clean Rows</a>.</p>
+        <p>Order when you are ready to send. In January 2026 about one worker in five in the United States (<a class="ed-inline" href="https://www.bls.gov/news.release/tenure.nr0.htm" rel="noopener">20.6 percent</a>) had been with their employer for a year or less, so every list gets older while it waits.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="ll-fields">
     <div class="ed-wrap">
@@ -258,7 +279,7 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
         <h2 id="ll-built">How each lead list is built</h2>
       </div>
       <ol class="ed-checklist">
-        <li><span>01</span><div><h3>Brief</h3><p>You send roles, seniority, industries, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
+        <li><span>01</span><div><h3>Brief</h3><p>You send roles, seniority, industries, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough. The <a class="ed-inline" href="/tools/icp-brief-builder">ICP builder</a> writes the brief for you in a few minutes.</p></div></li>
         <li><span>02</span><div><h3>Research</h3><p>We research every row fresh from public B2B sources when you order.</p></div></li>
         <li><span>03</span><div><h3>Email verification</h3><p>Each business email passes two verification tools.</p></div></li>
         <li><span>04</span><div><h3>Deduplication</h3><p>Duplicate people and rows are removed.</p></div></li>

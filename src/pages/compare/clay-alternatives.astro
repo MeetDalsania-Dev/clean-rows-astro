@@ -7,6 +7,18 @@ import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
   [
+    "How many data credits come with a Clay plan?",
+    "Launch includes [2,500 data credits a month](https://www.clay.com/pricing) for $185 and Growth includes 6,000 for $495 (checked December 2026). Actions are counted apart from credits. Work out both before you pick a plan.",
+  ],
+  [
+    "Do I need Clay for one campaign?",
+    "Usually not. Clay pays off when the same workflow runs again and again. For one audience, a finished list saves you the setup.",
+  ],
+  [
+    "Which Clay alternative only finds emails?",
+    "Hunter does. It finds and checks email addresses, with [2,000 credits a month for $49](https://hunter.io/pricing) on Starter (checked December 2026). You still need to know which companies and people to look for.",
+  ],
+  [
     "What is the main alternative to Clay?",
     "It depends on the job. Apollo and Lusha are databases with credits, Hunter finds emails and FullEnrich enriches lists you already hold. Clean Rows delivers a finished list built to your ICP.",
   ],
@@ -48,7 +60,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     label="Clay alternatives"
     kicker="Clay alternatives"
     title="Clay alternatives for enrichment, email finding and ready lists"
-    description="The main Clay alternatives are Apollo, Lusha, Hunter, FullEnrich and Clean Rows. Clay is a workflow platform priced in actions and data credits, so the right alternative depends on the job you need done. If you need a list for a campaign rather than a workflow, Clean Rows builds it to your ICP: 10,000 contacts for $199, one time."
+    description="If you do not want to build workflows, replace Clay with a finished list or a simpler tool. Clean Rows builds the list for you: 10,000 contacts for $199, paid once. [Hunter](https://hunter.io/pricing) finds emails from $49 a month with 2,000 credits (checked December 2026). Keep Clay if your team enriches records every week."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -70,6 +82,19 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
+
+  <section class="ed-section" aria-labelledby="clay-alt-meter">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">TWO METERS</p>
+        <h2 id="clay-alt-meter">What Clay counts and what a list costs</h2>
+      </div>
+      <div>
+        <p>Clay meters two things: actions and data credits. Launch costs <a class="ed-inline" href="https://www.clay.com/pricing" rel="noopener">$185 a month for 15,000 actions and 2,500 data credits</a> (checked December 2026). That suits a team with someone to build and watch the workflow.</p>
+        <p>If you only need email addresses, Hunter Starter has <a class="ed-inline" href="https://hunter.io/pricing" rel="noopener">2,000 credits a month for $49</a> (checked December 2026). If you need the people chosen for you too, a <a class="ed-inline" href="/services/custom-lists">custom B2B list</a> costs $199 for 10,000 contacts.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="clay-alt-pay">
     <div class="ed-wrap">

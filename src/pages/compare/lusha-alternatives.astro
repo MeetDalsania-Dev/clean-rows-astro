@@ -9,6 +9,18 @@ import TableSection from "../../components/editorial/TableSection.astro";
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs = [
   [
+    "How many Lusha credits do I need for 10,000 contacts?",
+    "You need 10,000 credits for emails alone, because [each email uses 1 credit](https://www.lusha.com/pricing/) (checked December 2026). Phone numbers use 5 credits each. Premium gives 3,400 credits a month, so the emails would take three months.",
+  ],
+  [
+    "How many people can share one Lusha plan?",
+    "Pro includes [2 seats and Premium includes 5](https://www.lusha.com/pricing/) on its pricing page (checked December 2026). Both can grow to a set limit. Larger teams are asked to talk to sales.",
+  ],
+  [
+    "When should I keep Lusha?",
+    "Keep it if reps look up one person at a time while they browse. The browser extension and free plan suit that job. A delivered list suits a campaign with one clear audience.",
+  ],
+  [
     "Who are the main Lusha competitors?",
     "Apollo, UpLead, Cognism, ZoomInfo and Seamless.AI are the platforms most often compared with Lusha. A list building service such as Clean Rows is an option when you want a finished file instead of a lookup tool.",
   ],
@@ -73,7 +85,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="Lusha alternatives"
     title="Lusha alternatives, including one you pay for per list"
-    description="The main Lusha alternatives are Apollo, UpLead, Cognism, ZoomInfo, Seamless.AI and one time lists from Clean Rows. Choose a platform if reps look up contacts every day. Choose a list if you need a whole audience at once and do not want to spend credits. Clean Rows charges $199 for 10,000 contacts, paid once."
+    description="Use a one time list instead of Lusha when you need a whole audience at once. [Lusha](https://www.lusha.com/pricing/) spends 1 credit on each email, so 10,000 emails need 10,000 credits. Its Premium plan has 3,400 credits a month for $399.90 (checked December 2026). Clean Rows charges $199 for 10,000 contacts. Keep Lusha for single lookups."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -95,6 +107,19 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       { strong: "Ready in about 2 days", sub: "10,000 contacts, delivered as a CSV or Google Sheet" },
     ]}
   />
+
+  <section class="ed-section" aria-labelledby="lu-credits">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">THE CREDIT MATH</p>
+        <h2 id="lu-credits">What 10,000 contacts need in Lusha credits</h2>
+      </div>
+      <div>
+        <p>Lusha counts what you reveal. An email uses <a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">1 credit and a phone number uses 5</a> (checked December 2026).</p>
+        <p>The largest plan with a public price is Premium at <a class="ed-inline" href="https://www.lusha.com/pricing/" rel="noopener">$399.90 a month for 3,400 credits</a>. Three months of it cost $1,199.70 and give 10,200 credits, enough for the emails of 10,000 contacts. The same count on Clean Rows costs <a class="ed-inline" href="/pricing">$199, paid once</a>.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="lu-short">
     <div class="ed-wrap ed-split">

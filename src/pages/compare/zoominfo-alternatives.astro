@@ -9,6 +9,14 @@ import TableSection from "../../components/editorial/TableSection.astro";
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs = [
   [
+    "What does a ZoomInfo record cost after the first year?",
+    "Ask before you sign. Its pricing page says you pay once for each record and that [updates are free for the next 12 months](https://www.zoominfo.com/pricing) (checked December 2026). A Clean Rows list has no yearly charge because it is a file you keep.",
+  ],
+  [
+    "How many one time lists cost the same as ZoomInfo Starter?",
+    "Fifteen. ZoomInfo Starter begins at [$3K a year](https://www.zoominfo.com/pricing) (checked December 2026) and fifteen Clean Rows lists of 10,000 contacts cost $2,985. The platform also includes search and company data, so compare what you would use.",
+  ],
+  [
     "Is UpLead cheaper than ZoomInfo?",
     "They are sold in different ways, so compare a full year. UpLead prints monthly plans with a set number of credits. ZoomInfo sells yearly packages. Work out how many contacts you will export in twelve months and price that number on both.",
   ],
@@ -53,8 +61,8 @@ const faqs = [
     "Yes. Clean Rows delivers a standard CSV or Google Sheet that imports into a CRM or outreach tool. You can keep a platform for outreach and buy the list separately.",
   ],
   [
-    "Is there a ZoomInfo alternative with no subscription?",
-    "Yes. Bookyourdata sells pay as you go credits, Apollo and Lusha offer free plans and Clean Rows sells one time lists (checked December 2026). Clean Rows charges $199 for 10,000 contacts with no renewal.",
+    "Who should keep ZoomInfo?",
+    "Keep it if several reps search every day or if your team works from intent data. A list cannot do either job. Clean Rows fits teams that need a contact file for a set campaign.",
   ],
   [
     "Which free plans can replace ZoomInfo for small needs?",
@@ -95,7 +103,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="ZoomInfo alternatives"
     title="ZoomInfo alternatives, including one you pay for per list"
-    description="ZoomInfo alternatives without a subscription include one time lists from Clean Rows, pay as you go credits from Bookyourdata and the free plans from Apollo and Lusha. Cognism and UpLead are paid platforms. Clean Rows builds each list to your ICP and charges $199 for 10,000 contacts, paid once with no seat and no renewal."
+    description="You can replace ZoomInfo without a subscription in three ways: a one time list, pay as you go credits or a free plan. Clean Rows charges $199 for 10,000 contacts, paid once. [Bookyourdata](https://www.bookyourdata.com/pricing) charges $99 for 250 credits. [ZoomInfo](https://www.zoominfo.com/pricing) starts at $3,000 a year (checked December 2026) and suits larger teams that search every day."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -119,6 +127,19 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
   />
 
   <!-- 1. The short answer -->
+  <section class="ed-section" aria-labelledby="zi-terms">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHAT YOU COMMIT TO</p>
+        <h2 id="zi-terms">What a year of ZoomInfo starts at</h2>
+      </div>
+      <div>
+        <p>ZoomInfo lists Starter <a class="ed-inline" href="https://www.zoominfo.com/pricing" rel="noopener">from $3K a year</a>. You pay once for each record and its updates are free for 12 months (checked December 2026).</p>
+        <p>The routes with no contract start lower. Bookyourdata sells <a class="ed-inline" href="https://www.bookyourdata.com/pricing" rel="noopener">250 credits for $99</a> and its credits never expire (checked December 2026). Clean Rows charges <a class="ed-inline" href="/pricing">$199 for 10,000 contacts</a> built to your brief.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="ed-section ed-tint" aria-labelledby="zi-short">
     <div class="ed-wrap ed-split">
       <div>
