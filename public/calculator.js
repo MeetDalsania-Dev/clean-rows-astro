@@ -55,7 +55,7 @@
       ? 'Confirm your price before comparing costs'
       : 'Estimated difference against the lower comparison estimate';
     $('#savings-period').hidden = custom;
-    const sampleUrl = '/free-sample?volume=' + encodeURIComponent(String(volume));
+    const sampleUrl = '/free-sample?volume=' + encodeURIComponent(String(volume)) + '#contact';
     const quoteLink = $('#custom-quote-link');
     quoteLink.hidden = !custom;
     quoteLink.href = sampleUrl;

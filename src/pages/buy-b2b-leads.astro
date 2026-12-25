@@ -374,11 +374,14 @@ const packageRows: [string, string, string, string, string][] = [
             <p>{leads} contacts</p>
             <p class="ed-plan-rate">{rate}</p>
             <p class="ed-plan-rate">Delivery {delivery.charAt(0).toLowerCase() + delivery.slice(1)}</p>
+            <a class="ed-plan-btn" href="#contact" data-plan={leads.replace(",", "")}>
+              {name === "Enterprise" ? "Request a quote" : `Choose ${name}`} <span aria-hidden="true">↗</span>
+            </a>
           </article>
         ))}
       </div>
       <p class="ed-note">The same standard fields come with every package. If the list misses the agreed brief, we rebuild it free or refund you.</p>
-      <a class="ed-button ed-primary" href="#contact">
+      <a class="ed-button ed-primary" data-plan="10000" href="#contact">
         Order 10,000 B2B leads
         <span aria-hidden="true">↗</span>
       </a>

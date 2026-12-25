@@ -5,7 +5,7 @@ const {
   closing = "Costs you nothing.",
   description = "Send your ICP and get a free sample of real prospects back within 24 hours. Review the LinkedIn profiles, job titles, companies and available contact details. See how the sample fits your campaign before you commit to a larger list.",
   placeholder = "e.g. VP Sales at SaaS companies, 50 to 500 staff. LinkedIn profiles and business emails.",
-  team = "Agency",
+  team = "",
   sampleOnly = false,
   slackEmail = "sales@cleanrowsdata.com",
 } = Astro.props;
@@ -114,13 +114,13 @@ const {
             autocomplete="email"
             required
             pattern="[^@\s]+@[^@\s]+\.[^@\s]+"
-            title="Enter a work email with a domain, such as you@company.com"
+            title="Check the address. It should look like you@company.com."
             placeholder="you@company.com"
           />
         </label>
       </div>
       <label>
-        Your ideal customer profile
+        Who do you want to reach?
         <textarea
           name="icp"
           maxlength="5000"
@@ -153,9 +153,10 @@ const {
         <label>
           Your team
           <select name="type">
+            <option value="">Choose one</option>
             {["Agency", "B2B SaaS", "Enterprise", "Recruitment", "Other"].map(
               (value) => (
-                <option selected={team === value}>{value}</option>
+                <option selected={team === value && value !== "Other"}>{value}</option>
               ),
             )}
           </select>
@@ -242,7 +243,7 @@ const {
     overflow: clip;
   }
   #lead-form [hidden] { display: none !important; }
-  #lead-form { scroll-margin-top: 110px; }
+  #lead-form { scroll-margin-top: 12px; }
   #lead-form .form-title { gap: 12px; margin-bottom: 22px; }
   #lead-form .form-title h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.3; }
   #lead-form .form-progress {

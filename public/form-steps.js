@@ -50,16 +50,17 @@
     if (field.validity.valueMissing) {
       if (field.name === 'name') return 'Enter your name.';
       if (field.name === 'email') return 'Enter your work email address.';
+      if (field.name === 'leads') return 'Enter how many leads you need, such as 2,500.';
       if (field.name === 'icp') return 'Describe the roles, industries and locations you want.';
       return field.validationMessage || 'Complete this required field.';
     }
     if (field.name === 'email') {
       if (!field.checkValidity()) {
-        return 'Enter a valid work email with a domain, such as you@company.com.';
+        return 'Check the address. It should look like you@company.com.';
       }
       const volume = (form.querySelector('[name="volume"]')?.value || '100').trim();
       if (volume === '100' && window.CleanRowsIsPersonalEmail?.(field.value)) {
-        return 'The free sample needs a work email, such as you@yourcompany.com.';
+        return 'The free sample goes to work email addresses, such as you@yourcompany.com. Only have a personal address? Choose a package on the pricing page or write to sales@cleanrowsdata.com.';
       }
     }
     if (!field.checkValidity()) {
@@ -163,4 +164,34 @@
   progress.hidden = false;
   show(1, false);
   window.CleanRowsFormSteps = { show, validate, clearErrors: clearAllErrors };
+
+  // Every button that leads to the form brings the form itself into view, not the text above it.
+  // The heading takes the focus: the next Tab is the first field and no phone keyboard opens.
+  const heading = form.querySelector('#request-heading');
+  function bringIntoView(behavior) {
+    document.documentElement.classList.add('cv-off');
+    form.scrollIntoView({ block: 'start', behavior });
+    if (!heading) return;
+    heading.tabIndex = -1;
+    heading.focus({ preventScroll: true });
+  }
+  const leadsToForm = (url) => url.origin === location.origin && url.pathname === location.pathname && /^#(contact|lead-form)$/.test(url.hash);
+  // The plan and sample handlers sit on the links themselves, so the choice is already filled in here.
+  document.addEventListener('click', event => {
+    const link = event.target.closest && event.target.closest('a[href]');
+    if (!link || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if ((link.target && link.target !== '_self') || !leadsToForm(link)) return;
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    bringIntoView(matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth');
+  });
+  // The same for a visitor who comes from another page, such as /free-sample#contact.
+  const visit = performance.getEntriesByType('navigation')[0];
+  if (leadsToForm(location) && (!visit || visit.type === 'navigate')) {
+    let moved = false;
+    ['wheel', 'touchmove', 'keydown'].forEach(name => addEventListener(name, () => { moved = true; }, { once: true, passive: true }));
+    const land = () => requestAnimationFrame(() => { if (!moved) bringIntoView('instant'); });
+    if (document.readyState === 'complete') land();
+    else addEventListener('load', land, { once: true });
+  }
 })();

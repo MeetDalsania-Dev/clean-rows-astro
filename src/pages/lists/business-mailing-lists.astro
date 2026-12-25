@@ -300,6 +300,9 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
             <p>{leads} contacts</p>
             <p class="ed-plan-rate">{rate}</p>
             <p class="ed-plan-rate">Delivery {delivery.charAt(0).toLowerCase() + delivery.slice(1)}</p>
+            <a class="ed-plan-btn" href="#contact" data-plan={leads.replace(",", "")}>
+              {name === "Enterprise" ? "Request a quote" : `Choose ${name}`} <span aria-hidden="true">↗</span>
+            </a>
           </article>
         ))}
       </div>

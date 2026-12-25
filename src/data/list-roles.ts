@@ -606,6 +606,7 @@ rolePages.push({
       ],
       close: ["Former, fractional, interim and advisory titles are left out unless you ask for them. A person reviews the list to check the rule held before delivery."],
     },
+    {"at": "afterExtra", "id": "ceo-public-records", "kicker": "PUBLIC RECORDS", "heading": "Where CEO and founder contact details are publicly listed", "intro": "Public records name the person in charge. They rarely give you a work email, so use them to confirm the name first.", "columns": ["Public record", "Who it names", "What you still need"], "rows": [["Annual report of a listed company", "The [CEO and CFO who certify the report](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read)", "A work email or a direct number"], ["Form 990 tax return of a nonprofit", "[All current officers, directors and trustees](https://www.irs.gov/charities-non-profits/form-990-part-vii-and-schedule-j-reporting-executive-compensation-individuals-included)", "The person’s work email"], ["Official company register, such as Companies House", "[Current and resigned officers](https://www.gov.uk/get-information-about-a-company)", "Proof of who runs the business day to day"], ["The company’s own leadership page", "Founder and CEO by name, often with a LinkedIn link", "A checked email address"]], "close": ["We know of no single public list that holds the email and phone number of every CEO or founder. Clean Rows starts from public B2B sources like these, finds the work email, checks it with two verification tools and marks a mobile number wherever a public source lists one."]},
     {
       at: "afterExtra",
       id: "ceo-website-research",
@@ -1533,7 +1534,7 @@ rolePages.push({
       ["50,000 contacts", "$799", "$15.98", "About 1.6 cents"],
       ["100,000 or more", "Custom quote", "Quoted", "Quoted"],
     ],
-    close: "There are no seats and no credits. To weigh this against a plan, see [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "There are no seats and no credits. To weigh this against a plan, see [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   tableSections: [
 {"at": "afterExtra", "id": "role-cio-market", "kicker": "IT LEADER MARKET DATA", "heading": "IT leadership jobs by industry and state", "intro": "The Bureau of Labor Statistics counts CIOs, CTOs and IT directors together as computer and information systems managers. The split by industry tells you who else is in that crowd.", "columns": ["What is counted", "Figure", "Year", "Source"], "rows": [["Computer and information systems manager jobs", "685,800", "2025", "[BLS IT managers](https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm)"], ["Share in computer systems design", "19 percent", "2025", "[BLS IT managers](https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm)"], ["Share in finance and insurance", "13 percent", "2025", "[BLS IT managers](https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm)"], ["Share in manufacturing", "6 percent", "2025", "[BLS IT managers](https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm)"], ["State with the most: California", "94,720 jobs", "May 2025", "[BLS IT manager profile](https://data.bls.gov/oesprofile/?year=2025&major_group=110000&occupation=113021&measure=01&areas=INDUSTRY,STATE,MSA)"], ["Growth expected in these jobs", "16 percent", "2025 to 2035", "[BLS IT managers](https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm)"], ["Firms with 200 to 999 staff", "44,304", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"]], "close": ["Source area: United States. The job group is far wider than the CIO title because it includes managers of single IT teams. It is not a count of CIOs.", "Nearly one in five of these leaders works at a firm that sells IT services. Those people can look like buyers and turn out to be competitors or resellers, so exclude computer systems design firms unless you sell through partners. Finance and insurance is the next large group. It suits security, data and compliance offers and it needs a message of its own. Manufacturing holds 6 percent, yet a plant company with one IT director can be an easier first meeting than a bank. Use the 200 to 999 staff range as your starting size: 44,304 firms are big enough for a senior IT leader and small enough that this person still picks suppliers."]},
@@ -1652,7 +1653,7 @@ rolePages.push({
     heading: "Prebuilt attorney database or a list built to your brief",
     intro: "Law firm contacts are sold as prebuilt attorney databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every firm in a broad category. When your offer only suits one practice area or firm size, such as intake software for personal injury firms with 10 to 50 staff, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every firm in a broad category. When your offer only suits one practice area or firm size, such as intake software for personal injury firms with 10 to 50 staff, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a lawyers email list",
@@ -1978,7 +1979,7 @@ rolePages.push({
     heading: "Prebuilt recruiter database or a list built to your brief",
     intro: "Recruiter contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every recruiter in a broad category. When your offer only suits one kind of team, such as payroll for contract staffing firms with 10 to 50 staff, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every recruiter in a broad category. When your offer only suits one kind of team, such as payroll for contract staffing firms with 10 to 50 staff, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a recruiters email list",
@@ -1999,6 +2000,7 @@ rolePages.push({
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
+    ["Where can a recruiter buy a list of hiring managers?", "Ask for an employer list, not a recruiters list. Clean Rows builds lists of hiring managers, HR leaders and business owners at the companies you want to win as clients. You set the industry, company size, location and department. 10,000 contacts cost $199, paid once. See [HR contact lists for recruiters](/for/recruitment)."],
     ["What is a recruiter email list?", "A recruiter email list is a file of people who hire for a living, with names, exact titles, verified business emails and company details. HR software firms, job boards and training companies use it for outreach. Clean Rows builds each one to your brief."],
     ["Can I get healthcare recruiters or technical recruiters only?", "Yes. Name the staffing focus and we match it to the recruiter title or the firm. Both groups can come in one order as two labeled sets."],
     ["Can job seekers use this list?", "It is built for B2B outreach, not job applications. If you are looking for work, a company careers page will serve you better than a cold email to a recruiter you do not know."],
@@ -2026,6 +2028,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterExtra", "id": "role-rec-market", "kicker": "RECRUITING MARKET DATA", "heading": "How many recruiting and staffing firms are there?", "intro": "Three official groups cover the agency side. Most firms in the two smaller groups have fewer than 20 staff, so the owner is often the buyer.", "columns": ["Kind of firm", "Firms with paid staff", "Firms with fewer than 20 staff", "Locations", "Source"], "rows": [["Temporary help services", "15,620", "8,589", "38,254", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), 2023"], ["Employment placement agencies", "6,596", "5,240", "7,679", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), 2023"], ["Executive search services", "5,613", "5,279", "5,897", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), 2023"]], "close": ["Source area: United States. A firm that works in two groups can be counted in both, so do not add the rows. These figures describe the market. They are not the size of any Clean Rows list.", "In house recruiters are counted another way. The Bureau of Labor Statistics counts [939,700 human resources specialists](https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm) in 2025. That job includes people who recruit and people who handle pay, benefits or training."]},
     {"at": "afterTitles", "id": "role-rec-who", "kicker": "WHO SHOULD YOU EMAIL", "heading": "Recruiter, staffing owner or HR leader: who to contact", "intro": "Three groups get mixed up in recruiter lists. Each one buys for a different reason.", "columns": ["Group", "Works for", "Contact them when you sell"], "rows": [["Agency recruiters", "A staffing or search firm", "Sourcing tools, job boards or training"], ["Staffing firm owners", "Their own agency", "Software, finance or leads for the whole firm"], ["In house recruiters", "One employer", "Hiring tools or employer branding"], ["HR leaders", "One employer", "Benefits, payroll or HR software. See the [HR directors email list](/lists/hr-director-email-list)"]], "close": ["A recruiter fills roles. An HR leader owns policy and budget. Selling to owners of small companies in every trade? See the [small business email list](/lists/business-owners-email-list).", "For candidates in technical roles see the [software engineers email list](/lists/software-engineers-email-list). For clinics and hospitals that hire see the [healthcare email list](/lists/healthcare-email-list)."]},
     {
       at: "afterTitles",
@@ -2188,7 +2191,7 @@ rolePages.push({
     heading: "Prebuilt notary database or a list built to your brief",
     intro: "Notary contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every notary in a broad area. When your offer only suits loan signing agents in the places you close loans, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every notary in a broad area. When your offer only suits loan signing agents in the places you close loans, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a notary signing agents email list",
@@ -2387,7 +2390,7 @@ rolePages.push({
     heading: "Prebuilt realtor database or a list built to your brief",
     intro: "Real estate agent contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every agent in a broad region. When your offer only suits brokerage owners or commercial brokers in certain markets, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every agent in a broad region. When your offer only suits brokerage owners or commercial brokers in certain markets, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a real estate agents email list",
@@ -2595,7 +2598,7 @@ rolePages.push({
     heading: "Prebuilt insurance agent database or a list built to your brief",
     intro: "Insurance agent contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every agent in a broad region. When your offer only suits commercial lines agencies of a certain size, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every agent in a broad region. When your offer only suits commercial lines agencies of a certain size, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an insurance agents email list",
@@ -2798,7 +2801,7 @@ rolePages.push({
     heading: "Prebuilt dentist database or a list built to your brief",
     intro: "Dental practice contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every practice in a broad region. When your offer only suits one specialty or practice size, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every practice in a broad region. When your offer only suits one specialty or practice size, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a dentists email list",
@@ -3237,7 +3240,7 @@ rolePages.push({
     heading: "Prebuilt healthcare database or a list built to your brief",
     intro: "Healthcare contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every provider in a broad category. When your offer only suits one care setting or role, such as supply contracts for outpatient centers, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every provider in a broad category. When your offer only suits one care setting or role, such as supply contracts for outpatient centers, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a healthcare email list",
@@ -3682,7 +3685,7 @@ rolePages.push({
     heading: "Prebuilt nurse database or a list built to your brief",
     intro: "Nursing contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every nurse in a broad category. When your offer only suits nursing leaders in one care setting, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can be enough when you want every nurse in a broad category. When your offer only suits nursing leaders in one care setting, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a nurses email list",
@@ -3921,7 +3924,7 @@ rolePages.push({
     heading: "Prebuilt doctor database or a list built to your brief",
     intro: "Physician contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every doctor in a broad category. When your offer only suits one specialty or practice owners, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every doctor in a broad category. When your offer only suits one specialty or practice owners, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a physicians email list",
@@ -4027,6 +4030,7 @@ rolePages.push({
       ],
       close: ["Doctors change practices and groups merge, so ask any provider when its doctor emails were last checked."],
     },
+    {"at": "afterExtra", "id": "role-doc-prices", "kicker": "DOCTOR LIST PRICES", "heading": "What a physicians email list costs and what one row is", "intro": "Doctor lists look alike until you ask what a row stands for. In some files it is a person, in others it is a practice address.", "columns": ["Seller", "What one row is", "Package", "Price, paid once"], "rows": [["Clean Rows", "One doctor or practice leader with a verified work email", "10,000 contacts, built to your specialty and location", "[$199](/pricing)"], ["Bookyourdata", "One doctor record from its database", "25,000 doctors", "[$999](https://www.bookyourdata.com/buy-email-list/physicians)"], ["BizProspex", "One physician contact from a ready made file", "5,000 contacts", "[$500](https://bizprospex.com/product/physician-email-lists/)"], ["Nodilist", "One practice location, with an email only where one is published", "The nationwide file", "[$449](https://nodilist.com/physicians/)"], ["UpLead", "One physician record from its database", "112,656 physicians", "[$6,999](https://www.uplead.com/physicians-email-list/)"]], "close": ["Prices were read on each seller’s own page in December 2026. Ask three things before you pay: how many rows have an email, which specialty field the seller uses and what happens to addresses that bounce."]},
     {
       at: "afterExtra",
       id: "osteopathic-physicians",
@@ -4583,7 +4587,7 @@ rolePages.push({
     heading: "Prebuilt COO database or a list built to your brief",
     intro: "Operations leader contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every COO in a broad category. If your offer fits one industry or size band, a list built to your brief keeps out the rows you cannot use. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every COO in a broad category. If your offer fits one industry or size band, a list built to your brief keeps out the rows you cannot use. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a COO email list",
@@ -4951,7 +4955,7 @@ rolePages.push({
     heading: "Prebuilt executive database or a list built to your brief",
     intro: "Executive contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every executive in a broad category. When your offer needs the right mix of titles at a set of target accounts, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can be enough when you want every executive in a broad category. When your offer needs the right mix of titles at a set of target accounts, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a C level executives email list",
@@ -5151,7 +5155,7 @@ rolePages.push({
     heading: "Prebuilt mortgage broker database or a list built to your brief",
     intro: "Mortgage broker contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every broker in a broad region. When your offer only suits one loan focus or firm size, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every broker in a broad region. When your offer only suits one loan focus or firm size, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a mortgage brokers email list",
@@ -5353,7 +5357,7 @@ rolePages.push({
     heading: "Prebuilt oil and gas database or a list built to your brief",
     intro: "Oil and gas contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every company in a broad segment. When your offer only suits HSE leaders at midstream operators, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can be enough when you want every company in a broad segment. When your offer only suits HSE leaders at midstream operators, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses an oil and gas industry email list",
@@ -5554,7 +5558,7 @@ rolePages.push({
     heading: "Prebuilt hospital database or a list built to your brief",
     intro: "Hospital leader contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every hospital in a broad region. When your offer only suits one hospital type or size, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can be enough when you want every hospital in a broad region. When your offer only suits one hospital type or size, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a hospital CEO email list",
@@ -6169,7 +6173,7 @@ rolePages.push({
     heading: "Prebuilt manufacturing database or a list built to your brief",
     intro: "Manufacturer contacts come as prebuilt databases or as lists researched for your order. Here is how they compare.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt file can be quicker if its industry codes match your market. Industry codes often lump distributors and resellers in with real producers, so a list built to your brief checks that each company actually makes things in your sub sector. Comparing with a data platform? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt file can be quicker if its industry codes match your market. Industry codes often lump distributors and resellers in with real producers, so a list built to your brief checks that each company actually makes things in your sub sector. Comparing with a data platform? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a manufacturing industry email list",
@@ -6906,7 +6910,7 @@ rolePages.push({
         "Quoted"
       ]
     ],
-    "close": "There are no seats and no credits. To weigh this against a plan, see [B2B data subscription or pay per list](/compare/b2b-data-subscriptions)."
+    "close": "There are no seats and no credits. To weigh this against a plan, see [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions)."
   },
   tableSections: [
 {"at": "afterExtra", "id": "role-retail-market", "kicker": "RETAIL MARKET DATA", "heading": "Retail companies by store type and number of stores", "intro": "Retail has far more shops than companies. The figures below separate the firms that decide from the stores they run.", "columns": ["What is counted", "Figure", "Year", "Source"], "rows": [["Retail firms with paid staff", "641,438", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Stores and other locations they run", "1,043,373", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Retail firms with fewer than 5 staff", "386,177", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Food and beverage store firms", "125,468", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Clothing and accessory store firms", "52,761", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Online and mail order firms", "52,228", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Firms with 5,000 or more staff", "532", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Locations run by those 532 firms", "266,344", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"]], "close": ["Source area: United States. The counts come from the 2017 industry codes that Census uses. Sellers with no employees are not counted.", "Choose between shops and chains before anything else. The 532 largest retailers run about one in four of all retail locations, so a supplier that wants shelf space can put them in a short account list with several buyers at each. Everyone else is small. Six in ten retail firms have fewer than 5 staff and there the owner chooses the stock, the till and the insurance. Never ask for store managers at chains if you sell to head office, because they multiply rows without adding a buyer. Food stores are the largest group of the types shown, more than twice the size of clothing. Name them in or out, since their needs differ from every other shop."]},
@@ -7032,7 +7036,7 @@ rolePages.push({
     heading: "Prebuilt banking database or a list built to your brief",
     intro: "Banking contacts come as prebuilt databases or as lists researched for your order. This is how they compare.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every bank in a broad category. When your product fits one institution type or function, such as fraud tools for credit union risk teams, a list built to your brief keeps the file to buyers who can say yes. Comparing with a data platform? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every bank in a broad category. When your product fits one institution type or function, such as fraud tools for credit union risk teams, a list built to your brief keeps the file to buyers who can say yes. Comparing with a data platform? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a banking industry email list",
@@ -7339,7 +7343,7 @@ rolePages.push({
     heading: "Prebuilt developer database or a list built to your brief",
     intro: "Engineer contacts are sold as prebuilt developer databases and as lists researched for one order. Here is how they differ.",
     rows: PREBUILT_ROWS,
-    close: "Engineers change jobs often, so the date a file was gathered matters a lot for this list. A list built to your brief is researched after you order, against the specialty and seniority you set. Comparing with a seat based platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "Engineers change jobs often, so the date a file was gathered matters a lot for this list. A list built to your brief is researched after you order, against the specialty and seniority you set. Comparing with a seat based platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a software engineers email list",
@@ -7527,7 +7531,7 @@ rolePages.push({
       ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
       ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
     ],
-    close: "AI titles are new and people move between them, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the titles you set. Comparing with a seat based platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "AI titles are new and people move between them, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the titles you set. Comparing with a seat based platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses an AI and machine learning contact list",
@@ -7906,7 +7910,7 @@ rolePages.push({
     heading: "Prebuilt IT database or a list built to your brief",
     intro: "IT contacts are sold as prebuilt technology databases and as lists researched for your order. Here is how the two compare.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when every company in a category is a fit. When your product needs a specific buying group, such as the Head of Security and the IT Director at healthcare companies with 200 to 2,000 staff, a list built to your brief keeps everyone else out. Comparing with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can be enough when every company in a category is a fit. When your product needs a specific buying group, such as the Head of Security and the IT Director at healthcare companies with 200 to 2,000 staff, a list built to your brief keeps everyone else out. Comparing with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses an IT decision makers email list",
@@ -8256,7 +8260,7 @@ rolePages.push({
     heading: "Prebuilt ophthalmologist database or a list built to your brief",
     intro: "Ophthalmologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every eye doctor in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every eye doctor in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an ophthalmologist email list",
@@ -8457,7 +8461,7 @@ rolePages.push({
     heading: "Prebuilt orthopedic database or a list built to your brief",
     intro: "Orthopedic surgeon contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every orthopedic surgeon in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every orthopedic surgeon in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an orthopedic surgeons email list",
@@ -8659,7 +8663,7 @@ rolePages.push({
     heading: "Prebuilt pharmacist database or a list built to your brief",
     intro: "Pharmacist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every pharmacist in a broad category. When your offer only suits owners of independent pharmacies or hospital pharmacy leaders, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every pharmacist in a broad category. When your offer only suits owners of independent pharmacies or hospital pharmacy leaders, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a pharmacist email list",
@@ -9060,7 +9064,7 @@ rolePages.push({
     heading: "Prebuilt surgeon database or a list built to your brief",
     intro: "Surgeon contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every surgeon in a broad category. When your offer only suits a few specialties or settings, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can be enough when you want every surgeon in a broad category. When your offer only suits a few specialties or settings, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a surgeons email list",
@@ -9259,7 +9263,7 @@ rolePages.push({
     heading: "Prebuilt GP database or a list built to your brief",
     intro: "General practitioner contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every primary care doctor in a broad category. When your offer only suits independent practices or owners, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can be enough when you want every primary care doctor in a broad category. When your offer only suits independent practices or owners, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a general practitioners email list",
@@ -9471,7 +9475,7 @@ rolePages.push({
     heading: "Prebuilt PT database or a list built to your brief",
     intro: "Physical therapy contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every physical therapist in a broad category. When your offer only suits clinic owners or one setting, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every physical therapist in a broad category. When your offer only suits clinic owners or one setting, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a physical therapist email list",
@@ -9678,7 +9682,7 @@ rolePages.push({
     heading: "Prebuilt oncologist database or a list built to your brief",
     intro: "Oncologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every oncologist in a wide area. When your product only fits radiation oncology or community practices, a list built to your brief keeps the file on target. Comparing data platforms? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every oncologist in a wide area. When your product only fits radiation oncology or community practices, a list built to your brief keeps the file on target. Comparing data platforms? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an oncologist email list",
@@ -10273,7 +10277,7 @@ rolePages.push({
     heading: "Prebuilt ENT specialist database or a list built to your brief",
     intro: "ENT specialist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every ENT doctor in a wide area. When your device only fits sinus surgeons or private practices, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can work when you want every ENT doctor in a wide area. When your device only fits sinus surgeons or private practices, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses an ENT specialist email list",
@@ -10691,7 +10695,7 @@ rolePages.push({
     heading: "Prebuilt hospital procurement database or a list built to your brief",
     intro: "Hospital procurement contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every hospital buyer in a broad category. When your product goes through value analysis at teaching hospitals only, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every hospital buyer in a broad category. When your product goes through value analysis at teaching hospitals only, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a hospital procurement email list",
@@ -10895,7 +10899,7 @@ rolePages.push({
     heading: "Prebuilt healthcare executive database or a list built to your brief",
     intro: "Healthcare executive contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every healthcare executive in a broad category. When your offer only suits chief nursing officers at health systems, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every healthcare executive in a broad category. When your offer only suits chief nursing officers at health systems, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a healthcare executives email list",
@@ -11090,7 +11094,7 @@ rolePages.push({
     heading: "Prebuilt chief medical officer database or a list built to your brief",
     intro: "Chief medical officer contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every medical leader in a broad category. When your offer only fits CMIOs at health systems, a list built to your brief keeps the file on target. Comparing data platforms? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every medical leader in a broad category. When your offer only fits CMIOs at health systems, a list built to your brief keeps the file on target. Comparing data platforms? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a chief medical officer email list",
@@ -11286,7 +11290,7 @@ rolePages.push({
     heading: "Prebuilt dermatologist database or a list built to your brief",
     intro: "Dermatologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every dermatologist in a broad area. When your device only fits cosmetic practices, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every dermatologist in a broad area. When your device only fits cosmetic practices, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a dermatologist email list",
@@ -11480,7 +11484,7 @@ rolePages.push({
     heading: "Prebuilt neurologist database or a list built to your brief",
     intro: "Neurologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every neurologist in a wide area. When your product only fits epilepsy programs, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can work when you want every neurologist in a wide area. When your product only fits epilepsy programs, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a neurologist email list",
@@ -11674,7 +11678,7 @@ rolePages.push({
     heading: "Prebuilt pediatrician database or a list built to your brief",
     intro: "Pediatrician contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every pediatrician in a broad area. When your product only fits neonatal units, a list built to your brief keeps every row relevant. Comparing data platforms? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can be enough when you want every pediatrician in a broad area. When your product only fits neonatal units, a list built to your brief keeps every row relevant. Comparing data platforms? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a pediatrician email list",
@@ -11872,7 +11876,7 @@ rolePages.push({
     heading: "Prebuilt radiologist database or a list built to your brief",
     intro: "Radiologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every radiologist in a wide area. When your product only fits imaging center directors, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can work when you want every radiologist in a wide area. When your product only fits imaging center directors, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a radiologist email list",
@@ -12070,7 +12074,7 @@ rolePages.push({
     heading: "Prebuilt cardiologist database or a list built to your brief",
     intro: "Cardiologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every cardiologist in a broad area. When your device only fits electrophysiology labs, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every cardiologist in a broad area. When your device only fits electrophysiology labs, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a cardiologist email list",
@@ -12265,7 +12269,7 @@ rolePages.push({
     heading: "Prebuilt aviation database or a list built to your brief",
     intro: "Aviation contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every aviation contact in a broad category. When your offer only fits maintenance leaders at charter operators, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every aviation contact in a broad category. When your offer only fits maintenance leaders at charter operators, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an aviation industry email list",
@@ -12468,7 +12472,7 @@ rolePages.push({
     heading: "Prebuilt food and beverage database or a list built to your brief",
     intro: "Food and beverage contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every food and beverage contact in a broad category. When your offer only fits quality leaders at dairy makers, a list built to your brief keeps the file on target. Comparing data platforms? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can work when you want every food and beverage contact in a broad category. When your offer only fits quality leaders at dairy makers, a list built to your brief keeps the file on target. Comparing data platforms? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a food and beverage industry email list",
@@ -12667,7 +12671,7 @@ rolePages.push({
     heading: "Prebuilt mining database or a list built to your brief",
     intro: "Mining contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every mining contact in a broad category. When your offer only fits maintenance leaders at copper mines, a list built to your brief keeps every row relevant. Comparing data platforms? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when you want every mining contact in a broad category. When your offer only fits maintenance leaders at copper mines, a list built to your brief keeps every row relevant. Comparing data platforms? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a mining industry email list",
@@ -12864,7 +12868,7 @@ rolePages.push({
     heading: "Prebuilt restaurant database or a list built to your brief",
     intro: "Restaurant contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every restaurant contact in a broad category. When your offer only fits operations leaders at franchise groups, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every restaurant contact in a broad category. When your offer only fits operations leaders at franchise groups, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a restaurant email list",
@@ -13066,7 +13070,7 @@ rolePages.push({
     heading: "Prebuilt travel and tourism database or a list built to your brief",
     intro: "Travel and tourism contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every travel contact in a broad category. When your offer only fits product leaders at adventure tour operators, a list built to your brief keeps every row relevant. Comparing data platforms? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can be enough when you want every travel contact in a broad category. When your offer only fits product leaders at adventure tour operators, a list built to your brief keeps every row relevant. Comparing data platforms? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses a travel and tourism email list",
@@ -13490,7 +13494,7 @@ rolePages.push({
     heading: "Prebuilt architect database or a list built to your brief",
     intro: "Architect contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every architect in a broad category. When your product only fits specifiers at healthcare design firms, a list built to your brief keeps every row relevant. Comparing data platforms? Read [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt database can be enough when you want every architect in a broad category. When your product only fits specifiers at healthcare design firms, a list built to your brief keeps every row relevant. Comparing data platforms? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
   },
   useCases: {
     heading: "Who uses an architects email list",
@@ -13692,7 +13696,7 @@ rolePages.push({
     heading: "Prebuilt CSO database or a list built to your brief",
     intro: "CSO contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when any title with CSO in it will do. When your offer only fits chief security officers at banks, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when any title with CSO in it will do. When your offer only fits chief security officers at banks, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a CSO email list",
@@ -13894,7 +13898,7 @@ rolePages.push({
     heading: "Prebuilt CDO database or a list built to your brief",
     intro: "CDO contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when any title with CDO in it will do. When your offer only fits chief data officers at insurers, a list built to your brief keeps every row relevant. Comparing data platforms? Compare the two in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can be enough when any title with CDO in it will do. When your offer only fits chief data officers at insurers, a list built to your brief keeps every row relevant. Comparing data platforms? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a CDO email list",
@@ -14091,7 +14095,7 @@ rolePages.push({
     heading: "Prebuilt hospital CFO database or a list built to your brief",
     intro: "Hospital CFO contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every hospital finance contact in a broad category. When your offer only fits revenue cycle leaders at critical access hospitals, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "A prebuilt database can work when you want every hospital finance contact in a broad category. When your offer only fits revenue cycle leaders at critical access hospitals, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a hospital CFO email list",
@@ -14327,7 +14331,7 @@ rolePages.push({
       ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
       ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
     ],
-    close: "HVAC companies open, merge and change owners often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "HVAC companies open, merge and change owners often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an HVAC contractor contact list",
@@ -14537,7 +14541,7 @@ rolePages.push({
       ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
       ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
     ],
-    close: "Small plumbing firms change owners and phone numbers often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "Small plumbing firms change owners and phone numbers often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a plumber contact list",
@@ -14743,7 +14747,7 @@ rolePages.push({
       ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
       ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
     ],
-    close: "Electrical firms add new services such as solar and EV chargers often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles and company types you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "Electrical firms add new services such as solar and EV chargers often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles and company types you agreed. Comparing with a seat based platform? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an electrician contact list",
@@ -14948,7 +14952,7 @@ rolePages.push({
       ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
       ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
     ],
-    close: "Independent shops change hands often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles and shop types you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "Independent shops change hands often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles and shop types you agreed. Comparing with a seat based platform? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an auto repair shop contact list",
@@ -15154,7 +15158,7 @@ rolePages.push({
       ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
       ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
     ],
-    close: "Office managers move between practices and practices join larger groups often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+    close: "Office managers move between practices and practices join larger groups often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a medical office manager contact list",

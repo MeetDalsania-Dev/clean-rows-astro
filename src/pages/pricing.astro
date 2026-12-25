@@ -1,9 +1,9 @@
 ---
 import Layout from "../layouts/EditorialLayout.astro";
-import Hero from "../components/editorial/Hero.astro";
+import MaskedRows from "../components/editorial/MaskedRows.astro";
 import FAQ from "../components/editorial/FAQ.astro";
 import Related from "../components/editorial/Related.astro";
-import Pricing from "../components/Pricing.astro";
+import { plans } from "../data/plans";
 import Contact from "../components/Contact.astro";
 const faqs = [
   [
@@ -13,6 +13,10 @@ const faqs = [
   [
     "Can I buy a B2B email list without a subscription?",
     "Yes. You pay once per list. There are no seats, no monthly fee and no automatic renewal.",
+  ],
+  [
+    "What is a fair price for 10,000 verified business emails?",
+    "Clean Rows charges $199 for 10,000 contacts, paid once. [Bookyourdata](https://www.bookyourdata.com/pricing) charges $999 for 10,000 credits and [LeadsPlease](https://www.leadsplease.com/email-lists/pricing) charges $2,800 for 10,000 business email records (both checked December 2026). That is about 2 cents, 10 cents and 28 cents a contact. Compare how each email is checked, not only the price.",
   ],
   [
     "What is included in the price?",
@@ -50,7 +54,7 @@ const faqs = [
 const orderSteps: [string, string][] = [
   [
     "Send the brief",
-    "Roles, seniority, industries, company sizes and locations, plus named accounts and exclusions. No database to search and no onboarding call. You track orders and download files in a simple client portal.",
+    "Roles, seniority, industries, company sizes and locations, plus named accounts and exclusions. The form takes about two minutes. No database to search and no onboarding call. You track orders and download files in a simple client portal.",
   ],
   [
     "Research and checks",
@@ -79,62 +83,137 @@ const deliveryRows: [string, string][] = [
   label="Pricing"
   faqs={faqs}
   service
+  planHref="#plan-options"
 >
-  <Hero
-    label="Pricing"
-    title="B2B lead list pricing"
-    accent="One clear price."
-    description="Clean Rows sells B2B lead lists one price per list with no subscription and no seats: 10,000 leads for $199 or 1,000 for $25, paid once and delivered as CSV or Google Sheet, with a free sample in 24 hours. Pick a volume and agree the brief."
-    cta="Get a free sample"
-    samplePrimary
-    answerBelow
-    secondary="Choose a package"
-    secondaryHref="#pricing"
-    proof="10,000 contacts for $199, one time, no seats."
-    answer={[
-      {
-        label: "What you pay",
-        text: "10,000 contacts for $199, one time, no seats.",
-      },
-      {
-        label: "What you get",
-        text: "A researched B2B list with verified business emails and company details.",
-      },
-      {
-        label: "How fast",
-        text: "Delivered in about 2 days, with a free sample within a day.",
-      },
-    ]}
-    panelLabel="THE GROWTH PACKAGE"
-    panelTitle="10,000 leads. $199."
-    items={[
-      ["Prospects", "10,000 verified leads"],
-      ["Per 1,000", "$19.90"],
-      ["Seat fees", "$0"],
-      ["Subscription", "None"],
-    ]}
-  />
-  <Pricing
-    sampleIntro=""
-    sampleNote="Review a free sample before your first paid order."
-    sampleCta="Get 100 free leads"
-    heading="Buy verified B2B email lists by volume, not by seat"
-    description="The same standard field groups across every package. Your targeting and delivery date are confirmed before payment; narrow audiences and specialist research may need a custom quote."
-  />
-  <div class="ed-wrap">
+  <section class="ed-hero" id="top">
+    <div class="ed-wrap">
+      <nav class="ed-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Pricing</span>
+      </nav>
+      <div class="ed-hero-grid">
+        <div>
+          <p class="ed-kicker"><span></span>Pricing</p>
+          <h1>B2B lead list pricing</h1>
+          <p class="ed-accent">One clear price.</p>
+          <p class="ed-intro">
+            Clean Rows sells B2B lead lists with verified business emails at one
+            price per list: 10,000 contacts for $199, paid once. No seats and no
+            subscription.
+          </p>
+        </div>
+        <aside aria-labelledby="plan-strip-heading">
+          <h2 class="ed-kicker" id="plan-strip-heading">ONE TIME PRICES IN USD</h2>
+          <ul class="ed-plan-strip" id="plan-options" aria-labelledby="plan-strip-heading">
+            {plans.map((plan) => (
+              <li class:list={{ featured: plan.featured }}>
+                <div>
+                  <h3>{plan.volume.replace(" verified", "")}</h3>
+                  <p>{plan.delivery}</p>
+                </div>
+                <div class="ed-plan-price">
+                  <strong>{plan.price}</strong>
+                  <span class="sr-only">, </span>
+                  <span>{plan.rate}</span>
+                </div>
+                <a
+                  class="ed-button ed-plan-choice"
+                  href="#lead-form"
+                  data-plan={plan.dataPlan}
+                  aria-label={`${plan.ctaText}: ${plan.volume}, ${plan.price}`}
+                >
+                  {plan.dataPlan === "100000+" ? "Quote" : "Choose"}
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p class="ed-plan-note">
+            No card and no call. A button only opens the request form with your
+            size filled in.
+          </p>
+          <div class="ed-actions">
+            <a class="ed-button ed-primary" data-sample href="#lead-form">
+              Get 100 free leads first
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="ed-text-link" href="#approach">
+              See the file
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <!-- What is in the file -->
+  <section class="ed-section" id="approach" aria-labelledby="file-heading">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHAT IS IN THE FILE</p>
+        <h2 id="file-heading">What every B2B lead list includes</h2>
+        <p>
+          The columns are the same at every size. You get a CSV or a Google
+          Sheet. See the{" "}
+          <a class="ed-inline" href="/whats-in-the-file">
+            full field specification
+          </a>{" "}
+          and the{" "}
+          <a class="ed-inline" href="/data-sources">
+            sourcing approach
+          </a>.
+        </p>
+      </div>
+      <div>
+        <div class="ed-table-gap">
+        <MaskedRows
+          inline
+          id="file-preview"
+          heading="How a row is laid out"
+          fileName="b2b_lead_list.csv"
+          intro="Names and emails are masked here. Your free sample shows full rows from your own audience."
+          rows={[["NP", "N•••• P•••••", "VP of Sales · Software", "n•••••@••••••.com"], ["TV", "T•••• V•••••", "HR Director · Healthcare services", "t•••••@••••••.com"], ["PK", "P•••• K•••••", "Operations Director · Logistics", "p•••••@••••••.com"]]}
+        />
+        </div>
+        <div class="ed-two-lists">
+          <article>
+            <h3>In the file</h3>
+            <ul>
+              <li>First name, last name and exact job title</li>
+              <li>Company, domain, size, industry and location</li>
+              <li>Verified business email</li>
+              <li>Personal and company LinkedIn where found</li>
+              <li>Company HQ phone where found</li>
+              <li>Mobile where found, marked on the row</li>
+            </ul>
+          </article>
+          <article>
+            <h3>With every order</h3>
+            <ul>
+              <li>Research done fresh for your brief</li>
+              <li>Every business email verified</li>
+              <li>Duplicates removed</li>
+              <li>A person reviews the list</li>
+              <li>Extra research, custom columns and splits by client agreed before you order</li>
+            </ul>
+          </article>
+        </div>
     <p class="ed-note"><a class="ed-inline" href="/calculator">Estimate your list size with our calculator</a> or <a class="ed-inline" href="/samples">preview B2B lead list samples</a> before you pick a package.</p>
-  </div>
+      </div>
+    </div>
+  </section>
 
-  <!-- What happens after you order -->
+  <!-- How it works -->
   <section class="ed-section ed-tint" aria-labelledby="after-order">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
-          <p class="ed-kicker">WHAT HAPPENS AFTER YOU ORDER</p>
+          <p class="ed-kicker">HOW IT WORKS</p>
           <h2 id="after-order">From brief to a delivered, checked list</h2>
         </div>
         <p>
-          Choosing a package opens a request, it does not charge you or start a
+          Choosing a package opens a request. It does not charge you or start a
           subscription. These are the four steps, in order, with the delivery
           time each list size takes.
         </p>
@@ -169,89 +248,65 @@ const deliveryRows: [string, string][] = [
               ))}
             </tbody>
           </table>
+          <p class="ed-plan-note">The time starts after payment and a clear brief.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Risk reversal -->
+  <!-- Free sample, then rebuild or refund -->
   <section class="ed-section" aria-labelledby="risk-reversal">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">THE RISK IS ON US</p>
         <h2 id="risk-reversal">You can check the fit before anything is paid</h2>
         <p>
-          The order is built so you only commit after you have seen the work
-          and the numbers. If it is not right, the cost stays with us, not
-          with you.
+          Ask for a free sample built to your brief. Read the rows, check the
+          companies and decide after that. If a paid list misses the brief, you
+          choose a free rebuild or a refund.
         </p>
+        <div class="ed-actions">
+          <a class="ed-button ed-primary" data-sample href="#lead-form">
+            Get 100 free leads
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
       <div class="ed-two-lists">
         <article>
-          <h3>Before you pay</h3>
+          <h3>Free sample</h3>
           <ul>
-            <li>A free sample, no card and no call</li>
-            <li>No subscription and no automatic renewal</li>
+            <li>With you within 24 hours</li>
+            <li>No card, no call and no signup</li>
+            <li>Nothing renews and nothing is charged after it</li>
           </ul>
         </article>
         <article>
-          <h3>After delivery</h3>
+          <h3>Rebuild or refund</h3>
           <ul>
-            <li>Free rebuild or refund if the list misses the brief</li>
-            <li>Report within 7 days with the affected rows</li>
-            <li>An invoice for the amount you pay</li>
+            <li>Your choice if the list misses the agreed brief</li>
+            <li>Report within 7 days of delivery with the affected rows</li>
+            <li>The full rules are in the <a class="ed-inline" href="/refund">refund policy</a></li>
           </ul>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="ed-section ed-tint" id="approach">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">WHAT YOU ARE BUYING</p>
-        <h2>What’s included in every B2B prospect list order</h2>
-        <p>
-          See the{" "}
-          <a class="ed-inline" href="/whats-in-the-file">
-            full field specification
-          </a>{" "}
-          and{" "}
-          <a class="ed-inline" href="/data-sources">
-            sourcing approach
-          </a>{" "}
-          before comparing packages.
-        </p>
-      </div>
-      <div class="ed-two-lists">
-        <article>
-          <h3>Included as standard</h3>
-          <ul>
-            <li>Research done fresh for your order</li>
-            <li>Targeting against your agreed ICP</li>
-            <li>Prospect and company field groups</li>
-            <li>Business email contact checks</li>
-            <li>Deduplication and file formatting</li>
-            <li>CSV or Google Sheet delivery</li>
-          </ul>
-        </article>
-        <article>
-          <h3>Confirm before ordering</h3>
-          <ul>
-            <li>Additional research and custom columns</li>
-            <li>Per client splits and recurring schedules</li>
-            <li>Delivery timing and acceptance criteria</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
+
+  <FAQ title="Questions about pricing and buying a B2B lead list" items={faqs} />
+  <Contact
+    heading="Send your brief."
+    emphasis="Check the fit first."
+    closing=""
+    description="Tell us who you want to reach. We’ll confirm timing and any custom scope before you pay. You can start with a free sample."
+  />
   <section class="ed-section" aria-labelledby="pricing-compare">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">PER LIST VS PER SEAT</p>
-          <h2 id="pricing-compare">Per list pricing vs a data subscription priced per seat</h2>
+          <h2 id="pricing-compare">Buy verified B2B email lists by volume, not by seat</h2>
         </div>
         <p>
           Clean Rows prices each B2B lead list once, by volume. There are no
@@ -318,13 +373,7 @@ const deliveryRows: [string, string][] = [
       </div>
     </div>
   </section>
-  <FAQ title="Questions about pricing and buying a B2B lead list" items={faqs} />
-  <Contact
-    heading="Choose a package."
-    emphasis="Check the fit first."
-    closing=""
-    description="Send your audience and intended volume. We’ll confirm timing and any custom scope before you pay. You can start with a free sample."
-  />
+
   <Related
     items={[
       [
