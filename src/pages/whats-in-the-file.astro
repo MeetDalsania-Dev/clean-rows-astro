@@ -4,8 +4,17 @@ import Hero from "../components/editorial/Hero.astro";
 import FAQ from "../components/editorial/FAQ.astro";
 import Related from "../components/editorial/Related.astro";
 import Contact from "../components/Contact.astro";
+import TableSection from "../components/editorial/TableSection.astro";
 import { fields } from "../data/fields";
 const faqs = [
+  [
+    "Where can I buy a B2B list with mobile phone numbers?",
+    "Clean Rows includes a mobile where a public source lists one and marks it, at no extra price: 10,000 contacts cost $199, paid once. Do you need a number on every row? [Bookyourdata](https://www.bookyourdata.com/direct-dials) sells 1,000 records with a phone number for $499. Lusha charges 5 credits for a number and Apollo 8 (checked December 2026).",
+  ],
+  [
+    "Can I buy B2B direct dial numbers without a subscription?",
+    "Yes. [Bookyourdata](https://www.bookyourdata.com/direct-dials) sells records with direct dials and mobiles for one price. Clean Rows also sells without a subscription, but its lists hold the company phone and some mobiles, not a direct dial for each person. Ask any seller which kind of number stands in which column.",
+  ],
   [
     "What is a B2B prospect list?",
     "A B2B prospect list is a file of people at companies that match your ideal customer profile, with the details your team needs to research and contact them: names, job titles, companies, business emails and LinkedIn profiles where found.",
@@ -47,7 +56,7 @@ const faqs = [
     label="Inside your prospect file"
     title="B2B prospect list data fields and CSV specification"
     accent="Every column explained."
-    description="People, profiles, company context and business contacts in one file. Explore the 10 standard field groups and understand what availability means before ordering."
+    description="A Clean Rows file gives you the name, exact job title, company and verified business email of each person. The company phone is there when available. Mobile numbers are included where a public source lists one and each one is marked. 10,000 contacts cost $199, paid once. Below you see all 10 field groups and a CSV preview."
     cta="Explore the fields"
     href="#field-guide"
     secondary="Preview the CSV"
@@ -174,6 +183,8 @@ const faqs = [
       </div>
     </div>
   </section>
+  <TableSection {...{"id": "wf-phone-cost", "kicker": "PHONE NUMBERS", "heading": "What a B2B phone number costs at five sellers", "intro": "Sellers count phone numbers in different ways. We read each pricing page in December 2026 and worked out the price of one number.", "columns": ["Seller", "How you pay for a phone number", "Price for one"], "rows": [["Clean Rows", "Part of the list: [10,000 contacts for $199](/pricing), with a mobile where a public source lists one", "No extra charge"], ["Apollo Basic", "[8 credits a number](https://www.apollo.io/pricing), 30,000 credits for $588 a year", "About $0.16"], ["Lusha Starter", "[5 credits a number](https://www.lusha.com/pricing/), 4,800 credits for $449.40 a year", "About $0.47"], ["Bookyourdata", "[1,000 records with a phone number for $499](https://www.bookyourdata.com/direct-dials)", "About $0.50"], ["UpLead Essentials", "[170 credits for $99 a month](https://www.uplead.com/pricing/), one credit opens one person with a mobile where available", "About $0.58 a person"]], "close": ["A mobile, a direct dial and a company line are three different things. Clean Rows gives you the company line when available and a mobile where a public source lists one. We have no column for direct dials. If your team calls every contact, a phone data seller fits better."]}} />
+
   <section class="ed-section" aria-labelledby="wf-import">
     <div class="ed-wrap ed-split">
       <div>

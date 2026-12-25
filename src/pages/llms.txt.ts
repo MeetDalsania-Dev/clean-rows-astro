@@ -72,6 +72,7 @@ const more: Link[] = [
   ["/calculator", "Lead list cost calculator", "Compare the cost of a list with subscription models."],
   ["/tools/icp-brief-builder", "Free ICP builder", "Answer ten questions and copy a one page ICP brief with a market count. Runs in the browser."],
   ["/tools/market-size-calculator", "B2B market size calculator", "Count companies and locations by industry, state and company size from the 2023 Census table and copy a sourced sentence."],
+  ["/tools/lead-list-checker", "Lead list checker", "Count repeated people, empty fields, shared inboxes and other problems in a CSV file. It runs in the browser without an upload."],
   ["/tools/cold-email-checker", "Cold email spam checker", "A free checker for cold email copy."],
   ["/terms", "Terms of Service"],
   ["/refund", "Refund Policy"],

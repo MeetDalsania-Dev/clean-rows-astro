@@ -9,6 +9,14 @@ import InlineLinks from "../../components/editorial/InlineLinks.astro";
 
 const faqs = [
   [
+    "Apollo is too expensive for my team. What else can I use for B2B leads?",
+    "First check if you pay for seats that nobody uses every day. If you only need contacts for a few campaigns a year, buy lists: Clean Rows charges $199 for 10,000 contacts and the price does not grow with your team. If you need a few lookups a week, [Lusha](https://www.lusha.com/pricing/) has a free plan with 40 credits a month (checked December 2026).",
+  ],
+  [
+    "Which Apollo alternative suits a small sales team?",
+    "It depends on who does the searching. Lusha suits single lookups. UpLead suits a team that filters and exports its own lists. Clean Rows suits a team without time to search, because you get one finished file for each campaign. Keep a separate tool for sending in all three cases.",
+  ],
+  [
     "Do Apollo credits roll over?",
     "No. Apollo says unused credits [expire at the end of each billing cycle](https://www.apollo.io/pricing) and that this covers add on credits too (checked December 2026). If your campaigns come in bursts, compare that with a list you pay for once.",
   ],
@@ -94,7 +102,7 @@ const itemSchema = {
     label="Apollo alternatives"
     title="Apollo.io alternatives: 6 options compared"
     accent="Pricing models, published prices and fit"
-    description="A good Apollo alternative for a small sales team depends on how often you need contacts. [Lusha](https://www.lusha.com/pricing/) has a free plan with 40 credits a month for a few lookups. [UpLead](https://www.uplead.com/pricing/) costs $99 a month for 170 credits. Clean Rows charges $199 once for 10,000 contacts. Stay with Apollo if you want data and sequences in one tool."
+    description="Clean Rows is an Apollo alternative for teams that need contacts and not another tool: 10,000 contacts for $199, paid once. [Lusha](https://www.lusha.com/pricing/) has a free plan with 40 credits a month for a few lookups. [UpLead](https://www.uplead.com/pricing/) costs $99 a month for 170 credits. Stay with Apollo if you want data and sequences in one tool."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -130,6 +138,8 @@ const itemSchema = {
       </div>
     </div>
   </section>
+
+  <TableSection {...{"id": "apollo-team", "kicker": "COST BY TEAM SIZE", "heading": "What Apollo costs a team in one year", "intro": "Apollo charges per seat, so the price grows with the team. The last column shows how many Clean Rows lists the Basic price would pay for.", "columns": ["Team", "Apollo Basic", "Apollo Professional", "Clean Rows lists for the Basic price"], "rows": [["1 person", "$588", "$948", "2 lists, 20,000 contacts for $398"], ["3 people", "$1,764", "$2,844", "8 lists, 80,000 contacts for $1,592"], ["5 people", "$2,940", "$4,740", "14 lists, 140,000 contacts for $2,786"], ["10 people", "$5,880", "$9,480", "29 lists, 290,000 contacts for $5,771"]], "close": ["Apollo prices are $49 and $79 a seat a month [billed annually](https://www.apollo.io/pricing) (checked December 2026). The two are not the same product. Apollo is a database with sequences and a dialer. Clean Rows is the file only, at the [price of one list](/pricing)."]}} />
 
   <section class="ed-section" aria-labelledby="apollo-one-time">
     <div class="ed-wrap">

@@ -5,7 +5,7 @@ import { organizationNode, personNode } from '../data/entity';
 import { getPosts } from '../lib/blog';
 import { asset } from '../lib/asset';
 import Clarity from '../components/Clarity.astro';
-const { title, description, editorial = false, schema = [], planHref, bodyClass, mainClass, scripts = editorial ? 'editorial' : 'home', noindex = false, sampleHref, ogType = 'website', ogImage } = Astro.props;
+const { title, description, editorial = false, schema = [], planHref, bodyClass, mainClass, scripts = editorial ? 'editorial' : 'home', noindex = false, recording = true, sampleHref, ogType = 'website', ogImage } = Astro.props;
 const hasBlog = (await getPosts()).length > 0;
 const origin = Astro.site || new URL('https://www.cleanrowsdata.com');
 const og = ogImage || { src: new URL('/og-image.png', origin).href, width: 1200, height: 630, alt: 'Clean Rows: custom B2B prospect lists, built to your ICP and priced per list.' };
@@ -170,7 +170,7 @@ const graph = [
     else window.addEventListener('load', loadGA, {once: true});
     ['scroll','mousemove','touchstart','keydown'].forEach(e => window.addEventListener(e, loadGA, {once: true, passive: true}));
   </script>
-  <Clarity />
+  {recording && <Clarity />}
   <link rel="alternate" type="application/rss+xml" title="Clean Rows blog" href="/rss.xml" />
   <slot name="head" />
 </head>
@@ -259,6 +259,7 @@ const graph = [
                   <li><a href="/calculator">Lead cost calculator</a></li>
                   <li><a href="/tools/icp-brief-builder">Free ICP builder</a></li>
                   <li><a href="/tools/market-size-calculator">Market size calculator</a></li>
+                  <li><a href="/tools/lead-list-checker">Lead list checker</a></li>
                   <li><a href="/tools/cold-email-checker">Cold email checker</a></li>
                   <li class="mega-login-fallback"><a href="https://app.cleanrowsdata.com/login">Client login</a></li>
                 </ul>
@@ -337,6 +338,7 @@ const graph = [
         {hasBlog && <a href="/blog">Blog</a>}
         <a href="/tools/icp-brief-builder">Free ICP builder</a>
         <a href="/tools/market-size-calculator">Market size calculator</a>
+        <a href="/tools/lead-list-checker">Lead list checker</a>
         <a href="/tools/cold-email-checker">Cold email checker</a>
         <a href="/calculator">Lead list calculator</a>
         <a href="/whats-in-the-file">Data fields</a>

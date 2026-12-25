@@ -10,6 +10,18 @@ import TableSection from "../../components/editorial/TableSection.astro";
 
 const faqs = [
   [
+    "Which companies build custom B2B lead lists?",
+    "Clean Rows, [Bookyourdata BeSpoke](https://www.bookyourdata.com/bespoke) and [Coldlytics](https://www.coldlytics.com/agencies) all research a list to your brief. Clean Rows charges $199 for 10,000 contacts, paid once. BeSpoke starts at $499 for 1,000 records. Coldlytics works with monthly credits (checked December 2026). The table on this page compares more services.",
+  ],
+  [
+    "Is there a done for you B2B prospect list service?",
+    "Yes. With Clean Rows you send one email with your ICP and your exclusions. We do the research, verify every business email and send a CSV or Google Sheet. 10,000 contacts take about 2 days after payment and a clear brief.",
+  ],
+  [
+    "Do I need a cold email agency or only a list?",
+    "You need only a list if someone on your team writes and sends the emails. You need an agency if nobody does. Many agencies buy their lists too, so ask yours where the contacts come from.",
+  ],
+  [
     "Is it cheaper to build a custom list in house?",
     "Only for short lists. A market research analyst in the United States earns a median of [$37.87 an hour](https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm) (Bureau of Labor Statistics, May 2025). Six hours of that work costs more than a Clean Rows list of 10,000 contacts at $199.",
   ],
@@ -55,7 +67,7 @@ const faqs = [
   ],
   [
     "What does 10,000 contacts for $199 include?",
-    "The 10,000 contact package is one time, $19.90 per 1,000 contacts, delivered in about 2 days. Every row carries the standard fields: name, exact job title, company, domain, verified business email, mobile where public sources show one, company phone, personal and company LinkedIn where found, company size, industry and location. If the list misses the agreed brief, we rebuild it free or refund you.",
+    "The 10,000 contact package is one time, $19.90 per 1,000 contacts, delivered in about 2 days. Every row carries the standard fields: name, exact job title, company, domain, verified business email, mobile where public sources show one, company phone where one is listed, personal and company LinkedIn where found, company size, industry and location. If the list misses the agreed brief, we rebuild it free or refund you.",
   ],
   [
     "How long does a list take?",
@@ -75,7 +87,7 @@ const faqs = [
   ],
   [
     "Do your email list building services include phone numbers?",
-    "Yes, where we find them. You get a mobile number wherever a public source lists one, marked so you can filter by it. Every row also has the company HQ phone.",
+    "Yes, where we find them. You get a mobile number wherever a public source lists one, marked so you can filter by it. The company HQ phone is included where one is listed.",
   ],
   [
     "Do I need to buy every month?",
@@ -128,7 +140,7 @@ const fieldRows: [string, string, string][] = [
   ["Domain", "The company website domain, useful for CRM matching", "Every row"],
   ["Verified business email", "Work email checked with two verification tools. No personal emails", "Every row"],
   ["Mobile", "Direct mobile where one is found in public sources", "Some rows only, marked per row"],
-  ["Company HQ phone", "The main company number, a second route when no mobile is found", "Every row"],
+  ["Company HQ phone", "The main company number, a second route when no mobile is found", "Where a company lists one"],
   ["Personal LinkedIn URL", "The person's own profile, for research and LinkedIn outreach", "Where found in public sources"],
   ["Company LinkedIn URL", "The company page, for a quick read on headcount and hiring", "Where found in public sources"],
   ["Company size", "Employee range, matched to your brief", "Every row"],
@@ -158,7 +170,7 @@ const packageRows: [string, string, string, string, string][] = [
     label="Custom lists"
     title="Prospect list building service. Built to your ICP."
     accent="Scoped before you pay."
-    description="List building services build custom B2B lead lists from a written brief. Clean Rows charges $199 for 10,000 contacts, paid once. Bookyourdata offers [BeSpoke builds from $499 for 1,000 records](https://www.bookyourdata.com/pricing) (checked December 2026). Choose a list building service when your ICP is specific. Choose a data platform when your team wants to search every day."
+    description="Clean Rows is a list building service: you send a written brief and get a finished B2B lead list. 10,000 contacts cost $199, paid once, with verified business emails and a human review. [Bookyourdata BeSpoke](https://www.bookyourdata.com/bespoke) starts at $499 for 1,000 records (checked December 2026). Choose a data platform instead if your team wants to search every day."
     cta="Scope your list"
     href="#contact"
     secondary="See the process"
@@ -644,6 +656,8 @@ const packageRows: [string, string, string, string, string][] = [
 
   <!-- 6. Comparison -->
   <TableSection {...{"id": "ls-agree", "kicker": "BEFORE WORK STARTS", "heading": "What to agree with a custom list building service", "intro": "Six small decisions prevent most bad lists. Settle them in writing before the research begins.", "columns": ["Decide", "Why it matters", "A line you can use"], "rows": [["Exclusions", "Customers and open deals should not get a cold email", "Leave out every domain in the attached file"], ["Titles that do not count", "Search tools mix managers with assistants", "No assistants, interns or consultants"], ["Contacts per company", "Ten people at one firm look like spam", "Two contacts per company at most"], ["Edge cases", "Some companies half fit", "Include agencies with fewer than ten staff"], ["One segment or several", "Each segment needs its own message", "Label rows as group A or group B"], ["The date you send", "Old rows bounce", "We send on the first Monday of the month"]], "close": ["Need a pattern to follow? See how [lead lists](/lead-lists) are set up by goal or how [agencies brief one list per client](/for/agencies)."]}} />
+
+  <TableSection {...{"id": "ls-agency", "kicker": "SERVICE OR AGENCY", "heading": "List building service or cold email agency: who does what?", "intro": "Both can end with a list of prospects. Only one of them also writes and sends.", "columns": ["Job", "List building service", "Cold email agency"], "rows": [["Find the right people", "Yes, to your written brief", "Often, as one part of the campaign"], ["Check the emails", "Yes, every business email before delivery", "Ask which tools it uses"], ["Write the emails", "No", "Yes"], ["Send and handle replies", "No, your team or your agency does it", "Yes"], ["What you pay for", "One list. Clean Rows charges $199 for 10,000 contacts", "A monthly retainer, a setup fee or a price per meeting"], ["What you keep", "The file", "Ask who owns the list when the contract ends"]], "close": ["Do you already have someone who writes and sends? Then you only need the list. If not, read [what a cold email agency costs](/blog/cold-email-agency-cost) before you compare offers."]}} />
 
   <section class="ed-section" aria-labelledby="ls-vs">
     <div class="ed-wrap">

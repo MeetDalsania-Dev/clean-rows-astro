@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { asset } from '../../lib/asset';
+import { orgRef } from '../../data/entity';
+const origin = Astro.site || new URL('https://www.cleanrowsdata.com');
+const url = new URL('/tools/lead-list-checker', origin).href;
+const title = 'Lead List Checker: Free CSV Check, No Upload | Clean Rows';
+const desc = 'Free lead list checker for CSV files. Count repeated people, empty fields and shared inboxes in your browser and download a cleaned file. No signup.';
+const options: [string, string, boolean][] = [
+  ['address', 'Leave out repeated addresses', true],
+  ['person', 'Leave out repeated people', true],
+  ['bad', 'Leave out addresses with a writing error', false],
+  ['none', 'Leave out rows without an address', false],
+  ['shared', 'Leave out shared inboxes', false],
+  ['free', 'Leave out free mail addresses', false],
+  ['tidy', 'Fix capitals, emoji and titles in names', true],
+  ['note', 'Add a column with the findings of each row', true],
+];
+const meaning: [string, string, string][] = [
+  ['Repeated addresses', 'The same address in a later row. Capitals and spaces do not matter.', 'Keep one row. The cleaned file keeps the first.'],
+  ['Repeated people', 'The same name at the same company with a different address. Inc. and Ltd. are ignored.', 'Keep the address that fits the company website. In a very large company it can be two people.'],
+  ['Addresses with a writing error', 'No @ sign, no ending, a letter that does not belong there or a typing error such as gmial.com.', 'Look up the right address. Do not guess it.'],
+  ['Shared inboxes', 'The part before the @ is a team name such as info, sales or support.', 'Move them to a separate list or leave them out of emails to named people.'],
+  ['Free mail addresses', 'The address is at Gmail, Yahoo, Outlook or another free provider.', 'Fine for a sole trader. In a list of company contacts ask the seller why they are there.'],
+  ['Names that need a fix', 'Capitals or small letters only, an emoji, a degree or a title such as Dr.', 'Fix them before you use the first name in a greeting.'],
+  ['Address at another domain', 'The domain after the @ is not the domain of the company website. The same name with another ending is not counted.', 'Open a few. It can be a parent company, an old employer or a mix up of rows.'],
+  ['Companies with many rows', 'More than 5 rows belong to one company.', 'Decide how many people you want to write to in one company.'],
+  ['Empty fields', 'Blank cells for each column. Entries such as n/a count as blank.', 'Compare them with the fields you paid for.'],
+];
+const faqs: [string, string][] = [
+  ['Does my list get uploaded?', 'No. The page reads the file inside your browser tab. Nothing is sent, saved or put in a cookie. We count visits to this page as on every other page, but no row, name or file name is part of that. We also switched off screen recording here.'],
+  ['Does the checker test if an email address works?', 'No. It reads how the address is written. It does not ask the mail server if the mailbox exists. For that you need an email verification tool.'],
+  ['Which files can I use?', 'CSV, TSV and plain text files up to 50 MB. Cells can be split by a comma, a semicolon, a tab or a vertical bar. For an Excel file choose Save as and pick CSV UTF-8 or copy the rows and paste them.'],
+  ['Does my file need column names?', 'No. If the first row holds data, the page calls the columns Column 1, Column 2 and so on. Pick the ones that hold the names and the company, so that every check can run.'],
+  ['How does it find repeated people?', 'It compares the name and the company. Capitals, accents, titles and endings such as Inc. are ignored. If the company is empty it uses the website or the domain of the address.'],
+  ['Is an address at another domain always wrong?', 'No. Groups often use one domain for many brands and some companies changed their name. Many such rows in one list are a reason to look closer.'],
+  ['What is in the cleaned file?', 'Your columns in the same order. You choose which rows to leave out and if names are fixed. One extra column can show the findings of each row, so you can filter in your spreadsheet.'],
+  ['Can I send the report to the company that sold me the list?', 'Yes. Copy the report has the number of rows for each finding and no names or addresses. You can paste it into an email.'],
+];
+const schema = [
+  { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description: desc, isPartOf: { '@id': new URL('/#website', origin).href }, mainEntity: { '@id': `${url}#app` }, publisher: orgRef },
+  { '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: origin.href },
+    { '@type': 'ListItem', position: 2, name: 'Lead list checker', item: url },
+  ] },
+  { '@type': 'WebApplication', '@id': `${url}#app`, name: 'Clean Rows Lead List Checker', description: desc, url, applicationCategory: 'BusinessApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, provider: orgRef },
+  { '@type': 'FAQPage', mainEntity: faqs.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) },
+];
+---
+<BaseLayout bodyClass="tools-page" scripts="none" recording={false} title={title} description={desc} schema={schema}>
+<link slot="head" rel="stylesheet" href={asset('/tools.css')} />
+<section class="tool-hero" id="top"><div class="tool-hero-inner">
+<p class="tool-kicker">Free. No form. No signup.</p><h1>Free lead list checker</h1><p class="tool-hero-desc">This lead list checker shows what is wrong in a CSV file before you send to it. It counts repeated people, empty fields, shared inboxes and six other problems. Then you can download a cleaned file.</p><p class="tool-hero-note">Your file never leaves your browser.</p>
+</div></section>
+<section class="tool-section" id="checker" data-clarity-mask="true"><div class="lc-wrap">
+<div class="lc-card lc-start"><h2>Add your list</h2>
+<div class="lc-drop" id="lc-drop"><p><strong>Drop a CSV file here</strong></p><button type="button" class="lc-btn lc-main" id="lc-pick">Choose a file</button><input type="file" id="lc-file" accept=".csv,.tsv,.txt,text/csv,text/plain,text/tab-separated-values" aria-label="Choose a CSV file" tabindex="-1" hidden />
+<p class="lc-safe">The file never leaves your browser. There is no upload and nothing is saved.</p><p class="lc-note">The checker does not test if a mailbox exists.</p></div>
+<label class="lc-f" for="lc-text"><span>Or paste rows from a spreadsheet</span><textarea id="lc-text" rows="6" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="First name, Last name, Company, Email"></textarea></label>
+<div class="lc-actions"><button type="button" class="lc-btn lc-main" id="lc-go">Check the pasted rows</button><button type="button" class="lc-btn" id="lc-example">Show an example</button></div>
+<p class="lc-error" id="lc-error" role="alert" hidden></p><p class="lc-status" id="lc-status" role="status"></p>
+<noscript><p class="lc-note">The checker needs JavaScript because it runs in your browser and not on a server.</p></noscript>
+</div>
+<div id="lc-work" hidden>
+<div class="lc-card"><p class="lc-over-title">Your report</p><h2 id="lc-title" tabindex="-1"></h2>
+<dl class="lc-big"><div><dt>Rows in the list</dt><dd id="lc-rows"></dd></div><div><dt>Rows with an address and no finding</dt><dd id="lc-clean"></dd></div><div id="lc-found-wrap"><dt>Rows with a finding</dt><dd id="lc-found"></dd></div></dl>
+<p class="lc-note" id="lc-notes" hidden></p>
+<details class="lc-map" id="lc-map"><summary>See or change the columns the checker uses</summary><p class="lc-note" id="lc-noname" hidden>Your first row holds data and no column names. Pick the columns that hold the names and the company.</p><div class="lc-cols" id="lc-columns"></div><label class="lc-tick"><input type="checkbox" id="lc-first" autocomplete="off" /><span>The first row holds the column names</span></label></details>
+</div>
+<ul class="lc-checks" id="lc-checks" aria-label="Findings"></ul>
+<div class="lc-two">
+<div class="lc-card"><h2>Empty fields for each column</h2><table class="lc-table"><thead><tr><th scope="col">Column</th><th scope="col">Empty rows</th><th scope="col">Share</th></tr></thead><tbody id="lc-empty"></tbody></table></div>
+<div class="lc-card"><h2>Your cleaned file</h2><fieldset class="lc-options"><legend>What should change?</legend>{options.map(([id, name, checked]) => (<label class="lc-tick"><input type="checkbox" id={`lc-o-${id}`} checked={checked} autocomplete="off" /><span>{name}</span></label>))}</fieldset>
+<p class="lc-kept" id="lc-kept" aria-live="polite"></p>
+<div class="lc-actions"><button type="button" class="lc-btn lc-main" id="lc-download">Download the cleaned file</button><button type="button" class="lc-btn" id="lc-copy">Copy the report</button><button type="button" class="lc-btn" id="lc-again">Remove this list</button></div>
+<p class="lc-status" id="lc-done" role="status"></p><textarea id="lc-plain" class="lc-plain" rows="8" aria-label="The report as text" readonly hidden></textarea></div>
+</div>
+</div>
+</div></section>
+<section class="tool-section" id="findings"><div class="tool-help-inner"><p class="tool-kicker">What it counts</p><h2>What each finding means</h2><p class="tool-help-lead">A finding is a reason to look. It is not always a mistake.</p><div class="tool-help-table-wrap" tabindex="0" role="region" aria-label="What each finding means"><table class="tool-help-table"><thead><tr><th scope="col">Finding</th><th scope="col">What is counted</th><th scope="col">What to do</th></tr></thead><tbody>{meaning.map(([a, b, c]) => (<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>))}</tbody></table></div><p class="tool-help-hint">On a phone the table scrolls sideways.</p></div></section>
+<section class="tool-section" id="bought"><div class="tool-help-inner"><p class="tool-kicker">Bought a list?</p><h2>How to check a list you just bought</h2><ol class="tool-help-steps"><li><strong>Keep the original file.</strong> Work with the cleaned copy, so you can always show what you received.</li><li><strong>Compare the empty fields with your order.</strong> If you paid for job titles, the job title column should be full.</li><li><strong>Open ten rows by hand.</strong> Look at the company website and see if the person and the role fit what you asked for.</li><li><strong>Send the report to the seller.</strong> Press Copy the report. It has numbers and no names.</li><li><strong>Test the mailboxes last.</strong> Run the cleaned file through an email verification tool, so you do not pay for repeated rows.</li></ol><p>If you do not have a list yet, read the <a class="tool-link" href="/blog/buy-b2b-email-list">eight checks before you buy an email list</a>.</p></div></section>
+<section class="tool-section" id="limits"><div class="tool-help-inner"><p class="tool-kicker">Know the limits</p><h2>What the checker does not do</h2><p><strong>It does not test mailboxes.</strong> An address can be written correctly and still bounce.</p><p><strong>It does not know if a person still works there.</strong> People change jobs and the file does not show it.</p><p><strong>It does not fill gaps.</strong> Empty fields stay empty and a wrong address is marked, not replaced.</p><p><strong>It does not decide if you may write to someone.</strong> Check the rules for the places where your readers are. Our post on <a class="tool-link" href="/blog/is-b2b-cold-email-legal">cold email rules</a> is a start.</p></div></section>
+<section class="tool-section" id="which"><div class="tool-help-inner"><p class="tool-kicker">Pick the right page</p><h2>List, message or mailbox?</h2><div class="tool-help-table-wrap" tabindex="0" role="region" aria-label="Which page helps with what"><table class="tool-help-table"><thead><tr><th scope="col">Your question</th><th scope="col">Page</th></tr></thead><tbody><tr><th scope="row">What is wrong in my file of contacts?</th><td>This lead list checker</td></tr><tr><th scope="row">Does my email text look like spam?</th><td><a class="tool-link" href="/tools/cold-email-checker">Cold email spam checker</a></td></tr><tr><th scope="row">How do mailbox checks and catch all domains work?</th><td><a class="tool-link" href="/blog/how-to-verify-clean-b2b-email-list">Guide to verify and clean a list</a></td></tr><tr><th scope="row">What should I do with info@ and sales@?</th><td><a class="tool-link" href="/blog/role-based-emails-cold-outreach">Role based emails</a></td></tr><tr><th scope="row">Which fields should a list have?</th><td><a class="tool-link" href="/whats-in-the-file">What is in the file</a></td></tr></tbody></table></div></div></section>
+<section class="tool-section" id="faq"><div class="tool-help-inner"><p class="tool-kicker">Straight answers</p><h2>Lead list checker questions</h2><div class="tool-faq">{faqs.map(([q, a]) => (<details class="tool-faq-item"><summary>{q}</summary><div class="tool-faq-answer"><p>{a}</p></div></details>))}</div></div></section>
+<section class="tool-cta-strip"><div class="tool-cta-inner"><h2>Put our sample through this checker</h2><p>Tell us who you want to reach. We build a free sample to your ICP and you check it here before you pay for a list.</p><div class="tool-cta-actions"><a class="tool-btn-primary" href="/free-sample#contact" data-sample>Get 100 free leads</a></div></div></section>
+</BaseLayout>
+<script is:inline defer src={asset('/lead-list-checker.js')}></script>
+<style is:global>
+.lc-wrap{max-width:1120px;margin:0 auto;padding:0 5%}
+.lc-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;min-width:0}
+.lc-start{max-width:760px;margin:0 auto;box-sizing:border-box}
+.tools-page .lc-card h2{font-family:Manrope,"Manrope Fallback",Inter,sans-serif;font-size:1.375rem;font-weight:600;letter-spacing:-.02em;line-height:1.3;margin:0 0 18px;color:var(--ink);overflow-wrap:anywhere}
+.tools-page .lc-over-title{font-size:.875rem;color:var(--muted);margin:0 0 4px}
+.lc-drop{border:2px dashed #b9cbbf;border-radius:12px;background:var(--bg);padding:26px 20px;text-align:center;margin:0 0 22px}.lc-drop.lc-over{border-color:var(--green);background:var(--mint)}
+.tools-page .lc-drop p{margin:0 0 14px;font-size:1.0625rem;color:var(--ink)}.tools-page .lc-drop .lc-safe{margin:16px 0 4px;font-size:.9375rem;font-weight:600;color:var(--green-dark)}
+.tools-page .lc-note,.tools-page .lc-drop .lc-note{font-size:.875rem;line-height:1.6;color:var(--muted);margin:0 0 14px}.tools-page .lc-drop .lc-note{margin:0}
+.lc-f{display:block;margin:0}.lc-f span{display:block;font-size:.875rem;font-weight:600;margin-bottom:7px;color:var(--ink)}
+.lc-f select,.lc-f textarea,.lc-plain{width:100%;box-sizing:border-box;min-height:48px;border:1px solid #b9cbbf;border-radius:10px;padding:11px 12px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}.lc-f textarea,.lc-plain{line-height:1.5;resize:vertical}.lc-plain{margin-top:12px}
+.lc-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.lc-btn{min-height:44px;border:1px solid var(--green);background:#fff;color:var(--green-dark);border-radius:9px;padding:10px 18px;font:inherit;font-size:.9375rem;cursor:pointer}.lc-btn:hover{background:var(--mint)}.lc-btn.lc-main{background:var(--ink);border-color:var(--ink);color:#fff}.lc-btn.lc-main:hover{background:var(--green)}
+#checker :focus-visible{outline:3px solid #7cc9ab;outline-offset:2px}#lc-title:focus{outline:none}
+.tools-page .lc-status{min-height:1.5em;margin:10px 0 0;font-size:.875rem;color:var(--green-dark)}.tools-page .lc-error{margin:14px 0 0;padding:12px 14px;border-left:4px solid var(--bad);background:var(--bg);color:var(--ink);font-size:.9375rem;line-height:1.6}
+#lc-work{margin-top:24px;scroll-margin-top:100px}
+.lc-big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 18px}.lc-big div{background:var(--mint);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;justify-content:space-between}.lc-big dt{font-size:.875rem;line-height:1.4;color:var(--ink);margin:0 0 6px}.lc-big dd{margin:0;font-family:Manrope,"Manrope Fallback",Inter,sans-serif;font-size:clamp(1.625rem,4vw,2.5rem);font-weight:600;letter-spacing:-.03em;line-height:1.15;color:var(--green-dark);font-variant-numeric:tabular-nums}.lc-big dd.lc-small{font-size:1.125rem;letter-spacing:0}
+.lc-map summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600;font-size:.9375rem;padding:10px 0;color:var(--green-dark)}.lc-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:8px 0 14px}
+.lc-tick{display:flex;gap:10px;align-items:flex-start;padding:9px 0;font-size:.9375rem;line-height:1.5;color:var(--ink);cursor:pointer}.lc-tick input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:var(--green)}
+.lc-checks{list-style:none;margin:24px 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.lc-check{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;min-width:0}
+.lc-top{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.tools-page .lc-check h3{font-size:1.0625rem;font-weight:600;line-height:1.4;margin:0;color:var(--ink)}.lc-n{font-family:Manrope,"Manrope Fallback",Inter,sans-serif;font-size:1.375rem;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}.lc-n.lc-zero{font-size:1rem;color:var(--muted)}
+.tools-page .lc-check p{font-size:.875rem;line-height:1.6;color:var(--muted);margin:6px 0 0}.lc-ex{list-style:none;margin:12px 0 0;padding:10px 0 0;border-top:1px solid var(--line)}.lc-ex li{font-size:.875rem;line-height:1.55;color:var(--ink);padding:3px 0;overflow-wrap:anywhere}
+.lc-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.tools-page .lc-table{width:100%;min-width:0;border-collapse:collapse;font-size:.9375rem;margin:0}.tools-page .lc-table th,.tools-page .lc-table td{width:auto;min-width:0;background:none;text-align:right;padding:10px 6px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;color:var(--ink)}.tools-page .lc-table th:first-child{text-align:left;font-weight:500;overflow-wrap:anywhere}.tools-page .lc-table thead th{font-size:.8125rem;color:var(--muted);font-weight:600}
+.lc-options{border:0;margin:0;padding:0}.lc-options legend{font-size:.875rem;color:var(--muted);padding:0;margin:0 0 4px}.tools-page .lc-kept{font-weight:600;font-size:.9375rem;margin:12px 0 0;color:var(--ink)}
+#which .tool-help-table{min-width:0}#which .tool-help-table th:first-child{width:52%;min-width:0}.tools-page [hidden]{display:none!important}
+@media(max-width:900px){.lc-two,.lc-checks{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.lc-cols{grid-template-columns:minmax(0,1fr)}.lc-big{grid-template-columns:minmax(0,1fr)}.lc-big div{flex-direction:row;align-items:center;gap:16px;padding:12px 16px}.lc-big dt{margin:0}}
+@media(max-width:560px){.lc-wrap{padding:0 16px}.lc-card{padding:20px 16px}.lc-check{padding:16px}.lc-btn{flex:1 1 100%}.lc-drop{padding:20px 14px}}
+</style>
