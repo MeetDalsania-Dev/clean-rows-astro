@@ -1,0 +1,975 @@
+{
+ "slug": "dialysis_centers",
+ "total": 7471,
+ "columns": [
+  "Dialysis center",
+  "Chain",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "County",
+  "Phone",
+  "Stations",
+  "Services",
+  "Ownership",
+  "Medicare start date",
+  "CMS number"
+ ],
+ "show": [
+  0,
+  3,
+  4,
+  8,
+  1,
+  7
+ ],
+ "top": [
+  [
+   "Center for Dialysis Care, Cleveland East",
+   "Cleveland",
+   "OH",
+   "80",
+   "Centers for Dialysis Care",
+   "(216) 229 1100"
+  ],
+  [
+   "FMC - McLean County",
+   "Bloomington",
+   "IL",
+   "75",
+   "Fresenius Medical Care",
+   "(309) 445 6890"
+  ],
+  [
+   "Liberty Dialysis Hawaii - Siemsen Dialysis",
+   "Honolulu",
+   "HI",
+   "74",
+   "Fresenius Medical Care",
+   "(808) 585 4660"
+  ],
+  [
+   "DaVita Med Center Dialysis",
+   "Houston",
+   "TX",
+   "72",
+   "DaVita",
+   "(713) 520 6878"
+  ],
+  [
+   "FKC of Missionary Ridge",
+   "Chattanooga",
+   "TN",
+   "71",
+   "Fresenius Medical Care",
+   "(423) 486 9510"
+  ],
+  [
+   "FMC Los Paseos",
+   "San Juan",
+   "PR",
+   "66",
+   "Fresenius Medical Care",
+   "(787) 999 4884"
+  ],
+  [
+   "New York AKC, Inc",
+   "Brooklyn",
+   "NY",
+   "62",
+   "Independent",
+   "(718) 769 4100"
+  ],
+  [
+   "RCG Meridian",
+   "Meridian",
+   "MS",
+   "61",
+   "Fresenius Medical Care",
+   "(601) 483 0606"
+  ],
+  [
+   "DaVita St. Joseph's Paterson Dialysis",
+   "Paterson",
+   "NJ",
+   "60",
+   "DaVita",
+   "(973) 684 3490"
+  ],
+  [
+   "Hattiesburg Clinic Dialysis",
+   "Hattiesburg",
+   "MS",
+   "60",
+   "Independent",
+   "(601) 296 2960"
+  ],
+  [
+   "USRC Pearlridge Dialysis",
+   "Aiea",
+   "HI",
+   "60",
+   "US Renal Care, Inc.",
+   "(808) 440 4800"
+  ],
+  [
+   "DaVita USC Kidney Center",
+   "Los Angeles",
+   "CA",
+   "59",
+   "DaVita",
+   "(323) 441 9966"
+  ],
+  [
+   "Piedmont Dialysis Center",
+   "Winston Salem",
+   "NC",
+   "58",
+   "Wake Forest University",
+   "(336) 721 1360"
+  ],
+  [
+   "BMA Northwest Bexar County",
+   "San Antonio",
+   "TX",
+   "57",
+   "Fresenius Medical Care",
+   "(210) 338 7742"
+  ],
+  [
+   "DaVita Airport Sunrise Dialysis Center",
+   "Inglewood",
+   "CA",
+   "56",
+   "DaVita",
+   "(310) 680 0601"
+  ],
+  [
+   "FMC - Greensboro Kidney Center",
+   "Greensboro",
+   "NC",
+   "56",
+   "Fresenius Medical Care",
+   "(336) 375 1400"
+  ],
+  [
+   "Lubbock Dialysis Center-Redbud",
+   "Lubbock",
+   "TX",
+   "56",
+   "Fresenius Medical Care",
+   "(806) 785 6285"
+  ],
+  [
+   "SHC East San Jose",
+   "San Jose",
+   "CA",
+   "56",
+   "US Renal Care, Inc.",
+   "(408) 258 8720"
+  ],
+  [
+   "Scott & White Artificial Kidney Unit",
+   "Temple",
+   "TX",
+   "56",
+   "Scott & White Memorial Hospital",
+   "(254) 935 5888"
+  ],
+  [
+   "Ft Smith Regional Dialysis Ctr",
+   "Fort Smith",
+   "AR",
+   "55",
+   "Independent",
+   "(479) 755 6700"
+  ],
+  [
+   "FMC - Cleveland Clinic East",
+   "Cleveland",
+   "OH",
+   "54",
+   "Fresenius Medical Care",
+   "(216) 795 4700"
+  ],
+  [
+   "USRC Honolulu Dialysis Center",
+   "Honolulu",
+   "HI",
+   "54",
+   "US Renal Care, Inc.",
+   "(808) 545 3933"
+  ],
+  [
+   "DaVita Good Samaritan Dialysis",
+   "Baltimore",
+   "MD",
+   "53",
+   "DaVita",
+   "(443) 444 4095"
+  ],
+  [
+   "DaVita Loma Vista Dialysis Center",
+   "El Paso",
+   "TX",
+   "53",
+   "DaVita",
+   "(915) 591 0834"
+  ],
+  [
+   "Fresenius Medical Care Sumter",
+   "Sumter",
+   "SC",
+   "53",
+   "Fresenius Medical Care",
+   "(803) 469 2800"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AS",
+   "American Samoa"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "MP",
+   "Northern Mariana Islands"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "172",
+   "2,884",
+   "59",
+   "93",
+   "20"
+  ],
+  [
+   "Alaska",
+   "7",
+   "131",
+   "0",
+   "0",
+   "7"
+  ],
+  [
+   "Arizona",
+   "123",
+   "2,348",
+   "46",
+   "59",
+   "18"
+  ],
+  [
+   "Arkansas",
+   "65",
+   "1,157",
+   "34",
+   "10",
+   "21"
+  ],
+  [
+   "California",
+   "734",
+   "15,113",
+   "355",
+   "142",
+   "237"
+  ],
+  [
+   "Colorado",
+   "83",
+   "1,353",
+   "37",
+   "27",
+   "19"
+  ],
+  [
+   "Connecticut",
+   "49",
+   "1,004",
+   "28",
+   "11",
+   "10"
+  ],
+  [
+   "Delaware",
+   "34",
+   "509",
+   "1",
+   "23",
+   "10"
+  ],
+  [
+   "District of Columbia",
+   "17",
+   "300",
+   "9",
+   "5",
+   "3"
+  ],
+  [
+   "Florida",
+   "535",
+   "9,049",
+   "209",
+   "167",
+   "159"
+  ],
+  [
+   "Georgia",
+   "356",
+   "5,956",
+   "139",
+   "105",
+   "112"
+  ],
+  [
+   "Hawaii",
+   "41",
+   "1,018",
+   "0",
+   "21",
+   "20"
+  ],
+  [
+   "Idaho",
+   "28",
+   "390",
+   "9",
+   "16",
+   "3"
+  ],
+  [
+   "Illinois",
+   "334",
+   "4,949",
+   "126",
+   "139",
+   "69"
+  ],
+  [
+   "Indiana",
+   "153",
+   "2,449",
+   "61",
+   "63",
+   "29"
+  ],
+  [
+   "Iowa",
+   "61",
+   "885",
+   "28",
+   "13",
+   "20"
+  ],
+  [
+   "Kansas",
+   "59",
+   "913",
+   "34",
+   "20",
+   "5"
+  ],
+  [
+   "Kentucky",
+   "121",
+   "1,767",
+   "39",
+   "59",
+   "23"
+  ],
+  [
+   "Louisiana",
+   "168",
+   "2,900",
+   "28",
+   "110",
+   "30"
+  ],
+  [
+   "Maine",
+   "20",
+   "299",
+   "4",
+   "12",
+   "4"
+  ],
+  [
+   "Maryland",
+   "170",
+   "2,961",
+   "86",
+   "48",
+   "36"
+  ],
+  [
+   "Massachusetts",
+   "83",
+   "1,525",
+   "13",
+   "36",
+   "34"
+  ],
+  [
+   "Michigan",
+   "219",
+   "3,609",
+   "95",
+   "83",
+   "41"
+  ],
+  [
+   "Minnesota",
+   "113",
+   "1,470",
+   "45",
+   "47",
+   "21"
+  ],
+  [
+   "Mississippi",
+   "98",
+   "1,989",
+   "11",
+   "70",
+   "17"
+  ],
+  [
+   "Missouri",
+   "148",
+   "2,305",
+   "57",
+   "46",
+   "45"
+  ],
+  [
+   "Montana",
+   "19",
+   "291",
+   "1",
+   "5",
+   "13"
+  ],
+  [
+   "Nebraska",
+   "36",
+   "492",
+   "14",
+   "8",
+   "14"
+  ],
+  [
+   "Nevada",
+   "52",
+   "1,095",
+   "28",
+   "17",
+   "7"
+  ],
+  [
+   "New Hampshire",
+   "20",
+   "317",
+   "3",
+   "16",
+   "1"
+  ],
+  [
+   "New Jersey",
+   "192",
+   "3,474",
+   "91",
+   "77",
+   "24"
+  ],
+  [
+   "New Mexico",
+   "60",
+   "1,032",
+   "7",
+   "26",
+   "27"
+  ],
+  [
+   "New York",
+   "338",
+   "6,571",
+   "93",
+   "68",
+   "177"
+  ],
+  [
+   "North Carolina",
+   "252",
+   "5,632",
+   "100",
+   "124",
+   "28"
+  ],
+  [
+   "North Dakota",
+   "16",
+   "209",
+   "2",
+   "0",
+   "14"
+  ],
+  [
+   "Ohio",
+   "310",
+   "4,811",
+   "134",
+   "104",
+   "72"
+  ],
+  [
+   "Oklahoma",
+   "82",
+   "1,305",
+   "39",
+   "30",
+   "13"
+  ],
+  [
+   "Oregon",
+   "69",
+   "1,105",
+   "27",
+   "33",
+   "9"
+  ],
+  [
+   "Pennsylvania",
+   "298",
+   "4,958",
+   "130",
+   "101",
+   "67"
+  ],
+  [
+   "Rhode Island",
+   "16",
+   "323",
+   "1",
+   "4",
+   "11"
+  ],
+  [
+   "South Carolina",
+   "148",
+   "2,816",
+   "38",
+   "72",
+   "38"
+  ],
+  [
+   "South Dakota",
+   "26",
+   "281",
+   "3",
+   "1",
+   "22"
+  ],
+  [
+   "Tennessee",
+   "189",
+   "3,412",
+   "56",
+   "79",
+   "54"
+  ],
+  [
+   "Texas",
+   "744",
+   "14,279",
+   "255",
+   "273",
+   "216"
+  ],
+  [
+   "Utah",
+   "51",
+   "742",
+   "18",
+   "16",
+   "17"
+  ],
+  [
+   "Vermont",
+   "8",
+   "87",
+   "0",
+   "1",
+   "7"
+  ],
+  [
+   "Virginia",
+   "206",
+   "3,631",
+   "92",
+   "73",
+   "41"
+  ],
+  [
+   "Washington",
+   "113",
+   "1,783",
+   "51",
+   "29",
+   "33"
+  ],
+  [
+   "West Virginia",
+   "40",
+   "653",
+   "9",
+   "29",
+   "2"
+  ],
+  [
+   "Wisconsin",
+   "122",
+   "1,851",
+   "56",
+   "42",
+   "24"
+  ],
+  [
+   "Wyoming",
+   "11",
+   "126",
+   "0",
+   "1",
+   "10"
+  ],
+  [
+   "Territories",
+   "62",
+   "1,716",
+   "0",
+   "34",
+   "28"
+  ],
+  [
+   "Total",
+   "7,471",
+   "132,225",
+   "2,801",
+   "2,688",
+   "1,982"
+  ]
+ ],
+ "facts": {
+  "total": "7,471",
+  "stations": "132,225",
+  "avg": "18",
+  "s": [
+   [
+    "Texas",
+    "744"
+   ],
+   [
+    "California",
+    "734"
+   ],
+   [
+    "Florida",
+    "535"
+   ],
+   [
+    "Georgia",
+    "356"
+   ],
+   [
+    "New York",
+    "338"
+   ]
+  ],
+  "chains": [
+   [
+    "DaVita",
+    "2,801",
+    "37 percent"
+   ],
+   [
+    "Fresenius Medical Care",
+    "2,688",
+    "36 percent"
+   ],
+   [
+    "Independent",
+    "737",
+    "10 percent"
+   ],
+   [
+    "US Renal Care, Inc.",
+    "466",
+    "6 percent"
+   ],
+   [
+    "Dialysis Clinic, Inc.",
+    "240",
+    "3 percent"
+   ],
+   [
+    "American Renal Associates",
+    "216",
+    "3 percent"
+   ],
+   [
+    "Other",
+    "96",
+    "1 percent"
+   ],
+   [
+    "Kaiser Permanente",
+    "22",
+    "0 percent"
+   ]
+  ],
+  "davita": "2,801",
+  "fresenius": "2,688",
+  "two": "5,489",
+  "twoShare": "73 percent",
+  "rest": "1,982",
+  "indep": "737",
+  "nonprofit": "782",
+  "nonprofitShare": "10 percent",
+  "pd": "4,067",
+  "pdShare": "54 percent",
+  "hhd": "2,411",
+  "hhdShare": "32 percent",
+  "homeonly": "148",
+  "first": [
+   "Center for Dialysis Care, Cleveland East",
+   "Cleveland",
+   "80"
+  ],
+  "new": "88",
+  "latest": "2026-07-31",
+  "phone": "7,471"
+ },
+ "bytes": {
+  "csv": 1378484,
+  "xlsx": 747226
+ }
+}

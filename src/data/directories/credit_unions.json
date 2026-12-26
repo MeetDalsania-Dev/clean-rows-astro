@@ -1,0 +1,874 @@
+{
+ "slug": "credit_unions",
+ "total": 4186,
+ "columns": [
+  "Credit union",
+  "Trade name",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "Phone",
+  "Total assets in USD",
+  "Members",
+  "Full time employees",
+  "Offices",
+  "Year opened",
+  "Charter",
+  "Low income designation",
+  "NCUA charter number"
+ ],
+ "show": [
+  0,
+  3,
+  4,
+  7,
+  8,
+  6
+ ],
+ "top": [
+  [
+   "Navy Federal Credit Union",
+   "Vienna",
+   "VA",
+   "204,332,597,484",
+   "15,722,352",
+   "(888) 842 6328"
+  ],
+  [
+   "State Employees' Credit Union",
+   "Raleigh",
+   "NC",
+   "60,050,978,546",
+   "3,019,180",
+   "(919) 839 5000"
+  ],
+  [
+   "SchoolsFirst Federal Credit Union",
+   "Tustin",
+   "CA",
+   "36,995,273,725",
+   "1,610,831",
+   "(800) 462 8328"
+  ],
+  [
+   "Boeing Employees Credit Union",
+   "Tukwila",
+   "WA",
+   "29,406,670,446",
+   "1,597,078",
+   "(800) 233 2328"
+  ],
+  [
+   "Pentagon Federal Credit Union",
+   "McLean",
+   "VA",
+   "29,188,424,285",
+   "2,692,731",
+   "(571) 341 6706"
+  ],
+  [
+   "First Technology Federal Credit Union",
+   "San Jose",
+   "CA",
+   "27,492,365,362",
+   "1,888,218",
+   "(855) 855 8805"
+  ],
+  [
+   "America First Federal Credit Union",
+   "Riverdale",
+   "UT",
+   "26,333,748,319",
+   "1,612,780",
+   "(801) 627 0900"
+  ],
+  [
+   "Mountain America Federal Credit Union",
+   "Sandy",
+   "UT",
+   "22,773,001,121",
+   "1,477,182",
+   "(801) 325 6220"
+  ],
+  [
+   "The Golden 1 Credit Union",
+   "Sacramento",
+   "CA",
+   "22,594,473,376",
+   "1,221,208",
+   "(916) 732 2900"
+  ],
+  [
+   "Suncoast Credit Union",
+   "Tampa",
+   "FL",
+   "22,110,277,017",
+   "1,515,219",
+   "(813) 621 7511"
+  ],
+  [
+   "Wings Credit Union",
+   "Colorado Springs",
+   "CO",
+   "20,134,320,930",
+   "968,273",
+   "(719) 574 1100"
+  ],
+  [
+   "Randolph-Brooks Federal Credit Union",
+   "Live Oak",
+   "TX",
+   "19,938,478,066",
+   "1,162,377",
+   "(210) 945 3333"
+  ],
+  [
+   "Alliant Credit Union",
+   "Chicago",
+   "IL",
+   "19,850,519,830",
+   "969,459",
+   "(800) 328 1935"
+  ],
+  [
+   "Lake Michigan Credit Union",
+   "Caledonia",
+   "MI",
+   "17,299,986,753",
+   "542,287",
+   "(616) 242 9790"
+  ],
+  [
+   "Idaho Central Credit Union",
+   "Chubbuck",
+   "ID",
+   "16,194,113,739",
+   "845,943",
+   "(208) 239 3000"
+  ],
+  [
+   "FourLeaf Federal Credit Union",
+   "Bethpage",
+   "NY",
+   "14,807,762,941",
+   "538,194",
+   "(516) 349 6800"
+  ],
+  [
+   "Security Service Federal Credit Union",
+   "San Antonio",
+   "TX",
+   "14,663,698,192",
+   "721,979",
+   "(800) 527 7328"
+  ],
+  [
+   "VyStar Credit Union",
+   "Jacksonville",
+   "FL",
+   "14,437,020,796",
+   "1,033,625",
+   "(904) 777 6000"
+  ],
+  [
+   "Global Federal Credit Union",
+   "Anchorage",
+   "AK",
+   "13,149,112,001",
+   "813,569",
+   "(907) 563 4567"
+  ],
+  [
+   "Greenstate Credit Union",
+   "North Liberty",
+   "IA",
+   "11,136,956,599",
+   "364,463",
+   "(319) 339 1000"
+  ],
+  [
+   "ESL Federal Credit Union",
+   "Rochester",
+   "NY",
+   "10,816,304,188",
+   "484,392",
+   "(585) 336 1000"
+  ],
+  [
+   "United Nations Federal Credit Union",
+   "Long Island City",
+   "NY",
+   "10,769,804,856",
+   "270,082",
+   "(347) 686 6660"
+  ],
+  [
+   "Redwood Credit Union",
+   "Santa Rosa",
+   "CA",
+   "10,328,216,848",
+   "429,841",
+   "(800) 479 7928"
+  ],
+  [
+   "Eastman Credit Union",
+   "Kingsport",
+   "TN",
+   "10,259,534,444",
+   "363,460",
+   "(423) 229 8200"
+  ],
+  [
+   "Police & Fire Federal Credit Union",
+   "Philadelphia",
+   "PA",
+   "10,218,761,792",
+   "434,515",
+   "(215) 931 0300"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "87",
+   "$40.3 billion",
+   "2,494,130",
+   "Redstone Federal Credit Union"
+  ],
+  [
+   "Alaska",
+   "8",
+   "$16.9 billion",
+   "1,045,245",
+   "Global Federal Credit Union"
+  ],
+  [
+   "Arizona",
+   "33",
+   "$35.6 billion",
+   "2,083,543",
+   "Desert Financial Credit Union"
+  ],
+  [
+   "Arkansas",
+   "47",
+   "$5.5 billion",
+   "386,337",
+   "Arkansas Federal Credit Union"
+  ],
+  [
+   "California",
+   "229",
+   "$319.9 billion",
+   "15,653,163",
+   "SchoolsFirst Federal Credit Union"
+  ],
+  [
+   "Colorado",
+   "61",
+   "$56.5 billion",
+   "2,917,943",
+   "Wings Credit Union"
+  ],
+  [
+   "Connecticut",
+   "63",
+   "$15.8 billion",
+   "901,675",
+   "American Eagle Financial Credit Union"
+  ],
+  [
+   "Delaware",
+   "15",
+   "$3.2 billion",
+   "269,408",
+   "Del-One Federal Credit Union"
+  ],
+  [
+   "District of Columbia",
+   "27",
+   "$10.4 billion",
+   "277,823",
+   "Bank Fund Staff Federal Credit Union"
+  ],
+  [
+   "Florida",
+   "106",
+   "$126.8 billion",
+   "8,025,785",
+   "Suncoast Credit Union"
+  ],
+  [
+   "Georgia",
+   "71",
+   "$37.6 billion",
+   "2,332,150",
+   "Delta Community Credit Union"
+  ],
+  [
+   "Hawaii",
+   "45",
+   "$17.5 billion",
+   "884,106",
+   "Hawaii State Federal Credit Union"
+  ],
+  [
+   "Idaho",
+   "20",
+   "$26.6 billion",
+   "1,472,653",
+   "Idaho Central Credit Union"
+  ],
+  [
+   "Illinois",
+   "170",
+   "$73.0 billion",
+   "4,015,768",
+   "Alliant Credit Union"
+  ],
+  [
+   "Indiana",
+   "111",
+   "$46.2 billion",
+   "2,654,633",
+   "Everwise Credit Union"
+  ],
+  [
+   "Iowa",
+   "66",
+   "$36.7 billion",
+   "1,666,300",
+   "Greenstate Credit Union"
+  ],
+  [
+   "Kansas",
+   "61",
+   "$19.7 billion",
+   "1,359,899",
+   "CommunityAmerica Federal Credit Union"
+  ],
+  [
+   "Kentucky",
+   "51",
+   "$17.0 billion",
+   "1,017,099",
+   "Commonwealth Federal Credit Union"
+  ],
+  [
+   "Louisiana",
+   "133",
+   "$17.8 billion",
+   "1,305,990",
+   "Barksdale Federal Credit Union"
+  ],
+  [
+   "Maine",
+   "48",
+   "$13.6 billion",
+   "776,287",
+   "Atlantic Regional Federal Credit Union"
+  ],
+  [
+   "Maryland",
+   "59",
+   "$40.4 billion",
+   "2,181,127",
+   "State Employees CU of Maryland, Inc"
+  ],
+  [
+   "Massachusetts",
+   "120",
+   "$44.2 billion",
+   "2,285,449",
+   "Arise Federal Credit Union"
+  ],
+  [
+   "Michigan",
+   "169",
+   "$121.9 billion",
+   "6,166,977",
+   "Lake Michigan Credit Union"
+  ],
+  [
+   "Minnesota",
+   "79",
+   "$35.6 billion",
+   "1,844,612",
+   "TruStone Financial Credit Union"
+  ],
+  [
+   "Mississippi",
+   "52",
+   "$9.8 billion",
+   "812,432",
+   "Keesler Federal Credit Union"
+  ],
+  [
+   "Missouri",
+   "85",
+   "$19.6 billion",
+   "1,398,906",
+   "First Community Credit Union"
+  ],
+  [
+   "Montana",
+   "40",
+   "$7.8 billion",
+   "425,407",
+   "Whitefish Credit Union Association"
+  ],
+  [
+   "Nebraska",
+   "49",
+   "$6.8 billion",
+   "543,940",
+   "Centris Federal Credit Union"
+  ],
+  [
+   "Nevada",
+   "8",
+   "$4.4 billion",
+   "248,191",
+   "Greater Nevada Credit Union"
+  ],
+  [
+   "New Hampshire",
+   "12",
+   "$14.6 billion",
+   "863,319",
+   "Service Federal Credit Union"
+  ],
+  [
+   "New Jersey",
+   "125",
+   "$15.2 billion",
+   "957,787",
+   "Affinity Federal Credit Union"
+  ],
+  [
+   "New Mexico",
+   "37",
+   "$20.9 billion",
+   "1,167,834",
+   "Nusenda Federal Credit Union"
+  ],
+  [
+   "New York",
+   "267",
+   "$135.4 billion",
+   "7,317,420",
+   "FourLeaf Federal Credit Union"
+  ],
+  [
+   "North Carolina",
+   "56",
+   "$92.1 billion",
+   "5,200,327",
+   "State Employees' Credit Union"
+  ],
+  [
+   "North Dakota",
+   "29",
+   "$6.1 billion",
+   "216,536",
+   "First Community Credit Union"
+  ],
+  [
+   "Ohio",
+   "156",
+   "$46.2 billion",
+   "2,988,017",
+   "Wright-Patt Credit Union, Inc."
+  ],
+  [
+   "Oklahoma",
+   "52",
+   "$22.0 billion",
+   "1,484,174",
+   "Tinker Federal Credit Union"
+  ],
+  [
+   "Oregon",
+   "47",
+   "$40.0 billion",
+   "2,474,093",
+   "OnPoint Community Credit Union"
+  ],
+  [
+   "Pennsylvania",
+   "269",
+   "$84.1 billion",
+   "4,996,920",
+   "Police & Fire Federal Credit Union"
+  ],
+  [
+   "Rhode Island",
+   "14",
+   "$11.3 billion",
+   "512,466",
+   "Navigant Credit Union"
+  ],
+  [
+   "South Carolina",
+   "45",
+   "$25.2 billion",
+   "1,733,875",
+   "Founders Federal Credit Union"
+  ],
+  [
+   "South Dakota",
+   "33",
+   "$6.2 billion",
+   "351,185",
+   "Black Hills Federal Credit Union"
+  ],
+  [
+   "Tennessee",
+   "124",
+   "$49.4 billion",
+   "2,759,742",
+   "Eastman Credit Union"
+  ],
+  [
+   "Texas",
+   "376",
+   "$162.8 billion",
+   "10,516,268",
+   "Randolph-Brooks Federal Credit Union"
+  ],
+  [
+   "Utah",
+   "51",
+   "$70.7 billion",
+   "4,325,674",
+   "America First Federal Credit Union"
+  ],
+  [
+   "Vermont",
+   "12",
+   "$7.4 billion",
+   "454,813",
+   "EastRise Federal Credit Union"
+  ],
+  [
+   "Virginia",
+   "94",
+   "$287.4 billion",
+   "21,696,680",
+   "Navy Federal Credit Union"
+  ],
+  [
+   "Washington",
+   "73",
+   "$95.4 billion",
+   "5,102,589",
+   "Boeing Employees Credit Union"
+  ],
+  [
+   "West Virginia",
+   "74",
+   "$5.2 billion",
+   "375,131",
+   "Bayer Heritage Federal Credit Union"
+  ],
+  [
+   "Wisconsin",
+   "98",
+   "$77.8 billion",
+   "3,928,060",
+   "Summit Credit Union"
+  ],
+  [
+   "Wyoming",
+   "18",
+   "$6.3 billion",
+   "401,685",
+   "Blue Federal Credit Union"
+  ],
+  [
+   "Territories",
+   "11",
+   "$2.4 billion",
+   "195,471",
+   "Caribe Federal Credit Union"
+  ],
+  [
+   "Total",
+   "4,186",
+   "$2.51 trillion",
+   "147,467,044",
+   "Navy Federal Credit Union"
+  ]
+ ],
+ "facts": {
+  "total": "4,186",
+  "assets": "$2.51 trillion",
+  "members": "147,467,044",
+  "membersM": "147.5 million",
+  "s": [
+   [
+    "Texas",
+    "376"
+   ],
+   [
+    "Pennsylvania",
+    "269"
+   ],
+   [
+    "New York",
+    "267"
+   ],
+   [
+    "California",
+    "229"
+   ],
+   [
+    "Illinois",
+    "170"
+   ]
+  ],
+  "first": [
+   "Navy Federal Credit Union",
+   "Vienna",
+   "$204.3 billion",
+   "15.7 million"
+  ],
+  "second": [
+   "State Employees' Credit Union",
+   "$60.1 billion"
+  ],
+  "federal": "2,636",
+  "state": "1,550",
+  "under100m": "2,418",
+  "under100mShare": "58 percent",
+  "over1b": "471",
+  "over1bShare": "80 percent",
+  "under5staff": "1,268",
+  "phone": "4,179",
+  "lowinc": "2,371",
+  "staff": "353,305"
+ },
+ "bytes": {
+  "csv": 575581,
+  "xlsx": 440022
+ }
+}

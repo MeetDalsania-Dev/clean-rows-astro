@@ -1,0 +1,993 @@
+{
+ "slug": "surgery_centers",
+ "total": 6665,
+ "columns": [
+  "Surgery center",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "Phone",
+  "Operating rooms",
+  "Procedure rooms",
+  "Specialties",
+  "Medicare start date",
+  "CMS number"
+ ],
+ "show": [
+  0,
+  2,
+  3,
+  9,
+  8,
+  5
+ ],
+ "top": [
+  [
+   "Le Shangri La",
+   "Scottsdale",
+   "AZ",
+   "2026-09-04",
+   "",
+   "(480) 664 0125"
+  ],
+  [
+   "Surgery Center of Arizona",
+   "Mesa",
+   "AZ",
+   "2026-08-24",
+   "",
+   "(480) 756 6789"
+  ],
+  [
+   "Kirkwood Vascular and Surgical Institute, LLC",
+   "Kirkwood",
+   "MO",
+   "2026-08-21",
+   "",
+   "(410) 499 1078"
+  ],
+  [
+   "Cosurgery",
+   "Villanova",
+   "PA",
+   "2026-08-18",
+   "",
+   "(484) 382 9200"
+  ],
+  [
+   "Longview Surgery Center",
+   "Longview",
+   "TX",
+   "2026-08-14",
+   "",
+   "(903) 653 1823"
+  ],
+  [
+   "Sonoran ASC",
+   "Peoria",
+   "AZ",
+   "2026-08-14",
+   "",
+   "(917) 443 1263"
+  ],
+  [
+   "Burlington ASC LLC",
+   "Hainesport",
+   "NJ",
+   "2026-08-12",
+   "Orthopedics; Pain management",
+   "(609) 521 2776"
+  ],
+  [
+   "Dental Sedation Center of Connecticut, LLC",
+   "Fairfield",
+   "CT",
+   "2026-08-10",
+   "",
+   "(203) 212 3460"
+  ],
+  [
+   "Christus Surgery Center",
+   "San Antonio",
+   "TX",
+   "2026-08-02",
+   "Orthopedics; Pain management; Podiatry",
+   "(210) 839 2620"
+  ],
+  [
+   "Regional Surgical Associates, LLC",
+   "Bel Air",
+   "MD",
+   "2026-07-31",
+   "Podiatry",
+   "(410) 877 4553"
+  ],
+  [
+   "Clearway Surgery Center of Silver Spring, LLC",
+   "Silver Spring",
+   "MD",
+   "2026-07-29",
+   "",
+   "(855) 527 7246"
+  ],
+  [
+   "Chicagoland Surgery Centers, LLC",
+   "Oakbrook Terrace",
+   "IL",
+   "2026-07-20",
+   "Eye surgery",
+   "(630) 332 0822"
+  ],
+  [
+   "Kansas City Urology Surgery Center",
+   "Overland Park",
+   "KS",
+   "2026-07-20",
+   "",
+   "(913) 391 5777"
+  ],
+  [
+   "Children's Dental Surgery Center of Jackson",
+   "Jackson",
+   "NJ",
+   "2026-07-17",
+   "Dental",
+   "(973) 954 5762"
+  ],
+  [
+   "Franciscan Orthoindy Surgery Center, LLC",
+   "West Lafayette",
+   "IN",
+   "2026-07-17",
+   "Orthopedics",
+   "(765) 502 4440"
+  ],
+  [
+   "Lake Nona Surgery Center, LLC",
+   "Orlando",
+   "FL",
+   "2026-07-16",
+   "",
+   "(386) 690 8424"
+  ],
+  [
+   "Trinity Surgery Center",
+   "Greenville",
+   "SC",
+   "2026-07-14",
+   "",
+   "(864) 717 3001"
+  ],
+  [
+   "Grossmont Endoscopy Institute",
+   "La Mesa",
+   "CA",
+   "2026-07-08",
+   "",
+   "(619) 303 9000"
+  ],
+  [
+   "Methodist Surgery Center Richardson LLC",
+   "Richardson",
+   "TX",
+   "2026-07-08",
+   "Orthopedics; Pain management; Podiatry",
+   "(214) 836 0406"
+  ],
+  [
+   "Modern Ambulatory Surgery Center",
+   "Humble",
+   "TX",
+   "2026-07-07",
+   "",
+   "(832) 644 8930"
+  ],
+  [
+   "UT Health RGV Surgery Center",
+   "McAllen",
+   "TX",
+   "2026-07-03",
+   "Orthopedics; Endoscopy; Pain management; Podiatry; Plastic surgery; Ear, nose and throat; Obstetrics and gynecology",
+   "(956) 296 2273"
+  ],
+  [
+   "Summit Ambulatory Surgical Center, L.L.C.",
+   "Upper Marlboro",
+   "MD",
+   "2026-07-01",
+   "",
+   "(443) 386 4255"
+  ],
+  [
+   "ARC Surgery Center North",
+   "Round Rock",
+   "TX",
+   "2026-06-30",
+   "Orthopedics; Endoscopy; Podiatry; Ear, nose and throat; Obstetrics and gynecology",
+   "(281) 513 5000"
+  ],
+  [
+   "Advanced Surgical Ambulatory Partners of Havertown",
+   "Havertown",
+   "PA",
+   "2026-06-26",
+   "",
+   "(484) 434 7500"
+  ],
+  [
+   "Huntsville Surgical Partners, LLC",
+   "Huntsville",
+   "TX",
+   "2026-06-25",
+   "",
+   "(936) 291 4512"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "61",
+   "9",
+   "26",
+   "37",
+   "23"
+  ],
+  [
+   "Alaska",
+   "20",
+   "2",
+   "8",
+   "7",
+   "5"
+  ],
+  [
+   "Arizona",
+   "250",
+   "15",
+   "64",
+   "60",
+   "50"
+  ],
+  [
+   "Arkansas",
+   "85",
+   "5",
+   "17",
+   "29",
+   "22"
+  ],
+  [
+   "California",
+   "934",
+   "41",
+   "337",
+   "256",
+   "276"
+  ],
+  [
+   "Colorado",
+   "134",
+   "5",
+   "58",
+   "44",
+   "42"
+  ],
+  [
+   "Connecticut",
+   "56",
+   "4",
+   "25",
+   "20",
+   "25"
+  ],
+  [
+   "Delaware",
+   "22",
+   "1",
+   "9",
+   "9",
+   "11"
+  ],
+  [
+   "District of Columbia",
+   "3",
+   "1",
+   "1",
+   "0",
+   "2"
+  ],
+  [
+   "Florida",
+   "538",
+   "35",
+   "190",
+   "173",
+   "163"
+  ],
+  [
+   "Georgia",
+   "414",
+   "16",
+   "68",
+   "64",
+   "74"
+  ],
+  [
+   "Hawaii",
+   "24",
+   "0",
+   "9",
+   "15",
+   "10"
+  ],
+  [
+   "Idaho",
+   "65",
+   "7",
+   "13",
+   "22",
+   "11"
+  ],
+  [
+   "Illinois",
+   "136",
+   "5",
+   "81",
+   "66",
+   "56"
+  ],
+  [
+   "Indiana",
+   "147",
+   "10",
+   "65",
+   "55",
+   "42"
+  ],
+  [
+   "Iowa",
+   "34",
+   "2",
+   "17",
+   "16",
+   "18"
+  ],
+  [
+   "Kansas",
+   "74",
+   "3",
+   "20",
+   "27",
+   "21"
+  ],
+  [
+   "Kentucky",
+   "42",
+   "3",
+   "15",
+   "21",
+   "17"
+  ],
+  [
+   "Louisiana",
+   "89",
+   "2",
+   "29",
+   "33",
+   "29"
+  ],
+  [
+   "Maine",
+   "15",
+   "1",
+   "3",
+   "7",
+   "2"
+  ],
+  [
+   "Maryland",
+   "361",
+   "20",
+   "65",
+   "49",
+   "68"
+  ],
+  [
+   "Massachusetts",
+   "55",
+   "0",
+   "13",
+   "24",
+   "12"
+  ],
+  [
+   "Michigan",
+   "128",
+   "9",
+   "61",
+   "56",
+   "39"
+  ],
+  [
+   "Minnesota",
+   "92",
+   "6",
+   "36",
+   "34",
+   "22"
+  ],
+  [
+   "Mississippi",
+   "88",
+   "10",
+   "19",
+   "31",
+   "19"
+  ],
+  [
+   "Missouri",
+   "97",
+   "5",
+   "32",
+   "36",
+   "29"
+  ],
+  [
+   "Montana",
+   "26",
+   "2",
+   "14",
+   "12",
+   "3"
+  ],
+  [
+   "Nebraska",
+   "46",
+   "0",
+   "16",
+   "21",
+   "15"
+  ],
+  [
+   "Nevada",
+   "92",
+   "10",
+   "35",
+   "18",
+   "18"
+  ],
+  [
+   "New Hampshire",
+   "28",
+   "0",
+   "16",
+   "6",
+   "8"
+  ],
+  [
+   "New Jersey",
+   "253",
+   "12",
+   "111",
+   "58",
+   "85"
+  ],
+  [
+   "New Mexico",
+   "23",
+   "3",
+   "4",
+   "8",
+   "5"
+  ],
+  [
+   "New York",
+   "193",
+   "11",
+   "79",
+   "59",
+   "60"
+  ],
+  [
+   "North Carolina",
+   "155",
+   "4",
+   "44",
+   "39",
+   "86"
+  ],
+  [
+   "North Dakota",
+   "15",
+   "0",
+   "5",
+   "8",
+   "6"
+  ],
+  [
+   "Ohio",
+   "217",
+   "9",
+   "59",
+   "72",
+   "72"
+  ],
+  [
+   "Oklahoma",
+   "43",
+   "4",
+   "10",
+   "18",
+   "10"
+  ],
+  [
+   "Oregon",
+   "91",
+   "1",
+   "36",
+   "37",
+   "24"
+  ],
+  [
+   "Pennsylvania",
+   "243",
+   "16",
+   "62",
+   "86",
+   "88"
+  ],
+  [
+   "Rhode Island",
+   "16",
+   "1",
+   "2",
+   "2",
+   "5"
+  ],
+  [
+   "South Carolina",
+   "89",
+   "9",
+   "26",
+   "29",
+   "37"
+  ],
+  [
+   "South Dakota",
+   "15",
+   "0",
+   "2",
+   "6",
+   "3"
+  ],
+  [
+   "Tennessee",
+   "163",
+   "8",
+   "54",
+   "66",
+   "35"
+  ],
+  [
+   "Texas",
+   "524",
+   "47",
+   "196",
+   "162",
+   "185"
+  ],
+  [
+   "Utah",
+   "64",
+   "6",
+   "28",
+   "24",
+   "16"
+  ],
+  [
+   "Vermont",
+   "2",
+   "0",
+   "0",
+   "1",
+   "1"
+  ],
+  [
+   "Virginia",
+   "82",
+   "8",
+   "39",
+   "32",
+   "23"
+  ],
+  [
+   "Washington",
+   "168",
+   "6",
+   "44",
+   "55",
+   "41"
+  ],
+  [
+   "West Virginia",
+   "6",
+   "0",
+   "2",
+   "2",
+   "2"
+  ],
+  [
+   "Wisconsin",
+   "93",
+   "8",
+   "32",
+   "22",
+   "24"
+  ],
+  [
+   "Wyoming",
+   "19",
+   "0",
+   "12",
+   "10",
+   "11"
+  ],
+  [
+   "Territories",
+   "35",
+   "3",
+   "8",
+   "20",
+   "7"
+  ],
+  [
+   "Total",
+   "6,665",
+   "385",
+   "2,217",
+   "2,064",
+   "1,958"
+  ]
+ ],
+ "facts": {
+  "total": "6,665",
+  "s": [
+   [
+    "California",
+    "934"
+   ],
+   [
+    "Florida",
+    "538"
+   ],
+   [
+    "Texas",
+    "524"
+   ],
+   [
+    "Georgia",
+    "414"
+   ],
+   [
+    "Maryland",
+    "361"
+   ]
+  ],
+  "odd": "10",
+  "known": "6,213",
+  "one": "1,183",
+  "two": "2,084",
+  "upto2": "53 percent",
+  "five": "896",
+  "spec": [
+   [
+    "Orthopedics",
+    "2,217",
+    "39 percent"
+   ],
+   [
+    "Pain management",
+    "2,216",
+    "39 percent"
+   ],
+   [
+    "Eye surgery",
+    "2,064",
+    "37 percent"
+   ],
+   [
+    "Endoscopy",
+    "1,958",
+    "35 percent"
+   ],
+   [
+    "Plastic surgery",
+    "1,679",
+    "30 percent"
+   ],
+   [
+    "Podiatry",
+    "1,643",
+    "29 percent"
+   ],
+   [
+    "Ear, nose and throat",
+    "1,385",
+    "25 percent"
+   ],
+   [
+    "Obstetrics and gynecology",
+    "1,068",
+    "19 percent"
+   ],
+   [
+    "Dental",
+    "476",
+    "8 percent"
+   ]
+  ],
+  "withSpec": "5,619",
+  "single": "2,990",
+  "y2025": "385",
+  "y2026": "133",
+  "latest": "2026-09-04",
+  "phone": "6,609",
+  "cities": [
+   [
+    "Las Vegas, Nevada",
+    "60"
+   ],
+   [
+    "Houston, Texas",
+    "52"
+   ],
+   [
+    "Atlanta, Georgia",
+    "51"
+   ],
+   [
+    "San Antonio, Texas",
+    "47"
+   ],
+   [
+    "Beverly Hills, California",
+    "47"
+   ],
+   [
+    "Phoenix, Arizona",
+    "45"
+   ],
+   [
+    "Austin, Texas",
+    "35"
+   ],
+   [
+    "Scottsdale, Arizona",
+    "34"
+   ]
+  ]
+ },
+ "bytes": {
+  "csv": 1020856,
+  "xlsx": 602578
+ }
+}

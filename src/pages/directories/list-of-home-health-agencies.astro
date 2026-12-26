@@ -1,0 +1,11 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import DirectoryBody from "../../components/editorial/DirectoryBody.astro";
+import { HUB, directory } from "../../data/directories";
+import { datasetSchema } from "../../lib/directory-schema";
+const dir = directory("/directories/list-of-home-health-agencies");
+---
+
+<Layout title={dir.title} description={dir.meta} label={dir.name} crumb={HUB} faqs={dir.faqs} extraSchema={[datasetSchema(dir)]}>
+  <DirectoryBody {dir} />
+</Layout>

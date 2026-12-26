@@ -1,0 +1,1000 @@
+{
+ "slug": "colleges",
+ "total": 3989,
+ "columns": [
+  "College",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "Phone",
+  "Website",
+  "Control",
+  "Level",
+  "Students",
+  "Historically Black college",
+  "NCES unit number"
+ ],
+ "show": [
+  0,
+  2,
+  3,
+  9,
+  7,
+  6
+ ],
+ "top": [
+  [
+   "Western Governors University",
+   "Salt Lake City",
+   "UT",
+   "282,150",
+   "Private nonprofit",
+   "www.wgu.edu"
+  ],
+  [
+   "Southern New Hampshire University",
+   "Manchester",
+   "NH",
+   "255,134",
+   "Private nonprofit",
+   "www.snhu.edu"
+  ],
+  [
+   "Ivy Tech Community College",
+   "Indianapolis",
+   "IN",
+   "178,903",
+   "Public",
+   "www.ivytech.edu"
+  ],
+  [
+   "Grand Canyon University",
+   "Phoenix",
+   "AZ",
+   "170,467",
+   "Private for profit",
+   "www.gcu.edu"
+  ],
+  [
+   "University of Phoenix-Arizona",
+   "Phoenix",
+   "AZ",
+   "156,956",
+   "Private for profit",
+   "www.phoenix.edu"
+  ],
+  [
+   "Liberty University",
+   "Lynchburg",
+   "VA",
+   "143,337",
+   "Private nonprofit",
+   "www.liberty.edu"
+  ],
+  [
+   "Lone Star College System",
+   "The Woodlands",
+   "TX",
+   "107,793",
+   "Public",
+   "www.lonestar.edu"
+  ],
+  [
+   "Dallas College",
+   "Dallas",
+   "TX",
+   "104,064",
+   "Public",
+   "www.dallascollege.edu"
+  ],
+  [
+   "Arizona State University Digital Immersion",
+   "Scottsdale",
+   "AZ",
+   "98,316",
+   "Public",
+   "www.asu.edu"
+  ],
+  [
+   "American Public University System",
+   "Charles Town",
+   "WV",
+   "95,158",
+   "Private for profit",
+   "www.apus.edu"
+  ],
+  [
+   "University of Maryland Global Campus",
+   "Adelphi",
+   "MD",
+   "94,890",
+   "Public",
+   "www.umgc.edu"
+  ],
+  [
+   "Arizona State University Campus Immersion",
+   "Tempe",
+   "AZ",
+   "86,547",
+   "Public",
+   "www.asu.edu"
+  ],
+  [
+   "Miami Dade College",
+   "Miami",
+   "FL",
+   "84,258",
+   "Public",
+   "www.mdc.edu"
+  ],
+  [
+   "Texas A&M University-College Station",
+   "College Station",
+   "TX",
+   "81,239",
+   "Public",
+   "www.tamu.edu"
+  ],
+  [
+   "Capella University",
+   "Minneapolis",
+   "MN",
+   "81,047",
+   "Private for profit",
+   "www.capella.edu"
+  ],
+  [
+   "University of Central Florida",
+   "Orlando",
+   "FL",
+   "80,755",
+   "Public",
+   "www.ucf.edu"
+  ],
+  [
+   "Northern Virginia Community College",
+   "Annandale",
+   "VA",
+   "73,320",
+   "Public",
+   "www.nvcc.edu"
+  ],
+  [
+   "Walden University",
+   "Minneapolis",
+   "MN",
+   "72,855",
+   "Private for profit",
+   "www.waldenu.edu"
+  ],
+  [
+   "Houston Community College",
+   "Houston",
+   "TX",
+   "71,898",
+   "Public",
+   "www.hccs.edu"
+  ],
+  [
+   "Florida International University",
+   "Miami",
+   "FL",
+   "67,081",
+   "Public",
+   "www.fiu.edu"
+  ],
+  [
+   "Purdue University Global",
+   "West Lafayette",
+   "IN",
+   "66,383",
+   "Public",
+   "www.purdueglobal.edu"
+  ],
+  [
+   "Ohio State University-Main Campus",
+   "Columbus",
+   "OH",
+   "65,036",
+   "Public",
+   "www.osu.edu"
+  ],
+  [
+   "Tarrant County College District",
+   "Fort Worth",
+   "TX",
+   "64,887",
+   "Public",
+   "www.tccd.edu"
+  ],
+  [
+   "New York University",
+   "New York",
+   "NY",
+   "63,571",
+   "Private nonprofit",
+   "www.nyu.edu"
+  ],
+  [
+   "Valencia College",
+   "Orlando",
+   "FL",
+   "63,109",
+   "Public",
+   "valenciacollege.edu"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AS",
+   "American Samoa"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MH",
+   "Marshall Islands"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "FM",
+   "Micronesia"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "MP",
+   "Northern Mariana Islands"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PW",
+   "Palau"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "59",
+   "37",
+   "18",
+   "4",
+   "390,264",
+   "The University of Alabama"
+  ],
+  [
+   "Alaska",
+   "9",
+   "4",
+   "3",
+   "2",
+   "38,017",
+   "University of Alaska Anchorage"
+  ],
+  [
+   "Arizona",
+   "70",
+   "25",
+   "13",
+   "32",
+   "954,152",
+   "Grand Canyon University"
+  ],
+  [
+   "Arkansas",
+   "53",
+   "34",
+   "18",
+   "1",
+   "194,771",
+   "University of Arkansas"
+  ],
+  [
+   "California",
+   "441",
+   "154",
+   "152",
+   "135",
+   "3,641,416",
+   "University of the People"
+  ],
+  [
+   "Colorado",
+   "60",
+   "29",
+   "9",
+   "22",
+   "491,878",
+   "Colorado Technical University-Colorado Springs"
+  ],
+  [
+   "Connecticut",
+   "31",
+   "12",
+   "16",
+   "3",
+   "262,690",
+   "Connecticut State Community College"
+  ],
+  [
+   "Delaware",
+   "6",
+   "3",
+   "2",
+   "1",
+   "71,145",
+   "University of Delaware"
+  ],
+  [
+   "District of Columbia",
+   "20",
+   "1",
+   "13",
+   "6",
+   "118,439",
+   "George Washington University"
+  ],
+  [
+   "Florida",
+   "174",
+   "41",
+   "59",
+   "74",
+   "1,370,618",
+   "Miami Dade College"
+  ],
+  [
+   "Georgia",
+   "110",
+   "50",
+   "40",
+   "20",
+   "705,326",
+   "Georgia Institute of Technology-Main Campus"
+  ],
+  [
+   "Hawaii",
+   "18",
+   "10",
+   "5",
+   "3",
+   "79,415",
+   "University of Hawaii at Manoa"
+  ],
+  [
+   "Idaho",
+   "17",
+   "8",
+   "5",
+   "4",
+   "187,142",
+   "Brigham Young University-Idaho"
+  ],
+  [
+   "Illinois",
+   "147",
+   "57",
+   "77",
+   "13",
+   "985,071",
+   "University of Illinois Urbana-Champaign"
+  ],
+  [
+   "Indiana",
+   "70",
+   "16",
+   "42",
+   "12",
+   "649,025",
+   "Ivy Tech Community College"
+  ],
+  [
+   "Iowa",
+   "54",
+   "19",
+   "32",
+   "3",
+   "254,058",
+   "Des Moines Area Community College"
+  ],
+  [
+   "Kansas",
+   "62",
+   "33",
+   "25",
+   "4",
+   "248,372",
+   "University of Kansas"
+  ],
+  [
+   "Kentucky",
+   "60",
+   "24",
+   "26",
+   "10",
+   "347,819",
+   "University of Kentucky"
+  ],
+  [
+   "Louisiana",
+   "58",
+   "31",
+   "19",
+   "8",
+   "306,193",
+   "Louisiana State University and Agricultural & Mechanical College"
+  ],
+  [
+   "Maine",
+   "29",
+   "14",
+   "14",
+   "1",
+   "101,626",
+   "University of Maine"
+  ],
+  [
+   "Maryland",
+   "52",
+   "30",
+   "18",
+   "4",
+   "456,326",
+   "University of Maryland Global Campus"
+  ],
+  [
+   "Massachusetts",
+   "105",
+   "30",
+   "74",
+   "1",
+   "587,464",
+   "Boston University"
+  ],
+  [
+   "Michigan",
+   "90",
+   "46",
+   "37",
+   "7",
+   "595,960",
+   "Michigan State University"
+  ],
+  [
+   "Minnesota",
+   "79",
+   "40",
+   "34",
+   "5",
+   "531,368",
+   "Capella University"
+  ],
+  [
+   "Mississippi",
+   "35",
+   "23",
+   "9",
+   "3",
+   "196,984",
+   "University of Mississippi"
+  ],
+  [
+   "Missouri",
+   "94",
+   "27",
+   "53",
+   "14",
+   "416,745",
+   "University of Missouri-Columbia"
+  ],
+  [
+   "Montana",
+   "24",
+   "18",
+   "5",
+   "1",
+   "58,972",
+   "Montana State University"
+  ],
+  [
+   "Nebraska",
+   "34",
+   "16",
+   "15",
+   "3",
+   "176,977",
+   "University of Nebraska-Lincoln"
+  ],
+  [
+   "Nevada",
+   "20",
+   "7",
+   "3",
+   "10",
+   "148,304",
+   "College of Southern Nevada"
+  ],
+  [
+   "New Hampshire",
+   "23",
+   "13",
+   "10",
+   "0",
+   "326,929",
+   "Southern New Hampshire University"
+  ],
+  [
+   "New Jersey",
+   "89",
+   "33",
+   "44",
+   "12",
+   "500,169",
+   "Rutgers University-New Brunswick"
+  ],
+  [
+   "New Mexico",
+   "36",
+   "28",
+   "3",
+   "5",
+   "147,515",
+   "Central New Mexico Community College"
+  ],
+  [
+   "New York",
+   "296",
+   "81",
+   "193",
+   "22",
+   "1,422,027",
+   "New York University"
+  ],
+  [
+   "North Carolina",
+   "137",
+   "75",
+   "50",
+   "12",
+   "704,759",
+   "North Carolina State University at Raleigh"
+  ],
+  [
+   "North Dakota",
+   "20",
+   "14",
+   "5",
+   "1",
+   "64,815",
+   "University of North Dakota"
+  ],
+  [
+   "Ohio",
+   "161",
+   "61",
+   "70",
+   "30",
+   "784,330",
+   "Ohio State University-Main Campus"
+  ],
+  [
+   "Oklahoma",
+   "51",
+   "30",
+   "16",
+   "5",
+   "232,677",
+   "University of Oklahoma-Norman Campus"
+  ],
+  [
+   "Oregon",
+   "48",
+   "26",
+   "19",
+   "3",
+   "283,936",
+   "Oregon State University"
+  ],
+  [
+   "Pennsylvania",
+   "202",
+   "58",
+   "111",
+   "33",
+   "784,610",
+   "Pennsylvania State University-Main Campus"
+  ],
+  [
+   "Rhode Island",
+   "14",
+   "3",
+   "11",
+   "0",
+   "91,775",
+   "University of Rhode Island"
+  ],
+  [
+   "South Carolina",
+   "66",
+   "33",
+   "24",
+   "9",
+   "305,004",
+   "University of South Carolina-Columbia"
+  ],
+  [
+   "South Dakota",
+   "21",
+   "13",
+   "6",
+   "2",
+   "70,005",
+   "South Dakota State University"
+  ],
+  [
+   "Tennessee",
+   "81",
+   "24",
+   "43",
+   "14",
+   "386,855",
+   "The University of Tennessee-Knoxville"
+  ],
+  [
+   "Texas",
+   "244",
+   "102",
+   "72",
+   "70",
+   "2,096,168",
+   "Lone Star College System"
+  ],
+  [
+   "Utah",
+   "25",
+   "8",
+   "5",
+   "12",
+   "600,513",
+   "Western Governors University"
+  ],
+  [
+   "Vermont",
+   "13",
+   "3",
+   "10",
+   "0",
+   "54,028",
+   "University of Vermont"
+  ],
+  [
+   "Virginia",
+   "108",
+   "40",
+   "42",
+   "26",
+   "712,121",
+   "Liberty University"
+  ],
+  [
+   "Washington",
+   "73",
+   "42",
+   "25",
+   "6",
+   "435,687",
+   "University of Washington-Seattle Campus"
+  ],
+  [
+   "West Virginia",
+   "39",
+   "21",
+   "9",
+   "9",
+   "199,249",
+   "American Public University System"
+  ],
+  [
+   "Wisconsin",
+   "65",
+   "32",
+   "30",
+   "3",
+   "411,405",
+   "University of Wisconsin-Madison"
+  ],
+  [
+   "Wyoming",
+   "9",
+   "8",
+   "0",
+   "1",
+   "37,593",
+   "University of Wyoming"
+  ],
+  [
+   "Territories",
+   "87",
+   "25",
+   "47",
+   "15",
+   "212,109",
+   "NUC University"
+  ],
+  [
+   "Total",
+   "3,989",
+   "1,612",
+   "1,681",
+   "696",
+   "25,430,816",
+   "Western Governors University"
+  ]
+ ],
+ "facts": {
+  "total": "3,989",
+  "students": "25,430,816",
+  "studentsM": "25.4 million",
+  "s": [
+   [
+    "California",
+    "441"
+   ],
+   [
+    "New York",
+    "296"
+   ],
+   [
+    "Texas",
+    "244"
+   ],
+   [
+    "Pennsylvania",
+    "202"
+   ],
+   [
+    "Florida",
+    "174"
+   ]
+  ],
+  "public": "1,612",
+  "nonprofit": "1,681",
+  "forprofit": "696",
+  "publicStudents": "72 percent",
+  "publicShare": "40 percent",
+  "four": "2,770",
+  "two": "1,219",
+  "twoPublic": "764",
+  "under1000": "1,322",
+  "under1000Share": "33 percent",
+  "over20k": "298",
+  "over20kStudents": "46 percent",
+  "hbcu": "102",
+  "first": [
+   "Western Governors University",
+   "Salt Lake City",
+   "282,150"
+  ],
+  "second": [
+   "Southern New Hampshire University",
+   "255,134"
+  ],
+  "web": "3,987",
+  "phone": "3,988"
+ },
+ "bytes": {
+  "csv": 583853,
+  "xlsx": 387624
+ }
+}

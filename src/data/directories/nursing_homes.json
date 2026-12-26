@@ -1,0 +1,940 @@
+{
+ "slug": "nursing_homes",
+ "total": 14681,
+ "columns": [
+  "Nursing home",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "County",
+  "Phone",
+  "Certified beds",
+  "Average residents per day",
+  "Ownership",
+  "Chain",
+  "Homes in chain",
+  "CMS number"
+ ],
+ "show": [
+  0,
+  2,
+  3,
+  7,
+  10,
+  6
+ ],
+ "top": [
+  [
+   "Hebrew Home for the Aged at Riverdale",
+   "Riverdale",
+   "NY",
+   "843",
+   "",
+   "(718) 581 1000"
+  ],
+  [
+   "The Plaza Rehab and Nursing Center",
+   "Bronx",
+   "NY",
+   "816",
+   "Citadel Care Centers",
+   "(718) 410 1500"
+  ],
+  [
+   "Coler Rehabilitation and Nursing Care Center",
+   "Roosevelt Island",
+   "NY",
+   "815",
+   "New York City Health + Hospitals",
+   "(212) 848 6000"
+  ],
+  [
+   "Fair Acres Geriatric Center",
+   "Lima",
+   "PA",
+   "778",
+   "",
+   "(610) 891 5700"
+  ],
+  [
+   "Laguna Honda Hospital & Rehabilitation Ctr D/P SNF",
+   "San Francisco",
+   "CA",
+   "769",
+   "",
+   "(415) 759 2300"
+  ],
+  [
+   "Kings Harbor Multicare Cente",
+   "Bronx",
+   "NY",
+   "720",
+   "",
+   "(718) 320 0400"
+  ],
+  [
+   "Isabella Geriatric Center Inc",
+   "New York",
+   "NY",
+   "705",
+   "",
+   "(212) 342 9200"
+  ],
+  [
+   "Iowa Veterans Home",
+   "Marshalltown",
+   "IA",
+   "702",
+   "",
+   "(641) 752 1501"
+  ],
+  [
+   "Northampton County-Gracedale",
+   "Nazareth",
+   "PA",
+   "688",
+   "",
+   "(610) 746 1900"
+  ],
+  [
+   "Terence Cardinal Cooke Health Care Center",
+   "New York",
+   "NY",
+   "679",
+   "Archcare",
+   "(212) 360 1000"
+  ],
+  [
+   "Cedarbrook Senior Care and Rehabilitation",
+   "Allentown",
+   "PA",
+   "670",
+   "",
+   "(610) 395 3727"
+  ],
+  [
+   "Woodbury Heights Nursing and Rehabilitation Center",
+   "Woodbury",
+   "NY",
+   "606",
+   "",
+   "(516) 921 3900"
+  ],
+  [
+   "A Holly Patterson Extended Care Facility",
+   "Uniondale",
+   "NY",
+   "589",
+   "",
+   "(516) 572 1400"
+  ],
+  [
+   "Friendship Rehab and Health",
+   "Beaver",
+   "PA",
+   "589",
+   "",
+   "(724) 775 7100"
+  ],
+  [
+   "Loretto Health and Rehabilitation Center",
+   "Syracuse",
+   "NY",
+   "583",
+   "",
+   "(315) 469 5570"
+  ],
+  [
+   "Clove Lakes Health Care and Rehabilitation Center",
+   "Staten Island",
+   "NY",
+   "576",
+   "Infinite Care",
+   "(718) 289 7900"
+  ],
+  [
+   "Bergen New Bridge Medical Center",
+   "Paramus",
+   "NJ",
+   "574",
+   "",
+   "(201) 967 4000"
+  ],
+  [
+   "Monroe Community Hospital",
+   "Rochester",
+   "NY",
+   "566",
+   "",
+   "(585) 760 6500"
+  ],
+  [
+   "Hebrew Home of Greater Washington",
+   "Rockville",
+   "MD",
+   "558",
+   "",
+   "(301) 770 8310"
+  ],
+  [
+   "Lincoln Park Care Center",
+   "Lincoln Park",
+   "NJ",
+   "547",
+   "Center Management Group",
+   "(973) 696 3300"
+  ],
+  [
+   "Rutland Nursing Home, Inc",
+   "Brooklyn",
+   "NY",
+   "538",
+   "",
+   "(718) 604 5221"
+  ],
+  [
+   "Parker Jewish Institute for Health Care & Rehab",
+   "New Hyde Park",
+   "NY",
+   "527",
+   "",
+   "(718) 289 2100"
+  ],
+  [
+   "Workmen's Circle Multicare Center",
+   "Bronx",
+   "NY",
+   "524",
+   "Cassena Care",
+   "(718) 379 8100"
+  ],
+  [
+   "The Riverside",
+   "New York",
+   "NY",
+   "520",
+   "Carerite Centers",
+   "(646) 505 3500"
+  ],
+  [
+   "Triboro Center for Rehabilitation and Nursing",
+   "Bronx",
+   "NY",
+   "515",
+   "Centers Health Care",
+   "(718) 293 1500"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "224",
+   "26,504",
+   "21,988",
+   "83 percent",
+   "169"
+  ],
+  [
+   "Alaska",
+   "20",
+   "815",
+   "748",
+   "92 percent",
+   "7"
+  ],
+  [
+   "Arizona",
+   "140",
+   "15,898",
+   "12,138",
+   "77 percent",
+   "113"
+  ],
+  [
+   "Arkansas",
+   "221",
+   "24,103",
+   "17,213",
+   "71 percent",
+   "187"
+  ],
+  [
+   "California",
+   "1,164",
+   "114,977",
+   "101,273",
+   "88 percent",
+   "846"
+  ],
+  [
+   "Colorado",
+   "210",
+   "19,755",
+   "15,669",
+   "79 percent",
+   "155"
+  ],
+  [
+   "Connecticut",
+   "190",
+   "22,281",
+   "19,323",
+   "87 percent",
+   "111"
+  ],
+  [
+   "Delaware",
+   "44",
+   "4,739",
+   "3,937",
+   "83 percent",
+   "35"
+  ],
+  [
+   "District of Columbia",
+   "16",
+   "2,469",
+   "1,811",
+   "81 percent",
+   "2"
+  ],
+  [
+   "Florida",
+   "694",
+   "84,417",
+   "74,676",
+   "89 percent",
+   "535"
+  ],
+  [
+   "Georgia",
+   "355",
+   "39,292",
+   "31,808",
+   "81 percent",
+   "253"
+  ],
+  [
+   "Hawaii",
+   "43",
+   "4,248",
+   "3,439",
+   "81 percent",
+   "21"
+  ],
+  [
+   "Idaho",
+   "80",
+   "6,123",
+   "4,580",
+   "75 percent",
+   "64"
+  ],
+  [
+   "Illinois",
+   "663",
+   "84,798",
+   "62,564",
+   "74 percent",
+   "483"
+  ],
+  [
+   "Indiana",
+   "507",
+   "48,825",
+   "36,699",
+   "75 percent",
+   "433"
+  ],
+  [
+   "Iowa",
+   "387",
+   "25,108",
+   "20,199",
+   "80 percent",
+   "225"
+  ],
+  [
+   "Kansas",
+   "297",
+   "18,069",
+   "14,867",
+   "83 percent",
+   "186"
+  ],
+  [
+   "Kentucky",
+   "266",
+   "25,380",
+   "21,859",
+   "86 percent",
+   "194"
+  ],
+  [
+   "Louisiana",
+   "265",
+   "32,222",
+   "23,913",
+   "74 percent",
+   "168"
+  ],
+  [
+   "Maine",
+   "78",
+   "5,830",
+   "4,999",
+   "87 percent",
+   "49"
+  ],
+  [
+   "Maryland",
+   "221",
+   "27,188",
+   "23,127",
+   "85 percent",
+   "162"
+  ],
+  [
+   "Massachusetts",
+   "341",
+   "40,920",
+   "33,289",
+   "81 percent",
+   "225"
+  ],
+  [
+   "Michigan",
+   "422",
+   "44,006",
+   "35,950",
+   "82 percent",
+   "312"
+  ],
+  [
+   "Minnesota",
+   "336",
+   "23,954",
+   "20,248",
+   "85 percent",
+   "192"
+  ],
+  [
+   "Mississippi",
+   "202",
+   "17,521",
+   "14,774",
+   "85 percent",
+   "126"
+  ],
+  [
+   "Missouri",
+   "486",
+   "49,938",
+   "35,555",
+   "71 percent",
+   "349"
+  ],
+  [
+   "Montana",
+   "62",
+   "4,997",
+   "3,380",
+   "68 percent",
+   "32"
+  ],
+  [
+   "Nebraska",
+   "180",
+   "13,715",
+   "9,842",
+   "72 percent",
+   "96"
+  ],
+  [
+   "Nevada",
+   "65",
+   "7,138",
+   "6,122",
+   "86 percent",
+   "49"
+  ],
+  [
+   "New Hampshire",
+   "73",
+   "7,344",
+   "5,963",
+   "81 percent",
+   "33"
+  ],
+  [
+   "New Jersey",
+   "348",
+   "50,998",
+   "42,175",
+   "83 percent",
+   "242"
+  ],
+  [
+   "New Mexico",
+   "68",
+   "6,934",
+   "5,811",
+   "84 percent",
+   "51"
+  ],
+  [
+   "New York",
+   "592",
+   "111,253",
+   "98,959",
+   "89 percent",
+   "301"
+  ],
+  [
+   "North Carolina",
+   "418",
+   "43,830",
+   "36,206",
+   "83 percent",
+   "327"
+  ],
+  [
+   "North Dakota",
+   "72",
+   "4,937",
+   "4,559",
+   "92 percent",
+   "27"
+  ],
+  [
+   "Ohio",
+   "924",
+   "81,248",
+   "67,386",
+   "83 percent",
+   "697"
+  ],
+  [
+   "Oklahoma",
+   "285",
+   "27,702",
+   "17,222",
+   "63 percent",
+   "150"
+  ],
+  [
+   "Oregon",
+   "128",
+   "10,602",
+   "7,334",
+   "70 percent",
+   "108"
+  ],
+  [
+   "Pennsylvania",
+   "656",
+   "82,991",
+   "68,304",
+   "83 percent",
+   "399"
+  ],
+  [
+   "Rhode Island",
+   "71",
+   "8,135",
+   "6,812",
+   "86 percent",
+   "42"
+  ],
+  [
+   "South Carolina",
+   "187",
+   "19,631",
+   "17,243",
+   "88 percent",
+   "135"
+  ],
+  [
+   "South Dakota",
+   "96",
+   "5,853",
+   "4,920",
+   "84 percent",
+   "49"
+  ],
+  [
+   "Tennessee",
+   "303",
+   "34,622",
+   "25,276",
+   "73 percent",
+   "233"
+  ],
+  [
+   "Texas",
+   "1,177",
+   "133,418",
+   "88,869",
+   "67 percent",
+   "949"
+  ],
+  [
+   "Utah",
+   "97",
+   "8,379",
+   "5,829",
+   "70 percent",
+   "79"
+  ],
+  [
+   "Vermont",
+   "33",
+   "2,951",
+   "2,443",
+   "83 percent",
+   "16"
+  ],
+  [
+   "Virginia",
+   "289",
+   "32,648",
+   "28,364",
+   "87 percent",
+   "218"
+  ],
+  [
+   "Washington",
+   "193",
+   "18,763",
+   "14,571",
+   "78 percent",
+   "140"
+  ],
+  [
+   "West Virginia",
+   "123",
+   "10,707",
+   "9,658",
+   "90 percent",
+   "94"
+  ],
+  [
+   "Wisconsin",
+   "323",
+   "24,756",
+   "17,475",
+   "71 percent",
+   "194"
+  ],
+  [
+   "Wyoming",
+   "36",
+   "2,938",
+   "2,004",
+   "68 percent",
+   "14"
+  ],
+  [
+   "Territories",
+   "10",
+   "339",
+   "239",
+   "71 percent",
+   "0"
+  ],
+  [
+   "Total",
+   "14,681",
+   "1,566,209",
+   "1,253,612",
+   "80 percent",
+   "10,277"
+  ]
+ ],
+ "facts": {
+  "total": "14,681",
+  "beds": "1,566,209",
+  "residents": "1,253,612",
+  "full": "80 percent",
+  "s": [
+   [
+    "Texas",
+    "1,177"
+   ],
+   [
+    "California",
+    "1,164"
+   ],
+   [
+    "Ohio",
+    "924"
+   ],
+   [
+    "Florida",
+    "694"
+   ],
+   [
+    "Illinois",
+    "663"
+   ]
+  ],
+  "forprofit": "10,882",
+  "forprofitShare": "74 percent",
+  "nonprofit": "2,849",
+  "gov": "950",
+  "chain": "10,277",
+  "chainShare": "70 percent",
+  "chains": "613",
+  "indep": "4,404",
+  "topChains": [
+   [
+    "The Ensign Group",
+    "350"
+   ],
+   [
+    "PACS Group",
+    "279"
+   ],
+   [
+    "Life Care Centers of America",
+    "194"
+   ],
+   [
+    "Genesis Healthcare",
+    "183"
+   ],
+   [
+    "Creative Solutions in Healthcare",
+    "148"
+   ]
+  ],
+  "under60": "2,674",
+  "over200": "833",
+  "avg": "107",
+  "first": [
+   "Hebrew Home for the Aged at Riverdale",
+   "Riverdale",
+   "843"
+  ],
+  "phone": "14,681"
+ },
+ "bytes": {
+  "csv": 2180042,
+  "xlsx": 1400221
+ }
+}

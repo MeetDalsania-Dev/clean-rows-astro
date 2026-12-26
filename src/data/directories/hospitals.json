@@ -1,0 +1,953 @@
+{
+ "slug": "hospitals",
+ "total": 5435,
+ "columns": [
+  "Hospital",
+  "Type",
+  "Ownership",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "County",
+  "Phone",
+  "Beds",
+  "Emergency services",
+  "CMS number"
+ ],
+ "show": [
+  0,
+  4,
+  5,
+  9,
+  1,
+  8
+ ],
+ "top": [
+  [
+   "AdventHealth Orlando",
+   "Orlando",
+   "FL",
+   "2,863",
+   "Acute care hospital",
+   "(407) 303 1976"
+  ],
+  [
+   "New York-Presbyterian Hospital",
+   "New York",
+   "NY",
+   "2,850",
+   "Acute care hospital",
+   "(212) 746 5454"
+  ],
+  [
+   "Methodist Hospital",
+   "San Antonio",
+   "TX",
+   "1,863",
+   "Acute care hospital",
+   "(210) 575 4000"
+  ],
+  [
+   "NYU Langone Hospitals",
+   "New York",
+   "NY",
+   "1,663",
+   "Acute care hospital",
+   "(212) 263 7300"
+  ],
+  [
+   "Jackson Health System",
+   "Miami",
+   "FL",
+   "1,595",
+   "Acute care hospital",
+   "(305) 585 1111"
+  ],
+  [
+   "Orlando Health",
+   "Orlando",
+   "FL",
+   "1,544",
+   "Acute care hospital",
+   "(321) 841 5111"
+  ],
+  [
+   "Norton Hospitals, Inc",
+   "Louisville",
+   "KY",
+   "1,541",
+   "Acute care hospital",
+   "(502) 629 8000"
+  ],
+  [
+   "Montefiore Medical Center",
+   "Bronx",
+   "NY",
+   "1,450",
+   "Acute care hospital",
+   "(718) 920 4321"
+  ],
+  [
+   "Memorial Hermann Hospital System",
+   "Houston",
+   "TX",
+   "1,433",
+   "Acute care hospital",
+   "(713) 448 6796"
+  ],
+  [
+   "Yale-New Haven Hospital",
+   "New Haven",
+   "CT",
+   "1,402",
+   "Acute care hospital",
+   "(203) 688 4242"
+  ],
+  [
+   "Methodist Hospitals of Memphis",
+   "Memphis",
+   "TN",
+   "1,368",
+   "Acute care hospital",
+   "(901) 516 8274"
+  ],
+  [
+   "St Josephs Hospital",
+   "Tampa",
+   "FL",
+   "1,345",
+   "Acute care hospital",
+   "(813) 870 4398"
+  ],
+  [
+   "Cleveland Clinic",
+   "Cleveland",
+   "OH",
+   "1,318",
+   "Acute care hospital",
+   "(216) 952 9829"
+  ],
+  [
+   "Barnes Jewish Hospital",
+   "Saint Louis",
+   "MO",
+   "1,279",
+   "Acute care hospital",
+   "(314) 747 3000"
+  ],
+  [
+   "Indiana University Health",
+   "Indianapolis",
+   "IN",
+   "1,276",
+   "Acute care hospital",
+   "(317) 962 2000"
+  ],
+  [
+   "Duke University Hospital",
+   "Durham",
+   "NC",
+   "1,266",
+   "Acute care hospital",
+   "(919) 684 8111"
+  ],
+  [
+   "Carolinas Medical Center/Behav Health",
+   "Charlotte",
+   "NC",
+   "1,243",
+   "Acute care hospital",
+   "(704) 355 2000"
+  ],
+  [
+   "Christiana Hospital",
+   "Newark",
+   "DE",
+   "1,241",
+   "Acute care hospital",
+   "(302) 733 3609"
+  ],
+  [
+   "Lehigh Valley Hospital",
+   "Allentown",
+   "PA",
+   "1,236",
+   "Acute care hospital",
+   "(610) 402 8000"
+  ],
+  [
+   "University of Alabama Hospital",
+   "Birmingham",
+   "AL",
+   "1,166",
+   "Acute care hospital",
+   "(205) 934 4011"
+  ],
+  [
+   "Mayo Clinic Hospital Rochester",
+   "Rochester",
+   "MN",
+   "1,157",
+   "Acute care hospital",
+   "(507) 255 5123"
+  ],
+  [
+   "Long Island Jewish Medical Center",
+   "New Hyde Park",
+   "NY",
+   "1,153",
+   "Acute care hospital",
+   "(718) 470 7000"
+  ],
+  [
+   "Baptist Medical Center",
+   "San Antonio",
+   "TX",
+   "1,137",
+   "Acute care hospital",
+   "(210) 297 8256"
+  ],
+  [
+   "Memorial Hermann - Texas Medical Center",
+   "Houston",
+   "TX",
+   "1,136",
+   "Acute care hospital",
+   "(713) 704 3700"
+  ],
+  [
+   "Vanderbilt University Medical Center",
+   "Nashville",
+   "TN",
+   "1,129",
+   "Acute care hospital",
+   "(615) 322 3454"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AS",
+   "American Samoa"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "MP",
+   "Northern Mariana Islands"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "99",
+   "71",
+   "10",
+   "9",
+   "12,807"
+  ],
+  [
+   "Alaska",
+   "25",
+   "8",
+   "13",
+   "2",
+   "1,490"
+  ],
+  [
+   "Arizona",
+   "108",
+   "66",
+   "17",
+   "21",
+   "15,618"
+  ],
+  [
+   "Arkansas",
+   "90",
+   "40",
+   "31",
+   "10",
+   "8,397"
+  ],
+  [
+   "California",
+   "378",
+   "275",
+   "38",
+   "40",
+   "70,975"
+  ],
+  [
+   "Colorado",
+   "96",
+   "51",
+   "32",
+   "8",
+   "10,618"
+  ],
+  [
+   "Connecticut",
+   "36",
+   "26",
+   "0",
+   "8",
+   "7,196"
+  ],
+  [
+   "Delaware",
+   "13",
+   "6",
+   "0",
+   "5",
+   "2,781"
+  ],
+  [
+   "District of Columbia",
+   "11",
+   "7",
+   "0",
+   "2",
+   "2,832"
+  ],
+  [
+   "Florida",
+   "223",
+   "167",
+   "12",
+   "30",
+   "55,495"
+  ],
+  [
+   "Georgia",
+   "148",
+   "95",
+   "31",
+   "13",
+   "22,184"
+  ],
+  [
+   "Hawaii",
+   "23",
+   "11",
+   "9",
+   "0",
+   "2,566"
+  ],
+  [
+   "Idaho",
+   "49",
+   "16",
+   "26",
+   "5",
+   "3,317"
+  ],
+  [
+   "Illinois",
+   "193",
+   "113",
+   "56",
+   "16",
+   "28,527"
+  ],
+  [
+   "Indiana",
+   "145",
+   "79",
+   "33",
+   "31",
+   "16,077"
+  ],
+  [
+   "Iowa",
+   "118",
+   "30",
+   "82",
+   "4",
+   "7,194"
+  ],
+  [
+   "Kansas",
+   "139",
+   "43",
+   "83",
+   "6",
+   "7,851"
+  ],
+  [
+   "Kentucky",
+   "103",
+   "59",
+   "29",
+   "10",
+   "12,864"
+  ],
+  [
+   "Louisiana",
+   "162",
+   "83",
+   "27",
+   "44",
+   "14,797"
+  ],
+  [
+   "Maine",
+   "36",
+   "13",
+   "18",
+   "4",
+   "3,018"
+  ],
+  [
+   "Maryland",
+   "56",
+   "43",
+   "0",
+   "8",
+   "11,818"
+  ],
+  [
+   "Massachusetts",
+   "85",
+   "55",
+   "4",
+   "19",
+   "15,748"
+  ],
+  [
+   "Michigan",
+   "150",
+   "89",
+   "36",
+   "19",
+   "21,582"
+  ],
+  [
+   "Minnesota",
+   "136",
+   "45",
+   "76",
+   "10",
+   "10,727"
+  ],
+  [
+   "Mississippi",
+   "109",
+   "59",
+   "30",
+   "9",
+   "8,878"
+  ],
+  [
+   "Missouri",
+   "119",
+   "61",
+   "35",
+   "13",
+   "18,175"
+  ],
+  [
+   "Montana",
+   "63",
+   "11",
+   "49",
+   "1",
+   "2,822"
+  ],
+  [
+   "Nebraska",
+   "93",
+   "25",
+   "61",
+   "2",
+   "5,257"
+  ],
+  [
+   "Nevada",
+   "46",
+   "22",
+   "13",
+   "8",
+   "7,055"
+  ],
+  [
+   "New Hampshire",
+   "27",
+   "13",
+   "13",
+   "1",
+   "2,667"
+  ],
+  [
+   "New Jersey",
+   "79",
+   "61",
+   "0",
+   "14",
+   "19,858"
+  ],
+  [
+   "New Mexico",
+   "45",
+   "26",
+   "13",
+   "4",
+   "3,972"
+  ],
+  [
+   "New York",
+   "193",
+   "127",
+   "21",
+   "29",
+   "43,633"
+  ],
+  [
+   "North Carolina",
+   "121",
+   "80",
+   "20",
+   "15",
+   "22,912"
+  ],
+  [
+   "North Dakota",
+   "47",
+   "7",
+   "36",
+   "2",
+   "2,360"
+  ],
+  [
+   "Ohio",
+   "193",
+   "117",
+   "33",
+   "29",
+   "30,131"
+  ],
+  [
+   "Oklahoma",
+   "135",
+   "74",
+   "39",
+   "12",
+   "10,127"
+  ],
+  [
+   "Oregon",
+   "62",
+   "32",
+   "25",
+   "2",
+   "7,067"
+  ],
+  [
+   "Pennsylvania",
+   "188",
+   "131",
+   "18",
+   "26",
+   "33,746"
+  ],
+  [
+   "Rhode Island",
+   "13",
+   "10",
+   "0",
+   "2",
+   "2,296"
+  ],
+  [
+   "South Carolina",
+   "66",
+   "51",
+   "3",
+   "8",
+   "11,108"
+  ],
+  [
+   "South Dakota",
+   "61",
+   "17",
+   "39",
+   "1",
+   "2,775"
+  ],
+  [
+   "Tennessee",
+   "121",
+   "78",
+   "15",
+   "20",
+   "17,968"
+  ],
+  [
+   "Texas",
+   "470",
+   "286",
+   "94",
+   "60",
+   "65,287"
+  ],
+  [
+   "Utah",
+   "52",
+   "33",
+   "13",
+   "4",
+   "5,600"
+  ],
+  [
+   "Vermont",
+   "17",
+   "6",
+   "8",
+   "2",
+   "771"
+  ],
+  [
+   "Virginia",
+   "98",
+   "73",
+   "9",
+   "9",
+   "15,695"
+  ],
+  [
+   "Washington",
+   "101",
+   "46",
+   "38",
+   "9",
+   "12,591"
+  ],
+  [
+   "West Virginia",
+   "55",
+   "25",
+   "21",
+   "5",
+   "5,647"
+  ],
+  [
+   "Wisconsin",
+   "143",
+   "64",
+   "58",
+   "16",
+   "12,396"
+  ],
+  [
+   "Wyoming",
+   "31",
+   "9",
+   "19",
+   "1",
+   "1,268"
+  ],
+  [
+   "Territories",
+   "65",
+   "59",
+   "0",
+   "4",
+   "8,609"
+  ],
+  [
+   "Total",
+   "5,435",
+   "3,094",
+   "1,386",
+   "632",
+   "747,150"
+  ]
+ ],
+ "facts": {
+  "total": "5,435",
+  "s": [
+   [
+    "Texas",
+    "470"
+   ],
+   [
+    "California",
+    "378"
+   ],
+   [
+    "Florida",
+    "223"
+   ],
+   [
+    "New York",
+    "193"
+   ],
+   [
+    "Ohio",
+    "193"
+   ]
+  ],
+  "acute": "3,094",
+  "cah": "1,386",
+  "psych": "632",
+  "va": "132",
+  "child": "94",
+  "reh": "49",
+  "cancer": "11",
+  "military": "32",
+  "nonprofit": "2,952",
+  "nonprofitShare": "54 percent",
+  "forprofit": "1,064",
+  "forprofitShare": "20 percent",
+  "physician": "80",
+  "er": "4,501",
+  "withBeds": "5,078",
+  "beds": "747,150",
+  "under50": "2,182",
+  "under50Share": "43 percent",
+  "over500": "270",
+  "first": [
+   "AdventHealth Orlando",
+   "Orlando",
+   "2,863"
+  ],
+  "second": [
+   "New York-Presbyterian Hospital",
+   "2,850"
+  ],
+  "cahMore": "12",
+  "cahTop": [
+   [
+    "Texas",
+    "94"
+   ],
+   [
+    "Kansas",
+    "83"
+   ],
+   [
+    "Iowa",
+    "82"
+   ]
+  ],
+  "phone": "5,435"
+ },
+ "bytes": {
+  "csv": 810647,
+  "xlsx": 499155
+ }
+}

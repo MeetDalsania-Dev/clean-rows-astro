@@ -1,0 +1,972 @@
+{
+ "slug": "home_health_agencies",
+ "total": 12409,
+ "columns": [
+  "Agency",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "Phone",
+  "Ownership",
+  "Services",
+  "Medicare start date",
+  "CMS number"
+ ],
+ "show": [
+  0,
+  2,
+  3,
+  8,
+  6,
+  5
+ ],
+ "top": [
+  [
+   "Comforts of Home HC LLC",
+   "Cedar Park",
+   "TX",
+   "2026-02-23",
+   "For profit",
+   "(512) 535 3355"
+  ],
+  [
+   "Divine Healthcare LLC",
+   "Indianapolis",
+   "IN",
+   "2026-02-23",
+   "For profit",
+   "(317) 596 3660"
+  ],
+  [
+   "Boost Home Healthcare - North Shore",
+   "Woburn",
+   "MA",
+   "2026-02-12",
+   "For profit",
+   "(617) 759 0582"
+  ],
+  [
+   "Sublime Home Health LLC",
+   "Oak Brook",
+   "IL",
+   "2026-02-06",
+   "Not stated",
+   "(630) 504 0588"
+  ],
+  [
+   "Ally Home Care LLC",
+   "Hollywood",
+   "FL",
+   "2026-02-02",
+   "Not stated",
+   "(786) 200 6100"
+  ],
+  [
+   "North Shore at Home",
+   "Milwaukee",
+   "WI",
+   "2026-01-30",
+   "For profit",
+   "(847) 360 7660"
+  ],
+  [
+   "Refuge Care",
+   "Wichita Falls",
+   "TX",
+   "2026-01-27",
+   "For profit",
+   "(877) 914 2273"
+  ],
+  [
+   "Savior Care Home Services",
+   "Houston",
+   "TX",
+   "2026-01-27",
+   "For profit",
+   "(713) 714 8169"
+  ],
+  [
+   "St. Agatha Home Healthcare, LLC",
+   "Anchorage",
+   "AK",
+   "2026-01-19",
+   "Not stated",
+   "(907) 302 2462"
+  ],
+  [
+   "Cadence Home Health LLC",
+   "Mesa",
+   "AZ",
+   "2026-01-15",
+   "Not stated",
+   "(480) 652 7223"
+  ],
+  [
+   "Raphahealth",
+   "Richmond",
+   "TX",
+   "2026-01-12",
+   "For profit",
+   "(224) 830 9098"
+  ],
+  [
+   "Carnegie Healthcare Corporation",
+   "Trevose",
+   "PA",
+   "2026-01-09",
+   "Not stated",
+   "(609) 530 1800"
+  ],
+  [
+   "Living Waters Healthcare Services LLC",
+   "Miami",
+   "FL",
+   "2026-01-08",
+   "Not stated",
+   "(786) 713 0954"
+  ],
+  [
+   "Massola Home Health LLC",
+   "Tampa",
+   "FL",
+   "2026-01-08",
+   "Not stated",
+   "(813) 690 4399"
+  ],
+  [
+   "Care Options for Kids",
+   "Meadville",
+   "PA",
+   "2026-01-06",
+   "Not stated",
+   "(814) 217 8384"
+  ],
+  [
+   "RF Dreams Trading LLC",
+   "Miami",
+   "FL",
+   "2025-12-26",
+   "Not stated",
+   "(786) 856 1391"
+  ],
+  [
+   "Manito Home Health",
+   "Coeur D Alene",
+   "ID",
+   "2025-12-24",
+   "Not stated",
+   "(208) 660 3527"
+  ],
+  [
+   "Guardian Home Healthcare LLC",
+   "Deland",
+   "FL",
+   "2025-12-23",
+   "Not stated",
+   "(786) 376 7382"
+  ],
+  [
+   "Renaviv Home Health",
+   "Houston",
+   "TX",
+   "2025-12-19",
+   "For profit",
+   "(832) 909 5535"
+  ],
+  [
+   "A & M Care Home Health",
+   "Dallas",
+   "TX",
+   "2025-12-16",
+   "Not stated",
+   "(214) 478 4664"
+  ],
+  [
+   "Greater Wisconsin Home Care Inc.",
+   "Madison",
+   "WI",
+   "2025-12-14",
+   "Not stated",
+   "(608) 572 2560"
+  ],
+  [
+   "Puget Sound Home Health of Thurston County",
+   "Tumwater",
+   "WA",
+   "2025-12-12",
+   "Not stated",
+   "(253) 581 9410"
+  ],
+  [
+   "Always Best Care Michiana - Home Health",
+   "South Bend",
+   "IN",
+   "2025-12-11",
+   "For profit",
+   "(574) 205 9992"
+  ],
+  [
+   "Beyond Home Health Care Inc",
+   "Aurora",
+   "CO",
+   "2025-12-09",
+   "Not stated",
+   "(303) 862 9095"
+  ],
+  [
+   "Lynden Concierge Care",
+   "Greenacres",
+   "FL",
+   "2025-12-08",
+   "Not stated",
+   "(561) 408 2598"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "MP",
+   "Northern Mariana Islands"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "116",
+   "105",
+   "6",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Alaska",
+   "15",
+   "7",
+   "4",
+   "1",
+   "7 percent"
+  ],
+  [
+   "Arizona",
+   "178",
+   "133",
+   "12",
+   "4",
+   "2 percent"
+  ],
+  [
+   "Arkansas",
+   "91",
+   "77",
+   "13",
+   "0",
+   "0 percent"
+  ],
+  [
+   "California",
+   "3,196",
+   "1,744",
+   "95",
+   "376",
+   "12 percent"
+  ],
+  [
+   "Colorado",
+   "228",
+   "192",
+   "7",
+   "13",
+   "6 percent"
+  ],
+  [
+   "Connecticut",
+   "72",
+   "53",
+   "17",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Delaware",
+   "22",
+   "15",
+   "5",
+   "0",
+   "0 percent"
+  ],
+  [
+   "District of Columbia",
+   "34",
+   "27",
+   "3",
+   "1",
+   "3 percent"
+  ],
+  [
+   "Florida",
+   "1,157",
+   "811",
+   "59",
+   "69",
+   "6 percent"
+  ],
+  [
+   "Georgia",
+   "105",
+   "87",
+   "15",
+   "1",
+   "1 percent"
+  ],
+  [
+   "Hawaii",
+   "18",
+   "5",
+   "8",
+   "2",
+   "11 percent"
+  ],
+  [
+   "Idaho",
+   "49",
+   "37",
+   "6",
+   "3",
+   "6 percent"
+  ],
+  [
+   "Illinois",
+   "531",
+   "452",
+   "24",
+   "11",
+   "2 percent"
+  ],
+  [
+   "Indiana",
+   "173",
+   "149",
+   "13",
+   "7",
+   "4 percent"
+  ],
+  [
+   "Iowa",
+   "123",
+   "54",
+   "31",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Kansas",
+   "104",
+   "66",
+   "18",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Kentucky",
+   "88",
+   "55",
+   "26",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Louisiana",
+   "176",
+   "167",
+   "1",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Maine",
+   "19",
+   "7",
+   "10",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Maryland",
+   "51",
+   "35",
+   "14",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Massachusetts",
+   "287",
+   "240",
+   "33",
+   "23",
+   "8 percent"
+  ],
+  [
+   "Michigan",
+   "370",
+   "316",
+   "33",
+   "3",
+   "1 percent"
+  ],
+  [
+   "Minnesota",
+   "138",
+   "66",
+   "55",
+   "1",
+   "1 percent"
+  ],
+  [
+   "Mississippi",
+   "42",
+   "34",
+   "1",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Missouri",
+   "118",
+   "71",
+   "30",
+   "1",
+   "1 percent"
+  ],
+  [
+   "Montana",
+   "21",
+   "15",
+   "4",
+   "1",
+   "5 percent"
+  ],
+  [
+   "Nebraska",
+   "61",
+   "40",
+   "12",
+   "1",
+   "2 percent"
+  ],
+  [
+   "Nevada",
+   "227",
+   "140",
+   "3",
+   "32",
+   "14 percent"
+  ],
+  [
+   "New Hampshire",
+   "27",
+   "16",
+   "10",
+   "0",
+   "0 percent"
+  ],
+  [
+   "New Jersey",
+   "38",
+   "17",
+   "21",
+   "0",
+   "0 percent"
+  ],
+  [
+   "New Mexico",
+   "70",
+   "54",
+   "11",
+   "1",
+   "1 percent"
+  ],
+  [
+   "New York",
+   "98",
+   "44",
+   "42",
+   "0",
+   "0 percent"
+  ],
+  [
+   "North Carolina",
+   "165",
+   "91",
+   "52",
+   "3",
+   "2 percent"
+  ],
+  [
+   "North Dakota",
+   "20",
+   "4",
+   "12",
+   "1",
+   "5 percent"
+  ],
+  [
+   "Ohio",
+   "826",
+   "683",
+   "76",
+   "16",
+   "2 percent"
+  ],
+  [
+   "Oklahoma",
+   "211",
+   "191",
+   "15",
+   "1",
+   "0 percent"
+  ],
+  [
+   "Oregon",
+   "49",
+   "29",
+   "15",
+   "1",
+   "2 percent"
+  ],
+  [
+   "Pennsylvania",
+   "415",
+   "288",
+   "71",
+   "19",
+   "5 percent"
+  ],
+  [
+   "Rhode Island",
+   "22",
+   "17",
+   "5",
+   "0",
+   "0 percent"
+  ],
+  [
+   "South Carolina",
+   "67",
+   "54",
+   "9",
+   "0",
+   "0 percent"
+  ],
+  [
+   "South Dakota",
+   "23",
+   "10",
+   "11",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Tennessee",
+   "128",
+   "109",
+   "14",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Texas",
+   "1,831",
+   "1,717",
+   "25",
+   "46",
+   "3 percent"
+  ],
+  [
+   "Utah",
+   "81",
+   "75",
+   "2",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Vermont",
+   "9",
+   "1",
+   "8",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Virginia",
+   "237",
+   "164",
+   "36",
+   "5",
+   "2 percent"
+  ],
+  [
+   "Washington",
+   "72",
+   "46",
+   "15",
+   "6",
+   "8 percent"
+  ],
+  [
+   "West Virginia",
+   "43",
+   "35",
+   "7",
+   "0",
+   "0 percent"
+  ],
+  [
+   "Wisconsin",
+   "87",
+   "52",
+   "24",
+   "4",
+   "5 percent"
+  ],
+  [
+   "Wyoming",
+   "31",
+   "17",
+   "3",
+   "2",
+   "6 percent"
+  ],
+  [
+   "Territories",
+   "49",
+   "40",
+   "7",
+   "1",
+   "2 percent"
+  ],
+  [
+   "Total",
+   "12,409",
+   "8,954",
+   "1,049",
+   "656",
+   "5 percent"
+  ]
+ ],
+ "facts": {
+  "total": "12,409",
+  "s": [
+   [
+    "California",
+    "3,196"
+   ],
+   [
+    "Texas",
+    "1,831"
+   ],
+   [
+    "Florida",
+    "1,157"
+   ],
+   [
+    "Ohio",
+    "826"
+   ],
+   [
+    "Illinois",
+    "531"
+   ]
+  ],
+  "topShare": "26 percent",
+  "top3Share": "50 percent",
+  "forprofit": "8,954",
+  "forprofitShare": "87 percent",
+  "nonprofit": "1,049",
+  "gov": "239",
+  "notstated": "2,167",
+  "other": "0",
+  "new": "656",
+  "newShare": "5 percent",
+  "newStates": [
+   [
+    "California",
+    "376"
+   ],
+   [
+    "Florida",
+    "69"
+   ],
+   [
+    "Texas",
+    "46"
+   ],
+   [
+    "Nevada",
+    "32"
+   ]
+  ],
+  "five": "2,935",
+  "fiveShare": "24 percent",
+  "before2000": "3,073",
+  "latest": "2026-02-23",
+  "phone": "11,981",
+  "cities": [
+   [
+    "Glendale, California",
+    "383"
+   ],
+   [
+    "Van Nuys, California",
+    "274"
+   ],
+   [
+    "Columbus, Ohio",
+    "265"
+   ],
+   [
+    "Houston, Texas",
+    "253"
+   ],
+   [
+    "Burbank, California",
+    "234"
+   ],
+   [
+    "Las Vegas, Nevada",
+    "193"
+   ],
+   [
+    "Miami, Florida",
+    "168"
+   ],
+   [
+    "Los Angeles, California",
+    "143"
+   ]
+  ],
+  "allsix": "6,886",
+  "allsixShare": "55 percent"
+ },
+ "bytes": {
+  "csv": 2344311,
+  "xlsx": 1004745
+ }
+}

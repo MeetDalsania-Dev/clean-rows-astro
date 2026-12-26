@@ -3111,3 +3111,136 @@ html:has(body.editorial) {
 .editorial .ed-sources ul + p {
   margin-top: 28px;
 }
+
+/* Free directories: search, state filter and downloads above a long table. */
+.editorial .ed-dir-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px 32px;
+}
+.editorial .ed-dir-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 16px;
+  flex: 1 1 420px;
+  max-width: 620px;
+}
+.editorial .ed-dir-tools label span {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.editorial .ed-dir-tools :is(input, select) {
+  width: 100%;
+  min-height: 50px;
+  padding: 11px 14px;
+  border: 1px solid #698c75;
+  border-radius: 7px;
+  background: white;
+  color: var(--ed-ink);
+  font-size: 1rem;
+}
+.editorial .ed-dir-tools :is(input, select):focus-visible {
+  outline: 3px solid #09a66d;
+  outline-offset: 2px;
+}
+.editorial .ed-dir-files,
+.editorial .ed-dir-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.editorial .ed-dir-more {
+  margin-top: 20px;
+}
+.editorial .ed-dir-bar .ed-download,
+.editorial .ed-dir-more .ed-download {
+  background: white;
+}
+.editorial .ed-dir-bar .ed-download:hover,
+.editorial .ed-dir-more .ed-download:hover {
+  background: #edf5ee;
+}
+.editorial .ed-dir-tools[hidden],
+.editorial .ed-dir-more[hidden],
+.editorial .ed-dir-more [hidden] {
+  display: none;
+}
+.editorial .ed-dir-status {
+  margin: 22px 0 14px;
+  font-size: 0.875rem;
+  color: var(--ed-muted);
+}
+.editorial .ed-dir-table tbody th {
+  width: 30%;
+}
+.editorial .ed-dir-states tbody th {
+  width: 20%;
+}
+.editorial .ed-dir-table td,
+.editorial .ed-dir-states td {
+  font-variant-numeric: tabular-nums;
+}
+.editorial .ed-dir-states tbody tr:last-child > * {
+  border-top: 1px solid #698c75;
+  font-weight: 600;
+}
+@media (max-width: 800px) {
+  .editorial .ed-dir-table thead th:first-child,
+  .editorial .ed-dir-table tbody th {
+    width: 150px;
+  }
+}
+@media (max-width: 560px) {
+  .editorial .ed-dir-tools {
+    grid-template-columns: minmax(0, 1fr);
+    flex-basis: 100%;
+  }
+  .editorial .ed-dir-files,
+  .editorial .ed-dir-files .ed-button,
+  .editorial .ed-dir-more .ed-button {
+    width: 100%;
+  }
+}
+.editorial [id$="cite-line"] {
+  overflow-wrap: anywhere;
+}
+.editorial .section-cta button.cta-secondary {
+  background: white;
+}
+.editorial .section-cta + p {
+  margin-top: 24px;
+}
+.editorial .ed-dir-ask {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 40px;
+  margin-top: 28px;
+  padding: 26px 28px;
+  border: 1px solid #b9d9c5;
+  border-radius: 10px;
+  background: #e7f5eb;
+}
+.editorial .ed-dir-ask h3 {
+  font-size: 1.25rem;
+}
+.editorial .ed-dir-ask p {
+  max-width: 760px;
+  margin: 8px 0 0;
+  font-size: 0.9375rem;
+  color: #3d5a4b;
+}
+.editorial .ed-dir-ask .ed-button {
+  flex: none;
+}
+@media (max-width: 700px) {
+  .editorial .ed-dir-ask {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 22px 20px;
+  }
+}

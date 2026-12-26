@@ -1,0 +1,882 @@
+{
+ "slug": "banks",
+ "total": 4190,
+ "columns": [
+  "Bank",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "Website",
+  "Total assets in USD",
+  "Branches",
+  "Year established",
+  "Type",
+  "Holding company",
+  "FDIC certificate"
+ ],
+ "show": [
+  0,
+  2,
+  3,
+  6,
+  7,
+  5
+ ],
+ "top": [
+  [
+   "JPMorgan Chase Bank, National Association",
+   "Columbus",
+   "OH",
+   "4,174,631,000,000",
+   "5,205",
+   "www.jpmorganchase.com"
+  ],
+  [
+   "Bank of America, National Association",
+   "Charlotte",
+   "NC",
+   "2,657,391,000,000",
+   "3,599",
+   "www.bankofamerica.com"
+  ],
+  [
+   "Citibank, National Association",
+   "Sioux Falls",
+   "SD",
+   "2,018,870,000,000",
+   "667",
+   "www.citibank.com"
+  ],
+  [
+   "Wells Fargo Bank, National Association",
+   "Sioux Falls",
+   "SD",
+   "1,914,653,000,000",
+   "4,151",
+   "www.wellsfargo.com"
+  ],
+  [
+   "Goldman Sachs Bank USA",
+   "New York",
+   "NY",
+   "789,723,000,000",
+   "5",
+   "www.marcus.com"
+  ],
+  [
+   "U.S. Bank National Association",
+   "Cincinnati",
+   "OH",
+   "685,331,511,000",
+   "2,095",
+   "www.usbank.com"
+  ],
+  [
+   "Capital One, National Association",
+   "McLean",
+   "VA",
+   "661,462,000,000",
+   "248",
+   "www.capitalone.com"
+  ],
+  [
+   "PNC Bank, National Association",
+   "Wilmington",
+   "DE",
+   "622,196,000,000",
+   "2,409",
+   "www.pnc.com"
+  ],
+  [
+   "Truist Bank",
+   "Charlotte",
+   "NC",
+   "546,612,000,000",
+   "1,931",
+   "www.truist.com"
+  ],
+  [
+   "Morgan Stanley Bank, National Association",
+   "Salt Lake City",
+   "UT",
+   "430,132,000,000",
+   "1",
+   ""
+  ],
+  [
+   "State Street Bank and Trust Company",
+   "Boston",
+   "MA",
+   "397,448,000,000",
+   "3",
+   "www.statestreet.com"
+  ],
+  [
+   "The Bank of New York Mellon",
+   "New York",
+   "NY",
+   "392,893,000,000",
+   "12",
+   "www.bny.com"
+  ],
+  [
+   "TD Bank, National Association",
+   "Wilmington",
+   "DE",
+   "341,489,266,000",
+   "1,051",
+   "www.td.com/us/en/personal-banking"
+  ],
+  [
+   "Fifth Third Bank, National Association",
+   "Cincinnati",
+   "OH",
+   "300,339,000,000",
+   "1,465",
+   "www.53.com"
+  ],
+  [
+   "The Huntington National Bank",
+   "Columbus",
+   "OH",
+   "287,081,435,000",
+   "1,440",
+   "www.huntington.com"
+  ],
+  [
+   "Morgan Stanley Private Bank, National Association",
+   "Purchase",
+   "NY",
+   "258,626,000,000",
+   "1",
+   "www.etrade.com"
+  ],
+  [
+   "BMO Bank National Association",
+   "Chicago",
+   "IL",
+   "253,083,210,000",
+   "850",
+   "www.bmo.com"
+  ],
+  [
+   "Charles Schwab Bank, SSB",
+   "Westlake",
+   "TX",
+   "246,713,000,000",
+   "1",
+   "www.schwabbank.com"
+  ],
+  [
+   "First-Citizens Bank & Trust Company",
+   "Raleigh",
+   "NC",
+   "240,758,000,000",
+   "655",
+   "www.firstcitizens.com"
+  ],
+  [
+   "Citizens Bank, National Association",
+   "Providence",
+   "RI",
+   "233,587,718,000",
+   "980",
+   "www.citizensbank.com"
+  ],
+  [
+   "Manufacturers and Traders Trust Company",
+   "Buffalo",
+   "NY",
+   "219,988,000,000",
+   "957",
+   "www.mtb.com"
+  ],
+  [
+   "American Express National  Bank",
+   "Sandy",
+   "UT",
+   "212,673,505,000",
+   "1",
+   "www.americanexpress.com"
+  ],
+  [
+   "Santander Bank, N.A.",
+   "Wilmington",
+   "DE",
+   "204,022,326,000",
+   "558",
+   "www.santander.com"
+  ],
+  [
+   "Ally Bank",
+   "Sandy",
+   "UT",
+   "191,891,000,000",
+   "1",
+   "www.ally.com"
+  ],
+  [
+   "KeyBank National Association",
+   "Cleveland",
+   "OH",
+   "190,145,733,000",
+   "948",
+   "www.key.com"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "FM",
+   "Micronesia"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "93",
+   "$231.4 billion",
+   "1,911",
+   "Regions Bank"
+  ],
+  [
+   "Alaska",
+   "5",
+   "$10.9 billion",
+   "67",
+   "First National Bank Alaska"
+  ],
+  [
+   "Arizona",
+   "12",
+   "$205.4 billion",
+   "78",
+   "USAA Federal Savings Bank"
+  ],
+  [
+   "Arkansas",
+   "77",
+   "$185.0 billion",
+   "1,942",
+   "Bank OZK"
+  ],
+  [
+   "California",
+   "114",
+   "$565.0 billion",
+   "1,750",
+   "City National Bank"
+  ],
+  [
+   "Colorado",
+   "63",
+   "$57.4 billion",
+   "491",
+   "NBH Bank"
+  ],
+  [
+   "Connecticut",
+   "26",
+   "$44.9 billion",
+   "339",
+   "Liberty Bank"
+  ],
+  [
+   "Delaware",
+   "15",
+   "$1.27 trillion",
+   "4,186",
+   "PNC Bank"
+  ],
+  [
+   "District of Columbia",
+   "4",
+   "$3.4 billion",
+   "18",
+   "City First Bank"
+  ],
+  [
+   "Florida",
+   "81",
+   "$345.4 billion",
+   "1,112",
+   "SouthState Bank"
+  ],
+  [
+   "Georgia",
+   "123",
+   "$105.5 billion",
+   "813",
+   "Ameris Bank"
+  ],
+  [
+   "Hawaii",
+   "6",
+   "$65.5 billion",
+   "178",
+   "Bank of Hawaii"
+  ],
+  [
+   "Idaho",
+   "10",
+   "$12.2 billion",
+   "118",
+   "D. L. Evans Bank"
+  ],
+  [
+   "Illinois",
+   "320",
+   "$767.1 billion",
+   "3,126",
+   "BMO Bank National Association"
+  ],
+  [
+   "Indiana",
+   "86",
+   "$216.3 billion",
+   "1,524",
+   "Old National Bank"
+  ],
+  [
+   "Iowa",
+   "223",
+   "$126.3 billion",
+   "1,171",
+   "Principal Bank"
+  ],
+  [
+   "Kansas",
+   "182",
+   "$94.2 billion",
+   "1,121",
+   "Capitol Federal Savings Bank"
+  ],
+  [
+   "Kentucky",
+   "119",
+   "$84.3 billion",
+   "987",
+   "Stock Yards Bank & Trust Company"
+  ],
+  [
+   "Louisiana",
+   "103",
+   "$82.0 billion",
+   "993",
+   "Origin Bank"
+  ],
+  [
+   "Maine",
+   "22",
+   "$49.4 billion",
+   "414",
+   "Bangor Savings Bank"
+  ],
+  [
+   "Maryland",
+   "27",
+   "$50.6 billion",
+   "245",
+   "Forbright Bank"
+  ],
+  [
+   "Massachusetts",
+   "87",
+   "$622.1 billion",
+   "1,246",
+   "State Street Bank and Trust Company"
+  ],
+  [
+   "Michigan",
+   "69",
+   "$72.9 billion",
+   "646",
+   "Northpointe Bank"
+  ],
+  [
+   "Minnesota",
+   "220",
+   "$116.0 billion",
+   "896",
+   "Ameriprise Bank, FSB"
+  ],
+  [
+   "Mississippi",
+   "57",
+   "$133.2 billion",
+   "1,289",
+   "Hancock Whitney Bank"
+  ],
+  [
+   "Missouri",
+   "189",
+   "$302.9 billion",
+   "1,996",
+   "UMB Bank"
+  ],
+  [
+   "Montana",
+   "35",
+   "$78.9 billion",
+   "753",
+   "Glacier Bank"
+  ],
+  [
+   "Nebraska",
+   "137",
+   "$111.5 billion",
+   "998",
+   "First National Bank of Omaha"
+  ],
+  [
+   "Nevada",
+   "14",
+   "$44.7 billion",
+   "37",
+   "Toyota Financial Savings Bank"
+  ],
+  [
+   "New Hampshire",
+   "16",
+   "$16.3 billion",
+   "126",
+   "Mascoma Bank"
+  ],
+  [
+   "New Jersey",
+   "49",
+   "$225.7 billion",
+   "1,036",
+   "Valley National Bank"
+  ],
+  [
+   "New Mexico",
+   "29",
+   "$16.7 billion",
+   "175",
+   "First American Bank"
+  ],
+  [
+   "New York",
+   "115",
+   "$2.16 trillion",
+   "2,873",
+   "Goldman Sachs Bank USA"
+  ],
+  [
+   "North Carolina",
+   "37",
+   "$3.51 trillion",
+   "6,599",
+   "Bank of America"
+  ],
+  [
+   "North Dakota",
+   "60",
+   "$66.0 billion",
+   "469",
+   "Bell Bank"
+  ],
+  [
+   "Ohio",
+   "155",
+   "$5.80 trillion",
+   "12,631",
+   "JPMorgan Chase Bank"
+  ],
+  [
+   "Oklahoma",
+   "166",
+   "$211.0 billion",
+   "1,387",
+   "BOKF"
+  ],
+  [
+   "Oregon",
+   "12",
+   "$73.1 billion",
+   "456",
+   "Columbia Bank"
+  ],
+  [
+   "Pennsylvania",
+   "109",
+   "$348.9 billion",
+   "2,305",
+   "First National Bank of Pennsylvania"
+  ],
+  [
+   "Rhode Island",
+   "5",
+   "$247.0 billion",
+   "1,057",
+   "Citizens Bank"
+  ],
+  [
+   "South Carolina",
+   "42",
+   "$63.7 billion",
+   "552",
+   "United Community Bank"
+  ],
+  [
+   "South Dakota",
+   "56",
+   "$3.99 trillion",
+   "5,191",
+   "Citibank"
+  ],
+  [
+   "Tennessee",
+   "109",
+   "$320.5 billion",
+   "1,893",
+   "Pinnacle Bank"
+  ],
+  [
+   "Texas",
+   "345",
+   "$798.9 billion",
+   "4,376",
+   "Charles Schwab Bank, SSB"
+  ],
+  [
+   "Utah",
+   "45",
+   "$1.40 trillion",
+   "576",
+   "Morgan Stanley Bank"
+  ],
+  [
+   "Vermont",
+   "12",
+   "$9.2 billion",
+   "101",
+   "Union Bank"
+  ],
+  [
+   "Virginia",
+   "56",
+   "$991.3 billion",
+   "1,570",
+   "Capital One"
+  ],
+  [
+   "Washington",
+   "28",
+   "$93.1 billion",
+   "703",
+   "WaFd Bank"
+  ],
+  [
+   "West Virginia",
+   "41",
+   "$52.7 billion",
+   "530",
+   "WesBanco Bank, Inc."
+  ],
+  [
+   "Wisconsin",
+   "151",
+   "$180.5 billion",
+   "1,370",
+   "Associated Bank"
+  ],
+  [
+   "Wyoming",
+   "24",
+   "$10.9 billion",
+   "97",
+   "Pinnacle Bank - Wyoming"
+  ],
+  [
+   "Territories",
+   "9",
+   "$97.9 billion",
+   "15",
+   "Banco Popular de Puerto Rico"
+  ],
+  [
+   "Total",
+   "4,190",
+   "$26.74 trillion",
+   "76,533",
+   "JPMorgan Chase Bank"
+  ]
+ ],
+ "facts": {
+  "total": "4,190",
+  "assets": "$26.74 trillion",
+  "branches": "76,533",
+  "s": [
+   [
+    "Texas",
+    "345"
+   ],
+   [
+    "Illinois",
+    "320"
+   ],
+   [
+    "Iowa",
+    "223"
+   ],
+   [
+    "Minnesota",
+    "220"
+   ],
+   [
+    "Missouri",
+    "189"
+   ]
+  ],
+  "under1b": "3,140",
+  "under1bShare": "75 percent",
+  "over100b": "33",
+  "over10b": "161",
+  "top4": "40 percent",
+  "top4names": [
+   "JPMorgan Chase Bank, National Association",
+   "Bank of America, National Association",
+   "Citibank, National Association",
+   "Wells Fargo Bank, National Association"
+  ],
+  "first": [
+   "JPMorgan Chase Bank, National Association",
+   "Columbus",
+   "$4.17 trillion"
+  ],
+  "noweb": "82",
+  "web": "4,108",
+  "new5": "41",
+  "since2026": "10",
+  "foreign": "10",
+  "median": "$389 million",
+  "national": "656",
+  "pre1900": "848",
+  "oldest": [
+   "State Street Bank and Trust Company",
+   "1792"
+  ]
+ },
+ "bytes": {
+  "csv": 653292,
+  "xlsx": 396393
+ }
+}

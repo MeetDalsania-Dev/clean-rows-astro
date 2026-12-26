@@ -1,0 +1,133 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import InlineLinks from "../../components/editorial/InlineLinks.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+import { CHECKED, directories, fileBase } from "../../data/directories";
+
+const rows = directories.map((d) => ({ ...d, total: d.data.total.toLocaleString("en-US") }));
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs: [string, string][] = [
+  ["Are these company lists really free?", "Yes. Each file downloads as Excel or CSV without a form, an account or an email address. The records come from public registers of US agencies."],
+  ["What is in each list?", "Every list has the name, address, city, state and ZIP of each organization. Most also have a phone number, the ownership and a size such as beds, assets or students. The page of each list names every column."],
+  ["Do the free lists have emails or names of people?", "No. They name organizations only. If you need the people who decide, Clean Rows builds a contact list to your brief and 10,000 contacts cost $199, paid once."],
+  ["How current is the data?", `We took all ten files on ${CHECKED}. Each page shows the date the agency gives for its own file. Agencies update at different times, some every month and some once a year.`],
+  ["Can I download only one state?", "Yes. Open a list, pick the state above the table and download only those rows. The Excel file also has a filter on every column."],
+];
+const listSchema = {
+  "@type": "ItemList",
+  name: "Free company lists by industry",
+  itemListElement: rows.map((d, i) => ({ "@type": "ListItem", position: i + 1, name: d.h1, url: `https://www.cleanrowsdata.com${d.path}` })),
+};
+---
+
+<Layout
+  title="Free Company Lists by Industry: CSV and Excel, No Signup"
+  description="Free company lists by industry from official US registers: banks, hospitals, nursing homes, colleges and more. Full files as Excel or CSV, no signup."
+  label="Free directories"
+  faqs={faqs}
+  extraSchema={[listSchema]}
+>
+  <Hero
+    label="Free directories"
+    title="Free company lists by industry"
+    description="These free company lists by industry come from official registers. There are ten of them, from banks and credit unions to hospitals, nursing homes and colleges. Each one has every organization in the register with its address and, where the register has it, phone, size and ownership. Download the full file as Excel or CSV without a signup."
+    cta="Choose a list"
+    href="#all-lists"
+    secondary="Need contacts instead?"
+    secondaryHref="#contact"
+    proof="Ten registers. Full files. No signup."
+    filePanel={{
+      fileName: "free_directories.xlsx",
+      subline: `10 lists · checked ${CHECKED}`,
+      rows: [
+        { initials: "BK", title: `${rows[0].total} banks` },
+        { initials: "HO", title: `${rows[2].total} hospitals` },
+        { initials: "CO", title: `${rows[9].total} colleges and universities` },
+      ],
+      chips: ["Excel and CSV", "Official registers"],
+    }}
+    strip={[
+      { strong: "Official registers", sub: "FDIC, NCUA, Medicare, HRSA and NCES" },
+      { strong: "Full files", sub: "Every row and not a preview" },
+      { strong: "Organizations only", sub: "No names of people and no email addresses" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="all-lists" aria-labelledby="dirs-heading">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TEN FREE LISTS</p>
+          <h2 id="dirs-heading">Pick a free company list</h2>
+        </div>
+        <p>Open a list to search it, count it by state or download one state only.</p>
+      </div>
+      <div class="ed-related-grid">
+        {rows.map((d) => (
+          <a href={d.path}>
+            <span aria-hidden="true">↗</span>
+            <h3>{d.name}</h3>
+            <p><strong>{`${d.total} rows.`}</strong> {d.card}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="dirs-files">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ALL DOWNLOADS</p>
+          <h2 id="dirs-files">Download the files directly</h2>
+        </div>
+        <p>The rows are what the register lists. They are not the size of any Clean Rows list.</p>
+      </div>
+      <p class="ed-scroll-hint" id="dirs-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Download the files directly" aria-describedby="dirs-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap">
+          <thead><tr><th scope="col">List</th><th scope="col">Rows</th><th scope="col">Register</th><th scope="col">Date of the register</th><th scope="col">Files</th></tr></thead>
+          <tbody>
+            {rows.map((d) => (
+              <tr>
+                <th scope="row"><a class="ed-inline" href={d.path}>{d.name.replace("List of ", "").replace(/^./, (m) => m.toUpperCase())}</a></th>
+                <td>{d.total}</td>
+                <td><a class="ed-inline" href={d.source.url} rel="noopener">{d.source.name}</a></td>
+                <td>{d.source.date}</td>
+                <td><a class="ed-inline" href={`${fileBase(d)}.xlsx`} download aria-label={`${d.name}, Excel`}>Excel</a> &nbsp; <a class="ed-inline" href={`${fileBase(d)}.csv`} download aria-label={`${d.name}, CSV`}>CSV</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="dirs-why">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">GOOD TO KNOW</p>
+        <h2 id="dirs-why">What a free company list can do for you</h2>
+      </div>
+      <ol class="ed-checklist">
+        {[
+          ["Size a market", "Count how many organizations fit before you plan a campaign. For other industries use the [market size data](/b2b-market-size)."],
+          ["Build a target list", "Filter by state and size, then keep the names you want. That short list makes a clear brief for us."],
+          ["Check a list you bought", "Match names and addresses with the register. Rows that are not in it deserve a second look. The [lead list checker](/tools/lead-list-checker) finds other problems."],
+          ["Add the people", "A register stops at the organization. We add the decision makers with a business email that is verified before delivery. See [pricing](/pricing)."],
+        ].map(([head, text], i) => (<li><span>{`0${i + 1}`}</span><div><h3>{head}</h3><p><InlineLinks text={text} /></p></div></li>))}
+      </ol>
+    </div>
+  </section>
+
+  <FAQ title="Questions about the free lists" items={faqs} />
+  <Related tint items={[
+    ["/lists/by-industry", "Email lists by industry", "Contacts by role for every industry we cover."],
+    ["/businesses-by-industry-and-state", "Businesses by state and industry", "Census counts for every state and 20 industries."],
+    ["/b2b-market-size", "B2B market size data", "60 sourced counts by industry and job title."],
+  ]} />
+  <Contact sampleOnly team="Other" heading="Test us with" emphasis="a free sample." closing="Costs you nothing." />
+</Layout>

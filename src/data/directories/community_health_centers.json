@@ -1,0 +1,955 @@
+{
+ "slug": "community_health_centers",
+ "total": 1532,
+ "columns": [
+  "Organization",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "Phone",
+  "Website",
+  "Sites",
+  "Permanent sites",
+  "Mobile sites",
+  "School sites",
+  "States served",
+  "Type",
+  "HRSA organization ID"
+ ],
+ "show": [
+  0,
+  2,
+  3,
+  7,
+  6,
+  5
+ ],
+ "top": [
+  [
+   "Gaston Family Health Services, Inc.",
+   "Gastonia",
+   "NC",
+   "279",
+   "www.kintegra.org",
+   "(704) 874 9005"
+  ],
+  [
+   "Cumberland Family Medical Center, Inc.",
+   "Burkesville",
+   "KY",
+   "230",
+   "www.cumberlandfamilymedical.com",
+   "(270) 858 6655"
+  ],
+  [
+   "Community Health Center, Incorporated",
+   "Middletown",
+   "CT",
+   "181",
+   "www.chc1.com",
+   "(860) 347 6971"
+  ],
+  [
+   "ARcare",
+   "Augusta",
+   "AR",
+   "128",
+   "www.arcare.net",
+   "(870) 347 2534"
+  ],
+  [
+   "AltaMed Health Services Corporation",
+   "Commerce",
+   "CA",
+   "125",
+   "www.altamed.org",
+   "(888) 499 9303"
+  ],
+  [
+   "Sunset Park Health Council, Inc.",
+   "Brooklyn",
+   "NY",
+   "101",
+   "www.lmcmc.com",
+   "(718) 630 7095"
+  ],
+  [
+   "Blue Ridge Community Health Services, Inc.",
+   "Hendersonville",
+   "NC",
+   "92",
+   "www.brchs.com",
+   "(828) 692 4289"
+  ],
+  [
+   "Sea Mar Community Health Centers",
+   "Seattle",
+   "WA",
+   "84",
+   "www.seamar.org",
+   "(206) 763 5277"
+  ],
+  [
+   "Community Care of West Virginia, Inc.",
+   "Rock Cave",
+   "WV",
+   "81",
+   "www.ccwv.org",
+   "(304) 924 6262"
+  ],
+  [
+   "La Clinica de los Campesinos, Inc.",
+   "Wautoma",
+   "WI",
+   "81",
+   "nobleclinics.org",
+   "(800) 942 5330"
+  ],
+  [
+   "Access Health Louisiana",
+   "Kenner",
+   "LA",
+   "80",
+   "www.accesshealthla.org",
+   "(504) 575 3700"
+  ],
+  [
+   "Sun River Health, Inc.",
+   "Peekskill",
+   "NY",
+   "78",
+   "www.sunriver.org",
+   "(631) 416 5482"
+  ],
+  [
+   "Butler County Community Health Consortium",
+   "Hamilton",
+   "OH",
+   "77",
+   "www.myprimaryhealthsolutions.org",
+   "(937) 535 5060"
+  ],
+  [
+   "Jessie Trice Community Health System Inc",
+   "Miami",
+   "FL",
+   "76",
+   "www.jtchs.org",
+   "(305) 637 6400"
+  ],
+  [
+   "Lakes Community Health Center, Inc the",
+   "Iron River",
+   "WI",
+   "76",
+   "www.northlakesclinic.org",
+   "(715) 372 5001"
+  ],
+  [
+   "Compass Health, Inc",
+   "Clinton",
+   "MO",
+   "74",
+   "compasshealthnetwork.org",
+   "(660) 890 8195"
+  ],
+  [
+   "Presbyterian Medical Services",
+   "Santa Fe",
+   "NM",
+   "72",
+   "www.pms-inc.org",
+   "(505) 986 9633"
+  ],
+  [
+   "Primary Care Providers for A Healthy Feliciana, Inc.",
+   "Clinton",
+   "LA",
+   "71",
+   "www.rkmcare.org",
+   "(225) 683 5292"
+  ],
+  [
+   "Mountain Area Health Education Center, Inc.",
+   "Asheville",
+   "NC",
+   "70",
+   "mahec.net",
+   "(828) 652 7711"
+  ],
+  [
+   "Legacy Community Health Services Inc",
+   "Houston",
+   "TX",
+   "69",
+   "www.legacycommunityhealth.org",
+   "(713) 830 3000"
+  ],
+  [
+   "Neighborhood Healthcare",
+   "Escondido",
+   "CA",
+   "65",
+   "www.nhcare.org",
+   "(760) 520 8300"
+  ],
+  [
+   "Family Health Centers of San Diego Inc",
+   "San Diego",
+   "CA",
+   "64",
+   "www.fhcsd.org",
+   "(619) 515 2300"
+  ],
+  [
+   "Winn Community Health Center Inc",
+   "Winnfield",
+   "LA",
+   "63",
+   "www.winnchc.org",
+   "(318) 648 0376"
+  ],
+  [
+   "Family Medical Center of Michigan, Inc.",
+   "Temperance",
+   "MI",
+   "60",
+   "www.familymedicalmi.org",
+   "(734) 847 3802"
+  ],
+  [
+   "Goshen Medical Center, Inc",
+   "Faison",
+   "NC",
+   "58",
+   "www.goshenmedical.org",
+   "(910) 267 1942"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AS",
+   "American Samoa"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MH",
+   "Marshall Islands"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "FM",
+   "Micronesia"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "MP",
+   "Northern Mariana Islands"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PW",
+   "Palau"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "19",
+   "215",
+   "13",
+   "23",
+   "Cahaba Medical Care Foundation"
+  ],
+  [
+   "Alaska",
+   "29",
+   "217",
+   "8",
+   "3",
+   "Yukon-Kuskokwim Health Corp"
+  ],
+  [
+   "Arizona",
+   "24",
+   "270",
+   "30",
+   "32",
+   "Valle del Sol, Inc"
+  ],
+  [
+   "Arkansas",
+   "12",
+   "299",
+   "61",
+   "7",
+   "ARcare"
+  ],
+  [
+   "California",
+   "218",
+   "2,955",
+   "295",
+   "316",
+   "AltaMed Health Services Corporation"
+  ],
+  [
+   "Colorado",
+   "21",
+   "271",
+   "76",
+   "13",
+   "Denver Health and Hospital Authority"
+  ],
+  [
+   "Connecticut",
+   "17",
+   "457",
+   "288",
+   "16",
+   "Community Health Center, Incorporated"
+  ],
+  [
+   "Delaware",
+   "3",
+   "13",
+   "1",
+   "2",
+   "Westside Family Healthcare Inc"
+  ],
+  [
+   "District of Columbia",
+   "8",
+   "89",
+   "33",
+   "4",
+   "Unity Health Care, Inc."
+  ],
+  [
+   "Florida",
+   "55",
+   "754",
+   "146",
+   "95",
+   "Jessie Trice Community Health System Inc"
+  ],
+  [
+   "Georgia",
+   "36",
+   "456",
+   "81",
+   "43",
+   "CareConnect Health, Inc."
+  ],
+  [
+   "Hawaii",
+   "14",
+   "125",
+   "22",
+   "21",
+   "West Hawaii Community Health Center Inc"
+  ],
+  [
+   "Idaho",
+   "14",
+   "256",
+   "112",
+   "10",
+   "Dirne Health Centers, Inc."
+  ],
+  [
+   "Illinois",
+   "52",
+   "521",
+   "66",
+   "23",
+   "Lawndale Christian Health Center"
+  ],
+  [
+   "Indiana",
+   "42",
+   "508",
+   "124",
+   "22",
+   "Meridian Health Services Corp."
+  ],
+  [
+   "Iowa",
+   "14",
+   "131",
+   "43",
+   "10",
+   "River Hills Community Health Center, Inc"
+  ],
+  [
+   "Kansas",
+   "21",
+   "173",
+   "68",
+   "10",
+   "Community Health Center of Southeast Kansas Inc"
+  ],
+  [
+   "Kentucky",
+   "33",
+   "628",
+   "353",
+   "30",
+   "Cumberland Family Medical Center, Inc."
+  ],
+  [
+   "Louisiana",
+   "41",
+   "556",
+   "271",
+   "40",
+   "Access Health Louisiana"
+  ],
+  [
+   "Maine",
+   "20",
+   "185",
+   "69",
+   "9",
+   "Portland Community Health Center"
+  ],
+  [
+   "Maryland",
+   "16",
+   "156",
+   "43",
+   "12",
+   "Choptank Community Health System, Inc."
+  ],
+  [
+   "Massachusetts",
+   "37",
+   "264",
+   "56",
+   "14",
+   "Lynn Community Health, Inc"
+  ],
+  [
+   "Michigan",
+   "42",
+   "468",
+   "205",
+   "30",
+   "Family Medical Center of Michigan, Inc."
+  ],
+  [
+   "Minnesota",
+   "17",
+   "95",
+   "29",
+   "1",
+   "West Side Community Health Services, Inc."
+  ],
+  [
+   "Mississippi",
+   "21",
+   "346",
+   "137",
+   "32",
+   "Southeast Mississippi Rural Health Initiative, Inc."
+  ],
+  [
+   "Missouri",
+   "29",
+   "487",
+   "145",
+   "62",
+   "Compass Health, Inc"
+  ],
+  [
+   "Montana",
+   "13",
+   "141",
+   "58",
+   "11",
+   "Bighorn Valley Health Center, Inc."
+  ],
+  [
+   "Nebraska",
+   "7",
+   "83",
+   "35",
+   "3",
+   "OneWorld Community Health Centers Inc"
+  ],
+  [
+   "Nevada",
+   "8",
+   "68",
+   "2",
+   "13",
+   "Nevada Health Centers, Inc."
+  ],
+  [
+   "New Hampshire",
+   "10",
+   "70",
+   "27",
+   "4",
+   "Amoskeag Health"
+  ],
+  [
+   "New Jersey",
+   "25",
+   "170",
+   "17",
+   "20",
+   "Star Community Health Inc"
+  ],
+  [
+   "New Mexico",
+   "19",
+   "255",
+   "82",
+   "11",
+   "Presbyterian Medical Services"
+  ],
+  [
+   "New York",
+   "74",
+   "879",
+   "213",
+   "55",
+   "Sunset Park Health Council, Inc."
+  ],
+  [
+   "North Carolina",
+   "43",
+   "846",
+   "392",
+   "68",
+   "Gaston Family Health Services, Inc."
+  ],
+  [
+   "North Dakota",
+   "4",
+   "33",
+   "8",
+   "1",
+   "Coal Country Community Health Center"
+  ],
+  [
+   "Ohio",
+   "62",
+   "648",
+   "202",
+   "64",
+   "Butler County Community Health Consortium"
+  ],
+  [
+   "Oklahoma",
+   "22",
+   "206",
+   "23",
+   "11",
+   "Stigler Health and Wellness Center Inc."
+  ],
+  [
+   "Oregon",
+   "31",
+   "292",
+   "82",
+   "22",
+   "La Clinca del Valle Family Health Center Inc"
+  ],
+  [
+   "Pennsylvania",
+   "49",
+   "486",
+   "53",
+   "21",
+   "Valley Health Partners Community Health Center"
+  ],
+  [
+   "Rhode Island",
+   "8",
+   "64",
+   "4",
+   "5",
+   "The Providence Community Health Centers, Inc."
+  ],
+  [
+   "South Carolina",
+   "22",
+   "300",
+   "68",
+   "40",
+   "ReGenesis Health Care Inc"
+  ],
+  [
+   "South Dakota",
+   "4",
+   "44",
+   "4",
+   "1",
+   "Horizon Health Care, Inc"
+  ],
+  [
+   "Tennessee",
+   "30",
+   "253",
+   "65",
+   "17",
+   "Cherokee Health Systems"
+  ],
+  [
+   "Texas",
+   "82",
+   "807",
+   "137",
+   "58",
+   "Legacy Community Health Services Inc"
+  ],
+  [
+   "Utah",
+   "12",
+   "56",
+   "3",
+   "7",
+   "Utah Navajo Health System Inc"
+  ],
+  [
+   "Vermont",
+   "11",
+   "97",
+   "25",
+   "5",
+   "Little Rivers Health Care"
+  ],
+  [
+   "Virginia",
+   "27",
+   "220",
+   "35",
+   "14",
+   "Central Virginia Health Services, Inc."
+  ],
+  [
+   "Washington",
+   "27",
+   "469",
+   "74",
+   "40",
+   "Sea Mar Community Health Centers"
+  ],
+  [
+   "West Virginia",
+   "30",
+   "546",
+   "257",
+   "22",
+   "Community Care of West Virginia, Inc."
+  ],
+  [
+   "Wisconsin",
+   "17",
+   "316",
+   "189",
+   "6",
+   "La Clinica de los Campesinos, Inc."
+  ],
+  [
+   "Wyoming",
+   "5",
+   "14",
+   "0",
+   "4",
+   "Cheyenne Health and Wellness Center"
+  ],
+  [
+   "Territories",
+   "35",
+   "222",
+   "8",
+   "40",
+   "Migrant Health Center Western Region Inc"
+  ],
+  [
+   "Total",
+   "1,532",
+   "18,480",
+   "4,838",
+   "1,443",
+   "Gaston Family Health Services, Inc."
+  ]
+ ],
+ "facts": {
+  "total": "1,532",
+  "sites": "18,480",
+  "s": [
+   [
+    "California",
+    "218"
+   ],
+   [
+    "Texas",
+    "82"
+   ],
+   [
+    "New York",
+    "74"
+   ],
+   [
+    "Ohio",
+    "62"
+   ],
+   [
+    "Florida",
+    "55"
+   ]
+  ],
+  "siteStates": [
+   [
+    "California",
+    "2,955"
+   ],
+   [
+    "New York",
+    "879"
+   ],
+   [
+    "North Carolina",
+    "846"
+   ]
+  ],
+  "look": "115",
+  "fqhc": "1,417",
+  "school": "4,838",
+  "schoolShare": "26 percent",
+  "mobile": "1,443",
+  "avg": "12",
+  "five": "579",
+  "fiveShare": "38 percent",
+  "over50": "37",
+  "first": [
+   "Gaston Family Health Services, Inc.",
+   "Gastonia",
+   "279"
+  ],
+  "web": "1,446",
+  "phone": "1,524",
+  "multi": "220"
+ },
+ "bytes": {
+  "csv": 201441,
+  "xlsx": 169488
+ }
+}

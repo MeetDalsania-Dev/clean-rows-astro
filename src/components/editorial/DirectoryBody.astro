@@ -1,0 +1,216 @@
+---
+// One free directory page: hero, filterable table with downloads, table by state,
+// facts, method, citation, FAQ and the way to a contact list. All text and numbers
+// come from src/data/directories.ts.
+import Hero from "./Hero.astro";
+import FAQ from "./FAQ.astro";
+import Related from "./Related.astro";
+import InlineLinks from "./InlineLinks.astro";
+import Contact from "../Contact.astro";
+import { asset } from "../../lib/asset";
+import { CHECKED, HUB, fileBase, size, type Directory } from "../../data/directories";
+const { dir } = Astro.props as { dir: Directory };
+const { data } = dir;
+const total = data.total.toLocaleString("en-US");
+const heads = data.show.map((i) => data.columns[i]);
+const file = fileBase(dir);
+const id = data.slug.replace(/_/g, "-");
+const url = `https://www.cleanrowsdata.com${dir.path}`;
+const cite = `Clean Rows, ${dir.h1}, based on ${dir.source.name} data, checked on ${CHECKED}. ${url}`;
+const initials = (t: string) => t.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
+const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+---
+
+<Hero
+  label={dir.name}
+  crumb={HUB}
+  title={dir.h1}
+  description={dir.intro}
+  cta="Download the free list"
+  href="#directory"
+  secondary="See the count by state"
+  secondaryHref="#by-state"
+  proof={`Source: ${dir.source.label}. No signup.`}
+  filePanel={{
+    fileName: `list_of_${data.slug}.xlsx`,
+    subline: `${total} rows · ${data.columns.length} columns`,
+    rows: dir.data.top.slice(0, 3).map((r) => ({ initials: initials(r[0]), title: r[0].split(",")[0] })),
+    chips: ["Excel and CSV", `Checked ${CHECKED}`],
+  }}
+  strip={[
+    { strong: "Official register", sub: `${dir.source.name}, ${dir.source.date}` },
+    { strong: "Every row in the file", sub: "The download has all rows and not a preview" },
+    { strong: "Organizations only", sub: "No names of people and no email addresses" },
+  ]}
+/>
+
+<section class="ed-section ed-tint" id="directory" aria-labelledby="dir-heading">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">THE LIST</p>
+        <h2 id="dir-heading">{dir.tableHeading}</h2>
+      </div>
+      <p>{dir.tableIntro}</p>
+    </div>
+    <div class="ed-dir-bar" data-directory={`${file}.csv`} data-show={data.show.join(",")} data-total={data.total} data-many={dir.many} data-order={dir.order} data-file={`list_of_${data.slug}`}>
+      <div class="ed-dir-tools" data-dir-tools hidden>
+        <label for="dir-q"><span>Name or city</span><input id="dir-q" type="search" autocomplete="off" placeholder="Type to search" /></label>
+        <label for="dir-state"><span>State</span>
+          <select id="dir-state" autocomplete="off">
+            <option value="">All states</option>
+            {data.stateNames.map(([code, name]) => <option value={code}>{name}</option>)}
+          </select>
+        </label>
+      </div>
+      <div class="ed-dir-files">
+        <a class="ed-button ed-primary" href={`${file}.xlsx`} download data-dir-file="xlsx">Download Excel <span aria-hidden="true">↓</span></a>
+        <a class="ed-button ed-download" href={`${file}.csv`} download data-dir-file="csv">Download CSV <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <p class="ed-dir-status" id="dir-status" role="status" aria-live="polite">{`${data.top.length} of ${total} ${dir.many}, ${dir.order}. Excel ${size(data.bytes.xlsx)}, CSV ${size(data.bytes.csv)}.`}</p>
+    <p class="ed-scroll-hint" id="dir-hint">Scroll sideways to see every column.</p>
+    <div class="ed-table-scroll ed-table-light" role="region" aria-label={dir.tableHeading} aria-describedby="dir-hint" tabindex="0">
+      <table class="ed-table ed-table-wrap ed-dir-table">
+        <thead><tr>{heads.map((t) => <th scope="col">{t}</th>)}</tr></thead>
+        <tbody id="dir-rows">
+          {data.top.map((row) => (
+            <tr>
+              <th scope="row">{row[0]}</th>
+              {row.slice(1).map((cell, i) => heads[i + 1] === "Website" && cell
+                ? <td><a class="ed-inline" href={`https://${cell}`} rel="nofollow noopener" target="_blank">{cell.replace(/^www\./, "").split("/")[0]}</a></td>
+                : <td>{cell}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <div class="ed-dir-more" data-dir-tools hidden>
+      <button type="button" class="ed-button ed-download" id="dir-more">Show 25 more</button>
+    </div>
+    <div class="ed-dir-ask" id="dir-ask">
+      <div>
+        <h3>Need a researched contact list?</h3>
+        <p>{`This free file names the ${data.slug === "community_health_centers" ? "health centers" : dir.many}. We research the people behind them to your brief: ${dir.list.who}. Every business email is verified before delivery.`}</p>
+      </div>
+      <a class="ed-button ed-primary" href="#contact" data-sample>Contact us <span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="ed-note">The file has {data.columns.length} columns: {data.columns.map((t, i) => (i ? t.charAt(0).toLowerCase() + t.slice(1) : t)).join(", ").replace(/, ([^,]*)$/, " and $1").replace(/\b(zIP|cMS|nCUA|fDIC|nCES|hRSA)\b/g, (m) => m.toUpperCase())}.</p>
+  </div>
+</section>
+
+<section class="ed-section" id="by-state" aria-labelledby="dir-state-heading">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">BY STATE</p>
+        <h2 id="dir-state-heading">{dir.stateHeading}</h2>
+      </div>
+      <p>{dir.stateIntro}</p>
+    </div>
+    <p class="ed-scroll-hint" id="dir-state-hint">Scroll sideways to see every column.</p>
+    <div class="ed-table-scroll ed-table-light" role="region" aria-label={dir.stateHeading} aria-describedby="dir-state-hint" tabindex="0">
+      <table class="ed-table ed-table-wrap ed-dir-states">
+        <thead><tr>{dir.stateColumns.map((t) => <th scope="col">{t}</th>)}</tr></thead>
+        <tbody>
+          {data.states.map((row) => (
+            <tr><th scope="row">{row[0]}</th>{row.slice(1).map((cell) => <td>{cell}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="ed-note">{dir.stateNote} Source: <a class="ed-inline" href={dir.source.url} rel="noopener">{dir.source.name}</a>, {dir.source.date}.</p>
+  </div>
+</section>
+
+<section class="ed-section ed-tint" aria-labelledby="dir-facts">
+  <div class="ed-wrap ed-split">
+    <div>
+      <p class="ed-kicker">WORTH QUOTING</p>
+      <h2 id="dir-facts">Six facts from the {dir.name.replace("List of", "list of")}</h2>
+    </div>
+    <ol class="ed-checklist">
+      {dir.facts.map(([head, text], i) => (<li><span>{String(i + 1).padStart(2, "0")}</span><div><h3>{cap(head)}</h3><p>{cap(text)}</p></div></li>))}
+    </ol>
+  </div>
+</section>
+
+<section class="ed-section" aria-labelledby="dir-people">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">FROM NAME TO PERSON</p>
+        <h2 id="dir-people">{dir.list.heading}</h2>
+      </div>
+      <p>{dir.list.text} 10,000 contacts cost $199, paid once.</p>
+    </div>
+    <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label={dir.list.heading} tabindex="0">
+      <table class="ed-table ed-table-wrap ed-table-stack">
+        <thead><tr><th scope="col">What you get</th><th scope="col">This free list</th><th scope="col">A Clean Rows list</th></tr></thead>
+        <tbody>
+          {[
+            ["Organizations", `All ${total} in the register`, "Only those that fit your brief"],
+            ["Contacts", "None", cap(dir.list.who)],
+            ["Business email", "None", "Verified before delivery"],
+            ["Phone", data.columns.includes("Phone") ? "Main phone" : "None", "Company phone, plus a mobile where a public source lists one"],
+            ["LinkedIn", "None", "Person and company profile where found"],
+            ["Price", "Free", "10,000 contacts for $199, no subscription"],
+          ].map(([a, b, c]) => (<tr><th scope="row">{a}</th><td data-label="This free list">{b}</td><td data-label="A Clean Rows list">{c}</td></tr>))}
+        </tbody>
+      </table>
+    </div>
+    <div class="ed-actions">
+      <a class="ed-button ed-primary" href="#contact" data-sample>Get 100 free leads <span aria-hidden="true">↗</span></a>
+      <a class="ed-text-link" href={dir.list.href}>{`See the ${dir.list.label}`} <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="ed-section ed-tint" aria-labelledby="dir-use">
+  <div class="ed-wrap ed-split">
+    <div>
+      <p class="ed-kicker">HOW TO USE IT</p>
+      <h2 id="dir-use">How to turn {data.slug === "community_health_centers" ? "this list" : `a list of ${dir.many}`} into a target list</h2>
+    </div>
+    <ol class="ed-checklist">
+      {dir.use.map(([head, text], i) => (<li><span>{String(i + 1).padStart(2, "0")}</span><div><h3>{head}</h3><p><InlineLinks text={text} /></p></div></li>))}
+    </ol>
+  </div>
+</section>
+
+<section class="ed-section" aria-labelledby="dir-about">
+  <div class="ed-wrap ed-split">
+    <div>
+      <p class="ed-kicker">METHOD</p>
+      <h2 id="dir-about">What is in the file and what is not</h2>
+    </div>
+    <div>
+      {dir.about.map(([head, text]) => (<><h3 class="ed-subhead">{head}</h3><p><InlineLinks text={text} /></p></>))}
+      <h3 class="ed-subhead">Who we are not</h3>
+      <p>Clean Rows is not part of the {dir.source.short} and the agency did not review this page. We did not call the phone numbers. If a row is wrong, the register is the place to correct it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ed-section ed-tint" aria-labelledby="dir-cite">
+  <div class="ed-wrap ed-split">
+    <div>
+      <p class="ed-kicker">CITE</p>
+      <h2 id="dir-cite">How to cite this list</h2>
+    </div>
+    <div>
+      <p>You can use the numbers and the file in your own work. Please link to this page and name the original source as well.</p>
+      <p><strong id="dir-cite-line">{cite}</strong></p>
+      <div class="section-cta">
+        <button type="button" class="button cta-secondary" data-copy-cite="dir-cite-line" data-copy-status="dir-cite-status" aria-label="Copy citation line">Copy citation</button>
+        <span id="dir-cite-status" role="status" aria-live="polite" class="ed-note"></span>
+      </div>
+      <p><strong>Source:</strong> <a class="ed-inline" href={dir.source.url} rel="noopener">{dir.source.name}</a>, {dir.source.date}. <strong>Checked:</strong> {CHECKED}.</p>
+    </div>
+  </div>
+</section>
+
+<FAQ title={`Questions about the ${dir.name.replace("List of", "list of")}`} items={dir.faqs} />
+<Related tint items={[[dir.list.href, cap(dir.list.label), `Contacts by role: ${dir.list.who}.`], ...dir.related, [HUB[0], "All free company lists", "Ten lists from official registers as Excel and CSV."], ["/pricing", "Pricing", "10,000 contacts for $199, paid once. No seats."]]} />
+<Contact sampleOnly team="Other" heading="Test us with" emphasis="a free sample." closing="Costs you nothing." />
+<script is:inline defer src={asset("/directory.js")} data-id={id}></script>
