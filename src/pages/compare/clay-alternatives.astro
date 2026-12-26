@@ -1,11 +1,13 @@
 ---
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["What is the cheapest way to get 1,000 work emails?", "If you already have the names, Hunter costs $49 for 2,000 credits and one found email uses one credit (checked December 2026). If you need the people chosen as well, a Clean Rows list costs $199 for 10,000 contacts or $25 for 1,000."],
   [
     "How many data credits come with a Clay plan?",
     "Launch includes [2,500 data credits a month](https://www.clay.com/pricing) for $185 and Growth includes 6,000 for $495 (checked December 2026). Actions are counted apart from credits. Work out both before you pick a plan.",
@@ -83,7 +85,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     ]}
   />
 
-  <section class="ed-section" aria-labelledby="clay-alt-meter">
+  <section class="ed-section ed-tint" aria-labelledby="clay-alt-meter">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">TWO METERS</p>
@@ -96,7 +98,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="clay-alt-pay">
+  <section class="ed-section" aria-labelledby="clay-alt-pay">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -124,7 +126,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     </div>
   </section>
 
-  <section class="ed-section" id="table" aria-labelledby="clay-alt-table">
+  <section class="ed-section ed-tint" id="table" aria-labelledby="clay-alt-table">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -195,6 +197,16 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       <p>You may also want the <a class="ed-inline" href="/compare/apollo-alternatives">Apollo alternatives</a> page, the <a class="ed-inline" href="/compare/zoominfo-alternatives">ZoomInfo alternatives</a> page or our guide to <a class="ed-inline" href="/compare/b2b-data-subscriptions">subscriptions and pay per list</a>.</p>
     </div>
   </section>
+
+  <TableSection
+    id="mkt-clay-alternatives"
+    kicker={"COST OF ONE EMAIL"}
+    heading={"What one email costs on an entry plan"}
+    intro={"Clay, a finder and a ready list measure different things. The price of one work email makes them comparable."}
+    columns={["Tool", "Entry plan, billed monthly", "Credits for one email", "Price of one email", "What you still do yourself"]}
+    rows={[["Hunter", "[$49 for 2,000 credits](https://hunter.io/pricing)", "1", "2.5 cents", "Find the companies and people"], ["FullEnrich", "[$55 for 1,000 credits](https://fullenrich.com/pricing)", "1", "5.5 cents", "Bring a list of names"], ["Lusha", "[$49.90 for 400 credits](https://www.lusha.com/pricing/)", "1", "12.5 cents", "Search and pick each person"], ["Clay", "[$50 for 500 data credits](https://www.clay.com/pricing) and 3,000 actions", "Depends on the source you choose", "10 cents for each data credit", "Build and watch the workflow"], ["Clean Rows", "[$199 for 10,000 contacts](/pricing), paid once", "No credits", "2 cents for each contact", "Write the brief"]]}
+    close={["Prices were read on the pages of the sellers in December 2026. The price of one email is the plan price divided by the credits and is rounded. FullEnrich also sells a smaller plan with 500 credits for $29.", "The table assumes that you use every credit. If you use half of them, the price of each email doubles. That is why the small plans suit steady work and a list suits one campaign. Phone numbers change the order as well, because FullEnrich takes 10 credits and Lusha takes 5 for one number."]}
+  />
 
   <section class="ed-section ed-tint" aria-labelledby="clay-alt-choose">
     <div class="ed-wrap ed-split">

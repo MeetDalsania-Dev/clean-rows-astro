@@ -8,6 +8,7 @@ import Contact from "../components/Contact.astro";
 import TableSection from "../components/editorial/TableSection.astro";
 
 const faqs: [string, string][] = [
+  ["Which lead list should I order first?", "Order one list for one goal. A test of a new market needs one role in one industry, while a territory needs two roles at every company that fits. Start narrow if you are not sure, because a clear result is easier to repeat."],
   [
     "What is not in a Clean Rows lead list?",
     "It has no intent data, no tech stack data and no personal email addresses. Mobile numbers are added where public sources show one and each one is marked. If you need those extra signals, choose a data platform.",
@@ -104,7 +105,7 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
     label="Lead lists"
     title="Lead lists"
     accent="built to your ICP, paid once"
-    description="A lead list is a file of companies and the people to contact there, ready for sales outreach. Clean Rows builds lead lists by role, seniority, industry, company size and location with exact titles and verified business emails. 10,000 contacts cost $199, paid once. You get a CSV or Google Sheet in about 2 days."
+    description="Lead lists work when each one has a single goal. To test a market order one role in one industry. To fill a territory order two roles at every company that fits. To break into an industry order its owners and department heads. Clean Rows builds lead lists to that brief with exact titles, verified business emails, a company phone where one is listed and LinkedIn URLs where found. 10,000 contacts cost $199, paid once. You get a CSV or Google Sheet in about 2 days."
     cta="Get a free sample"
     href="#contact"
     secondary="See packages"
@@ -125,6 +126,17 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
       { strong: "Free rebuild or refund", sub: "A free rebuild or a refund if the list misses the agreed brief" },
       { strong: "CSV or Google Sheet", sub: "Built fresh to your ICP and ready to import" },
     ]}
+  />
+
+  <TableSection
+    id="mkt-lead-lists"
+    kicker={"START WITH YOUR GOAL"}
+    heading={"Which lead list should you order?"}
+    intro={"Two teams can sell the same product and need different lists. Find your goal, then copy the brief next to it."}
+    columns={["Your goal", "Who to ask for", "How to set the brief", "Package to start with"]}
+    rows={[["Test a new market", "One role in one industry", "Keep the segment narrow, so the result is clear", "Starter, 1,000 contacts"], ["Fill a sales territory", "Two roles at every company that fits", "Set the area and leave out current accounts", "Growth, 10,000 contacts"], ["Fill seats at an event", "People within travel distance", "Set the city and the job level", "Starter, 1,000 contacts"], ["Launch a feature for one job", "Everyone who does that job", "Use [lists by job title](/lists/by-job-title)", "Growth, 10,000 contacts"], ["Break into one industry", "Owners and department heads", "Use [lists by industry](/lists/by-industry)", "Growth, 10,000 contacts"], ["Find resellers or partners", "Founders of firms that serve your buyers", "Describe the services they offer", "Starter, 1,000 contacts"], ["Build lists for several clients", "The buyer of each client", "One order for each client with its own exclusions", "Growth or Scale, split by client"]]}
+    close={["The package is a starting point. How many people fit depends on your filters, so a narrow brief can return fewer rows.", "One goal for each list works well. If you have three goals, order three groups in one file with a label on each row. The [B2B lead generation plan](/blog/how-to-generate-b2b-leads) shows what to do once the file arrives.", "Still deciding between a file and a tool? See [B2B email database](/b2b-email-database) for owning or searching and [B2B contact database](/b2b-contact-database) for the prices of the tools."]}
+    tint
   />
 
   <section class="ed-section" aria-labelledby="ll-order">
@@ -240,8 +252,6 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
     </div>
   </section>
 
-  <TableSection {...{"id": "ll-goals", "kicker": "LISTS BY GOAL", "heading": "Which lead list to order for each goal", "intro": "Two teams can sell the same product and need different lists. Start with what you want to happen.", "columns": ["Goal", "Who to ask for", "How to set the brief"], "rows": [["Test a new market", "One role in one industry", "Keep the segment narrow, so the result is clear"], ["Fill a sales territory", "Two roles at every company that fits", "Set the area and leave out current accounts"], ["Fill seats at an event", "People within travel distance", "Set the city and the job level"], ["Launch a feature for one job", "Everyone who does that job", "Use [lists by job title](/lists/by-job-title)"], ["Break into one industry", "Owners and department heads", "Use [lists by industry](/lists/by-industry)"], ["Find resellers or partners", "Founders of firms that serve your buyers", "Describe the services they offer"]], "close": ["One goal per list works well. If you have three goals, order three groups in one file with a label on each row. The [B2B lead generation plan](/blog/how-to-generate-b2b-leads) shows what to do once the file arrives."]}} />
-
   <section class="ed-section ed-tint" aria-labelledby="ll-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
@@ -325,37 +335,16 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="ll-prebuilt">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">TWO WAYS TO BUY</p>
-          <h2 id="ll-prebuilt">Prebuilt lead lists or a list built to your brief</h2>
-        </div>
-        <p>Lead lists are sold as prebuilt files, as database credits and as lists researched for one order. Here is how they differ.</p>
+  <section class="ed-section" aria-labelledby="ll-standard">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">THE SAME IN EVERY ORDER</p>
+        <h2 id="ll-standard">What stays the same in every lead list</h2>
       </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="ll-prebuilt-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt lead lists or a list built to your brief" aria-describedby="ll-prebuilt-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Question</th>
-              <th scope="col">Prebuilt list</th>
-              <th scope="col">Clean Rows list built to your ICP</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">When is the data gathered?</th><td data-label="Prebuilt list">Before you buy, on the seller’s own refresh schedule</td><td data-label="Clean Rows list built to your ICP">For your order, after you brief us</td></tr>
-            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
-            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
-            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Role, seniority, industry, company size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
-            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
-          </tbody>
-        </table>
+      <div>
+        <p><strong>Built or prebuilt:</strong> a built list follows your brief and a prebuilt file follows the groups of the seller. See <a class="ed-inline" href="/b2b-email-database">whether to own or search a B2B email database</a>.</p>
+        <p><strong>Data and removal:</strong> business contacts only, with no personal emails. We remove anyone who asks. See <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
       </div>
-      <p class="ed-note">People change jobs often, so the date a list was gathered matters. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-      <p class="ed-note">Our buyer guide explains <a class="ed-inline" href="/blog/buy-b2b-email-list">the kinds of seller and the 8 checks</a>.</p>
     </div>
   </section>
 
@@ -401,22 +390,9 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="ll-sources">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
-        <h2 id="ll-sources">Data sources and compliance</h2>
-      </div>
-      <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
-        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
-      </div>
-    </div>
-  </section>
+  <FAQ title="Lead lists FAQ" items={faqs} />
 
-  <FAQ tint title="Lead lists FAQ" items={faqs} />
-
-  <section class="ed-section" aria-labelledby="ll-close">
+  <section class="ed-section ed-tint" aria-labelledby="ll-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -435,7 +411,7 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
     </div>
   </section>
 
-  <Related tint items={[["/buy-b2b-leads", "Buy B2B email lists", "How to buy B2B leads and every list by role and industry."], ["/lists/by-job-title", "Lists by job title", "Browse every role list on one page."], ["/lists/by-industry", "Lists by industry", "Browse every sector list on one page."]]} />
+  <Related items={[["/buy-b2b-leads", "Buy B2B email lists", "How to buy B2B leads and every list by role and industry."], ["/lists/by-job-title", "Lists by job title", "Browse every role list on one page."], ["/lists/by-industry", "Lists by industry", "Browse every sector list on one page."]]} />
 
   <Contact
     sampleOnly

@@ -2,12 +2,14 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["How many hospital and independent labs are there?", "Federal records from December 2026 show 9,229 hospital sites and 7,777 independent laboratories. Large hospitals can hold several certificates, so the number of organizations is lower than the number of sites."],
   [
     "What is a lab director email list?",
     "It is a file of the people who lead laboratories, with exact titles, lab names and verified work emails. It can include directors, managers and heads of section. Clean Rows builds it by type of lab.",
@@ -114,7 +116,7 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="ld-fields">
+  <section class="ed-section" aria-labelledby="ld-fields">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -153,7 +155,7 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="ld-titles">
+  <section class="ed-section ed-tint" aria-labelledby="ld-titles">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -186,7 +188,7 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="ld-type">
+  <section class="ed-section" aria-labelledby="ld-type">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -219,7 +221,7 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="ld-buyer">
+  <section class="ed-section ed-tint" aria-labelledby="ld-buyer">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -251,6 +253,16 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     </div>
   </section>
 
+  <TableSection
+    id="mkt-lab-directors"
+    kicker={"LABS BY TYPE"}
+    heading={"How many laboratories are there and which ones have a director you can sell to?"}
+    intro={"Federal records list almost 300,000 certified testing sites. Most of them are not what a supplier means by a laboratory."}
+    columns={["Type of site", "Certified sites, December 2026", "Who signs for lab products", "Source"]}
+    rows={[["Physician offices", "114,976", "The doctor or the practice manager", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Pharmacies", "22,492", "The pharmacy chain or owner", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Nursing facilities", "14,143", "Director of Nursing", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Hospitals", "9,229", "Laboratory Manager and hospital purchasing", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Independent laboratories", "7,777", "Laboratory Director, Laboratory Manager", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Industrial", "1,523", "Site or health manager", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Public health laboratories", "1,052", "Laboratory Director through a tender", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["All types", "296,849", "", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"]]}
+    close={["Source area: United States. The table shows seven of the types in the federal file, so the rows do not add up to the total.", "About four in five sites hold a waiver, which means that they may only run simple tests. They buy test kits and seldom have a laboratory manager. For analyzers, reagents, software and quality products the market is much smaller. Hospitals and independent laboratories together are about 17,000 sites. Name these two in the brief first and add physician offices only if your product is a simple test."]}
+  />
+
   <section class="ed-section ed-tint" aria-labelledby="ld-count">
     <div class="ed-wrap ed-split">
       <div>
@@ -272,7 +284,7 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
       </div>
       <div>
         <p>Instrument and reagent companies write to managers and supervisors who compare suppliers. Lab information system vendors write to administrative directors. Consultants write to directors who have an inspection coming.</p>
-        <p>Selling into drug makers’ labs? The <a class="ed-inline" href="/lists/pharmaceutical-industry-email-list">pharmaceutical industry email list</a> reaches discovery and quality teams there.</p>
+        <p>Selling into drug makers’ labs? The <a class="ed-inline" href="/lists/pharmaceutical-industry-email-list">pharmaceutical industry email list</a> reaches discovery and quality teams there. For labs at young research companies see the <a class="ed-inline" href="/lists/biotechnology-email-list">biotechnology email list</a>.</p>
         <p>Selling lab services to a hospital group? See the <a class="ed-inline" href="/lists/hospital-ceo-email-list">hospital CEO email list</a>.</p>
       </div>
     </div>

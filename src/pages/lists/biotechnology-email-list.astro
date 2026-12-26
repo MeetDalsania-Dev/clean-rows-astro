@@ -1,0 +1,467 @@
+---
+import { orgRef } from "../../data/entity";
+import { hubCrumb } from "../../data/list-hubs";
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What is a biotechnology email list?",
+    "It is a file of people who work at biotech companies, with exact titles, company names and verified work emails. It can cover research, clinical, manufacturing, quality and business roles. Clean Rows builds it by kind of biotech and company size.",
+  ],
+  [
+    "Can I target early stage biotech companies?",
+    "Yes, by staff size. A band under 20 staff brings mostly young companies, where founders decide. Funding rounds are not a field in our files, so we cannot sort by them.",
+  ],
+  [
+    "Is a biotech list different from a pharmaceutical list?",
+    "Yes. A biotech list leans toward small research companies with few layers between you and the decision. A pharmaceutical list leans toward large drug makers with many departments. You can order both in one brief.",
+  ],
+  [
+    "How much does a biotechnology email list cost?",
+    "It is $199 for 10,000 biotech contacts and $799 for 50,000, paid once. We send a quote from 100,000 contacts. The free sample arrives within 24 hours and needs no card.",
+  ],
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Biotechnology email list",
+  serviceType: "B2B lead list building",
+  provider: orgRef,
+  url: "https://www.cleanrowsdata.com/lists/biotechnology-email-list",
+  description:
+    "Founders, research, clinical, quality, manufacturing and business development leaders at biotechnology companies with verified work emails, built to your brief.",
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Growth: 10,000 biotech contacts",
+      price: "199",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+    {
+      "@type": "Offer",
+      name: "Scale: 50,000 biotech contacts",
+      price: "799",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+  ],
+};
+
+const packageRows: [string, string, string, string, string][] = [
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "Within 24 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "About 2 days"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "About 5 days"],
+  ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
+];
+
+const planDataMap: Record<string, { badge: string; cta: string; value: string }> = {
+  Starter: { badge: "", cta: "Choose Starter", value: "1000" },
+  Growth: { badge: "Start here", cta: "Choose Growth", value: "10000" },
+  Scale: { badge: "SAVE 36%", cta: "Choose Scale", value: "50000" },
+  Enterprise: { badge: "TAILORED QUOTE", cta: "Request a quote", value: "100000+" },
+};
+const crumb = hubCrumb("/lists/biotechnology-email-list");
+---
+
+<Layout
+  crumb={crumb}
+  title="Biotechnology Email List: 10,000 for $199 | Clean Rows"
+  description="Biotechnology email list built to your brief: research, clinical, quality and business leaders at biotech companies with verified emails. 10,000 for $199."
+  label="Biotechnology email list"
+  faqs={faqs}
+  extraSchema={[serviceSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Biotechnology email list"
+    kicker="Biotechnology email list"
+    title="Biotechnology email list"
+    accent="research, clinical, quality and business leaders at biotech companies"
+    description="A biotechnology email list from Clean Rows gives you the people who run science and business at biotech companies, from founders of ten person firms to site heads at large ones. You set the kind of biotech, the company size and the function. Each row has an exact title and a verified work email. 10,000 contacts cost $199, paid once."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See packages"
+    secondaryHref="#packages"
+    proof="10,000 biotech contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "biotech.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "CS", title: "Chief Scientific Officer" },
+        { initials: "CO", title: "VP of Clinical Operations" },
+        { initials: "BD", title: "Head of Business Development" },
+      ],
+      chips: ["Verified emails", "By company size"],
+    }}
+    strip={[
+      { strong: "Every business email is verified before delivery", sub: "" },
+      { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
+      { strong: "CSV or Google Sheet", sub: "" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="bio-fields">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHAT YOU GET</p>
+          <h2 id="bio-fields">What is in every biotech contact list</h2>
+        </div>
+        <p>A biotech name rarely tells you what the company makes. The industry column carries the kind of biotech you asked for. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="bio-fields-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every biotech contact list" aria-describedby="bio-fields-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Field</th>
+              <th scope="col">What it contains</th>
+              <th scope="col">Coverage notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Senior Director, Process Development</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
+            <tr><th scope="row">Company</th><td data-label="What it contains">Biotech company name, with the parent where shown</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile, included where one is found</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
+            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">Included where one is listed</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Industry</th><td data-label="What it contains">The kind of biotech you agreed in the brief</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Not included: funding rounds, trial results, patent files, personal emails and tech stack data.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="bio-titles">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE TITLE MAP</p>
+          <h2 id="bio-titles">Which biotech leaders the list can cover</h2>
+        </div>
+        <p>In a young biotech one person can hold three of these roles. In a large one each role is a department with its own suppliers.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="bio-titles-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which biotech leaders the list can cover" aria-describedby="bio-titles-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Title family</th>
+              <th scope="col">Who it usually is</th>
+              <th scope="col">Include when</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Founder, CEO</th><td data-label="Who it usually is">Signs almost everything in a small company</td><td data-label="Include when">You sell to firms under 20 staff</td></tr>
+            <tr><th scope="row">Chief Scientific Officer, VP of Research</th><td data-label="Who it usually is">Owns the science and the lab budget</td><td data-label="Include when">You sell instruments, reagents or research services</td></tr>
+            <tr><th scope="row">VP or Director of Clinical Operations</th><td data-label="Who it usually is">Runs trials and the companies that support them</td><td data-label="Include when">You sell trial services or software</td></tr>
+            <tr><th scope="row">Head of Process Development or Manufacturing</th><td data-label="Who it usually is">Turns a lab method into a product</td><td data-label="Include when">You sell equipment or contract making</td></tr>
+            <tr><th scope="row">Head of Regulatory Affairs or Quality</th><td data-label="Who it usually is">Prepares files and inspections</td><td data-label="Include when">You sell consulting, testing or document tools</td></tr>
+            <tr><th scope="row">Head of Business Development</th><td data-label="Who it usually is">Looks for partners and licenses</td><td data-label="Include when">You sell services to deal teams</td></tr>
+            <tr><th scope="row">Lab Manager, Head of Lab Operations</th><td data-label="Who it usually is">Orders supplies and keeps the lab open</td><td data-label="Include when">You sell consumables or lab space</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">In biotech CSO nearly always means chief scientific officer. Outside this industry it means sales or security, which is what the <a class="ed-inline" href="/lists/cso-email-list">CSO email list</a> covers.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="bio-facts">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BIOTECH BY COMPANY SIZE</p>
+          <h2 id="bio-facts">How many biotech companies are there and who decides in each?</h2>
+        </div>
+        <p>Four out of five biotech research companies have fewer than 20 staff. The size band decides whether you write to a founder or to a department.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="bio-facts-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many biotech companies are there and who decides in each?" aria-describedby="bio-facts-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Staff in the company</th>
+              <th scope="col">Companies</th>
+              <th scope="col">Locations</th>
+              <th scope="col">Who to write to</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Fewer than 20</th><td data-label="Companies">3,942</td><td data-label="Locations">3,991</td><td data-label="Who to write to">Founder, CEO or chief scientific officer</td></tr>
+            <tr><th scope="row">20 to 99</th><td data-label="Companies">614</td><td data-label="Locations">676</td><td data-label="Who to write to">The head of the function you serve</td></tr>
+            <tr><th scope="row">100 to 499</th><td data-label="Companies">270</td><td data-label="Locations">374</td><td data-label="Who to write to">Directors and a first purchasing lead</td></tr>
+            <tr><th scope="row">500 or more</th><td data-label="Companies">147</td><td data-label="Locations">629</td><td data-label="Who to write to">Site heads, category buyers and lab managers</td></tr>
+            <tr><th scope="row">All sizes</th><td data-label="Companies">4,973</td><td data-label="Locations">5,670</td><td data-label="Who to write to">Set the band first, then the title</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Source: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html" rel="noopener">Census Bureau, Statistics of U.S. Businesses 2023</a>, research and development in biotechnology, companies with paid staff. The bureau counts 310 makers of biological products and 198 makers of diagnostic substances in groups of their own. Source area: United States. A company here is not a contact we hold.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="bio-second">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">KINDS OF BIOTECH</p>
+          <h2 id="bio-second">Which kind of biotech do you sell to?</h2>
+        </div>
+        <p>A company that edits plant genes and one that tests a cancer drug share a label and no suppliers. Name the kind in your brief.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="bio-second-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which kind of biotech do you sell to?" aria-describedby="bio-second-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Kind of biotech</th>
+              <th scope="col">What it does</th>
+              <th scope="col">Brief note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Therapeutics</th><td data-label="What it does">Develops drugs, vaccines or cell and gene therapies</td><td data-label="Brief note">Ask for clinical and process leaders</td></tr>
+            <tr><th scope="row">Diagnostics</th><td data-label="What it does">Makes tests for hospitals and labs</td><td data-label="Brief note">Ask for quality and product leaders</td></tr>
+            <tr><th scope="row">Tools and reagents</th><td data-label="What it does">Sells instruments and materials to other labs</td><td data-label="Brief note">Ask for product and commercial leaders</td></tr>
+            <tr><th scope="row">Agricultural biotech</th><td data-label="What it does">Works on seeds, crops and animal health</td><td data-label="Brief note">Ask for field trial and regulatory leaders</td></tr>
+            <tr><th scope="row">Industrial biotech</th><td data-label="What it does">Makes enzymes, ingredients and materials</td><td data-label="Brief note">Ask for plant and process leaders</td></tr>
+            <tr><th scope="row">Contract research and manufacturing</th><td data-label="What it does">Works for other biotechs</td><td data-label="Brief note">Say if you want them as buyers or want them left out</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Large drug makers have a page of their own: the <a class="ed-inline" href="/lists/pharmaceutical-industry-email-list">pharmaceutical industry email list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="bio-count">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">STRAIGHT ANSWER</p>
+        <h2 id="bio-count">How many biotech contacts can you get?</h2>
+      </div>
+      <div>
+        <p>The industry has many companies and few people in most of them. A small biotech gives you two to five useful names, a large one gives you dozens. A brief for one function at small firms is therefore shorter than a brief for all functions.</p>
+        <p>For scale: the Bureau of Labor Statistics counted 108,690 natural sciences managers in <a class="ed-inline" href="https://data.bls.gov/oesprofile/?year=2025&amp;major_group=110000&amp;occupation=119121&amp;measure=01&amp;areas=INDUSTRY,STATE,MSA" rel="noopener">May 2025</a> and 44,430 of them work in scientific research and development services. Biotech is one part of that group. Add clinical, quality and business roles if your product suits them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="bio-for">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHO IT IS FOR</p>
+        <h2 id="bio-for">A biotech email list for lab, trial and service sellers</h2>
+      </div>
+      <div>
+        <p>Instrument and reagent companies write to research heads and lab managers. Contract research firms write to clinical leaders at companies with one or two programs. Law, finance and insurance firms write to founders.</p>
+        <p>Selling to the lab itself? The <a class="ed-inline" href="/lists/lab-directors-email-list">lab director email list</a> adds hospital, university and quality labs.</p>
+        <p>Selling to device makers too? See the <a class="ed-inline" href="/lists/medical-device-manufacturers-email-list">medical device manufacturers email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="bio-filters">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FILTERS YOU SET</p>
+          <h2 id="bio-filters">Biotech filters you set</h2>
+        </div>
+        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Biotech filters you set" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Filter</th>
+              <th scope="col">What you can set</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Kind of biotech</th><td data-label="What you can set">Therapeutics, diagnostics, tools, agricultural, industrial or contract work</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What you can set">Employee band, which is a fair guide to the stage of a company</td></tr>
+            <tr><th scope="row">Function</th><td data-label="What you can set">Research, clinical, manufacturing, regulatory, quality or business development</td></tr>
+            <tr><th scope="row">Seniority</th><td data-label="What you can set">Founder, chief, vice president, director or manager</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">Where the site or the head office is</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Current customers, large pharma or contract firms to skip</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="bio-built">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HOW IT IS BUILT</p>
+        <h2 id="bio-built">How each biotechnology email list is built</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><p>Brief: you send the kind of biotech, size bands, functions, seniority, locations and companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
+        <li><span>02</span><div><p>Research: we find the people who hold these roles at the biotechs in your brief.</p></div></li>
+        <li><span>03</span><div><p>Email verification: every business email is verified before delivery.</p></div></li>
+        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
+        <li><span>05</span><div><p>Brief check: universities, supplement brands and other companies that only borrow the word biotech are taken out.</p></div></li>
+        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="bio-pricing">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
+          <h2 id="bio-pricing">Biotechnology email list pricing</h2>
+        </div>
+        <p>10,000 biotech contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. You can mix kinds of biotech and functions in one package. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+      </div>
+      <div class="ed-plan-cards" id="plan-options">
+        {packageRows.map(([name, leads, price, rate, delivery]) => {
+          const meta = planDataMap[name] ?? { badge: "", cta: `Choose ${name}`, value: "10000" };
+          const deliveryLine = `Delivery ${delivery.charAt(0).toLowerCase() + delivery.slice(1)}`;
+          return (
+            <article class:list={{ "ed-plan-growth": name === "Growth" }}>
+              <div class="ed-plan-head">
+                <h3>{name}</h3>
+                {meta.badge && <span class="ed-plan-badge">{meta.badge}</span>}
+              </div>
+              <p class="ed-plan-diff"><strong>{leads} contacts · {deliveryLine}</strong></p>
+              <strong>{price}</strong>
+              <p class="ed-plan-rate">{rate}</p>
+              <a class="ed-plan-btn" href="#contact" data-plan={meta.value}>
+                {meta.cta} <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="bio-prebuilt">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TWO WAYS TO BUY</p>
+          <h2 id="bio-prebuilt">Prebuilt biotech lists or a list built to your brief</h2>
+        </div>
+        <p>A ready made biotech file is often cut from a wider life science file. Ask how many rows are drug wholesalers, hospitals or supplement shops.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="bio-prebuilt-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt biotech lists or a list built to your brief" aria-describedby="bio-prebuilt-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Question</th>
+              <th scope="col">Prebuilt list</th>
+              <th scope="col">Clean Rows list built to your brief</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your brief">You, agreed with us before the work starts</td></tr>
+            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your brief">The number follows your filters</td></tr>
+            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your brief">Kind of biotech, size, function, seniority and location</td></tr>
+            <tr><th scope="row">What counts as biotech?</th><td data-label="Prebuilt list">The seller’s industry code</td><td data-label="Clean Rows list built to your brief">The kinds you name in the brief</td></tr>
+            <tr><th scope="row">What if rows miss the brief?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your brief">A free rebuild or a refund</td></tr>
+            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your brief">$199 for 10,000 contacts, one time</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">A failed trial can close a small biotech within weeks and its staff move on together. The age of a file matters more here than in most industries. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="bio-buyers">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHO USES IT</p>
+          <h2 id="bio-buyers">Who sells to biotech companies</h2>
+        </div>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Who sells to biotech companies" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Buyer</th>
+              <th scope="col">How they use the list</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Lab instrument and reagent makers</th><td data-label="How they use the list">Reach research heads and lab managers.</td></tr>
+            <tr><th scope="row">Contract research and manufacturing firms</th><td data-label="How they use the list">Reach clinical and process leaders at small companies.</td></tr>
+            <tr><th scope="row">Lab software vendors</th><td data-label="How they use the list">Reach heads of research and quality. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
+            <tr><th scope="row">Law, finance and insurance firms</th><td data-label="How they use the list">Reach founders and business development leaders.</td></tr>
+            <tr><th scope="row">Life science recruiters</th><td data-label="How they use the list">Reach companies that hire scientists. See <a class="ed-inline" href="/for/recruitment">B2B lead lists for recruiters</a>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="ed-subhead">How to get replies from biotech leaders</h3>
+      <ul class="ed-two-lists" role="list">
+        <li>Name the method or the disease area, not the word innovation.</li>
+        <li>Show data in one line and offer the full file.</li>
+        <li>Write to founders in plain words, since many handle buying alone.</li>
+        <li>Mind the big conferences, when inboxes stand still.</li>
+        <li>Ask which step of the program comes next.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="bio-sources">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
+        <h2 id="bio-sources">Business contacts only</h2>
+      </div>
+      <div>
+        <p>Rows hold business contacts only: no patient data, no trial data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read about <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Biotechnology email list FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="bio-close">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+          <h2 id="bio-close">Get a biotech sample for your field</h2>
+        </div>
+        <p>Send the kind of biotech, the size band and the functions you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+      </div>
+      <p class="ed-note">Selling to investors in life science? See the <a class="ed-inline" href="/lists/investor-email-list">investor email list</a>. The <a class="ed-inline" href="/samples">sample lists page</a> shows the columns.</p>
+    </div>
+  </section>
+
+  <Related
+    tint
+    items={[
+      ["/lists/pharmaceutical-industry-email-list", "Pharmaceutical industry", "Regulatory, clinical, quality and manufacturing leaders at drug makers."],
+      ["/lists/lab-directors-email-list", "Lab directors", "Laboratory directors and managers at clinical, research and industrial labs."],
+      ["/lists/medical-device-manufacturers-email-list", "Medical device manufacturers", "Operations, quality, regulatory and sales leaders."],
+    ]}
+  />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

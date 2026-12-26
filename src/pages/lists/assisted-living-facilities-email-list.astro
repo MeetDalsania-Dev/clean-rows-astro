@@ -2,12 +2,14 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["Should I write to the community or to the head office?", "To the community if it is independent and to both if it belongs to a group. About 57 percent of communities are part of an operator with two or more. We can mark each row as group or independent."],
   [
     "What is an assisted living facilities email list?",
     "It is a file of the people who run assisted living and memory care communities, plus the operators above them. Rows hold titles, community names and verified work emails. Clean Rows builds it to the community types you choose.",
@@ -114,7 +116,7 @@ const crumb = hubCrumb("/lists/assisted-living-facilities-email-list");
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="alf-fields">
+  <section class="ed-section" aria-labelledby="alf-fields">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -153,7 +155,7 @@ const crumb = hubCrumb("/lists/assisted-living-facilities-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="alf-titles">
+  <section class="ed-section ed-tint" aria-labelledby="alf-titles">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -186,7 +188,7 @@ const crumb = hubCrumb("/lists/assisted-living-facilities-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="alf-type">
+  <section class="ed-section" aria-labelledby="alf-type">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -218,7 +220,7 @@ const crumb = hubCrumb("/lists/assisted-living-facilities-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="alf-buyer">
+  <section class="ed-section ed-tint" aria-labelledby="alf-buyer">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -249,6 +251,16 @@ const crumb = hubCrumb("/lists/assisted-living-facilities-email-list");
       <p class="ed-note">Ask for the community and operator roles as two rules in one order if you are not sure where the decision sits.</p>
     </div>
   </section>
+
+  <TableSection
+    id="mkt-assisted-living-facilities"
+    kicker={"CHAIN OR INDEPENDENT"}
+    heading={"Chain or independent: two lists in one market"}
+    intro={"Assisted living is a market of small buildings. More than half of them belong to a company with several, which decides who can say yes."}
+    columns={["What is counted", "Figure", "Source"]}
+    rows={[["Assisted living communities", "About 31,415", "[AHCA NCAL facts](https://www.ahcancal.org/Assisted-Living/Facts-and-Figures/Pages/default.aspx)"], ["Licensed beds", "Nearly 1.3 million", "[AHCA NCAL facts](https://www.ahcancal.org/Assisted-Living/Facts-and-Figures/Pages/default.aspx)"], ["Average size", "41 beds", "[AHCA NCAL facts](https://www.ahcancal.org/Assisted-Living/Facts-and-Figures/Pages/default.aspx)"], ["Belong to an operator with two or more communities", "57.3 percent", "[AHCA NCAL facts](https://www.ahcancal.org/Assisted-Living/Facts-and-Figures/Pages/default.aspx)"], ["Independently owned", "42.7 percent", "[AHCA NCAL facts](https://www.ahcancal.org/Assisted-Living/Facts-and-Figures/Pages/default.aspx)"]]}
+    close={["Source area: United States. Read in December 2026. The page gives no year for these figures.", "About 18,000 communities belong to a group and about 13,400 do not. At an independent home of 41 beds the executive director or the owner decides on almost everything, so one contact per building is enough. In a group the building asks and the regional or head office signs. There we suggest one contact in the building and one above it. Tell us which of the two you sell to and we mark it in each row."]}
+  />
 
   <section class="ed-section ed-tint" aria-labelledby="alf-count">
     <div class="ed-wrap ed-split">

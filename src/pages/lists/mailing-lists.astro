@@ -2,6 +2,7 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
@@ -18,10 +19,7 @@ const faqs: [string, string][] = [
     "What are the three main types of mailing lists?",
     "Postal lists, subscriber lists and B2B contact lists. Postal lists carry street addresses, subscriber lists carry people who opted in and B2B lists carry business emails, phones and job titles.",
   ],
-  [
-    "Does Clean Rows sell postal mailing lists?",
-    "No. Clean Rows delivers business email, phone and LinkedIn data, never postal mailing addresses. For letters or postcards you need a direct mail supplier.",
-  ],
+  ["Which type of mailing list do I need?", "Choose a postal list for letters and postcards, a subscriber list for a newsletter and a B2B contact list for sales outreach to companies. They come from different sellers. Clean Rows builds B2B contact lists only."],
   [
     "How do I create a mailing list for my business?",
     "Start with who you want to reach: roles, industries, company sizes and locations. Then collect sign ups, research contacts yourself or order a list built to that brief. Verify the emails before the first send whichever route you choose.",
@@ -65,7 +63,7 @@ const serviceSchema = {
 ---
 
 <Layout
-  title="Mailing Lists for Business: Types and Prices | Clean Rows"
+  title="Mailing Lists: Types, Costs and How to Get One | Clean Rows"
   description="Mailing lists explained: the main types, how to build or buy one, what to check and B2B lists by industry or role. 10,000 contacts for $199, one time."
   modified="2026-12-23"
   label="Mailing lists"
@@ -77,7 +75,7 @@ const serviceSchema = {
     crumb={crumb}
     label="Mailing lists"
     title="Mailing lists: the main types, how to get one and what to check"
-    description="Mailing lists are lists of people you can contact, sorted by who they are and how you reach them. Some hold postal addresses, some hold subscriber emails and some hold business contacts. Clean Rows builds the third kind: B2B lists with verified business email, phone and LinkedIn data, never postal mailing addresses. 10,000 contacts cost $199, one time."
+    description="Mailing lists come in three types and your message decides which one you need. A postal list is for letters and postcards. A subscriber list holds people who signed up for your news. A B2B contact list holds people at companies with a work email and phone for sales outreach. Postage is paid again for every piece, while a B2B list is paid for once. Clean Rows builds the third type, never postal addresses. 10,000 contacts cost $199, one time."
     cta="Get a free sample"
     href="#contact"
     secondary="See packages"
@@ -100,7 +98,7 @@ const serviceSchema = {
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="ml-types">
+  <section class="ed-section" aria-labelledby="ml-types">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -142,9 +140,20 @@ const serviceSchema = {
           </tbody>
         </table>
       </div>
-      <p class="ed-note">Clean Rows covers the last row only. If you are planning a postcard campaign, a direct mail company is the right supplier. If you want a newsletter audience, grow it from people who ask to join.</p>
+      <p class="ed-note">Clean Rows covers the last row only. If you are planning a postcard campaign, a direct mail company is the right supplier. If you want a newsletter audience, grow it from people who ask to join. Our guide on <a class="ed-inline" href="/blog/how-to-get-email-lists-for-marketing">how to get email lists for marketing in B2B</a> shows the ways to do it.</p>
     </div>
   </section>
+
+  <TableSection
+    id="mkt-mailing-lists"
+    kicker={"WHAT EACH TYPE COSTS"}
+    heading={"What it costs to reach 1,000 addresses by mail or email"}
+    intro={"The list is only a part of the bill. This table puts postage next to the price of a B2B contact list."}
+    columns={["Way to reach them", "Price for each", "For 1,000", "What comes on top"]}
+    rows={[["Postcard to a named address", "[$0.65 postage](https://about.usps.com/newsroom/national-releases/2026/0409-usps-recommends-new-prices-for-july.htm)", "$650", "Printing and the postal list"], ["Letter with a stamp", "[$0.82 postage](https://about.usps.com/newsroom/national-releases/2026/0409-usps-recommends-new-prices-for-july.htm)", "$820", "Paper, printing and the postal list"], ["Flyer to every address on a mail route", "[$0.26 postage](https://www.usps.com/business/every-door-direct-mail.htm)", "$260", "Printing. No names: each piece goes to “Postal Customer”"], ["Newsletter to your subscribers", "No postage", "The fee of your email tool", "The months it takes to collect sign ups"], ["Email to B2B contacts from Clean Rows", "2.5 cents for each contact", "[$25, paid once](/pricing)", "Your email tool and the time to write"]]}
+    close={["Postage is for the United States. The letter and postcard prices apply since [July 12, 2026](https://www.unlv.edu/announcement/usps-postal-rate-increases) and the route price was read on the USPS page in December 2026. The route service, called Every Door Direct Mail, starts at 200 pieces.", "Price is not the only difference. A postcard reaches people who never open an email from a stranger. An email can be sent again to the same list without paying for the list twice, but only to people for whom the offer makes sense. For the rules of email and calls see [business mailing lists](/lists/business-mailing-lists)."]}
+    tint
+  />
 
   <section class="ed-section" aria-labelledby="ml-routes">
     <div class="ed-wrap">

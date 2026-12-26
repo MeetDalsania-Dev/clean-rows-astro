@@ -9,6 +9,7 @@ import TableSection from "../../components/editorial/TableSection.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["How many trucking companies have more than 100 trucks?", "A federal guide counts 5,062 carriers with more than 100 power units in 2023 and 56,715 with 11 to 100. Together that is about 8 percent of active carriers."],
   ["How many transportation companies are in Illinois?", "In 2023 Illinois was home to 18,631 transportation and warehousing firms with 20,586 locations. Four in five of those locations belong to companies with fewer than 20 staff. Ask for the owner there and for a fleet or logistics manager at the larger carriers."],
   [
     "What does a transportation industry email list include?",
@@ -116,7 +117,7 @@ const crumb = hubCrumb("/lists/transportation-industry-email-list");
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="tr-fields">
+  <section class="ed-section" aria-labelledby="tr-fields">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -155,7 +156,7 @@ const crumb = hubCrumb("/lists/transportation-industry-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="tr-titles">
+  <section class="ed-section ed-tint" aria-labelledby="tr-titles">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -188,7 +189,7 @@ const crumb = hubCrumb("/lists/transportation-industry-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="tr-mode">
+  <section class="ed-section" aria-labelledby="tr-mode">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -221,7 +222,7 @@ const crumb = hubCrumb("/lists/transportation-industry-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="tr-fleet">
+  <section class="ed-section ed-tint" aria-labelledby="tr-fleet">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -253,6 +254,16 @@ const crumb = hubCrumb("/lists/transportation-industry-email-list");
     </div>
   </section>
 
+  <TableSection
+    id="mkt-transportation-industry"
+    kicker={"FLEET SIZE IN NUMBERS"}
+    heading={"How many carriers run one truck and how many run a hundred?"}
+    intro={"More than half of all registered carriers have one vehicle. If your product needs a fleet manager, they are not your market."}
+    columns={["Vehicles", "Carriers, 2023", "Share", "Who to ask for", "Source"]}
+    rows={[["1", "418,526", "53 percent", "Owner, who is also the driver", "[FMCSA pocket guide](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2025-09/FMCSA%20Pocket%20Guide%202024-v6%20508%20.pdf)"], ["2", "123,353", "16 percent", "Owner", "[FMCSA pocket guide](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2025-09/FMCSA%20Pocket%20Guide%202024-v6%20508%20.pdf)"], ["3 to 10", "168,507", "21 percent", "Owner or Operations Manager", "[FMCSA pocket guide](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2025-09/FMCSA%20Pocket%20Guide%202024-v6%20508%20.pdf)"], ["11 to 100", "56,715", "7 percent", "Fleet Manager, Safety Director", "[FMCSA pocket guide](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2025-09/FMCSA%20Pocket%20Guide%202024-v6%20508%20.pdf)"], ["More than 100", "5,062", "1 percent", "Directors by function and Procurement", "[FMCSA pocket guide](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2025-09/FMCSA%20Pocket%20Guide%202024-v6%20508%20.pdf)"], ["Not reported", "15,026", "2 percent", "Leave out", "[FMCSA pocket guide](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2025-09/FMCSA%20Pocket%20Guide%202024-v6%20508%20.pdf)"]]}
+    close={["Source area: United States. The guide counts 787,189 active carriers under federal safety rules, so carriers that stay inside one state are mostly missing. Buses are included.", "Look at the last two sizes. Only about 62,000 carriers run more than ten vehicles and nearly all fleet, safety and recruiting managers work there. Fuel cards, insurance and load boards sell well to the 540,000 carriers with one or two trucks, but there you write to an owner on the road. Keep that message short enough for a phone."]}
+  />
+
   <section class="ed-section ed-tint" aria-labelledby="tr-count">
     <div class="ed-wrap ed-split">
       <div>
@@ -266,7 +277,7 @@ const crumb = hubCrumb("/lists/transportation-industry-email-list");
     </div>
   </section>
 
-  <TableSection {...{"id": "tr-states", "kicker": "CARRIERS BY STATE", "heading": "Transportation companies by state: the ten largest markets", "intro": "Freight does not follow population. The last column shows it. Every figure is a public count of the trade and none of them is the length of a Clean Rows list.", "columns": ["State", "Firms", "Locations", "Locations per 100,000 residents"], "rows": [["California", "34,806", "39,439", "100.7"], ["Texas", "20,018", "25,135", "81.8"], ["Florida", "18,261", "20,621", "89.9"], ["Illinois", "18,631", "20,586", "162.9"], ["New York", "13,055", "14,547", "73.5"], ["Pennsylvania", "8,529", "10,553", "81.1"], ["Georgia", "7,688", "9,385", "84.8"], ["New Jersey", "8,112", "9,202", "97.9"], ["Ohio", "7,090", "8,988", "76.1"], ["Michigan", "6,883", "8,049", "80.0"]], "close": ["Illinois has 163 transportation locations for every 100,000 residents, almost twice the national rate of 86, which makes it the densest market in this table.", "Origin of the numbers: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), year 2023, with residents from the [Census population estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html). Trucking, warehousing, couriers and travel by bus or air are inside. Railroads and drivers who work alone are not. Compare your state in the [full state table](/businesses-by-industry-and-state)."]}} />
+  <TableSection {...{"id": "tr-states", "kicker": "CARRIERS BY STATE", "heading": "Transportation companies by state: the ten largest markets", "intro": "Freight does not follow population. The last column shows it. Every figure is a public count of the trade and none of them is the length of a Clean Rows list.", "columns": ["State", "Firms", "Locations", "Locations per 100,000 residents"], "rows": [["California", "34,806", "39,439", "100.7"], ["Texas", "20,018", "25,135", "81.8"], ["Florida", "18,261", "20,621", "89.9"], ["Illinois", "18,631", "20,586", "162.9"], ["New York", "13,055", "14,547", "73.5"], ["Pennsylvania", "8,529", "10,553", "81.1"], ["Georgia", "7,688", "9,385", "84.8"], ["New Jersey", "8,112", "9,202", "97.9"], ["Ohio", "7,090", "8,988", "76.1"], ["Michigan", "6,883", "8,049", "80.0"]], "close": ["Illinois has 163 transportation locations for every 100,000 residents, almost twice the national rate of 86, which makes it the densest market in this table.", "Origin of the numbers: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), year 2023, with residents from the [Census population estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html). Trucking, warehousing, couriers and travel by bus or air are inside. Railroads and drivers who work alone are not. Compare your state in the [full state table](/businesses-by-industry-and-state). Shippers in the same states are easier to brief from our [American business email list](/b2b-data/usa)."]}} />
 
   <section class="ed-section ed-tint" aria-labelledby="tr-for">
     <div class="ed-wrap ed-split">
@@ -276,7 +287,7 @@ const crumb = hubCrumb("/lists/transportation-industry-email-list");
       </div>
       <div>
         <p>Parts, tire and telematics companies write to fleet managers. Insurance and finance companies write to owners. Safety training and camera companies write to the safety director after a rule change or a bad claims year.</p>
-        <p>If your buyer runs a warehouse or a factory dock instead, start with the <a class="ed-inline" href="/lists/manufacturing-email-list">manufacturing industry email list</a>.</p>
+        <p>If your buyer runs a warehouse or a factory dock instead, start with the <a class="ed-inline" href="/lists/manufacturing-email-list">manufacturing industry email list</a>. For freight brokers, warehouses and supply chain leaders see the <a class="ed-inline" href="/lists/logistics-email-list">logistics email list</a>.</p>
       </div>
     </div>
   </section>
@@ -453,7 +464,7 @@ const crumb = hubCrumb("/lists/transportation-industry-email-list");
         </div>
         <p>Send the mode, fleet size, roles and area you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
       </div>
-      <p class="ed-note">Selling to airports and airlines? See the <a class="ed-inline" href="/lists/aviation-industry-email-list">aviation industry email list</a>. See the columns on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
+      <p class="ed-note">Selling to warehouse and dispatch managers in every industry? See the <a class="ed-inline" href="/lists/operations-managers-email-list">email list of operations managers</a>. Selling to airports and airlines? See the <a class="ed-inline" href="/lists/aviation-industry-email-list">aviation industry email list</a>. See the columns on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
       <p>Selling cargo or yard security? See the <a class="ed-inline" href="/lists/cso-email-list">CSO email list</a>. Selling to coach operators that carry tourists? See the <a class="ed-inline" href="/lists/travel-and-tourism-email-list">tourism industry email list</a>. Selling delivery to stores? Their logistics leaders are on the <a class="ed-inline" href="/lists/retail-email-list">retail industry email list</a>.</p>
     </div>
   </section>

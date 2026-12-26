@@ -7,6 +7,7 @@ import Contact from "../components/Contact.astro";
 import TableSection from "../components/editorial/TableSection.astro";
 
 const faqs: [string, string][] = [
+  ["How many contacts do I need before a list is cheaper than a database?", "More than about 40 for one campaign. The free plan of [Lusha](https://www.lusha.com/pricing/) shows 40 emails a month and the next plan costs $49.90 (checked December 2026), while 1,000 contacts cost $25 at Clean Rows. A database still fits better if you need new people every day or a contact this minute."],
   [
     "Is there a B2B contact database with no yearly contract?",
     "Yes. Apollo offers [monthly billing that you can cancel at any time](https://www.apollo.io/pricing) and UpLead sells [a monthly plan at $99](https://www.uplead.com/pricing/) (checked December 2026). Monthly billing costs more for each month than annual billing.",
@@ -79,7 +80,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     crumb={crumb}
     label="B2B contact database"
     title="B2B contact database options and when a list built to your ICP fits better"
-    description="A B2B contact database costs from $0 to more than $3,000 a year. [Apollo](https://www.apollo.io/pricing) starts at $49 a seat a month billed annually, [Lusha](https://www.lusha.com/pricing/) at $49.90 a month and [ZoomInfo](https://www.zoominfo.com/pricing) at $3,000 a year (checked December 2026). If you need one list and no database, Clean Rows charges $199 for 10,000 contacts, paid once."
+    description="A B2B contact database costs from $0 to more than $3,000 a year. [Apollo](https://www.apollo.io/pricing) starts at $49 a seat a month billed annually, [Lusha](https://www.lusha.com/pricing/) at $49.90 a month and [ZoomInfo](https://www.zoominfo.com/pricing) at $3,000 a year (checked December 2026). A database pays off when somebody searches it most days. If you need many contacts at once a list costs less: Clean Rows charges $199 for 10,000 contacts, paid once. The tables below compare the providers by plan and by the number of contacts you need."
     cta="Get a free sample"
     href="#contact"
     secondary="See the comparison table"
@@ -221,6 +222,17 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       </div>
     </div>
   </section>
+
+  <TableSection
+    id="mkt-b2b-contact-database"
+    kicker={"BY THE NUMBER YOU NEED"}
+    heading={"What one month of contacts costs: database or list"}
+    intro={"Take the number of work emails you need in a month and read across. Each price is the cheapest published plan that covers it with monthly billing."}
+    columns={["Work emails in one month", "Lusha", "UpLead", "Clean Rows, paid once"]}
+    rows={[["40", "[$0](https://www.lusha.com/pricing/), free plan with 40 credits", "[$99](https://www.uplead.com/pricing/), Essentials", "Too few for a list"], ["150", "[$49.90](https://www.lusha.com/pricing/), Starter with 400 credits", "[$99](https://www.uplead.com/pricing/), Essentials with 170 credits", "[$25 for 1,000](/pricing)"], ["400", "[$49.90](https://www.lusha.com/pricing/), Starter, every credit used", "[$199](https://www.uplead.com/pricing/), Plus, every credit used", "[$25 for 1,000](/pricing)"], ["1,000", "[$399.90](https://www.lusha.com/pricing/), Premium with 3,400 credits", "[$499](https://www.uplead.com/pricing/), Plus and 600 extra credits at $0.50", "[$25 for 1,000](/pricing)"], ["10,000", "Quote only, since [Premium](https://www.lusha.com/pricing/) stops at 3,400", "[$4,999](https://www.uplead.com/pricing/), Plus and 9,600 extra credits at $0.50", "[$199 for 10,000](/pricing)"]]}
+    close={["Prices were read on the pages of the sellers in December 2026. The two sums with extra credits are our own, so ask UpLead for an offer before you buy that many. One Lusha credit shows a verified email and a phone number takes 5. One UpLead credit opens the email and the mobile number of one contact.", "The table shows price and not speed. A database gives you a contact the same minute and a list is researched after you order. A database fits a team that looks up a few new people every day. A list fits one campaign, because you use every row you paid for. If that is your case, start with [which lead list to order](/lead-lists)."]}
+    tint
+  />
 
   <TableSection {...{"id": "bcd-crm", "kicker": "THREE THINGS PEOPLE MIX UP", "heading": "Contact database, CRM and lead list: what each one does", "intro": "They all hold names and emails. They do different jobs and most teams need two of them.", "columns": ["Question", "Contact database", "CRM", "Lead list"], "rows": [["Who is in it?", "People you do not know yet", "People you already talk to", "People picked for one campaign"], ["Who fills it?", "The provider", "Your team", "A researcher or your team"], ["What do you do with it?", "Search and export", "Track deals and notes", "Send and then import"], ["How do you pay?", "Seats or credits", "Seats", "Once for the file"], ["What goes wrong?", "Old records in small niches", "Duplicates and missing fields", "It ages after the campaign"]], "close": ["A common setup is a CRM plus one list for each campaign. A database earns its price when someone searches it most days. See [B2B data providers](/compare/b2b-data-providers) for the platforms, [Apollo pricing](/compare/apollo-pricing) or [Clay pricing](/compare/clay-pricing) for examples and [lead lists](/lead-lists) for the file route."]}} />
 

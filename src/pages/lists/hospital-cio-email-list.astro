@@ -1,0 +1,467 @@
+---
+import { orgRef } from "../../data/entity";
+import { hubCrumb } from "../../data/list-hubs";
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What is a hospital CIO email list?",
+    "It is a file of the people who lead IT at hospitals and health systems, with exact titles, hospital names and verified work emails. It can also hold informatics leaders, IT directors and security officers. Clean Rows builds it to your brief.",
+  ],
+  [
+    "How many hospital CIOs are there?",
+    "We know of no official count of the role. The American Hospital Association counts 6,100 hospitals and 3,567 of the community hospitals belong to a system. One CIO can cover several of them, so add IT directors if you need more contacts.",
+  ],
+  [
+    "Can I choose hospitals by type or size?",
+    "Yes. Set nonprofit, for profit, government, psychiatric or teaching hospitals, then add an employee band. You can also leave out whole systems that you already serve.",
+  ],
+  [
+    "How much does a hospital CIO email list cost?",
+    "It is $199 for 10,000 hospital IT contacts and $799 for 50,000, paid once. We quote from 100,000 contacts. A free sample arrives within 24 hours, without a card or a call.",
+  ],
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Hospital CIO email list",
+  serviceType: "B2B lead list building",
+  provider: orgRef,
+  url: "https://www.cleanrowsdata.com/lists/hospital-cio-email-list",
+  description:
+    "Chief information officers, VPs of IT, IT directors, clinical informatics leaders and security officers at hospitals and health systems with verified work emails, built to your brief.",
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Growth: 10,000 hospital IT contacts",
+      price: "199",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+    {
+      "@type": "Offer",
+      name: "Scale: 50,000 hospital IT contacts",
+      price: "799",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+  ],
+};
+
+const packageRows: [string, string, string, string, string][] = [
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "Within 24 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "About 2 days"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "About 5 days"],
+  ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
+];
+
+const planDataMap: Record<string, { badge: string; cta: string; value: string }> = {
+  Starter: { badge: "", cta: "Choose Starter", value: "1000" },
+  Growth: { badge: "Start here", cta: "Choose Growth", value: "10000" },
+  Scale: { badge: "SAVE 36%", cta: "Choose Scale", value: "50000" },
+  Enterprise: { badge: "TAILORED QUOTE", cta: "Request a quote", value: "100000+" },
+};
+const crumb = hubCrumb("/lists/hospital-cio-email-list");
+---
+
+<Layout
+  crumb={crumb}
+  title="Hospital CIO Email List by Hospital Type | Clean Rows"
+  description="Hospital CIO email list built to your brief: CIOs, VPs of IT, IT directors and informatics leaders at hospitals. Verified emails, 10,000 for $199."
+  label="Hospital CIO email list"
+  faqs={faqs}
+  extraSchema={[serviceSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Hospital CIO email list"
+    kicker="Hospital CIO email list"
+    title="Hospital CIO email list"
+    accent="health system IT, informatics and security leaders"
+    description="A hospital CIO email list from Clean Rows gives you the people who run technology at hospitals and health systems: chief information officers, VPs of IT, IT directors and clinical informatics leaders. You choose the hospital types and the roles. Every row has an exact title and a verified work email. 10,000 contacts cost $199, paid once."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See packages"
+    secondaryHref="#packages"
+    proof="10,000 hospital IT contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "hospital_cio.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "CI", title: "Chief Information Officer" },
+        { initials: "MI", title: "Chief Medical Information Officer" },
+        { initials: "IT", title: "IT Director" },
+      ],
+      chips: ["Verified emails", "By hospital type"],
+    }}
+    strip={[
+      { strong: "Every business email is verified before delivery", sub: "" },
+      { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
+      { strong: "CSV or Google Sheet", sub: "" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="hcio-fields">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHAT YOU GET</p>
+          <h2 id="hcio-fields">What is in every hospital CIO contact list</h2>
+        </div>
+        <p>A CIO may sit at the head office of a health system while the hospital you want is hours away. We show the hospital and its system where that is public. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="hcio-fields-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every hospital CIO contact list" aria-describedby="hcio-fields-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Field</th>
+              <th scope="col">What it contains</th>
+              <th scope="col">Coverage notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example VP and Chief Information Officer</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
+            <tr><th scope="row">Company</th><td data-label="What it contains">Hospital name, with the health system where shown</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile, included where one is found</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
+            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">Included where one is listed</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Industry</th><td data-label="What it contains">Hospital or health system</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Not included: patient data, the record system a hospital runs, bed counts, NPI numbers and personal emails.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="hcio-titles">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE TITLE MAP</p>
+          <h2 id="hcio-titles">Which titles a hospital CIO email list can cover</h2>
+        </div>
+        <p>Technology at a hospital has clinical owners as well as technical ones. The CIO holds the budget. Doctors and nurses in informatics decide whether staff will accept a tool.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="hcio-titles-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which titles a hospital CIO email list can cover" aria-describedby="hcio-titles-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Title family</th>
+              <th scope="col">Who it usually is</th>
+              <th scope="col">Include when</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Chief Information Officer, System CIO</th><td data-label="Who it usually is">Sets the IT plan and budget for one hospital or a whole system</td><td data-label="Include when">Always</td></tr>
+            <tr><th scope="row">Chief Medical Information Officer</th><td data-label="Who it usually is">A physician who shapes how doctors use the record system</td><td data-label="Include when">You sell clinical software</td></tr>
+            <tr><th scope="row">Chief Nursing Information Officer</th><td data-label="Who it usually is">A nurse who speaks for staff at the bedside</td><td data-label="Include when">You sell tools that nurses open every shift</td></tr>
+            <tr><th scope="row">VP of IT, Executive Director of IT</th><td data-label="Who it usually is">Runs daily IT below a system CIO</td><td data-label="Include when">You sell to one hospital inside a system</td></tr>
+            <tr><th scope="row">IT Director, IT Manager</th><td data-label="Who it usually is">The senior IT person where there is no CIO</td><td data-label="Include when">You sell to small and rural hospitals</td></tr>
+            <tr><th scope="row">Chief Information Security Officer, HIPAA Security Officer</th><td data-label="Who it usually is">Owns cyber risk and the security rule</td><td data-label="Include when">You sell security, backup or recovery</td></tr>
+            <tr><th scope="row">Director of Clinical Applications</th><td data-label="Who it usually is">Runs the record system and the tools linked to it</td><td data-label="Include when">You sell add ons or interfaces</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">CIO can also mean chief investment officer. Large health systems may have one for their funds. We leave that role out unless you ask for it. For IT chiefs outside healthcare see the <a class="ed-inline" href="/lists/cio-email-list">CIO email list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="hcio-facts">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">HOSPITALS BY TYPE</p>
+          <h2 id="hcio-facts">How many hospitals are there and where does IT sit?</h2>
+        </div>
+        <p>The type of hospital tells you whether the IT decision is made in the building or at a head office. Pick the type before you pick the title.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="hcio-facts-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many hospitals are there and where does IT sit?" aria-describedby="hcio-facts-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Type of hospital</th>
+              <th scope="col">Hospitals</th>
+              <th scope="col">Where to look for the IT decision</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Nonprofit community hospitals</th><td data-label="Hospitals">2,984</td><td data-label="Where to look for the IT decision">A system CIO at the parent, plus the local IT director</td></tr>
+            <tr><th scope="row">For profit community hospitals</th><td data-label="Hospitals">1,224</td><td data-label="Where to look for the IT decision">Corporate IT at the parent company</td></tr>
+            <tr><th scope="row">State and local government community hospitals</th><td data-label="Hospitals">913</td><td data-label="Where to look for the IT decision">In house IT. Large orders can go through a public tender</td></tr>
+            <tr><th scope="row">Federal hospitals</th><td data-label="Hospitals">210</td><td data-label="Where to look for the IT decision">Agency IT and federal contracts</td></tr>
+            <tr><th scope="row">Nonfederal psychiatric hospitals</th><td data-label="Hospitals">656</td><td data-label="Where to look for the IT decision">An IT director who covers most topics alone</td></tr>
+            <tr><th scope="row">All hospitals</th><td data-label="Hospitals">6,100</td><td data-label="Where to look for the IT decision">The rest are long term care and other hospitals</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Source: <a class="ed-inline" href="https://www.aha.org/statistics/fast-facts-us-hospitals" rel="noopener">AHA Fast Facts on U.S. Hospitals, 2026</a>. Of the 5,121 community hospitals, 3,567 belong to a system and 1,797 are rural. Source area: United States. A hospital in this table is not a contact we hold.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="hcio-second">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">SYSTEM CIO OR LOCAL IT</p>
+          <h2 id="hcio-second">Who should you write to first?</h2>
+        </div>
+        <p>The CIO is the right first contact for a system wide deal. For a tool that serves one department the answer is often one or two levels lower.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="hcio-second-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Who should you write to first?" aria-describedby="hcio-second-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">What you sell</th>
+              <th scope="col">Start with</th>
+              <th scope="col">Bring in later</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Add ons to the record system</th><td data-label="Start with">Director of clinical applications</td><td data-label="Bring in later">Medical and nursing informatics, then the CIO</td></tr>
+            <tr><th scope="row">Network, cloud and data center</th><td data-label="Start with">VP of IT or infrastructure director</td><td data-label="Bring in later">CIO and finance</td></tr>
+            <tr><th scope="row">Security, backup and recovery</th><td data-label="Start with">Security officer</td><td data-label="Bring in later">CIO and compliance</td></tr>
+            <tr><th scope="row">Telehealth and patient apps</th><td data-label="Start with">CIO or chief digital officer</td><td data-label="Bring in later">Medical and marketing leaders</td></tr>
+            <tr><th scope="row">Connected medical devices</th><td data-label="Start with">IT director and clinical engineering together</td><td data-label="Bring in later">Nursing leaders</td></tr>
+            <tr><th scope="row">IT staffing and managed services</th><td data-label="Start with">CIO</td><td data-label="Bring in later">HR and purchasing</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">The HIPAA Security Rule tells every covered hospital to name one security official. Ask for that person by role if you sell security. The text is in <a class="ed-inline" href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308" rel="noopener">45 CFR 164.308</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="hcio-count">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">STRAIGHT ANSWER</p>
+        <h2 id="hcio-count">How many hospital CIO contacts can you get?</h2>
+      </div>
+      <div>
+        <p>There are fewer hospital CIOs than hospitals. Seven in ten community hospitals belong to a system and one system CIO can cover many of them. A brief with the CIO title alone is therefore short by nature.</p>
+        <p>It grows once you add IT directors, informatics leaders and security officers. The Bureau of Labor Statistics counted 670,570 computer and information systems managers across all industries in <a class="ed-inline" href="https://data.bls.gov/oesprofile/?year=2025&amp;major_group=110000&amp;occupation=113021&amp;measure=01&amp;areas=INDUSTRY,STATE,MSA" rel="noopener">May 2025</a>. In 2024 more than 99 percent of nonfederal acute care hospitals used a certified electronic health record, according to the <a class="ed-inline" href="https://healthit.gov/data/quickstats/national-trends-hospital-and-physician-adoption-electronic-health-records" rel="noopener">federal health IT office</a>. So nearly every hospital has somebody who looks after that system.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="hcio-for">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHO IT IS FOR</p>
+        <h2 id="hcio-for">A hospital CIO email list for software, security and IT service sellers</h2>
+      </div>
+      <div>
+        <p>Health software companies write to CIOs and clinical application directors. Security firms write to the security officer first. IT service firms write to CIOs who have open projects and too few people.</p>
+        <p>Selling to more than IT? The <a class="ed-inline" href="/lists/healthcare-executives-email-list">healthcare executives email list</a> covers the rest of the leadership team and the <a class="ed-inline" href="/lists/hospitals-email-list">hospitals email list</a> adds department heads.</p>
+        <p>Selling security outside healthcare too? See the <a class="ed-inline" href="/lists/cso-email-list">CSO email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="hcio-filters">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FILTERS YOU SET</p>
+          <h2 id="hcio-filters">Hospital CIO filters you set</h2>
+        </div>
+        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Hospital CIO filters you set" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Filter</th>
+              <th scope="col">What you can set</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Hospital type</th><td data-label="What you can set">Nonprofit, for profit, government, psychiatric, children’s or teaching</td></tr>
+            <tr><th scope="row">System or single hospital</th><td data-label="What you can set">Head office leaders, local leaders or both</td></tr>
+            <tr><th scope="row">Role</th><td data-label="What you can set">CIO, informatics, applications, infrastructure or security</td></tr>
+            <tr><th scope="row">Size</th><td data-label="What you can set">Employee band of the hospital or system</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">Where the hospital sits</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Current customers, whole systems or roles to skip</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="hcio-built">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HOW IT IS BUILT</p>
+        <h2 id="hcio-built">How each hospital CIO email list is built</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><p>Brief: you send hospital types, IT roles, sizes, locations and systems to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
+        <li><span>02</span><div><p>Research: we find the people who hold these roles at the hospitals in your brief.</p></div></li>
+        <li><span>03</span><div><p>Email verification: every business email is verified before delivery.</p></div></li>
+        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
+        <li><span>05</span><div><p>Brief check: rows with the wrong meaning of CIO or a hospital outside your brief are taken out.</p></div></li>
+        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="hcio-pricing">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
+          <h2 id="hcio-pricing">Hospital CIO email list pricing</h2>
+        </div>
+        <p>10,000 hospital IT contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. CIOs, informatics leaders and IT directors can share one package. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+      </div>
+      <div class="ed-plan-cards" id="plan-options">
+        {packageRows.map(([name, leads, price, rate, delivery]) => {
+          const meta = planDataMap[name] ?? { badge: "", cta: `Choose ${name}`, value: "10000" };
+          const deliveryLine = `Delivery ${delivery.charAt(0).toLowerCase() + delivery.slice(1)}`;
+          return (
+            <article class:list={{ "ed-plan-growth": name === "Growth" }}>
+              <div class="ed-plan-head">
+                <h3>{name}</h3>
+                {meta.badge && <span class="ed-plan-badge">{meta.badge}</span>}
+              </div>
+              <p class="ed-plan-diff"><strong>{leads} contacts · {deliveryLine}</strong></p>
+              <strong>{price}</strong>
+              <p class="ed-plan-rate">{rate}</p>
+              <a class="ed-plan-btn" href="#contact" data-plan={meta.value}>
+                {meta.cta} <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="hcio-prebuilt">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TWO WAYS TO BUY</p>
+          <h2 id="hcio-prebuilt">Prebuilt hospital CIO lists or a list built to your brief</h2>
+        </div>
+        <p>A ready made file is quick to buy. Check whether it repeats the same system CIO on every hospital in the group.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="hcio-prebuilt-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt hospital CIO lists or a list built to your brief" aria-describedby="hcio-prebuilt-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Question</th>
+              <th scope="col">Prebuilt list</th>
+              <th scope="col">Clean Rows list built to your brief</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your brief">You, agreed with us before the work starts</td></tr>
+            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your brief">The number follows your filters</td></tr>
+            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your brief">Hospital type, system, role, size, location and exclusions</td></tr>
+            <tr><th scope="row">Is a system CIO marked as such?</th><td data-label="Prebuilt list">Often listed once for each hospital</td><td data-label="Clean Rows list built to your brief">One row for the person, with the system named where shown</td></tr>
+            <tr><th scope="row">What if rows miss the brief?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your brief">A free rebuild or a refund</td></tr>
+            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your brief">$199 for 10,000 contacts, one time</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">When two systems merge, one CIO title goes away and the IT teams move under one roof. Ask any seller how a merger shows up in the file. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="hcio-buyers">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHO USES IT</p>
+          <h2 id="hcio-buyers">Who sells to hospital CIOs</h2>
+        </div>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Who sells to hospital CIOs" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Buyer</th>
+              <th scope="col">How they use the list</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Health software vendors</th><td data-label="How they use the list">Reach application directors and informatics leaders. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
+            <tr><th scope="row">Security companies</th><td data-label="How they use the list">Reach the security officer and the CIO at the same hospital.</td></tr>
+            <tr><th scope="row">Cloud and managed service firms</th><td data-label="How they use the list">Reach VPs of IT who plan a move or a renewal.</td></tr>
+            <tr><th scope="row">Health IT consultants</th><td data-label="How they use the list">Reach CIOs before a system change or a merger.</td></tr>
+            <tr><th scope="row">IT recruiters</th><td data-label="How they use the list">Reach IT directors with open roles. See <a class="ed-inline" href="/for/recruitment">B2B lead lists for recruiters</a>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="ed-subhead">How to get replies from hospital CIOs</h3>
+      <ul class="ed-two-lists" role="list">
+        <li>Name the kind of hospital you work with in the first line.</li>
+        <li>Say how your product connects to the record system.</li>
+        <li>Offer your security papers before they ask.</li>
+        <li>Avoid the weeks around a system launch.</li>
+        <li>Ask which clinical leader has to agree.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="hcio-sources">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
+        <h2 id="hcio-sources">Business contacts only</h2>
+      </div>
+      <div>
+        <p>Every row is about a person at work: no patient data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read about <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Hospital CIO email list FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="hcio-close">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+          <h2 id="hcio-close">Get a hospital CIO sample for your hospital type</h2>
+        </div>
+        <p>Send the hospital type, the IT roles and the locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+      </div>
+      <p class="ed-note">Need the person above the CIO? See the <a class="ed-inline" href="/lists/hospital-ceo-email-list">hospital CEO email list</a>. The <a class="ed-inline" href="/samples">sample lists page</a> shows the columns.</p>
+    </div>
+  </section>
+
+  <Related
+    tint
+    items={[
+      ["/lists/cio-email-list", "CIOs in every industry", "CIOs, VPs of IT and IT directors."],
+      ["/lists/healthcare-executives-email-list", "Healthcare executives", "Hospital and health system executives across the C suite."],
+      ["/lists/hospitals-email-list", "Hospitals", "Leaders, department heads and buyers at hospitals and health systems."],
+    ]}
+  />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

@@ -2,12 +2,15 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["Can I email the people on a business mailing list?", "In the United States yes, if the message has a true sender, a clear subject, a postal address and a way to opt out. The law makes no exception for business email. Other countries can ask for more, so check the rules where your contacts are."],
+  ["Does the Do Not Call list apply to business numbers?", "Mostly not. The FTC says that calls made to sell to a business are largely exempt. Sellers of office and cleaning supplies that get used up are the exception. State rules can be stricter, so check them before you call."],
   [
     "What is a business mailing list?",
     "A business mailing list is a file of companies and the people who work there, used for outreach. Some lists hold postal addresses and others hold work emails. Clean Rows builds lists of business email, phone and LinkedIn data for decision makers to your brief, never postal addresses.",
@@ -61,6 +64,13 @@ const serviceSchema = {
   ],
 };
 
+const planDataMap: Record<string, { badge: string; cta: string; value: string }> = {
+  Starter: { badge: "", cta: "Choose Starter", value: "1000" },
+  Growth: { badge: "Start here", cta: "Choose Growth", value: "10000" },
+  Scale: { badge: "SAVE 36%", cta: "Choose Scale", value: "50000" },
+  Enterprise: { badge: "TAILORED QUOTE", cta: "Request a quote", value: "100000+" },
+};
+
 const packageRows: [string, string, string, string, string][] = [
   ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "Within 24 hours"],
   ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "About 2 days"],
@@ -84,7 +94,7 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
     kicker="Business mailing lists"
     title="Business mailing lists"
     accent="built for email outreach"
-    description="Business mailing lists come as postal files or as email and phone files. Clean Rows builds email, phone and LinkedIn files, never postal addresses. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet. Ask any seller what the license allows before you buy."
+    description="Business mailing lists hold people at companies and the channel decides the rules. An email needs a true sender, a clear subject, a postal address and a way out. For calls you keep your own list of people who said stop. Clean Rows builds business mailing lists with verified work emails, never postal addresses. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet. Check the rules where your contacts are before you send."
     cta="Get a free sample"
     href="#contact"
     secondary="See packages"
@@ -107,44 +117,16 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="bml-fields">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">WHAT YOU GET</p>
-          <h2 id="bml-fields">What is in every business mailing list</h2>
-        </div>
-        <p>Every row carries the same standard fields, so you know what you are buying before you pay. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="bml-fields-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every business mailing list" aria-describedby="bml-fields-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Field</th>
-              <th scope="col">What it contains</th>
-              <th scope="col">Coverage notes</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Operations Director</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
-            <tr><th scope="row">Company</th><td data-label="What it contains">Company name</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
-            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
-            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
-            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Not included: tech stack data, so we cannot filter by the software an organization runs. Patient data, license numbers and NPI numbers are not fields either. We never include personal emails or consumer data.</p>
-    </div>
-  </section>
+  <TableSection
+    id="mkt-business-mailing-lists"
+    kicker={"RULES BY CHANNEL"}
+    heading={"Can you email or call a business mailing list?"}
+    intro={"One mailing list often feeds two channels. Business contacts are treated in one way for email and in another for calls."}
+    columns={["Question", "Email", "Phone"]}
+    rows={[["Do the federal rules cover business contacts?", "Yes. The law makes no exception for business email", "Mostly not. Calls to sell to a business are largely exempt"], ["The exception to know", "None", "Sellers of office and cleaning supplies that get used up are covered"], ["When somebody says stop", "You have 10 business days to remove the address", "Take the number off your own list at once. It is good practice even where the rule does not ask for it"], ["What must be in the message", "A true sender, a clear subject, a postal address and a way out", "Say who is calling and why"], ["Cost of a mistake", "Up to $53,088 for each email", "Up to $53,088 for each call that is covered"]]}
+    close={["Sources: [FTC email guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) and [FTC telemarketing guide](https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule), read in December 2026. Source area: United States. States and other countries have rules of their own. This is a summary and not legal advice.", "Keep one list of people who said stop and check both channels against it before each campaign. The [suppression list guide](/blog/suppression-list-email-marketing) shows how.", "Our files hold emails, phones and LinkedIn URLs and no street addresses. If you plan letters or postcards, the [mailing lists guide](/lists/mailing-lists) compares the types and what each one costs."]}
+    tint
+  />
 
   <section class="ed-section" aria-labelledby="bml-titles">
     <div class="ed-wrap">
@@ -178,40 +160,7 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="bml-meaning">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">WHAT A MAILING LIST MEANS</p>
-          <h2 id="bml-meaning">Business mailing lists: postal, email or phone</h2>
-        </div>
-        <p>Sellers use “mailing list” for three different files. Check which one you are buying.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="bml-meaning-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Business mailing lists: postal, email or phone" aria-describedby="bml-meaning-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">List type</th>
-              <th scope="col">What it covers</th>
-              <th scope="col">Brief note</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">Email mailing list</th><td data-label="What it covers">Named contacts with work emails for email outreach</td><td data-label="Brief note">What Clean Rows delivers</td></tr>
-            <tr><th scope="row">Postal mailing list</th><td data-label="What it covers">Company or contact addresses for direct mail</td><td data-label="Brief note">Never included: no row holds a postal mailing address</td></tr>
-            <tr><th scope="row">Phone list</th><td data-label="What it covers">Company and direct phone numbers</td><td data-label="Brief note">Company HQ phone where listed; mobile where found</td></tr>
-            <tr><th scope="row">Prebuilt database file</th><td data-label="What it covers">A file gathered before you buy</td><td data-label="Brief note">Clean Rows researches after you order</td></tr>
-            <tr><th scope="row">List built to your brief</th><td data-label="What it covers">Contacts researched for one order</td><td data-label="Brief note">How every Clean Rows list is made</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Clean Rows never supplies postal mailing addresses. If you need them for direct mail, use a postal list provider and bring Clean Rows in for the email, phone and LinkedIn part.</p>
-      <p>New to list buying? Our <a class="ed-inline" href="/lists/mailing-lists">mailing lists</a> guide explains the main types and how to get each one.</p>
-    </div>
-  </section>
-
-  <section class="ed-section" aria-labelledby="bml-count">
+  <section class="ed-section ed-tint" aria-labelledby="bml-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
@@ -224,7 +173,7 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="bml-for">
+  <section class="ed-section" aria-labelledby="bml-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -237,7 +186,7 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="bml-filters">
+  <section class="ed-section ed-tint" aria-labelledby="bml-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -266,24 +215,22 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="bml-built">
+  <section class="ed-section" aria-labelledby="bml-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">HOW IT IS BUILT</p>
-        <h2 id="bml-built">How each business mailing list is built</h2>
+        <p class="ed-kicker">THE SAME IN EVERY ORDER</p>
+        <h2 id="bml-standard">What stays the same in every business mailing list</h2>
       </div>
-      <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send industries, roles, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we research every row fresh from public B2B sources when you order.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks titles, companies and fit against your brief.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
-      </ol>
+      <div>
+        <p><strong>In each row:</strong> name, exact title, company, domain, verified work email, company phone where one is listed, company size, industry and location. A mobile is added where one is found and it is marked. Street addresses, personal emails and tech stack data are not included. See <a class="ed-inline" href="/whats-in-the-file">every field in the file</a>.</p>
+        <p><strong>How it is built:</strong> researched to your brief after you order. Every business email is verified and every list passes a final quality check against your brief before delivery. See <a class="ed-inline" href="/services/custom-lists">how we build a list</a>.</p>
+        <p><strong>Built or prebuilt:</strong> a built list follows your brief and a prebuilt file follows the groups of the seller. See <a class="ed-inline" href="/b2b-email-database">whether to own or search a B2B email database</a>.</p>
+        <p><strong>Data and removal:</strong> business contacts only, with no personal emails. We remove anyone who asks. See <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+      </div>
     </div>
   </section>
 
-  <section class="ed-section" id="packages" aria-labelledby="bml-pricing">
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="bml-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -293,53 +240,25 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
         <p>10,000 business contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
       </div>
       <div class="ed-plan-cards" id="plan-options">
-        {packageRows.map(([name, leads, price, rate, delivery]) => (
-          <article class:list={{ "ed-plan-growth": name === "Growth" }}>
-            <h3>{name}</h3>
-            <strong>{price}</strong>
-            <p>{leads} contacts</p>
-            <p class="ed-plan-rate">{rate}</p>
-            <p class="ed-plan-rate">Delivery {delivery.charAt(0).toLowerCase() + delivery.slice(1)}</p>
-            <a class="ed-plan-btn" href="#contact" data-plan={leads.replace(",", "")}>
-              {name === "Enterprise" ? "Request a quote" : `Choose ${name}`} <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-        ))}
+        {packageRows.map(([name, leads, price, rate, delivery]) => {
+          const meta = planDataMap[name] ?? { badge: "", cta: `Choose ${name}`, value: "10000" };
+          const deliveryLine = `Delivery ${delivery.charAt(0).toLowerCase() + delivery.slice(1)}`;
+          return (
+            <article class:list={{ "ed-plan-growth": name === "Growth" }}>
+              <div class="ed-plan-head">
+                <h3>{name}</h3>
+                {meta.badge && <span class="ed-plan-badge">{meta.badge}</span>}
+              </div>
+              <p class="ed-plan-diff"><strong>{leads} contacts · {deliveryLine}</strong></p>
+              <strong>{price}</strong>
+              <p class="ed-plan-rate">{rate}</p>
+              <a class="ed-plan-btn" href="#contact" data-plan={meta.value}>
+                {meta.cta} <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          );
+        })}
       </div>
-    </div>
-  </section>
-
-  <section class="ed-section ed-tint" aria-labelledby="bml-prebuilt">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">TWO WAYS TO BUY</p>
-          <h2 id="bml-prebuilt">Prebuilt business database or a list built to your brief</h2>
-        </div>
-        <p>Business contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="bml-prebuilt-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt business database or a list built to your brief" aria-describedby="bml-prebuilt-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Question</th>
-              <th scope="col">Prebuilt list</th>
-              <th scope="col">Clean Rows list built to your ICP</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">When is the data gathered?</th><td data-label="Prebuilt list">Before you buy, on the seller’s own refresh schedule</td><td data-label="Clean Rows list built to your ICP">For your order, after you brief us</td></tr>
-            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
-            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
-            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Industry, role, company size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
-            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">People change jobs often, so the date a file was gathered matters. A list built to your brief is researched after you order. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-      <p>Comparing with a large list seller? See <a class="ed-inline" href="/compare/data-axle-pricing">Data Axle pricing</a>.</p>
     </div>
   </section>
 
@@ -379,22 +298,9 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="bml-sources">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
-        <h2 id="bml-sources">Data sources and compliance</h2>
-      </div>
-      <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
-        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
-      </div>
-    </div>
-  </section>
+  <FAQ tint title="Business mailing lists FAQ" items={faqs} />
 
-  <FAQ title="Business mailing lists FAQ" items={faqs} />
-
-  <section class="ed-section ed-tint" aria-labelledby="bml-close">
+  <section class="ed-section" aria-labelledby="bml-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -407,7 +313,7 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
     </div>
   </section>
 
-  <Related
+  <Related tint
     items={[
       ["/buy-b2b-leads", "Buy B2B email lists", "How to buy B2B leads and every list by role and industry."],
       ["/lead-lists", "Lead lists", "Lead lists built to your ICP, paid once, with 10,000 contacts for $199."],

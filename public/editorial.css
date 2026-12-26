@@ -2062,7 +2062,7 @@ html:has(body.editorial) {
   font-size: 0.8125rem;
   color: #152b26;
 }
-.editorial .ed-filecard-bar span {
+.editorial .ed-filecard-bar div span {
   display: block;
   font-size: 0.8125rem;
   color: #5c7264;

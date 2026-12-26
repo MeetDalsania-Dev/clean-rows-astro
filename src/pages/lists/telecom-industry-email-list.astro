@@ -2,12 +2,14 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["How many telecom companies are there?", "BLS counts 34,893 business locations in telecommunications in the second quarter of 2026. The number of companies is lower because large carriers have many sites. Ask for one contact per company if you want to avoid repeats."],
   [
     "Who is on a telecom industry email list?",
     "Leaders in network engineering, operations, construction, wholesale, product and purchasing at telecom companies. You choose the segment, for example internet providers or tower companies. Each row has a verified work email.",
@@ -114,7 +116,7 @@ const crumb = hubCrumb("/lists/telecom-industry-email-list");
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="tel-fields">
+  <section class="ed-section" aria-labelledby="tel-fields">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -153,7 +155,7 @@ const crumb = hubCrumb("/lists/telecom-industry-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="tel-titles">
+  <section class="ed-section ed-tint" aria-labelledby="tel-titles">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -186,7 +188,7 @@ const crumb = hubCrumb("/lists/telecom-industry-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="tel-segment">
+  <section class="ed-section" aria-labelledby="tel-segment">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -219,7 +221,7 @@ const crumb = hubCrumb("/lists/telecom-industry-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="tel-stage">
+  <section class="ed-section ed-tint" aria-labelledby="tel-stage">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -250,6 +252,16 @@ const crumb = hubCrumb("/lists/telecom-industry-email-list");
       <p class="ed-note">Public funding awards and published build plans tell you which stage a company has reached. Use them to choose accounts, then brief the matching role.</p>
     </div>
   </section>
+
+  <TableSection
+    id="mkt-telecom-industry"
+    kicker={"THE MARKET IN NUMBERS"}
+    heading={"A telecom market of small offices and field crews"}
+    intro={"People think of a few giant carriers. The job data shows thousands of small sites and a workforce that is mostly out in the field."}
+    columns={["What is counted", "Figure", "Date", "Source"]}
+    rows={[["Business locations in telecommunications", "34,893", "Second quarter 2026, preliminary", "[BLS telecommunications](https://www.bls.gov/iag/tgs/iag517.htm)"], ["People employed", "555,200", "November 2026, preliminary", "[BLS telecommunications](https://www.bls.gov/iag/tgs/iag517.htm)"], ["Equipment installers and repairers", "91,770", "2025", "[BLS telecommunications](https://www.bls.gov/iag/tgs/iag517.htm)"], ["Line installers and repairers", "60,030", "2025", "[BLS telecommunications](https://www.bls.gov/iag/tgs/iag517.htm)"], ["Customer service representatives", "46,240", "2025", "[BLS telecommunications](https://www.bls.gov/iag/tgs/iag517.htm)"], ["Electronics engineers", "13,950", "2025", "[BLS telecommunications](https://www.bls.gov/iag/tgs/iag517.htm)"]]}
+    close={["Source area: United States. A location is one site of a company, so a carrier with many offices is counted many times.", "That is about 16 people per location. There are more than ten installers and line workers for every electronics engineer, so a list of engineers is short and a list of field and construction managers is long. Sell tools, vehicles, safety gear and scheduling software to the managers of field crews. Sell network equipment to the few engineering leaders and write to them by name. For call center products see the [call center industry email list](/lists/call-centers-email-list)."]}
+  />
 
   <section class="ed-section ed-tint" aria-labelledby="tel-count">
     <div class="ed-wrap ed-split">

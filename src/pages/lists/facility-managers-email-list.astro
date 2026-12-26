@@ -1,0 +1,467 @@
+---
+import { orgRef } from "../../data/entity";
+import { hubCrumb } from "../../data/list-hubs";
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What is a facility managers email list?",
+    "It is a file of the people who run buildings, with exact titles, employers and verified work emails. It can include directors of facilities, chief engineers and plant operations managers. Clean Rows builds it by building type and sector.",
+  ],
+  [
+    "What is the difference between a facility manager and a property manager?",
+    "A facility manager keeps a building safe, clean and working for the people inside. A property manager handles tenants, leases and rent for the owner. Pick facility managers for services and equipment and property managers for leasing tools.",
+  ],
+  [
+    "Can I choose the type of building?",
+    "Yes. Name offices, schools, hospitals, warehouses, hotels or stores and we ask for the title that fits each one. You can set several types in one order and get them as labeled groups.",
+  ],
+  [
+    "How much does a facility managers email list cost?",
+    "It is $199 for 10,000 facility manager contacts and $799 for 50,000, with no renewal. From 100,000 contacts we quote. A free sample comes first if you want one, without a card or a call.",
+  ],
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Facility managers email list",
+  serviceType: "B2B lead list building",
+  provider: orgRef,
+  url: "https://www.cleanrowsdata.com/lists/facility-managers-email-list",
+  description:
+    "Facility managers, directors of facilities, chief engineers and plant operations managers with verified work emails, built to your brief by building type and sector.",
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Growth: 10,000 facility manager contacts",
+      price: "199",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+    {
+      "@type": "Offer",
+      name: "Scale: 50,000 facility manager contacts",
+      price: "799",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+  ],
+};
+
+const packageRows: [string, string, string, string, string][] = [
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "Within 24 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "About 2 days"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "About 5 days"],
+  ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
+];
+
+const planDataMap: Record<string, { badge: string; cta: string; value: string }> = {
+  Starter: { badge: "", cta: "Choose Starter", value: "1000" },
+  Growth: { badge: "Start here", cta: "Choose Growth", value: "10000" },
+  Scale: { badge: "SAVE 36%", cta: "Choose Scale", value: "50000" },
+  Enterprise: { badge: "TAILORED QUOTE", cta: "Request a quote", value: "100000+" },
+};
+const crumb = hubCrumb("/lists/facility-managers-email-list");
+---
+
+<Layout
+  crumb={crumb}
+  title="Facility Managers Email List: 10,000 for $199 | Clean Rows"
+  description="Facility managers email list built to your brief: facility directors, building and plant operations managers with verified emails. 10,000 for $199."
+  label="Facility managers email list"
+  faqs={faqs}
+  extraSchema={[serviceSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Facility managers email list"
+    kicker="Facility managers email list"
+    title="Facility managers email list"
+    accent="the people who run offices, schools, plants and hospitals"
+    description="A facility managers email list from Clean Rows gives you the people who keep buildings open: facility managers, directors of facilities, chief engineers and plant operations managers. You choose the building types and the sectors. Each row has an exact title and a verified work email. 10,000 contacts cost $199, paid once."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See packages"
+    secondaryHref="#packages"
+    proof="10,000 facility manager contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "facility_managers.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "FM", title: "Facility Manager" },
+        { initials: "DF", title: "Director of Facilities" },
+        { initials: "CE", title: "Chief Engineer" },
+      ],
+      chips: ["Verified emails", "By building type"],
+    }}
+    strip={[
+      { strong: "Every business email is verified before delivery", sub: "" },
+      { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
+      { strong: "CSV or Google Sheet", sub: "" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="fm-fields">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHAT YOU GET</p>
+          <h2 id="fm-fields">What is in every facility manager contact list</h2>
+        </div>
+        <p>A facility manager can work for the company in the building, for its owner or for a service firm. The company column shows the employer. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="fm-fields-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every facility manager contact list" aria-describedby="fm-fields-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Field</th>
+              <th scope="col">What it contains</th>
+              <th scope="col">Coverage notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Director of Facilities and Plant Operations</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
+            <tr><th scope="row">Company</th><td data-label="What it contains">The employer, for example a company, a school district or a service firm</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile, included where one is found</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
+            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">Included where one is listed</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Industry</th><td data-label="What it contains">The employer’s sector</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Not included: square footage, building systems, energy bills, service contracts and personal emails.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="fm-titles">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE TITLE MAP</p>
+          <h2 id="fm-titles">Which roles a facility managers email list can cover</h2>
+        </div>
+        <p>The job has a different name in almost every sector. A search for one title misses most of the people who do it.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="fm-titles-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which roles a facility managers email list can cover" aria-describedby="fm-titles-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Title family</th>
+              <th scope="col">Where you find it</th>
+              <th scope="col">Include when</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Facility Manager, Facilities Manager</th><td data-label="Where you find it">Offices, plants and service firms</td><td data-label="Include when">Always</td></tr>
+            <tr><th scope="row">Director or VP of Facilities</th><td data-label="Where you find it">Companies and institutions with many sites</td><td data-label="Include when">You sell contracts for several buildings</td></tr>
+            <tr><th scope="row">Chief Engineer, Building Engineer</th><td data-label="Where you find it">Hotels, towers and hospitals</td><td data-label="Include when">You sell heating, cooling or controls</td></tr>
+            <tr><th scope="row">Director of Plant Operations</th><td data-label="Where you find it">Hospitals, colleges and care homes</td><td data-label="Include when">You sell to institutions</td></tr>
+            <tr><th scope="row">Director of Buildings and Grounds</th><td data-label="Where you find it">School districts and towns</td><td data-label="Include when">You sell to public buyers</td></tr>
+            <tr><th scope="row">Maintenance Manager</th><td data-label="Where you find it">Factories and warehouses</td><td data-label="Include when">You sell parts, tools or repair services</td></tr>
+            <tr><th scope="row">Workplace Manager</th><td data-label="Where you find it">Technology and service companies</td><td data-label="Include when">You sell cleaning, furniture or office services</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">A property manager looks after rent, tenants and owners. A facility manager looks after the building itself. For the first group see the <a class="ed-inline" href="/lists/property-managers-email-list">property managers email list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="fm-facts">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BY TYPE OF BUILDING</p>
+          <h2 id="fm-facts">How many buildings are there and who runs them?</h2>
+        </div>
+        <p>Start from the building your product goes into. Its use tells you which title to ask for.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="fm-facts-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many buildings are there and who runs them?" aria-describedby="fm-facts-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Main use of the building</th>
+              <th scope="col">Buildings</th>
+              <th scope="col">Who to ask for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Warehouse and storage</th><td data-label="Buildings">1,004,000</td><td data-label="Who to ask for">Maintenance or distribution center manager</td></tr>
+            <tr><th scope="row">Office</th><td data-label="Buildings">970,000</td><td data-label="Who to ask for">Facility manager or workplace manager</td></tr>
+            <tr><th scope="row">Shops and malls</th><td data-label="Buildings">517,000</td><td data-label="Who to ask for">Regional facilities manager at the chain</td></tr>
+            <tr><th scope="row">Public assembly</th><td data-label="Buildings">488,000</td><td data-label="Who to ask for">Venue or building operations director</td></tr>
+            <tr><th scope="row">Education</th><td data-label="Buildings">437,000</td><td data-label="Who to ask for">Director of facilities at the district or college</td></tr>
+            <tr><th scope="row">Lodging</th><td data-label="Buildings">207,000</td><td data-label="Who to ask for">Chief engineer</td></tr>
+            <tr><th scope="row">Health care</th><td data-label="Buildings">137,000</td><td data-label="Who to ask for">Director of plant operations</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Source: <a class="ed-inline" href="https://www.eia.gov/consumption/commercial/data/2018/bc/html/b1.php" rel="noopener">EIA Commercial Buildings Energy Consumption Survey, 2018</a>, rounded to the nearest thousand. The survey counts 5,918,000 commercial buildings in all, including service, food and other buildings that are not in this table. Nearly half have 5,000 square feet or less and seldom have a facility manager. Source area: United States.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="fm-second">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BY SECTOR</p>
+          <h2 id="fm-second">Where do facilities managers work?</h2>
+        </div>
+        <p>The Bureau of Labor Statistics counted 156,180 facilities managers in May 2025. These are the five sectors with the most of them.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="fm-second-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Where do facilities managers work?" aria-describedby="fm-second-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Sector</th>
+              <th scope="col">Jobs</th>
+              <th scope="col">What it means for your brief</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Local government</th><td data-label="Jobs">12,100</td><td data-label="What it means for your brief">Purchases can follow tender rules and a yearly budget</td></tr>
+            <tr><th scope="row">Elementary and secondary schools</th><td data-label="Jobs">9,210</td><td data-label="What it means for your brief">Large projects wait for the summer break</td></tr>
+            <tr><th scope="row">Head offices of companies</th><td data-label="Jobs">8,960</td><td data-label="What it means for your brief">One person can cover many sites</td></tr>
+            <tr><th scope="row">Colleges and universities</th><td data-label="Jobs">8,560</td><td data-label="What it means for your brief">A campus has its own trades and stores</td></tr>
+            <tr><th scope="row">Real estate</th><td data-label="Jobs">7,050</td><td data-label="What it means for your brief">Works next to property managers</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Source: <a class="ed-inline" href="https://data.bls.gov/oesprofile/?year=2025&amp;major_group=110000&amp;occupation=113013&amp;measure=01&amp;areas=INDUSTRY,STATE,MSA" rel="noopener">BLS Occupational Employment and Wage Statistics, May 2025</a>. Median pay is $106,660 a year. Source area: United States. A job here is a position held, not a contact we hold.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="fm-count">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">STRAIGHT ANSWER</p>
+        <h2 id="fm-count">How many facility manager contacts can you get?</h2>
+      </div>
+      <div>
+        <p>The official count covers one job. Many people who run a building carry another title. Chief engineers, plant operations directors and maintenance managers do the work without the words facility manager on their card.</p>
+        <p>The building types you choose matter most. Small buildings are cared for by an owner or an office manager. Tell us the smallest company you serve and we leave the rest out.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="fm-for">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHO IT IS FOR</p>
+        <h2 id="fm-for">A facility manager email list for service, equipment and software sellers</h2>
+      </div>
+      <div>
+        <p>Cleaning, security and landscaping firms write to managers whose contracts come up for renewal. Equipment makers write to chief engineers. Software companies write to directors who run many sites with one small team.</p>
+        <p>Selling to the trades that do the work? See the <a class="ed-inline" href="/lists/hvac-contractors-email-list">HVAC contractors email list</a> and the <a class="ed-inline" href="/lists/electricians-email-list">electricians email list</a>.</p>
+        <p>Need the leader of the whole site? See the <a class="ed-inline" href="/lists/general-managers-email-list">general managers email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="fm-filters">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FILTERS YOU SET</p>
+          <h2 id="fm-filters">Facility manager filters you set</h2>
+        </div>
+        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Facility manager filters you set" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Filter</th>
+              <th scope="col">What you can set</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Building type</th><td data-label="What you can set">Office, warehouse, school, hospital, hotel, store or plant</td></tr>
+            <tr><th scope="row">Employer</th><td data-label="What you can set">The company in the building, its owner or a service firm</td></tr>
+            <tr><th scope="row">Role</th><td data-label="What you can set">Manager, director, chief engineer, plant operations or maintenance</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What you can set">Employee band</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">Where the building or the head office is</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Current clients, sectors or titles to skip</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="fm-built">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HOW IT IS BUILT</p>
+        <h2 id="fm-built">How each facility managers email list is built</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><p>Brief: you send building types, employers, roles, sizes, locations and companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
+        <li><span>02</span><div><p>Research: we find the people who hold these roles at the organizations in your brief.</p></div></li>
+        <li><span>03</span><div><p>Email verification: every business email is verified before delivery.</p></div></li>
+        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
+        <li><span>05</span><div><p>Brief check: leasing agents, brokers and rent collectors are taken out unless you ask for them.</p></div></li>
+        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="fm-pricing">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
+          <h2 id="fm-pricing">Facility managers email list pricing</h2>
+        </div>
+        <p>10,000 facility manager contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Several building types can share one package. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+      </div>
+      <div class="ed-plan-cards" id="plan-options">
+        {packageRows.map(([name, leads, price, rate, delivery]) => {
+          const meta = planDataMap[name] ?? { badge: "", cta: `Choose ${name}`, value: "10000" };
+          const deliveryLine = `Delivery ${delivery.charAt(0).toLowerCase() + delivery.slice(1)}`;
+          return (
+            <article class:list={{ "ed-plan-growth": name === "Growth" }}>
+              <div class="ed-plan-head">
+                <h3>{name}</h3>
+                {meta.badge && <span class="ed-plan-badge">{meta.badge}</span>}
+              </div>
+              <p class="ed-plan-diff"><strong>{leads} contacts · {deliveryLine}</strong></p>
+              <strong>{price}</strong>
+              <p class="ed-plan-rate">{rate}</p>
+              <a class="ed-plan-btn" href="#contact" data-plan={meta.value}>
+                {meta.cta} <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="fm-prebuilt">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TWO WAYS TO BUY</p>
+          <h2 id="fm-prebuilt">Prebuilt facility manager lists or a list built to your brief</h2>
+        </div>
+        <p>Ready made files often join facility and property managers in one count. Ask the seller to split the number before you compare prices.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="fm-prebuilt-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt facility manager lists or a list built to your brief" aria-describedby="fm-prebuilt-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Question</th>
+              <th scope="col">Prebuilt list</th>
+              <th scope="col">Clean Rows list built to your brief</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your brief">You, agreed with us before the work starts</td></tr>
+            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your brief">The number follows your filters</td></tr>
+            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your brief">Building type, employer, role, size and location</td></tr>
+            <tr><th scope="row">Are property managers mixed in?</th><td data-label="Prebuilt list">In many files they are, so ask</td><td data-label="Clean Rows list built to your brief">Only if you want them</td></tr>
+            <tr><th scope="row">What if rows miss the brief?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your brief">A free rebuild or a refund</td></tr>
+            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your brief">$199 for 10,000 contacts, one time</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">When a company hands its buildings to a service firm, the manager keeps the desk and changes the employer. The old work email stops at that moment. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="fm-buyers">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHO USES IT</p>
+          <h2 id="fm-buyers">Who sells to facility managers</h2>
+        </div>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Who sells to facility managers" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Buyer</th>
+              <th scope="col">How they use the list</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Cleaning, security and landscaping firms</th><td data-label="How they use the list">Reach managers before a contract ends.</td></tr>
+            <tr><th scope="row">Heating, cooling and controls companies</th><td data-label="How they use the list">Reach chief engineers and plant operations directors.</td></tr>
+            <tr><th scope="row">Maintenance software vendors</th><td data-label="How they use the list">Reach directors with many sites. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
+            <tr><th scope="row">Energy and lighting companies</th><td data-label="How they use the list">Reach schools, towns and offices with old systems.</td></tr>
+            <tr><th scope="row">Furniture and moving companies</th><td data-label="How they use the list">Reach workplace managers who plan a new floor.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="ed-subhead">How to get replies from facility managers</h3>
+      <ul class="ed-two-lists" role="list">
+        <li>Name the building type and the problem in the first line.</li>
+        <li>Give a cost per square foot or per visit.</li>
+        <li>Offer a site walk, not a slide deck.</li>
+        <li>Write before the season: cooling in spring and heating in late summer.</li>
+        <li>Ask when the current contract ends.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="fm-sources">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
+        <h2 id="fm-sources">Business contacts only</h2>
+      </div>
+      <div>
+        <p>We deliver work contacts only: no tenant data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read about <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Facility managers email list FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="fm-close">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+          <h2 id="fm-close">Get a facility manager sample for your building type</h2>
+        </div>
+        <p>Send the building type, the sector and the locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+      </div>
+      <p class="ed-note">Selling building products to contractors? See the <a class="ed-inline" href="/lists/construction-companies-email-list">construction companies email list</a>. The <a class="ed-inline" href="/samples">sample lists page</a> shows the columns.</p>
+    </div>
+  </section>
+
+  <Related
+    tint
+    items={[
+      ["/lists/property-managers-email-list", "Property managers", "Property managers, management company owners and maintenance leaders."],
+      ["/lists/general-managers-email-list", "General managers", "General managers and operations directors."],
+      ["/lists/schools-email-list", "Schools", "Principals, superintendents and district office leaders."],
+    ]}
+  />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

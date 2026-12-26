@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
@@ -7,6 +8,7 @@ import Contact from "../../components/Contact.astro";
 
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs: [string, string][] = [
+  ["What do Cognism alternatives cost for five users?", "Lusha Premium has 5 seats for $3,599.10 a year. RocketReach and UpLead come to about $4,300 to $4,400 for five people at their printed prices (checked December 2026). Cognism gives prices by quote only."],
   [
     "Is Cognism a fit for one person?",
     "Probably not. Both of its prospecting plans [include 5 seats](https://www.cognism.com/pricing) and are sold by quote (checked December 2026). One person is usually better served by a plan or list with a public price.",
@@ -98,7 +100,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     ]}
   />
 
-  <section class="ed-section" aria-labelledby="cg-call">
+  <section class="ed-section ed-tint" aria-labelledby="cg-call">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">BEFORE YOU BOOK A CALL</p>
@@ -111,7 +113,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cg-pay">
+  <section class="ed-section" aria-labelledby="cg-pay">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -139,7 +141,7 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
     </div>
   </section>
 
-  <section class="ed-section" id="table" aria-labelledby="cg-table">
+  <section class="ed-section ed-tint" id="table" aria-labelledby="cg-table">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -217,6 +219,16 @@ const crumb: [string, string] = ["/compare/b2b-data-subscriptions", "Compare"];
       </div>
     </div>
   </section>
+
+  <TableSection
+    id="mkt-cognism-alternatives"
+    kicker={"COST FOR A TEAM"}
+    heading={"What five people pay in a year"}
+    intro={"Cognism includes five seats and shows no price. So the fair question for its rivals is what five seats cost over a year."}
+    columns={["Tool", "Plan for five people", "Cost for one year", "What it includes"]}
+    rows={[["Cognism", "Standard or Pro with [5 seats](https://www.cognism.com/pricing)", "By quote only", "One credit opens one contact"], ["Lusha", "Premium with 5 seats", "[$3,599.10 billed yearly](https://www.lusha.com/pricing/)", "3,400 credits a month. An email uses 1 credit and a phone number 5"], ["RocketReach", "Team Pro and Phone", "$4,320 at the printed [$72 a seat a month](https://rocketreach.co/pricing)", "Emails and phones. The price is shown for a team of 2"], ["UpLead", "Five Essentials accounts, since each has 1 user", "$4,440 at [$74 a month each, billed yearly](https://www.uplead.com/pricing/)", "2,040 credits a year for each account"], ["Clean Rows", "No seats", "[$199 for 10,000 contacts](/pricing), paid once", "A file that the whole team can use"]]}
+    close={["Prices were read on the pages of the sellers in December 2026. The totals for RocketReach and UpLead are our own multiplication, so ask for a team quote before you decide.", "With a quote from Cognism in hand you can place it in this table. If it is close to the public prices, the choice comes down to data for your region. A test with 50 of your own accounts will show that. If only one or two of the five people search every week, pay for two seats and buy the rest of the contacts as a list."]}
+  />
 
   <section class="ed-section ed-tint" aria-labelledby="cg-quote">
     <div class="ed-wrap ed-split">

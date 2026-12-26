@@ -1,0 +1,464 @@
+---
+import { orgRef } from "../../data/entity";
+import { hubCrumb } from "../../data/list-hubs";
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What does CCO stand for on an email list?",
+    "It can mean chief compliance officer, chief customer officer or chief commercial officer. Most sellers of CCO lists mean compliance. At Clean Rows you name the meaning in your brief and the file holds that one only.",
+  ],
+  [
+    "Which companies always have a chief compliance officer?",
+    "Registered investment advisers, registered funds and FINRA member firms must name one. Medicare Advantage organizations must name a compliance officer too. Many other companies have the role by choice.",
+  ],
+  [
+    "Can I get compliance directors where there is no CCO?",
+    "Yes. Add heads, vice presidents and directors of compliance as a second title rule. Each row keeps the exact title, so you can tell the levels apart.",
+  ],
+  [
+    "How much does a CCO email list cost?",
+    "It is $199 for 10,000 contacts and $799 for 50,000, with no renewal. From 100,000 contacts we send a quote. You can check a free sample first, without a card or a call.",
+  ],
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "CCO email list",
+  serviceType: "B2B lead list building",
+  provider: orgRef,
+  url: "https://www.cleanrowsdata.com/lists/cco-email-list",
+  description:
+    "Chief compliance officers, chief customer officers or chief commercial officers with verified work emails, built to the meaning of CCO the buyer picks.",
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Growth: 10,000 CCO contacts",
+      price: "199",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+    {
+      "@type": "Offer",
+      name: "Scale: 50,000 CCO contacts",
+      price: "799",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+  ],
+};
+
+const packageRows: [string, string, string, string, string][] = [
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "Within 24 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "About 2 days"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "About 5 days"],
+  ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
+];
+
+const planDataMap: Record<string, { badge: string; cta: string; value: string }> = {
+  Starter: { badge: "", cta: "Choose Starter", value: "1000" },
+  Growth: { badge: "Start here", cta: "Choose Growth", value: "10000" },
+  Scale: { badge: "SAVE 36%", cta: "Choose Scale", value: "50000" },
+  Enterprise: { badge: "TAILORED QUOTE", cta: "Request a quote", value: "100000+" },
+};
+const crumb = hubCrumb("/lists/cco-email-list");
+---
+
+<Layout
+  crumb={crumb}
+  title="CCO Email List: Chief Compliance Officers | Clean Rows"
+  description="CCO email list built to your brief: chief compliance, chief customer or chief commercial officers with verified work emails. 10,000 contacts for $199."
+  label="CCO email list"
+  faqs={faqs}
+  extraSchema={[serviceSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="CCO email list"
+    kicker="CCO email list"
+    title="CCO email list"
+    accent="chief compliance, customer or commercial officers, you pick which"
+    description="A CCO email list from Clean Rows can hold chief compliance officers, chief customer officers or chief commercial officers. Compliance is the meaning most sellers of these lists use, so this page starts there. You tell us which officer you sell to and we leave the others out. 10,000 contacts with exact titles and verified work emails cost $199, paid once."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See packages"
+    secondaryHref="#packages"
+    proof="10,000 CCO contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "cco_contacts.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "CC", title: "Chief Compliance Officer" },
+        { initials: "CU", title: "Chief Customer Officer" },
+        { initials: "CM", title: "Chief Commercial Officer" },
+      ],
+      chips: ["Verified emails", "You pick the meaning"],
+    }}
+    strip={[
+      { strong: "Every business email is verified before delivery", sub: "" },
+      { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
+      { strong: "CSV or Google Sheet", sub: "" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="cco-fields">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHAT YOU GET</p>
+          <h2 id="cco-fields">What is in every CCO contact list</h2>
+        </div>
+        <p>The abbreviation on its own is useless for a campaign. The title column always holds the full title, so you can see what the person does. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cco-fields-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every CCO contact list" aria-describedby="cco-fields-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Field</th>
+              <th scope="col">What it contains</th>
+              <th scope="col">Coverage notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Chief Compliance Officer and Deputy General Counsel</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
+            <tr><th scope="row">Company</th><td data-label="What it contains">Company name, with the parent where shown</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile, included where one is found</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
+            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">Included where one is listed</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Not included: license numbers, exam results, complaint records, personal emails and tech stack data.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cco-titles">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THREE ROLES, ONE ABBREVIATION</p>
+          <h2 id="cco-titles">Which CCO do you want on your email list?</h2>
+        </div>
+        <p>Three officers share these letters and none of them buys what the other two buy. Choose one or order two and get them as two labeled groups.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cco-titles-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which CCO do you want on your email list?" aria-describedby="cco-titles-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Title family</th>
+              <th scope="col">What the person owns</th>
+              <th scope="col">Include when</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Chief Compliance Officer</th><td data-label="What the person owns">Policies, training, reviews and contact with regulators</td><td data-label="Include when">You sell compliance software, screening or training</td></tr>
+            <tr><th scope="row">Head of Compliance, Compliance Director</th><td data-label="What the person owns">The same work at a company without an officer title</td><td data-label="Include when">You sell to small and midsize firms</td></tr>
+            <tr><th scope="row">BSA Officer, AML Officer</th><td data-label="What the person owns">Checks for money laundering at a bank</td><td data-label="Include when">You sell screening or transaction checks</td></tr>
+            <tr><th scope="row">Chief Ethics and Compliance Officer</th><td data-label="What the person owns">Conduct, reporting lines and compliance together</td><td data-label="Include when">You sell training or a speak up line</td></tr>
+            <tr><th scope="row">Chief Customer Officer</th><td data-label="What the person owns">Service, renewals and customer experience</td><td data-label="Include when">You sell support or retention tools</td></tr>
+            <tr><th scope="row">Chief Commercial Officer</th><td data-label="What the person owns">Sales, pricing and partners</td><td data-label="Include when">You sell sales tools, market data or consulting</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">CCO is also short for chief creative officer and chief content officer. We leave both out unless you ask. The same trap exists on the <a class="ed-inline" href="/lists/cso-email-list">CSO email list</a>, the <a class="ed-inline" href="/lists/cdo-email-list">CDO email list</a> and the <a class="ed-inline" href="/lists/cao-email-list">CAO email list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cco-facts">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHERE A RULE ASKS FOR THE ROLE</p>
+          <h2 id="cco-facts">Which companies must name a compliance officer?</h2>
+        </div>
+        <p>In some sectors a rule says that somebody must hold this job. There you can plan a list with confidence, because the role exists even when the website does not show it.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cco-facts-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which companies must name a compliance officer?" aria-describedby="cco-facts-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Kind of company</th>
+              <th scope="col">What the rule asks for</th>
+              <th scope="col">Read the rule</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Registered investment advisers</th><td data-label="What the rule asks for">A chief compliance officer who runs the written policies. The policies are reviewed at least once a year</td><td data-label="Read the rule"><a class="ed-inline" href="https://www.ecfr.gov/current/title-17/chapter-II/part-275/section-275.206%284%29-7" rel="noopener">SEC rule for advisers</a></td></tr>
+            <tr><th scope="row">Registered investment funds</th><td data-label="What the rule asks for">One chief compliance officer, approved by the board, who reports to it in writing every year</td><td data-label="Read the rule"><a class="ed-inline" href="https://www.ecfr.gov/current/title-17/chapter-II/part-270/section-270.38a-1" rel="noopener">SEC rule for funds</a></td></tr>
+            <tr><th scope="row">Broker dealers in FINRA</th><td data-label="What the rule asks for">One or more principals named as chief compliance officer</td><td data-label="Read the rule"><a class="ed-inline" href="https://www.finra.org/rules-guidance/rulebooks/finra-rules/3130" rel="noopener">FINRA rule 3130</a></td></tr>
+            <tr><th scope="row">Medicare Advantage organizations</th><td data-label="What the rule asks for">A compliance officer and a compliance committee who answer to senior management</td><td data-label="Read the rule"><a class="ed-inline" href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422/subpart-K/section-422.503" rel="noopener">42 CFR 422.503</a></td></tr>
+            <tr><th scope="row">National banks and federal savings associations</th><td data-label="What the rule asks for">One or more people who watch Bank Secrecy Act compliance day to day</td><td data-label="Read the rule"><a class="ed-inline" href="https://www.ecfr.gov/current/title-12/chapter-I/part-21/subpart-C/section-21.21" rel="noopener">12 CFR 21.21</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Source area: United States. This table helps you plan a list. It is not legal advice.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cco-second">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">COMPLIANCE BY SECTOR</p>
+          <h2 id="cco-second">Where do compliance officers work?</h2>
+        </div>
+        <p>The Bureau of Labor Statistics counts 436,400 compliance officer jobs in 2025. Most of them sit below the chief, so use the sector to choose the title.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cco-second-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Where do compliance officers work?" aria-describedby="cco-second-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Sector</th>
+              <th scope="col">Share of the jobs</th>
+              <th scope="col">Who to ask for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Government</th><td data-label="Share of the jobs">35 percent</td><td data-label="Who to ask for">Inspectors and examiners. Leave them out unless you sell to agencies</td></tr>
+            <tr><th scope="row">Finance and insurance</th><td data-label="Share of the jobs">12 percent</td><td data-label="Who to ask for">Chief compliance officer, BSA officer and head of risk</td></tr>
+            <tr><th scope="row">Professional, scientific and technical services</th><td data-label="Share of the jobs">9 percent</td><td data-label="Who to ask for">Compliance director or a partner in charge</td></tr>
+            <tr><th scope="row">Healthcare and social assistance</th><td data-label="Share of the jobs">8 percent</td><td data-label="Who to ask for">Chief compliance officer and privacy officer</td></tr>
+            <tr><th scope="row">Management of companies</th><td data-label="Share of the jobs">5 percent</td><td data-label="Who to ask for">Group compliance officer at the head office</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Source: <a class="ed-inline" href="https://www.bls.gov/ooh/business-and-financial/compliance-officers.htm" rel="noopener">BLS Occupational Outlook Handbook, compliance officers</a>, 2025. The figures cover every level of the job. Source area: United States. A job here is a position held, not a contact we hold.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cco-count">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">STRAIGHT ANSWER</p>
+        <h2 id="cco-count">How many CCO contacts can you get?</h2>
+      </div>
+      <div>
+        <p>A company has one chief compliance officer or none. The count therefore follows the number of companies in your brief, not the number of compliance staff. Regulated sectors return more names than others, for the reason in the table above.</p>
+        <p>Two choices widen the list. Add heads and directors of compliance at firms without an officer title. Or add a second meaning, such as chief customer officers, as its own group. We keep the groups apart so you can write a different message to each.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cco-for">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHO IT IS FOR</p>
+        <h2 id="cco-for">A chief compliance officer email list for software, training and advisory sellers</h2>
+      </div>
+      <div>
+        <p>Compliance software companies write to the officer who signs the yearly review. Screening vendors write to the BSA officer at banks. Law and advisory firms write to compliance heads who have a new rule to handle.</p>
+        <p>Working with finance firms only? The <a class="ed-inline" href="/lists/financial-services-email-list">financial services email list</a> adds operations and advisory leaders. For banks see the <a class="ed-inline" href="/lists/banking-email-list">banking industry email list</a>.</p>
+        <p>Need the full leadership team? See the <a class="ed-inline" href="/lists/c-level-executives-email-list">C level executives email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cco-filters">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FILTERS YOU SET</p>
+          <h2 id="cco-filters">CCO filters you set</h2>
+        </div>
+        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="CCO filters you set" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Filter</th>
+              <th scope="col">What you can set</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Meaning</th><td data-label="What you can set">Compliance, customer or commercial</td></tr>
+            <tr><th scope="row">Level</th><td data-label="What you can set">Chief only or also heads, vice presidents and directors</td></tr>
+            <tr><th scope="row">Sector</th><td data-label="What you can set">Advisers, funds, banks, insurers, health plans, software or any other</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What you can set">Employee band</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">Where the company sits</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Current clients, sectors or titles to skip</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cco-built">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HOW IT IS BUILT</p>
+        <h2 id="cco-built">How each CCO email list is built</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><p>Brief: you send the meaning of CCO, the level, sectors, sizes, locations and companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
+        <li><span>02</span><div><p>Research: we find the people who hold that role at the companies in your brief.</p></div></li>
+        <li><span>03</span><div><p>Email verification: every business email is verified before delivery.</p></div></li>
+        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
+        <li><span>05</span><div><p>Brief check: rows with another meaning of CCO are taken out.</p></div></li>
+        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="cco-pricing">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
+          <h2 id="cco-pricing">CCO email list pricing</h2>
+        </div>
+        <p>10,000 CCO contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. You can order two meanings in one package and get them as two groups. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+      </div>
+      <div class="ed-plan-cards" id="plan-options">
+        {packageRows.map(([name, leads, price, rate, delivery]) => {
+          const meta = planDataMap[name] ?? { badge: "", cta: `Choose ${name}`, value: "10000" };
+          const deliveryLine = `Delivery ${delivery.charAt(0).toLowerCase() + delivery.slice(1)}`;
+          return (
+            <article class:list={{ "ed-plan-growth": name === "Growth" }}>
+              <div class="ed-plan-head">
+                <h3>{name}</h3>
+                {meta.badge && <span class="ed-plan-badge">{meta.badge}</span>}
+              </div>
+              <p class="ed-plan-diff"><strong>{leads} contacts · {deliveryLine}</strong></p>
+              <strong>{price}</strong>
+              <p class="ed-plan-rate">{rate}</p>
+              <a class="ed-plan-btn" href="#contact" data-plan={meta.value}>
+                {meta.cta} <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cco-prebuilt">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TWO WAYS TO BUY</p>
+          <h2 id="cco-prebuilt">Prebuilt CCO lists or a list built to your brief</h2>
+        </div>
+        <p>Before you buy a ready made file, ask for the title column. It shows in seconds whether compliance and customer officers are mixed.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cco-prebuilt-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt CCO lists or a list built to your brief" aria-describedby="cco-prebuilt-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Question</th>
+              <th scope="col">Prebuilt list</th>
+              <th scope="col">Clean Rows list built to your brief</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your brief">You, agreed with us before the work starts</td></tr>
+            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your brief">The number follows your filters</td></tr>
+            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your brief">Meaning, level, sector, size, location and exclusions</td></tr>
+            <tr><th scope="row">Which CCO is in the file?</th><td data-label="Prebuilt list">Ask the seller, some files mix several</td><td data-label="Clean Rows list built to your brief">The one you picked, with the full title in every row</td></tr>
+            <tr><th scope="row">What if rows miss the brief?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your brief">A free rebuild or a refund</td></tr>
+            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your brief">$199 for 10,000 contacts, one time</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">At small firms the owner or the finance chief can hold the compliance title as a second job. A file sorted by one title per person may hide that. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cco-buyers">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHO USES IT</p>
+          <h2 id="cco-buyers">Who uses a CCO contact list</h2>
+        </div>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Who uses a CCO contact list" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Buyer</th>
+              <th scope="col">How they use the list</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Compliance software vendors</th><td data-label="How they use the list">Reach officers before the yearly review. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
+            <tr><th scope="row">Screening and identity companies</th><td data-label="How they use the list">Reach BSA officers at banks and payment firms.</td></tr>
+            <tr><th scope="row">Law and advisory firms</th><td data-label="How they use the list">Reach compliance heads with a new rule to handle.</td></tr>
+            <tr><th scope="row">Customer success platforms</th><td data-label="How they use the list">Reach chief customer officers at subscription companies.</td></tr>
+            <tr><th scope="row">Executive recruiters</th><td data-label="How they use the list">Reach firms that hire compliance leaders. See <a class="ed-inline" href="/for/recruitment">B2B lead lists for recruiters</a>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="ed-subhead">How to get replies from compliance officers</h3>
+      <ul class="ed-two-lists" role="list">
+        <li>Name the rule you help with in the first line.</li>
+        <li>Attach proof, not promises. This reader checks claims for a living.</li>
+        <li>Keep the email short and free of pressure.</li>
+        <li>Ask who owns the budget, since it is often legal or finance.</li>
+        <li>Skip the end of the year when reviews are due.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cco-sources">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
+        <h2 id="cco-sources">Business contacts only</h2>
+      </div>
+      <div>
+        <p>We deliver work contacts only: no consumer data, no personal emails and no regulatory records about a person. If someone asks to be removed, we remove them. Read about <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="CCO email list FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="cco-close">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+          <h2 id="cco-close">Get a CCO sample with full titles</h2>
+        </div>
+        <p>Send the meaning of CCO, the sectors and the company sizes you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+      </div>
+      <p class="ed-note">Selling to law firms as well? See the <a class="ed-inline" href="/lists/law-firms-email-list">lawyers email list</a>. The <a class="ed-inline" href="/samples">sample lists page</a> shows the columns.</p>
+    </div>
+  </section>
+
+  <Related
+    tint
+    items={[
+      ["/lists/financial-services-email-list", "Financial services", "Compliance, operations and advisory leaders across finance sectors."],
+      ["/lists/c-level-executives-email-list", "C level executives", "CEO, CFO, COO, CMO, CTO and CIO in one file."],
+      ["/lists/cso-email-list", "CSOs", "Chief sales officers or chief security officers, you pick which."],
+    ]}
+  />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

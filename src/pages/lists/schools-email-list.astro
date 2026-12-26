@@ -2,12 +2,14 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["How many school districts are there?", "There were 19,183 operating districts in the 2024 to 2025 school year and 99,073 public schools. If the district signs your contract, start with superintendents, business managers and technology directors."],
   [
     "What is a schools email list?",
     "It is a file of staff at schools and districts, with their titles, school names and verified work emails. Suppliers and education companies use it for outreach. Clean Rows builds it by school type and role rather than selling one fixed file.",
@@ -114,7 +116,7 @@ const crumb = hubCrumb("/lists/schools-email-list");
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="sch-fields">
+  <section class="ed-section" aria-labelledby="sch-fields">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -153,7 +155,7 @@ const crumb = hubCrumb("/lists/schools-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="sch-titles">
+  <section class="ed-section ed-tint" aria-labelledby="sch-titles">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -186,7 +188,7 @@ const crumb = hubCrumb("/lists/schools-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="sch-type">
+  <section class="ed-section" aria-labelledby="sch-type">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -219,7 +221,7 @@ const crumb = hubCrumb("/lists/schools-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="sch-season">
+  <section class="ed-section ed-tint" aria-labelledby="sch-season">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -251,6 +253,16 @@ const crumb = hubCrumb("/lists/schools-email-list");
     </div>
   </section>
 
+  <TableSection
+    id="mkt-schools"
+    kicker={"SCHOOL OR DISTRICT"}
+    heading={"Schools or districts: how many doors are there?"}
+    intro={"For most products the school asks and the district pays. There are five schools for every district, so the right level saves you most of the work."}
+    columns={["What is counted", "Figure", "Year", "Source"]}
+    rows={[["Public schools", "99,073", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["School districts", "19,183", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["Private schools", "30,492", "2019 to 2020", "[NCES fast facts](https://nces.ed.gov/fastfacts/display.asp?id=84)"], ["Public schools in California", "10,303", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["Texas", "9,192", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["New York", "4,810", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["Illinois", "4,398", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["Florida", "4,186", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"]]}
+    close={["Source area: United States. The private school count is the newest one on that page.", "Order districts when your product is used in every school, such as software, buses, food or insurance. About 19,000 districts with two or three contacts each is a complete market. Order schools when a principal can decide alone, for example on events, fundraising or small supplies. Private schools have no district behind them, so the head of school is the buyer. They need their own segment and their own message."]}
+  />
+
   <section class="ed-section ed-tint" aria-labelledby="sch-count">
     <div class="ed-wrap ed-split">
       <div>
@@ -272,7 +284,7 @@ const crumb = hubCrumb("/lists/schools-email-list");
       </div>
       <div>
         <p>Education software companies write to curriculum and technology directors. Furniture, uniform and supply companies write to principals and business managers. Assembly speakers, tutoring services and trip organizers write to the building.</p>
-        <p>Selling student support services? Add school based staff from the <a class="ed-inline" href="/lists/social-workers-email-list">social worker mailing list</a>.</p>
+        <p>Selling student support services? Add school based staff from the <a class="ed-inline" href="/lists/social-workers-email-list">social worker mailing list</a>. Selling building upkeep? Add directors of facilities from the <a class="ed-inline" href="/lists/facility-managers-email-list">facility managers email list</a>.</p>
         <p>Selling campus security? Add security chiefs from the <a class="ed-inline" href="/lists/cso-email-list">CSO email list</a>. Planning student trips with travel partners? See the <a class="ed-inline" href="/lists/travel-and-tourism-email-list">travel agencies and tour operators email list</a>. Selling to the head of technology at large institutions? See the <a class="ed-inline" href="/lists/cio-email-list">CIO email list</a>.</p>
       </div>
     </div>

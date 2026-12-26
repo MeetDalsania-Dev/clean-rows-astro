@@ -2,12 +2,14 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["Which states have the most acupuncturists?", "California, New York and Florida. Together they held about half of the 37,886 active licenses in a 2018 study. Name your states in the brief and we research the clinics there."],
   [
     "What is an acupuncturist email list?",
     "An acupuncturist email list is a file of licensed acupuncturists, clinic owners and practice managers with names, exact titles, verified work emails and practice details. Supply, software and education companies use it for outreach. Clean Rows builds each list fresh to the roles and practice types you choose.",
@@ -25,7 +27,7 @@ const faqs: [string, string][] = [
     "No. The list holds work contacts for practitioners and clinic staff only and never patient data.",
   ],
   [
-    "How much does a acupuncturist email list cost?",
+    "How much does an acupuncturist email list cost?",
     "10,000 acupuncturist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
   ],
   [
@@ -114,7 +116,7 @@ const crumb = hubCrumb("/lists/acupuncturist-email-list");
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="acu-fields">
+  <section class="ed-section" aria-labelledby="acu-fields">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -153,7 +155,7 @@ const crumb = hubCrumb("/lists/acupuncturist-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="acu-titles">
+  <section class="ed-section ed-tint" aria-labelledby="acu-titles">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -185,7 +187,7 @@ const crumb = hubCrumb("/lists/acupuncturist-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="acu-practice">
+  <section class="ed-section" aria-labelledby="acu-practice">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -216,6 +218,17 @@ const crumb = hubCrumb("/lists/acupuncturist-email-list");
       <p class="ed-note">Each practitioner is kept once even when they work at two clinics.</p>
     </div>
   </section>
+
+  <TableSection
+    id="mkt-acupuncturist"
+    kicker={"STATE BY STATE"}
+    heading={"Where licensed acupuncturists are"}
+    intro={"Acupuncture is licensed by each state and the field is packed into a few of them. Your choice of location decides the size of this list more than any other filter."}
+    columns={["Place", "Active licenses", "Date", "Source"]}
+    rows={[["All states", "37,886", "January 2018", "[study of state licenses](https://pubmed.ncbi.nlm.nih.gov/30477857/)"], ["California", "12,135, about 32 percent of all", "January 2018", "[study of state licenses](https://pubmed.ncbi.nlm.nih.gov/30477857/)"], ["New York", "4,438", "January 2018", "[study of state licenses](https://pubmed.ncbi.nlm.nih.gov/30477857/)"], ["New York, registered with an address in the state", "4,170", "July 2026", "[New York license statistics](https://www.op.nysed.gov/professions/acupuncture/license-statistics)"], ["Florida", "2,705", "January 2018", "[study of state licenses](https://pubmed.ncbi.nlm.nih.gov/30477857/)"], ["Ten largest states together", "75 percent of all", "January 2018", "[study of state licenses](https://pubmed.ncbi.nlm.nih.gov/30477857/)"], ["Alabama, Oklahoma and South Dakota", "No acupuncture law at the time", "January 2018", "[study of state licenses](https://pubmed.ncbi.nlm.nih.gov/30477857/)"]]}
+    close={["The national count is from 2018 because no newer one is published. A Utah state review of January 2026 still says that all but three states require a license ([Utah review](https://commerce.utah.gov/wp-content/uploads/2026/01/Acupuncture-Report.pdf)). A license does not mean that the person sees patients today.", "If you sell needles, herbs or tables, begin with California, New York and Florida, which held about half of all licenses. Say if chiropractors and physicians who also offer needling should be left out. They hold a different license and buy other things. In states with few licenses a list by clinic owner is short, so combine several of them in one brief.", "The person who treats is mostly the person who buys. In a survey of 1,047 certified acupuncturists from 2014 to 2016 about 62 percent practiced alone ([JASA survey](https://scholarworks.iu.edu/journals/index.php/jasa/article/view/37285)). Write to the owner by name and leave out purchasing titles."]}
+    tint
+  />
 
   <section class="ed-section" aria-labelledby="acu-count">
     <div class="ed-wrap ed-split">
@@ -359,10 +372,10 @@ const crumb = hubCrumb("/lists/acupuncturist-email-list");
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">WHO USES IT</p>
-          <h2 id="acu-buyers">Who uses a acupuncturist contact list</h2>
+          <h2 id="acu-buyers">Who uses an acupuncturist contact list</h2>
         </div>
       </div>
-      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Who uses a acupuncturist contact list" tabindex="0">
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Who uses an acupuncturist contact list" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
           <thead>
             <tr>
@@ -410,7 +423,7 @@ const crumb = hubCrumb("/lists/acupuncturist-email-list");
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
-          <h2 id="acu-close">Get a acupuncturist list sample built to your brief</h2>
+          <h2 id="acu-close">Get an acupuncturist list sample built to your brief</h2>
         </div>
         <p>Send the roles, practice types and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
       </div>

@@ -2,12 +2,14 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["Do optometrists in chain stores buy equipment?", "Usually not. About 13 percent of optometrists work in retail, where the head office usually chooses frames and equipment for all stores. Ask for purchasing leaders at the chain if you want that market."],
   [
     "What is an optometrist email list?",
     "It is a file of optometrists and the people who run their practices, with titles, practice names and verified work emails. Suppliers use it to reach the owner or optical buyer. Clean Rows builds it by practice model rather than from a stored file.",
@@ -114,7 +116,7 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="opt-fields">
+  <section class="ed-section" aria-labelledby="opt-fields">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -153,7 +155,7 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="opt-titles">
+  <section class="ed-section ed-tint" aria-labelledby="opt-titles">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -186,7 +188,7 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="opt-model">
+  <section class="ed-section" aria-labelledby="opt-model">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -218,7 +220,7 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="opt-jobs">
+  <section class="ed-section ed-tint" aria-labelledby="opt-jobs">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -247,6 +249,16 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
       <p class="ed-note">If your product sits on the frame board, opticians and optical managers may answer faster than the doctor.</p>
     </div>
   </section>
+
+  <TableSection
+    id="mkt-optometrists"
+    kicker={"WHERE THEY WORK"}
+    heading={"Private office, medical practice or store"}
+    intro={"Three in five optometrists work in an optometry office. The others examine eyes in a place that belongs to someone else, who also does the buying."}
+    columns={["Employer", "Share of optometrist jobs, 2025", "Who chooses frames, lenses and equipment", "Source"]}
+    rows={[["Offices of optometrists", "61 percent", "The owner or the group office", "[BLS optometrists](https://www.bls.gov/ooh/healthcare/optometrists.htm)"], ["Offices of physicians", "14 percent", "The practice administrator, often with an ophthalmologist", "[BLS optometrists](https://www.bls.gov/ooh/healthcare/optometrists.htm)"], ["Retail trade", "13 percent", "Head office of the chain and not the store", "[BLS optometrists](https://www.bls.gov/ooh/healthcare/optometrists.htm)"], ["Self employed", "5 percent", "The optometrist", "[BLS optometrists](https://www.bls.gov/ooh/healthcare/optometrists.htm)"], ["Outpatient care centers", "4 percent", "Purchasing department", "[BLS optometrists](https://www.bls.gov/ooh/healthcare/optometrists.htm)"]]}
+    close={["Source area: United States. BLS counts 45,100 optometrist jobs in 2025.", "If you sell frames, about one job in seven is inside a store where the optometrist has no say in the display. Leave retail out or order the buyer at the head office. If you sell imaging or lenses for dry eye, keep the medical practices in, because they treat disease as well as sight. Private offices are the core of the list and there the owner and the optical manager are the two people to write to."]}
+  />
 
   <section class="ed-section ed-tint" aria-labelledby="opt-count">
     <div class="ed-wrap ed-split">

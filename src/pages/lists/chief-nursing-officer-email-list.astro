@@ -1,0 +1,467 @@
+---
+import { orgRef } from "../../data/entity";
+import { hubCrumb } from "../../data/list-hubs";
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What is a chief nursing officer email list?",
+    "It is a file of the people who lead nursing at hospitals and care facilities, with exact titles, facility names and verified work emails. It can include associate CNOs, VPs of patient care and directors of nursing. Clean Rows builds it by care setting.",
+  ],
+  [
+    "What is the difference between a CNO and a director of nursing?",
+    "A CNO leads nursing for a whole hospital and works with the other executives. A director of nursing leads several units at a large hospital or all nursing at a small facility such as a nursing home. Choose both if you sell to both kinds of facility.",
+  ],
+  [
+    "Can I get CNOs at hospitals only?",
+    "Yes. Name hospitals as the care setting and we leave nursing homes, home health and surgery centers out. You can add an employee band and locations too.",
+  ],
+  [
+    "How much does a CNO email list cost?",
+    "It is $199 for 10,000 nursing leader contacts and $799 for 50,000, without a renewal. From 100,000 contacts you get a quote. Ask for a free sample first, it needs no card and no call.",
+  ],
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Chief nursing officer email list",
+  serviceType: "B2B lead list building",
+  provider: orgRef,
+  url: "https://www.cleanrowsdata.com/lists/chief-nursing-officer-email-list",
+  description:
+    "Chief nursing officers, chief nurse executives, vice presidents of patient care and directors of nursing at hospitals and care facilities with verified work emails, built to your brief.",
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Growth: 10,000 nursing leader contacts",
+      price: "199",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+    {
+      "@type": "Offer",
+      name: "Scale: 50,000 nursing leader contacts",
+      price: "799",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+  ],
+};
+
+const packageRows: [string, string, string, string, string][] = [
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "Within 24 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "About 2 days"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "About 5 days"],
+  ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
+];
+
+const planDataMap: Record<string, { badge: string; cta: string; value: string }> = {
+  Starter: { badge: "", cta: "Choose Starter", value: "1000" },
+  Growth: { badge: "Start here", cta: "Choose Growth", value: "10000" },
+  Scale: { badge: "SAVE 36%", cta: "Choose Scale", value: "50000" },
+  Enterprise: { badge: "TAILORED QUOTE", cta: "Request a quote", value: "100000+" },
+};
+const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
+---
+
+<Layout
+  crumb={crumb}
+  title="Chief Nursing Officer Email List: CNO Contacts | Clean Rows"
+  description="Chief nursing officer email list, also called a CNO email list: CNOs, VPs and directors of nursing with verified work emails. 10,000 for $199."
+  label="Chief nursing officer email list"
+  faqs={faqs}
+  extraSchema={[serviceSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Chief nursing officer email list"
+    kicker="CNO email list"
+    title="Chief nursing officer email list"
+    accent="CNOs, chief nurse executives and directors of nursing"
+    description="A chief nursing officer email list from Clean Rows, also called a CNO email list, gives you the nurses who lead nursing at hospitals and care facilities. You choose the care setting and how far below the CNO the list should go. Each row has an exact title and a verified work email. 10,000 contacts cost $199, paid once."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See packages"
+    secondaryHref="#packages"
+    proof="10,000 nursing leader contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "cno_contacts.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "CN", title: "Chief Nursing Officer" },
+        { initials: "VP", title: "VP of Patient Care Services" },
+        { initials: "DN", title: "Director of Nursing" },
+      ],
+      chips: ["Verified emails", "By care setting"],
+    }}
+    strip={[
+      { strong: "Every business email is verified before delivery", sub: "" },
+      { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
+      { strong: "CSV or Google Sheet", sub: "" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="cno-fields">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHAT YOU GET</p>
+          <h2 id="cno-fields">What is in every CNO contact list</h2>
+        </div>
+        <p>Nursing leaders carry credentials after the name, such as RN or MSN. We keep the name clean so your greeting reads well. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cno-fields-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every CNO contact list" aria-describedby="cno-fields-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Field</th>
+              <th scope="col">What it contains</th>
+              <th scope="col">Coverage notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Chief Nursing Officer and VP of Patient Care</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
+            <tr><th scope="row">Company</th><td data-label="What it contains">Hospital or facility name, with the parent where shown</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile, included where one is found</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
+            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">Included where one is listed</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Industry</th><td data-label="What it contains">Hospital, nursing home, home health or another care setting</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Not included: patient data, nurse license numbers, NPI numbers, staffing ratios and personal emails.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cno-titles">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE TITLE MAP</p>
+          <h2 id="cno-titles">Which nursing leaders the list can cover</h2>
+        </div>
+        <p>Nursing has a clear line of command. The CNO sets the direction, directors run groups of units and nurse managers run one floor.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cno-titles-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which nursing leaders the list can cover" aria-describedby="cno-titles-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Title family</th>
+              <th scope="col">Who it usually is</th>
+              <th scope="col">Include when</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Chief Nursing Officer, Chief Nurse Executive</th><td data-label="Who it usually is">Leads nursing for a hospital and sits with the executives</td><td data-label="Include when">Always</td></tr>
+            <tr><th scope="row">System Chief Nursing Officer</th><td data-label="Who it usually is">Leads nursing for several hospitals</td><td data-label="Include when">You sell to a whole health system</td></tr>
+            <tr><th scope="row">VP of Patient Care Services</th><td data-label="Who it usually is">Often the same job under another name</td><td data-label="Include when">Always. Without it you miss hospitals</td></tr>
+            <tr><th scope="row">Associate Chief Nursing Officer</th><td data-label="Who it usually is">Runs a large part of nursing for the CNO</td><td data-label="Include when">You sell to large hospitals</td></tr>
+            <tr><th scope="row">Director of Nursing</th><td data-label="Who it usually is">Top nurse at a small facility or head of several units at a large one</td><td data-label="Include when">You sell to nursing homes and small hospitals</td></tr>
+            <tr><th scope="row">Nurse Manager</th><td data-label="Who it usually is">Runs one unit and its schedule</td><td data-label="Include when">You sell a product for one unit</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">CNO is sometimes read as chief networking officer. We never mix the two. For staff nurses and nurse managers across care settings see the <a class="ed-inline" href="/lists/nurses-email-list">nurses email list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cno-facts">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE TOP NURSING JOB BY CARE SETTING</p>
+          <h2 id="cno-facts">What is the chief nursing officer called in each facility?</h2>
+        </div>
+        <p>Federal rules ask many care facilities for somebody who leads nursing, but the rules do not say CNO. The title changes with the setting, so your brief has to change with it.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cno-facts-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is the chief nursing officer called in each facility?" aria-describedby="cno-facts-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Care setting</th>
+              <th scope="col">What the federal rule asks for</th>
+              <th scope="col">Titles to ask for</th>
+              <th scope="col">Rule</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Hospitals</th><td data-label="What the federal rule asks for">A director of nursing who is a licensed registered nurse</td><td data-label="Titles to ask for">CNO, chief nurse executive, VP of patient care</td><td data-label="Rule"><a class="ed-inline" href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-482/subpart-C/section-482.23" rel="noopener">42 CFR 482.23</a></td></tr>
+            <tr><th scope="row">Psychiatric hospitals</th><td data-label="What the federal rule asks for">A qualified director of psychiatric nursing</td><td data-label="Titles to ask for">CNO, director of psychiatric nursing</td><td data-label="Rule"><a class="ed-inline" href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-482/subpart-E/section-482.62" rel="noopener">42 CFR 482.62</a></td></tr>
+            <tr><th scope="row">Critical access hospitals</th><td data-label="What the federal rule asks for">Nursing care supervised by a registered nurse or in some states a physician assistant</td><td data-label="Titles to ask for">CNO, director of nursing</td><td data-label="Rule"><a class="ed-inline" href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-485/subpart-F/section-485.635" rel="noopener">42 CFR 485.635</a></td></tr>
+            <tr><th scope="row">Nursing homes</th><td data-label="What the federal rule asks for">A registered nurse as full time director of nursing, unless waived</td><td data-label="Titles to ask for">Director of nursing, DON</td><td data-label="Rule"><a class="ed-inline" href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-483/subpart-B/section-483.35" rel="noopener">42 CFR 483.35</a></td></tr>
+            <tr><th scope="row">Home health agencies</th><td data-label="What the federal rule asks for">One or more clinical managers who oversee patient care</td><td data-label="Titles to ask for">Clinical manager, director of clinical services</td><td data-label="Rule"><a class="ed-inline" href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-484/subpart-C/section-484.105" rel="noopener">42 CFR 484.105</a></td></tr>
+            <tr><th scope="row">Ambulatory surgery centers</th><td data-label="What the federal rule asks for">Directed nursing services, without a named title</td><td data-label="Titles to ask for">Clinical director, director of nursing</td><td data-label="Rule"><a class="ed-inline" href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-416/subpart-C/section-416.46" rel="noopener">42 CFR 416.46</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">These are the federal conditions for facilities that take part in Medicare or Medicaid. Source area: United States. For nursing homes on their own see the <a class="ed-inline" href="/lists/nursing-homes-email-list">nursing homes email list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cno-second">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CNO OR NURSE MANAGER</p>
+          <h2 id="cno-second">Does the CNO buy what you sell?</h2>
+        </div>
+        <p>The CNO has a say in anything that changes how nurses work. For a product that one unit uses, a nurse manager gives a faster answer.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cno-second-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Does the CNO buy what you sell?" aria-describedby="cno-second-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">What you sell</th>
+              <th scope="col">Start with</th>
+              <th scope="col">Bring in later</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Nurse staffing and scheduling</th><td data-label="Start with">CNO</td><td data-label="Bring in later">Finance and HR</td></tr>
+            <tr><th scope="row">Beds, lifts and bedside devices</th><td data-label="Start with">Nurse manager of the unit</td><td data-label="Bring in later">CNO and purchasing</td></tr>
+            <tr><th scope="row">Nurse education and training</th><td data-label="Start with">Director of nursing education</td><td data-label="Bring in later">CNO</td></tr>
+            <tr><th scope="row">Charting and handover tools</th><td data-label="Start with">Chief nursing information officer</td><td data-label="Bring in later">CIO and CNO</td></tr>
+            <tr><th scope="row">Safety and quality programs</th><td data-label="Start with">CNO</td><td data-label="Bring in later">Quality director</td></tr>
+            <tr><th scope="row">Uniforms, supplies and wound care</th><td data-label="Start with">Director of nursing</td><td data-label="Bring in later">Purchasing</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Buying at hospitals often runs through a committee. For the purchasing side see the <a class="ed-inline" href="/lists/hospital-procurement-email-list">hospital procurement email list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cno-count">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">STRAIGHT ANSWER</p>
+        <h2 id="cno-count">How many CNO contacts can you get?</h2>
+      </div>
+      <div>
+        <p>Think in facilities, not in nurses. The American Hospital Association counts <a class="ed-inline" href="https://www.aha.org/statistics/fast-facts-us-hospitals" rel="noopener">6,100 hospitals</a> and a hospital has one head of nursing. Associate CNOs, directors and nursing homes make the list longer.</p>
+        <p>The Bureau of Labor Statistics does not count CNOs alone. Its group of medical and health services managers held 597,080 jobs in <a class="ed-inline" href="https://data.bls.gov/oesprofile/?year=2025&amp;major_group=110000&amp;occupation=119111&amp;measure=01&amp;areas=INDUSTRY,STATE,MSA" rel="noopener">May 2025</a>, 158,730 of them at general hospitals. That group holds managers of every kind of health service, so it shows the size of the field and not the size of your list.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cno-for">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHO IT IS FOR</p>
+        <h2 id="cno-for">A CNO email list for staffing, device and education sellers</h2>
+      </div>
+      <div>
+        <p>Staffing agencies write to CNOs with open shifts. Device and bed makers write to CNOs after the unit has tried the product. Schools and training companies write to nursing education leaders and copy the CNO.</p>
+        <p>Need the doctors’ side of the same decision? See the <a class="ed-inline" href="/lists/chief-medical-officer-email-list">chief medical officer email list</a>.</p>
+        <p>Need every executive at the hospital? The <a class="ed-inline" href="/lists/healthcare-executives-email-list">healthcare executives email list</a> covers the C suite.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cno-filters">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FILTERS YOU SET</p>
+          <h2 id="cno-filters">Chief nursing officer filters you set</h2>
+        </div>
+        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Chief nursing officer filters you set" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Filter</th>
+              <th scope="col">What you can set</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Care setting</th><td data-label="What you can set">Hospital, psychiatric, critical access, nursing home, home health or surgery center</td></tr>
+            <tr><th scope="row">Level</th><td data-label="What you can set">CNO only or also associates, directors and nurse managers</td></tr>
+            <tr><th scope="row">Unit</th><td data-label="What you can set">Intensive care, emergency, surgery, maternity or any other for managers</td></tr>
+            <tr><th scope="row">Facility size</th><td data-label="What you can set">Employee band</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">Where the facility sits</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Current clients, whole systems or titles to skip</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cno-built">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HOW IT IS BUILT</p>
+        <h2 id="cno-built">How each chief nursing officer email list is built</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><p>Brief: you send care settings, levels, units, sizes, locations and facilities to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
+        <li><span>02</span><div><p>Research: we find the nurses who hold these roles at the facilities in your brief.</p></div></li>
+        <li><span>03</span><div><p>Email verification: every business email is verified before delivery.</p></div></li>
+        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
+        <li><span>05</span><div><p>Brief check: staff nurses, school staff and any other meaning of CNO are taken out.</p></div></li>
+        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="cno-pricing">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
+          <h2 id="cno-pricing">Chief nursing officer email list pricing</h2>
+        </div>
+        <p>10,000 nursing leader contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Hospitals and care homes can share one package. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+      </div>
+      <div class="ed-plan-cards" id="plan-options">
+        {packageRows.map(([name, leads, price, rate, delivery]) => {
+          const meta = planDataMap[name] ?? { badge: "", cta: `Choose ${name}`, value: "10000" };
+          const deliveryLine = `Delivery ${delivery.charAt(0).toLowerCase() + delivery.slice(1)}`;
+          return (
+            <article class:list={{ "ed-plan-growth": name === "Growth" }}>
+              <div class="ed-plan-head">
+                <h3>{name}</h3>
+                {meta.badge && <span class="ed-plan-badge">{meta.badge}</span>}
+              </div>
+              <p class="ed-plan-diff"><strong>{leads} contacts · {deliveryLine}</strong></p>
+              <strong>{price}</strong>
+              <p class="ed-plan-rate">{rate}</p>
+              <a class="ed-plan-btn" href="#contact" data-plan={meta.value}>
+                {meta.cta} <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cno-prebuilt">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TWO WAYS TO BUY</p>
+          <h2 id="cno-prebuilt">Prebuilt CNO lists or a list built to your brief</h2>
+        </div>
+        <p>A ready made file that searches for the letters CNO misses every hospital that uses another title. Ask for the list of titles behind the file.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="cno-prebuilt-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt CNO lists or a list built to your brief" aria-describedby="cno-prebuilt-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Question</th>
+              <th scope="col">Prebuilt list</th>
+              <th scope="col">Clean Rows list built to your brief</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your brief">You, agreed with us before the work starts</td></tr>
+            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your brief">The number follows your filters</td></tr>
+            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your brief">Care setting, level, unit, size, location and exclusions</td></tr>
+            <tr><th scope="row">Does it catch other names for the job?</th><td data-label="Prebuilt list">Depends on the title rules of the seller</td><td data-label="Clean Rows list built to your brief">Yes, chief nurse executive and VP of patient care are in the title map</td></tr>
+            <tr><th scope="row">What if rows miss the brief?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your brief">A free rebuild or a refund</td></tr>
+            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your brief">$199 for 10,000 contacts, one time</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Interim CNOs fill the seat between two permanent ones. The word interim in a title tells you that a decision may wait. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="cno-buyers">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHO USES IT</p>
+          <h2 id="cno-buyers">Who sells to chief nursing officers</h2>
+        </div>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Who sells to chief nursing officers" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Buyer</th>
+              <th scope="col">How they use the list</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Nurse staffing agencies</th><td data-label="How they use the list">Reach CNOs and directors by care setting.</td></tr>
+            <tr><th scope="row">Medical device and bed makers</th><td data-label="How they use the list">Reach unit managers first and the CNO second.</td></tr>
+            <tr><th scope="row">Nursing schools and training firms</th><td data-label="How they use the list">Reach education leaders and CNOs who plan for new graduates.</td></tr>
+            <tr><th scope="row">Scheduling software vendors</th><td data-label="How they use the list">Reach CNOs with a staffing problem. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
+            <tr><th scope="row">Healthcare recruiters</th><td data-label="How they use the list">Reach hospitals that hire nurse leaders. See <a class="ed-inline" href="/for/recruitment">B2B lead lists for recruiters</a>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="ed-subhead">How to get replies from nursing leaders</h3>
+      <ul class="ed-two-lists" role="list">
+        <li>Say what changes for a nurse during one shift.</li>
+        <li>Use the exact title, because CNO and director are not the same job.</li>
+        <li>Bring a result from a hospital of the same size.</li>
+        <li>Avoid shift changes early in the morning and in the evening.</li>
+        <li>Offer a trial on one unit before you ask for the whole hospital.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="cno-sources">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
+        <h2 id="cno-sources">Business contacts only</h2>
+      </div>
+      <div>
+        <p>We deliver work contacts of nursing leaders: no patient data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read about <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Chief nursing officer email list FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="cno-close">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+          <h2 id="cno-close">Get a CNO sample for your care setting</h2>
+        </div>
+        <p>Send the care setting, the level and the locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+      </div>
+      <p class="ed-note">Need the chief of one medical department? See the <a class="ed-inline" href="/lists/hospital-department-chiefs-email-list">hospital department chiefs email list</a>. The <a class="ed-inline" href="/samples">sample lists page</a> shows the columns.</p>
+    </div>
+  </section>
+
+  <Related
+    tint
+    items={[
+      ["/lists/nurses-email-list", "Nurses", "Nurse managers, directors of nursing and nurse practitioners."],
+      ["/lists/healthcare-executives-email-list", "Healthcare executives", "Hospital and health system executives across the C suite."],
+      ["/lists/hospital-ceo-email-list", "Hospital CEOs", "Hospital CEOs, presidents and administrators."],
+    ]}
+  />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

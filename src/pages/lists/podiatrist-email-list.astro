@@ -2,12 +2,14 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["Can I leave out podiatrists who work for the government?", "Yes. Name federal employers as an exclusion in the brief. BLS data shows that they hold about 10 percent of podiatrist jobs, so the rule changes the list in a way you will notice."],
   [
     "What is a podiatrist email list?",
     "A podiatrist email list is a file of podiatrists, podiatric surgeons, practice owners and office managers with names, exact titles, verified work emails and practice details. Device, orthotics and software companies use it for outreach. Clean Rows builds each list fresh to the roles and practice types you choose.",
@@ -114,7 +116,7 @@ const crumb = hubCrumb("/lists/podiatrist-email-list");
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="pod-fields">
+  <section class="ed-section" aria-labelledby="pod-fields">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -153,7 +155,7 @@ const crumb = hubCrumb("/lists/podiatrist-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="pod-titles">
+  <section class="ed-section ed-tint" aria-labelledby="pod-titles">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -185,7 +187,7 @@ const crumb = hubCrumb("/lists/podiatrist-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="pod-practice">
+  <section class="ed-section" aria-labelledby="pod-practice">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -216,6 +218,17 @@ const crumb = hubCrumb("/lists/podiatrist-email-list");
       <p class="ed-note">Each podiatrist is kept once even when they work at several sites.</p>
     </div>
   </section>
+
+  <TableSection
+    id="mkt-podiatrist"
+    kicker={"WHERE THEY WORK"}
+    heading={"One podiatrist in ten works for the federal government"}
+    intro={"A podiatrist in a private office and one in a public hospital see the same feet. They buy in very different ways."}
+    columns={["Employer", "Share of podiatrist jobs, 2025", "How to sell to them", "Source"]}
+    rows={[["Offices of podiatrists and similar practitioners", "59 percent", "Write to the owner. Orthotics, office imaging and shoes are bought in the office", "[BLS podiatrists](https://www.bls.gov/ooh/healthcare/podiatrists.htm)"], ["Offices of physicians", "17 percent", "Write to the podiatrist and the practice manager of the group", "[BLS podiatrists](https://www.bls.gov/ooh/healthcare/podiatrists.htm)"], ["Federal government", "10 percent", "Buying runs through public contracts. Leave this group out if you have none", "[BLS podiatrists](https://www.bls.gov/ooh/healthcare/podiatrists.htm)"], ["Hospitals", "8 percent", "Wound care and surgery products go through purchasing", "[BLS podiatrists](https://www.bls.gov/ooh/healthcare/podiatrists.htm)"]]}
+    close={["Source area: United States. BLS counts about 10,000 podiatrist jobs in 2025.", "The whole field has about as many jobs as our 10,000 contact package has rows, so plan a smaller order or add office managers and wound care nurses. Decide on the federal group before you order. It is a tenth of the field and a normal sales email rarely leads to an order there. If you sell wound care, turn the order around and start with hospitals and wound centers."]}
+    tint
+  />
 
   <section class="ed-section" aria-labelledby="pod-count">
     <div class="ed-wrap ed-split">

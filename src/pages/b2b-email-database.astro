@@ -8,6 +8,7 @@ import Contact from "../components/Contact.astro";
 import TableSection from "../components/editorial/TableSection.astro";
 
 const faqs: [string, string][] = [
+  ["Should I own a B2B email database or search one?", "Own a file if you write to one audience at a time and want to keep the data. Search a database if your team needs a few new people every day. A file is paid once and a database is paid for as long as you use it."],
   [
     "How do I find B2B emails?",
     "Use company websites, a finder tool or a file built to your ICP. The first two suit a few names. For a whole market a B2B email database saves the search and arrives with the emails already checked.",
@@ -108,7 +109,7 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
     label="B2B email database"
     title="B2B email database"
     accent="built for your campaign, not rented by the seat"
-    description="A B2B email database from Clean Rows is a file of verified business emails for the roles, industries and companies you choose, with names, exact titles, LinkedIn URLs and company details on every row. We build it fresh to your ICP and deliver 10,000 contacts for $199 as a CSV or Google Sheet file you keep, so this email database is yours with no seats."
+    description="Own a B2B email database if you write to one audience at a time. Search one if your team looks up new people every day. Clean Rows builds the kind you own: a file of verified business emails for the roles, industries and companies you choose, with names, exact titles and LinkedIn URLs where found. There is no login and nothing to renew. 10,000 contacts cost $199, paid once. Plan a recheck, because people change jobs and every database gets older."
     cta="Get a free sample"
     href="#contact"
     secondary="See packages"
@@ -131,44 +132,16 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="bed-fields">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">WHAT YOU GET</p>
-          <h2 id="bed-fields">What is in every B2B email database file</h2>
-        </div>
-        <p>Every row carries the same standard fields, so you know what you are buying before you pay. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="bed-fields-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every B2B email database file" aria-describedby="bed-fields-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Field</th>
-              <th scope="col">What it contains</th>
-              <th scope="col">Coverage notes</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Director of Operations</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
-            <tr><th scope="row">Company</th><td data-label="What it contains">Company name</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Varies by list; each one marked</td></tr>
-            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
-            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
-            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Not included: personal emails, consumer data, tech stack data or intent data. Every email is a business address at a company domain.</p>
-    </div>
-  </section>
+  <TableSection
+    id="mkt-b2b-email-database"
+    kicker={"OWN IT AND KEEP IT CURRENT"}
+    heading={"How fast a B2B email database gets old, by department"}
+    intro={"When a person changes jobs the work email usually stops working. So the time people stay with one employer tells you how often to check an email database that you own."}
+    columns={["Department", "Median years with the same employer", "What it means for your file"]}
+    rows={[["Sales", "3.3 years", "The first rows to go. Check them before every campaign"], ["Office and administrative support", "4.1 years", "Check when the file is older than a quarter"], ["Legal", "4.3 years", "Check twice a year and look for moves between firms"], ["Healthcare practitioners", "4.5 years", "Check twice a year and keep the practice phone as a second route"], ["Computer and mathematical", "4.6 years", "Check twice a year, before your two largest campaigns"], ["Business and financial operations", "4.6 years", "Check twice a year and after a merger of the company"], ["Architecture and engineering", "5.1 years", "Check once or twice a year"], ["Management", "6.1 years", "The slowest rows. Check once or twice a year"], ["All workers", "4.1 years", "A fair rule for a mixed file"]]}
+    close={["Source: [Bureau of Labor Statistics, employee tenure by occupation](https://www.bls.gov/news.release/tenure.t06.htm), January 2026, read in December 2026. Source area: United States. A median means that half of the people have been there for less time. The years are from the bureau and the rhythm in the last column is our advice.", "This is also the way to choose between owning and searching. If you write mostly to managers, a file you own stays useful for longer. If you call a new group of sales reps every week, a searchable tool may suit you better. See what the tools cost on the [B2B contact database](/b2b-contact-database) page."]}
+    tint
+  />
 
   <section class="ed-section" aria-labelledby="bed-titles">
     <div class="ed-wrap">
@@ -286,20 +259,17 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="bed-built">
+  <section class="ed-section" aria-labelledby="bed-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">HOW IT IS BUILT</p>
-        <h2 id="bed-built">How each email database is built</h2>
+        <p class="ed-kicker">THE SAME IN EVERY ORDER</p>
+        <h2 id="bed-standard">What stays the same in every B2B email database file</h2>
       </div>
-      <ol class="ed-checklist">
-        <li><span>01</span><div><h3>Brief</h3><p>You send roles, industries, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><h3>Research</h3><p>We research every row fresh from public B2B sources when you order.</p></div></li>
-        <li><span>03</span><div><h3>Email verification</h3><p>Each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><h3>Deduplication</h3><p>Duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><h3>Human review</h3><p>A person checks titles, companies and fit against your brief.</p></div></li>
-        <li><span>06</span><div><h3>Delivery</h3><p>You get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
-      </ol>
+      <div>
+        <p><strong>In each row:</strong> name, exact title, company, domain, verified work email, company phone where one is listed, company size, industry and location. A mobile is added where one is found and it is marked. Personal emails, consumer data, tech stack data and intent data are not included. See <a class="ed-inline" href="/whats-in-the-file">every field in the file</a>.</p>
+        <p><strong>How it is built:</strong> researched to your brief after you order. Every business email is verified and every list passes a final quality check against your brief before delivery. See <a class="ed-inline" href="/services/custom-lists">how we build a list</a>.</p>
+        <p><strong>Data and removal:</strong> business contacts only, with no personal emails. We remove anyone who asks. See <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+      </div>
     </div>
   </section>
 
@@ -403,7 +373,7 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
         <li>Verify again before each send if the file is more than a few weeks old.</li>
         <li>Remove hard bounces at once.</li>
         <li>Honor every opt out across all lists.</li>
-        <li>Send to verified addresses first and catch all addresses in smaller batches.</li>
+        <li>Send to a small group first and look at the bounces before you write to the rest.</li>
         <li>Keep one master file with a date on every row.</li>
       </ul>
       <div class="section-cta">
@@ -415,22 +385,9 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="bed-sources">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
-        <h2 id="bed-sources">Data sources and compliance</h2>
-      </div>
-      <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
-        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
-      </div>
-    </div>
-  </section>
+  <FAQ title="B2B email database FAQ" items={faqs} />
 
-  <FAQ tint title="B2B email database FAQ" items={faqs} />
-
-  <section class="ed-section" aria-labelledby="bed-close">
+  <section class="ed-section ed-tint" aria-labelledby="bed-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -449,7 +406,7 @@ const planDataMap: Record<string, { badge: string; cta: string; value: string }>
     </div>
   </section>
 
-  <Related tint items={[["/buy-b2b-leads", "Buy B2B email lists", "How to buy B2B leads and every list by role and industry."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/lists/by-job-title", "Lists by job title", "Browse every role list on one page."]]} />
+  <Related items={[["/buy-b2b-leads", "Buy B2B email lists", "How to buy B2B leads and every list by role and industry."], ["/compare/b2b-data-subscriptions", "B2B data subscription or pay per list", "When a subscription fits and when a list does."], ["/lists/by-job-title", "Lists by job title", "Browse every role list on one page."]]} />
 
   <Contact
     sampleOnly

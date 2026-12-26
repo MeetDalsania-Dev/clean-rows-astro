@@ -1,0 +1,466 @@
+---
+import { orgRef } from "../../data/entity";
+import { hubCrumb } from "../../data/list-hubs";
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+
+const faqs: [string, string][] = [
+  [
+    "What is a logistics email list?",
+    "It is a file of people who run transport, warehousing and supply chains, with exact titles, company names and verified work emails. It can cover logistics companies, the shippers they serve or both. Clean Rows builds it to your brief.",
+  ],
+  [
+    "What is the difference between a logistics email list and a supply chain email list?",
+    "A logistics list is about moving and storing goods, so it leans toward carriers, brokers and warehouses. A supply chain list leans toward planning and sourcing leaders at companies that make or sell goods. You can order either one or both in the same brief.",
+  ],
+  [
+    "Can I target freight brokers or 3PL companies only?",
+    "Yes. Name the branch and we leave the others out. You can also set a company size, which helps in freight because most firms are small.",
+  ],
+  [
+    "How much does a logistics email list cost?",
+    "It is $199 for 10,000 logistics contacts and $799 for 50,000, paid once. Orders from 100,000 contacts get a quote. A free sample comes within 24 hours, without a card or a call.",
+  ],
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Logistics and supply chain email list",
+  serviceType: "B2B lead list building",
+  provider: orgRef,
+  url: "https://www.cleanrowsdata.com/lists/logistics-email-list",
+  description:
+    "Owners and operations leaders at trucking, freight, warehousing and courier companies plus supply chain and logistics leaders at companies that ship goods, with verified work emails, built to your brief.",
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Growth: 10,000 logistics contacts",
+      price: "199",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+    {
+      "@type": "Offer",
+      name: "Scale: 50,000 logistics contacts",
+      price: "799",
+      priceCurrency: "USD",
+      url: "https://www.cleanrowsdata.com/pricing",
+    },
+  ],
+};
+
+const packageRows: [string, string, string, string, string][] = [
+  ["Starter", "1,000", "$25", "$25.00 per 1,000 contacts", "Within 24 hours"],
+  ["Growth", "10,000", "$199", "$19.90 per 1,000 contacts", "About 2 days"],
+  ["Scale", "50,000", "$799", "$15.98 per 1,000 contacts", "About 5 days"],
+  ["Enterprise", "100,000+", "Custom quote", "Quoted for your brief", "5 to 7 business days"],
+];
+
+const planDataMap: Record<string, { badge: string; cta: string; value: string }> = {
+  Starter: { badge: "", cta: "Choose Starter", value: "1000" },
+  Growth: { badge: "Start here", cta: "Choose Growth", value: "10000" },
+  Scale: { badge: "SAVE 36%", cta: "Choose Scale", value: "50000" },
+  Enterprise: { badge: "TAILORED QUOTE", cta: "Request a quote", value: "100000+" },
+};
+const crumb = hubCrumb("/lists/logistics-email-list");
+---
+
+<Layout
+  crumb={crumb}
+  title="Logistics and Supply Chain Email List | Clean Rows"
+  description="Logistics email list and supply chain email list in one brief: carriers, freight brokers, warehouses and supply chain leaders. 10,000 for $199, one time."
+  label="Logistics and supply chain email list"
+  faqs={faqs}
+  extraSchema={[serviceSchema]}
+>
+  <Hero
+    crumb={crumb}
+    label="Logistics and supply chain email list"
+    kicker="Logistics and supply chain email list"
+    title="Logistics and supply chain email list"
+    accent="freight, warehousing and supply chain leaders"
+    description="A logistics email list from Clean Rows can reach two groups: the companies that move and store goods and the supply chain leaders inside companies that ship them. Take one group or both. Each row has an exact title and a verified work email, so your supply chain email list is ready for a campaign. 10,000 contacts cost $199, paid once."
+    cta="Get a free sample"
+    href="#contact"
+    secondary="See packages"
+    secondaryHref="#packages"
+    proof="10,000 logistics contacts for $199. One time. No seats."
+    filePanel={{
+      fileName: "logistics.csv",
+      subline: "10,000 contacts · 10 field groups",
+      rows: [
+        { initials: "VP", title: "VP of Supply Chain" },
+        { initials: "LM", title: "Logistics Manager" },
+        { initials: "WD", title: "Warehouse Director" },
+      ],
+      chips: ["Verified emails", "Carriers or shippers"],
+    }}
+    strip={[
+      { strong: "Every business email is verified before delivery", sub: "" },
+      { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
+      { strong: "CSV or Google Sheet", sub: "" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="log-fields">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHAT YOU GET</p>
+          <h2 id="log-fields">What is in every logistics contact list</h2>
+        </div>
+        <p>Logistics sits inside almost every company that sells goods. The industry column tells you whether a row is a logistics company or a shipper. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="log-fields-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every logistics contact list" aria-describedby="log-fields-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Field</th>
+              <th scope="col">What it contains</th>
+              <th scope="col">Coverage notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Director of Transportation and Logistics</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
+            <tr><th scope="row">Company</th><td data-label="What it contains">Carrier, broker, warehouse or shipper name</td><td data-label="Coverage notes">Every row</td></tr>
+            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile, included where one is found</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
+            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">Included where one is listed</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Industry</th><td data-label="What it contains">The branch, for example trucking or freight arrangement</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Not included: lane data, freight rates, DOT numbers, insurance records, personal emails and tech stack data.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="log-titles">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE TITLE MAP</p>
+          <h2 id="log-titles">Which roles a logistics email list can cover</h2>
+        </div>
+        <p>A supply chain title is about planning and a logistics title is about moving. A warehouse title is about a building and the people in it.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="log-titles-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which roles a logistics email list can cover" aria-describedby="log-titles-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Title family</th>
+              <th scope="col">Who it usually is</th>
+              <th scope="col">Include when</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Chief Supply Chain Officer, VP of Supply Chain</th><td data-label="Who it usually is">Owns planning, sourcing and transport at a maker or seller of goods</td><td data-label="Include when">You sell planning tools or consulting</td></tr>
+            <tr><th scope="row">Director of Logistics, Logistics Manager</th><td data-label="Who it usually is">Books transport and manages carriers</td><td data-label="Include when">You sell freight, tracking or software</td></tr>
+            <tr><th scope="row">Transportation Manager, Fleet Manager</th><td data-label="Who it usually is">Runs trucks, drivers or carrier contracts</td><td data-label="Include when">You sell vehicles, fuel or telematics</td></tr>
+            <tr><th scope="row">Warehouse Director, Distribution Center Manager</th><td data-label="Who it usually is">Runs a building, its stock and its staff</td><td data-label="Include when">You sell racking, robots or staffing</td></tr>
+            <tr><th scope="row">Freight Broker Owner, Branch Manager</th><td data-label="Who it usually is">Sells truck space that others own</td><td data-label="Include when">You sell load tools, credit or data</td></tr>
+            <tr><th scope="row">Customs Manager, Trade Compliance Manager</th><td data-label="Who it usually is">Handles import and export papers</td><td data-label="Include when">You sell customs services or software</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Buyers of raw materials and parts have a page of their own: the <a class="ed-inline" href="/lists/purchasing-directors-email-list">purchasing directors email list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="log-facts">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">LOGISTICS BY BRANCH</p>
+          <h2 id="log-facts">How many logistics companies are there in each branch?</h2>
+        </div>
+        <p>The five branches differ in size and in who picks up the phone. Trucking is by far the largest and consists mostly of very small firms.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="log-facts-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many logistics companies are there in each branch?" aria-describedby="log-facts-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Branch</th>
+              <th scope="col">Companies</th>
+              <th scope="col">Locations</th>
+              <th scope="col">Who to ask for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Trucking</th><td data-label="Companies">152,641</td><td data-label="Locations">170,286</td><td data-label="Who to ask for">Owner, fleet manager or VP of operations</td></tr>
+            <tr><th scope="row">Freight brokers and forwarders</th><td data-label="Companies">15,749</td><td data-label="Locations">21,873</td><td data-label="Who to ask for">Branch manager or VP of carrier sales</td></tr>
+            <tr><th scope="row">Warehousing and storage</th><td data-label="Companies">9,448</td><td data-label="Locations">21,521</td><td data-label="Who to ask for">Warehouse director or general manager</td></tr>
+            <tr><th scope="row">Logistics consulting</th><td data-label="Companies">7,377</td><td data-label="Locations">8,360</td><td data-label="Who to ask for">Partner or practice lead</td></tr>
+            <tr><th scope="row">Couriers and express delivery</th><td data-label="Companies">6,337</td><td data-label="Locations">10,859</td><td data-label="Who to ask for">Station or operations manager</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Source: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html" rel="noopener">Census Bureau, Statistics of U.S. Businesses 2023</a>, companies with paid staff. In trucking 141,964 companies have fewer than 20 staff, so the owner is the person to reach there. Source area: United States. A company here is not a contact we hold.</p>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="log-second">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">PROVIDER OR SHIPPER</p>
+          <h2 id="log-second">Do you sell to logistics companies or to shippers?</h2>
+        </div>
+        <p>The same product can have a buyer on each side. Decide first, because the two sides care about different things: a provider wants margin and a shipper wants goods on time.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="log-second-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Do you sell to logistics companies or to shippers?" aria-describedby="log-second-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">What you sell</th>
+              <th scope="col">Buyer at a logistics company</th>
+              <th scope="col">Buyer at a shipper</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Transport management software</th><td data-label="Buyer at a logistics company">VP of operations</td><td data-label="Buyer at a shipper">Director of transportation</td></tr>
+            <tr><th scope="row">Warehouse software and robots</th><td data-label="Buyer at a logistics company">Warehouse director</td><td data-label="Buyer at a shipper">Distribution center manager</td></tr>
+            <tr><th scope="row">Truck and freight capacity</th><td data-label="Buyer at a logistics company">Carrier sales manager at a broker</td><td data-label="Buyer at a shipper">Logistics manager</td></tr>
+            <tr><th scope="row">Pallets, racking and packaging</th><td data-label="Buyer at a logistics company">Warehouse general manager</td><td data-label="Buyer at a shipper">Purchasing or packaging lead</td></tr>
+            <tr><th scope="row">Cargo insurance and safety</th><td data-label="Buyer at a logistics company">Owner or safety director</td><td data-label="Buyer at a shipper">Risk manager</td></tr>
+            <tr><th scope="row">Planning and forecasting tools</th><td data-label="Buyer at a logistics company">Rarely a fit</td><td data-label="Buyer at a shipper">Supply chain planning director</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Ask for both sides in one order if you sell to both. We label each group so you can send two messages.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="log-count">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">STRAIGHT ANSWER</p>
+        <h2 id="log-count">How many logistics contacts can you get?</h2>
+      </div>
+      <div>
+        <p>This is a large group on both sides. The Bureau of Labor Statistics counted 221,180 transportation, storage and distribution managers in <a class="ed-inline" href="https://data.bls.gov/oesprofile/?year=2025&amp;major_group=110000&amp;occupation=113071&amp;measure=01&amp;areas=INDUSTRY,STATE,MSA" rel="noopener">May 2025</a>. They work in warehousing and trucking and also in head offices, at wholesalers, in public bodies and in many other industries.</p>
+        <p>It also counts <a class="ed-inline" href="https://www.bls.gov/ooh/business-and-financial/logisticians.htm" rel="noopener">255,100 logisticians</a> in 2025. They plan and analyze and seldom sign. We leave analysts and coordinators out unless you want them. Branch, company size and location then decide how long your list gets.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="log-for">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">WHO IT IS FOR</p>
+        <h2 id="log-for">A supply chain email list for software, equipment and freight sellers</h2>
+      </div>
+      <div>
+        <p>Software companies write to operations leaders at carriers and to transportation directors at shippers. Equipment makers write to warehouse directors. Brokers and carriers write to logistics managers who book freight every week.</p>
+        <p>Want buses, ports, rail and passenger carriers as well? The <a class="ed-inline" href="/lists/transportation-industry-email-list">transportation industry email list</a> is wider.</p>
+        <p>Selling to plants or stores that ship goods? See the <a class="ed-inline" href="/lists/manufacturing-email-list">manufacturing industry email list</a> and the <a class="ed-inline" href="/lists/retail-email-list">retail industry email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="log-filters">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FILTERS YOU SET</p>
+          <h2 id="log-filters">Logistics filters you set</h2>
+        </div>
+        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Logistics filters you set" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Filter</th>
+              <th scope="col">What you can set</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Side</th><td data-label="What you can set">Logistics companies, shippers or both</td></tr>
+            <tr><th scope="row">Branch</th><td data-label="What you can set">Trucking, freight brokers, warehousing, couriers or consulting</td></tr>
+            <tr><th scope="row">Shipper industry</th><td data-label="What you can set">Food, retail, manufacturing, healthcare or any other</td></tr>
+            <tr><th scope="row">Role</th><td data-label="What you can set">Supply chain, logistics, transport, warehouse or customs</td></tr>
+            <tr><th scope="row">Company size</th><td data-label="What you can set">Employee band</td></tr>
+            <tr><th scope="row">Location and exclusions</th><td data-label="What you can set">Where the site sits, plus accounts to skip</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="log-built">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HOW IT IS BUILT</p>
+        <h2 id="log-built">How each logistics email list is built</h2>
+      </div>
+      <ol class="ed-checklist">
+        <li><span>01</span><div><p>Brief: you send the side, branches, roles, sizes, locations and companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
+        <li><span>02</span><div><p>Research: we find the people who hold these roles at the carriers, warehouses and shippers in your brief.</p></div></li>
+        <li><span>03</span><div><p>Email verification: every business email is verified before delivery.</p></div></li>
+        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
+        <li><span>05</span><div><p>Brief check: rows outside your branch or role are taken out, such as software firms with logistics in the name.</p></div></li>
+        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="log-pricing">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
+          <h2 id="log-pricing">Logistics and supply chain email list pricing</h2>
+        </div>
+        <p>10,000 logistics contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Carriers and shippers can share one package. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+      </div>
+      <div class="ed-plan-cards" id="plan-options">
+        {packageRows.map(([name, leads, price, rate, delivery]) => {
+          const meta = planDataMap[name] ?? { badge: "", cta: `Choose ${name}`, value: "10000" };
+          const deliveryLine = `Delivery ${delivery.charAt(0).toLowerCase() + delivery.slice(1)}`;
+          return (
+            <article class:list={{ "ed-plan-growth": name === "Growth" }}>
+              <div class="ed-plan-head">
+                <h3>{name}</h3>
+                {meta.badge && <span class="ed-plan-badge">{meta.badge}</span>}
+              </div>
+              <p class="ed-plan-diff"><strong>{leads} contacts · {deliveryLine}</strong></p>
+              <strong>{price}</strong>
+              <p class="ed-plan-rate">{rate}</p>
+              <a class="ed-plan-btn" href="#contact" data-plan={meta.value}>
+                {meta.cta} <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="log-prebuilt">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TWO WAYS TO BUY</p>
+          <h2 id="log-prebuilt">Prebuilt logistics lists or a list built to your brief</h2>
+        </div>
+        <p>Many ready made files put every company with trucks or a warehouse under one heading. Check how the seller separates a carrier from a shop that owns two vans.</p>
+      </div>
+      <p class="ed-scroll-hint ed-hint-stack" id="log-prebuilt-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt logistics lists or a list built to your brief" aria-describedby="log-prebuilt-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Question</th>
+              <th scope="col">Prebuilt list</th>
+              <th scope="col">Clean Rows list built to your brief</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your brief">You, agreed with us before the work starts</td></tr>
+            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your brief">The number follows your filters</td></tr>
+            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your brief">Side, branch, shipper industry, role, size and location</td></tr>
+            <tr><th scope="row">Are shippers and carriers split?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your brief">Yes, as two labeled groups if you order both</td></tr>
+            <tr><th scope="row">What if rows miss the brief?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your brief">A free rebuild or a refund</td></tr>
+            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your brief">$199 for 10,000 contacts, one time</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Small carriers open and close all the time. Ask any seller how a closed company leaves the file. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="log-buyers">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHO USES IT</p>
+          <h2 id="log-buyers">Who uses a logistics contact list</h2>
+        </div>
+      </div>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Who uses a logistics contact list" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Buyer</th>
+              <th scope="col">How they use the list</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Logistics software vendors</th><td data-label="How they use the list">Reach operations and transportation leaders. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
+            <tr><th scope="row">Freight brokers and carriers</th><td data-label="How they use the list">Reach logistics managers at shippers.</td></tr>
+            <tr><th scope="row">Warehouse equipment makers</th><td data-label="How they use the list">Reach directors who fit out a new building.</td></tr>
+            <tr><th scope="row">Insurance and finance firms</th><td data-label="How they use the list">Reach owners of small fleets.</td></tr>
+            <tr><th scope="row">Staffing companies</th><td data-label="How they use the list">Reach warehouse managers before the busy season. See <a class="ed-inline" href="/for/recruitment">B2B lead lists for recruiters</a>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="ed-subhead">How to get replies from logistics leaders</h3>
+      <ul class="ed-two-lists" role="list">
+        <li>Name the lane, the building type or the product they ship.</li>
+        <li>Lead with cost per load, dock time or late deliveries.</li>
+        <li>Write early in the day, before the first problems arrive.</li>
+        <li>Keep the message short enough for a phone screen.</li>
+        <li>Avoid the weeks before the holiday peak.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="log-sources">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
+        <h2 id="log-sources">Business contacts only</h2>
+      </div>
+      <div>
+        <p>Rows cover people at work only: no driver records, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read about <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <FAQ tint title="Logistics and supply chain email list FAQ" items={faqs} />
+
+  <section class="ed-section" aria-labelledby="log-close">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
+          <h2 id="log-close">Get a logistics sample for your side of the market</h2>
+        </div>
+        <p>Tell us provider or shipper, the branch and the roles you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+      </div>
+      <p class="ed-note">Selling to operations leaders in general? See the <a class="ed-inline" href="/lists/vp-of-operations-email-list">VP of Operations email list</a>. The <a class="ed-inline" href="/samples">sample lists page</a> shows the columns.</p>
+    </div>
+  </section>
+
+  <Related
+    tint
+    items={[
+      ["/lists/transportation-industry-email-list", "Transportation industry", "Owners, fleet managers and safety directors at carriers and operators."],
+      ["/lists/purchasing-directors-email-list", "Purchasing directors", "Purchasing directors, category managers and senior buyers."],
+      ["/lists/manufacturing-email-list", "Manufacturing industry", "Plant, operations and procurement leaders."],
+    ]}
+  />
+
+  <Contact
+    sampleOnly
+    team="Other"
+    heading="Test us with"
+    emphasis="a free sample."
+    closing="Costs you nothing."
+  />
+</Layout>

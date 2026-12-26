@@ -6,6 +6,7 @@ import Contact from "../../components/Contact.astro";
 import MaskedRows from "../../components/editorial/MaskedRows.astro";
 import TableSection from "../../components/editorial/TableSection.astro";
 const faqs = [
+  ["Can I order an email list for one state?", "Yes. Name the state and say whether it means the head office or the place where the person works. You can also name several states or a whole region and set how many contacts you want from each."],
   [
     "What is in a USA business email list?",
     "Every row has the contact's name, exact job title, company, domain, verified business email, LinkedIn URLs where found, company size, industry and location, plus the company HQ phone where one is listed. Mobiles are marked per row and only appear where a public source lists one.",
@@ -13,6 +14,14 @@ const faqs = [
   [
     "How much does a US business email list cost?",
     "10,000 contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799, 1,000 cost $25 and 100,000 or more get a custom quote.",
+  ],
+  [
+    "Can I buy an email list by city or ZIP code?",
+    "Yes. Name the city or the metro area in your brief. For ZIP codes tell us which cities they cover, because every row shows city and state. A small area gives a short list, so add a second title or a second industry if you need more contacts.",
+  ],
+  [
+    "Which metro area has the most businesses?",
+    "New York, Newark and Jersey City with 562,802 business locations in the Census data for 2023. Los Angeles follows with 411,949 and Chicago with 248,519. These are market counts and not the size of a list.",
   ],
   [
     "Can I target one state or one metro area?",
@@ -234,7 +243,7 @@ const schema = [
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="usa-email-list">
+  <section class="ed-section" aria-labelledby="usa-email-list">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">USA B2B DATA</p>
@@ -256,7 +265,7 @@ const schema = [
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="usa-filters">
+  <section class="ed-section ed-tint" aria-labelledby="usa-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -278,7 +287,7 @@ const schema = [
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="usa-naics">
+  <section class="ed-section" aria-labelledby="usa-naics">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -318,7 +327,7 @@ const schema = [
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="usa-coverage">
+  <section class="ed-section ed-tint" aria-labelledby="usa-coverage">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -360,7 +369,7 @@ const schema = [
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="usa-states">
+  <section class="ed-section" aria-labelledby="usa-states">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -381,10 +390,35 @@ const schema = [
       </div>
       <p>California alone has more business locations than the 22 smallest rows of this table together, so a rule that works for a large state can leave you with too few companies in a small one.</p>
       <p>Source: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html" rel="noopener">Census Bureau firm tables for 2023</a>. A company that works in three states is a firm in each of them, so do not add up the first column. The leading states for 20 industries are on our page about <a class="ed-inline" href="/businesses-by-industry-and-state">businesses by state and industry</a>.</p>
+      <h3 class="ed-subhead" id="usa-metros">Email list by city: businesses in the 15 largest metro areas</h3>
+      <p>One metro area can hold more companies than a whole state. New York, Newark and Jersey City have 562,802 business locations and the whole state of New York has 541,313, because the metro area reaches into New Jersey.</p>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Businesses in the 15 largest metro areas" tabindex="0">
+        <table class="ed-table ed-table-wrap" style="min-width:0">
+          <thead><tr><th scope="col">Metro area</th><th scope="col">Firms</th><th scope="col">Business locations</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">New York, Newark and Jersey City</th><td>490,546</td><td>562,802</td></tr>
+            <tr><th scope="row">Los Angeles, Long Beach and Anaheim</th><td>357,716</td><td>411,949</td></tr>
+            <tr><th scope="row">Chicago, Naperville and Elgin</th><td>204,408</td><td>248,519</td></tr>
+            <tr><th scope="row">Miami, Fort Lauderdale and West Palm Beach</th><td>196,937</td><td>222,388</td></tr>
+            <tr><th scope="row">Dallas, Fort Worth and Arlington</th><td>149,845</td><td>189,739</td></tr>
+            <tr><th scope="row">Atlanta, Sandy Springs and Roswell</th><td>132,595</td><td>163,103</td></tr>
+            <tr><th scope="row">Houston, Pasadena and The Woodlands</th><td>129,171</td><td>162,055</td></tr>
+            <tr><th scope="row">Washington, Arlington and Alexandria</th><td>126,639</td><td>159,002</td></tr>
+            <tr><th scope="row">Philadelphia, Camden and Wilmington</th><td>123,801</td><td>153,791</td></tr>
+            <tr><th scope="row">Boston, Cambridge and Newton</th><td>108,386</td><td>133,807</td></tr>
+            <tr><th scope="row">San Francisco, Oakland and Fremont</th><td>111,727</td><td>133,246</td></tr>
+            <tr><th scope="row">Phoenix, Mesa and Chandler</th><td>91,284</td><td>114,586</td></tr>
+            <tr><th scope="row">Seattle, Tacoma and Bellevue</th><td>91,524</td><td>110,685</td></tr>
+            <tr><th scope="row">Detroit, Warren and Dearborn</th><td>83,373</td><td>102,430</td></tr>
+            <tr><th scope="row">Minneapolis, St. Paul and Bloomington</th><td>79,560</td><td>99,443</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Source: <a class="ed-inline" href="https://www2.census.gov/programs-surveys/susb/datasets/2023/" rel="noopener">Census metro area file for 2023</a>. A metro area follows counties and not city limits. If you mean the city only, say so in the brief.</p>
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="usa-one-state">
+  <section class="ed-section ed-tint" aria-labelledby="usa-one-state">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -411,6 +445,16 @@ const schema = [
       </div>
     </div>
   </section>
+
+  <TableSection
+    id="mkt-usa"
+    kicker={"CHOOSE YOUR STATES"}
+    heading={"Email list by state: pick a region or name the states"}
+    intro={"You can order one state, a few states or a whole region. The table shows the four census regions with every state in them."}
+    columns={["Region", "States", "Business locations, second quarter 2026", "Source"]}
+    rows={[["Northeast", "Connecticut, Maine, Massachusetts, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island, Vermont", "2.1 million", "[BLS table of establishments by state](https://www.bls.gov/news.release/cewqtr.t03.htm)"], ["Midwest", "Illinois, Indiana, Iowa, Kansas, Michigan, Minnesota, Missouri, Nebraska, North Dakota, Ohio, South Dakota, Wisconsin", "2.3 million", "[BLS table of establishments by state](https://www.bls.gov/news.release/cewqtr.t03.htm)"], ["South", "Alabama, Arkansas, Delaware, District of Columbia, Florida, Georgia, Kentucky, Louisiana, Maryland, Mississippi, North Carolina, Oklahoma, South Carolina, Tennessee, Texas, Virginia, West Virginia", "4.5 million", "[BLS table of establishments by state](https://www.bls.gov/news.release/cewqtr.t03.htm)"], ["West", "Alaska, Arizona, California, Colorado, Hawaii, Idaho, Montana, Nevada, New Mexico, Oregon, Utah, Washington, Wyoming", "3.5 million", "[BLS table of establishments by state](https://www.bls.gov/news.release/cewqtr.t03.htm)"]]}
+    close={["The regional numbers are our sums of the state rows in the BLS table. BLS counts every location with insured staff, private or public, so a company with ten branches counts ten times. The state figures are preliminary.", "Say in the brief which address counts. The head office and the place where the person works are often in different states. For field sales and local services the place of work is right. For contracts signed at the top it is the head office. Also tell us how to split a multi state order. Without a rule the largest states fill the file, since California alone has about one in six locations."]}
+  />
 
   <section class="ed-section ed-tint" aria-labelledby="usa-sources">
     <div class="ed-wrap">

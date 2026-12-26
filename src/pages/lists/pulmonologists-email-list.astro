@@ -2,12 +2,14 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
+  ["Why should I ask for critical care as well as pulmonology?", "Because most younger lung specialists carry the name pulmonary critical care. AAMC data for 2025 shows that 77.5 percent of doctors under the older name are 65 or older. A list with both names covers the field."],
   [
     "What is a pulmonologists email list?",
     "A pulmonologists email list is a file of pulmonologists, practice owners and administrators with names, exact titles, verified work emails and practice details. Drug, device and practice service companies use it for outreach. Clean Rows builds each list fresh to the roles and settings you choose.",
@@ -114,44 +116,16 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="pulm-fields">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">WHAT YOU GET</p>
-          <h2 id="pulm-fields">What is in every pulmonologist contact list</h2>
-        </div>
-        <p>Every row carries the same standard fields, so you know what you are buying before you pay. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="pulm-fields-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every pulmonologist contact list" aria-describedby="pulm-fields-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Field</th>
-              <th scope="col">What it contains</th>
-              <th scope="col">Coverage notes</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Pulmonologist</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
-            <tr><th scope="row">Company</th><td data-label="What it contains">Practice, hospital or group name</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Only where a public source lists one, marked per row</td></tr>
-            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
-            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
-            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Not included: tech stack data, so we cannot filter by the software an organization runs. Patient data, license numbers and NPI numbers are not fields either. We never include personal emails or consumer data.</p>
-    </div>
-  </section>
+  <TableSection
+    id="mkt-pulmonologists"
+    kicker={"ONE FIELD, THREE NAMES"}
+    heading={"Pulmonary disease, critical care or sleep medicine?"}
+    intro={"The name of this specialty has changed. A list that searches for one name only finds the older or the younger half of the field."}
+    columns={["Name on the profile", "What the data says", "Ask for it when", "Source"]}
+    rows={[["Pulmonary Disease", "77.5 percent of these doctors are 65 or older, 2025", "You want experienced practice owners", "[AAMC key findings](https://www.aamc.org/data-reports/data/us-physician-workforce-data-dashboard-key-findings)"], ["Pulmonary Critical Care", "Has been replacing the older name since the late 1980s", "You sell to hospitals, intensive care units or younger doctors", "[AAMC key findings](https://www.aamc.org/data-reports/data/us-physician-workforce-data-dashboard-key-findings)"], ["Sleep Medicine", "2,300 accredited sleep centers in 2024", "You sell sleep tests, masks or sleep software", "[AASM history](https://aasm.org/about/)"], ["Respiratory care of COPD", "4.4 percent of adults have had the diagnosis, 2025", "You sell inhalers, oxygen or rehabilitation", "[CDC COPD page](https://www.cdc.gov/nchs/fastats/copd.htm)"]]}
+    close={["Source area: United States. The figures describe doctors, centers and patients and not our file.", "Only 0.5 percent of the doctors listed under pulmonary disease are younger than 40. That does not mean that young doctors avoid the field. They train under the newer name. Ask for both names in the brief and we keep the exact title in each row. If you sell to sleep centers, ask for the center director too, because the person who runs the center is not always the doctor who reads the studies.", "Ventilators and monitors for an intensive care unit are bought by the hospital, so add [hospital purchasing](/lists/hospital-procurement-email-list) to a critical care brief. An owner of a lung practice can say yes to a breathing test or a billing service without a committee."]}
+    tint
+  />
 
   <section class="ed-section" aria-labelledby="pulm-titles">
     <div class="ed-wrap">
@@ -272,20 +246,18 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="pulm-built">
+  <section class="ed-section ed-tint" aria-labelledby="pulm-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">HOW IT IS BUILT</p>
-        <h2 id="pulm-built">How each pulmonologists email list is built</h2>
+        <p class="ed-kicker">THE SAME IN EVERY ORDER</p>
+        <h2 id="pulm-standard">What stays the same in every pulmonologist list</h2>
       </div>
-      <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send roles, practice settings, practice size, locations and any organizations to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we research every row fresh from public B2B sources when you order.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks titles, companies and fit against your brief.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
-      </ol>
+      <div>
+        <p><strong>In each row:</strong> name, exact title, practice, hospital or group, verified work email and the company phone where one is listed. A mobile is added where one is found and it is marked. Patient data, license numbers and NPI numbers are not fields. See <a class="ed-inline" href="/whats-in-the-file">every field in the file</a>.</p>
+        <p><strong>How it is built:</strong> researched to your brief after you order. Every business email is verified and every list passes a final quality check against your brief before delivery. See <a class="ed-inline" href="/services/custom-lists">how we build a list</a>.</p>
+        <p><strong>Why not a prebuilt file:</strong> it may use one name for a field that has three. See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+        <p><strong>Data and removal:</strong> business contacts only, with no personal emails. We remove anyone who asks. See <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+      </div>
     </div>
   </section>
 
@@ -321,40 +293,7 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="pulm-prebuilt">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">TWO WAYS TO BUY</p>
-          <h2 id="pulm-prebuilt">Prebuilt pulmonologist database or a list built to your brief</h2>
-        </div>
-        <p>Pulmonologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="pulm-prebuilt-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt pulmonologist database or a list built to your brief" aria-describedby="pulm-prebuilt-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Question</th>
-              <th scope="col">Prebuilt list</th>
-              <th scope="col">Clean Rows list built to your ICP</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">When is the data gathered?</th><td data-label="Prebuilt list">Before you buy, on the seller’s own refresh schedule</td><td data-label="Clean Rows list built to your ICP">For your order, after you brief us</td></tr>
-            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
-            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
-            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Role, setting, practice size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
-            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Pulmonologists move between practices and practices join larger groups often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-    </div>
-  </section>
-
-  <section class="ed-section" aria-labelledby="pulm-buyers">
+  <section class="ed-section ed-tint" aria-labelledby="pulm-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -387,19 +326,6 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
         <li>Keep it short enough to read between patients.</li>
         <li>Send one follow up at most.</li>
       </ul>
-    </div>
-  </section>
-
-  <section class="ed-section ed-tint" aria-labelledby="pulm-sources">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
-        <h2 id="pulm-sources">Data sources and compliance</h2>
-      </div>
-      <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
-        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
-      </div>
     </div>
   </section>
 

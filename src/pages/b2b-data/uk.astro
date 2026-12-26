@@ -1,9 +1,11 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Hero from "../../components/editorial/Hero.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import PlanStrip from "../../components/editorial/PlanStrip.astro";
 import Contact from "../../components/Contact.astro";
 const faqs = [
+  ["How many UK companies have more than 10 employees?", "About 273,000 private businesses had 10 or more employees at the start of 2026. Of these 8,355 had 250 or more. The figures come from the official business population estimates."],
   [
     "What is in a UK business email list?",
     "Each row has the name, exact job title, company, domain, verified business email, LinkedIn URLs where found, company size, industry and location, plus the company HQ phone where one is listed. A row gets a mobile only when a public source shows one and that row is marked.",
@@ -113,7 +115,7 @@ const schema = [
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="uk-email-list">
+  <section class="ed-section" aria-labelledby="uk-email-list">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">UK B2B DATA</p>
@@ -136,7 +138,7 @@ const schema = [
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="uk-filters">
+  <section class="ed-section ed-tint" aria-labelledby="uk-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -157,7 +159,7 @@ const schema = [
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="uk-sic">
+  <section class="ed-section" aria-labelledby="uk-sic">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -208,7 +210,7 @@ const schema = [
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="uk-coverage">
+  <section class="ed-section ed-tint" aria-labelledby="uk-coverage">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -241,6 +243,16 @@ const schema = [
       </div>
     </div>
   </section>
+
+  <TableSection
+    id="mkt-uk"
+    kicker={"BUSINESSES BY SIZE AND REGION"}
+    heading={"How many businesses can you reach by size and region?"}
+    intro={"Official figures count 5.6 million private businesses. Three in four have no employees, which changes both the size of your market and the rules for your email."}
+    columns={["What is counted", "Businesses, start of 2026", "What it means for your brief", "Source"]}
+    rows={[["All private sector businesses", "5,586,835", "Too wide for any brief", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"], ["No employees", "4,115,175", "Often sole traders, who count as individuals under the email rules below", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"], ["1 to 9 employees", "1,198,870", "The owner decides", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"], ["10 to 49 employees", "225,215", "Directors and first managers", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"], ["50 to 249 employees", "39,220", "Heads of department", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"], ["250 or more employees", "8,355", "Several buyers per company", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"], ["London", "1.01 million", "The largest region", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"], ["South East", "864,000", "Second largest", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"], ["Scotland", "359,000", "Partnerships follow a different rule here", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"], ["Wales", "196,000", "Often combined with the South West", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"], ["North East", "163,000", "The smallest region of England", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"], ["Northern Ireland", "129,000", "Say if you want it included", "[Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release)"]]}
+    close={["The regional rows count all businesses and not only employers.", "Look at the middle of the table. About 273,000 businesses have ten or more employees and that is the real market for most B2B offers. London and the South East hold a third of all businesses, so a national brief without a limit per region leans south. Name the regions you serve and set a share for each one if your sales team is spread across the country."]}
+  />
 
   <section class="ed-section ed-tint" aria-labelledby="uk-companies-house">
     <div class="ed-wrap">
