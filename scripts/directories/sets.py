@@ -81,7 +81,11 @@ if want("nursing_homes"):
     def own(o):
         a, b = o.split(" - ", 1)
         return {"For profit": "For profit", "Non profit": "Nonprofit", "Government": "Government"}[a] + ", " + b.lower().replace("limited liability company", "LLC")
-    rows = [[nice(h["Provider Name"]), addr(h["Provider Address"]), place(h["City/Town"]), h["State"], zip5(h["ZIP Code"]), place(h["County/Parish"]), phone(h["Telephone Number"]), num(h["Number of Certified Beds"]), num(h["Average Number of Residents per Day"]), own(h["Ownership Type"]), nice(h["Chain Name"]), num(h["Number of Facilities in Chain"]), h["CMS Certification Number (CCN)"]] for h in rd("nursing.csv")]
+    # CMS files some chains under the name of a person or a family. Only organizations are published.
+    # The names stand in private_chains.txt in the folder with the raw files, one per line and not in this repo.
+    PRIVATE = set(open(os.path.join(RAW, "private_chains.txt"), encoding="utf-8").read().splitlines())
+    chain = lambda x: "Group under a private name" if x in PRIVATE else x
+    rows = [[nice(h["Provider Name"]), addr(h["Provider Address"]), place(h["City/Town"]), h["State"], zip5(h["ZIP Code"]), place(h["County/Parish"]), phone(h["Telephone Number"]), num(h["Number of Certified Beds"]), num(h["Average Number of Residents per Day"]), own(h["Ownership Type"]), chain(nice(h["Chain Name"])), num(h["Number of Facilities in Chain"]), h["CMS Certification Number (CCN)"]] for h in rd("nursing.csv")]
     rows.sort(key=lambda r: (-(r[7] or 0), r[0]))
     check("nh", rows, lambda r: r[12])
     B = lambda rs: sum(r[7] or 0 for r in rs); R = lambda rs: sum(r[8] or 0 for r in rs if r[7])

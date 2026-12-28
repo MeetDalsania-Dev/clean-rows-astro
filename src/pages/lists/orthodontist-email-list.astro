@@ -9,7 +9,18 @@ import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["Can you separate independent orthodontists from group offices?", "Yes. Tell us that you want the two apart. We mark the type of practice in each row and add regional and purchasing leaders for the groups if you ask for them."],
+  [
+    "Can you separate independent orthodontists from group offices?",
+    "Yes. Tell us that you want the two apart. We mark the type of practice in each row and add regional and purchasing leaders for the groups if you ask for them.",
+  ],
+  [
+    "How many orthodontists are there?",
+    "13,778 people hold an orthodontic code in the national register of December 2026. That is one in twenty of all dentists in the register. The number of active ones is lower.",
+  ],
+  [
+    "What is the difference between an orthodontist and a dentist?",
+    "An orthodontist is a dentist with further training in moving teeth. Dentists refer patients to them. Many general dentists offer aligners as well, so tell us if you want them.",
+  ],
   [
     "What is an orthodontist email list?",
     "An orthodontist email list is a file of orthodontists, practice owners, office managers and treatment coordinators with names, exact titles, verified work emails and practice details. Appliance, software and financing companies use it for outreach. Clean Rows builds each list fresh to the roles and practice types you choose.",
@@ -17,22 +28,7 @@ const faqs: [string, string][] = [
   [
     "Can I include treatment coordinators?",
     "Yes. Ask for treatment coordinators as a separate role. Each person is a separate row with their own title.",
-  ],
-  [
-    "Do you include general dentists who offer aligners?",
-    "Not by default. They are left out unless you ask. The dentists email list covers general dentists.",
-  ],
-  [
-    "Can I target orthodontic groups only?",
-    "Yes. Name groups or dental service organizations as the practice type and ask for regional leads and office managers.",
-  ],
-  [
-    "How much does an orthodontist email list cost?",
-    "10,000 orthodontist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
-  ],
-  [
-    "Can I get a free sample first?",
-    "Yes. Send the roles, practice types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
+
   ],
 ];
 
@@ -110,7 +106,7 @@ const crumb = hubCrumb("/lists/orthodontist-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -149,7 +145,7 @@ const crumb = hubCrumb("/lists/orthodontist-email-list");
           <tbody>
             <tr><th scope="row">Orthodontist, Owner</th><td data-label="Who it usually is">Owns the practice and chooses appliances and vendors</td><td data-label="Include when">You sell to independent practices</td></tr>
             <tr><th scope="row">Associate Orthodontist</th><td data-label="Who it usually is">Treats patients and influences clinical choices</td><td data-label="Include when">You sell clinical products or education</td></tr>
-            <tr><th scope="row">Office Manager, Practice Administrator</th><td data-label="Who it usually is">Runs scheduling, billing, ordering and staff</td><td data-label="Include when">You sell software, supplies or services</td></tr>
+            <tr><th scope="row">Office Manager, Practice Administrator</th><td data-label="Who it usually is">Handles bookings, wires, stock and payments</td><td data-label="Include when">You sell supplies, billing or booking tools</td></tr>
             <tr><th scope="row">Treatment Coordinator</th><td data-label="Who it usually is">Presents treatment plans and payment options to families</td><td data-label="Include when">You sell aligners, financing or case acceptance tools</td></tr>
             <tr><th scope="row">Regional Director</th><td data-label="Who it usually is">Oversees several practices in an orthodontic group</td><td data-label="Include when">You sell to multi location groups</td></tr>
           </tbody>
@@ -159,14 +155,25 @@ const crumb = hubCrumb("/lists/orthodontist-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="ort-practice">
+  <TableSection
+    id="ort-official"
+    kicker={"STATE BY STATE"}
+    heading={"How many dentists stand behind each orthodontist?"}
+    intro={"Orthodontists live from referrals. The number of dentists for each orthodontist shows how hard they compete for new patients and how open they are to marketing offers."}
+    columns={["State", "Orthodontists", "All dentists", "Dentists for each orthodontist"]}
+    rows={[["Illinois", "477", "11,471", "24"], ["Florida", "776", "16,816", "22"], ["California", "1,898", "39,769", "21"], ["Massachusetts", "443", "8,663", "20"], ["New York", "981", "18,101", "18"], ["New Jersey", "500", "8,816", "18"], ["Texas", "1,197", "21,109", "18"], ["Pennsylvania", "579", "10,123", "17"]]}
+    close={["Source: [National Provider Identifier file, December 2026](https://download.cms.gov/nppes/NPI_Files.html), our calculation. 13,778 orthodontists and 275,183 dentists of all kinds in the whole country. The register keeps people who have retired, so both numbers are too high for active practices.", "What to do with it: offer marketing and referral tools where the last number is low, such as Pennsylvania and Texas. Offer aligners and scanners where it is high, because each orthodontist there has more dentists who refer. For the number of dental companies by size see the [dental clinics page](/lists/dental-clinics-email-list)."]}
+    tint
+  />
+
+  <section class="ed-section" aria-labelledby="ort-practice">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">BY PRACTICE TYPE</p>
           <h2 id="ort-practice">Orthodontist lists by practice type</h2>
         </div>
-        <p>Name the practice types you want in your brief.</p>
+        <p>Ownership decides who may change a supplier.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="ort-practice-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Orthodontist lists by practice type" aria-describedby="ort-practice-hint" tabindex="0">
@@ -191,20 +198,20 @@ const crumb = hubCrumb("/lists/orthodontist-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="ort-count">
+  <section class="ed-section ed-tint" aria-labelledby="ort-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
         <h2 id="ort-count">How many orthodontist contacts can you get?</h2>
       </div>
       <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, practice types and locations you set. Treatment coordinators and regional leads return fewer rows than orthodontists. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+        <p>The national register has 13,778 orthodontists. California has 1,898, Texas 1,197 and New York 981. The labor bureau counts 7,100 jobs, so expect fewer active practices than register entries.</p>
+        <p>General dentists with aligners are a much larger group. They are a separate order, because their message is different.</p>
       </div>
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="ort-for">
+  <section class="ed-section" aria-labelledby="ort-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -217,14 +224,14 @@ const crumb = hubCrumb("/lists/orthodontist-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="ort-filters">
+  <section class="ed-section ed-tint" aria-labelledby="ort-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="ort-filters">Orthodontist filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Independent or group is the first question. The <a class="ed-inline" href="/calculator">calculator</a> helps with the second one, the volume.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Orthodontist filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -237,38 +244,39 @@ const crumb = hubCrumb("/lists/orthodontist-email-list");
           <tbody>
             <tr><th scope="row">Role</th><td data-label="What you can set">Orthodontist, owner, office manager, treatment coordinator or regional lead</td></tr>
             <tr><th scope="row">Practice type</th><td data-label="What you can set">Independent, group, dental service organization, combined or university clinic</td></tr>
-            <tr><th scope="row">Practice size</th><td data-label="What you can set">Number of locations or employee band</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What you can set">The locations of the practices you want</td></tr>
-            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Your clients, current customers or any practices to leave out</td></tr>
+            <tr><th scope="row">Practice size</th><td data-label="What you can set">One chair, one office or many offices</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">States or the cities your sales team visits</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Offices that use your brackets or belong to a named group</td></tr>
           </tbody>
         </table>
       </div>
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="ort-standard">
+  <section class="ed-section" aria-labelledby="ort-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">THE SAME IN EVERY ORDER</p>
-        <h2 id="ort-standard">What stays the same in every orthodontist list</h2>
+        <p class="ed-kicker">THE ROW</p>
+        <h2 id="ort-standard">What each orthodontic contact tells you</h2>
       </div>
       <div>
-        <p><strong>In each row:</strong> name, exact title, practice or group, verified work email and the company phone where one is listed. A mobile is added where one is found and it is marked. Patient data, license numbers and NPI numbers are not fields. See <a class="ed-inline" href="/whats-in-the-file">every field in the file</a>.</p>
-        <p><strong>How it is built:</strong> researched to your brief after you order. Every business email is verified and every list passes a final quality check against your brief before delivery. See <a class="ed-inline" href="/services/custom-lists">how we build a list</a>.</p>
-        <p><strong>Why not a prebuilt file:</strong> it may not say which practices belong to a dental group. See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-        <p><strong>Data and removal:</strong> business contacts only, with no personal emails. We remove anyone who asks. See <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+        <p><strong>Person:</strong> orthodontist, office manager or treatment coordinator with name, title and work email. A mobile is added where found</p>
+        <p><strong>Practice:</strong> name, website, phone, staff band and city. A dental group is marked. All fields are in the <a class="ed-inline" href="/whats-in-the-file">column guide</a></p>
+        <p><strong>Research:</strong> researched to your brief after you order. Every business email is verified before delivery. See <a class="ed-inline" href="/services/custom-lists">custom lists</a></p>
+        <p><strong>Ready files:</strong> they may hide that a practice belongs to a group. Compare <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a></p>
+        <p><strong>Never included:</strong> patients, photos of teeth, license numbers and personal emails. See <a class="ed-inline" href="/data-sources">data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">the law on buying lists</a></p>
       </div>
     </div>
   </section>
 
-  <section class="ed-section" id="packages" aria-labelledby="ort-pricing">
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="ort-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
           <h2 id="ort-pricing">Orthodontist email list pricing</h2>
         </div>
-        <p>10,000 orthodontist contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+        <p>Orthodontists with managers and coordinators fill 10,000 contacts for $199, paid once. One region fits into 1,000 for $25. 50,000 are $799 and more is quoted. A list that misses the agreed brief is rebuilt free or refunded. See the <a class="ed-inline" href="/pricing">pricing page</a>.</p>
       </div>
       <div class="ed-plan-cards" id="plan-options">
         {packageRows.map(([name, leads, price, rate, delivery]) => {
@@ -293,7 +301,7 @@ const crumb = hubCrumb("/lists/orthodontist-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="ort-buyers">
+  <section class="ed-section" aria-labelledby="ort-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -310,35 +318,35 @@ const crumb = hubCrumb("/lists/orthodontist-email-list");
             </tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Appliance and aligner companies</th><td data-label="How they use the list">Reach orthodontists who choose appliances.</td></tr>
-            <tr><th scope="row">Dental practice software companies</th><td data-label="How they use the list">Reach office managers about scheduling and billing. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
-            <tr><th scope="row">Patient financing companies</th><td data-label="How they use the list">Reach treatment coordinators who present payment plans.</td></tr>
-            <tr><th scope="row">Marketing agencies</th><td data-label="How they use the list">Reach owners who want more new patient starts. See <a class="ed-inline" href="/for/agencies">B2B lead lists for agencies</a>.</td></tr>
-            <tr><th scope="row">Dental staffing agencies</th><td data-label="How they use the list">Reach owners and office managers who hire. See <a class="ed-inline" href="/for/recruitment">B2B lead lists for recruiters</a>.</td></tr>
+            <tr><th scope="row">Aligner and bracket makers</th><td data-label="How they use the list">Reach the doctor who picks the system.</td></tr>
+            <tr><th scope="row">Scanner and 3D printer companies</th><td data-label="How they use the list">Reach owners who want to make aligners in house.</td></tr>
+            <tr><th scope="row">Patient financing firms</th><td data-label="How they use the list">Reach treatment coordinators who talk about monthly payments.</td></tr>
+            <tr><th scope="row">Marketing agencies</th><td data-label="How they use the list">Reach owners who want more first visits. See <a class="ed-inline" href="/for/agencies">lists for agencies</a>.</td></tr>
+            <tr><th scope="row">Practice software</th><td data-label="How they use the list">Reach office managers. See <a class="ed-inline" href="/for/saas">lists for SaaS</a>.</td></tr>
           </tbody>
         </table>
       </div>
       <h3 class="ed-subhead">How to get replies from orthodontists</h3>
       <ul class="ed-two-lists" role="list">
-        <li>Write before or after clinic hours.</li>
-        <li>Name one practice problem in the first line, such as case acceptance or no shows.</li>
-        <li>Keep it short enough to read on a phone.</li>
-        <li>Offer a sample or a short demo instead of claims.</li>
-        <li>Send one follow up at most.</li>
+        <li>Write in spring, before the summer rush of new starts.</li>
+        <li>Talk about chair time for each visit.</li>
+        <li>Give the coordinator a script and not a brochure.</li>
+        <li>Name the brackets or aligners you work with.</li>
+        <li>Ask group practices which supplier list applies.</li>
       </ul>
     </div>
   </section>
 
-  <FAQ title="Orthodontist email list FAQ" items={faqs} />
+  <FAQ tint title="Orthodontist email list FAQ" items={faqs} />
 
-  <section class="ed-section ed-tint" aria-labelledby="ort-close">
+  <section class="ed-section" aria-labelledby="ort-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="ort-close">Get an orthodontist list sample built to your brief</h2>
         </div>
-        <p>Send the roles, practice types and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Send independent or group, the roles and the states through the <a class="ed-inline" href="/free-sample">free sample form</a>. We build it within 24 hours. No card, no call and no signup.</p>
       </div>
       <p class="ed-note">Selling to groups with many offices? See the <a class="ed-inline" href="/lists/dental-clinics-email-list">dental group contacts list</a>. Selling to more dental practices? See the <a class="ed-inline" href="/lists/dentists-email-list">dentists email list</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

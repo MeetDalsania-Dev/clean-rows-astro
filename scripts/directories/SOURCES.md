@@ -13,6 +13,7 @@ Afterwards change CHECKED, CHECKED_ISO and the source dates in `src/data/directo
 | hospitals.csv | CMS dataset xubh-q36u | released 12 November 2026 |
 | costreport.csv | CMS Hospital Provider Cost Report | fiscal year 2024 |
 | nursing.csv | CMS dataset 4pq5-n9py | released 2 December 2026 |
+| private_chains.txt | our own list of chain names that are people or families, one per line, kept in Drive | 28 December 2026 |
 | pos_iqies.csv | CMS Provider of Services File, Internet Quality Improvement and Evaluation System | Q3 2026, processed 1 October 2026 |
 | homehealth.csv | CMS dataset 6jpm-sxkc | released 21 October 2026 |
 | hospice.csv | CMS dataset yc9t-dgbk | released 20 November 2026 |

@@ -9,7 +9,18 @@ import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["Do optometrists in chain stores buy equipment?", "Usually not. About 13 percent of optometrists work in retail, where the head office usually chooses frames and equipment for all stores. Ask for purchasing leaders at the chain if you want that market."],
+  [
+    "Do optometrists in chain stores buy equipment?",
+    "Usually not. About 13 percent of optometrists work in retail, where the head office usually chooses frames and equipment for all stores. Ask for purchasing leaders at the chain if you want that market.",
+  ],
+  [
+    "How many optometrists are there?",
+    "37,473 are on file with Medicare in December 2026 and 65,299 people have an optometry code in the national register. The Bureau of Labor Statistics counts 45,100 jobs in 2025.",
+  ],
+  [
+    "Do optometrists work with hospitals?",
+    "Hardly. 36,050 of 37,473 show no hospital tie in the Medicare file. So the practice address is the right one for almost everybody.",
+  ],
   [
     "What is an optometrist email list?",
     "It is a file of optometrists and the people who run their practices, with titles, practice names and verified work emails. Suppliers use it to reach the owner or optical buyer. Clean Rows builds it by practice model rather than from a stored file.",
@@ -21,18 +32,7 @@ const faqs: [string, string][] = [
   [
     "Are opticians included?",
     "Only when you ask for them. Opticians fit and sell glasses, so they suit frame and lens sellers. They come as a separate title rule in the same file.",
-  ],
-  [
-    "Does the list cover ophthalmologists?",
-    "No. Ophthalmologists are physicians and surgeons, so they have their own list. You can order both and keep them in separate files.",
-  ],
-  [
-    "How much does an optometrist email list cost?",
-    "You pay $199 for 10,000 contacts or $799 for 50,000, one time. Bigger orders are quoted. Nothing renews.",
-  ],
-  [
-    "Can I test it on independent practices first?",
-    "Yes. Ask for a free sample of independent owners in one area. You get it within 24 hours without a card or a call.",
+
   ],
 ];
 
@@ -110,50 +110,12 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
       chips: ["Verified emails", "Owners and associates apart"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
   />
 
-  <section class="ed-section" aria-labelledby="opt-fields">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">WHAT YOU GET</p>
-          <h2 id="opt-fields">What is in every optometrist contact list</h2>
-        </div>
-        <p>The title and practice name together tell you whether the person owns the practice or works in someone else’s store. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="opt-fields-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every optometrist contact list" aria-describedby="opt-fields-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Field</th>
-              <th scope="col">What it contains</th>
-              <th scope="col">Coverage notes</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Optometrist and Owner</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
-            <tr><th scope="row">Company</th><td data-label="What it contains">Practice, optical store or group name</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
-            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
-            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
-            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Not included: patient or prescription data, license numbers, NPI numbers, personal emails and tech stack data.</p>
-    </div>
-  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="opt-titles">
     <div class="ed-wrap">
@@ -187,6 +149,27 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
       <p class="ed-note">Eye surgeons are a different profession with different budgets. For them see the <a class="ed-inline" href="/lists/ophthalmologists-email-list">ophthalmologist email list</a>.</p>
     </div>
   </section>
+
+  <TableSection
+    id="opt-official"
+    kicker={"SMALL TOWNS"}
+    heading={"Where are optometrists the only eye doctors nearby?"}
+    intro={"Almost one in five optometrists who billed Medicare in 2024 worked outside a metro area. In three states it is nearly every second one."}
+    columns={["State", "Optometrists", "Outside metro areas", "Share"]}
+    rows={[["Oklahoma", "600", "289", "48 percent"], ["Iowa", "479", "227", "47 percent"], ["Kentucky", "553", "250", "45 percent"], ["Kansas", "491", "194", "40 percent"], ["Nebraska", "311", "124", "40 percent"], ["Arkansas", "384", "128", "33 percent"], ["Minnesota", "736", "227", "31 percent"], ["Wisconsin", "690", "198", "29 percent"]]}
+    close={["Source: [Medicare claims of 2024](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider), our calculation with the area code of the office. Optometrists who only sell glasses and do not bill Medicare are missing.", "What to do with it: offer imaging and disease checks where the share is high, because the next eye surgeon is far away. Offer frames and marketing in the cities, where stores compete. A route through Oklahoma and Kansas reaches many owners in one week."]}
+  />
+
+  <TableSection
+    id="opt-size"
+    kicker={"OWNERS"}
+    heading={"How large are optometry companies?"}
+    intro={"Four in five have fewer than ten employees. A few chains hold the large numbers."}
+    columns={["Employees", "Companies", "Locations"]}
+    rows={[["Fewer than 5", "8,755", "8,798"], ["5 to 9", "5,454", "5,595"], ["10 to 19", "2,875", "3,339"], ["20 to 99", "1,033", "2,471"], ["100 or more", "120", "2,298"]]}
+    close={["Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), offices of optometrists. Optical counters inside stores are counted with retail trade."]}
+    tint
+  />
 
   <section class="ed-section" aria-labelledby="opt-model">
     <div class="ed-wrap">
@@ -267,8 +250,8 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
         <h2 id="opt-count">How many optometrist contacts can you get?</h2>
       </div>
       <div>
-        <p>Owners are the smaller group and the one most sellers want. Adding associates, opticians and managers raises the count but changes who you are talking to. Solo practices sometimes publish only a front desk address; we leave those out unless we find a named work email.</p>
-        <p>Every list is built fresh to your ICP.</p>
+        <p>37,473 optometrists are on file with Medicare. 23,583 of them have no group or fewer than ten colleagues (<a class="ed-inline" href="https://data.cms.gov/provider-data/dataset/mj5m-pzi6">December 2026</a>). California has 3,737, Texas 3,098 and Florida 1,938.</p>
+        <p>Owners are the smaller group and the one most sellers want. Associates and opticians raise the count but change who you talk to.</p>
       </div>
     </div>
   </section>
@@ -294,7 +277,7 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="opt-filters">Optometrist filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Practice model first, then the state. The <a class="ed-inline" href="/calculator">calculator</a> shows the volume.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Optometrist filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -317,20 +300,19 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="opt-built">
+  <section class="ed-section" aria-labelledby="opt-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">HOW IT IS BUILT</p>
-        <h2 id="opt-built">How each optometrist email list is built</h2>
+        <p class="ed-kicker">THE FILE</p>
+        <h2 id="opt-standard">What an optometry row holds</h2>
       </div>
-      <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send practice models, roles, areas of focus, locations and practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we read practice websites, public directories and professional profiles to see who owns the practice.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks that owners are marked as owners and that eye surgeons have not slipped in.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
-      </ol>
+      <div>
+        <p><strong>Person:</strong> owner, associate, optician or manager with name, title, work email and LinkedIn link where one exists. A mobile is added where found</p>
+        <p><strong>Practice:</strong> name, website, phone, staff band and city. A store lease is noted if it is public. See the <a class="ed-inline" href="/whats-in-the-file">list of fields</a></p>
+        <p><strong>Research:</strong> researched to your brief after you order. Every business email is verified before delivery. The steps are under <a class="ed-inline" href="/services/custom-lists">custom lists</a></p>
+        <p><strong>Ready files:</strong> they put owners, store doctors and opticians into one column. Compare <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a></p>
+        <p><strong>Rules:</strong> no patients, no prescriptions and no personal emails. Everybody can ask to be removed, see <a class="ed-inline" href="/data-sources">data sources</a></p>
+      </div>
     </div>
   </section>
 
@@ -341,7 +323,7 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
           <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
           <h2 id="opt-pricing">Optometrist email list pricing</h2>
         </div>
-        <p>10,000 optometrist contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Owners and associates are the same price per row. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+        <p>Owners of independent practices across the country fit into 10,000 contacts for $199, paid once. One state is $25 for 1,000. 50,000 are $799 and more is quoted. We rebuild a list free or refund it if it misses the agreed brief. See the <a class="ed-inline" href="/pricing">pricing page</a>.</p>
       </div>
       <div class="ed-plan-cards" id="plan-options">
         {packageRows.map(([name, leads, price, rate, delivery]) => {
@@ -366,40 +348,7 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="opt-prebuilt">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">TWO WAYS TO BUY</p>
-          <h2 id="opt-prebuilt">Prebuilt optometrist database or a list built to your brief</h2>
-        </div>
-        <p>Most ready made optometry files are built from license rolls. Those show who can practice but not who owns the business.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="opt-prebuilt-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt optometrist database or a list built to your brief" aria-describedby="opt-prebuilt-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Question</th>
-              <th scope="col">Prebuilt list</th>
-              <th scope="col">Clean Rows list built to your ICP</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">When is the data gathered?</th><td data-label="Prebuilt list">Before you buy, on the seller’s own refresh schedule</td><td data-label="Clean Rows list built to your ICP">For your order, after you brief us</td></tr>
-            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
-            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
-            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Role, practice model, focus, size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
-            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Independent practices are bought by groups regularly and the owner may stay on as an employee. The title on an older file will not show that. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-    </div>
-  </section>
-
-  <section class="ed-section ed-tint" aria-labelledby="opt-buyers">
+  <section class="ed-section" aria-labelledby="opt-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -426,25 +375,12 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
       </div>
       <h3 class="ed-subhead">How to get replies from optometrists</h3>
       <ul class="ed-two-lists" role="list">
-        <li>Write to owners before the first exam or after the last one.</li>
-        <li>Say whether you work with independents. Many skip suppliers they see in chains.</li>
-        <li>Offer frame samples or a short demo at the practice.</li>
-        <li>Put the cost per exam or per pair in plain numbers.</li>
-        <li>Mention the area of focus the practice shows on its site.</li>
+        <li>Say whether you sell to chains. Many owners ask that first.</li>
+        <li>Bring frames to the practice instead of a catalog.</li>
+        <li>Give the margin for each pair.</li>
+        <li>Write before the first exam at 9:00.</li>
+        <li>Mention dry eye, children or contact lenses if the practice does.</li>
       </ul>
-    </div>
-  </section>
-
-  <section class="ed-section" aria-labelledby="opt-sources">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
-        <h2 id="opt-sources">Data sources and compliance</h2>
-      </div>
-      <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No patient data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
-        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
-      </div>
     </div>
   </section>
 
@@ -457,7 +393,7 @@ const crumb = hubCrumb("/lists/optometrists-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="opt-close">Get an optometrist list sample by practice model</h2>
         </div>
-        <p>Send the practice model, roles and area you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Send the practice model, the roles and the states through the <a class="ed-inline" href="/free-sample">free sample form</a>. The sample is there within 24 hours. No card, no call and no signup.</p>
       </div>
       <p class="ed-note">Selling to eye surgeons too? See the <a class="ed-inline" href="/lists/ophthalmologists-email-list">ophthalmologist email list</a>. For the column layout visit the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

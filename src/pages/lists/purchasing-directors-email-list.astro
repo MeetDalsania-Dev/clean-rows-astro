@@ -29,8 +29,8 @@ const faqs: [string, string][] = [
     "For 10,000 contacts you pay $199 and for 50,000 you pay $799, once. Bigger lists are quoted to the brief. No seat or renewal fees apply.",
   ],
   [
-    "Can I check the spend area on a sample?",
-    "Yes. Tell us what you supply and we build a free sample around it within 24 hours. There is nothing to sign and no card to enter.",
+    "How many purchasing managers are in the US?",
+    "BLS counted 88,300 purchasing manager jobs and 516,100 buyer and purchasing agent jobs in 2025. Manufacturing employed 23 percent of the managers. The median pay of purchasing managers was $148,080 in May 2025.",
   ],
 ];
 
@@ -108,7 +108,7 @@ const crumb = hubCrumb("/lists/purchasing-directors-email-list");
       chips: ["Verified emails", "By spend area"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -138,10 +138,10 @@ const crumb = hubCrumb("/lists/purchasing-directors-email-list");
             <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Director of Purchasing, Raw Materials</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
             <tr><th scope="row">Company</th><td data-label="What it contains">Company or organization name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Only where a public source lists one, marked per row</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found</td><td data-label="Coverage notes">Only where one is found, marked per row</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
             <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
@@ -252,15 +252,34 @@ const crumb = hubCrumb("/lists/purchasing-directors-email-list");
   </section>
 
   <section class="ed-section ed-tint" aria-labelledby="pur-count">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">STRAIGHT ANSWER</p>
-        <h2 id="pur-count">How many purchasing contacts can you get?</h2>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHERE BUYERS WORK</p>
+          <h2 id="pur-count">How many purchasing contacts can you get?</h2>
+        </div>
+        <p>Large companies have whole purchasing teams and small ones have none, so company size drives this list more than industry does. Asking for directors only gives one or two people per company. Adding category managers and senior buyers can multiply that, as long as their spend area fits. BLS puts numbers on it: there are about six buyers for every purchasing manager.</p>
       </div>
-      <div>
-        <p>Large companies have whole purchasing teams and small ones have none, so company size drives this list more than industry does. Asking for directors only gives one or two people per company. Adding category managers and senior buyers can multiply that, as long as their spend area fits.</p>
-        <p>Every list is built fresh to your ICP.</p>
+      <p class="ed-scroll-hint ed-hint-stack" id="pur-count-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many purchasing contacts can you get?" aria-describedby="pur-count-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Employer</th><th scope="col">Share of purchasing managers</th><th scope="col">Share of buyers and agents</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Manufacturing</th><td data-label="Share of purchasing managers">23 percent</td><td data-label="Share of buyers and agents">22 percent</td></tr>
+            <tr><th scope="row">Management of companies</th><td data-label="Share of purchasing managers">18 percent</td><td data-label="Share of buyers and agents">8 percent</td></tr>
+            <tr><th scope="row">Government</th><td data-label="Share of purchasing managers">12 percent</td><td data-label="Share of buyers and agents">13 percent</td></tr>
+            <tr><th scope="row">Wholesale trade</th><td data-label="Share of purchasing managers">11 percent</td><td data-label="Share of buyers and agents">14 percent</td></tr>
+            <tr><th scope="row">Professional, scientific and technical services</th><td data-label="Share of purchasing managers">8 percent</td><td data-label="Share of buyers and agents">8 percent</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="ed-note">Source: <a class="ed-inline" href="https://www.bls.gov/ooh/business-and-financial/purchasing-managers-buyers-and-purchasing-agents.htm">BLS purchasing managers, buyers and purchasing agents</a>, 2025, opened on 28 December 2026. BLS counted 88,300 purchasing manager jobs and 516,100 buyer and agent jobs. BLS counts jobs, not companies.</p>
+      <p class="ed-note">Companies: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html">Census Statistics of U.S. Businesses 2023</a> counted 21,685 companies with 500 or more staff in 2023. A separate purchasing director is common in that group.</p>
+      <p class="ed-note">What to do with it: head office purchasing at management companies buys for many plants, so write there for national contracts. Government buyers are one in eight, so public sector sellers should add agencies to the brief.</p>
     </div>
   </section>
 
@@ -285,7 +304,7 @@ const crumb = hubCrumb("/lists/purchasing-directors-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="pur-filters">Purchasing filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Name what you supply before the level. A category manager for packaging and a director of indirect spend buy from different suppliers. The <a class="ed-inline" href="/calculator">calculator</a> gives a first size per spend area.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Purchasing filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -315,12 +334,11 @@ const crumb = hubCrumb("/lists/purchasing-directors-email-list");
         <h2 id="pur-built">How each purchasing directors email list is built</h2>
       </div>
       <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send spend areas, levels, industries, company sizes, locations and companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we read titles and team pages to see which category each buyer handles.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person drops media buyers, home buyers and retail merchandise buyers unless you want them.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+        <li><span>01</span><div><p>Brief: you name the spend areas, levels, industries, company sizes and target accounts.</p></div></li>
+        <li><span>02</span><div><p>Research: after you order we match each buyer to the categories named in their own title or profile.</p></div></li>
+        <li><span>03</span><div><p>Checks: every business email is verified before delivery and supplier inboxes stay out.</p></div></li>
+        <li><span>04</span><div><p>Duplicates out: a director who buys for several sites appears once.</p></div></li>
+        <li><span>05</span><div><p>Delivery: a CSV or Google Sheet with the spend area on each row.</p></div></li>
       </ol>
     </div>
   </section>
@@ -381,7 +399,7 @@ const crumb = hubCrumb("/lists/purchasing-directors-email-list");
             <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
             <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
             <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Spend area, level, industry, company size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">Are the emails verified?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Every business email, before delivery</td></tr>
             <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
           </tbody>
         </table>
@@ -433,7 +451,7 @@ const crumb = hubCrumb("/lists/purchasing-directors-email-list");
         <h2 id="pur-sources">Data sources and compliance</h2>
       </div>
       <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No spend data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Rows hold purchasing and procurement staff at companies and public bodies. Supplier contracts and personal emails stay out and every business email is verified before delivery. Anyone who asks to be removed is removed. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
         <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
       </div>
     </div>
@@ -448,7 +466,7 @@ const crumb = hubCrumb("/lists/purchasing-directors-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="pur-close">Get a purchasing contact sample for your category</h2>
         </div>
-        <p>Send what you supply, the level and the industries you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Tell us what you supply on the <a class="ed-inline" href="/free-sample">free sample form</a>. Purchasing rows for that spend area come back within a day, free.</p>
       </div>
       <p class="ed-note">CPO can also mean chief product officer. For that job see the <a class="ed-inline" href="/lists/cpo-email-list">chief product officer contacts list</a>. Selling to operations leaders as well? See the <a class="ed-inline" href="/lists/coo-email-list">COO email list</a> or browse <a class="ed-inline" href="/lists/by-job-title">lists by job title</a>.</p>
     </div>

@@ -6312,6 +6312,7 @@ rolePages.push({
 rolePages.push({
   key: "healthcare",
   slug: "healthcare-email-list",
+  plain: true,
   meta: {
     title: "Healthcare Email List: 10,000 Contacts for $199 | Clean Rows",
     description:
@@ -6344,6 +6345,14 @@ rolePages.push({
     titleExample: "Practice Administrator",
     titleNote: "Every row, checked against your healthcare title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Owner, administrator, operations or purchasing leader"],
+      ["Organization", "", "Clinic, hospital, home care agency or facility with its domain"],
+      ["Verified business email", "", "At the organization, verified before delivery"],
+      ["Phones", "", "Main line and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn for person and organization, where they exist"],
+      ["Size, industry and location", "", "Staff band, care setting and city"],
+    ],
   },
   titleMap: {
     heading: "Which healthcare roles a healthcare email list can cover",
@@ -6358,11 +6367,11 @@ rolePages.push({
       ["Clinical Director, Medical Director", "Leads clinical standards and care programs", "You sell clinical programs or training"],
     ],
     closing:
-      "Tell us which rows you want and which care settings count. Clinicians can be added as a separate rule; see the physicians and nurses lists for those roles. An administrator list and a purchasing list can come from one order with two title rules. For doctors by specialty see the [doctors email list](/lists/physicians-email-list).",
+      "Owners decide in small practices, administrators in groups and purchasing in hospitals. Clinicians are a separate rule. For doctors by specialty see the [doctors email list](/lists/physicians-email-list).",
   },
   count: {
     heading: "How many healthcare contacts can you get?",
-    p1: "We do not sell a fixed file of healthcare contacts, so there is no standard size. Care setting and role change the count most: purchasing leaders at hospitals in a few areas return far fewer rows than all practice administrators at outpatient clinics across a large region.",
+    p1: "The sector has just over one million locations and 602,843 of its companies have fewer than twenty employees. The labor bureau counts 597,080 health services managers in all of them. So most small places have an owner and no manager with that title.",
     p2: COUNT_P2,
   },
   extra: {
@@ -6370,7 +6379,7 @@ rolePages.push({
     heading: "A healthcare email list for medical suppliers, health software and staffing companies",
     paragraphs: [
       "Medical supply and equipment companies use the list to reach purchasing leaders and practice owners. Health software and billing companies use it to reach administrators and operations leaders who run the systems every day.",
-      "Healthcare staffing firms, facility services companies and training providers use the same list to reach the leaders who hire and buy for care sites. The healthcare email list holds business contact data from public B2B sources only. It holds no patient data and we honor removal requests.",
+      "Healthcare staffing firms, facility services companies and training providers use the same list to reach the leaders who hire and buy for care sites. It holds no patient data and anyone can ask to be removed.",
       "Selling to the doctors inside these organizations? See the [physicians email list](/lists/physicians-email-list). Selling to nursing leaders? See the [nurses email list](/lists/nurses-email-list). Selling to one profession? See the [pharmacist](/lists/pharmacists-email-list), [physical therapist](/lists/physical-therapists-email-list), [nurse practitioners](/lists/nurse-practitioners-email-list) and [surgeons](/lists/surgeons-email-list) email lists. Compare sizes in the [packages section](#packages) or on our [pricing page](/pricing).",
       "Selling to surgery sites outside hospitals? See the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list).",
     ],
@@ -6388,12 +6397,12 @@ rolePages.push({
   },
   built: {
     heading: "How each healthcare list is built",
-    steps: builtSteps(["Brief", "You send the roles, care settings, organization sizes, locations and any organizations to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You name two or three care settings, the roles, the company size and the states. We tell you by email from sales@cleanrowsdata.com if two settings overlap."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Healthcare email list pricing",
-    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
+    lead: "Most buyers start with 10,000 contacts for $199 in one care setting. Several settings across the country fit into 50,000 for $799.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the healthcare email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a healthcare list",
@@ -6402,7 +6411,7 @@ rolePages.push({
     heading: "Prebuilt healthcare database or a list built to your brief",
     intro: "Healthcare contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every provider in a broad category. When your offer only suits one care setting or role, such as supply contracts for outpatient centers, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "Ready files for the whole sector look cheap for each row. You then pay with bounces and with people you cannot help. We ask for the settings first and research only those. The math is on the page [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a healthcare email list",
@@ -6414,23 +6423,21 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from healthcare leaders",
     tips: [
-      "Name the care setting and the problem in the first line.",
-      "Lead with staff time, supply costs or patient flow.",
-      "Write to purchasing about contracts and to administrators about daily work.",
-      "Keep it short and make one clear ask.",
-      "Try one follow up, then test further steps on your own healthcare contacts.",
+      "Write a different first line for each care setting.",
+      "Use the word they use: patient, resident or client.",
+      "Do not mention a law unless you can explain it.",
+      "Put the price range into the second email.",
+      "Test 200 rows of each setting before you scale.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get telemedicine or medical billing companies?", "Yes. Name the company type and the roles you want, such as founder, CEO or head of operations. We research companies that offer that service and leave clinics out."],
+    ["How big is the healthcare industry in the United States?", "The Census counts 706,082 companies with 22 million employees in health care and social assistance for 2023. 4,544 of them have 500 or more employees. Child care and social services are part of this number."],
+    ["Who are the decision makers in healthcare?", "In an office with fewer than twenty people the owner. In a group the administrator. In a hospital a committee with purchasing, finance and the department. Choose the size first and the title follows."],
     ["Can I get a case management director list?", "Yes. Ask for Director of Case Management or Care Management Director at hospitals and health plans. Add social work leaders if discharge planning matters to your product."],
     ["What is a healthcare email list?", "A healthcare email list is a file of practice owners, administrators and operations and purchasing leaders at care providers with names, titles, verified business emails and organization details. Medical suppliers, health software and staffing companies use it for outreach. Clean Rows builds each healthcare email list fresh to the roles and care settings you choose."],
     ["Which care settings can I choose?", "You can choose clinics, group practices, hospitals, home care, senior care or outpatient centers. We check each organization's own website for the settings you name. Free lists of [home health agencies](/directories/list-of-home-health-agencies) and [hospices](/directories/list-of-hospice-companies) show how many there are in each state. To reach young agencies look at [where the newest ones are](/blog/where-new-hospices-and-home-health-agencies-open)."],
-    ["Does the healthcare email list include patient data?", "No. The list holds business contact data from public B2B sources only, such as names, titles, work emails and organization details. It never includes patient data or personal emails."],
-    ["Do you verify medical licenses?", "No. We match each person by the title and organization they list in public sources. We do not check medical licenses or credentials."],
-    ["Can someone ask to be removed?", "Yes. We honor every removal request and leave that person out of future lists. Your outreach should also include a clear opt out."],
-    ["How much does a healthcare email list cost?", "10,000 contacts on your healthcare email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a healthcare email list sample built to your brief",
@@ -6449,6 +6456,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-hc-official", "kicker": "THE WHOLE SECTOR", "heading": "How many healthcare organizations are there in each care setting?", "intro": "706,082 companies work in health care and social assistance. Nobody sells to all of them. The table helps you to choose two or three settings.", "columns": ["Care setting", "Companies", "Locations", "Large companies, 500 or more"], "rows": [["Physician offices", "135,141", "204,617", "1,059"], ["Dental offices", "119,138", "135,665", "154"], ["Physical, occupational and speech therapy with audiology", "33,146", "52,058", "347"], ["Home health care", "29,240", "40,762", "767"], ["Outpatient care centers", "28,528", "61,958", "1,047"], ["Assisted living", "15,053", "20,884", "381"], ["Nursing homes", "10,890", "18,126", "581"], ["Medical laboratories", "4,315", "16,635", "194"], ["General hospitals", "2,513", "5,777", "1,134"]], "close": ["Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html). Mental health physicians are left out of the first row. Practices without employees are missing. A company active in two settings counts in both. The number of managers is from the [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=110000&occupation=119111&measure=01&areas=INDUSTRY,STATE,MSA).", "What to do with it: with a product for small offices take the first three rows and write to owners. With a contract for many sites take home care, nursing homes and hospitals and write to operations. A brief with one setting and one role always beats a list with everything."]},
     {"at": "afterTitles", "id": "role-hc-which", "kicker": "CHOOSE THE RIGHT LIST", "heading": "Which healthcare list do you need?", "intro": "Healthcare is too wide for one message. Start with the buyer you have in mind.", "columns": ["You want to reach", "Order this list"], "rows": [["Hospital chief executives and administrators", "[Hospital CEO email list](/lists/hospital-ceo-email-list)"], ["Executives across health systems and provider groups", "[Healthcare executives email list](/lists/healthcare-executives-email-list)"], ["Doctors in every specialty", "[Physicians email list](/lists/physicians-email-list)"], ["Managers who run a practice", "[Medical office managers email list](/lists/medical-office-managers-email-list)"], ["Purchasing teams at hospitals", "[Hospital procurement email list](/lists/hospital-procurement-email-list)"], ["A mix of settings in one file", "This page, with each setting labeled"]], "close": ["Case managers, billing companies, telehealth providers and home care agencies can be briefed here by name."]},
     {
       at: "afterTitles",
@@ -6530,10 +6538,7 @@ rolePages.push({
       ["Healthcare staffing firms", "Clinical and admin staffing", "Administrators and Department Directors", "Care setting and location"],
       ["Facility services and training providers", "Cleaning, maintenance or staff training", "Directors of Operations", "Organization size and location"],
     ],
-    notes: [
-      "The healthcare email list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
-      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
-    ],
+    notes: ["Two settings with one message work. Five settings with one message do not. Split the file by the setting column first.", "See [lead lists for SaaS](/for/saas) and [lists for recruiters](/for/recruitment) for examples."],
   },
   serviceSchema: serviceSchema(
     "Healthcare email list",
@@ -6554,6 +6559,7 @@ rolePages.push({
 rolePages.push({
   key: "chiropractors",
   slug: "chiropractors-email-list",
+  plain: true,
   meta: {
     title: "Chiropractor Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -6586,6 +6592,14 @@ rolePages.push({
     titleExample: "Clinic Owner",
     titleNote: "Every row, checked against your chiropractic title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Owner, associate or clinic manager, as the clinic shows it"],
+      ["Clinic", "", "The clinic name and its own website"],
+      ["Verified business email", "", "At the clinic domain where there is one, verified before delivery"],
+      ["Phones", "", "Front desk and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn for owner or clinic, if there is a profile"],
+      ["Size, industry and location", "", "Staff band and town, to separate one room from a chain"],
+    ],
   },
   titleMap: {
     heading: "Which chiropractic roles a chiropractor email list can cover",
@@ -6600,11 +6614,11 @@ rolePages.push({
       ["Chiropractic Marketing Lead", "Runs patient growth at larger clinics", "You sell marketing or patient communication tools"],
     ],
     closing:
-      "Tell us which rows you want and whether associate chiropractors count. We match each clinic by its own website. An owner list and a clinic manager list can come from one order with two title rules.",
+      "Nine of ten clinic companies have fewer than ten employees, so the owner reads the email. Add managers only for clinics with ten or more employees. Franchise clinics have a local owner and a brand, so tell us which one you want.",
   },
   count: {
     heading: "How many chiropractor contacts can you get?",
-    p1: "We do not sell a fixed file of chiropractors, so there is no standard size. Location and clinic size change the count most: multi clinic owners in a few cities return far fewer rows than all clinic owners across a large region.",
+    p1: "39,957 chiropractors are on file with Medicare and 24,112 of them show no group at all. California has 3,067, Florida 2,375 and Texas 1,984. Since owner and chiropractor are mostly one person, one row for each clinic is enough.",
     p2: COUNT_P2,
   },
   extra: {
@@ -6612,7 +6626,7 @@ rolePages.push({
     heading: "A chiropractor email list for clinic software, equipment and marketing companies",
     paragraphs: [
       "Clinic software and billing companies use the list to reach clinic owners and the managers who run the front office. Equipment and supplement companies use it to reach owners and chiropractors who choose the products they use with patients.",
-      "Marketing agencies, continuing education providers and practice coaches use the same list to reach owners who want to grow a clinic. It contains business contact data from public B2B sources only; removal requests are always honored.",
+      "Marketing agencies, continuing education providers and practice coaches use the same list to reach owners who want to grow a clinic. Massage studios without a chiropractor are left out.",
       "Selling to medical practices too? See the [physicians email list](/lists/physicians-email-list). Selling to the managers who run medical offices? See the [medical office managers email list](/lists/medical-office-managers-email-list). Selling to other care providers? See the [healthcare email list](/lists/healthcare-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
@@ -6629,12 +6643,12 @@ rolePages.push({
   },
   built: {
     heading: "How each chiropractor list is built",
-    steps: builtSteps(["Brief", "You send the roles, care focus, clinic sizes, locations and any clinics to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You choose owners, associates or managers, the clinic size and the states. Name franchises you want in or out in the brief to sales@cleanrowsdata.com."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Chiropractor email list pricing",
-    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "With $199 for 10,000 contacts you reach about a quarter of all clinics. 1,000 clinics in your region are $25.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the chiropractor email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a chiropractic list",
@@ -6643,7 +6657,7 @@ rolePages.push({
     heading: "Prebuilt chiropractor database or a list built to your brief",
     intro: "Chiropractic clinic contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every clinic in a broad region. When your offer only suits multi clinic groups or one care focus, a list built to your brief keeps every row relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
+    close: "Many clinics use a free mailbox or a booking tool as contact. Ready files copy it. We look for an address at the clinic domain and leave the row out if there is none. The page [data subscription or pay per list](/compare/b2b-data-subscriptions) helps you to compare the price with a yearly tool.",
   },
   useCases: {
     heading: "Who uses a chiropractor email list",
@@ -6655,23 +6669,23 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from chiropractors",
     tips: [
-      "Name the care focus or the clinic size in the first line.",
-      "Lead with patient visits, time saved or simpler billing.",
-      "Write to owners about the clinic and to managers about the front office.",
-      "Keep it short and make one clear ask.",
-      "Send one follow up first and test more with your own chiropractor contacts.",
+      "Write as you would write to a shop owner.",
+      "Say what it costs in the first email.",
+      "Name one problem: empty slots, insurance claims or reviews.",
+      "Call between 13:00 and 14:30, when many clinics pause.",
+      "Do not promise medical results.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get clinics that offer chiropractic and physical therapy?", "Yes. Ask for mixed clinics and we check that the clinic website lists both services. You can choose the owner, the clinic manager or one person from each side."],
+    ["How many chiropractors are there?", "The Bureau of Labor Statistics counts 61,700 jobs in 2025, with owners. It counts 39,630 employees in May 2025. The Census counts 38,983 clinic companies with staff in 2023."],
+    ["How much do chiropractors earn?", "The median pay of employed chiropractors was $79,200 in May 2025 ([source](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291011&measure=01&areas=INDUSTRY,STATE,MSA)). Budgets are therefore small. Offers with a monthly price below one lost patient visit a day are easier to accept."],
     ["Is a chiropractor mailing list the same as an email list?", "Sellers use both names, though a mailing list often means postal addresses. Ours is a file of business emails with clinic details and phone data. It is not made for post."],
     ["What is a chiropractor email list?", "A chiropractor email list is a file of clinic owners, chiropractors and clinic managers with names, titles, verified business emails and clinic details. Clinic software, equipment and marketing companies use it for outreach. Clean Rows builds each list fresh to the roles and locations you choose."],
     ["Can I target clinic owners only?", "Yes. Ask for clinic owners and we only include the owner at each clinic. Associate chiropractors and managers are left out unless you add them."],
     ["Can I filter by care focus?", "Yes. Choose family care, sports care, rehabilitation or wellness and we check each clinic's own website for that focus. Clinics that list several can be included or left out."],
-    ["Does the chiropractor email list include patient data?", "No. The chiropractor email list holds business contact data from public B2B sources only. It never includes patient data or personal emails. We do not verify licenses."],
-    ["How fresh is the data?", "Each chiropractor email list is researched when you order, not pulled from a stored file. Two verification tools check each email and a person reads the chiropractor email list before it ships."],
-    ["How much does a chiropractor email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
+
   ],
   closing: {
     heading: "Get a chiropractor email list sample built to your brief",
@@ -6690,6 +6704,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-chiro-rural", "kicker": "BY STATE", "heading": "Where are chiropractors in small towns?", "intro": "One in five chiropractors who billed Medicare in 2024 worked outside a metropolitan area. In Iowa it is almost one in two.", "columns": ["State", "Chiropractors", "Outside metro areas", "Share"], "rows": [["Iowa", "1,023", "485", "47 percent"], ["Kentucky", "449", "212", "47 percent"], ["Kansas", "641", "269", "42 percent"], ["Wisconsin", "1,303", "460", "35 percent"], ["Minnesota", "1,148", "402", "35 percent"], ["Ohio", "1,179", "364", "31 percent"], ["Michigan", "1,482", "365", "25 percent"], ["Texas", "1,467", "229", "16 percent"]], "close": ["Source: [Medicare claims of 2024](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider), our calculation with the area code of the office. Clinics that take only cash are missing.", "What to do with it: order the Midwest as one list for tables, X ray and supplies, because one route covers many small towns. For marketing services take metro areas in California, Florida and Texas, where clinics compete for the same patients."]},
+    {"at": "afterExtra", "id": "role-chiro-size", "kicker": "ONE OWNER, ONE CLINIC", "heading": "How large are chiropractic clinics?", "intro": "Almost every company has a single clinic. 38,983 companies run 39,913 of them.", "columns": ["Employees", "Companies"], "rows": [["Fewer than 5", "28,310"], ["5 to 9", "7,994"], ["10 to 19", "2,218"], ["20 to 99", "427"], ["All sizes", "38,983"]], "close": ["Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html). Larger size classes are few and partly hidden, so the last row is the official total. Chiropractors without employees are not in it. The Bureau of Labor Statistics says that 36 percent of all chiropractors work for themselves ([Outlook 2025](https://www.bls.gov/ooh/healthcare/chiropractors.htm))."]},
     {"at": "afterTitles", "id": "role-chiro-or-other", "kicker": "SIMILAR CLINICS", "heading": "Chiropractor or another hands on clinic: which list fits", "intro": "Treatment tables, billing tools and booking software fit several kinds of clinic. Compare them before you order one list.", "columns": ["Clinic", "What it treats", "Fits your offer when you sell"], "rows": [["Chiropractor", "Back, neck and joint problems, mostly by hand", "Adjusting tables, imaging and insurance billing"], ["[Physical therapist](/lists/physical-therapists-email-list)", "Recovery after injury or surgery", "Exercise equipment and rehab software"], ["[Massage therapist](/lists/massage-therapist-email-list)", "Muscle pain and stress", "Oils, tables and booking apps"], ["[Acupuncturist](/lists/acupuncturist-email-list)", "Pain and general health", "Needles, herbs and clinic supplies"], ["[Podiatrist](/lists/podiatrist-email-list)", "Feet and ankles", "Orthotics, lasers and foot care products"]], "close": ["Some clinics offer several of these under one roof. Tell us if a mixed clinic counts or if chiropractic must be its main service."]},
     {
       at: "afterTitles",
@@ -6733,10 +6749,7 @@ rolePages.push({
       ["Marketing agencies and practice coaches", "Patient growth and clinic coaching", "Clinic Owners", "Location and clinic size"],
       ["Continuing education providers", "Courses and seminars", "Chiropractors and Clinic Owners", "Care focus"],
     ],
-    notes: [
-      "The chiropractor email list holds business contact data from public B2B sources only. It never includes patient data or personal emails.",
-      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for agencies](/for/agencies).",
-    ],
+    notes: ["Clinics with a rehabilitation or sports focus are a small part: the register shows 1,769 and 2,099 people ([December 2026](https://download.cms.gov/nppes/NPI_Files.html)).", "Clinic software belongs to [SaaS lists](/for/saas). Agencies start at [lists for agencies](/for/agencies)."],
   },
   serviceSchema: serviceSchema(
     "Chiropractor email list",
@@ -6757,6 +6770,7 @@ rolePages.push({
 rolePages.push({
   key: "nurses",
   slug: "nurses-email-list",
+  plain: true,
   meta: {
     title: "Nurses Email List: RNs, NPs and Managers | Clean Rows",
     description:
@@ -6789,6 +6803,14 @@ rolePages.push({
     titleExample: "Director of Nursing",
     titleNote: "Every row, checked against your nursing title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "With the letters and the unit, where the nurse states them"],
+      ["Employer", "", "Hospital, clinic, agency or school with its domain"],
+      ["Verified business email", "", "At the employer, verified before delivery"],
+      ["Phones", "", "Main line or unit and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn for the nurse and the employer, where they exist"],
+      ["Size, industry and location", "", "Staff band, care setting and city"],
+    ],
   },
   titleMap: {
     heading: "Which nursing roles a nurses email list can cover",
@@ -6803,11 +6825,11 @@ rolePages.push({
       ["Home Health or Senior Care Nursing Director", "Leads nursing at home care or senior care providers", "You sell to home and senior care"],
     ],
     closing:
-      "Tell us which rows you want and which care settings count. Every contact is reached at a business email; we never include personal emails. A director list and a nurse practitioner list can come from one order with two title rules.",
+      "A director of nursing hires and a nurse manager runs the unit. Staff nurses join only if you ask, since few have a public email. Leaders and nurse practitioners can come from one order with two title rules.",
   },
   count: {
     heading: "How many nursing contacts can you get?",
-    p1: "We do not sell a fixed file of nurses, so there is no standard size. Business emails are found for fewer clinical staff than for managers, so role and care setting change the count most. Directors of nursing in a few areas return far fewer rows than nurse managers across a large region.",
+    p1: "3.4 million registered nurses are employed, but few staff nurses have a public work email. Leaders do. The Medicare file lists 5,435 hospitals (November 2026), each with at least one nursing leader, plus more than 14,000 nursing homes with a director of nursing.",
     p2: COUNT_P2,
   },
   extra: {
@@ -6833,12 +6855,12 @@ rolePages.push({
   },
   built: {
     heading: "How each nurses list is built",
-    steps: builtSteps(["Brief", "You send the roles, care settings, specialties, organization sizes, locations and any organizations to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You choose leaders, staff or both, the care setting, the units and the states. Staffing firms can add their client list to sales@cleanrowsdata.com so that we leave those sites out."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Nurses email list pricing",
-    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. No seats, subscriptions or credits are involved.",
+    lead: "$199 for 10,000 nursing contacts, paid once. Nurse leaders of one state fit into 1,000 contacts for $25.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the nurses email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a nursing list",
@@ -6847,7 +6869,7 @@ rolePages.push({
     heading: "Prebuilt nurse database or a list built to your brief",
     intro: "Nursing contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every nurse in a broad category. When your offer only suits nursing leaders in one care setting, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "Files made from license rolls name millions of nurses with home addresses. That is the wrong way to reach people at work. We search for work emails at the employer. What a yearly platform costs instead is shown in [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a nurses email list",
@@ -6859,25 +6881,19 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from nursing leaders",
     tips: [
-      "Name the unit or care setting in the first line.",
-      "Lead with staff time, shift coverage or patient care.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Start with one follow up and test more on your own audience.",
+      "Say hello with the unit and not with dear nurse.",
+      "Write shortly after the shift change in the morning.",
+      "Show time saved for each shift.",
+      "For jobs name the pay range and the schedule.",
+      "Offer leaders a trial on one unit for one month.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get an RN email list?", "Yes. Ask for registered nurses and pick the care setting, such as hospitals or office based practices. We use work emails only, so nurses without a public work address are left out."],
-    ["Can I get nurse managers only?", "Yes. Name nurse manager and nursing supervisor as the only titles. Add the unit if it matters, such as emergency, surgery or intensive care."],
+    ["How many registered nurses are there?", "The Bureau of Labor Statistics counts 3,379,720 employees in May 2025 and expects about 180,800 openings a year until 2035 ([Outlook](https://www.bls.gov/ooh/healthcare/registered-nurses.htm)). 59 percent of the jobs are in hospitals."],
+    ["Who hires nurses at a hospital?", "The nurse manager of the unit chooses and human resources signs. The chief nursing officer sets the number of posts. Staffing firms do best with the manager and one copy to human resources."],
     ["What is a nurses email list?", "A nurses email list is a file of nurse managers, directors of nursing, nurse practitioners and charge nurses with names, titles, verified business emails and employer details. Healthcare staffing, education and software companies use it for outreach. Clean Rows builds each nurses email list fresh to the roles and care settings you choose."],
-    ["Do you include nurse practitioners?", "Yes. Ask for nurse practitioners and we include people who list that title at a clinic, hospital or practice. You can order them alone or with nursing leaders, using two title rules in one order."],
-    ["Do you include personal emails?", "No. Every contact is reached at a business email from public B2B sources. We never include personal emails, so some clinical staff without a public business email are not on the list."],
-    ["Can I filter by specialty?", "Yes, where people name it in their title, such as ICU, pediatrics or [oncology](/lists/oncologists-email-list). You can also filter by care setting and organization size."],
-    ["Do you verify nursing licenses?", "No. We match each person by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
-    ["How much does a nurses email list cost?", "Your nurses email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Can I get a registered nurses email list for one specialty?", "Yes. Name the specialty you want, for example critical care. We then research registered nurses whose title or employer shows it. Each row keeps the specialty in the title where the source shows it."],
-    ["Is a registered nurses mailing list the same as an email list?", "No. We deliver work emails, not postal addresses. Each row has a verified business email plus the company HQ phone where one is listed. A mobile number is added where a public source lists one, marked per row."],
     ["Can I get a travel nurses email list?", "Yes, as a rule inside a nurses list. We keep only travel nurses with a verified business email, so the list is smaller than a registered nurse list. Many recruiters add directors of nursing to reach the people who hire."],
     ["Do you include certified nursing assistants?", "Yes, if you ask. Many nursing assistants have no public work email, so we keep only those we can verify. 10,000 contacts cost $199 for any mix of nursing roles."],
   ],
@@ -6898,21 +6914,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-nurse-official", "kicker": "EMPLOYERS", "heading": "Where do registered nurses work?", "intro": "More than half of all registered nurses work in general hospitals. The rest are spread over offices, homes and care centers and have other leaders.", "columns": ["Employer", "Registered nurses", "Leader to write to"], "rows": [["General hospitals", "1,902,960", "Chief nursing officer, nurse manager of the unit"], ["Physician offices", "232,420", "Practice administrator or lead nurse"], ["Home health agencies", "198,180", "Director of nursing or clinical manager"], ["Outpatient centers", "173,380", "Nurse manager or administrator"], ["Nursing homes", "142,270", "Director of nursing"]], "close": ["Source: [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291141&measure=01&areas=INDUSTRY,STATE,MSA), 3,379,720 employees. California has 338,940, Texas 271,380 and Florida 229,940. The last column is our reading. Nurse practitioners are counted elsewhere.", "What to do with it: to hire or to sell courses choose the employer row first. For equipment write to the leader and not to staff nurses, because only leaders order. Our [free list of nursing homes](/directories/list-of-nursing-homes) has 14,681 more places. For care homes see the [assisted living facilities email list](/lists/assisted-living-facilities-email-list) and for the top level the [chief nursing officer email list](/lists/chief-nursing-officer-email-list)."]},
     {"at": "afterTitles", "id": "role-nurse-letters", "kicker": "NURSE TITLES", "heading": "RN, LPN, NP and CRNA: what the letters mean for your list", "intro": "The letters after a name tell you what the nurse may do. They also tell you who can say yes.", "columns": ["Letters", "Job", "Ask for them when"], "rows": [["RN", "Registered nurse", "You hire nurses or sell courses, scrubs or apps for daily work"], ["LPN or LVN", "Licensed practical or vocational nurse", "You serve [nursing homes](/lists/nursing-homes-email-list) and home care"], ["NP", "[Nurse practitioner](/lists/nurse-practitioners-email-list)", "You need someone who diagnoses and prescribes"], ["CRNA", "Nurse anesthetist", "You sell to surgery teams. See the [anesthesiologists email list](/lists/anesthesiologists-email-list) too"], ["CNS", "Clinical nurse specialist", "You sell clinical products for one unit"], ["DON or CNO", "Director of nursing or chief nursing officer", "You need budget approval for a whole site"]], "close": ["If you are not sure, start with nurse managers. They know the daily problem and can take it to the director of nursing."]},
-    {
-      at: "afterTitles",
-      id: "role-nursing-setting",
-      kicker: "BY CARE SETTING",
-      heading: "Which nursing roles to ask for by care setting",
-      intro: "Match the role to the care setting, because the person who decides changes with it. Start from these rows and edit them to match your offer.",
-      columns: ["Care setting", "Roles to start with"],
-      rows: [
-        ["Hospitals", "Chief Nursing Officers, Directors of Nursing and Nurse Managers"],
-        ["Clinics and practices", "Nurse Practitioners and Nurse Managers"],
-        ["Home care and senior care", "Directors of Nursing"],
-      ],
-      close: ["For resident care directors see the [assisted living facilities email list](/lists/assisted-living-facilities-email-list). For the head of nursing see the [chief nursing officer email list](/lists/chief-nursing-officer-email-list)."],
-    },
     {
       at: "afterTitles",
       id: "rn-specialty",
@@ -6932,23 +6935,7 @@ rolePages.push({
         ["Dialysis and endocrinology nurses", "Dialysis centers and diabetes clinics", "Name the specialty in the brief"],
       ],
       close: ["We keep only rows with a verified business email. Staff nurses in some specialties list no public work email, so a specialty list can come out smaller than a general nurse list. Nurse leaders such as nurse managers and directors of nursing usually have one."],
-    },
-    {
-      at: "afterExtra",
-      id: "role-nursing-roles",
-      kicker: "BY ROLE",
-      heading: "Nurses email lists by role",
-      intro: "Clean Rows builds nurses email lists by role, including directors of nursing, nurse managers, nurse practitioners, charge nurses and nurse educators. We match each person by the title they list.",
-      subheading: "Nursing roles you can brief",
-      columns: ["Role", "What they do", "What to say in your brief"],
-      rows: [
-        ["Directors of nursing", "Lead nursing across a site", "The care settings that count"],
-        ["Nurse managers", "Run a unit and its staff", "The units or specialties you want"],
-        ["Nurse practitioners", "Treat patients, often with prescribing rights", "The practice types you want"],
-        ["Charge nurses", "Lead a shift on a unit", "Whether clinical nurse leads count"],
-        ["Nurse educators", "Train and onboard staff", "Whether clinical educators count"],
-      ],
-      close: ["People can hold more than one of these titles, so tell us how to treat them. You can add care setting, location and organization size to any role."],
+
     },
   ],
   extraSections: [
@@ -6972,10 +6959,7 @@ rolePages.push({
       ["Software and supply companies", "Unit tools, scheduling or supplies", "Nurse Managers", "Specialty and organization size"],
       ["Practice services firms", "Billing, marketing or practice support", "Nurse Practitioners", "Practice type and location"],
     ],
-    notes: [
-      "Every contact is reached at a business email from public B2B sources. The nurses email list holds no personal emails and no patient data.",
-      "See [B2B lead lists for recruiters](/for/recruitment) or [lead lists for SaaS sales teams](/for/saas).",
-    ],
+    notes: ["The register shows 11,747 school nurses and 9,500 home health nurses. They are groups of their own ([December 2026](https://download.cms.gov/nppes/NPI_Files.html)).", "Staffing firms start at [lists for recruiters](/for/recruitment) and software teams at [SaaS lists](/for/saas)."],
   },
   serviceSchema: serviceSchema(
     "Nurses email list",
@@ -11164,6 +11148,7 @@ rolePages.push({
 rolePages.push({
   key: "nurse-practitioners",
   slug: "nurse-practitioners-email-list",
+  plain: true,
   meta: {
     title: "Nurse Practitioners Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -11196,6 +11181,14 @@ rolePages.push({
     titleExample: "Family Nurse Practitioner",
     titleNote: "Every row, checked against your NP title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "With the focus, such as family or psychiatric, where the person states it"],
+      ["Clinic or hospital", "", "The employer or the practice the person owns"],
+      ["Verified business email", "", "At the employer, verified before delivery"],
+      ["Phones", "", "Clinic number and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn, which many in this young profession use"],
+      ["Size, industry and location", "", "Staff band and town, also useful for rural clinics"],
+    ],
   },
   titleMap: {
     heading: "Which nurse practitioner titles the list can cover",
@@ -11210,11 +11203,11 @@ rolePages.push({
       ["Lead Nurse Practitioner, NP Director", "Leads a group of NPs", "You sell to the person who chooses tools for the team"],
     ],
     closing:
-      "Tell us which focus areas count and whether NP leads should be included. Every contact is reached at a business email; we never include personal emails. NPs in different specialties can come from one order with several title rules. See also the [physician assistants email list](/lists/physician-assistants-email-list).",
+      "Lead nurse practitioners and directors of advanced practice are a small extra group. They choose tools for a whole team. See also the [physician assistants email list](/lists/physician-assistants-email-list).",
   },
   count: {
     heading: "How many nurse practitioner contacts can you get?",
-    p1: "We do not sell a fixed file of nurse practitioners, so there is no standard size. Specialty, practice type and location change the count most. Psychiatric NPs in a few areas return far fewer rows than family NPs across a large region.",
+    p1: "288,848 nurse practitioners are on file with Medicare. Florida has 24,267, Texas 22,772 and New York 16,649. The labor bureau counts 323,040 employees. The field is large, so the limit is your focus and not the number of people.",
     p2: COUNT_P2,
   },
   extra: {
@@ -11222,7 +11215,7 @@ rolePages.push({
     heading: "A nurse practitioners email list for pharma, device and practice services teams",
     paragraphs: [
       "Pharma and device teams use the list to reach NPs who prescribe or choose products in their specialty. Health software and practice services firms use it to reach NPs who run their own patient panels or lead a clinic.",
-      "Education and certification providers use it to reach NPs who need continuing education. It contains business contact data from public B2B sources only; removal requests are always honored.",
+      "Education and certification providers use it to reach NPs who need continuing education. Students and registered nurses are not mixed in.",
       "Selling to nursing leaders too? See the [nurses email list](/lists/nurses-email-list). Selling to doctors in primary care? See the [general practitioners email list](/lists/general-practitioners-email-list). Selling to heart care teams? See the [cardiologist email list](/lists/cardiologists-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
@@ -11239,12 +11232,12 @@ rolePages.push({
   },
   built: {
     heading: "How each nurse practitioners list is built",
-    steps: builtSteps(["Brief", "You send the focus areas, practice types, roles, organization sizes, locations and any organizations to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You choose the focus, the kind of employer, owners or staff and the states. The brief can be one email to sales@cleanrowsdata.com."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Nurse practitioners email list pricing",
-    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "This is one of the few clinical groups where 50,000 contacts for $799 make sense. A first test with one focus is $25 for 1,000.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the nurse practitioners email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a nurse practitioner list",
@@ -11253,7 +11246,7 @@ rolePages.push({
     heading: "Prebuilt NP database or a list built to your brief",
     intro: "Nurse practitioner contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every NP in a broad category. When your offer only suits NPs in one specialty or practice type, a list built to your brief keeps every row relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
+    close: "Nurse practitioners change jobs often in their first years and most of them are in these years. A ready file keeps the first employer. We research the present one for your order. If you want to compare with a tool for a team, read [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a nurse practitioners email list",
@@ -11265,28 +11258,26 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from nurse practitioners",
     tips: [
-      "Name their specialty or practice type in the first line.",
-      "Lead with patient time, workflow or outcomes.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Send one follow up first and test more with your own nurse practitioners contacts.",
+      "Address them as clinicians and not as assistants.",
+      "Check first if they can practice alone in the state.",
+      "Offer continuing education hours if you have them.",
+      "Keep the first email for the phone screen.",
+      "Ask who signs for new products in the clinic.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get an acute care or emergency nurse practitioner list?", "Yes. Name the specialty and choose hospitals as the setting. We match it to the title or the department shown in public sources."],
+    ["How many nurse practitioners are there?", "The Bureau of Labor Statistics counts 323,040 employed nurse practitioners in May 2025, 148,600 of them in physician offices and 73,610 in hospitals. The national register has 532,503 codes, because old numbers stay."],
+    ["How much do nurse practitioners earn?", "The median was $132,300 in May 2025 ([source](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291171&measure=01&areas=INDUSTRY,STATE,MSA)). Jobs for nurse practitioners, nurse anesthetists and midwives together are expected to grow by 36 percent until 2035 ([Outlook](https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm))."],
     ["Can I get women's health nurse practitioners?", "Yes. Brief women's health and add clinic types such as gynecology or family planning. It is a smaller group than family nurse practitioners, so keep the location wide."],
     ["Can nurse practitioners prescribe medicine?", "Yes, but the rules depend on the state. Some states let them practice without a doctor and others require an agreement with one. Check the state rules if your offer depends on prescribing."],
     ["What is a nurse practitioners email list?", "A nurse practitioners email list is a file of NPs with names, titles, verified business emails and employer details. Pharma, device, software and education companies use it for outreach. Clean Rows builds each list fresh to the specialties and practice types you choose."],
-    ["Can I filter by NP specialty?", "Yes, where the NP names it in their title, such as family, pediatric or psychiatric mental health. You can also filter by practice type and organization size."],
     ["Do you include NPs who own a practice?", "Yes. Ask for NP owners and we include people who list an owner or founder title at their practice. You can order them alone or with staff NPs in one order."],
-    ["Do you verify NP licenses?", "No. We match each nurse practitioner by the title and employer they list in public sources. For the nurse practitioners email list, we do not check licenses or credentials and we honor every removal request."],
-    ["Do you include personal emails?", "No. Each row carries a work email found in public B2B sources. We never include personal emails, so some nurse practitioners without a public business email are not on the list."],
-    ["How much does a nurse practitioners email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a nurse practitioners email list sample built to your brief",
-    body: "Send the NP focus areas, practice types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the focus, the employer type and the states. The free sample is delivered within 24 hours. You need no card, no call and no signup.",
     crossLink: "Want the people who hire nurse practitioners? See the [provider recruiters list](/lists/healthcare-recruiters-email-list). Many work in aesthetics, see the [email list of medical spas](/lists/med-spas-email-list). Selling to neonatal units? See the [neonatologists and NICU leaders list](/lists/neonatologists-email-list). Selling to nursing leaders too? See the [nurses email list](/lists/nurses-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Selling to homes for older adults? See the [assisted living facilities email list](/lists/assisted-living-facilities-email-list). Want the clinic instead of one doctor? See the [clinics email list](/lists/clinics-email-list). Selling to women’s health practices? See the [gynecologists email list](/lists/gynecologists-email-list).",
   },
   preview: {
@@ -11301,6 +11292,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-np-official", "kicker": "FOCUS", "heading": "Which kinds of nurse practitioners are there?", "intro": "Family care is the largest group by far. Psychiatry is second and growing fast: 17,450 of its numbers were issued since 2024.", "columns": ["Focus in the national register", "People", "Fits for"], "rows": [["Family", "242,400", "Primary care products, vaccines, tests"], ["Psychiatric and mental health", "61,476", "Telehealth, drugs, practice software"], ["Adult", "31,934", "Diabetes, heart, office tools"], ["Acute care", "27,769", "Hospital devices, critical care"], ["Pediatrics", "23,819", "Vaccines, products for children"], ["Women's health", "10,512", "Birth control, screening"], ["Newborn", "4,838", "Newborn intensive care"]], "close": ["Source: [National Provider Identifier file, December 2026](https://download.cms.gov/nppes/NPI_Files.html), 532,503 people with a nurse practitioner code. 98,542 name no focus. Some no longer work. The last column is our reading.", "What to do with it: do not order nurse practitioners in general. Pick one focus and one kind of employer. For psychiatry ask for owners too, because many run a practice from one room and decide alone."]},
+    {"at": "afterExtra", "id": "role-np-rural", "kicker": "CITY AND COUNTRY", "heading": "Where do nurse practitioners cover rural areas?", "intro": "In some states half of them work outside the metro areas and are often the only prescriber in town.", "columns": ["State", "Billed Medicare in 2024", "Outside metro areas"], "rows": [["Mississippi", "3,109", "50 percent"], ["Kentucky", "4,977", "38 percent"], ["Oklahoma", "2,375", "36 percent"], ["North Carolina", "7,224", "21 percent"], ["Tennessee", "7,480", "20 percent"], ["Ohio", "10,859", "16 percent"], ["Texas", "14,196", "9 percent"]], "close": ["Source: [Medicare claims of 2024](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider), our calculation with the area code of the office."]},
     {"at": "afterTitles", "id": "role-np-spec", "kicker": "NP LISTS BY SPECIALTY", "heading": "Nurse practitioner email lists by specialty", "intro": "Most nurse practitioners train for one patient group. Use that group as your first filter.", "columns": ["Specialty", "Where they work", "Often contacted about"], "rows": [["Family", "Primary care and walk in clinics", "Medicines, tests and practice tools"], ["Acute care and emergency", "Hospitals and emergency departments", "Devices, staffing or training"], ["Women's health", "Gynecology and family planning clinics", "Screening, contraception or patient education"], ["Pediatric", "Pediatric practices and school clinics", "Vaccines, nutrition or parent tools"], ["Psychiatric", "Mental health clinics and telehealth", "Telehealth tools, courses or new roles"]], "close": ["Selling to the doctors they work with? See the [physicians email list](/lists/physicians-email-list). Selling to the hospital leader for nursing? See the [CNO email list](/lists/chief-nursing-officer-email-list). Selling to therapists and counselors? See the [mental health professionals email list](/lists/mental-health-professionals-email-list).", "For doctors who treat children see the [pediatrician email list](/lists/pediatricians-email-list). For clinic managers see the [medical office managers email list](/lists/medical-office-managers-email-list)."]},
     {
       at: "afterTitles",
@@ -11342,10 +11335,7 @@ rolePages.push({
       ["Practice services firms", "Billing, marketing or practice support", "NP owners", "Practice type and location"],
       ["Education providers", "Continuing education and certification", "Staff NPs", "Focus area"],
     ],
-    notes: [
-      "Each row carries a work email found in public B2B sources. The list holds no personal emails and no patient data.",
-      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
-    ],
+    notes: ["About 122,000 of the people on file show no hospital tie. Start with them if your product is for an office.", "For open positions go to [lists for recruiters](/for/recruitment) and for software to [SaaS lists](/for/saas)."],
   },
   serviceSchema: serviceSchema(
     "Nurse practitioners email list",
@@ -11366,6 +11356,7 @@ rolePages.push({
 rolePages.push({
   key: "ophthalmologists",
   slug: "ophthalmologists-email-list",
+  plain: true,
   meta: {
     title: "Ophthalmologist Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -11398,6 +11389,14 @@ rolePages.push({
     titleExample: "Cataract and Refractive Surgeon",
     titleNote: "Every row, checked against your eye care title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "With retina, cornea or glaucoma where the doctor names it"],
+      ["Practice", "", "The eye clinic or surgery center with its own domain"],
+      ["Verified business email", "", "At the clinic address, verified before delivery"],
+      ["Phones", "", "Front desk number and a mobile where one turns up"],
+      ["Profile links", "", "LinkedIn for the doctor and the clinic, where available"],
+      ["Size, industry and location", "", "Number of staff and the town of the main clinic"],
+    ],
   },
   titleMap: {
     heading: "Which eye care titles an ophthalmologist email list can cover",
@@ -11412,11 +11411,11 @@ rolePages.push({
       ["Medical Director", "Leads clinical care at a practice or surgery center", "You sell to the person who sets clinical standards"],
     ],
     closing:
-      "Tell us which subspecialties count and whether owners and medical directors should be included. Every contact is reached at a business email; we never include personal emails. Surgeons and practice owners can come from one order with two title rules. For eye exams and optical stores see the [optometrist email list](/lists/optometrists-email-list).",
+      "Say if you sell to the surgeon, the owner or the person who runs the clinic. In a small eye practice this is often one couple. For eye exams and optical stores see the [optometrist email list](/lists/optometrists-email-list).",
   },
   count: {
     heading: "How many ophthalmologist contacts can you get?",
-    p1: "We do not sell a fixed file of ophthalmologists, so there is no standard size. Subspecialty and location change the count most. Glaucoma specialists in a few areas return far fewer rows than comprehensive ophthalmologists across a large region.",
+    p1: "Medicare lists 18,411 ophthalmologists, 2,518 of them in California. Almost half, 8,807, show no tie to a hospital. A typical one saw 512 Medicare patients in 2024, so short emails win.",
     p2: COUNT_P2,
   },
   extra: {
@@ -11441,12 +11440,12 @@ rolePages.push({
   },
   built: {
     heading: "How each ophthalmologist list is built",
-    steps: builtSteps(["Brief", "You send the subspecialties, roles, practice types, sizes, locations and any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You name the subspecialty, the size of the practice, the states and the chains to leave out. We confirm the brief by email from sales@cleanrowsdata.com."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Ophthalmologist email list pricing",
-    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
+    lead: "For $199 you get 10,000 contacts from eye clinics, paid once. A subspecialty fits into 1,000 contacts for $25.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the ophthalmologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order an ophthalmologist list",
@@ -11455,7 +11454,7 @@ rolePages.push({
     heading: "Prebuilt ophthalmologist database or a list built to your brief",
     intro: "Ophthalmologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every eye doctor in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "Eye practices are bought by larger groups every year and then change domain. An older file still shows the former name. We look at the clinic website after you order. For a yearly platform instead of a file read [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an ophthalmologist email list",
@@ -11467,27 +11466,26 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from ophthalmologists",
     tips: [
-      "Name their subspecialty in the first line.",
-      "Lead with surgical outcomes, chair time or practice revenue.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Try one follow up, then test further steps on your own ophthalmologist contacts.",
+      "Mention the number of cataract cases your tool is made for.",
+      "Send it on Friday. Operations are often early in the week.",
+      "Show a photo of the device in the exam room.",
+      "Explain who trains the technicians and how long it takes.",
+      "Ask if the practice owns its surgery center.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get a retina surgeons email list?", "Yes. Name retina as the only subspecialty and we research doctors whose practice lists it as their field. General ophthalmologists stay out unless you add them."],
+    ["What is the difference between an ophthalmologist and an optometrist?", "An ophthalmologist is a physician who operates. An optometrist examines eyes and prescribes glasses. They work in different businesses: the Census counted 18,237 optometrist firms in 2023, most of them with fewer than 20 employees."],
+    ["How many ophthalmologists are there?", "18,411 were on file with Medicare in December 2026. The Bureau of Labor Statistics counts 8,950 as employees in May 2025. The gap shows how many own their practice or a part of it."],
     ["Can I use an ophthalmologist list for direct mail?", "It is made for email and phone, not for post. Each row has the practice name and location but no street address. If you need postal mail, ask a mailing house for that step."],
     ["What is an ophthalmologist email list?", "An ophthalmologist email list is a file of eye doctors, practice owners and medical directors with names, titles, verified business emails and practice details. Device, pharma and practice services companies use it for outreach. Clean Rows builds each ophthalmologist email list fresh to the subspecialties and roles you choose."],
     ["Can I filter by subspecialty?", "Yes, where the doctor names it in their title or on the practice website, such as retina, glaucoma or cornea. You can add practice type, size and location."],
     ["Do you include optometrists?", "Only if you ask. Optometrists are a different profession, so we add them as a separate title rule and keep them apart from ophthalmologists in the file."],
-    ["Do you verify medical licenses?", "No. We match each ophthalmologist by the title and employer they list in public sources. We make no license or credential checks and remove anyone who asks."],
-    ["How fresh is the data?", "We research the ophthalmologist email list after you order instead of exporting an old file. Each address is verified twice and the ophthalmologist email list gets a human review before delivery."],
-    ["How much does an ophthalmologist email list cost?", "10,000 contacts on your ophthalmologist email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get an ophthalmologist email list sample built to your brief",
-    body: "Send the subspecialties, roles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the subspecialty, the practice size and the states. We answer with a free sample within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to surgeons in other specialties? See the [surgeons email list](/lists/surgeons-email-list). Selling to doctors in general? See the [physicians email list](/lists/physicians-email-list). Selling diabetes or hormone products? See the [endocrinologists email list](/lists/endocrinologists-email-list).",
   },
   preview: {
@@ -11502,6 +11500,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-oph-size", "kicker": "OWNERS ARE STILL COMMON", "heading": "How large are the practices of ophthalmologists?", "intro": "Eye doctors stayed independent longer than most. Four in ten work alone or in a group with fewer than ten clinicians, so the doctor who operates often signs the order too.", "columns": ["Clinicians in the group", "Ophthalmologists", "How a purchase is decided"], "rows": [["No group on record", "2,375", "The doctor decides alone"], ["2 to 9", "5,043", "Partners agree at lunch"], ["10 to 49", "4,176", "Managing partner with the administrator"], ["50 to 199", "1,774", "Regional group with a purchasing lead"], ["200 or more", "5,043", "University or health system, committee and contract"]], "close": ["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6), 18,411 ophthalmologists. The last column is our reading. A group owned by investors looks like a normal practice in this file, so ask us to check the owner.", "What to do with it: order the first three rows for lenses, lasers and practice software. That is 11,594 doctors who can say yes quickly. Leave the last row for a second campaign with the department administrator."]},
+    {"at": "afterExtra", "id": "role-oph-reg", "kicker": "SUBSPECIALTY", "heading": "How many ophthalmologists state a subspecialty?", "intro": "Few do in the national register. A list by subspecialty has to come from clinic websites.", "columns": ["Focus stated in the register", "Doctors", "Products that fit"], "rows": [["Retina", "1,614", "Injections, imaging, retina surgery"], ["Glaucoma", "479", "Stents, pressure drugs, visual field tests"], ["Eyelid and orbit surgery", "457", "Lasers, fillers, instruments"], ["Cornea", "370", "Grafts, dry eye treatment"], ["Children", "348", "Glasses, screening devices"]], "close": ["Source: [National Provider Identifier file, December 2026](https://download.cms.gov/nppes/NPI_Files.html). 26,270 people carry an ophthalmology code, some of them retired. The product column is our reading."]},
     {"at": "afterTitles", "id": "role-eye-doctor-type", "kicker": "EYE CARE JOBS", "heading": "Ophthalmologist, optometrist or optician: which list you need", "intro": "These three jobs sound alike and buy different things.", "columns": ["Job", "What they do", "Good fit for"], "rows": [["Ophthalmologist", "A medical doctor who treats eye disease and operates", "Surgical devices, lens implants and eye drugs"], ["[Optometrist](/lists/optometrists-email-list)", "Tests eyes and prescribes glasses or contact lenses", "Frames, contact lenses and exam equipment"], ["Optician", "Fits and sells the glasses", "Display, lab and store supplies"], ["Eye practice administrator", "Runs the business side of the practice", "Billing, software and patient finance"], ["[Surgery center director](/lists/ambulatory-surgery-centers-email-list)", "Runs the site where eye surgery takes place", "Surgical packs and room equipment"]], "close": ["Many practices employ ophthalmologists and optometrists together. Tell us which of the two you want from those practices."]},
     {
       at: "afterTitles",
@@ -11543,10 +11543,7 @@ rolePages.push({
       ["Practice software firms", "Scheduling, billing and records", "Practice Owners and Managing Partners", "Practice size"],
       ["Marketing agencies", "Patient acquisition", "Practice Owners", "Location and practice type"],
     ],
-    notes: [
-      "All emails are work addresses from public B2B sources. The ophthalmologist email list holds no personal emails and no patient data.",
-      "See [lead lists for SaaS sales teams](/for/saas) or the [medical device manufacturers email list](/lists/medical-device-manufacturers-email-list).",
-    ],
+    notes: ["An eye clinic employs many technicians. The labor bureau counts 71,010 of them and 38,900 work in physician offices ([Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=292057&measure=01&areas=INDUSTRY,STATE,MSA)). Training offers can go to the clinic manager.", "Device makers can compare the [medical device manufacturers list](/lists/medical-device-manufacturers-email-list). Software sellers start at [SaaS lists](/for/saas)."],
   },
   serviceSchema: serviceSchema(
     "Ophthalmologist email list",
@@ -11567,6 +11564,7 @@ rolePages.push({
 rolePages.push({
   key: "orthopedic-surgeons",
   slug: "orthopedic-surgeons-email-list",
+  plain: true,
   meta: {
     title: "Orthopedic Surgeons Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -11599,6 +11597,14 @@ rolePages.push({
     titleExample: "Orthopedic Spine Surgeon",
     titleNote: "Every row, checked against your orthopedic title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "As the surgeon uses it, with the subspecialty where it is stated"],
+      ["Practice or hospital", "", "The orthopedic group, the hospital or both, as you decide in the brief"],
+      ["Verified business email", "", "At the domain of the group or hospital, verified before delivery"],
+      ["Phones", "", "Office line for each row and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn for the surgeon and the employer, where they exist"],
+      ["Size, industry and location", "", "Staff band of the group and the city of the main office"],
+    ],
   },
   titleMap: {
     heading: "Which orthopedic titles the list can cover",
@@ -11613,11 +11619,11 @@ rolePages.push({
       ["Practice Owner, Medical Director", "Owns or leads an orthopedic practice", "You sell practice software, billing or imaging"],
     ],
     closing:
-      "Tell us which subspecialties count and whether owners and medical directors should be included. Every contact is reached at a business email; we never include personal emails. Surgeons in several subspecialties can come from one order with several title rules.",
+      "Say if you want the surgeon, the owner or the administrator of an orthopedic group. For joint replacement add the service line director of the hospital.",
   },
   count: {
     heading: "How many orthopedic surgeon contacts can you get?",
-    p1: "We do not sell a fixed file of orthopedic surgeons, so there is no standard size. Subspecialty and location change the count most. Hand surgeons in a few areas return far fewer rows than general orthopedic surgeons across a large region.",
+    p1: "Medicare has 23,616 orthopedic surgeons on file. 14,125 of them belong to groups of 200 clinicians or more and 2,536 have no group or fewer than ten colleagues. Subspecialty and group size decide how many remain for you.",
     p2: COUNT_P2,
   },
   extra: {
@@ -11625,7 +11631,7 @@ rolePages.push({
     heading: "An orthopedic surgeons email list for implant, device and practice services teams",
     paragraphs: [
       "Implant and device makers use the list to reach surgeons who choose the products they use in the operating room. Biologics and rehab companies use it to reach sports medicine and spine surgeons.",
-      "Practice software, imaging and billing firms use it to reach practice owners and medical directors. The orthopedic surgeons email list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Practice software, imaging and billing firms use it to reach practice owners and medical directors. Surgeons who only teach or have retired are left out, unless you want them.",
       "Selling to surgeons in every specialty? See the [surgeons email list](/lists/surgeons-email-list). Selling to the therapists who treat patients after surgery? See the [physical therapist email list](/lists/physical-therapists-email-list). Prices sit in the [package cards](#packages) below, with more detail on [pricing](/pricing).",
     ],
   },
@@ -11642,12 +11648,12 @@ rolePages.push({
   },
   built: {
     heading: "How each orthopedic surgeons list is built",
-    steps: builtSteps(["Brief", "You send the subspecialties, roles, practice types, sizes, locations and any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You send the subspecialties, the kind of employer, the states and the groups to leave out. A short email to sales@cleanrowsdata.com is enough."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Orthopedic surgeons email list pricing",
-    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. You avoid seat fees, subscriptions and credit packs.",
+    lead: "10,000 orthopedic contacts are $199, paid once. One subspecialty fits into the 1,000 contact package for $25.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the orthopedic surgeons email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order an orthopedic surgeon list",
@@ -11656,7 +11662,7 @@ rolePages.push({
     heading: "Prebuilt orthopedic database or a list built to your brief",
     intro: "Orthopedic surgeon contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every orthopedic surgeon in a broad category. When your offer only suits one subspecialty, a list built to your brief keeps every row relevant. Weighing a data platform instead? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "A ready file is fine for a mailing to every orthopedic office. It fails for implants, because the subspecialty is missing in two of three rows. A list built to your brief reads the profile of each surgeon. The costs of both ways are under [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an orthopedic surgeons email list",
@@ -11668,21 +11674,20 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from orthopedic surgeons",
     tips: [
-      "Name their subspecialty in the first line.",
-      "Lead with outcomes, operating room time or practice revenue.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "One follow up is a safe start; test more with your orthopedic surgeons audience.",
+      "Write about one joint and one operation.",
+      "Send the email on a clinic day. Many operate from early morning on the others.",
+      "Give the number of cases behind your claim.",
+      "Ask if the surgery center or the hospital is the better place for a trial.",
+      "Copy the practice administrator when money is the topic.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is an orthopedic surgeons email list?", "An orthopedic surgeons email list is a file of orthopedic surgeons, practice owners and medical directors with names, titles, verified business emails and practice details. Implant, device and practice services companies use it for outreach. Clean Rows builds each orthopedic surgeons email list fresh to the subspecialties and roles you choose."],
+    ["How many orthopedic surgeons are there?", "23,616 are on file with Medicare and 14,100 are counted as employees by the Bureau of Labor Statistics in May 2025. The difference is mostly owners and partners. The bureau also leaves out surgeons for children in this group."],
+    ["Do orthopedic surgeons own their practice?", "Many still do, but the trend goes to large groups. 7,325 of 23,616 belong to an organization with 1,000 or more clinicians. Ask for groups under 50 clinicians if you want owners."],
     ["Can I filter by subspecialty?", "Yes, where the surgeon names it in their title or on the practice website, such as spine, sports medicine or joint replacement. You can add practice type, size and location."],
     ["Do you include surgeons at surgery centers?", "Yes. Ask for surgeons who list an ambulatory surgery center as their employer or practice location and we include them. You can also add the center's administrator as a separate title rule."],
-    ["Do you verify medical licenses?", "No. We match each surgeon by the title and employer they list in public sources. No license or credential check is made; removal requests are always honored."],
-    ["How fresh is the data?", "Rows are gathered for your order, not copied from a database. Every business email passes two verification tools and a person reviews the orthopedic surgeons email list before delivery."],
-    ["How much does an orthopedic surgeons email list cost?", "An orthopedic surgeons email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get an orthopedic surgeons email list sample built to your brief",
@@ -11701,6 +11706,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-ort-sub", "kicker": "SUBSPECIALTY IN THE REGISTER", "heading": "How many orthopedic surgeons name a subspecialty?", "intro": "Two in three do not. If you sell to hand or spine surgeons, a register gives you only the part that filled in the form.", "columns": ["Focus in the national register", "Surgeons", "Typical product"], "rows": [["General orthopedic surgery", "25,018", "Implants, braces, imaging"], ["Sports medicine", "3,374", "Arthroscopy, biologics"], ["Hand surgery", "2,935", "Small implants, splints"], ["Spine surgery", "2,317", "Spinal implants, navigation"], ["Hip and knee replacement", "1,413", "Joints, robots, recovery programs"], ["Trauma", "908", "Plates, nails, external fixation"]], "close": ["Source: [National Provider Identifier file, December 2026](https://download.cms.gov/nppes/NPI_Files.html). 37,680 people carry an orthopedic code. Some have retired and others work outside surgery. The product column is our reading.", "What to do with it: tell us the operation and not only the title. We then read the profile and the website of the practice. A knee surgeon is easy to recognize there, even when the register says general."]},
+    {"at": "afterExtra", "id": "role-ort-hosp", "kicker": "WHERE THEY OPERATE", "heading": "At how many hospitals does an orthopedic surgeon work?", "intro": "One surgeon can open several operating rooms for you. It also means that several buyers have to agree.", "columns": ["Hospitals", "Orthopedic surgeons", "How to use it"], "rows": [["None on record", "2,205", "Office or surgery center, ask the owner"], ["One", "6,535", "One committee to win"], ["Two or three", "9,255", "Ask which hospital uses your kind of product first"], ["Four or more", "5,621", "A strong voice, start with a trial at one site"]], "close": ["Source: [CMS, facility affiliation file, December 2026](https://data.cms.gov/provider-data/dataset/27ea-46a8), matched with [the Doctors and Clinicians file](https://data.cms.gov/provider-data/dataset/mj5m-pzi6). An affiliation is based on Medicare claims.", "The [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291242&measure=01&areas=INDUSTRY,STATE,MSA) counts 14,100 employed orthopedic surgeons, 10,290 of them in physician offices."]},
     {
       at: "afterTitles",
       id: "role-ortho-sell",
@@ -11744,10 +11751,7 @@ rolePages.push({
       ["Practice software firms", "Scheduling, billing and imaging", "Practice Owners and Medical Directors", "Practice size"],
       ["Surgery center operators", "Operating room time", "Orthopedic Surgeons", "Location and practice type"],
     ],
-    notes: [
-      "Contacts come with business emails taken from public B2B sources. The orthopedic surgeons email list holds no personal emails and no patient data.",
-      "See [lead lists for SaaS sales teams](/for/saas) or the [surgery center email list by specialty](/lists/ambulatory-surgery-centers-email-list).",
-    ],
+    notes: ["A device company usually needs two contacts for each group: the surgeon who asks and the person who pays.", "Software for orthopedic groups has its own page for [SaaS teams](/for/saas). For other doctors take the [physicians email list](/lists/physicians-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Orthopedic surgeons email list",
@@ -11768,6 +11772,7 @@ rolePages.push({
 rolePages.push({
   key: "pharmacists",
   slug: "pharmacists-email-list",
+  plain: true,
   meta: {
     title: "Pharmacist Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -11800,6 +11805,14 @@ rolePages.push({
     titleExample: "Director of Pharmacy",
     titleNote: "Every row, checked against your pharmacy title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Owner, pharmacist in charge, clinical pharmacist or manager"],
+      ["Pharmacy or hospital", "", "Store name with number, hospital or specialty pharmacy"],
+      ["Verified business email", "", "At the employer, verified before delivery. A refill inbox is never used"],
+      ["Phones", "", "Store line and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn, found more often for clinical roles than for store staff"],
+      ["Size, industry and location", "", "Staff band and city, to tell one store from a chain"],
+    ],
   },
   titleMap: {
     heading: "Which pharmacy titles a pharmacists email list can cover",
@@ -11814,11 +11827,11 @@ rolePages.push({
       ["Consultant Pharmacist", "Advises care homes or clinics on medication", "You sell to long term care"],
     ],
     closing:
-      "Tell us which roles and pharmacy types count. Every pharmacist contact is reached at a business email; we never include personal emails. Owners and hospital pharmacy leaders can come from one order with two title rules. Only need the leaders? See the [pharmacy directors email list](/lists/pharmacy-directors-email-list).",
+      "Pharmacist in charge is a legal role and not a job title in every store. Ask for owners and managers if you want the person who orders. Only need the leaders? See the [pharmacy directors email list](/lists/pharmacy-directors-email-list).",
   },
   count: {
     heading: "How many pharmacist contacts can you get?",
-    p1: "We do not sell a fixed file of pharmacists, so there is no standard size. Business emails are found more often for owners and directors than for staff pharmacists at chain stores, so role and pharmacy type change the count most.",
+    p1: "332,109 pharmacists have a national provider number, but only a part shows a business email. Chain stores hide them behind a store number. Owners, hospital pharmacists and clinical roles are easier to find, so the title rule decides the size of your list.",
     p2: COUNT_P2,
   },
   extra: {
@@ -11844,12 +11857,12 @@ rolePages.push({
   },
   built: {
     heading: "How each pharmacist list is built",
-    steps: builtSteps(["Brief", "You send the roles, pharmacy types, sizes, locations and any pharmacies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You name the pharmacy type, the roles and the states. Tell sales@cleanrowsdata.com which chains or wholesalers to keep out."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Pharmacist email list pricing",
-    lead: "For the pharmacist email list, the 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
+    lead: "Owners in one region fit into 1,000 contacts for $25. A campaign for the country starts at 10,000 contacts for $199.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the pharmacist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a pharmacist list",
@@ -11858,7 +11871,7 @@ rolePages.push({
     heading: "Prebuilt pharmacist database or a list built to your brief",
     intro: "Pharmacist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every pharmacist in a broad category. When your offer only suits owners of independent pharmacies or hospital pharmacy leaders, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "License files name every pharmacist and no employer email. Ready files built from them look large and bring few answers. We begin with the store and look for the person who runs it. How that compares with a tool for a yearly fee is shown in [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a pharmacist email list",
@@ -11870,26 +11883,25 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from pharmacists",
     tips: [
-      "Name their pharmacy type in the first line.",
-      "Lead with time at the counter, margins or patient care.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Try one follow up, then test further steps on your own pharmacist contacts.",
+      "Write to owners on Tuesday or Wednesday before 9:00.",
+      "Talk about margin per prescription.",
+      "Mention the wholesaler contract, since it limits what they can buy.",
+      "For hospitals name the drug class.",
+      "Offer to call after closing time.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get a hospital pharmacist email list?", "Yes. Set the workplace to hospitals and choose staff, clinical or both. For the leaders who run the hospital pharmacy, ask for the pharmacy director title instead."],
+    ["How many pharmacists are there?", "The Bureau of Labor Statistics counts 321,970 employed pharmacists in May 2025. California has 34,030, Texas 24,700 and Florida 21,540. The median pay was $140,910."],
+    ["Who buys for an independent pharmacy?", "Mostly the owner, who is often the pharmacist in charge as well. 12,417 pharmacy companies have fewer than ten employees. There you talk to one person about stock, software and fixtures."],
     ["Can I get a pharmacies email list instead of pharmacists?", "Yes. We build one row per pharmacy with the owner or manager as the contact. That suits wholesalers and software sellers who need each store once."],
     ["What is a pharmacist email list?", "A pharmacist email list is a file of pharmacy owners, pharmacy managers and clinical pharmacists with names, titles, verified business emails and employer details. Pharmacy software, wholesale and pharma companies use it for outreach. Clean Rows builds each list fresh to the roles and pharmacy types you choose."],
     ["Can I target independent pharmacy owners only?", "Yes. Ask for owners and pharmacists in charge at independent pharmacies and we leave chains out. You can name chains to exclude in your brief."],
-    ["Do you verify pharmacist licenses?", "No. We match each pharmacist by the title and employer they list in public sources. For the pharmacist email list, we make no license or credential checks and remove anyone who asks."],
-    ["Do you include personal emails?", "No. All emails are work addresses from public B2B sources. We never include personal emails, so some staff pharmacists without a public business email are not on the list."],
-    ["How much does a pharmacist email list cost?", "10,000 contacts on your pharmacist email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a pharmacist email list sample built to your brief",
-    body: "Send the roles, pharmacy types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the pharmacy type, the roles and the states. The free sample takes at most 24 hours and asks for no card, no call and no signup.",
     crossLink: "Selling to prescribers? See the [physicians email list](/lists/physicians-email-list). Selling to pharma field teams? See the [pharmaceutical sales representatives email list](/lists/pharmaceutical-sales-reps-email-list). Selling to animal clinics? See the [veterinarians email list](/lists/veterinarians-email-list).",
   },
   preview: {
@@ -11904,6 +11916,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-pharm-size", "kicker": "INDEPENDENT OR CHAIN", "heading": "How many pharmacies are independent?", "intro": "The Census does not use the word independent. Company size gives a good idea. 186 large companies own more than half of all pharmacies. Another 16,372 companies have fewer than 20 employees.", "columns": ["Employees of the company", "Companies", "Pharmacies", "Who decides"], "rows": [["Fewer than 5", "6,582", "6,603", "The owner behind the counter"], ["5 to 9", "5,835", "5,891", "The owner"], ["10 to 19", "3,955", "4,145", "Owner or manager"], ["20 to 99", "1,707", "2,736", "Owner of a few stores"], ["100 to 499", "166", "814", "Head office of a regional chain"], ["500 or more", "186", "21,603", "Head office of a national chain or grocer"]], "close": ["Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), pharmacies and drug stores, 18,431 companies. Pharmacies inside supermarkets and big stores are partly counted in other industries. The last column is our reading.", "What to do with it: for shelving, wholesale and software order owners of companies with fewer than 20 employees. That is 16,372 companies. For chains do not write to the stores. Ask for category and purchasing roles at the head office."]},
+    {"at": "afterExtra", "id": "role-pharm-work", "kicker": "PLACES OF WORK", "heading": "Where do pharmacists work?", "intro": "Almost one in three works in a hospital. This group buys other things and answers from a work email more often.", "columns": ["Employer", "Pharmacists"], "rows": [["Pharmacies and drug stores", "121,990"], ["Hospitals", "95,760"], ["General merchandise stores", "20,690"], ["Food stores", "19,700"], ["Physician offices", "8,560"]], "close": ["Source: [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291051&measure=01&areas=INDUSTRY,STATE,MSA), 321,970 employees. Owners without a salary are not included."]},
     {"at": "afterTitles", "id": "role-pharmacist-or-director", "kicker": "WHO SIGNS", "heading": "Pharmacist, pharmacy director or buyer: who to ask for", "intro": "A pharmacist fills and checks prescriptions. The person who buys for the pharmacy may be someone else.", "columns": ["Person", "Where they work", "What they buy or influence"], "rows": [["Staff pharmacist", "Community pharmacies and hospitals", "Courses, reference tools and new jobs"], ["Pharmacy owner", "Independent pharmacies", "Wholesale supply, software and store fittings"], ["[Pharmacy director](/lists/pharmacy-directors-email-list)", "Hospitals and health systems", "Automation, drug contracts and staffing"], ["Pharmacy buyer", "Hospitals and larger groups", "Daily drug and supply orders. See also the [hospital procurement email list](/lists/hospital-procurement-email-list)"], ["Pharmacist in industry", "Drug makers and health plans", "Research and safety work. See the [pharmaceutical industry email list](/lists/pharmaceutical-industry-email-list)"]], "close": ["If your price needs budget approval, leave staff pharmacists out and start with owners or directors."]},
     {
       at: "afterTitles",
@@ -11945,10 +11959,7 @@ rolePages.push({
       ["Hospital suppliers", "Hospital pharmacy products", "Directors of Pharmacy", "Health system size"],
       ["Pharma and education companies", "Clinical education", "Clinical and Specialty Pharmacists", "Pharmacy type"],
     ],
-    notes: [
-      "All emails are work addresses from public B2B sources. The list holds no personal emails and no patient data.",
-      "See [lead lists for SaaS sales teams](/for/saas) or the [healthcare email list](/lists/healthcare-email-list).",
-    ],
+    notes: ["Specialists are few: the register shows 2,162 pharmacists for oncology, 1,045 for psychiatry and 845 for critical care ([December 2026](https://download.cms.gov/nppes/NPI_Files.html)).", "For health software read [lists for SaaS](/for/saas). For more roles in care take the [healthcare email list](/lists/healthcare-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Pharmacist email list",
@@ -11969,6 +11980,7 @@ rolePages.push({
 rolePages.push({
   key: "plastic-surgeons",
   slug: "plastic-surgeons-email-list",
+  plain: true,
   meta: {
     title: "Plastic Surgeons Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -12001,6 +12013,14 @@ rolePages.push({
     titleExample: "Board Certified Plastic Surgeon",
     titleNote: "Every row, checked against your plastic surgery title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Plastic surgeon, facial plastic surgeon or owner, as the clinic shows it"],
+      ["Practice", "", "Clinic name with website, where you see the services"],
+      ["Verified business email", "", "At the clinic, verified before delivery. Booking addresses are avoided"],
+      ["Phones", "", "The consultation line and a mobile if one is public"],
+      ["Profile links", "", "LinkedIn, where the surgeon or the clinic has one"],
+      ["Size, industry and location", "", "Staff band and city of the clinic"],
+    ],
   },
   titleMap: {
     heading: "Which titles a plastic surgeons email list can cover",
@@ -12015,11 +12035,11 @@ rolePages.push({
       ["Medical Director, Med Spa", "Leads clinical care at a med spa", "You sell injectables, lasers or med spa tools"],
     ],
     closing:
-      "Tell us which focus areas count and whether med spa medical directors should be included. Every plastic surgeons contact is reached at a business email; we never include personal emails. Surgeons and practice owners can come from one order with two title rules.",
+      "Write cosmetic, reconstructive or both into the brief. If med spas count, say so. Their medical director is often a physician from another field and gets a label.",
   },
   count: {
     heading: "How many plastic surgeon contacts can you get?",
-    p1: "We do not sell a fixed file of plastic surgeons, so there is no standard size. Focus and location change the count most. Facial plastic surgeons in a few areas return far fewer rows than plastic surgeons across a large region.",
+    p1: "4,779 plastic surgeons bill Medicare and 6,373 are in the national register. California has 580, New York 417 and Texas 411 in the first file. The field is small. With facial surgeons and med spa directors the list grows.",
     p2: COUNT_P2,
   },
   extra: {
@@ -12027,7 +12047,7 @@ rolePages.push({
     heading: "A plastic surgeons email list for aesthetic device, software and marketing teams",
     paragraphs: [
       "Aesthetic device and implant makers use the list to reach surgeons who choose products. Marketing agencies and patient financing firms use it to reach practice owners who want more consultations.",
-      "Practice software companies use it to reach owners and practice managers. The plastic surgeons email list contains business contact data from public B2B sources only; removal requests are always honored.",
+      "Practice software companies use it to reach owners and practice managers. Clinics abroad are left out.",
       "Selling to surgeons in every specialty? See the [surgeons email list](/lists/surgeons-email-list). Selling to surgery centers? See the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list). Selling to ENT facial surgeons? See the [ENT specialist email list](/lists/ent-specialists-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
@@ -12044,12 +12064,12 @@ rolePages.push({
   },
   built: {
     heading: "How each plastic surgeons list is built",
-    steps: builtSteps(["Brief", "You send the focus areas, roles, practice types, sizes, locations and any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You set cosmetic or reconstructive work, the titles, the cities and any chains to leave out. We read the service page of each clinic before a row is kept."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Plastic surgeons email list pricing",
-    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. There are no seats, no subscription and no credits.",
+    lead: "A complete cosmetic campaign with owners and managers fits into 10,000 contacts for $199. Surgeons alone may fit into 1,000 contacts for $25. Both are paid once.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the plastic surgeons email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a plastic surgeon list",
@@ -12058,7 +12078,7 @@ rolePages.push({
     heading: "Prebuilt plastic surgeon database or a list built to your brief",
     intro: "Plastic surgeon contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every plastic surgeon in a broad category. When your offer only suits cosmetic practices or med spas, a list built to your brief keeps every row relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
+    close: "Ready files treat a burn surgeon and a cosmetic clinic as one group. Your cost per answer doubles when half of the file is wrong for you. We split them by the services on the website. The cost of a file and of a yearly tool stand side by side in [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a plastic surgeons email list",
@@ -12070,26 +12090,25 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from plastic surgeons",
     tips: [
-      "Name their focus or practice type in the first line.",
-      "Lead with consultations, patient experience or outcomes.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Send one follow up first and test more with your own plastic surgeons contacts.",
+      "Name one procedure in the first line.",
+      "Write in late summer, before the season for operations.",
+      "Give the cost per treatment and not the price of the machine.",
+      "Ask about consultations that did not book.",
+      "Do not send photos of patients by email.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get a cosmetic surgeons email list?", "Yes. Ask for cosmetic surgeons and we match the title or the services listed by the practice. Some hold a plastic surgery title and some do not. If you want both, we keep the two groups apart in the file."],
+    ["How many plastic surgeons are there?", "4,779 are on file with Medicare in December 2026 and 6,373 hold a plastic surgery code in the national register. The higher number includes retired surgeons and surgeons who work for cash only."],
+    ["Do plastic surgeons own their practice?", "Many do. 1,840 of 4,779 have no group or fewer than ten clinicians on record. That is almost four in ten. In general surgery it is about one in eight."],
     ["Can you find laser surgeons?", "Yes, by service instead of title. Few doctors use laser surgeon as a job title. We look for surgeons and skin doctors whose practice lists laser treatment."],
     ["What is a plastic surgeons email list?", "A plastic surgeons email list is a file of plastic and cosmetic surgeons, practice owners and med spa medical directors with names, titles, verified business emails and practice details. Aesthetic device, marketing and software companies use it for outreach. Clean Rows builds each list fresh to the focus and roles you choose."],
     ["Can I include med spas?", "Yes. Add med spa medical directors and owners as a separate title rule in the same order. We match each person by the title and employer they list."],
-    ["Do you verify board certification?", "No. We match each surgeon by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How fresh is the data?", "Each plastic surgeons email list is researched when you order, not pulled from a stored file. Two verification tools check each email and a person reads the plastic surgeons email list before it ships."],
-    ["How much does a plastic surgeons email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a plastic surgeons email list sample built to your brief",
-    body: "Send the focus areas, roles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the procedures, cosmetic or reconstructive work and the cities. You get a free sample within 24 hours, with no card, no call and no signup.",
     crossLink: "Selling injectables or devices? See the [medical spa contact list](/lists/med-spas-email-list). Selling to surgeons in every specialty? See the [surgeons email list](/lists/surgeons-email-list). Selling to eye surgeons? See the [ophthalmologist email list](/lists/ophthalmologists-email-list). Selling to skin specialists? See the [dermatologist email list](/lists/dermatologists-email-list). Selling to salons and beauty professionals? See the [cosmetologists email list](/lists/cosmetologists-email-list). Selling to practices that fit braces and aligners? See the [orthodontist email list](/lists/orthodontist-email-list).",
   },
   preview: {
@@ -12104,6 +12123,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-ps-size", "kicker": "ALONE OR IN A HOSPITAL", "heading": "Where do plastic surgeons work?", "intro": "In no other surgical field we compared is the share without a group so large. Almost one in four stands alone and nearly one in three works for a very large organization.", "columns": ["Clinicians in the group", "Plastic surgeons", "What they do more often"], "rows": [["No group on record", "1,141", "Cosmetic work, paid by the patient"], ["2 to 9", "699", "Cosmetic work with a small team"], ["10 to 199", "682", "Mixed work, hand surgery"], ["200 to 999", "779", "Reconstruction after cancer or injury"], ["1,000 or more", "1,478", "Reconstruction, burns, teaching"]], "close": ["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6), 4,779 plastic surgeons. The last column is our reading. A typical plastic surgeon saw only 57 Medicare patients in 2024, so surgeons with cosmetic work alone are often not in the file.", "What to do with it: sell fillers, implants and financing to the first two rows and look for more owners on clinic websites. Sell mesh, grafts and microscopes to the last two. Write two emails, because the two groups have little in common."]},
+    {"at": "afterExtra", "id": "role-ps-face", "kicker": "WHO ELSE DOES THIS WORK", "heading": "Facial and hand surgeons under other titles", "intro": "Some of the surgeons you want have another specialty on the door.", "columns": ["Code in the national register", "Surgeons", "Where they come from"], "rows": [["Plastic surgery", "6,373", "The core of the list"], ["Facial plastic surgery, ear nose and throat", "818", "Ear, nose and throat"], ["Facial plastic surgery", "690", "Ear, nose and throat"], ["Eyelid and orbit surgery", "457", "Eye surgery"], ["Plastic surgery of the hand", "363", "Part of the core"]], "close": ["Source: [National Provider Identifier file, December 2026](https://download.cms.gov/nppes/NPI_Files.html). One person can carry more than one code, so do not add the rows. The labor bureau has no line for plastic surgeons and keeps them among 25,140 other surgeons ([Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291249&measure=01&areas=INDUSTRY,STATE,MSA))."]},
     {"at": "afterTitles", "id": "role-ps-types", "kicker": "COSMETIC OR RECONSTRUCTIVE", "heading": "Cosmetic surgeons and plastic surgeons: which to ask for", "intro": "The two terms overlap but they are not the same. Your product decides which one fits.", "columns": ["Group", "Typical work", "A good fit when you sell"], "rows": [["Cosmetic surgeons", "Procedures patients choose and pay for", "Patient financing, marketing or aesthetic devices"], ["Reconstructive surgeons", "Repair after injury, illness or surgery", "Implants, wound care or hospital supplies"], ["Laser and skin practices", "Laser and light treatments", "Laser devices, skin care or training"], ["Hand and microsurgery", "Fine repair of nerves and vessels", "Instruments and optics"]], "close": ["Laser treatments are also done by skin doctors. Add the [dermatologist email list](/lists/dermatologists-email-list) if you sell laser devices. Most cosmetic work happens outside hospitals, so sellers also use the [outpatient surgery center list](/lists/ambulatory-surgery-centers-email-list).", "For the person who runs the practice see the [medical office managers email list](/lists/medical-office-managers-email-list). For doctors in every specialty see the [physicians email list](/lists/physicians-email-list)."]},
     {
       at: "afterTitles",
@@ -12145,10 +12166,7 @@ rolePages.push({
       ["Practice software companies", "Scheduling, photos and records", "Practice Owners and Managers", "Practice size"],
       ["Patient financing firms", "Financing for procedures", "Practice Owners", "Cosmetic practices"],
     ],
-    notes: [
-      "Each row carries a work email found in public B2B sources. The list holds no personal emails and no patient data.",
-      "See [lead lists for SaaS sales teams](/for/saas) or the [medical device manufacturers email list](/lists/medical-device-manufacturers-email-list).",
-    ],
+    notes: ["Marketing and financing offers should go to the owner and the patient coordinator together.", "Device firms can look at [medical device manufacturers](/lists/medical-device-manufacturers-email-list). Software sellers start at [SaaS lists](/for/saas)."],
   },
   serviceSchema: serviceSchema(
     "Plastic surgeons email list",
@@ -12169,6 +12187,7 @@ rolePages.push({
 rolePages.push({
   key: "surgeons",
   slug: "surgeons-email-list",
+  plain: true,
   meta: {
     title: "Surgeons Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -12201,6 +12220,14 @@ rolePages.push({
     titleExample: "General Surgeon",
     titleNote: "Every row, checked against your surgical title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "With the operation field the surgeon states, such as vascular or colorectal"],
+      ["Hospital or practice", "", "The employer in the row. Tell us if you prefer the hospital or the surgical group"],
+      ["Verified business email", "", "Checked for the employer in the row, verified before delivery"],
+      ["Phones", "", "Office or department line, plus a mobile if one is found"],
+      ["Profile links", "", "LinkedIn of surgeon and hospital, where they exist"],
+      ["Size, industry and location", "", "Staff band and town, so rural hospitals can be split off"],
+    ],
   },
   titleMap: {
     heading: "Which surgical titles a surgeons email list can cover",
@@ -12215,11 +12242,11 @@ rolePages.push({
       ["Surgical Practice Owner", "Owns a surgical practice", "You sell practice software, billing or marketing"],
     ],
     closing:
-      "Tell us which specialties count and whether chiefs and practice owners should be included. Every surgeons contact is reached at a business email; we never include personal emails. Several specialties can come from one order with several title rules. Orthopedic and plastic surgeons also have their own pages, linked below.",
+      "List the operations your product is used in. We then choose the titles and tell you which fields they belong to. Chiefs and owners get a label of their own. Orthopedic and plastic surgeons have separate pages, linked below.",
   },
   count: {
     heading: "How many surgeon contacts can you get?",
-    p1: "We do not sell a fixed file of surgeons, so there is no standard size. Specialty and location change the count most. Cardiothoracic surgeons in a few areas return far fewer rows than general surgeons across a large region.",
+    p1: "The ten surgical fields in the Medicare file hold 71,501 people. California has 7,451, Texas 5,467 and New York 5,055. The labor bureau counts far fewer, 25,140 in its group for general and other surgeons in May 2025, because owners and partners are not employees.",
     p2: COUNT_P2,
   },
   extra: {
@@ -12245,12 +12272,12 @@ rolePages.push({
   },
   built: {
     heading: "How each surgeons list is built",
-    steps: builtSteps(["Brief", "You send the specialties, roles, settings, sizes, locations and any organizations to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You send the fields, the setting, the states and the hospitals to leave out. A line to sales@cleanrowsdata.com starts the research."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Surgeons email list pricing",
-    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. No seats, subscriptions or credits are involved.",
+    lead: "$199 buys 10,000 surgeon contacts and $25 buys a first 1,000 in one field. You pay once and nothing renews.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the surgeons email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a surgeon list",
@@ -12259,7 +12286,7 @@ rolePages.push({
     heading: "Prebuilt surgeon database or a list built to your brief",
     intro: "Surgeon contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every surgeon in a broad category. When your offer only suits a few specialties or settings, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "Most ready files know only the word surgeon. A vascular graft then lands with people who repair hernias. In a list made for your order each surgeon is read for the operation field. The two cost models are compared in [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a surgeons email list",
@@ -12271,21 +12298,20 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from surgeons",
     tips: [
-      "Name their specialty in the first line.",
-      "Lead with outcomes, operating room time or practice revenue.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Start with one follow up and test more on your own audience.",
+      "Put the operation in the subject line, not the product name.",
+      "Write in the late afternoon, when the list of the day is done.",
+      "Say how many minutes the tool saves in a typical case.",
+      "Offer to stand in the operating room for the first use.",
+      "Ask who sits on the value committee before you send a price.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a surgeons email list?", "A surgeons email list is a file of surgeons, chiefs of surgery and surgical practice owners with names, titles, verified business emails and employer details. Device, staffing and practice services companies use it for outreach. Clean Rows builds each surgeons email list fresh to the specialties and roles you choose."],
+    ["What are the main types of surgeons?", "The largest fields in the Medicare file are general surgery with 23,889 people and orthopedic surgery with 23,616. Neurosurgery, plastic, vascular and thoracic surgery follow with 3,000 to 6,000 each. Heart and colorectal surgery are smaller."],
+    ["How much do surgeons earn?", "The median for employed surgeons outside the named specialties was $414,010 a year in May 2025, says the Bureau of Labor Statistics. Owners are not in that number. Recruiters should therefore talk about call duty and support staff as well as pay."],
     ["Can I order one surgical specialty only?", "Yes. Name the specialty and we leave the rest out. We also have pages for the [orthopedic surgeons email list](/lists/orthopedic-surgeons-email-list) and the [plastic surgeons email list](/lists/plastic-surgeons-email-list)."],
     ["Do you include chiefs of surgery?", "Yes. Ask for chiefs of surgery and department chairs and we add them as a separate title rule. You can order them alone or with surgeons in one order."],
-    ["Do you verify medical licenses?", "No. We match each surgeon by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
-    ["How fresh is the data?", "Research starts when you order; nothing comes from a stored file. Emails go through two verification tools, then a person reviews the whole list."],
-    ["How much does a surgeons email list cost?", "Your surgeons email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a surgeons email list sample built to your brief",
@@ -12304,6 +12330,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-surg-official", "kicker": "EIGHT KINDS OF SURGEONS", "heading": "How many surgeons work in each field?", "intro": "Surgeon is a wide word. The fields differ in number, in the share that sits in large groups and in how many hospitals one person covers.", "columns": ["Field", "Surgeons", "In groups of 200 or more", "Tied to four or more hospitals"], "rows": [["General surgery", "23,889", "64 percent", "11 percent"], ["Orthopedic surgery", "23,616", "60 percent", "24 percent"], ["Neurosurgery", "5,839", "70 percent", "33 percent"], ["Plastic surgery", "4,779", "47 percent", "3 percent"], ["Vascular surgery", "4,284", "66 percent", "31 percent"], ["Thoracic surgery", "3,061", "76 percent", "22 percent"], ["Colorectal surgery", "1,884", "73 percent", "11 percent"], ["Cardiac surgery", "1,263", "71 percent", "19 percent"]], "close": ["Sources: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6) and [CMS, facility affiliation file, December 2026](https://data.cms.gov/provider-data/dataset/27ea-46a8). The shares are our calculation. The file holds clinicians who bill Medicare, so many cosmetic and pediatric surgeons are missing. For employees see the [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291249&measure=01&areas=INDUSTRY,STATE,MSA).", "What to do with it: pick the field before the state. 1,263 heart surgeons are a phone campaign. 23,889 general surgeons are an email campaign. For neurosurgery and vascular surgery ask which hospital uses your kind of product, because one in three works at four or more."]},
     {
       at: "afterTitles",
       id: "role-surg-setting",
@@ -12345,10 +12372,7 @@ rolePages.push({
       ["Practice software firms", "Scheduling, billing and records", "Surgical Practice Owners", "Practice size"],
       ["Surgery center operators", "Operating room time", "Surgeons", "Specialty and location"],
     ],
-    notes: [
-      "Every surgeons contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
-      "See [B2B lead lists for recruiters](/for/recruitment) or [lead lists for SaaS sales teams](/for/saas).",
-    ],
+    notes: ["For an instrument that needs hospital approval plan two people for each site: a surgeon who wants it and the chief who signs.", "Staffing firms start at [lists for recruiters](/for/recruitment). Software teams find ideas under [lists for SaaS](/for/saas)."],
   },
   serviceSchema: serviceSchema(
     "Surgeons email list",
@@ -12369,6 +12393,7 @@ rolePages.push({
 rolePages.push({
   key: "general-practitioners",
   slug: "general-practitioners-email-list",
+  plain: true,
   meta: {
     title: "General Practitioners Email List | Clean Rows",
     description:
@@ -12401,6 +12426,14 @@ rolePages.push({
     titleExample: "Family Medicine Physician",
     titleNote: "Every row, checked against your primary care title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Family physician, general practitioner or internist, as stated"],
+      ["Practice or system", "", "The clinic where patients come and the group behind it"],
+      ["Verified business email", "", "Verified before delivery. Portals for patients are never used"],
+      ["Phones", "", "Clinic number, plus a mobile where one can be found"],
+      ["Profile links", "", "LinkedIn of the doctor and the group, where they exist"],
+      ["Size, industry and location", "", "Staff band and town, which matters for rural work"],
+    ],
   },
   titleMap: {
     heading: "Which primary care titles a general practitioners email list can cover",
@@ -12415,11 +12448,11 @@ rolePages.push({
       ["Concierge or Direct Primary Care Physician", "Runs a membership based practice", "You sell to small independent practices"],
     ],
     closing:
-      "Tell us which titles count and whether owners and medical directors should be included. Every general practitioners contact is reached at a business email; we never include personal emails. Doctors and practice owners can come from one order with two title rules.",
+      "General practitioner is an old word. Only 5,339 of the 104,322 doctors use it with Medicare. We search for family physician, primary care physician and internist too, unless you say no.",
   },
   count: {
     heading: "How many general practitioner contacts can you get?",
-    p1: "We do not sell a fixed file of general practitioners, so there is no standard size. Role and location change the count most. Practice owners in a few areas return far fewer rows than family physicians across a large region.",
+    p1: "104,322 doctors are listed with family or general practice and 107,485 with internal medicine. The labor bureau counts 107,510 employed family physicians in May 2025. Say if internists count, because that alone can double the list.",
     p2: COUNT_P2,
   },
   extra: {
@@ -12444,12 +12477,12 @@ rolePages.push({
   },
   built: {
     heading: "How each general practitioners list is built",
-    steps: builtSteps(["Brief", "You send the roles, practice types, sizes, locations and any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You decide on family doctors, internists or both, on independent or employed and on the states. An email to sales@cleanrowsdata.com is all it takes."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "General practitioners email list pricing",
-    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. No seats, subscriptions or credits are involved.",
+    lead: "Primary care is a large field, so the $199 package with 10,000 contacts is the usual start. 50,000 contacts for $799 cover several regions.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the general practitioners email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a general practitioner list",
@@ -12458,7 +12491,7 @@ rolePages.push({
     heading: "Prebuilt GP database or a list built to your brief",
     intro: "General practitioner contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every primary care doctor in a broad category. When your offer only suits independent practices or owners, a list built to your brief keeps every row relevant. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "In a ready file one doctor often has three rows: the clinic, the health system and a former employer. We agree on one of them with you and keep one row for each person. If you weigh a file against a tool with seats, read [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a general practitioners email list",
@@ -12470,27 +12503,25 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from general practitioners",
     tips: [
-      "Name their practice type in the first line.",
-      "Lead with patient time, admin work or practice revenue.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Start with one follow up and test more on your own audience.",
+      "Open with the patient group: diabetes, seniors or children.",
+      "Keep it under 80 words.",
+      "Tell them what the nurse or assistant has to do.",
+      "Avoid Monday, the fullest day in primary care.",
+      "For employed doctors ask who decides and write there next.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a general practitioners email list?", "A general practitioners email list is a file of family doctors, primary care physicians and practice owners with names, titles, verified business emails and practice details. Pharma, software and lab companies use it for outreach. Clean Rows builds each list fresh to the roles and practice types you choose."],
+    ["Is a general practitioner the same as a family doctor?", "In daily speech yes. In the United States a family physician has finished a residency in family medicine. A general practitioner may have started practice without one. Both are in this list and the title column shows the difference."],
+    ["How many general practitioners are there?", "99,084 people are on file with Medicare for family practice and 5,339 for general practice, 104,322 together. California has 13,207, Texas 8,102 and Florida 6,967."],
     ["Do you include family physicians and internists?", "Yes. Many general practitioners list their title as family physician, primary care physician or internist, so we include all three unless you ask for one only."],
     ["Can I target independent practices only?", "Yes. Ask for independent practices and we leave health system clinics out. You can also name systems to exclude."],
-    ["Do you verify medical licenses?", "No. We match each doctor by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
-    ["How fresh is the data?", "Research starts when you order; nothing comes from a stored file. Emails go through two verification tools, then a person reviews the whole list."],
-    ["How much does a general practitioners email list cost?", "Your general practitioners email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Do you build primary care physicians email lists?", "Yes. Name family medicine, internal medicine or general practice in your brief and we research doctors whose title or practice shows it. 10,000 contacts cost $199, paid once."],
     ["Can I target primary care centers instead of doctors?", "Yes. Ask for owners, medical directors and practice managers at primary care centers. Each person is a separate row with their own title."],
   ],
   closing: {
     heading: "Get a general practitioners email list sample built to your brief",
-    body: "Send the roles, practice types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the doctor types, the practice size and the states. Within 24 hours a free sample is in your inbox. No card, no call and no signup.",
     crossLink: "Selling to walk in medicine as well? See the [email list of urgent care centers](/lists/urgent-care-centers-email-list). Selling to doctors in every specialty? See the [physicians email list](/lists/physicians-email-list). Selling to NPs in primary care? See the [nurse practitioners email list](/lists/nurse-practitioners-email-list). Selling to hearing care clinics? See the [audiologist email list](/lists/audiologists-email-list). Want the clinic instead of one doctor? See the [clinics email list](/lists/clinics-email-list). Selling diabetes or hormone products? See the [endocrinologists email list](/lists/endocrinologists-email-list). Want the people who see patients next to the doctor? See the [physician assistants email list](/lists/physician-assistants-email-list). Selling foot care products? See the [podiatrist email list](/lists/podiatrist-email-list).",
   },
   preview: {
@@ -12505,6 +12536,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-gp-rural", "kicker": "CITY AND COUNTRY", "heading": "In which states do family doctors work outside the cities?", "intro": "One in six family doctors who billed Medicare in 2024 had an office outside a metropolitan area. In some states it is almost every second one.", "columns": ["State", "Family doctors", "Outside metro areas", "Share"], "rows": [["Montana", "391", "233", "60 percent"], ["Mississippi", "664", "335", "50 percent"], ["Kentucky", "1,235", "543", "44 percent"], ["Oklahoma", "1,309", "481", "37 percent"], ["Minnesota", "2,362", "665", "28 percent"], ["Ohio", "3,371", "704", "21 percent"], ["Texas", "6,575", "856", "13 percent"]], "close": ["Source: [Medicare claims of 2024](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider), family and general practice, our calculation with the area code of the office. Doctors without Medicare patients in that year are missing.", "What to do with it: lab tests, home monitoring and telehealth sell better where the next specialist is far away. Order Kentucky, Mississippi and Oklahoma as one rural list. Use the large metro states for staffing and marketing offers."]},
+    {"at": "afterExtra", "id": "role-gp-size", "kicker": "INDEPENDENT OR EMPLOYED", "heading": "How many general practitioners are still independent?", "intro": "Group size is the best public sign of who decides.", "columns": ["Clinicians in the group", "Family and general practice", "Who buys"], "rows": [["No group on record", "10,192", "The doctor"], ["2 to 9", "8,207", "The owner or a partner"], ["10 to 49", "13,329", "The practice administrator"], ["50 to 199", "18,963", "A director of the group"], ["200 or more", "53,631", "The health system"]], "close": ["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6), 104,322 people. The right column is our reading. A small practice can belong to a system without showing it.", "Employed family physicians by state are in the tables of the [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291215&measure=01&areas=INDUSTRY,STATE,MSA)."]},
     {
       at: "afterTitles",
       id: "role-gp-setting",
@@ -12557,10 +12590,7 @@ rolePages.push({
       ["Healthcare staffing firms", "Doctors and clinical staff", "Medical Directors and Owners", "Location"],
       ["Practice services firms", "Billing, marketing or compliance support", "Practice Owners", "Independent practices"],
     ],
-    notes: [
-      "Every contact is reached at a business email from public B2B sources. The list holds no personal emails and no patient data.",
-      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
-    ],
+    notes: ["Family doctors get many emails from sales teams. A list with one state and one topic does better than a list with everybody.", "Software sellers start at [SaaS lists](/for/saas). For open positions see [lists for recruiters](/for/recruitment)."],
   },
   serviceSchema: serviceSchema(
     "General practitioners email list",
@@ -12581,6 +12611,7 @@ rolePages.push({
 rolePages.push({
   key: "physical-therapists",
   slug: "physical-therapists-email-list",
+  plain: true,
   meta: {
     title: "Physical Therapist Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -12613,6 +12644,14 @@ rolePages.push({
     titleExample: "Physical Therapist, DPT",
     titleNote: "Every row, checked against your physical therapy title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Owner, clinic director or therapist, as the clinic lists it"],
+      ["Clinic or employer", "", "The brand on the door and the company behind it"],
+      ["Verified business email", "", "Work address, verified before delivery"],
+      ["Phones", "", "The clinic number and a mobile where one is available"],
+      ["Profile links", "", "LinkedIn for the person and the company, if there are any"],
+      ["Size, industry and location", "", "Staff band and city, so chains can be kept apart"],
+    ],
   },
   titleMap: {
     heading: "Which physical therapy titles the list can cover",
@@ -12627,11 +12666,11 @@ rolePages.push({
       ["Regional Director, Rehab Group", "Leads several clinics", "You sell to multi site groups"],
     ],
     closing:
-      "Tell us which roles and settings count. Every physical therapist contact is reached at a business email; we never include personal emails. Owners and clinic directors can come from one order with two title rules. For psychiatrists, psychologists, therapists and counselors see the [mental health professionals email list](/lists/mental-health-professionals-email-list).",
+      "Owner, clinic director and regional director are three price levels. Choose the one that can approve your offer. For psychiatrists, psychologists and counselors see the [mental health professionals email list](/lists/mental-health-professionals-email-list).",
   },
   count: {
     heading: "How many physical therapy contacts can you get?",
-    p1: "We do not sell a fixed file of physical therapists, so there is no standard size. Business emails are found more often for owners and directors than for staff therapists, so role and setting change the count most.",
+    p1: "97,636 therapists in private practice are on file with Medicare. 30,271 of them have no group or fewer than ten colleagues. Staff therapists seldom show a business email. Owners and directors do, so a list of owners is the more complete one.",
     p2: COUNT_P2,
   },
   extra: {
@@ -12656,12 +12695,12 @@ rolePages.push({
   },
   built: {
     heading: "How each physical therapist list is built",
-    steps: builtSteps(["Brief", "You send the roles, care settings, specialties, clinic sizes, locations and any clinics to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You name the setting, the role and the states. Tell us which chains you already have as customers and they stay out."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Physical therapist email list pricing",
-    lead: "The 10,000 contact package costs $199, which is $19.90 per 1,000. You pay once. Nothing is billed per seat, per month or per credit.",
+    lead: "For $199 you get 10,000 therapy contacts and for $25 the first 1,000. It is a single payment.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the physical therapist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a physical therapist list",
@@ -12670,7 +12709,7 @@ rolePages.push({
     heading: "Prebuilt PT database or a list built to your brief",
     intro: "Physical therapy contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every physical therapist in a broad category. When your offer only suits clinic owners or one setting, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "A clinic that was sold to a chain keeps its old name in ready files. You then write to an owner who no longer owns it. We check who stands behind the clinic when you order. To compare a file with a yearly tool read [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a physical therapist email list",
@@ -12682,23 +12721,21 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from physical therapists",
     tips: [
-      "Name their clinic type or specialty in the first line.",
-      "Lead with patient visits, documentation time or clinic revenue.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Try one follow up, then test further steps on your own physical therapist contacts.",
+      "Talk about visits per therapist and day.",
+      "Write before 8:00 or in the lunch break.",
+      "Show how notes get done before the patient leaves.",
+      "Offer owners a price for one clinic first.",
+      "Ask directors which chain standard they must follow.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get a physical therapy directors email list?", "Yes. Ask for Director of Physical Therapy, Clinic Director and Rehabilitation Director. We leave staff therapists out unless you add them."],
+    ["How many physical therapists are there?", "The Bureau of Labor Statistics counted 267,330 employees in May 2025 and 283,700 jobs with the self employed for 2025 ([Outlook](https://www.bls.gov/ooh/healthcare/physical-therapists.htm)). California, Texas and New York employ the most."],
+    ["Is the demand for physical therapists growing?", "Yes, by 12 percent from 2025 to 2035, says the Bureau of Labor Statistics. Clinics compete for staff. Offers that save time for the therapist therefore get read."],
     ["Is a physiotherapist the same as a physical therapist?", "Yes. Physiotherapist is the usual word in many countries and physical therapist is the usual word in the United States. We search for both titles."],
     ["What is a physical therapist email list?", "A physical therapist email list is a file of PT clinic owners, clinic directors and physical therapists with names, titles, verified business emails and clinic details. Rehab equipment, software and staffing companies use it for outreach. Clean Rows builds each physical therapist email list fresh to the roles and care settings you choose."],
     ["Can I target clinic owners only?", "Yes. Ask for owners and founders and we leave staff therapists out. You can add clinic directors as a second title rule in the same order."],
-    ["Can I filter by care setting?", "Yes. Choose outpatient clinics, hospitals, home health or sports clinics and we check each employer's own website. You can add clinic size and location."],
-    ["Do you verify PT licenses?", "No. We match each therapist by the title and employer they list in public sources. For the physical therapist email list, we make no license or credential checks and remove anyone who asks."],
-    ["Do you include personal emails?", "No. All emails are work addresses from public B2B sources. We never include personal emails, so some staff therapists without a public business email are not on the list."],
-    ["How much does a physical therapist email list cost?", "10,000 contacts on your physical therapist email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a physical therapist email list sample built to your brief",
@@ -12717,6 +12754,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-pt-employer", "kicker": "FIVE EMPLOYERS", "heading": "Where do physical therapists work?", "intro": "Four in ten employed therapists work in a therapy clinic. The other six have a hospital, a nurse manager or a doctor above them. That changes who can buy.", "columns": ["Employer", "Employed therapists", "Person to write to"], "rows": [["Therapy offices", "103,680", "Owner or clinic director"], ["Hospitals", "61,520", "Director of rehabilitation"], ["Home health agencies", "30,920", "Therapy manager or clinical director"], ["Physician offices", "17,150", "Practice administrator"], ["Nursing homes", "13,390", "Rehabilitation manager, often of a contractor"]], "close": ["Source: [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291123&measure=01&areas=INDUSTRY,STATE,MSA), 267,330 employees. The last column is our reading. Owners who do not pay themselves a salary are missing.", "What to do with it: tables, bands and clinic software go to the first row. Lifting devices go to the hospital row. If you sell to home health, ask for the agency and not for the therapist, because the therapist is on the road."]},
+    {"at": "afterExtra", "id": "role-pt-size", "kicker": "CLINIC COMPANIES", "heading": "How big are therapy companies?", "intro": "A few chains own a quarter of all clinics. The rest are small companies with one address.", "columns": ["Employees", "Companies", "Locations"], "rows": [["Fewer than 5", "20,766", "20,850"], ["5 to 19", "8,952", "9,537"], ["20 to 99", "2,619", "4,940"], ["100 to 499", "462", "2,980"], ["500 or more", "347", "13,751"]], "close": ["Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), offices of physical, occupational and speech therapists and audiologists together. The Census has no separate line for physical therapy."]},
     {"at": "afterTitles", "id": "role-pt-director", "kicker": "DIRECTORS AND OWNERS", "heading": "Physical therapy directors email list: who runs the clinic", "intro": "Therapists use a product. Owners and directors pay for it. Pick the row that fits your offer.", "columns": ["Title", "Runs", "Ask for it when you sell"], "rows": [["Clinic Owner", "An independent clinic", "Any purchase for the clinic"], ["Director of Physical Therapy", "The therapy team at a hospital or clinic", "Equipment, software or staffing"], ["Regional Director", "Several clinics in one group", "One contract for all sites"], ["Rehabilitation Director", "Therapy at a nursing or rehab facility", "Rehab equipment or contract therapy"], ["Physical Therapist", "Their own patients", "Courses, small tools or new positions"]], "close": ["A physiatrist is a doctor who specializes in rehabilitation, not a physical therapist. For doctors see the [physicians email list](/lists/physicians-email-list). For spine and joint care see the [chiropractors email list](/lists/chiropractors-email-list).", "For therapy teams inside hospitals see the [hospitals email list](/lists/hospitals-email-list)."]},
     {
       at: "afterTitles",
@@ -12759,10 +12798,7 @@ rolePages.push({
       ["Healthcare staffing firms", "Therapists and clinical staff", "Owners and Regional Directors", "Location"],
       ["Marketing agencies", "Patient acquisition", "Clinic Owners", "Location and specialty"],
     ],
-    notes: [
-      "All emails are work addresses from public B2B sources. The list holds no personal emails and no patient data.",
-      "See [lead lists for SaaS sales teams](/for/saas) or [B2B lead lists for recruiters](/for/recruitment).",
-    ],
+    notes: ["Of the outpatient therapists who billed Medicare in 2024 11 percent worked outside a metro area. Ask for these towns if you sell remote care.", "Clinic software belongs to [SaaS lists](/for/saas). Staffing firms start at [lists for recruiters](/for/recruitment)."],
   },
   serviceSchema: serviceSchema(
     "Physical therapist email list",
@@ -12788,6 +12824,7 @@ export const roleKeys = rolePages.map((r) => r.key);
 rolePages.push({
   key: "oncologists",
   slug: "oncologists-email-list",
+  plain: true,
   meta: {
     title: "Oncologist Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -12820,6 +12857,14 @@ rolePages.push({
     titleExample: "Hematologist Oncologist",
     titleNote: "Every row, checked against your oncology title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "With the kind of oncology, as the doctor states it"],
+      ["Cancer center or practice", "", "The site where the doctor treats patients"],
+      ["Verified business email", "", "Work address, verified before delivery"],
+      ["Phones", "", "Clinic line and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn for the doctor and the center, where they exist"],
+      ["Size, industry and location", "", "Staff band and city, to split a university from a community clinic"],
+    ],
   },
   titleMap: {
     heading: "Which oncology titles an oncologist email list can cover",
@@ -12834,11 +12879,11 @@ rolePages.push({
       ["Oncology Practice Administrator", "Runs operations at an oncology practice", "You sell billing, scheduling or supplies"],
     ],
     closing:
-      "Tell us which oncology roles count and whether administrators belong in the file. Doctors and program leaders can come from one order with two title rules. We keep them labeled apart.",
+      "A cancer drug needs the doctor and the pharmacist. A machine needs the doctor, the physicist and the administrator. Tell us your product and we suggest the pairs. Every row is labeled by role.",
   },
   count: {
     heading: "How many oncologist contacts can you get?",
-    p1: "We do not sell a fixed file of oncologists, so there is no standard size. Subspecialty and setting change the count most. Radiation oncologists are a smaller group than medical oncologists. Community practices also list staff more openly than some academic centers.",
+    p1: "22,824 oncologists bill Medicare. California has 2,425, New York 1,896 and Texas 1,741. The labor bureau has no line for oncologists. Hematologists are counted in with the first group, so ask for solid tumors if blood cancer is not your field.",
     p2: COUNT_P2,
   },
   extra: {
@@ -12846,7 +12891,7 @@ rolePages.push({
     heading: "An oncology email list for pharma, device and cancer care software teams",
     paragraphs: [
       "Oncology drug and diagnostics teams use the list to reach medical oncologists and hematologist oncologists. Radiation equipment and planning software vendors reach radiation oncologists and radiation oncology department leaders.",
-      "Practice software, revenue cycle and staffing firms reach oncology practice administrators and cancer center directors. The oncologist email list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Practice software, revenue cycle and staffing firms reach oncology practice administrators and cancer center directors. Fellows in training are left out.",
       "Selling to the doctors who read the scans? See the [radiologist email list](/lists/radiologists-email-list). Selling to pathology labs that confirm the diagnosis? See the [pathologist email list](/lists/pathologists-email-list). Selling to doctors who treat skin cancer? See the [dermatologist email list](/lists/dermatologists-email-list). Packages are in the [pricing section](#packages) below.",
     ],
   },
@@ -12863,12 +12908,12 @@ rolePages.push({
   },
   built: {
     heading: "How each oncologist list is built",
-    steps: builtSteps(["Brief", "You send the oncology subspecialties, care settings, roles and locations you want, plus any centers to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You send the kind of oncology, the tumor type, the setting and the states. A few lines to sales@cleanrowsdata.com will do."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Oncologist email list pricing",
-    lead: "Per 1,000 contacts, the 10,000 row oncologist email list costs $19.90. Nothing renews and there are no seats or credits.",
+    lead: "All oncologists with their managers fit into 10,000 to 50,000 contacts, at $199 or $799. One kind of oncology starts at $25.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the oncologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order an oncologist list",
@@ -12877,7 +12922,7 @@ rolePages.push({
     heading: "Prebuilt oncologist database or a list built to your brief",
     intro: "Oncologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every oncologist in a wide area. When your product only fits radiation oncology or community practices, a list built to your brief keeps the file on target. Comparing data platforms? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "Oncologists join networks and get a new email domain with them. A ready file shows the old one. We check the current center after you order. If you think about a tool with yearly fees instead, read [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an oncologist email list",
@@ -12889,27 +12934,26 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from oncologists",
     tips: [
-      "Name their subspecialty in the first line.",
-      "Lead with clinic time, patient flow or a treatment workflow you improve.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "One follow up is a safe start; test more with your oncologist audience.",
+      "Name the tumor type and the line of treatment.",
+      "Give survival data with the source and no adjectives.",
+      "Do not write in the first days of June, when many are at a congress.",
+      "Ask the nurse navigator about patient services.",
+      "Offer a trial site call only if you have a protocol.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get a head of oncology email list?", "Yes. Ask for Head of Oncology, Chief of Oncology and Oncology Services Director. We research the person in that role at each hospital or cancer center in your brief."],
+    ["How many oncologists are there?", "22,824 are on file with Medicare in December 2026 when five specialties are added and double entries removed. The largest is hematology and oncology with 10,522 doctors. Radiation oncology follows with 5,445."],
+    ["What is the difference between a medical and a radiation oncologist?", "A medical oncologist treats with drugs and a radiation oncologist with radiation. They often work in the same center and buy from different budgets. Order both only if your product touches both treatments."],
     ["Can I order surgical oncologists only?", "Yes. Name the subspecialty and we keep other oncologists out. Surgical oncologists are a smaller group, so a wider location helps if you need volume."],
     ["What is an oncologist email list?", "An oncologist email list is a file of cancer doctors and cancer center leaders with names, titles, verified business emails and employer details. Pharma, device and software companies use it for outreach. Clean Rows builds each oncologist email list fresh to the subspecialties and settings you choose."],
     ["Can I order radiation oncologists only?", "Yes. Set radiation oncology as the only subspecialty and we leave medical and surgical oncologists out. You can add care setting and location to narrow it further."],
     ["Do you include cancer center administrators?", "Only if you ask. We add them as a separate title rule, so doctors and administrators stay labeled apart in the file."],
-    ["Do you verify medical licenses?", "No. We match each oncologist by the title and employer they list in public sources. No license or credential check is made; removal requests are always honored."],
-    ["Do you include personal emails?", "No. Contacts come with business emails taken from public B2B sources. Some oncologists without a public business email are left out for that reason."],
-    ["How much does an oncologist email list cost?", "An oncologist email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get an oncologist email list sample built to your brief",
-    body: "Send the subspecialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the kind of oncology, the setting and the states. The free sample follows within 24 hours. You need no card, no call and no signup.",
     crossLink: "Selling to labs as businesses? See the [independent lab contacts](/lists/medical-laboratories-email-list). Selling to imaging teams? See the [radiologist email list](/lists/radiologists-email-list). Selling to doctors across specialties? See the [physicians email list](/lists/physicians-email-list). Selling to heart care teams as well? See the [cardiologist email list](/lists/cardiologists-email-list). Selling to women’s health practices? See the [gynecologists email list](/lists/gynecologists-email-list). Selling lab equipment or tests? See the [lab directors email list](/lists/lab-directors-email-list). Selling to lung specialists? See the [pulmonologists email list](/lists/pulmonologists-email-list). Selling to urology practices? See the [urologists email list](/lists/urologists-email-list).",
   },
   preview: {
@@ -12924,6 +12968,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-onc-kinds", "kicker": "FIVE KINDS OF ONCOLOGISTS", "heading": "Which oncologists do you need?", "intro": "Drugs, machines and instruments go to different doctors. The numbers show how large each audience is and how many already work by video.", "columns": ["Specialty", "Doctors", "In groups of 200 or more", "Offer telehealth"], "rows": [["Hematology and oncology", "10,522", "70 percent", "58 percent"], ["Radiation oncology", "5,445", "65 percent", "41 percent"], ["Medical oncology", "4,428", "80 percent", "65 percent"], ["Surgical oncology", "1,475", "82 percent", "44 percent"], ["Gynecological oncology", "1,188", "80 percent", "55 percent"]], "close": ["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6), 22,824 people, some with two specialties. The shares are our calculation. Oncologists for children are mostly missing.", "What to do with it: for drugs combine the first and the third row, about 15,000 doctors. For planning software take radiation oncology and add the physicist. For instruments take the last two rows for the whole country, because 2,663 doctors do not fill a region."]},
+    {"at": "afterExtra", "id": "role-onc-ties", "kicker": "HOSPITAL TIES", "heading": "How many hospitals does an oncologist cover?", "intro": "A doctor with several hospitals can open more than one door.", "columns": ["Hospitals", "Oncologists", "Idea"], "rows": [["None on record", "1,600", "Independent clinic, ask for the owner"], ["One", "6,045", "University or single center"], ["Two or three", "8,392", "Community group"], ["Four or more", "6,787", "Large network, ask for the main site"]], "close": ["Source: [CMS, facility affiliation file, December 2026](https://data.cms.gov/provider-data/dataset/27ea-46a8). The idea column is our reading. In the [Medicare claims of 2024](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider) a typical oncologist has 186 patients, far fewer than a cardiologist with 747."]},
     {"at": "afterTitles", "id": "role-onc-dept", "kicker": "ONCOLOGY SERVICE LEADERS", "heading": "Oncology department and service directors", "intro": "Doctors choose treatments. Department leaders choose equipment, software and staff. Ask for both when you sell to a cancer center.", "columns": ["Title", "Runs", "Ask for it when you sell"], "rows": [["Head of Oncology, Chief of Oncology", "The medical team in one hospital", "Clinical products and studies"], ["Oncology Services Director", "The whole cancer program", "Software, planning tools or consulting"], ["Radiation Oncology Manager", "Radiation rooms and schedules", "Equipment, service contracts or training"], ["Infusion Center Manager", "Treatment chairs and nursing staff", "Infusion supplies or staffing"], ["Practice Administrator", "A private oncology group", "Billing, scheduling or patient tools"]], "close": ["Selling to hospital leaders above the department? See the [hospital CEO email list](/lists/hospital-ceo-email-list). Selling to nurses who work in cancer care? See the [nurse practitioners email list](/lists/nurse-practitioners-email-list)."]},
     {
       at: "afterTitles",
@@ -12989,6 +13035,7 @@ rolePages.push({
 rolePages.push({
   key: "pathologists",
   slug: "pathologists-email-list",
+  plain: true,
   meta: {
     title: "Pathologist Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -13021,6 +13068,14 @@ rolePages.push({
     titleExample: "Dermatopathologist",
     titleNote: "Every row, checked against your pathology title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Pathologist, laboratory medical director or lab manager"],
+      ["Laboratory or hospital", "", "The lab that signs the report, with its domain"],
+      ["Verified business email", "", "At the lab, group or hospital, verified before delivery"],
+      ["Phones", "", "Lab line and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn for the person and the lab, where they exist"],
+      ["Size, industry and location", "", "Staff band and the city of the main lab"],
+    ],
   },
   titleMap: {
     heading: "Which lab titles a pathologist email list can cover",
@@ -13035,11 +13090,11 @@ rolePages.push({
       ["Pathology Group Practice Manager", "Runs a pathology group's business", "You sell billing or practice services"],
     ],
     closing:
-      "Tell us whether you want doctors, lab leaders or both. We keep each group labeled so you can write one message for pathologists and another for lab managers.",
+      "The medical director signs for quality and the lab manager orders. For a new instrument you need both. Each group is labeled, so the doctor gets the data and the manager gets the offer.",
   },
   count: {
     heading: "How many pathologist contacts can you get?",
-    p1: "We do not sell a fixed file of pathologists, so there is no standard size. Lab type changes the count most. Hospital labs and reference labs name their medical directors more often than small groups name every pathologist.",
+    p1: "13,206 pathologists are on file with Medicare and the labor bureau counts 11,110 employees, 3,140 of them in laboratories. California has 1,366, Texas 1,207 and New York 1,199. Lab managers are the larger group, so add them if you need volume.",
     p2: COUNT_P2,
   },
   extra: {
@@ -13047,7 +13102,7 @@ rolePages.push({
     heading: "A pathologist email list for lab equipment, diagnostics and digital pathology teams",
     paragraphs: [
       "Digital pathology and slide scanner vendors reach anatomic pathologists and the medical directors who approve a new workflow. Analyzer and reagent suppliers reach clinical pathologists and lab managers.",
-      "Lab software, billing and courier services reach pathology group managers and reference lab leaders. It contains business contact data from public B2B sources only; removal requests are always honored.",
+      "Lab software, billing and courier services reach pathology group managers and reference lab leaders. Veterinary pathologists are added only if you ask.",
       "Selling to the doctors who order the tests? See the [oncologist email list](/lists/oncologists-email-list). Selling to the skin doctors who send biopsies? See the [dermatologist email list](/lists/dermatologists-email-list). Selling to hospital buyers? See the [hospital procurement email list](/lists/hospital-procurement-email-list). Packages are in the [pricing section](#packages) below.",
       "Selling lab services to sites that send samples? See the [surgery centers contact list](/lists/ambulatory-surgery-centers-email-list).",
     ],
@@ -13065,12 +13120,12 @@ rolePages.push({
   },
   built: {
     heading: "How each pathologist list is built",
-    steps: builtSteps(["Brief", "You send the roles, lab types, specialties and locations you want, plus any labs to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You choose pathologists, lab directors or managers, the kind of lab and the states. An email to sales@cleanrowsdata.com with two sentences is a good start."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Pathologist email list pricing",
-    lead: "A 10,000 contact pathologist email list comes to $19.90 per 1,000 contacts. It is one payment with no seats, subscription or credits.",
+    lead: "$25 covers 1,000 pathologists in the largest states. With lab managers and directors 10,000 contacts are $199, paid once.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the pathologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a pathologist list",
@@ -13079,7 +13134,7 @@ rolePages.push({
     heading: "Prebuilt pathologist database or a list built to your brief",
     intro: "Pathologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every pathologist in a broad area. When your offer only suits reference labs or lab managers, a list built to your brief keeps the file relevant. Not sure a list suits you better than a platform? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
+    close: "Search for pathologist in a ready file and you also get speech pathologists. It happens in many of them. We read the title and the employer of each person. If you compare a file with a yearly platform, see [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a pathologist email list",
@@ -13091,26 +13146,25 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from pathologists",
     tips: [
-      "Name their lab type in the first line.",
-      "Lead with turnaround time, case volume or a step you remove from the workflow.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Send one follow up first and test more with your own pathologist contacts.",
+      "Name the stain, the assay or the scanner model you support.",
+      "Say if it works with their lab information system.",
+      "Offer a validation plan and not only a demo.",
+      "Write to the group and not to every hospital it serves.",
+      "Ask the manager how many slides leave the lab each day.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get a cytopathologist email list?", "Yes. Name cytopathology as the specialty and we research doctors whose title or profile shows it. It is a small field, so a wide location works better."],
+    ["How many pathologists are there?", "13,206 are on file with Medicare in December 2026. The national register shows 24,503 people with a pathology code, among them many who are retired. The Bureau of Labor Statistics counts 11,110 employees in May 2025 with a median pay of $312,400 ([source](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291222&measure=01&areas=INDUSTRY,STATE,MSA))."],
+    ["How many clinical laboratories are there?", "299,345 hold an active federal certificate in the file of July 2026. 244,230 of them have only a waiver for simple tests. 31,058 have a compliance or accreditation certificate."],
     ["Does the list include speech language pathologists?", "No. Speech language pathologists treat speech and swallowing and are not lab doctors. If you need them, name that role in a separate brief."],
     ["What is a pathologist email list?", "A pathologist email list is a file of pathologists and lab leaders with names, titles, verified business emails and employer details. Lab equipment, diagnostics and software companies use it for outreach. Clean Rows builds each list fresh to the roles and lab types you choose."],
-    ["Can I reach lab managers as well as pathologists?", "Yes. Lab managers and laboratory medical directors are separate title rules in the brief. We label each row so you can split the file by role."],
     ["Can I target reference labs only?", "Yes. Set independent reference labs as the lab type and we leave hospital labs and private groups out."],
-    ["Do you verify medical licenses?", "No. We match each pathologist by the title and employer they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does a pathologist email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get a pathologist email list sample built to your brief",
-    body: "Send the roles, lab types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the kind of lab, the titles and the states. We build a free sample within 24 hours and you need no card, no call and no signup.",
     crossLink: "Selling to labs as businesses? See the [reference lab contacts](/lists/medical-laboratories-email-list). Selling to cancer care teams? Try the [oncologist email list](/lists/oncologists-email-list) instead. Selling to hospital purchasing? Try the [hospital procurement email list](/lists/hospital-procurement-email-list) instead. Selling to blood specialists? See the [hematologists email list](/lists/hematologists-email-list). Hiring field sales people for drug makers? See the [pharmaceutical sales representatives email list](/lists/pharmaceutical-sales-reps-email-list).",
   },
   preview: {
@@ -13125,6 +13179,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-path-labs", "kicker": "LABORATORIES", "heading": "Where are the laboratories that do more than simple tests?", "intro": "299,345 laboratories hold a federal certificate. Eight in ten may do only simple waived tests. The rest are your market for analyzers, reagents and lab software.", "columns": ["Kind of laboratory", "All certificates", "Accredited or compliance certificate"], "rows": [["Physician offices", "115,548", "12,756"], ["Hospitals", "9,386", "6,560"], ["Independent labs", "7,816", "4,483"], ["Community clinics", "7,899", "1,399"], ["Surgery centers", "7,254", "397"]], "close": ["Source: [CMS, file of clinical laboratories, July 2026](https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-clinical-laboratories), our count of active certificates. An accredited or compliance certificate allows tests of moderate or high complexity. A lab with several sites can hold several certificates.", "What to do with it: a pathologist sits mostly behind the hospital and the independent rows, 11,043 labs together. For slide scanners and software take these two. For chemistry analyzers add the 12,756 physician offices and write to the practice manager, who orders there."]},
+    {"at": "afterExtra", "id": "role-path-ties", "kicker": "ONE PATHOLOGIST, SEVERAL HOSPITALS", "heading": "At how many hospitals does a pathologist sign?", "intro": "A third are tied to four or more hospitals. They work for a group and the group chooses the software.", "columns": ["Hospitals", "Pathologists", "Buyer"], "rows": [["None on record", "1,550", "Independent lab"], ["One", "3,344", "Hospital department"], ["Two or three", "3,923", "Pathology group"], ["Four or more", "4,389", "Large group or national lab"]], "close": ["Sources: [CMS, facility affiliation file, December 2026](https://data.cms.gov/provider-data/dataset/27ea-46a8) and [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6), 13,206 pathologists. The buyer column is our reading."]},
     {"at": "afterTitles", "id": "role-path-types", "kicker": "PATHOLOGY EMAIL LIST", "heading": "Cytopathologist, clinical and anatomic pathologist lists", "intro": "Pathology has several fields. Name the one that uses your product.", "columns": ["Specialty", "Works with", "Ask for it when you sell"], "rows": [["Anatomic pathologists", "Tissue samples and slides", "Slide scanners, stains or image software"], ["Clinical pathologists", "Blood and fluid tests", "Analyzers, reagents or lab systems"], ["Cytopathologists", "Single cells, such as smears", "Cell preparation or screening tools"], ["Forensic pathologists", "Cause of death cases", "Case software or specialist equipment"], ["Molecular pathologists", "Gene and protein tests", "Sequencing and test kits"]], "close": ["Doctors who hold both anatomic and clinical training are often listed as AP and CP. Ask for both words in the brief to include them. Selling to imaging doctors too? See the [radiologist email list](/lists/radiologists-email-list). Selling to hospital leaders? See the [chief medical officer email list](/lists/chief-medical-officer-email-list)."]},
     {
       at: "afterTitles",
@@ -13188,6 +13244,7 @@ rolePages.push({
 rolePages.push({
   key: "audiologists",
   slug: "audiologists-email-list",
+  plain: true,
   meta: {
     title: "Audiologist Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -13220,6 +13277,14 @@ rolePages.push({
     titleExample: "Doctor of Audiology",
     titleNote: "Every row, checked against your hearing care title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Audiologist, clinic owner or hearing instrument specialist"],
+      ["Clinic or employer", "", "Private clinic, doctor practice, hospital or store"],
+      ["Verified business email", "", "At the employer, verified before delivery"],
+      ["Phones", "", "Clinic line and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn where it exists. Many owners have none"],
+      ["Size, industry and location", "", "Staff band and town, to tell a single clinic from a chain"],
+    ],
   },
   titleMap: {
     heading: "Which hearing care titles an audiologist email list can cover",
@@ -13234,11 +13299,11 @@ rolePages.push({
       ["Audiology Practice Manager", "Runs clinic operations", "You sell scheduling, billing or supplies"],
     ],
     closing:
-      "Tell us whether hearing instrument specialists count, because they are a separate role from audiologists. Clinic owners and audiologists can come from one order with two title rules.",
+      "Decide if specialists without a doctorate count. If you sell hearing aids they should. If you sell test equipment they mostly should not. Owners always get their own label.",
   },
   count: {
     heading: "How many audiologist contacts can you get?",
-    p1: "We do not sell a fixed file of audiologists, so there is no standard size. Clinic type changes the count most. Private clinics name their owners openly, while hospital departments may list only a department lead.",
+    p1: "9,283 audiologists bill Medicare. 3,819 of them have no group or fewer than ten colleagues, which is the group most sellers want. New York leads with 656 people, then Texas with 626 and California with 546.",
     p2: COUNT_P2,
   },
   extra: {
@@ -13246,7 +13311,7 @@ rolePages.push({
     heading: "An audiologist email list for hearing aid, diagnostics and clinic software teams",
     paragraphs: [
       "Hearing aid makers and distributors reach audiologists and clinic owners who choose which devices to fit. Diagnostics vendors reach clinical directors at groups and hospital departments.",
-      "Clinic software, marketing agencies and patient financing firms reach owners and practice managers. It contains business contact data from public B2B sources only; removal requests are always honored.",
+      "Clinic software, marketing agencies and patient financing firms reach owners and practice managers. Big box stores with hearing centers are listed only on request.",
       "Selling to ear, nose and throat doctors as well? See the [ENT specialist email list](/lists/ent-specialists-email-list). See the [packages](#packages) further down or the full [pricing page](/pricing).",
     ],
   },
@@ -13263,12 +13328,12 @@ rolePages.push({
   },
   built: {
     heading: "How each audiologist list is built",
-    steps: builtSteps(["Brief", "You send the roles, clinic types, patient focus and locations you want, plus any clinics to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You say private clinics, doctor practices, hospitals or stores. Add the states and tell us if hearing instrument specialists count. sales@cleanrowsdata.com answers questions."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Audiologist email list pricing",
-    lead: "A 10,000 contact audiologist email list comes to $19.90 per 1,000 contacts. It is one payment with no seats, subscription or credits.",
+    lead: "$25 brings 1,000 clinic contacts and $199 brings 10,000 across hearing care, each paid once. For one state the small package is enough.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the audiologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order an audiologist list",
@@ -13277,7 +13342,7 @@ rolePages.push({
     heading: "Prebuilt audiologist database or a list built to your brief",
     intro: "Audiologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every hearing care contact in a broad area. When your offer only fits private clinic owners or pediatric audiology, a list built to your brief keeps every row relevant. Comparing data platforms? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
+    close: "Ready files mix audiologists with speech therapists, because official statistics put their offices together. We separate them by hand on the clinic website. How this compares with a yearly tool is explained under [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an audiologist email list",
@@ -13289,24 +13354,24 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from audiologists",
     tips: [
-      "Name their clinic type in the first line.",
-      "Lead with booked appointments, fitting time or patient follow up.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Send one follow up first and test more with your own audiologist contacts.",
+      "Say if your product works with every brand of hearing aid.",
+      "Write about walk ins that did not come back.",
+      "Offer a demo unit for two weeks.",
+      "Mention insurance codes only if you know them.",
+      "Call small clinics in the early afternoon.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is an audiologist email list?", "An audiologist email list is a file of audiologists, hearing clinic owners and hearing care managers with names, titles, verified business emails and clinic details. Hearing aid, diagnostics and software companies use it for outreach. Clean Rows builds each list fresh to the roles and clinic types you choose."],
+    ["How many audiologists are there?", "The Bureau of Labor Statistics counted 13,660 employees in May 2025 and 14,200 jobs with owners included for 2025 ([Outlook](https://www.bls.gov/ooh/healthcare/audiologists.htm)). It expects 11 percent more by 2035."],
+    ["Can over the counter hearing aids replace an audiologist?", "For adults with mild loss they can be bought without a visit. Clinics answer with testing, fitting and service. That is why many owners now look for service plans, booking tools and local marketing."],
     ["Can I target private clinic owners only?", "Yes. Ask for owners of private hearing clinics and we leave hospital departments and ENT practices out. You can add location and clinic size."],
     ["Do you include hearing instrument specialists?", "Only if you ask. They are a different role from audiologists, so we add them as a separate title rule and label them in the file."],
-    ["Do you verify audiology licenses?", "No. We match each audiologist by the title and clinic they list in public sources. We do not check licenses or credentials and we honor every removal request."],
-    ["How much does an audiologist email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
   ],
   closing: {
     heading: "Get an audiologist email list sample built to your brief",
-    body: "Send the roles, clinic types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the clinic type, the titles and the states. We build a free sample within 24 hours. There is no card, no call and no signup.",
     crossLink: "Selling to ear, nose and throat doctors? Try the [ENT specialist email list](/lists/ent-specialists-email-list) instead. Selling to pediatric care? See the [pediatrician email list](/lists/pediatricians-email-list).",
   },
   preview: {
@@ -13321,6 +13386,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-aud-two", "kicker": "TWO PROFESSIONS", "heading": "Audiologist or hearing instrument specialist: who fits aids in your state?", "intro": "Both sell hearing aids. Only the audiologist has a clinical doctorate or master and tests all kinds of hearing loss. In Iowa the specialists are in the lead.", "columns": ["State", "Audiologists", "Hearing instrument specialists", "Tip for the brief"], "rows": [["California", "1,606", "1,419", "Order both"], ["New York", "1,549", "528", "Audiologists are enough"], ["Texas", "1,505", "1,074", "Order both"], ["Florida", "1,425", "1,230", "Order both"], ["Ohio", "976", "489", "Audiologists first"], ["Michigan", "703", "463", "Order both"], ["Iowa", "196", "242", "Start with the specialists"]], "close": ["Source: [National Provider Identifier file, December 2026](https://download.cms.gov/nppes/NPI_Files.html). 22,043 audiologists and 13,652 specialists in the whole country, some no longer active. The tip is our reading.", "What to do with it: for hearing aids and batteries order both titles and label them. For diagnostic devices and implants take audiologists only. In a state with few audiologists the specialist is the shop your buyer walks into."]},
+    {"at": "afterExtra", "id": "role-aud-employer", "kicker": "EMPLOYERS", "heading": "Where do employed audiologists work?", "intro": "An audiologist in a doctor practice does not choose the software. In a private clinic the same person may own it.", "columns": ["Employer", "Audiologists", "What you can sell there"], "rows": [["Offices of audiologists and therapists", "3,660", "Aids, software, marketing"], ["Offices of physicians", "3,660", "Test devices, through the practice manager"], ["Hospitals", "2,060", "Newborn screening, implants"], ["Stores for health products", "1,370", "Through the head office of the chain"], ["Schools", "860", "Classroom systems, through the district"]], "close": ["Source: [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291181&measure=01&areas=INDUSTRY,STATE,MSA), 13,660 employees. Owners of a clinic are not counted. The right column is our reading."]},
     {
       at: "afterTitles",
       id: "role-aud-clinic",
@@ -13382,6 +13449,7 @@ rolePages.push({
 rolePages.push({
   key: "ent-specialists",
   slug: "ent-specialists-email-list",
+  plain: true,
   meta: {
     title: "ENT Specialist Email List: Otolaryngologists | Clean Rows",
     description:
@@ -13414,6 +13482,14 @@ rolePages.push({
     titleExample: "Rhinologist",
     titleNote: "Every row, checked against your ENT title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Otolaryngologist or ENT specialist, with the focus if stated"],
+      ["Practice or hospital", "", "The office where patients come, with the hospital added if you ask"],
+      ["Verified business email", "", "Verified before delivery, at the practice or hospital"],
+      ["Phones", "", "Office line and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn for doctor and practice, where they exist"],
+      ["Size, industry and location", "", "Staff band and town of the main office"],
+    ],
   },
   titleMap: {
     heading: "Which ENT titles an ENT specialist email list can cover",
@@ -13428,11 +13504,11 @@ rolePages.push({
       ["ENT Practice Owner, Practice Administrator", "Owns or runs an ENT practice", "You sell software, billing or marketing"],
     ],
     closing:
-      "Tell us which focus areas count and whether practice administrators belong in the file. Surgeons and owners can come from one order with two title rules.",
+      "Nose, ear, throat, sleep or face: name the part your product is for. Administrators join only if you want them. They come with their own label.",
   },
   count: {
     heading: "How many ENT specialist contacts can you get?",
-    p1: "We do not sell a fixed file of ENT specialists, so there is no standard size. Focus area changes the count most. Neurotologists and facial plastic surgeons are small groups, while general otolaryngologists make up most of the field.",
+    p1: "10,089 ENT doctors are on file with Medicare. California has 1,233, New York 792 and Texas 736. A typical one saw 275 Medicare patients in 2024. The whole field is small, so cover the country and choose the focus.",
     p2: COUNT_P2,
   },
   extra: {
@@ -13458,12 +13534,12 @@ rolePages.push({
   },
   built: {
     heading: "How each ENT specialist list is built",
-    steps: builtSteps(["Brief", "You send the focus areas, care settings, roles and locations you want, plus any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You say office or operating room, the focus and the states. We check with you by email from sales@cleanrowsdata.com before the research starts."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "ENT specialist email list pricing",
-    lead: "At 10,000 contacts, a ENT specialist email list works out to $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
+    lead: "Surgeons, owners and administrators together fill a 10,000 package for $199. For one focus the $25 package with 1,000 contacts is the right size.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the ENT specialist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order an ENT specialist list",
@@ -13472,7 +13548,7 @@ rolePages.push({
     heading: "Prebuilt ENT specialist database or a list built to your brief",
     intro: "ENT specialist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every ENT doctor in a wide area. When your device only fits sinus surgeons or private practices, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "The word ENT finds only a part of the field, since most doctors write otolaryngologist. Ready files that search for one of them lose the others. We look for all spellings. What a subscription costs in comparison you can read in [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an ENT specialist email list",
@@ -13484,26 +13560,25 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from ENT doctors",
     tips: [
-      "Name their focus area in the first line.",
-      "Lead with clinic throughput, operating time or one procedure you support.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Start with one follow up and test more on your own audience.",
+      "Say whether the device works under local anesthesia.",
+      "Write in spring about allergies and in autumn about sinus cases.",
+      "Mention the time per patient in the exam chair.",
+      "Ask if the practice has its own audiologist.",
+      "Send the billing code only after they reply.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get a rhinologists email list?", "Yes. Rhinology is a focus inside ENT, so we look for doctors whose practice or hospital page names nose and sinus care. It is a narrow group, so tell us if general ENT doctors who treat sinus problems also count."],
+    ["How many ENT doctors are there?", "Medicare has 10,089 on file in December 2026 and the national register shows 15,089 people with an ENT code. The labor bureau does not count ENT doctors on their own. It keeps them among 25,140 other surgeons ([May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291249&measure=01&areas=INDUSTRY,STATE,MSA))."],
+    ["Which states have the most ENT doctors?", "California with 1,233, New York with 792, Texas with 736 and Florida with 642. In Vermont, Wyoming, Delaware and Rhode Island there are fewer than thirty each. There a list by region is better than a list by state."],
     ["Is an otolaryngologist the same as an ENT specialist?", "Yes. Otolaryngologist is the medical name and ENT specialist is the everyday one. Both treat the ear, nose and throat and both belong on the same list."],
     ["What is an ENT specialist email list?", "An ENT specialist email list is a file of ear, nose and throat doctors and ENT practice leaders with names, titles, verified business emails and employer details. Device, pharma and practice services companies use it for outreach. Clean Rows builds each ENT specialist email list fresh to the focus areas and roles you choose."],
-    ["What does ENT stand for?", "ENT stands for ear, nose and throat. The formal name of the specialty is otolaryngology, so many doctors list the title Otolaryngologist rather than ENT."],
     ["Can I filter by ENT focus area?", "Yes, where the doctor names it in their title or on the practice website, such as rhinology, otology or head and neck surgery. You can add setting and location."],
-    ["Do you verify medical licenses?", "No. We match each ENT specialist by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
-    ["How much does an ENT specialist email list cost?", "Your ENT specialist email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get an ENT specialist email list sample built to your brief",
-    body: "Send the focus areas, roles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the focus, the setting and the states. A free sample arrives in your inbox within 24 hours. No card, no call and no signup.",
     crossLink: "Selling to hearing care clinics? See the [audiologist email list](/lists/audiologists-email-list). Selling to children's doctors? See the [pediatrician email list](/lists/pediatricians-email-list). Selling to practices that fit braces and aligners? See the [orthodontist email list](/lists/orthodontist-email-list). Selling to lung specialists? See the [pulmonologists email list](/lists/pulmonologists-email-list).",
   },
   preview: {
@@ -13518,6 +13593,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-ent-size", "kicker": "PRACTICE SIZE", "heading": "Do ENT doctors work in small practices?", "intro": "Fewer than people think. More than half are in organizations with 200 or more clinicians. Still, 3,282 doctors work in groups below fifty.", "columns": ["Clinicians in the group", "ENT doctors", "Products that sell there"], "rows": [["No group on record", "805", "Office scopes, allergy kits, billing"], ["2 to 9", "1,011", "Balloon devices, hearing aids"], ["10 to 49", "1,466", "In office CT, sleep tests"], ["50 to 199", "1,148", "Software for several offices"], ["200 to 999", "2,324", "Navigation systems, contracts"], ["1,000 or more", "3,335", "Implants, robots, research"]], "close": ["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6), 10,089 doctors. The product column is our reading. Doctors who treat only children are partly missing.", "What to do with it: if your device is used in the office take the first three rows and write to the owner. If it needs an operating room take the last two and add the head of surgery. Do not send both groups the same price."]},
+    {"at": "afterExtra", "id": "role-ent-official", "kicker": "FOCUS AREAS", "heading": "How many ENT doctors name a focus?", "intro": "The register shows small numbers. Nose and sinus doctors do not even have a code of their own.", "columns": ["Focus in the register", "Doctors"], "rows": [["Facial plastic surgery, two codes together", "1,508"], ["Children", "771"], ["Plastic surgery of head and neck", "713"], ["Ear and nerve surgery", "425"], ["Allergy", "133"], ["Sleep", "64"]], "close": ["Source: [National Provider Identifier file, December 2026](https://download.cms.gov/nppes/NPI_Files.html), 15,089 people with an ENT code. Some of them are retired and a person can have several codes."]},
     {"at": "afterTitles", "id": "role-ent-titles", "kicker": "ENT TITLES", "heading": "Otolaryngologist, rhinologist or ENT doctor: names to put in your brief", "intro": "One specialty goes by many names. A list built on one spelling misses the others.", "columns": ["Name", "What it means", "Use it when"], "rows": [["Otolaryngologist", "The formal name for an ENT doctor", "You want the whole specialty"], ["Otorhinolaryngologist", "The same job with a longer name", "You want every spelling covered"], ["Rhinologist", "Nose and sinus", "You sell sinus implants, scopes or allergy products"], ["Otologist or neurotologist", "Ear and hearing", "You sell hearing implants. See the [audiologists email list](/lists/audiologists-email-list) for hearing tests"], ["Laryngologist", "Voice and throat", "You sell voice or airway products"], ["ENT nurse practitioner or [physician assistant](/lists/physician-assistants-email-list)", "Sees patients inside an ENT practice", "You want more than one contact per practice"]], "close": ["We search all the names that fit your brief and keep the exact title from the source in the file. Nose and allergy products can also fit the [allergists email list](/lists/allergists-immunologists-email-list)."]},
     {
       at: "afterTitles",
@@ -13580,6 +13657,7 @@ rolePages.push({
 rolePages.push({
   key: "hospitals",
   slug: "hospitals-email-list",
+  plain: true,
   meta: {
     title: "Hospitals Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -13612,6 +13690,14 @@ rolePages.push({
     titleExample: "Director of Facilities",
     titleNote: "Every row, checked against your hospital title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "The leader or manager of the department you choose"],
+      ["Hospital", "", "Legal name and the name on the building, if they differ"],
+      ["Verified business email", "", "At the hospital domain, verified before delivery"],
+      ["Phones", "", "Switchboard or department and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn for the person and the hospital, where available"],
+      ["Size, industry and location", "", "Staff band and city. Beds, type and owner can be added from the free file"],
+    ],
   },
   titleMap: {
     heading: "Which departments a hospitals email list can cover",
@@ -13626,11 +13712,11 @@ rolePages.push({
       ["Director of Facilities, Plant Operations Manager", "Runs buildings and equipment", "You sell maintenance, energy or building services"],
     ],
     closing:
-      "Tell us which departments count. One order can hold several departments, each labeled, so you can write one message per department. For care management teams see the [social worker mailing list](/lists/social-workers-email-list).",
+      "List the departments in the order of their importance for you. If a hospital has no such department, we take the person who does the job. For care management see the [social worker mailing list](/lists/social-workers-email-list).",
   },
   count: {
     heading: "How many hospital contacts can you get?",
-    p1: "We do not sell a fixed file of hospitals, so there is no standard size. The number of departments and the hospital types you choose change the count most. Adding facilities and IT leaders to an executive brief widens the file more than adding locations.",
+    p1: "The Medicare file has 5,435 hospitals and 4,501 of them have an emergency department. General hospitals employ 5.8 million people, says the Census. The number of hospitals is fixed, so your list grows with the departments you add and not with more states.",
     p2: COUNT_P2,
   },
   extra: {
@@ -13638,7 +13724,7 @@ rolePages.push({
     heading: "A hospital email list for device, software, staffing and facilities teams",
     paragraphs: [
       "Device and supply companies reach supply chain and clinical department leaders. Software vendors reach CIOs and the department heads who use the product.",
-      "Staffing firms reach chief nursing officers and HR leaders. Facilities and energy firms reach plant operations managers. It contains business contact data from public B2B sources only; removal requests are always honored.",
+      "Staffing firms reach chief nursing officers and HR leaders. Facilities and energy firms reach plant operations managers. Names of patients or visitors never appear.",
       "Selling to the top team only? See the [hospital CEO email list](/lists/hospital-ceo-email-list) or the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to purchasing? See the [hospital procurement email list](/lists/hospital-procurement-email-list).",
       "Selling access control or guarding to hospitals? See the [chief security officer list](/lists/cso-email-list). Selling health records or network tools? See the [CIO contact list](/lists/cio-email-list). Selling to sites that only do same day surgery? See the [surgery centers email list](/lists/ambulatory-surgery-centers-email-list).",
     ],
@@ -13656,12 +13742,12 @@ rolePages.push({
   },
   built: {
     heading: "How each hospital list is built",
-    steps: builtSteps(["Brief", "You send the departments, roles, hospital types and locations you want, plus any hospitals to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You name the departments, the hospital type, the bed range and the states. Attach your customer list and we keep those hospitals out."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Hospitals email list pricing",
-    lead: "A 10,000 contact hospitals email list comes to $19.90 per 1,000 contacts. It is one payment with no seats, subscription or credits.",
+    lead: "Two contacts at each hospital make about 10,000 rows and cost $199. Five departments fit into the $799 package with 50,000 contacts.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the hospitals email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a hospital list",
@@ -13670,7 +13756,7 @@ rolePages.push({
     heading: "Prebuilt hospital database or a list built to your brief",
     intro: "Hospital contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every hospital contact in a broad category. When your offer only fits supply chain at teaching hospitals, a list built to your brief keeps every row relevant. Comparing data platforms? Our page on [subscription or pay per list](/compare/b2b-data-subscriptions) sets out the trade offs.",
+    close: "A ready hospital file sells the switchboard and a chief executive. Department heads are what you need and they are missing or old. You can take our free file for the hospitals and pay only for people. A platform with seats is compared under [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a hospitals email list",
@@ -13682,26 +13768,26 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from hospital leaders",
     tips: [
-      "Name their department in the first line.",
-      "Lead with one operational result: staff time, cost or patient flow.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Send one follow up first and test more with your own hospitals contacts.",
+      "Say which department pays before you say what you sell.",
+      "Use the hospital name and not the name of the system.",
+      "Small hospitals answer faster. Test your text there.",
+      "Ask for the buying group in the second email.",
+      "Do not write to more than two people of one hospital in a week.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a hospitals email list?", "A hospitals email list is a file of hospital executives, department heads and buyers with names, titles, verified business emails and hospital details. Device, software and services companies use it for outreach. Clean Rows builds each list fresh to the departments and hospital types you choose."],
+    ["How many hospitals are there in the United States?", "The Medicare file of November 2026 lists 5,435. 3,094 are acute care hospitals, 1,386 critical access hospitals and 632 psychiatric hospitals. Other counts differ because they add or leave out military, prison and long term hospitals."],
+    ["What is a critical access hospital?", "A small rural hospital with a special Medicare status. 1,353 of the 1,386 have up to 25 beds. The chief executive, the nursing chief and the finance head are often the only leaders you need."],
+    ["How many hospitals are nonprofit?", "2,952 hospitals in the file are nonprofit. 1,144 are for profit or owned by physicians, 1,115 belong to a state, county or hospital district and 224 are federal or tribal."],
     ["Can I order one hospital department only?", "Yes. Name the department, such as nursing or facilities. We build the file around those roles only. You can add hospital type and location."],
-    ["Can I target health systems rather than single hospitals?", "Yes. Set ownership to health systems and we focus on system level leaders or on the hospitals inside the systems you name."],
     ["Do you include patient data?", "No. The hospitals email list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
-    ["How much does a hospitals email list cost?", "The 10,000 contact package costs $199 at Clean Rows, paid once. The 50,000 package is $799 and anything from 100,000 up is quoted. Nothing renews and nothing is billed per seat."],
     ["What is a hospital decision makers email list?", "It is a file of the hospital leaders who approve spend, with names, exact titles, verified work emails and hospital details. Clean Rows builds it fresh to the roles you choose, from chief executives to purchasing directors."],
-    ["Can I mix several decision roles in one list?", "Yes. Brief every role you want in one order. Each person is a separate row with their own title, so you can write to each role differently."],
   ],
   closing: {
     heading: "Get a hospitals email list sample built to your brief",
-    body: "Send the departments, hospital types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the departments, the hospital type and the states. You get a free sample within 24 hours and we ask for no card, no call and no signup.",
     crossLink: "Selling to labs as businesses? See the [medical laboratories email list](/lists/medical-laboratories-email-list). Selling IT? See the [list of IT directors in hospitals](/lists/hospital-it-directors-email-list). Selling hygiene or disinfection? See the [infection control email list](/lists/infection-control-directors-email-list). Selling HR services? See the [HR directors at hospitals list](/lists/hospital-hr-directors-email-list). Selling to the newborn intensive care unit? See the [neonatology email list](/lists/neonatologists-email-list). Selling to the anesthesia team? See the [anesthesiologists email list](/lists/anesthesiologists-email-list). Selling to dentists who treat children? See the [pediatric dentists email list](/lists/pediatric-dentists-email-list). Selling to the hospital pharmacy? See the [pharmacy directors email list](/lists/pharmacy-directors-email-list).",
   },
   preview: {
@@ -13716,6 +13802,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-hosp-types", "kicker": "5,435 HOSPITALS", "heading": "Which types of hospitals are there and how large are they?", "intro": "A hospital can have eight beds or eight hundred. Type and size decide how many departments exist and who buys.", "columns": ["Type", "Hospitals", "Up to 25 beds", "400 beds or more"], "rows": [["Acute care", "3,094", "209", "397"], ["Critical access", "1,386", "1,353", "0"], ["Psychiatric", "632", "82", "11"], ["Veterans", "132", "not in the file", "not in the file"], ["Children's", "94", "2", "12"], ["Rural emergency", "49", "not in the file", "not in the file"], ["Military", "32", "not in the file", "not in the file"]], "close": ["Sources: [CMS, Hospital General Information, November 2026](https://data.cms.gov/provider-data/dataset/xubh-q36u) and beds from the [Medicare cost reports of 2024](https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report). 16 cancer and long term hospitals are left out of the table. Our [free list of hospitals](/directories/list-of-hospitals) has every row.", "What to do with it: for a critical access hospital order two or three people, because one manager runs several departments. For the 423 hospitals with 400 beds or more order the department head and the buyer. Start with the type and pick the state last."]},
+    {"at": "afterExtra", "id": "role-hosp-states", "kicker": "TEN STATES", "heading": "Where are the most hospitals?", "intro": "Texas has the most hospitals and one in five of them is a small rural one. New York has fewer and larger ones.", "columns": ["State", "Hospitals", "Critical access", "400 beds or more"], "rows": [["Texas", "470", "94", "38"], ["California", "378", "38", "38"], ["Florida", "223", "12", "35"], ["Illinois", "193", "56", "17"], ["New York", "193", "21", "28"], ["Ohio", "193", "33", "20"], ["Pennsylvania", "188", "18", "18"], ["Louisiana", "162", "27", "5"], ["Michigan", "150", "36", "13"], ["Georgia", "148", "31", "14"]], "close": ["Same sources. A hospital with several buildings under one number counts once. The companies behind general hospitals are counted in the [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)."]},
     {
       at: "afterTitles",
       id: "role-hosp-offer",
@@ -13800,6 +13888,7 @@ rolePages.push({
 rolePages.push({
   key: "hospital-procurement",
   slug: "hospital-procurement-email-list",
+  plain: true,
   meta: {
     title: "Hospital Procurement Email List: 10,000 for $199",
     description:
@@ -13832,6 +13921,14 @@ rolePages.push({
     titleExample: "Value Analysis Coordinator",
     titleNote: "Every row, checked against your procurement title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Supply chain executive, purchasing director, buyer or value analysis lead"],
+      ["Hospital or system", "", "The level where the person buys, since many systems buy centrally"],
+      ["Verified business email", "", "At the hospital or system, verified before delivery"],
+      ["Phones", "", "Purchasing office or main line and a mobile where found"],
+      ["Profile links", "", "LinkedIn for the buyer and the hospital, where they exist"],
+      ["Size, industry and location", "", "Staff band and city. Beds can be matched from public files"],
+    ],
   },
   titleMap: {
     heading: "Which purchasing titles a hospital procurement email list can cover",
@@ -13846,11 +13943,11 @@ rolePages.push({
       ["Contract Manager, Sourcing Manager", "Negotiates and tracks supplier contracts", "You sell services under contract"],
     ],
     closing:
-      "Tell us which purchasing levels count. Executives and buyers can come from one order with two title rules. Each row is labeled.",
+      "Buyers order, value analysis checks and the supply chain executive signs. Tell us which step you are at. Each row carries the level, so you can write three different emails.",
   },
   count: {
     heading: "How many hospital procurement contacts can you get?",
-    p1: "We do not sell a fixed file of hospital buyers, so there is no standard size. The purchasing levels you choose change the count most. Large systems often run purchasing centrally, so one system can hold several supply chain leaders while small hospitals may have one materials manager.",
+    p1: "1,134 hospital companies with 500 or more employees run three of four hospital locations. That is the number of large buying centers. Each has several people: an executive, a director, category buyers and value analysis. Small hospitals add about one person each.",
     p2: COUNT_P2,
   },
   extra: {
@@ -13876,12 +13973,12 @@ rolePages.push({
   },
   built: {
     heading: "How each hospital procurement list is built",
-    steps: builtSteps(["Brief", "You send the purchasing roles, hospital types, sizes and locations you want, plus any systems to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You say what you sell, the purchasing levels, the bed range and the states. Add your group purchasing contracts and we note which members to look for first. sales@cleanrowsdata.com takes the brief."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Hospital procurement email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
+    lead: "For $25 you test 1,000 buyers. For $199 you get 10,000 purchasing and supply contacts, paid once.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the hospital procurement email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a hospital procurement list",
@@ -13890,7 +13987,7 @@ rolePages.push({
     heading: "Prebuilt hospital procurement database or a list built to your brief",
     intro: "Hospital procurement contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every hospital buyer in a broad category. When your product goes through value analysis at teaching hospitals only, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "In many ready files purchasing means one general inbox. Buyers move between categories and systems centralize them. We look for named people after you order. For a comparison with a yearly platform see [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a hospital procurement email list",
@@ -13902,23 +13999,24 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from hospital buyers",
     tips: [
-      "Name the product category in the first line.",
-      "Lead with cost, supply reliability or a contract they can use.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Try one follow up, then test further steps on your own hospital procurement contacts.",
+      "Name the item you replace and its use per month.",
+      "Say which group purchasing contract covers you.",
+      "Give delivery times before the price.",
+      "Ask for the value analysis form in the first reply.",
+      "Do not go around the buyer to the doctor without telling them.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["How do I find the email address of a hospital procurement VP?", "Start with the hospital or health system leadership page to get the name and title. Then verify the business email with a checking tool before you write. Clean Rows does this for a whole list of hospitals at once."],
+    ["What does a hospital procurement department do?", "It buys supplies, devices and services, manages contracts and keeps the stock. In a system this happens in one central office. In a small hospital one materials manager does all of it."],
+    ["How do hospitals decide on a new product?", "A doctor or nurse asks for it. A value analysis group compares cost and results. Then purchasing negotiates. In small hospitals the chief executive or the finance head joins at the end."],
     ["Do hospitals buy through group purchasing organizations?", "Many do. A group purchasing organization agrees prices for its members, while each hospital still chooses which products to use. Purchasing directors and value analysis leads remain the people to convince."],
-    ["Can I get purchasing and procurement contacts outside hospitals?", "Yes, as a separate brief. Name the industries and the purchasing titles you want. Keep hospital buyers in their own file, since their buying steps differ."],
     ["What is a hospital procurement email list?", "A hospital procurement email list is a file of hospital purchasing, supply chain and materials management leaders with names, titles, verified business emails and hospital details. Supply, device and services companies use it for outreach. Clean Rows builds each hospital procurement email list fresh to the roles and hospital types you choose."],
     ["Do you include value analysis committee members?", "Yes, where a hospital lists a value analysis role in public sources. Ask for value analysis coordinators and managers as their own title rule."],
     ["Can I reach health system supply chain leaders only?", "Yes. Set ownership to health systems and the level to supply chain executives. We leave single hospital buyers out."],
     ["Do you include patient data?", "No. The hospital procurement email list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
-    ["How much does a hospital procurement email list cost?", "10,000 contacts on your hospital procurement email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
+
   ],
   closing: {
     heading: "Get a hospital procurement email list sample built to your brief",
@@ -13937,6 +14035,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-hproc-stock", "kicker": "WHAT IS ON THE SHELF", "heading": "How much stock does a hospital hold?", "intro": "Hospitals report the value of their inventory to Medicare. It shows how a buyer thinks: a small hospital keeps half a million dollars on the shelf and a large one more than twenty.", "columns": ["Beds", "Hospitals", "Inventory, median", "Total costs, median"], "rows": [["1 to 25", "1,597", "$0.5 million", "$28 million"], ["26 to 99", "966", "$1.8 million", "$77 million"], ["100 to 199", "825", "$4.3 million", "$184 million"], ["200 to 399", "706", "$9.0 million", "$389 million"], ["400 or more", "400", "$22.3 million", "$1,024 million"]], "close": ["Source: [Medicare cost reports of 2024](https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report), general and critical access hospitals, latest report of each, our calculation. 53 reports have no beds. The inventory is the median of the 4,139 hospitals that report one. It covers drugs and supplies together.", "What to do with it: with fewer than 100 beds one materials manager buys everything, so one contact is enough. From 200 beds order the category buyer, the value analysis lead and the director. Talk about shelf space to small hospitals and about contract terms to large ones."]},
+    {"at": "afterExtra", "id": "role-hproc-firms", "kicker": "WHO SIGNS", "heading": "How many hospital companies can sign a contract?", "intro": "5,777 hospital locations belong to 2,513 companies. The contract is signed by the company.", "columns": ["Employees of the company", "Companies", "Hospital locations"], "rows": [["Fewer than 100", "457", "469"], ["100 to 499", "921", "953"], ["500 or more", "1,134", "4,354"]], "close": ["Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), general hospitals. The rows add up to one company less than the official total of 2,513. For comparison, all industries together employ 84,320 purchasing managers ([Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=110000&occupation=113061&measure=01&areas=INDUSTRY,STATE,MSA)). There is no separate number for hospitals here."]},
     {"at": "afterTitles", "id": "role-proc-vp", "kicker": "WHO SIGNS WHAT", "heading": "Hospital procurement VP, director or buyer: who to email", "intro": "Large health systems buy as a group. Single hospitals often buy on their own. Match the level to the size of your deal.", "columns": ["Level", "Title to ask for", "Email this person about"], "rows": [["System", "VP of Supply Chain, Chief Supply Chain Officer", "Contracts that cover every hospital in the system"], ["Hospital", "Director of Purchasing, Procurement Director", "Products used across one hospital"], ["Department", "Materials Manager, Operating Room Director", "Supplies one department runs through each week"], ["Review", "Value Analysis Manager", "Evidence for a new product before a trial"], ["Order desk", "Buyer, Purchasing Agent", "Quotes and repeat orders"]], "close": ["Send clinical proof to value analysis and price terms to purchasing. For surgery centers outside hospitals see the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list). For the executives above procurement see the [hospital CEO email list](/lists/hospital-ceo-email-list)."]},
     {
       at: "afterTitles",
@@ -14004,6 +14104,7 @@ rolePages.push({
 rolePages.push({
   key: "healthcare-executives",
   slug: "healthcare-executives-email-list",
+  plain: true,
   meta: {
     title: "Healthcare Executives Email List: 10,000 for $199",
     description:
@@ -14036,6 +14137,14 @@ rolePages.push({
     titleExample: "Chief Operating Officer",
     titleNote: "Every row, checked against your executive title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "CEO, COO, CFO, CIO, CMO or CNO, with the level written out"],
+      ["Organization", "", "Hospital, system, home health company or physician group"],
+      ["Verified business email", "", "At the organization, verified before delivery"],
+      ["Phones", "", "Office of the executive or main line, with a mobile where found"],
+      ["Profile links", "", "LinkedIn of the leader and the organization, where they exist"],
+      ["Size, industry and location", "", "Staff band, type of care and the city of the head office"],
+    ],
   },
   titleMap: {
     heading: "Which C suite titles a healthcare executives email list can cover",
@@ -14050,11 +14159,11 @@ rolePages.push({
       ["CIO, Chief Digital Officer", "Owns technology", "You sell software or infrastructure"],
     ],
     closing:
-      "Tell us which executive roles count. Each row is labeled by role, so you can send one message to CFOs and another to chief nursing officers from the same file.",
+      "Name the function that owns your topic. A nursing chief and a finance chief should not get the same email. Every row shows the function, so you can split the file in a minute.",
   },
   count: {
     heading: "How many healthcare executive contacts can you get?",
-    p1: "We do not sell a fixed file of healthcare executives, so there is no standard size. The roles and organization types you choose change the count most. Health systems name more executives publicly than small independent hospitals.",
+    p1: "There is no register of healthcare executives. The size of the market follows from the companies: 4,544 with 500 or more employees and 18,779 with 100 to 499. Multiply by the roles you need and you know if 1,000 or 10,000 contacts fit.",
     p2: COUNT_P2,
   },
   extra: {
@@ -14080,12 +14189,12 @@ rolePages.push({
   },
   built: {
     heading: "How each healthcare executive list is built",
-    steps: builtSteps(["Brief", "You send the executive roles, organization types, sizes and locations you want, plus any systems to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You give the kinds of care, the smallest staff size, the roles and the states. We confirm the title list with you before research begins."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Healthcare executives email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
+    lead: "Ten thousand leaders cost $199 and fifty thousand cost $799. Both are one payment. For CEOs of one kind of care the $25 package does it.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the healthcare executives email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a healthcare executive list",
@@ -14094,7 +14203,7 @@ rolePages.push({
     heading: "Prebuilt healthcare executive database or a list built to your brief",
     intro: "Healthcare executive contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every healthcare executive in a broad category. When your offer only suits chief nursing officers at health systems, a list built to your brief keeps every row relevant. Thinking about a data platform instead? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "Leaders move and systems merge. In a ready file both stay hidden until the emails bounce. We check the leadership page of each organization for your order. The case for and against a platform is under [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a healthcare executives email list",
@@ -14106,20 +14215,20 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from healthcare executives",
     tips: [
-      "Name their organization type in the first line.",
-      "Lead with one board level result: cost, staffing or quality.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Try one follow up, then test further steps on your own healthcare executives contacts.",
+      "Refer to a public plan, a new building or a merger.",
+      "Use three sentences and one number.",
+      "Write from a person with the same rank, if you have one.",
+      "Copy nobody. Write to the second person separately.",
+      "Give the assistant a clear subject and a time frame.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a healthcare executives email list?", "A healthcare executives email list is a file of hospital and health system leaders with names, titles, verified business emails and employer details. Software, consulting and staffing companies use it for outreach. Clean Rows builds each healthcare executives email list fresh to the roles and organization types you choose."],
-    ["Can I limit the list to hospital executives?", "Yes. Set the organization type to hospitals and we leave physician groups and post acute providers out. You can also pick health systems only."],
+    ["What is a healthcare executive?", "A leader with responsibility for a whole organization or a main function, such as the CEO, CFO, CIO or chief nursing officer. Directors of one department are a level below. We add them only when you ask."],
+    ["How many hospital companies are there?", "2,513 firms run general hospitals with 5,777 locations and 5.8 million employees, says the Census Bureau for 2023. 1,134 of them have 500 or more employees. A health system with twenty hospitals counts as one firm."],
     ["Can I mix roles in one order?", "Yes. One order can hold CEOs, CFOs and chief nursing officers. Each row is labeled by role so you can split the file."],
     ["Do you include patient data?", "No. The healthcare executives email list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
-    ["How much does a healthcare executives email list cost?", "10,000 contacts on your healthcare executives email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a healthcare executives email list sample built to your brief",
@@ -14138,6 +14247,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-hexec-market", "kicker": "BEYOND HOSPITALS", "heading": "Which healthcare companies are large enough for a C suite?", "intro": "Hospitals come to mind first. Yet clinics, home care and care for the elderly have about as many large companies.", "columns": ["Kind of company", "Companies", "With 100 to 499 employees", "With 500 or more"], "rows": [["General hospitals", "2,513", "921", "1,134"], ["Physician offices", "135,141", "2,154", "1,059"], ["Outpatient care centers", "28,528", "1,947", "1,047"], ["Services for the elderly and disabled", "31,930", "2,950", "840"], ["Home health care", "29,240", "1,908", "767"], ["Nursing homes", "10,890", "3,196", "581"], ["Assisted living", "15,053", "561", "381"]], "close": ["Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html). A company that runs hospitals and clinics counts in both rows, so do not add them. All of health care and social assistance has 4,544 firms with 500 or more employees.", "What to do with it: above 500 employees order one name for each function. Between 100 and 499 order the CEO and the finance head, because the other chairs are often empty. Nursing homes and elderly care have the most companies of this middle size."]},
+    {"at": "afterExtra", "id": "role-hexec-managers", "kicker": "THE LEVEL BELOW", "heading": "Where do health services managers work?", "intro": "Executives decide and managers prepare the choice. The official count shows where the second level sits.", "columns": ["Employer", "Managers"], "rows": [["General hospitals", "158,730"], ["Physician offices", "80,410"], ["Outpatient centers", "46,770"], ["Offices of other practitioners", "31,850"], ["Nursing homes", "30,930"]], "close": ["Source: [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=110000&occupation=119111&measure=01&areas=INDUSTRY,STATE,MSA), 597,080 employed medical and health services managers. Chief executives are counted elsewhere and are not in this table."]},
     {
       at: "afterTitles",
       id: "role-hcx-offer",
@@ -14199,6 +14310,7 @@ rolePages.push({
 rolePages.push({
   key: "chief-medical-officer",
   slug: "chief-medical-officer-email-list",
+  plain: true,
   meta: {
     title: "Chief Medical Officer Email List: 10,000 for $199",
     description:
@@ -14231,6 +14343,14 @@ rolePages.push({
     titleExample: "Chief Medical Information Officer",
     titleNote: "Every row, checked against your medical leadership title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Chief medical officer, medical director or chief quality officer, with the level"],
+      ["Organization", "", "Hospital, medical group, insurer or life science company"],
+      ["Verified business email", "", "At the organization, verified before delivery"],
+      ["Phones", "", "Office of the medical staff or main line and a mobile where found"],
+      ["Profile links", "", "LinkedIn of the leader and the organization, where they exist"],
+      ["Size, industry and location", "", "Staff band, type and city of the head office"],
+    ],
   },
   titleMap: {
     heading: "Which medical leadership titles a chief medical officer email list can cover",
@@ -14245,11 +14365,11 @@ rolePages.push({
       ["Chief Clinical Officer", "Leads clinical operations", "You sell clinical operations programs"],
     ],
     closing:
-      "Tell us which medical leadership roles count and whether you want providers, health companies or both. Each row is labeled by role and organization type.",
+      "The three letters are shared with marketing. We take only medical leaders for this page. Tell us if medical directors of single departments count, because they change the number most.",
   },
   count: {
     heading: "How many chief medical officer contacts can you get?",
-    p1: "We do not sell a fixed file of chief medical officers, so there is no standard size. Organization type changes the count most. Every hospital system has medical leaders, while many small health companies do not name a CMO publicly.",
+    p1: "The provider side has 5,470 medical groups with fifty or more clinicians and 5,435 hospitals. Insurers, drug and device companies come on top. Many systems share one medical chief, so expect fewer names than organizations.",
     p2: COUNT_P2,
   },
   extra: {
@@ -14257,7 +14377,7 @@ rolePages.push({
     heading: "A CMO contact list for clinical software, quality and life sciences teams",
     paragraphs: [
       "Clinical software vendors reach chief medical information officers and CMOs who sponsor new tools. Quality and patient safety vendors reach chief quality officers.",
-      "Life sciences service firms reach CMOs and medical affairs leaders at pharma and device companies. Physician staffing firms reach medical directors. The chief medical officer email list holds business contact data from public B2B sources only and we honor removal requests.",
+      "Life sciences service firms reach CMOs and medical affairs leaders at pharma and device companies. Physician staffing firms reach medical directors. Doctors without a leadership role are never added to fill a list.",
       "Selling to the rest of the C suite? See the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to marketing chiefs instead? The [CMO email list](/lists/cmo-email-list) covers chief marketing officers.",
       "Need the leader the CMO reports to? See the [hospital CEO email list](/lists/hospital-ceo-email-list).",
     ],
@@ -14275,12 +14395,12 @@ rolePages.push({
   },
   built: {
     heading: "How each chief medical officer list is built",
-    steps: builtSteps(["Brief", "You send the roles, organization types, sizes and locations you want, plus any organizations to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You choose providers, health companies or both, the smallest size, the titles and the states. We send the title list back for a yes before we start."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Chief medical officer email list pricing",
-    lead: "Per 1,000 contacts, the 10,000 row chief medical officer email list costs $19.90. Nothing renews and there are no seats or credits.",
+    lead: "1,000 medical leaders cost $25, which is enough for a first test with large groups. 10,000 with directors and quality chiefs cost $199.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the chief medical officer email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a chief medical officer list",
@@ -14289,7 +14409,7 @@ rolePages.push({
     heading: "Prebuilt chief medical officer database or a list built to your brief",
     intro: "Chief medical officer contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every medical leader in a broad category. When your offer only fits CMIOs at health systems, a list built to your brief keeps the file on target. Comparing data platforms? Compare the two in [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "Ready files sort by the letters CMO and mix doctors with marketing people. We read the title and the profile of each person. For a comparison with platforms that charge for each seat see [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a chief medical officer email list",
@@ -14301,20 +14421,21 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from chief medical officers",
     tips: [
-      "Name their organization type in the first line.",
-      "Lead with a clinical result such as quality, safety or physician time.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "One follow up is a safe start; test more with your chief medical officer audience.",
+      "Mention a public quality measure and nothing confidential.",
+      "Write as a peer. Many still see patients one day a week.",
+      "Bring a study with a control group.",
+      "Ask which committee has to agree.",
+      "Leave price talk to the finance chief.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a chief medical officer email list?", "A chief medical officer email list is a file of physician executives and medical leaders with names, titles, verified business emails and employer details. Clinical software, quality and life sciences firms use it for outreach. Clean Rows builds each chief medical officer email list fresh to the roles and organization types you choose."],
+    ["What does a chief medical officer do?", "The role leads the physicians of a hospital, a group or a health company. Quality, safety and clinical rules belong to it. In a drug company the same title is responsible for trials and drug safety."],
+    ["Who does the chief medical officer report to?", "In a hospital mostly to the CEO. In a health system the medical chief of a single hospital can report to a system chief as well. Large contracts often need both, so ask for the two levels."],
     ["Is this the same audience as a CMO email list for marketing?", "No. CMO can mean chief medical officer or chief marketing officer. This page covers chief medical officers. For marketing chiefs, see the CMO email list for marketing leaders."],
     ["Can I reach CMOs at pharma and device companies?", "Yes. Set the organization type to pharma or device companies and we leave providers out. You can add company size and location."],
     ["Do you include patient data?", "No. The chief medical officer email list holds business contact data for staff and leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
-    ["How much does a chief medical officer email list cost?", "A chief medical officer email list of 10,000 contacts costs $199, paid once. For bigger campaigns, 50,000 contacts are $799 and 100,000 or more are quoted for your brief. No seat or subscription fees apply."],
   ],
   closing: {
     heading: "Get a chief medical officer email list sample built to your brief",
@@ -14333,6 +14454,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-cmed-groups", "kicker": "MEDICAL GROUPS", "heading": "How many medical groups are large enough for a chief medical officer?", "intro": "Nobody counts chief medical officers. But Medicare shows how many clinicians each group has. A full time medical chief makes sense from about fifty.", "columns": ["Clinicians in the group", "Groups", "Medical leader you can expect"], "rows": [["1,000 or more", "211", "Chief medical officer with deputies and a quality chief"], ["200 to 999", "1,162", "Chief medical officer"], ["50 to 199", "4,097", "Medical director or president of the group"], ["10 to 49", "15,486", "A partner who leads next to clinic work"], ["Fewer than 10", "62,943", "No separate role"]], "close": ["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6), our count of 83,899 organizations. The last column is our reading. A health system can appear with more than one organization.", "What to do with it: the first three rows are 5,470 groups. That is the realistic market for clinical software among providers. Order one leader for each group and add the quality chief only for the first two rows."]},
+    {"at": "afterExtra", "id": "role-cmed-stars", "kicker": "QUALITY PRESSURE", "heading": "Which hospitals have a reason to talk about quality?", "intro": "Medicare gives hospitals one to five stars. The rating is public and lands on the desk of the medical chief.", "columns": ["Rating", "Hospitals", "Opening for your email"], "rows": [["5 stars", "384", "Ask how they did it, offer a case study"], ["4 stars", "944", "One measure away from the top"], ["3 stars", "981", "Average, show what peers changed"], ["2 stars", "659", "Name one weak measure and a fix"], ["1 star", "198", "Offer help with a plan and stay polite"]], "close": ["Source: [CMS, Hospital General Information, November 2026](https://data.cms.gov/provider-data/dataset/xubh-q36u). 2,269 hospitals have no rating, many because they are small. The last column is our idea. Never use a low rating to shame somebody."]},
     {
       at: "afterTitles",
       id: "role-cmo-org",
@@ -14396,6 +14519,7 @@ rolePages.push({
 rolePages.push({
   key: "dermatologists",
   slug: "dermatologists-email-list",
+  plain: true,
   meta: {
     title: "Dermatologist Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -14428,6 +14552,14 @@ rolePages.push({
     titleExample: "Mohs Surgeon",
     titleNote: "Every row, checked against your dermatology title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Dermatologist, Mohs surgeon or medical director, as shown by the practice"],
+      ["Practice", "", "Name and website, so you can see the services before you write"],
+      ["Verified business email", "", "Verified before delivery. Shared inboxes are marked"],
+      ["Phones", "", "The number patients call and a mobile where we find one"],
+      ["Profile links", "", "LinkedIn of the doctor or the practice, where there is one"],
+      ["Size, industry and location", "", "Number of staff and the city of the largest office"],
+    ],
   },
   titleMap: {
     heading: "Which dermatology titles a dermatologist email list can cover",
@@ -14442,11 +14574,11 @@ rolePages.push({
       ["Practice Administrator", "Runs operations at a practice or group", "You sell scheduling, billing or supplies"],
     ],
     closing:
-      "Tell us whether you want medical, surgical or cosmetic focus and whether owners count as their own group. Each row is labeled by role.",
+      "Write down the treatment you support. Fillers, light therapy and skin cancer surgery lead to three different lists. Each row carries the role.",
   },
   count: {
     heading: "How many dermatologist contacts can you get?",
-    p1: "We do not sell a fixed file of dermatologists, so there is no standard size. Focus area changes the count most. Mohs surgeons and pediatric dermatologists are small groups, while general dermatologists make up most of the field.",
+    p1: "14,319 dermatologists and Mohs surgeons bill Medicare. California has 1,987, Florida 1,173 and Texas 1,162. More than half, 8,360 of the general dermatologists, show no hospital tie, so an office address is the right one.",
     p2: COUNT_P2,
   },
   extra: {
@@ -14471,12 +14603,12 @@ rolePages.push({
   },
   built: {
     heading: "How each dermatologist list is built",
-    steps: builtSteps(["Brief", "You send the focus areas, practice types, roles and locations you want, plus any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You choose medical, surgical or cosmetic focus, the practice size and the states. Send it with the form or to sales@cleanrowsdata.com."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Dermatologist email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
+    lead: "10,000 skin care contacts are $199 in one payment. If only Mohs surgeons matter, 1,000 contacts for $25 cover the whole field.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the dermatologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a dermatologist list",
@@ -14485,7 +14617,7 @@ rolePages.push({
     heading: "Prebuilt dermatologist database or a list built to your brief",
     intro: "Dermatologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every dermatologist in a broad area. When your device only fits cosmetic practices, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "A ready file cannot tell a skin cancer clinic from a cosmetic office. That is the one thing a laser company has to know. We read the service page of each practice for your order. What a yearly tool costs in comparison is on the page [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a dermatologist email list",
@@ -14497,20 +14629,20 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from dermatologists",
     tips: [
-      "Name their focus in the first line: medical or cosmetic.",
-      "Lead with patient bookings, chair time or one procedure you support.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Try one follow up, then test further steps on your own dermatologist contacts.",
+      "Name the treatment and the skin type it is made for.",
+      "Write in January or September, before the busy seasons.",
+      "Send two photos of results with consent and leave out adjectives.",
+      "Tell the owner how many sessions pay for the device.",
+      "Give the office manager the training plan in the same email.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a dermatologist email list?", "A dermatologist email list is a file of dermatologists and dermatology practice leaders with names, titles, verified business emails and practice details. Aesthetic, pharma and practice services companies use it for outreach. Clean Rows builds each dermatologist email list fresh to the focus areas and roles you choose."],
+    ["How many dermatologists are there?", "14,319 bill Medicare as dermatologists or Mohs surgeons in December 2026. The Bureau of Labor Statistics counts 11,370 employees in May 2025 and 10,170 of them work in physician offices ([source](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291213&measure=01&areas=INDUSTRY,STATE,MSA)). Owners who are not on a payroll are missing in the second number."],
+    ["Which states have the most dermatologists?", "California with 1,987, Florida with 1,173, Texas with 1,162 and New York with 1,137. New York leads among employed dermatologists with 2,070. For a small test one of these four states is enough."],
     ["Can I target cosmetic dermatology practices only?", "Yes, where the practice lists cosmetic services on its own website. Set cosmetic as the focus and we leave medical only practices out."],
     ["Do you include med spa owners?", "Only if you ask. Med spas are a different business from dermatology practices, so we add them as a separate rule and label them in the file."],
-    ["Do you verify medical licenses?", "No. We match each dermatologist by the title and employer they list in public sources. We make no license or credential checks and remove anyone who asks."],
-    ["How much does a dermatologist email list cost?", "10,000 contacts on your dermatologist email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a dermatologist email list sample built to your brief",
@@ -14529,6 +14661,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-derm-size", "kicker": "PRACTICE SIZE", "heading": "Do dermatologists work alone or in large groups?", "intro": "Both ends are strong. A third is alone or with fewer than ten clinicians and another third is in organizations with 200 or more.", "columns": ["Clinicians in the group", "Dermatologists", "A first message that fits"], "rows": [["No group on record", "1,605", "One device, one price, one call"], ["2 to 9", "3,383", "Return on a laser in months"], ["10 to 49", "2,758", "A pilot in one office, then the others"], ["50 to 199", "1,865", "Terms for all offices of the group"], ["200 to 999", "1,599", "Contract and service level"], ["1,000 or more", "3,109", "University hospital, research and teaching"]], "close": ["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6), 14,319 dermatologists and Mohs surgeons. The message column is our reading. Offices that take no insurance at all are missing here.", "What to do with it: for cosmetic devices take the first three rows, 7,746 doctors. Ask us to keep offices whose website shows cosmetic services. For drugs and biopsies take every row and split by state."]},
+    {"at": "afterExtra", "id": "role-derm-official", "kicker": "FOCUS", "heading": "How many dermatologists have a special focus?", "intro": "The national register shows how narrow a niche is before you pay for it.", "columns": ["Focus", "Doctors in the register", "What they buy"], "rows": [["Mohs surgery", "1,554", "Lab equipment, stains, closure material"], ["Procedural dermatology", "641", "Lasers, surgical tools"], ["Skin pathology", "524", "Microscopes, digital slides"], ["Children", "261", "Creams, light therapy"]], "close": ["Source: [National Provider Identifier file, December 2026](https://download.cms.gov/nppes/NPI_Files.html), 19,216 people with a dermatology code. A doctor who does cosmetic work seldom says so in a register. We find it on the website. The right column is our reading."]},
     {
       at: "afterTitles",
       id: "role-derm-type",
@@ -14590,6 +14724,7 @@ rolePages.push({
 rolePages.push({
   key: "neurologists",
   slug: "neurologists-email-list",
+  plain: true,
   meta: {
     title: "Neurologist Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -14622,6 +14757,14 @@ rolePages.push({
     titleExample: "Movement Disorders Neurologist",
     titleNote: "Every row, checked against your neurology title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "With the subspecialty, such as epilepsy or stroke, where the doctor states it"],
+      ["Employer", "", "Practice, hospital or university, with the website domain"],
+      ["Verified business email", "", "Work address at the employer, verified before delivery"],
+      ["Phones", "", "Clinic line in every row and a mobile when we find one"],
+      ["Profile links", "", "LinkedIn pages of doctor and employer, where available"],
+      ["Size, industry and location", "", "Staff band and city, so academic centers can be split from offices"],
+    ],
   },
   titleMap: {
     heading: "Which neurology titles a neurologist email list can cover",
@@ -14636,11 +14779,11 @@ rolePages.push({
       ["Neuroscience Center Director, Neurology Chair", "Leads a neurology program", "You sell to the program as a whole"],
     ],
     closing:
-      "Tell us which subspecialties count and whether program leaders belong in the neurologist email list. Each row is labeled by subspecialty where the doctor names one.",
+      "Write down which fields of neurology you serve. If you leave it open, we include general neurologists and mark the field where a doctor names it.",
   },
   count: {
     heading: "How many neurologist contacts can you get?",
-    p1: "We do not sell a fixed file of neurologists, so there is no standard size. Subspecialty changes the count most. Epileptologists and movement disorders neurologists are much smaller groups than general neurologists.",
+    p1: "19,085 neurologists are on file with Medicare. California has 2,261, New York 1,844 and Florida 1,500. A narrow field such as epilepsy or movement disorders leaves a few hundred, so combine states before you combine fields.",
     p2: COUNT_P2,
   },
   extra: {
@@ -14665,12 +14808,12 @@ rolePages.push({
   },
   built: {
     heading: "How each neurologist list is built",
-    steps: builtSteps(["Brief", "You send the subspecialties, care settings, roles and locations you want, plus any centers to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You send the conditions you serve, the kind of employer, the states and any system to leave out. An email to sales@cleanrowsdata.com starts the work."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Neurologist email list pricing",
-    lead: "At 10,000 contacts, a neurologist email list works out to $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
+    lead: "One payment of $199 brings 10,000 contacts from neurology and its neighbors. For neurologists in a few states 1,000 contacts for $25 will do.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the neurologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a neurologist list",
@@ -14679,7 +14822,7 @@ rolePages.push({
     heading: "Prebuilt neurologist database or a list built to your brief",
     intro: "Neurologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every neurologist in a wide area. When your product only fits epilepsy programs, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A prebuilt neurology file often lists the university and not the clinic where the doctor sees patients. With people who work in two states this gets worse. A list built to your brief asks which address you need. What each model costs is shown in [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a neurologist email list",
@@ -14691,24 +14834,24 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from neurologists",
     tips: [
-      "Name their subspecialty in the first line.",
-      "Lead with diagnosis time, patient monitoring or one condition you help with.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Start with one follow up and test more on your own audience.",
+      "Name the condition in the subject line: migraine, stroke, epilepsy or memory loss.",
+      "Offer video first. More than half already work this way with patients.",
+      "Say how long a test takes and who can run it.",
+      "For large centers write to the clinic manager as well.",
+      "Do not promise a cure. This audience reads trial data.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a neurologist email list?", "A neurologist email list is a file of neurologists and neurology program leaders with names, titles, verified business emails and employer details. Pharma, device and diagnostics companies use it for outreach. Clean Rows builds each neurologist email list fresh to the subspecialties and settings you choose."],
+    ["How many neurologists are there?", "Medicare lists 19,085 in December 2026. The Bureau of Labor Statistics counts 10,590 employees in May 2025, 6,540 of them in physician offices and 2,830 in general hospitals. Owners and partners are not in the second number."],
+    ["Can I get only epilepsy or stroke specialists?", "Yes, name the field and we read the profiles for it. Official files help little: only 328 clinicians are listed as epilepsy specialists. Most write neurology and mention the field on the website of the clinic."],
     ["Can I filter by neurology subspecialty?", "Yes, where the doctor names it in their title or on their employer's website, such as epilepsy, stroke or movement disorders. You can add setting and location."],
     ["Do you include neurosurgeons?", "Only if you ask. Neurosurgeons are surgeons rather than neurologists, so we add them as a separate title rule and label them in the file."],
-    ["Do you verify medical licenses?", "No. We match each neurologist by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
-    ["How much does a neurologist email list cost?", "Your neurologist email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a neurologist email list sample built to your brief",
-    body: "Send the subspecialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the conditions, the kind of employer and the states. Your free sample arrives within 24 hours, with no card, no call and no signup.",
     crossLink: "Selling to imaging teams? See the [radiologist email list](/lists/radiologists-email-list). Selling to surgeons? See the [surgeons email list](/lists/surgeons-email-list). Selling therapy tools for daily living? See the [occupational therapists email list](/lists/occupational-therapists-email-list).",
   },
   preview: {
@@ -14723,6 +14866,7 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-neu-tele", "kicker": "HOW THEY WORK TODAY", "heading": "What is different about neurologists?", "intro": "Three numbers set this specialty apart. Each of them changes who gets your email and what it should say.", "columns": ["What the Medicare file shows", "Neurologists", "What it means for a seller"], "rows": [["Offer telehealth", "10,099 of 19,085", "A video demo is normal for them"], ["In a group of 1,000 or more clinicians", "9,156 of 19,085", "Department chiefs and committees decide"], ["No group on record", "1,583 of 19,085", "The owner decides alone"], ["Offices in two or more states", "2,115 of 19,085", "Remote stroke and clinic work, ask for the main employer"], ["Finished medical school in 2010 or later", "8,033 of 19,085", "A young field that tries new tools"]], "close": ["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6). The last column is our reading. Child neurologists are partly missing, because few of their patients have Medicare.", "For comparison, [the labor bureau](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291217&measure=01&areas=INDUSTRY,STATE,MSA) counts 10,590 employed neurologists in May 2025 and leaves out owners.", "What to do with it: split the list by employer and not by state. Send the 1,583 without a group a direct offer. For the 9,156 in very large organizations ask for the head of the department and the practice manager in the same brief."]},
     {
       at: "afterTitles",
       id: "role-neuro-setting",
@@ -14763,7 +14907,7 @@ rolePages.push({
       ["Stroke software vendors", "Stroke workflow tools", "Stroke Neurologists", "Hospital type"],
       ["Practice services firms", "Billing and staffing", "Practice Owners", "Practice size"],
     ],
-    notes: ["Every neurologist contact is reached at a business email from public B2B sources. The neurologist email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
+    notes: ["Sleep, pain and psychiatry overlap with neurology. Tell us which of them you accept.", "Digital health teams find more ideas under [lists for SaaS](/for/saas). All specialties are on the [physicians email list](/lists/physicians-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Neurologist email list",
@@ -14784,6 +14928,7 @@ rolePages.push({
 rolePages.push({
   key: "pediatricians",
   slug: "pediatricians-email-list",
+  plain: true,
   meta: {
     title: "Pediatrician Email List with Neonatologists | Clean Rows",
     description:
@@ -14816,6 +14961,14 @@ rolePages.push({
     titleExample: "Pediatric Hospitalist",
     titleNote: "Every row, checked against your pediatrics title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "General pediatrician, neonatologist or another field for children, as stated"],
+      ["Practice or hospital", "", "The office where children are seen or the unit in the hospital"],
+      ["Verified business email", "", "Verified before delivery, never an address for parents"],
+      ["Phones", "", "Office line and a mobile where one can be found"],
+      ["Profile links", "", "LinkedIn of the doctor and the employer, where there is one"],
+      ["Size, industry and location", "", "Staff band and town, so a hospital can be split from an office"],
+    ],
   },
   titleMap: {
     heading: "Which pediatric titles a pediatrician email list can cover",
@@ -14830,11 +14983,11 @@ rolePages.push({
       ["Practice Administrator", "Runs practice operations", "You sell scheduling, billing or supplies"],
     ],
     closing:
-      "Tell us whether you want general pediatrics, subspecialists or both. Each row is labeled by role and setting.",
+      "Say general, subspecialist or both. For newborn care add the nurse manager, who often tests a product first. Office and hospital rows are labeled apart.",
   },
   count: {
     heading: "How many pediatrician contacts can you get?",
-    p1: "We do not sell a fixed file of pediatricians, so there is no standard size. Specialty and setting change the count most. General pediatricians make up most of the field, while neonatologists and other subspecialists are smaller groups.",
+    p1: "Medicare files do not help here, because children are rarely insured there. Only 12,715 pediatricians appear in them. The national register has 112,469. California leads with 13,112, followed by New York with 8,779 and Texas with 8,620.",
     p2: COUNT_P2,
   },
   extra: {
@@ -14859,12 +15012,12 @@ rolePages.push({
   },
   built: {
     heading: "How each pediatrician list is built",
-    steps: builtSteps(["Brief", "You send the specialties, care settings, roles and locations you want, plus any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You send general pediatrics or the subspecialties, the setting and the states. Write to sales@cleanrowsdata.com if you want one hospital group left out."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Pediatrician email list pricing",
-    lead: "At 10,000 contacts, a pediatrician email list works out to $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
+    lead: "$199 pays for 10,000 pediatric contacts and $25 for 1,000. One payment, no renewal.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the pediatrician email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a pediatrician list",
@@ -14873,7 +15026,7 @@ rolePages.push({
     heading: "Prebuilt pediatrician database or a list built to your brief",
     intro: "Pediatrician contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every pediatrician in a broad area. When your product only fits neonatal units, a list built to your brief keeps every row relevant. Comparing data platforms? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "A ready file built from Medicare data misses most pediatricians. Ask a seller where the names come from. We read practice and hospital websites for your order. The page [data subscription or pay per list](/compare/b2b-data-subscriptions) compares the costs over a year.",
   },
   useCases: {
     heading: "Who uses a pediatrician email list",
@@ -14885,27 +15038,26 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from pediatricians",
     tips: [
-      "Name their practice type in the first line.",
-      "Lead with visit time, parent follow up or one workflow you simplify.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Start with one follow up and test more on your own audience.",
+      "Send vaccine news before the school year and not in it.",
+      "Write about parents too. They decide whether a tool is used.",
+      "Avoid winter weeks, when waiting rooms are full.",
+      "Say from which age a product is allowed.",
+      "For newborn units mention training for the night shift.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I buy a neonatologist email list on its own?", "Yes. Brief neonatologists as the only specialty and add NICU directors if you want more contacts per hospital. We keep only rows with a verified business email."],
+    ["How many pediatricians are there?", "112,469 people hold a pediatric code in the national register of December 2026, 75,279 of them in general pediatrics. The Bureau of Labor Statistics counts 39,390 employed general pediatricians in May 2025. It leaves out owners and subspecialists."],
+    ["Which hospitals deliver babies?", "CMS marks hospitals that meet its birthing friendly standard. 2,242 hospitals carry the mark in the file of November 2026. That is a useful start for newborn products, since a hospital without a birth unit seldom has a neonatologist."],
     ["What is the difference between a pediatrician and a neonatologist?", "A pediatrician treats children from birth to the teenage years, often in a practice. A neonatologist treats newborns who are ill or born early, usually in a hospital unit. The two groups buy different products."],
     ["Can I get a chief of pediatrics email list?", "Yes. Ask for Chief of Pediatrics or Chair of Pediatrics. These roles sit at hospitals and medical schools, so choose hospitals as the setting."],
     ["What is a pediatrician email list?", "A pediatrician email list is a file of pediatricians and pediatric practice leaders with names, titles, verified business emails and practice details. Pharma, device and practice services companies use it for outreach. Clean Rows builds each list fresh to the specialties and settings you choose."],
-    ["Can I order pediatric subspecialists only?", "Yes. Name the subspecialties, such as pediatric cardiology or neonatology. We leave general pediatricians out."],
     ["Can I target independent pediatric practices?", "Yes. Set the care setting to private and group practices and we leave children's hospitals out. You can name groups to exclude as well."],
-    ["Do you verify medical licenses?", "No. We match each pediatrician by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
-    ["How much does a pediatrician email list cost?", "Your pediatrician email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a pediatrician email list sample built to your brief",
-    body: "Send the specialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the field, the setting and the states. We reply with a free sample within 24 hours. There is no card, no call and no signup.",
     crossLink: "Selling to family doctors? Try the [general practitioners email list](/lists/general-practitioners-email-list) instead. Selling to children's hearing care? See the [audiologist email list](/lists/audiologists-email-list). Selling to ear, nose and throat doctors? See the [ENT specialist email list](/lists/ent-specialists-email-list). Selling allergy tests or treatments? See the [allergists and immunologists email list](/lists/allergists-immunologists-email-list). Selling therapy tools for daily living? See the [occupational therapists email list](/lists/occupational-therapists-email-list). Selling to dentists who treat children? See the [pediatric dentists email list](/lists/pediatric-dentists-email-list).",
   },
   preview: {
@@ -14920,6 +15072,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-ped-official", "kicker": "SPECIALTIES FOR CHILDREN", "heading": "How many pediatricians are there in each field?", "intro": "Two of three pediatricians are generalists. The other fields are so small that a list for the whole country is often the only one that makes sense.", "columns": ["Field in the national register", "Doctors", "Where to find them"], "rows": [["General pediatrics", "75,279", "Offices and clinics"], ["Neonatology", "7,826", "Newborn intensive care"], ["Critical care", "3,763", "Children's hospitals"], ["Blood and cancer", "3,758", "Children's hospitals"], ["Cardiology", "3,673", "Children's hospitals, large groups"], ["Emergency medicine", "2,909", "Emergency departments"], ["Gastroenterology", "2,488", "Hospital clinics"], ["Endocrinology", "2,104", "Hospital clinics"]], "close": ["Source: [National Provider Identifier file, December 2026](https://download.cms.gov/nppes/NPI_Files.html), 112,469 people with a pediatric code. Retired doctors are still in it. The place is our reading.", "What to do with it: vaccines, scales and office software belong to the first row, state by state. For the seven rows below order the whole country at once and add the nurse manager of the unit, because 2,000 to 8,000 doctors do not fill a regional campaign."]},
+    {"at": "afterExtra", "id": "role-ped-work", "kicker": "EMPLOYERS", "heading": "Who employs pediatricians?", "intro": "Two in three employed pediatricians work in an office and one in four in a hospital.", "columns": ["Employer", "Employed pediatricians"], "rows": [["Physician offices", "25,140"], ["Hospitals", "9,490"], ["Outpatient care centers", "2,150"], ["Colleges and medical schools", "1,770"]], "close": ["Source: [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291221&measure=01&areas=INDUSTRY,STATE,MSA), 39,390 employees with a median pay of $210,040. Owners are missing. The register is larger, because it also has owners, subspecialists and people who no longer practice."]},
     {"at": "afterTitles", "id": "role-neonatologists", "kicker": "NEONATOLOGIST LIST", "heading": "Neonatologist email list and newborn care contacts", "intro": "Newborn care is a small hospital based field. Choose the role before you brief it.", "columns": ["Role", "Where they work", "Ask for them when you sell"], "rows": [["Neonatologist", "Neonatal intensive care units", "Clinical products for newborns"], ["NICU Medical Director", "The same unit, with budget input", "Monitoring systems or unit software"], ["NICU Nurse Manager", "Nursing team and daily supplies", "Feeding, skin care and unit supplies"], ["Chief of Pediatrics", "The whole department", "Department wide programs or contracts"], ["Neonatal Nurse Practitioner", "Bedside care", "Training or clinical tools"]], "close": ["For this group alone see the [neonatologist email list](/lists/neonatologists-email-list). There are far fewer neonatologists than general pediatricians, so plan for a smaller list. For other advanced practice nurses see the [nurse practitioners email list](/lists/nurse-practitioners-email-list). For hospital buyers see the [hospital procurement email list](/lists/hospital-procurement-email-list)."]},
     {
       at: "afterTitles",
@@ -14981,6 +15135,7 @@ rolePages.push({
 rolePages.push({
   key: "radiologists",
   slug: "radiologists-email-list",
+  plain: true,
   meta: {
     title: "Radiologist Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -15013,6 +15168,14 @@ rolePages.push({
     titleExample: "Neuroradiologist",
     titleNote: "Every row, checked against your radiology title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Diagnostic, interventional or a leader of the department"],
+      ["Group or hospital", "", "Many radiologists have both. Choose the one you want to see in the row"],
+      ["Verified business email", "", "At the group or the hospital, verified before delivery"],
+      ["Phones", "", "Main line of the group and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn for the doctor and the group, if they exist"],
+      ["Size, industry and location", "", "Staff band and city of the group, not of each hospital it reads for"],
+    ],
   },
   titleMap: {
     heading: "Which imaging titles a radiologist email list can cover",
@@ -15027,11 +15190,11 @@ rolePages.push({
       ["Teleradiologist", "Reads images remotely", "You sell remote reading tools"],
     ],
     closing:
-      "Tell us whether you want reading radiologists, leaders or both. Each row is labeled by role and setting.",
+      "Doctors who read, doctors who treat and people who manage want three different emails. Tell us which of them you need and each row says who is who.",
   },
   count: {
     heading: "How many radiologist contacts can you get?",
-    p1: "We do not sell a fixed file of radiologists, so there is no standard size. Setting and subspecialty change the count most. Radiology groups list their radiologists openly, while hospital departments may only name the chair.",
+    p1: "38,368 radiologists are on file with Medicare, 3,338 of them interventional. California has 5,021, Florida 3,902 and Texas 3,785. Two in three belong to a group with 200 clinicians or more. The 300 largest groups together have six in ten of all radiologists.",
     p2: COUNT_P2,
   },
   extra: {
@@ -15057,12 +15220,12 @@ rolePages.push({
   },
   built: {
     heading: "How each radiologist list is built",
-    steps: builtSteps(["Brief", "You send the subspecialties, care settings, roles and locations you want, plus any groups to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You choose reading radiologists, interventional radiologists or leaders. Add the setting and the states. sales@cleanrowsdata.com takes the brief in plain words."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Radiologist email list pricing",
-    lead: "At 10,000 contacts, a radiologist email list works out to $19.90 per 1,000. You pay once, with no seats, no subscription and no credits.",
+    lead: "10,000 imaging contacts cost $199 and 1,000 cost $25. A radiology group list with leaders only usually fits the small package.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the radiologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a radiologist list",
@@ -15071,7 +15234,7 @@ rolePages.push({
     heading: "Prebuilt radiologist database or a list built to your brief",
     intro: "Radiologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every radiologist in a wide area. When your product only fits imaging center directors, a list built to your brief keeps the file on target. Comparing this with a data platform? Read [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions) for the comparison.",
+    close: "In ready files a radiologist is often linked to one hospital by chance. With more than half of them working at four or more, that link says little. We put the group first and add hospitals if you ask. To compare this with a platform see [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a radiologist email list",
@@ -15083,26 +15246,25 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from radiologists",
     tips: [
-      "Name their setting in the first line: group, hospital or imaging center.",
-      "Lead with reading time, report turnaround or scanner uptime.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Start with one follow up and test more on your own audience.",
+      "State the seconds saved for each study.",
+      "Say if the tool works inside the viewer they use.",
+      "Write in the evening. Many read late shifts.",
+      "For interventional doctors name the vessel or the organ.",
+      "Send technical papers to the imaging manager and not to the doctor.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["Can I get a radiology directors email list?", "Yes. Ask for Director of Radiology, Imaging Director and Radiology Manager. These are usually managers, not doctors, so tell us if you want radiologists in the same file."],
+    ["How many radiologists are there?", "Medicare lists 38,368 in December 2026. The Bureau of Labor Statistics counts 26,770 employees in May 2025 with a median pay of $420,860 ([source](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291224&measure=01&areas=INDUSTRY,STATE,MSA)). Partners in a radiology group are the main reason for the gap."],
+    ["Where do radiologists work?", "Of 26,770 employed radiologists 14,970 work in physician offices, 6,060 in hospitals and 3,520 in medical laboratories and imaging centers. An office in this count is often a group that reads for hospitals."],
     ["Can I get diagnostic or pediatric radiologists only?", "Yes. Name the subspecialty and we match it to the title or profile. Pediatric radiologists work mostly at children's hospitals, so include those in the brief."],
     ["What is a radiologist email list?", "A radiologist email list is a file of radiologists and imaging leaders with names, titles, verified business emails and employer details. Imaging equipment, software and teleradiology companies use it for outreach. Clean Rows builds each radiologist email list fresh to the subspecialties and settings you choose."],
-    ["Can I target interventional radiologists only?", "Yes. Set interventional radiology as the only subspecialty and we leave diagnostic radiologists out. You can add setting and location."],
     ["Do you include radiologic technologists?", "Only if you ask. Technologists run the scanners rather than read the images, so we add them as a separate title rule and label them in the file."],
-    ["Do you verify medical licenses?", "No. We match each radiologist by the title and employer they list in public sources. Licenses and credentials are not checked and every removal request is honored."],
-    ["How much does a radiologist email list cost?", "Your radiologist email list at 10,000 contacts is $199, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
   ],
   closing: {
     heading: "Get a radiologist email list sample built to your brief",
-    body: "Send the subspecialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the kind of radiologist, the setting and the states. A free sample is ready within 24 hours. No card, no call and no signup are needed.",
     crossLink: "Selling X ray equipment to walk in centers? See the [urgent care clinics list](/lists/urgent-care-centers-email-list). Selling to neurology practices too? See the [neurologist email list](/lists/neurologists-email-list). Selling to cancer care? See the [oncologist email list](/lists/oncologists-email-list). Selling to hospital buyers? See the [hospital procurement email list](/lists/hospital-procurement-email-list). Selling to blood specialists? See the [hematologists email list](/lists/hematologists-email-list). Selling to urology practices? See the [urologists email list](/lists/urologists-email-list).",
   },
   preview: {
@@ -15117,6 +15279,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-rad-reach", "kicker": "ONE READER, MANY HOSPITALS", "heading": "At how many hospitals does a radiologist work?", "intro": "More than half read images for four or more hospitals. Among cardiologists, the next in our comparison, it is 46 percent. The group is therefore often the better customer than the hospital.", "columns": ["Hospitals", "Radiologists", "What to offer"], "rows": [["Four or more", "21,350", "Reading software, AI tools, one contract for all sites"], ["One to three", "13,073", "Equipment and service through the hospital"], ["None on record", "3,945", "Imaging centers and remote reading"]], "close": ["Sources: [CMS, facility affiliation file, December 2026](https://data.cms.gov/provider-data/dataset/27ea-46a8), matched with [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6). 38,368 diagnostic and interventional radiologists. The last column is our reading. The tie shows where Medicare patients had an image and not where the doctor sat.", "What to do with it: ask for the president and the operations head of radiology groups if you sell software. 10,875 radiologists have offices in more than one state, so agree with us which address counts."]},
+    {"at": "afterExtra", "id": "role-rad-center", "kicker": "IMAGING CENTERS", "heading": "How large are companies that run imaging centers?", "intro": "For scanners, contrast media and service contracts the center itself is the buyer.", "columns": ["Employees", "Companies", "Who to ask for"], "rows": [["Fewer than 5", "2,564", "Owner or medical director"], ["5 to 19", "1,153", "Center manager"], ["20 to 99", "482", "Director of imaging"], ["100 to 499", "155", "Regional director"], ["500 or more", "202", "Purchasing at the head office"]], "close": ["Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), 4,556 companies with 6,968 centers. Imaging rooms inside hospitals are not in this table."]},
     {"at": "afterTitles", "id": "role-rad-directors", "kicker": "RADIOLOGY DIRECTORS LIST", "heading": "Radiology directors email list: doctors or department leaders", "intro": "A radiologist reads the scan. A director runs the department and its budget.", "columns": ["Title", "Role", "Ask for it when you sell"], "rows": [["Radiology Director, Imaging Director", "Runs staff, rooms and spending", "Scanners, service contracts or software"], ["Chair of Radiology", "Leads the doctors", "Clinical tools or research"], ["Diagnostic Radiologist", "Reads scans each day", "Reading software or remote work"], ["Pediatric Radiologist", "Reads scans of children", "Products for children's hospitals"], ["Imaging Center Manager", "Runs one outpatient site", "Scheduling, billing or patient tools"]], "close": ["Ultrasound and x ray staff are technologists, not doctors. Add them by title if you need them. For the hospital buying team see the [hospital procurement email list](/lists/hospital-procurement-email-list). For doctors who treat what the scan finds see the [oncologist email list](/lists/oncologists-email-list).", "For the companies that make the scanners see the [medical device manufacturers email list](/lists/medical-device-manufacturers-email-list). For hospital department contacts see the [hospitals email list](/lists/hospitals-email-list)."]},
     {
       at: "afterTitles",
@@ -15180,6 +15344,7 @@ rolePages.push({
 rolePages.push({
   key: "cardiologists",
   slug: "cardiologists-email-list",
+  plain: true,
   meta: {
     title: "Cardiologist Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -15212,6 +15377,14 @@ rolePages.push({
     titleExample: "Cardiac Electrophysiologist",
     titleNote: "Every row, checked against your cardiology title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "Interventional, electrophysiology, heart failure or general, as the doctor writes it"],
+      ["Heart program or practice", "", "The employer with its domain. Tell us if you want the hospital or the group"],
+      ["Verified business email", "", "Verified before delivery and tied to the employer in the row"],
+      ["Phones", "", "Main line of the practice and a mobile where one turns up"],
+      ["Profile links", "", "LinkedIn of the cardiologist and the heart center, where found"],
+      ["Size, industry and location", "", "Staff band and city of the main site"],
+    ],
   },
   titleMap: {
     heading: "Which cardiology titles a cardiologist email list can cover",
@@ -15226,11 +15399,11 @@ rolePages.push({
       ["Cardiology Practice Administrator", "Runs a cardiology practice", "You sell billing, scheduling or staffing"],
     ],
     closing:
-      "Tell us which subspecialties count and whether program leaders belong in the cardiologist email list. Each row is labeled by subspecialty where the doctor names one.",
+      "Name the procedure you support and we choose the titles for it. Program leaders are added only if you ask.",
   },
   count: {
     heading: "How many cardiologist contacts can you get?",
-    p1: "We do not sell a fixed file of cardiologists, so there is no standard size. Subspecialty changes the count most. Electrophysiologists and heart failure specialists are smaller groups than general cardiologists.",
+    p1: "30,224 cardiologists are on file with Medicare. Florida has 2,427 and Texas 2,273. A typical cardiologist saw 747 Medicare patients in 2024, more than most specialties, so expect short answers and few free minutes.",
     p2: COUNT_P2,
   },
   extra: {
@@ -15255,12 +15428,12 @@ rolePages.push({
   },
   built: {
     heading: "How each cardiologist list is built",
-    steps: builtSteps(["Brief", "You send the subspecialties, care settings, roles and locations you want, plus any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You send the subspecialties, hospitals or groups, states and systems to leave out. Write to sales@cleanrowsdata.com or use the form."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Cardiologist email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
+    lead: "$199 for 10,000 heart care contacts and $25 for a first 1,000. Nothing renews.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the cardiologist email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a cardiologist list",
@@ -15269,7 +15442,7 @@ rolePages.push({
     heading: "Prebuilt cardiologist database or a list built to your brief",
     intro: "Cardiologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can be enough when you want every cardiologist in a broad area. When your device only fits electrophysiology labs, a list built to your brief keeps every row relevant. Comparing data platforms? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "Ready files know the word cardiology. They rarely know who puts in stents and who treats rhythm. If your device fits one procedure you pay for three groups you cannot use. We build around the procedure. For the money side read [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a cardiologist email list",
@@ -15281,24 +15454,24 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from cardiologists",
     tips: [
-      "Name their subspecialty in the first line.",
-      "Lead with procedure time, patient monitoring or one result you improve.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Try one follow up, then test further steps on your own cardiologist contacts.",
+      "Put the procedure into the first five words.",
+      "Write on the evening before a clinic day.",
+      "Use one number about time in the lab or days in the hospital.",
+      "A quarter finished medical school before 1990. Offer training on site for new tools.",
+      "Send device questions to the lab manager in the same week.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a cardiologist email list?", "A cardiologist email list is a file of cardiologists and heart program leaders with names, titles, verified business emails and employer details. Device, pharma and diagnostics companies use it for outreach. Clean Rows builds each cardiologist email list fresh to the subspecialties and settings you choose."],
+    ["How many cardiologists are there?", "30,224 are on file with Medicare in December 2026, among them 5,347 interventional cardiologists and 2,856 electrophysiologists. The Bureau of Labor Statistics counts 17,290 employees. Partners who own their group explain most of the gap."],
+    ["Are cardiologists independent or employed by hospitals?", "Most belong to a large organization today. Two in three general cardiologists are in groups of 200 clinicians or more. 1,582 show no group at all and are the likely owners of a small office."],
     ["Can I target electrophysiologists only?", "Yes. Set electrophysiology as the only subspecialty and we leave other cardiologists out. You can add setting and location."],
     ["Do you include cardiac surgeons?", "Only if you ask. Cardiac surgeons are surgeons rather than cardiologists, so we add them as a separate title rule and label them in the file."],
-    ["Do you verify medical licenses?", "No. We match each cardiologist by the title and employer they list in public sources. We make no license or credential checks and remove anyone who asks."],
-    ["How much does a cardiologist email list cost?", "10,000 contacts on your cardiologist email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a cardiologist email list sample built to your brief",
-    body: "Send the subspecialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the procedures, the kind of employer and the states. Your free sample arrives within 24 hours, with no card, no call and no signup.",
     crossLink: "Selling to imaging teams? See the [radiologist email list](/lists/radiologists-email-list). Selling to surgeons? See the [surgeons email list](/lists/surgeons-email-list). Selling diabetes or hormone products? See the [endocrinologists email list](/lists/endocrinologists-email-list). Selling to lung specialists? See the [pulmonologists email list](/lists/pulmonologists-email-list). Selling to family doctors? See the [general practitioners email list](/lists/general-practitioners-email-list).",
   },
   preview: {
@@ -15313,6 +15486,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-card-four", "kicker": "FOUR SUBSPECIALTIES", "heading": "How many cardiologists work in each subspecialty?", "intro": "The four groups buy different things and sit in different places. The share in large organizations shows how long a sale takes.", "columns": ["Subspecialty", "Cardiologists", "In groups of 200 or more", "States with the most"], "rows": [["General cardiology", "21,555", "66 percent", "New York, California, Florida"], ["Interventional", "5,347", "64 percent", "Texas, Florida, California"], ["Electrophysiology", "2,856", "73 percent", "Florida, California, Texas"], ["Advanced heart failure", "1,013", "89 percent", "New York, California, Pennsylvania"]], "close": ["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6). 30,224 people in total, some with two subspecialties. The shares are our calculation.", "What to do with it: stents and valves need the 5,347 interventional doctors and rhythm devices the 2,856 electrophysiologists. Both lists are short, so order the lab manager and the program director with them. Heart failure doctors work almost only in large centers."]},
+    {"at": "afterExtra", "id": "role-card-hosp", "kicker": "REACH OF ONE CONTACT", "heading": "Cardiologists work at many hospitals", "intro": "Of the specialties we compared, only radiologists are tied to more hospitals. Use it when you look for a first user.", "columns": ["Hospitals", "Cardiologists", "Idea for the first email"], "rows": [["None on record", "1,608", "Talk about the office: monitors, billing, staff"], ["One", "5,229", "Name the hospital"], ["Two or three", "9,620", "Ask where your product would fit first"], ["Four or more", "13,767", "Ask for an introduction to the heart program"]], "close": ["Source: [CMS, facility affiliation file, December 2026](https://data.cms.gov/provider-data/dataset/27ea-46a8). The ties come from Medicare claims and show where patients were treated, not who pays the doctor.", "Employed cardiologists are 17,290 in the count of the [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291212&measure=01&areas=INDUSTRY,STATE,MSA), 10,630 of them in physician offices."]},
     {
       at: "afterTitles",
       id: "role-card-setting",
@@ -15353,7 +15528,7 @@ rolePages.push({
       ["Cardiology pharma", "Treatments by condition", "Cardiologists by subspecialty", "Subspecialty"],
       ["Practice services firms", "Billing and staffing", "Practice Administrators", "Group size"],
     ],
-    notes: ["All emails are work addresses from public B2B sources. The cardiologist email list holds no personal emails and no patient data.", "See [lead lists for SaaS sales teams](/for/saas) or the [physicians email list](/lists/physicians-email-list)."],
+    notes: ["For a new device plan three contacts for each heart center: doctor, lab manager and program director.", "Monitoring software belongs to [SaaS sales](/for/saas). For primary care see the [physicians email list](/lists/physicians-email-list)."],
   },
   serviceSchema: serviceSchema(
     "Cardiologist email list",
@@ -17207,6 +17382,7 @@ rolePages.push({
 rolePages.push({
   key: "hospital-cfo",
   slug: "hospital-cfo-email-list",
+  plain: true,
   meta: {
     title: "Hospital CFO Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -17239,6 +17415,14 @@ rolePages.push({
     titleExample: "VP of Revenue Cycle",
     titleNote: "Every row, checked against your hospital finance title map",
     notIncluded: NOT_INCLUDED,
+    rows: [
+      ["Name and exact title", "", "CFO, VP of finance, controller or head of revenue cycle"],
+      ["Hospital or system", "", "The level where the person works, with its domain"],
+      ["Verified business email", "", "At the hospital or system domain, verified before delivery"],
+      ["Phones", "", "The finance office or the main line and a mobile where found"],
+      ["Profile links", "", "LinkedIn of the leader and the hospital, if available"],
+      ["Size, industry and location", "", "Staff band and city. Beds and ownership can be added from public files"],
+    ],
   },
   titleMap: {
     heading: "Which finance titles a hospital CFO email list can cover",
@@ -17253,11 +17437,11 @@ rolePages.push({
       ["Director of Patient Financial Services", "Runs patient billing teams", "You sell billing or payment tools"],
     ],
     closing:
-      "Tell us which finance levels count. CFOs and revenue cycle leaders can come from one order with two title rules. Each row is labeled.",
+      "At a system the CFO sets the rule and the vice president of revenue cycle buys the tool. At a small hospital both are one person. Tell us which case you want and we label the rows.",
   },
   count: {
     heading: "How many hospital CFO contacts can you get?",
-    p1: "We do not sell a fixed file of hospital finance leaders, so there is no standard size. The finance levels and hospital types you choose change the count most. Health systems often run finance centrally, so one system can hold several finance leaders while a small hospital may have one CFO.",
+    p1: "The Census Bureau counts 2,513 firms that run general hospitals, with 5,777 locations in 2023. 1,134 of these firms have 500 or more employees. One firm can run many hospitals, so there are fewer CFOs at the top than hospitals. A list of 10,000 contacts needs controllers, revenue cycle heads and directors as well.",
     p2: COUNT_P2,
   },
   extra: {
@@ -17283,12 +17467,12 @@ rolePages.push({
   },
   built: {
     heading: "How each hospital CFO list is built",
-    steps: builtSteps(["Brief", "You send the finance roles, hospital types, sizes and locations you want, plus any systems to leave out. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    steps: builtSteps(["Brief", "You choose the finance titles, hospital or system level, the size and the states. Tell us at sales@cleanrowsdata.com which systems you already serve."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Hospital CFO email list pricing",
-    lead: "The 10,000 contact package works out to $19.90 per 1,000 contacts. You make one payment and never buy seats, credits or a plan.",
+    lead: "$199 for 10,000 hospital finance contacts, paid once. For CFOs alone 1,000 contacts at $25 are often the better size.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the hospital CFO email list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a hospital CFO list",
@@ -17297,7 +17481,7 @@ rolePages.push({
     heading: "Prebuilt hospital CFO database or a list built to your brief",
     intro: "Hospital CFO contacts are sold as prebuilt databases and as lists researched for one order. Here is how the two differ.",
     rows: PREBUILT_ROWS,
-    close: "A prebuilt database can work when you want every hospital finance contact in a broad category. When your offer only fits revenue cycle leaders at critical access hospitals, a list built to your brief keeps the file on target. Comparing data platforms? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "A CFO who left in spring still stands in many ready files at the end of the year. We look at the leadership page of the hospital after you order. The cost of a platform with yearly fees is compared under [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a hospital CFO email list",
@@ -17309,26 +17493,26 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from hospital CFOs",
     tips: [
-      "Name their hospital type in the first line.",
-      "Lead with one finance result, such as days in accounts receivable or denial rate.",
-      "Keep it short.",
-      "Make one clear ask.",
-      "Try one follow up, then test further steps on your own hospital CFO contacts.",
+      "Quote a number from their own public cost report.",
+      "Write after the monthly close, around the tenth.",
+      "Say in how many weeks the money comes back.",
+      "Give a reference with the same bed count.",
+      "Leave product screenshots out of the first email.",
     ],
   },
   sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
   faqs: [
     ["What is a hospital CFO email list?", "A hospital CFO email list is a file of hospital CFOs, VPs of finance and revenue cycle leaders with names, titles, verified business emails and hospital details. Revenue cycle, software and consulting companies use it for outreach. Clean Rows builds each hospital CFO email list fresh to the roles and hospital types you choose."],
+    ["How many hospitals lose money?", "30 percent of 4,547 general and critical access hospitals closed their 2024 cost report with a loss. Among those with less than $25 million in revenue it was 47 percent. Looking only at income from patients, 58 percent were in the red."],
+    ["Who does a hospital CFO report to?", "Usually to the CEO of the hospital or to the CFO of the health system. In a system the local finance head may only approve small amounts. Ask us for both levels when your contract is large."],
     ["Can I reach revenue cycle leaders only?", "Yes. Ask for revenue cycle and patient financial services titles as your title rule. We leave CFOs and controllers out unless you add them."],
     ["Can I target health system CFOs only?", "Yes. Set ownership to health systems and the level to CFOs. We focus on system finance leaders and leave single hospitals out."],
     ["Do you include patient data?", "No. The list holds business contact data for hospital finance leaders, gathered from public B2B sources. It never holds patient data and we honor every removal request."],
     ["Can I reach finance leaders at health systems and their hospitals together?", "Yes. Order both levels as two labeled groups. System finance leaders and hospital finance leaders often buy for different budgets."],
-    ["Do you include revenue cycle outsourcing firms?", "No, unless you ask. The list covers finance leaders inside hospitals and health systems. Firms that serve hospitals can be added as their own group."],
-    ["How much does a hospital CFO email list cost?", "10,000 contacts on your hospital CFO email list cost $199, paid once. Larger orders are $799 for 50,000 contacts, with a custom quote from 100,000. You never pay for seats or a subscription."],
   ],
   closing: {
     heading: "Get a hospital CFO email list sample built to your brief",
-    body: "Send the finance roles, hospital types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    body: "Send the finance titles, the revenue band and the states. A free sample reaches you within 24 hours. No card, no call and no signup.",
     crossLink: "Selling benefits or pay services? See the [HR and benefits leaders in hospitals list](/lists/hospital-hr-directors-email-list). Selling to finance teams outside hospitals? See the [vice president of finance list](/lists/vp-of-finance-email-list). Selling to the rest of the hospital leadership team? Try the [healthcare executives email list](/lists/healthcare-executives-email-list). Need the person who runs IT? See the [hospital CIO email list](/lists/hospital-cio-email-list). Need the doctor who leads one department? See the [hospital department chiefs email list](/lists/hospital-department-chiefs-email-list).",
   },
   preview: {
@@ -17343,6 +17527,8 @@ rolePages.push({
     ],
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-hcfo-revenue", "kicker": "WHAT THE BOOKS SAY", "heading": "How are hospitals doing by size?", "intro": "Every hospital that takes Medicare files a cost report. It shows how much pressure a CFO is under before you write the first line.", "columns": ["Net patient revenue", "Hospitals", "Closed the year with a loss", "Staff, median"], "rows": [["Below $25 million", "767", "47 percent", "80"], ["$25 to $100 million", "1,362", "30 percent", "198"], ["$100 to $300 million", "1,095", "27 percent", "619"], ["$300 million to $1 billion", "963", "19 percent", "1,660"], ["Above $1 billion", "287", "13 percent", "5,342"]], "close": ["Source: [Medicare cost reports of 2024](https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report), 4,547 general and critical access hospitals, latest report of each. 73 reports have no revenue figure. The groups and shares are our calculation. A loss can come from one bad year or from building work.", "What to do with it: hospitals below $25 million need cash this quarter, so write about denied claims and faster payment. Above $300 million the CFO has analysts. Write about contracts, labor cost and proof from a hospital of the same size."]},
+    {"at": "afterExtra", "id": "role-hcfo-states", "kicker": "BY STATE", "heading": "Where do hospitals lose money most often?", "intro": "Ten states hold the most hospitals. The share with a loss differs by a factor of three.", "columns": ["State", "Hospitals with a report", "With a loss"], "rows": [["Texas", "368", "26 percent"], ["California", "316", "32 percent"], ["Florida", "182", "18 percent"], ["Illinois", "171", "35 percent"], ["New York", "154", "40 percent"], ["Pennsylvania", "151", "33 percent"], ["Ohio", "150", "25 percent"], ["Kansas", "132", "52 percent"], ["Georgia", "128", "25 percent"], ["Michigan", "127", "21 percent"]], "close": ["Same source and year. The result covers the whole hospital with grants and investments. On patient care alone 58 percent lost money.", "The number of hospital firms by size is in the [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)."]},
     {
       at: "afterTitles",
       id: "role-hcfo-offer",
@@ -17615,6 +17801,7 @@ rolePages.push({
 rolePages.push({
   key: "plumbers",
   slug: "plumbers-email-list",
+  plain: true,
   sampleLink: {
     href: "/samples#plumbing-company-owners",
     text: "See masked plumbing company owner sample rows",
@@ -17653,24 +17840,18 @@ rolePages.push({
   fields: {
     heading: "What is in every plumber contact list",
     intro:
-      "Every row carries the same standard fields, so you know what you are buying before you pay. See the [full field specification](/whats-in-the-file) for column formats.",
+      "A plumbing row is built around the shop and the person who runs it. The [field guide](/whats-in-the-file) shows the format of each column.",
     titleExample: "Owner and Master Plumber",
     titleNote: "Every row, checked against your title map",
     notIncluded:
       "Not included: tech stack data, so we cannot filter by the booking or dispatch software a company runs. License numbers are not a field either. We never include personal emails or consumer data.",
     rows: [
-      ["First name and last name", "The name as the person writes it on their professional profile", "Every row"],
-      ["Exact job title", "The title they use today, for example Owner and Master Plumber", "Every row, checked against your title map"],
-      ["Company", "Company name", "Every row"],
-      ["Domain", "The company website domain", "Every row, useful for CRM matching"],
-      ["Verified business email", "Work email checked with two verification tools", "Every row. No personal emails"],
-      ["Mobile number", "Direct mobile where one is found in public sources", "Some rows only, marked per row"],
-      ["Company HQ phone", "The main company number", "A second route when no mobile is found"],
-      ["Personal LinkedIn URL", "Link to the person’s own profile", "Where found in public sources"],
-      ["Company LinkedIn URL", "Link to the company page", "Where found"],
-      ["Company size", "Employee range", "Every row, matched to your brief"],
-      ["Industry", "The company’s industry", "Every row, matched to your brief"],
-      ["Location", "Location for each row", "Every row, filtered to your brief"],
+      ["Name and exact title", "", "Owner, service manager, estimator or office manager"],
+      ["Company", "", "The trade name on the van and the legal name if they differ"],
+      ["Verified business email", "", "At the company domain, verified before delivery. Free mailboxes are left out"],
+      ["Phones", "", "The office line and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn, which few small plumbers use, so expect gaps"],
+      ["Size, industry and location", "", "Staff band and town, so solo plumbers can be split off"],
     ],
   },
   titleMap: {
@@ -17679,18 +17860,18 @@ rolePages.push({
       "Most plumbing companies are small and owner led. The owner is often also a licensed plumber. Larger firms add service, project and office managers. You choose the roles and we agree the title map before research starts.",
     columns: ["Title family", "Who it usually is", "Include when"],
     rows: [
-      ["Owner, President, Master Plumber and Owner", "Runs the company and signs most purchases", "You sell software, financing, insurance or marketing to the business"],
-      ["General Manager, Operations Manager", "Runs crews, trucks and suppliers", "You sell tools, fleet products or operations services"],
+      ["Owner, President, Master Plumber and Owner", "Holds the license and the checkbook", "You sell anything the whole firm pays for"],
+      ["General Manager, Operations Manager", "Keeps vans, crews and stock moving", "You sell vans, tools or parts"],
       ["Service Manager, Dispatch Manager", "Runs service calls and the daily schedule", "You sell dispatch, booking or parts products"],
       ["Project Manager, Estimator", "Prices and runs commercial and new build jobs", "You sell materials, estimating tools or project services"],
-      ["Office Manager, Customer Service Manager", "Runs booking, billing and the phones", "You sell answering, booking or billing services"],
+      ["Office Manager, Customer Service Manager", "Takes the calls and books the jobs", "You sell phone, booking or payment tools"],
     ],
     closing:
-      "Tell us which roles you want and how senior people should be. At owner operated firms the owner is often the only listed contact, so we include them first. Apprentices and field plumbers are left out unless you ask.",
+      "Owner and office manager are often a couple. One of them answers. Apprentices and field plumbers are left out unless you hire them.",
   },
   count: {
     heading: "How many plumber contacts can you get?",
-    p1: "There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, company types, company size and locations you set. Estimators at commercial firms return far fewer rows than owners of every residential plumbing company. The count is known only after the build runs.",
+    p1: "108,481 plumbing, heating and cooling companies have staff. Ten in 100 have twenty employees or more. In the others the owner answers the phone.",
     p2: COUNT_P2,
   },
   extra: {
@@ -17709,27 +17890,20 @@ rolePages.push({
     rows: [
       ["Role", "Owner, general manager, service, project, estimating or office roles"],
       ["Company type", "Residential service, drain and sewer, commercial or new construction"],
-      ["Company size", "Employee band, from owner operated shops to multi branch firms"],
-      ["Location", "The locations of the companies you want"],
+      ["Company size", "One van, a few vans or several branches"],
+      ["Location", "States, metro areas or a drive time around your branch"],
       ["One contact per company", "Owner only or up to the number of contacts you set"],
-      ["Exclusions", "Your clients, current customers, franchise locations or any companies to leave out"],
+      ["Exclusions", "Franchise brands, your dealers and firms you already serve"],
     ],
   },
   built: {
     heading: "How each plumbers email list is built",
-    steps: [
-      ["Brief", "You send roles, company types, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."],
-      ["Research", "We research every row fresh from public B2B sources when you order."],
-      ["Email verification", "Each business email passes two verification tools."],
-      ["Deduplication", "Duplicate people and rows are removed."],
-      ["Human review", "A person checks titles, companies and fit against your brief."],
-      ["Delivery", "You get a CSV or Google Sheet file, ready for your CRM or sequencing tool."],
-    ],
+    steps: builtSteps(["Brief", "You say residential, drain, commercial or new construction, the smallest crew and the states. Two lines to sales@cleanrowsdata.com are enough."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Plumbers email list pricing",
-    lead: "10,000 plumbing contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote.",
+    lead: "Owners in one state are $25 for 1,000. 10,000 owners and managers are $199, paid once.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a plumbers list",
@@ -17745,7 +17919,7 @@ rolePages.push({
       ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
       ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
     ],
-    close: "Small plumbing firms change owners and phone numbers often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "Phone books and ready files are full of plumbers who retired or work alone. You pay for each of them. We look for a website, a crew and a business email before a row is kept. To compare with a yearly tool see [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a plumber contact list",
@@ -17758,11 +17932,11 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from plumbing company owners",
     tips: [
-      "Write early in the day, before crews leave.",
-      "Name one problem in the first line, such as missed calls or slow quotes.",
-      "Keep it short enough to read on a phone.",
-      "Show a price or a short demo link instead of claims.",
-      "Send one follow up at most.",
+      "Write between 6:00 and 7:00, before the vans leave.",
+      "Say what a missed call costs.",
+      "Keep it to five lines. They read it in the van.",
+      "Offer a price for one van or one month.",
+      "Avoid the first cold week of winter.",
     ],
   },
   sources: {
@@ -17771,13 +17945,11 @@ rolePages.push({
     p2: "Before you send, read our guides on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) and [whether it is legal to buy a B2B email list](/blog/is-it-legal-to-buy-b2b-email-list).",
   },
   faqs: [
-["How many plumbing companies are in Florida?", "Florida had 9,151 plumbing, heating and cooling companies with staff in 2023, second only to California. They have ten employees on average. Say if you want plumbers only, because the count also holds heating and air conditioning firms."],
+    ["How many plumbing companies are in Florida?", "Florida had 9,151 plumbing, heating and cooling companies with staff in 2023, second only to California. They have ten employees on average. Say if you want plumbers only, because the count also holds heating and air conditioning firms."],
+    ["How many plumbing companies are there in the United States?", "108,481 companies with employees in 2023 and 178,663 businesses without, heating and cooling included. The companies with staff employ 1.2 million people."],
+    ["How much does a solo plumber earn?", "The average one person business in plumbing, heating and cooling took in about $78,000 in 2023. That is revenue before costs and not income. It shows why software with a high monthly fee does not sell there."],
     ["What is a plumbers email list?", "A plumbers email list is a file of owners, managers and other decision makers at plumbing companies with names, exact titles, verified work emails and company details. Supply houses, software companies and agencies use it for outreach. Clean Rows builds each list fresh to the roles and company types you choose."],
-    ["Which plumbing roles can you include?", "You can include owners, general managers, service and dispatch managers, project managers, estimators and office managers. We agree the title map with you before research starts. Apprentices and field plumbers are left out unless you ask."],
     ["Can I target drain and sewer or commercial plumbers only?", "Yes. Name residential service, drain and sewer, commercial or new construction firms in your brief. A company that does several kinds of work is kept once and you decide whether it counts."],
-    ["Do you include mobile numbers?", "Yes, where a direct mobile is found in public sources. Some rows have one and some do not. Each one is marked. The company HQ phone is a second route where one is listed."],
-    ["How much does a plumbers email list cost?", "10,000 plumbing contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Can I get a free sample first?", "Yes. Send the roles, company types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup."],
   ],
   closing: {
     heading: "Get a plumbers email list sample built to your brief",
@@ -17785,13 +17957,15 @@ rolePages.push({
     crossLink: "See plumbing company owner rows on the [sample lists page](/samples). Selling to more trades? See the [construction companies email list](/lists/construction-companies-email-list). Selling to electrical firms? See the [electricians email list](/lists/electricians-email-list). Selling to people who look after buildings? See the [property managers email list](/lists/property-managers-email-list).",
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-plumb-size", "kicker": "SOLO, SMALL, LARGE", "heading": "How many plumbers work alone and how many have a crew?", "intro": "For every two companies with staff there are more than three plumbers who work alone. They have no dispatcher, no office and seldom a business email.", "columns": ["Size", "Businesses", "What they buy"], "rows": [["No employees", "178,663", "Tools and parts at the counter"], ["Fewer than 5", "64,569", "Parts, insurance, a website"], ["5 to 9", "20,209", "Booking tools, a second van"], ["10 to 19", "12,645", "Dispatch software, financing"], ["20 to 99", "9,607", "Trade accounts, fleet, estimating"], ["100 or more", "1,451", "Contracts, purchasing systems"]], "close": ["Sources: [Census Bureau, businesses without employees 2023](https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2023/historical-datasets/) for the first row and [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) for the others. Both count plumbing, heating and cooling together. The last column is our reading.", "What to do with it: leave out solo plumbers unless you sell tools. Dispatch and booking software fits companies with five to 99 employees, which is 42,461 businesses. For the largest 1,451 ask for purchasing and not for the owner."]},
+    {"at": "afterExtra", "id": "role-plumb-solo", "kicker": "BY STATE", "heading": "In which states do solo plumbers dominate?", "intro": "In Texas there are three one person businesses for each company with staff. In California there are fewer than two.", "columns": ["State", "Businesses without staff", "Companies with staff"], "rows": [["Texas", "26,039", "8,767"], ["Florida", "18,387", "9,151"], ["California", "16,432", "11,485"], ["New York", "8,900", "6,988"], ["Georgia", "8,030", "3,062"], ["Pennsylvania", "6,128", "4,106"], ["Ohio", "5,024", "2,906"]], "close": ["Same sources. A person can run a business on the side and still count."]},
 {"at": "afterExtra", "id": "role-by-state", "kicker": "PLUMBING COMPANIES BY STATE", "heading": "Plumbing, heating and cooling companies in the top ten states", "intro": "Census counts plumbers together with heating and cooling contractors, because many do both. That is the market you see below. Your list is researched after the order and has its own number.", "columns": ["State", "Firms", "Locations", "Locations per firm in the state"], "rows": [["California", "11,485", "11,686", "1.02"], ["Florida", "9,151", "9,353", "1.02"], ["Texas", "8,767", "8,966", "1.02"], ["New York", "6,988", "7,061", "1.01"], ["Pennsylvania", "4,106", "4,154", "1.01"], ["Illinois", "4,030", "4,070", "1.01"], ["North Carolina", "3,899", "3,973", "1.02"], ["New Jersey", "3,433", "3,454", "1.01"], ["Georgia", "3,062", "3,101", "1.01"], ["Massachusetts", "3,049", "3,069", "1.01"]], "close": ["In all ten states a plumbing company has only 1.01 or 1.02 locations on average, so one owner contact per company covers almost every location.", "Taken from the 2023 edition of the [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), with averages of our own. Plumbers without employees are not covered. For electricians and builders, use the [construction rows by state](/businesses-by-industry-and-state)."]},
     {
       at: "afterTitles",
       id: "role-plumbing-types",
       kicker: "BY COMPANY TYPE",
       heading: "Plumber email lists by company type",
-      intro: "Plumbing companies differ in the work they take on. Name the types you want in your brief.",
+      intro: "Plumbing companies differ in the work they take on. A firm that clears drains needs other tools than one that pipes new homes.",
       columns: ["Company type", "What it covers", "Brief note"],
       rows: [
         ["Residential service and repair", "Leaks, water heaters, fixtures and repiping for homes", "Brief by service only or service plus remodel work"],
@@ -17799,7 +17973,7 @@ rolePages.push({
         ["Commercial plumbing", "Plumbing for offices, restaurants, schools and other buildings", "Say whether mechanical firms that also do [HVAC](/lists/hvac-contractors-email-list) count"],
         ["New construction", "Rough in and finish plumbing for builders", "Say whether you want residential or commercial builds"],
       ],
-      close: ["A company that lists several types is kept once. You decide whether mixed companies count."],
+      close: ["Many shops do two of these jobs. Such a shop stands in the file once with its main work."],
     },
   ],
   serviceSchema: (() => {
@@ -17826,6 +18000,7 @@ rolePages.push({
 rolePages.push({
   key: "electricians",
   slug: "electricians-email-list",
+  plain: true,
   meta: {
     title: "Electricians Email List: 10,000 for $199 | Clean Rows",
     description:
@@ -17860,24 +18035,18 @@ rolePages.push({
   fields: {
     heading: "What is in every electrician contact list",
     intro:
-      "Every row carries the same standard fields, so you know what you are buying before you pay. See the [full field specification](/whats-in-the-file) for column formats.",
+      "An electrician row shows the contractor first and the person who orders second. The [field guide](/whats-in-the-file) shows the format of each column.",
     titleExample: "Owner and Master Electrician",
     titleNote: "Every row, checked against your title map",
     notIncluded:
       "Not included: tech stack data, so we cannot filter by the estimating or dispatch software a company runs. License numbers are not a field either. We never include personal emails or consumer data.",
     rows: [
-      ["First name and last name", "The name as the person writes it on their professional profile", "Every row"],
-      ["Exact job title", "The title they use today, for example Owner and Master Electrician", "Every row, checked against your title map"],
-      ["Company", "Company name", "Every row"],
-      ["Domain", "The company website domain", "Every row, useful for CRM matching"],
-      ["Verified business email", "Work email checked with two verification tools", "Every row. No personal emails"],
-      ["Mobile number", "Direct mobile where one is found in public sources", "Present when publicly listed, marked"],
-      ["Company HQ phone", "The main company number", "A second route when no mobile is found"],
-      ["Personal LinkedIn URL", "Link to the person’s own profile", "Where found in public sources"],
-      ["Company LinkedIn URL", "Link to the company page", "Where found"],
-      ["Company size", "Employee range", "Every row, matched to your brief"],
-      ["Industry", "The company’s industry", "Every row, matched to your brief"],
-      ["Location", "Location for each row", "Every row, filtered to your brief"],
+      ["Name and exact title", "", "Owner, estimator, project or purchasing manager"],
+      ["Company", "", "The contractor with its own website, not a franchise office"],
+      ["Verified business email", "", "At the contractor, verified before delivery"],
+      ["Phones", "", "Office number and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn for people and company. Commercial firms have it more often"],
+      ["Size, industry and location", "", "Staff band and town, which separates house work from large projects"],
     ],
   },
   titleMap: {
@@ -17886,19 +18055,19 @@ rolePages.push({
       "Small electrical firms are usually run by a licensed electrician who owns the company. Commercial contractors add project managers, estimators and purchasing staff. You choose the roles and we agree the title map before research starts.",
     columns: ["Title family", "Who it usually is", "Include when"],
     rows: [
-      ["Owner, President, Master Electrician and Owner", "Runs the company and signs most purchases", "You sell software, financing, insurance or marketing to the business"],
-      ["General Manager, Operations Manager", "Runs crews, vans and suppliers", "You sell tools, fleet products or operations services"],
+      ["Owner, President, Master Electrician and Owner", "Bids, hires and pays the supply house", "You want a dealer or a yearly contract"],
+      ["General Manager, Operations Manager", "Plans crews, vans and material for all jobs", "You sell tools, vans or stock systems"],
       ["Service Manager", "Runs residential and light commercial service calls", "You sell dispatch, booking or parts products"],
       ["Project Manager, Estimator", "Prices and runs commercial and industrial jobs", "You sell materials, gear or estimating tools"],
       ["Purchasing Manager", "Buys wire, gear and fixtures at larger firms", "You are a distributor or manufacturer"],
-      ["Office Manager", "Runs booking, billing and the phones", "You sell answering, booking or billing services"],
+      ["Office Manager", "Answers calls and sends the invoices", "You sell phone or invoicing tools"],
     ],
     closing:
-      "Tell us which roles you want and how senior people should be. Journeymen and apprentices are left out unless you ask.",
+      "Ask for estimators if you want your product in the next bid. Ask for owners if you want a dealer. Journeymen and apprentices stay out unless you hire.",
   },
   count: {
     heading: "How many electrician contacts can you get?",
-    p1: "There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, company types, company size and locations you set. Purchasing managers at industrial contractors return far fewer rows than owners of every residential electrical company. The count is known only after the build runs.",
+    p1: "80,968 electrical contractors have employees and 8,601 of them have twenty or more. That second number is the real size of the market for estimating software and trade accounts. Purchasing managers are rarer still.",
     p2: COUNT_P2,
   },
   extra: {
@@ -17917,27 +18086,20 @@ rolePages.push({
     rows: [
       ["Role", "Owner, general manager, service, project, estimating, purchasing or office roles"],
       ["Company type", "Residential service, commercial and industrial, low voltage, solar and EV chargers or generators"],
-      ["Company size", "Employee band, from owner operated shops to large contractors"],
-      ["Location", "The locations of the companies you want"],
+      ["Company size", "One van, a few crews or a contractor with a purchasing desk"],
+      ["Location", "States, metro areas or the region of one supply house"],
       ["One contact per company", "Owner only or up to the number of contacts you set"],
-      ["Exclusions", "Your clients, current customers or any companies to leave out"],
+      ["Exclusions", "Your dealers, open bids and contractors you already serve"],
     ],
   },
   built: {
     heading: "How each electricians email list is built",
-    steps: [
-      ["Brief", "You send roles, company types, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough."],
-      ["Research", "We research every row fresh from public B2B sources when you order."],
-      ["Email verification", "Each business email passes two verification tools."],
-      ["Deduplication", "Duplicate people and rows are removed."],
-      ["Human review", "A person checks titles, companies and fit against your brief."],
-      ["Delivery", "You get a CSV or Google Sheet file, ready for your CRM or sequencing tool."],
-    ],
+    steps: builtSteps(["Brief", "You choose house, commercial, industrial, solar or low voltage work, the smallest crew and the states. Send it to sales@cleanrowsdata.com or use the form."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Electricians email list pricing",
-    lead: "10,000 electrical contractor contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote.",
+    lead: "All contractors with twenty or more employees fit into one order of 10,000 contacts for $199. A test in one state is $25.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order an electricians list",
@@ -17953,7 +18115,7 @@ rolePages.push({
       ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
       ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
     ],
-    close: "Electrical firms add new services such as solar and EV chargers often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles and company types you agreed. Comparing with a seat based platform? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "License rolls name electricians and not companies. Ready files copy them, so many rows are people on a payroll. We start with the contractor and look for the person who orders. The price of a yearly tool is compared under [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses an electrician contact list",
@@ -17966,11 +18128,11 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from electrical contractors",
     tips: [
-      "Name the job type in the first line, such as panel upgrades or EV chargers.",
-      "Keep it short enough to read on a phone between jobs.",
-      "Show a price sheet or spec sheet instead of claims.",
-      "Offer one clear next step.",
-      "Send one follow up at most.",
+      "Name the job: panels, chargers, generators or data lines.",
+      "Give delivery time and stock before the discount.",
+      "Write to estimators early in the week, before bids are due.",
+      "Show the hours saved on one takeoff.",
+      "Ask owners how many jobs they turned down.",
     ],
   },
   sources: {
@@ -17980,12 +18142,10 @@ rolePages.push({
   },
   faqs: [
     ["Do you include electricians who work in factories?", "Not in a contractor list. About 6 percent of electricians work in manufacturing and their maintenance manager does the buying. Ask for maintenance managers at manufacturers if you want them."],
+    ["How many electrical contractors are there in the United States?", "80,968 contractors with employees in 2023 and 159,693 businesses without. The contractors employ one million people. 1,397 of them have 100 or more employees."],
+    ["Which states have the most electrical contractors?", "California with 9,961, Florida with 6,337, Texas with 5,916 and New York with 5,195. Together that is one in three of all contractors with staff."],
     ["What is an electricians email list?", "An electricians email list is a file of owners, managers and other decision makers at electrical contracting companies with names, exact titles, verified work emails and company details. Distributors, equipment makers and software companies use it for outreach. Clean Rows builds each list fresh to the roles and company types you choose."],
-    ["Which electrical roles can you include?", "You can include owners, general managers, service managers, project managers, estimators, purchasing managers and office managers. We agree the title map with you before research starts. Journeymen and apprentices are left out unless you ask."],
     ["Can I target solar, EV charger or low voltage contractors only?", "Yes. Name the company types you want in your brief and we research only those. A company that does several kinds of work is kept once and you decide whether it counts."],
-    ["Do you include mobile numbers?", "Yes, where a direct mobile is found in public sources. Each one is marked, so you can see which rows have it. The company HQ phone is a second route where one is listed."],
-    ["How much does an electrician email list cost?", "10,000 electrical contractor contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Can I get a free sample first?", "Yes. Send the roles, company types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup."],
   ],
   closing: {
     heading: "Get an electricians email list sample built to your brief",
@@ -17993,13 +18153,15 @@ rolePages.push({
     crossLink: "Selling to power, gas or water utilities? See the [electric utility email list](/lists/utilities-industry-email-list). Selling to more trades? See the [construction companies email list](/lists/construction-companies-email-list). Selling to the firms that draw the plans? See the [architects email list](/lists/architects-email-list). See the format first on the [sample lists page](/samples). Selling to phone and internet providers? See the [telecom industry email list](/lists/telecom-industry-email-list).",
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-elec-state", "kicker": "STATE BY STATE", "heading": "Electricians with a crew and electricians without", "intro": "Texas has the most one person businesses and California the most contractors with staff. The right state depends on which of them you need.", "columns": ["State", "Contractors with staff", "Their employees", "Businesses without staff"], "rows": [["California", "9,961", "120,017", "15,277"], ["Florida", "6,337", "70,151", "17,546"], ["Texas", "5,916", "99,988", "23,261"], ["New York", "5,195", "54,886", "8,208"], ["North Carolina", "3,047", "31,006", "5,208"], ["Pennsylvania", "2,697", "30,580", "5,774"], ["Illinois", "2,652", "32,466", "5,069"], ["Georgia", "2,451", "32,920", "7,409"]], "close": ["Sources: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) and [Census Bureau, businesses without employees 2023](https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2023/historical-datasets/). Wiring for data and alarms is part of the count.", "What to do with it: contractors in Texas have 17 employees on average and those in Florida 11. So sell estimating and purchasing tools in Texas and products for house work in Florida. Leave out businesses without staff unless you sell at the counter."]},
+    {"at": "afterExtra", "id": "role-elec-size", "kicker": "COMPANY SIZE", "heading": "How many electrical contractors are large enough for a buyer?", "intro": "A purchasing manager appears from about fifty employees. Below that the owner or the estimator orders.", "columns": ["Employees", "Contractors", "Who orders material"], "rows": [["Fewer than 5", "48,456", "The owner"], ["5 to 19", "23,911", "The owner or the office"], ["20 to 99", "7,204", "Estimator and project manager"], ["100 to 499", "1,128", "Purchasing manager"], ["500 or more", "269", "Purchasing team"]], "close": ["Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), 80,968 contractors with 83,342 locations. The last column is our reading."]},
     {"at": "afterExtra", "id": "mkt-electricians", "kicker": "CONTRACTOR OR PLANT", "heading": "Contractor, plant or public building: where electricians work", "intro": "Most electricians work for a contractor. The rest look after one plant or one group of buildings and they have a different boss with a different budget.", "columns": ["Employer", "Share of electrician jobs, 2025", "Who buys", "Source"], "rows": [["Electrical contractors", "66 percent", "Owner, Purchasing Manager, Project Manager", "[BLS electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)"], ["Self employed", "7 percent", "The electrician", "[BLS electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)"], ["Manufacturing", "6 percent", "Maintenance Manager or Plant Manager, see the [manufacturing email list](/lists/manufacturing-email-list)", "[BLS electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)"], ["Government, without schools and hospitals", "3 percent", "Facilities department through a tender", "[BLS electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)"], ["Employment services", "2 percent", "Staffing firms, rarely a buyer of material", "[BLS electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)"]], "close": ["Source area: United States. BLS counts 821,000 electrician jobs in 2025 and expects 9 percent growth from 2025 to 2035.", "This page is about the 66 percent. A contractor list should name the owner at small firms and the purchasing manager at large ones, because the electrician on site seldom chooses the wholesaler. If you sell panels, drives or controls for machines, order maintenance managers at manufacturers in a second segment. They never show up in a contractor list, although they keep electricians on the payroll."]},
     {
       at: "afterTitles",
       id: "role-electrical-types",
       kicker: "BY COMPANY TYPE",
       heading: "Electrician email lists by company type",
-      intro: "Electrical contractors differ in the work they take on. Name the types you want in your brief.",
+      intro: "Electrical contractors differ in the work they take on. A firm that wires homes and one that wires plants order from different catalogs.",
       columns: ["Company type", "What it covers", "Brief note"],
       rows: [
         ["Residential service", "Repairs, panel upgrades and rewiring for homes", "Brief by service only or service plus remodel work"],
@@ -18008,7 +18170,7 @@ rolePages.push({
         ["Solar and EV chargers", "Solar installs and EV charger installs", "Brief as a separate rule if you want these firms"],
         ["Generators and standby power", "Generator sales, installs and service", "Brief as a separate rule if you want these firms"],
       ],
-      close: ["A company that lists several types is kept once. You decide whether mixed companies count."],
+      close: ["Many contractors do homes and offices. Such a firm stands in the file once with its main work."],
     },
   ],
   serviceSchema: (() => {
@@ -18242,6 +18404,7 @@ rolePages.push({
 rolePages.push({
   key: "medical-office-managers",
   slug: "medical-office-managers-email-list",
+  plain: true,
   meta: {
     title: "Medical Office Managers Email List | Clean Rows",
     description:
@@ -18282,18 +18445,12 @@ rolePages.push({
     notIncluded:
       "Not included: tech stack data, so we cannot filter by the EHR or billing software a practice runs. Patient data, NPI numbers and payer mix are not fields either. We never include personal emails or consumer data.",
     rows: [
-      ["First name and last name", "The name as the person writes it on their professional profile", "Every row"],
-      ["Exact job title", "The title they use today, for example Practice Administrator", "Every row, checked against your title map"],
-      ["Company", "Practice or company name", "Every row"],
-      ["Domain", "The company website domain", "Every row, useful for CRM matching"],
-      ["Verified business email", "Work email checked with two verification tools", "Every row. No personal emails"],
-      ["Mobile number", "Direct mobile where one is found in public sources", "Only where a public source lists one, marked per row"],
-      ["Company HQ phone", "The main company number", "A second route when no mobile is found"],
-      ["Personal LinkedIn URL", "Link to the person’s own profile", "Where found in public sources"],
-      ["Company LinkedIn URL", "Link to the company page", "Where found"],
-      ["Company size", "Employee range", "Every row, matched to your brief"],
-      ["Industry", "The company’s industry", "Every row, matched to your brief"],
-      ["Location", "Location for each row", "Every row, filtered to your brief"],
+      ["Name and exact title", "", "Office manager, practice administrator or billing manager, as the practice writes it"],
+      ["Practice", "", "The clinic name, its website and the specialty"],
+      ["Verified business email", "", "A named inbox before a front desk inbox, verified before delivery"],
+      ["Phones", "", "The main number of the practice and a mobile where one is found"],
+      ["Profile links", "", "LinkedIn, where the manager keeps a profile"],
+      ["Size, industry and location", "", "Staff band of the practice, which decides if a manager exists at all"],
     ],
   },
   titleMap: {
@@ -18309,11 +18466,11 @@ rolePages.push({
       ["Clinic Manager, Director of Operations", "Runs one or more clinic sites", "You sell to multi site practices or clinic groups"],
     ],
     closing:
-      "Tell us which roles you want and how senior people should be. Doctors, nurses and other clinicians are left out unless you add them as a separate rule. For clinicians see the [physicians email list](/lists/physicians-email-list).",
+      "A practice administrator buys and an office manager compares. Tell us which of the two you need. Clinicians stay out unless you ask. For them see the [physicians email list](/lists/physicians-email-list).",
   },
   count: {
     heading: "How many medical office manager contacts can you get?",
-    p1: "There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, practice types, practice size and locations you set. Revenue cycle managers at multi specialty groups return far fewer rows than office managers at every primary care practice. The count is known only after the build runs.",
+    p1: "The labor bureau counts 80,410 health services managers in physician offices in May 2025, for more than 200,000 locations. So a title search finds only a part of the offices. In small ones the person has another title or none, which is why practice size changes the count so much.",
     p2: COUNT_P2,
   },
   extra: {
@@ -18340,19 +18497,12 @@ rolePages.push({
   },
   built: {
     heading: "How each medical office managers list is built",
-    steps: [
-      ["Brief", "You send roles, practice types, specialties, practice size, locations and any practices to leave out. A short form or an email to sales@cleanrowsdata.com is enough."],
-      ["Research", "We research every row fresh from public B2B sources when you order."],
-      ["Email verification", "Each business email passes two verification tools."],
-      ["Deduplication", "Duplicate people and rows are removed."],
-      ["Human review", "A person checks titles, companies and fit against your brief."],
-      ["Delivery", "You get a CSV or Google Sheet file, ready for your CRM or sequencing tool."],
-    ],
+    steps: builtSteps(["Brief", "You send the specialties, the smallest practice size, the roles and the states. Add names of groups you already serve and we leave them out."]),
     delivery: DELIVERY_ROWS,
   },
   packages: {
     heading: "Medical office managers email list pricing",
-    lead: "10,000 medical office manager contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote.",
+    lead: "10,000 practice managers cost $199, one time. A first 1,000 in your home state is $25.",
     rows: PACKAGE_ROWS,
     note: "Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the [B2B lead list pricing page](/pricing) for full package details.",
     cta: "Order a medical office managers list",
@@ -18368,7 +18518,7 @@ rolePages.push({
       ["Is it reviewed by a person?", "Depends on the seller", "Yes, every list before delivery"],
       ["How is it priced?", "Set by each seller", "$199 for 10,000 contacts, one time"],
     ],
-    close: "Office managers move between practices and practices join larger groups often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order, against the roles you agreed. Comparing with a seat based platform? See [B2B data subscriptions compared with a list you pay for once](/compare/b2b-data-subscriptions).",
+    close: "An office manager changes jobs more often than a doctor and the practice website is rarely updated the same day. A file from last year has the largest gaps in this role. We search after you order and leave out people we cannot confirm. For tools with a login see [data subscription or pay per list](/compare/b2b-data-subscriptions).",
   },
   useCases: {
     heading: "Who uses a medical office manager contact list",
@@ -18381,11 +18531,11 @@ rolePages.push({
     ],
     tipsHeading: "How to get replies from medical office managers",
     tips: [
-      "Write before or after clinic hours, not during them.",
-      "Name one office problem in the first line, such as no shows or claim denials.",
-      "Say how your product fits the systems a practice already runs.",
-      "Offer a short demo or a one page summary instead of claims.",
-      "Send one follow up at most.",
+      "Write between 13:00 and 14:00, when the phones are quiet.",
+      "Ask about one task: claims, no shows or intake forms.",
+      "State the price per provider in the first email.",
+      "Offer a trial that does not touch the patient system.",
+      "Thank them for passing it on if the doctor decides.",
     ],
   },
   sources: {
@@ -18395,18 +18545,20 @@ rolePages.push({
   },
   faqs: [
     ["What is a medical office managers email list?", "A medical office managers email list is a file of office managers, practice managers and administrators at physician practices and clinics with names, exact titles, verified work emails and practice details. Health software, billing and staffing companies use it for outreach. Clean Rows builds each list fresh to the roles and practice types you choose."],
+    ["What does a medical office manager do?", "The manager runs scheduling, billing, staff and vendors of a practice. In a larger practice billing has its own lead. For a seller this is the person who feels a bad tool every day."],
+    ["How much does a medical office manager earn?", "The Bureau of Labor Statistics keeps the role among medical and health services managers. Their median pay was $123,860 in May 2025 across all employers. The bureau gives no separate number for small offices."],
+    ["Who makes the buying decision in a medical practice?", "In a practice with fewer than ten employees it is mostly the doctor who owns it. In larger ones the administrator prepares the choice and a partner signs. Ask for both when the contract runs longer than a year."],
     ["Do you include practice managers and practice administrators?", "Yes. The title map covers medical office managers, practice managers, practice administrators, billing managers, front office managers and clinic managers. We agree the roles with you before research starts."],
     ["Can I target one specialty?", "Yes. Name the specialties you want and we research practices that list them on their website or public listings. A multi specialty group is kept once and you decide whether it counts."],
-    ["Does the list include doctors or patient data?", "No. The list holds work contacts for practice staff only and never patient data. Doctors and other clinicians can be added as a separate rule if you ask."],
-    ["How much does a medical office managers email list cost?", "10,000 medical office manager contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions."],
-    ["Can I get a free sample first?", "Yes. Send the roles, practice types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup."],
   ],
   closing: {
     heading: "Get a medical office managers list sample built to your brief",
-    body: "Send the roles, practice types and locations you want through the [free sample form](/free-sample). We deliver a free sample within 24 hours. No card, no call and no signup.",
+    body: "Send the specialties, the smallest practice size and the states. We return a free sample within 24 hours and ask for no card, no call and no signup.",
     crossLink: "Selling to dental front offices? See the [email list of dental clinics](/lists/dental-clinics-email-list). Selling to walk in centers? See the [urgent care managers list](/lists/urgent-care-centers-email-list). Selling across healthcare? See the [healthcare email list](/lists/healthcare-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Selling to eye exam practices? See the [optometrists email list](/lists/optometrists-email-list). Selling to practices that fit braces and aligners? See the [orthodontist email list](/lists/orthodontist-email-list). Selling to dentists who treat children? See the [pediatric dentists email list](/lists/pediatric-dentists-email-list).",
   },
   tableSections: [
+    {"at": "afterTitles", "id": "role-mom-size", "kicker": "PRACTICE SIZE", "heading": "How large must a practice be to have an office manager?", "intro": "Six in ten physician offices have fewer than five employees. There the doctor, a partner or one assistant does the work of a manager. The title starts to be reliable above that line.", "columns": ["Employees", "Practices", "Locations", "Who runs the office"], "rows": [["Fewer than 5", "81,105", "81,308", "The doctor or one assistant"], ["5 to 9", "23,677", "24,042", "Office manager who also answers the phone"], ["10 to 19", "14,893", "15,786", "Office manager"], ["20 to 99", "12,253", "19,359", "Practice administrator and a billing lead"], ["100 to 499", "2,154", "10,986", "Administrator for each site, one operations head"], ["500 or more", "1,059", "53,136", "Regional managers of a group or health system"]], "close": ["Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), physician offices without mental health. 135,141 firms with 204,617 locations in total. The last column is our reading.", "What to do with it: set the minimum at five employees for scheduling tools and at twenty for billing services. Below five write to the doctor. For the largest groups ask for the manager of each site, because 1,059 firms hold a quarter of all locations."]},
+    {"at": "afterExtra", "id": "role-mom-type", "kicker": "OTHER PRACTICES", "heading": "Which other practices have an office manager?", "intro": "Dentists, eye doctors and therapists run the same kind of office. They widen a small territory.", "columns": ["Type of practice", "Firms", "With 20 or more employees"], "rows": [["Dentists", "119,138", "6,925"], ["Mental health practitioners", "43,806", "2,577"], ["Chiropractors", "38,983", "461"], ["Physical, occupational and speech therapy with audiology", "33,146", "3,428"], ["Optometrists", "18,237", "1,153"]], "close": ["Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html). Businesses without any employee are not counted there.", "The number of managers by employer comes from the [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=110000&occupation=119111&measure=01&areas=INDUSTRY,STATE,MSA)."]},
     {
       at: "afterTitles",
       id: "role-practice-types",

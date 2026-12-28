@@ -9,7 +9,18 @@ import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["How many rheumatologists can a list hold?", "Fewer than most buyers expect. A study counted 5,667 adult rheumatologists in active clinical work in 2019. Your list will be smaller than that because it depends on location, setting and a verified business email. Practice managers and infusion leaders make a larger file possible."],
+  [
+    "How many rheumatologists can a list hold?",
+    "Fewer than most buyers expect. A study counted 5,667 adult rheumatologists in active clinical work in 2019. Your list will be smaller than that because it depends on location, setting and a verified business email. Practice managers and infusion leaders make a larger file possible.",
+  ],
+  [
+    "How many rheumatologists are there?",
+    "5,599 are on file with Medicare in December 2026. One in five finished medical school before 1990, so retirements will change the lists in the next years. The Bureau of Labor Statistics has no separate count.",
+  ],
+  [
+    "Are there enough rheumatologists in rural areas?",
+    "Hardly any work there. Of 5,133 who billed Medicare in 2024 only 30 were in small towns or rural places and 167 in towns of medium size. Patients travel, which is why telehealth is common in this field.",
+  ],
   [
     "What is a rheumatologists email list?",
     "A rheumatologists email list is a file of rheumatologists, practice owners and administrators with names, exact titles, verified work emails and practice details. Drug, device and practice service companies use it for outreach. Clean Rows builds each list fresh to the roles and settings you choose.",
@@ -21,18 +32,7 @@ const faqs: [string, string][] = [
   [
     "Is this the same as a rheumatologist email list?",
     "Yes. People search for both wordings and we build the same list to your brief.",
-  ],
-  [
-    "Does the list include patient data?",
-    "No. The list holds work contacts for physicians and practice staff only and never patient data.",
-  ],
-  [
-    "How much does a rheumatologists email list cost?",
-    "10,000 rheumatologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
-  ],
-  [
-    "Can I get a free sample first?",
-    "Yes. Send the roles, settings and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
+
   ],
 ];
 
@@ -110,7 +110,7 @@ const crumb = hubCrumb("/lists/rheumatologists-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -134,7 +134,7 @@ const crumb = hubCrumb("/lists/rheumatologists-email-list");
           <p class="ed-kicker">THE TITLE MAP</p>
           <h2 id="rheu-titles">Which roles a rheumatologists email list can cover</h2>
         </div>
-        <p>Rheumatologists work in private practices, hospital departments and larger groups. The person who buys changes with the setting. You choose the roles and we agree the title map before research starts.</p>
+        <p>A rheumatologist prescribes and an infusion nurse gives the drug. A manager gets it paid. Decide which of these three people your offer helps and choose the rows.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="rheu-titles-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which roles a rheumatologists email list can cover" aria-describedby="rheu-titles-hint" tabindex="0">
@@ -150,8 +150,8 @@ const crumb = hubCrumb("/lists/rheumatologists-email-list");
             <tr><th scope="row">Rheumatologist</th><td data-label="Who it usually is">Treats arthritis, lupus and other autoimmune conditions</td><td data-label="Include when">You sell drugs, infusion services or diagnostics</td></tr>
             <tr><th scope="row">Pediatric Rheumatologist</th><td data-label="Who it usually is">Treats autoimmune conditions in children</td><td data-label="Include when">You sell pediatric products</td></tr>
             <tr><th scope="row">Chief of Rheumatology, Infusion Center Director</th><td data-label="Who it usually is">Leads a hospital division or an infusion center</td><td data-label="Include when">You sell to the division or infusion program</td></tr>
-            <tr><th scope="row">Practice Owner, Managing Partner</th><td data-label="Who it usually is">Owns the practice or group</td><td data-label="Include when">You sell services or software to the practice</td></tr>
-            <tr><th scope="row">Practice Administrator, Office Manager</th><td data-label="Who it usually is">Runs scheduling, billing, ordering and staff</td><td data-label="Include when">You sell software, supplies or billing services</td></tr>
+            <tr><th scope="row">Practice Owner, Managing Partner</th><td data-label="Who it usually is">Owns the office and often its infusion chairs</td><td data-label="Include when">You need a yes from one person</td></tr>
+            <tr><th scope="row">Practice Administrator, Office Manager</th><td data-label="Who it usually is">Handles prior approval, stock and claims</td><td data-label="Include when">You sell billing, supply or scheduling tools</td></tr>
           </tbody>
         </table>
       </div>
@@ -159,14 +159,25 @@ const crumb = hubCrumb("/lists/rheumatologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="rheu-settings">
+  <TableSection
+    id="rheu-size"
+    kicker={"A SMALL SPECIALTY"}
+    heading={"How are 5,599 rheumatologists spread over small and large groups?"}
+    intro={"Rheumatology is split in two. One part works in small offices that buy for themselves and the other part in health systems."}
+    columns={["Clinicians in the group", "Rheumatologists", "Who decides on infusion and biologics"]}
+    rows={[["No group on record", "515", "The physician"], ["2 to 9", "657", "The owner with the infusion nurse"], ["10 to 49", "456", "Partners and the practice manager"], ["50 to 199", "560", "Administrator of a specialty group"], ["200 to 999", "1,254", "Pharmacy committee of the system"], ["1,000 or more", "2,157", "Pharmacy committee of the system"]]}
+    close={["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6). The last column is our reading. Rheumatologists who treat only children bill Medicare rarely and are hardly in the file.", "In 2024 a typical rheumatologist billed for 226 Medicare patients ([Medicare claims of 2024](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider)). The labor bureau has no own count for this specialty and adds it to 342,720 [other physicians](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291229&measure=01&areas=INDUSTRY,STATE,MSA).", "What to do with it: about 1,170 rheumatologists have no group or fewer than ten colleagues. They run their own infusion chairs and feel each price change. Make them a segment of their own and speak about margin and paperwork. In a system, speak about protocols."]}
+    tint
+  />
+
+  <section class="ed-section" aria-labelledby="rheu-settings">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">BY PRACTICE SETTING</p>
           <h2 id="rheu-settings">Rheumatologist lists by practice setting</h2>
         </div>
-        <p>Name the settings you want in your brief.</p>
+        <p>The setting tells you if drugs are given in the same building.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="rheu-settings-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Rheumatologist lists by practice setting" aria-describedby="rheu-settings-hint" tabindex="0">
@@ -191,20 +202,20 @@ const crumb = hubCrumb("/lists/rheumatologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="rheu-count">
+  <section class="ed-section ed-tint" aria-labelledby="rheu-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
         <h2 id="rheu-count">How many rheumatologist contacts can you get?</h2>
       </div>
       <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, settings and locations you set. Department chiefs and subspecialists return far fewer rows than rheumatologists in private practice. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+        <p>Medicare has 5,599 rheumatologists on file. California has 639, New York 445 and Texas 414. Wyoming has 8 and Alaska 12.</p>
+        <p>Order the whole specialty instead of one state. Then add practice managers and infusion nurses, so you have more than one name for each office.</p>
       </div>
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="rheu-for">
+  <section class="ed-section" aria-labelledby="rheu-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -217,14 +228,14 @@ const crumb = hubCrumb("/lists/rheumatologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="rheu-filters">
+  <section class="ed-section ed-tint" aria-labelledby="rheu-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="rheu-filters">Rheumatologist filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Ask for all states and use group size as the filter. The <a class="ed-inline" href="/calculator">calculator</a> shows how small a single state gets.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Rheumatologist filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -246,29 +257,30 @@ const crumb = hubCrumb("/lists/rheumatologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="rheu-standard">
+  <section class="ed-section" aria-labelledby="rheu-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">THE SAME IN EVERY ORDER</p>
-        <h2 id="rheu-standard">What stays the same in every rheumatologist list</h2>
+        <p class="ed-kicker">THE ROW</p>
+        <h2 id="rheu-standard">What is known about each rheumatology contact</h2>
       </div>
       <div>
-        <p><strong>In each row:</strong> name, exact title, practice, hospital or group, verified work email and the company phone where one is listed. A mobile is added where one is found and it is marked. Patient data, license numbers and NPI numbers are not fields. See <a class="ed-inline" href="/whats-in-the-file">every field in the file</a>.</p>
-        <p><strong>How it is built:</strong> researched to your brief after you order. Every business email is verified and every list passes a final quality check against your brief before delivery. See <a class="ed-inline" href="/services/custom-lists">how we build a list</a>.</p>
-        <p><strong>Why not a prebuilt file:</strong> it may not say which practices have infusion chairs. See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-        <p><strong>Data and removal:</strong> business contacts only, with no personal emails. We remove anyone who asks. See <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+        <p><strong>Name and role:</strong> physician, owner, administrator or infusion nurse, each with the title used at work</p>
+        <p><strong>Ways to write or call:</strong> verified work email, office phone and a mobile where found. The complete <a class="ed-inline" href="/whats-in-the-file">column list</a> is public</p>
+        <p><strong>Fresh work:</strong> we begin after your order and check each title against your brief. Read about <a class="ed-inline" href="/services/custom-lists">custom lists</a></p>
+        <p><strong>Ready made files:</strong> in a specialty this small each outdated row hurts. Prices of both ways are in <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a></p>
+        <p><strong>Not collected:</strong> patient lists, drug volumes and private addresses. See our <a class="ed-inline" href="/data-sources">data sources</a></p>
       </div>
     </div>
   </section>
 
-  <section class="ed-section" id="packages" aria-labelledby="rheu-pricing">
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="rheu-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
           <h2 id="rheu-pricing">Rheumatologists email list pricing</h2>
         </div>
-        <p>10,000 rheumatologist contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+        <p>1,000 contacts for $25 already cover a good part of this specialty. 10,000 contacts for $199 make sense with managers, nurses and nearby specialties. 50,000 are $799 and more is quoted. We rebuild or refund a list that misses the agreed brief. See the <a class="ed-inline" href="/pricing">pricing page</a>.</p>
       </div>
       <div class="ed-plan-cards" id="plan-options">
         {packageRows.map(([name, leads, price, rate, delivery]) => {
@@ -293,7 +305,7 @@ const crumb = hubCrumb("/lists/rheumatologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="rheu-buyers">
+  <section class="ed-section" aria-labelledby="rheu-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -310,35 +322,35 @@ const crumb = hubCrumb("/lists/rheumatologists-email-list");
             </tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Pharmaceutical companies</th><td data-label="How they use the list">Reach rheumatologists who prescribe.</td></tr>
-            <tr><th scope="row">Infusion and specialty pharmacy services</th><td data-label="How they use the list">Reach practices with infusion centers.</td></tr>
-            <tr><th scope="row">Diagnostics and lab companies</th><td data-label="How they use the list">Reach rheumatologists about autoimmune testing.</td></tr>
-            <tr><th scope="row">Clinical trial teams</th><td data-label="How they use the list">Reach rheumatologists at large groups and academic centers.</td></tr>
-            <tr><th scope="row">Practice software and billing companies</th><td data-label="How they use the list">Reach owners and administrators. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
+            <tr><th scope="row">Makers of biologics and biosimilars</th><td data-label="How they use the list">Reach the doctors who start and switch treatment.</td></tr>
+            <tr><th scope="row">Infusion pump and chair suppliers</th><td data-label="How they use the list">Reach practices that infuse in house and the nurse in charge.</td></tr>
+            <tr><th scope="row">Specialty pharmacies</th><td data-label="How they use the list">Reach practice managers about supply and prior approval.</td></tr>
+            <tr><th scope="row">Companies with lab tests for autoimmune disease</th><td data-label="How they use the list">Reach doctors who order antibody panels.</td></tr>
+            <tr><th scope="row">Billing and practice software</th><td data-label="How they use the list">Reach owners and managers of small offices. Ideas are on the page <a class="ed-inline" href="/for/saas">lists for SaaS</a>.</td></tr>
           </tbody>
         </table>
       </div>
       <h3 class="ed-subhead">How to get replies from rheumatologists</h3>
       <ul class="ed-two-lists" role="list">
-        <li>Write early in the morning or late in the day, outside clinic hours.</li>
-        <li>Name one clinical or practice problem in the first line.</li>
-        <li>Lead with evidence, not claims.</li>
-        <li>Keep it short enough to read between patients.</li>
-        <li>Send one follow up at most.</li>
+        <li>Name the condition: gout, lupus or rheumatoid arthritis.</li>
+        <li>Suggest a video call. Six in ten see Medicare patients by telehealth.</li>
+        <li>Write to the infusion nurse about chairs, pumps and scheduling.</li>
+        <li>Keep prior approval in mind. Help with paperwork gets an answer.</li>
+        <li>Follow up once after two weeks and then stop.</li>
       </ul>
     </div>
   </section>
 
-  <FAQ title="Rheumatologists email list FAQ" items={faqs} />
+  <FAQ tint title="Rheumatologists email list FAQ" items={faqs} />
 
-  <section class="ed-section ed-tint" aria-labelledby="rheu-close">
+  <section class="ed-section" aria-labelledby="rheu-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="rheu-close">Get a rheumatologist list sample built to your brief</h2>
         </div>
-        <p>Send the roles, settings and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Send group size, roles and states through the <a class="ed-inline" href="/free-sample">free sample form</a>. The sample comes within 24 hours and asks for no card, no call and no signup.</p>
       </div>
       <p class="ed-note">Selling to more specialists? See the <a class="ed-inline" href="/lists/physicians-email-list">physicians email list</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

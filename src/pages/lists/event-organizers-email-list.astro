@@ -10,7 +10,7 @@ import Contact from "../../components/Contact.astro";
 const faqs: [string, string][] = [
   [
     "What is an event organizers email list?",
-    "An event organizers email list is a file of event planners, agency owners, corporate meeting planners and venue event managers with names, exact titles, verified work emails and company details. Venues, caterers and event software companies use it for outreach. Clean Rows builds each list fresh to the roles and event types you choose.",
+    "It is a file of event planners, agency owners, corporate meeting planners and venue event managers. Venues, hotels, AV firms and event software companies use it to reach the people who book space and services. Clean Rows researches it to your brief after you order.",
   ],
   [
     "Can I target corporate meeting planners only?",
@@ -29,8 +29,8 @@ const faqs: [string, string][] = [
     "10,000 event organizer contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
   ],
   [
-    "Can I get a free sample first?",
-    "Yes. Send the roles, event types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
+    "Where do most event planners work?",
+    "BLS counted 172,100 event planner jobs in 2025. The largest groups were associations and civic groups with 14 percent, arts and recreation with 12 percent and hotels and restaurants with 12 percent. Ten percent were self employed.",
   ],
 ];
 
@@ -108,7 +108,7 @@ const crumb = hubCrumb("/lists/event-organizers-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -121,7 +121,7 @@ const crumb = hubCrumb("/lists/event-organizers-email-list");
           <p class="ed-kicker">WHAT YOU GET</p>
           <h2 id="ev-fields">What is in every event organizer contact list</h2>
         </div>
-        <p>Every row carries the same standard fields, so you know what you are buying before you pay. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+        <p>Each row names the planner, the organization and the kind of events it runs, so a venue can tell a trade show organizer from a wedding planner. The <a class="ed-inline" href="/whats-in-the-file">full field specification</a> lists every column.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="ev-fields-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every event organizer contact list" aria-describedby="ev-fields-hint" tabindex="0">
@@ -138,10 +138,10 @@ const crumb = hubCrumb("/lists/event-organizers-email-list");
             <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Event Planner</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
             <tr><th scope="row">Company</th><td data-label="What it contains">Agency, company or venue name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Present when publicly listed, marked</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found</td><td data-label="Coverage notes">Present when publicly listed, marked</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
             <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
@@ -149,7 +149,7 @@ const crumb = hubCrumb("/lists/event-organizers-email-list");
           </tbody>
         </table>
       </div>
-      <p class="ed-note">Not included: tech stack data, so we cannot filter by the software an organization runs. Patient data, license numbers and NPI numbers are not fields either. We never include personal emails or consumer data.</p>
+      <p class="ed-note">Not included: attendee lists, guest data or any other personal records. Only people who plan or sell events for a business.</p>
     </div>
   </section>
 
@@ -218,15 +218,34 @@ const crumb = hubCrumb("/lists/event-organizers-email-list");
   </section>
 
   <section class="ed-section" aria-labelledby="ev-count">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">STRAIGHT ANSWER</p>
-        <h2 id="ev-count">How many event organizer contacts can you get?</h2>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHERE PLANNERS WORK</p>
+          <h2 id="ev-count">How many event organizer contacts can you get?</h2>
+        </div>
+        <p>Planners sit in many places. BLS counted 172,100 meeting, convention and event planner jobs in 2025 and the largest single employer group, associations and civic groups, held only 14 percent. Census counted 5,927 convention and trade show organizer companies with paid staff in 2023. Most planners therefore work inside companies whose main business is not events.</p>
       </div>
-      <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, event types and locations you set. Corporate meeting planners return fewer rows than event agency staff. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+      <p class="ed-scroll-hint ed-hint-stack" id="ev-count-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many event organizer contacts can you get?" aria-describedby="ev-count-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Employer</th><th scope="col">Share of planner jobs</th><th scope="col">What it means for your brief</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Associations, civic and professional groups</th><td data-label="Share of planner jobs">14 percent</td><td data-label="What it means for your brief">Ask for meeting and conference directors at associations</td></tr>
+            <tr><th scope="row">Arts, entertainment and recreation</th><td data-label="Share of planner jobs">12 percent</td><td data-label="What it means for your brief">Venues and promoters plan their own events</td></tr>
+            <tr><th scope="row">Accommodation and food services</th><td data-label="Share of planner jobs">12 percent</td><td data-label="What it means for your brief">Hotel and venue event managers sell space and plan</td></tr>
+            <tr><th scope="row">Administrative and support services</th><td data-label="Share of planner jobs">11 percent</td><td data-label="What it means for your brief">Event agencies and trade show organizers</td></tr>
+            <tr><th scope="row">Self employed</th><td data-label="Share of planner jobs">10 percent</td><td data-label="What it means for your brief">Freelancers, often with a business email</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="ed-note">Source: <a class="ed-inline" href="https://www.bls.gov/ooh/business-and-financial/meeting-convention-and-event-planners.htm">BLS meeting, convention and event planners</a>, 2025, read on 28 December 2026. BLS counts jobs, not companies.</p>
+      <p class="ed-note">Companies: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html">Census Statistics of U.S. Businesses 2023</a> counted 5,927 convention and trade show organizer companies with 6,270 offices in 2023, plus 3,785 promoters with their own facilities and 4,827 promoters without. The 42 largest show organizers ran 280 offices.</p>
+      <p class="ed-note">What to do with it: the event firms are a small share of all planners. If you sell to corporate meetings, ask for meeting planners at companies and associations by name, not for event companies.</p>
     </div>
   </section>
 
@@ -251,7 +270,7 @@ const crumb = hubCrumb("/lists/event-organizers-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="ev-filters">Event organizer filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Name the event type before the role. A trade show organizer buys booths and badges, a corporate planner buys hotel rooms and flights. For a rough size by event type use the <a class="ed-inline" href="/calculator">calculator</a>.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Event organizer filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -280,12 +299,11 @@ const crumb = hubCrumb("/lists/event-organizers-email-list");
         <h2 id="ev-built">How each event organizers email list is built</h2>
       </div>
       <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send roles, event types, company types, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we research every row fresh from public B2B sources when you order.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks titles, companies and fit against your brief.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+        <li><span>01</span><div><p>Brief: name the event types, such as trade shows, corporate meetings, concerts or weddings, plus the roles and states.</p></div></li>
+        <li><span>02</span><div><p>Research: after you order we find the planners inside companies, associations and agencies, not only at event firms.</p></div></li>
+        <li><span>03</span><div><p>Checks: every business email is verified before delivery and short lived show inboxes are dropped.</p></div></li>
+        <li><span>04</span><div><p>Duplicates out: a planner who runs several shows appears once.</p></div></li>
+        <li><span>05</span><div><p>Delivery: a CSV or Google Sheet with the event type on each row.</p></div></li>
       </ol>
     </div>
   </section>
@@ -329,7 +347,7 @@ const crumb = hubCrumb("/lists/event-organizers-email-list");
           <p class="ed-kicker">TWO WAYS TO BUY</p>
           <h2 id="ev-prebuilt">Prebuilt event organizer database or a list built to your brief</h2>
         </div>
-        <p>Event organizer contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.</p>
+        <p>Event teams grow before the season and shrink after it, so a planner list from last year misses many of this year's buyers.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="ev-prebuilt-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt event organizer database or a list built to your brief" aria-describedby="ev-prebuilt-hint" tabindex="0">
@@ -346,12 +364,12 @@ const crumb = hubCrumb("/lists/event-organizers-email-list");
             <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
             <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
             <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Role, event type, company type, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">Are the emails verified?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Every business email, before delivery</td></tr>
             <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="ed-note">Event staff change jobs often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+      <p class="ed-note">Agencies win and lose accounts and corporate planners move between companies. A file researched after you order shows who plans the next event. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
     </div>
   </section>
 
@@ -398,7 +416,7 @@ const crumb = hubCrumb("/lists/event-organizers-email-list");
         <h2 id="ev-sources">Data sources and compliance</h2>
       </div>
       <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Rows hold people who plan or sell events for a business. Attendee lists and guest data stay out and every business email is verified before delivery. Planners who ask to be removed are deleted. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
         <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
       </div>
     </div>
@@ -413,7 +431,7 @@ const crumb = hubCrumb("/lists/event-organizers-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="ev-close">Get an event organizer list sample built to your brief</h2>
         </div>
-        <p>Send the roles, event types and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Give us the event types, roles and states on the <a class="ed-inline" href="/free-sample">free sample form</a>. Planner rows for your events come back within 24 hours at no cost.</p>
       </div>
       <p class="ed-note">Booking school events? See the <a class="ed-inline" href="/lists/school-principals-email-list">principals and heads of school list</a>. Selling to hotels too? See the <a class="ed-inline" href="/lists/hotel-email-list">hotel email list</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

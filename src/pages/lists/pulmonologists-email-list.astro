@@ -9,30 +9,25 @@ import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["Why should I ask for critical care as well as pulmonology?", "Because most younger lung specialists carry the name pulmonary critical care. AAMC data for 2025 shows that 77.5 percent of doctors under the older name are 65 or older. A list with both names covers the field."],
+  [
+    "Why should I ask for critical care as well as pulmonology?",
+    "Because most younger lung specialists carry the name pulmonary critical care. AAMC data for 2025 shows that 77.5 percent of doctors under the older name are 65 or older. A list with both names covers the field.",
+  ],
+  [
+    "How many pulmonologists are there?",
+    "Medicare lists 11,909 for pulmonary disease, 6,356 for critical care and 1,149 for sleep medicine in December 2026. California, New York and Florida lead the first group.",
+  ],
+  [
+    "Where are pulmonologists hard to find?",
+    "Outside the metro areas. Of 10,766 lung doctors who billed Medicare in 2024 only 581 had an office there. Telehealth and remote monitoring companies often start with this gap.",
+  ],
   [
     "What is a pulmonologists email list?",
     "A pulmonologists email list is a file of pulmonologists, practice owners and administrators with names, exact titles, verified work emails and practice details. Drug, device and practice service companies use it for outreach. Clean Rows builds each list fresh to the roles and settings you choose.",
   ],
   [
-    "Do you include critical care physicians?",
-    "Yes. Most pulmonologists also practice critical care, so the title map covers both. Ask for ICU medical directors as a separate role if you need them.",
-  ],
-  [
     "Can I target sleep medicine physicians?",
     "Yes. Name sleep centers or sleep medicine as a separate rule and we research those physicians.",
-  ],
-  [
-    "Is this the same as a pulmonologist email list?",
-    "Yes. People search for both wordings and we build the same list to your brief.",
-  ],
-  [
-    "How much does a pulmonologists email list cost?",
-    "10,000 pulmonologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
-  ],
-  [
-    "Can I get a free sample first?",
-    "Yes. Send the roles, settings and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
   ],
 ];
 
@@ -110,7 +105,7 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -134,7 +129,7 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
           <p class="ed-kicker">THE TITLE MAP</p>
           <h2 id="pulm-titles">Which roles a pulmonologists email list can cover</h2>
         </div>
-        <p>Pulmonologists work in private practices, hospital departments and larger groups. The person who buys changes with the setting. You choose the roles and we agree the title map before research starts.</p>
+        <p>The same doctor may run a clinic in the morning and an intensive care unit at night. Decide which of the two jobs your product belongs to.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="pulm-titles-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which roles a pulmonologists email list can cover" aria-describedby="pulm-titles-hint" tabindex="0">
@@ -150,8 +145,8 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
             <tr><th scope="row">Pulmonologist, Pulmonary and Critical Care Physician</th><td data-label="Who it usually is">Treats lung and breathing conditions and runs intensive care</td><td data-label="Include when">You sell drugs, devices or diagnostics</td></tr>
             <tr><th scope="row">Sleep Medicine Physician</th><td data-label="Who it usually is">Runs a sleep clinic or sleep lab</td><td data-label="Include when">You sell sleep testing or therapy products</td></tr>
             <tr><th scope="row">Chief of Pulmonary Medicine, ICU Medical Director</th><td data-label="Who it usually is">Leads a hospital department or intensive care unit</td><td data-label="Include when">You sell to the department as a whole</td></tr>
-            <tr><th scope="row">Practice Owner, Managing Partner</th><td data-label="Who it usually is">Owns the practice or group</td><td data-label="Include when">You sell services or software to the practice</td></tr>
-            <tr><th scope="row">Practice Administrator, Office Manager</th><td data-label="Who it usually is">Runs scheduling, billing, ordering and staff</td><td data-label="Include when">You sell software, supplies or billing services</td></tr>
+            <tr><th scope="row">Practice Owner, Managing Partner</th><td data-label="Who it usually is">Owns the office and often a sleep lab</td><td data-label="Include when">You need one person who can say yes</td></tr>
+            <tr><th scope="row">Practice Administrator, Office Manager</th><td data-label="Who it usually is">Handles test bookings, prior approval and claims</td><td data-label="Include when">You sell billing, supply or scheduling tools</td></tr>
           </tbody>
         </table>
       </div>
@@ -159,14 +154,25 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="pulm-settings">
+  <TableSection
+    id="pulm-official"
+    kicker={"THREE GROUPS IN NUMBERS"}
+    heading={"Lung doctors, intensive care doctors and sleep doctors compared"}
+    intro={"Medicare keeps three separate lists. They differ in size, in where people work and in how you reach them."}
+    columns={["", "Pulmonary disease", "Critical care", "Sleep medicine"]}
+    rows={[["Doctors on file", "11,909", "6,356", "1,149"], ["In groups of 200 or more", "71 percent", "77 percent", "69 percent"], ["Offer telehealth", "44 percent", "19 percent", "72 percent"], ["Tied to four or more hospitals", "30 percent", "19 percent", "14 percent"], ["Medicare patients in 2024, median", "287", "136", "264"], ["State with the most", "California, 1,067", "California, 696", "California, 137"]]}
+    close={["Sources: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6), [CMS, facility affiliation file, December 2026](https://data.cms.gov/provider-data/dataset/27ea-46a8) and [Medicare claims of 2024](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider). The shares are our calculation. Doctors choose one main specialty in the file, so a lung doctor in intensive care can stand in either list.", "What to do with it: for ventilators and monitors take critical care and add the unit director. For inhalers and lung tests take pulmonary disease. For masks and home sleep tests take sleep medicine and offer a video call. Do not send the same email to all three."]}
+    tint
+  />
+
+  <section class="ed-section" aria-labelledby="pulm-settings">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">BY PRACTICE SETTING</p>
           <h2 id="pulm-settings">Pulmonologist lists by practice setting</h2>
         </div>
-        <p>Name the settings you want in your brief.</p>
+        <p>The setting tells you more than the title in this field.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="pulm-settings-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Pulmonologist lists by practice setting" aria-describedby="pulm-settings-hint" tabindex="0">
@@ -183,7 +189,7 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
             <tr><th scope="row">Hospital pulmonary and critical care departments</th><td data-label="What it covers">Pulmonologists employed by hospitals</td><td data-label="Brief note">Ask for chiefs and ICU directors</td></tr>
             <tr><th scope="row">Sleep centers</th><td data-label="What it covers">Sleep clinics and sleep labs</td><td data-label="Brief note">Brief as a separate rule</td></tr>
             <tr><th scope="row">Multi specialty groups</th><td data-label="What it covers">Groups that employ pulmonologists alongside other doctors</td><td data-label="Brief note">Kept once per person</td></tr>
-            <tr><th scope="row">Academic medical centers</th><td data-label="What it covers">Faculty pulmonologists and fellowship leaders</td><td data-label="Brief note">Say whether to include training roles</td></tr>
+            <tr><th scope="row">Academic medical centers</th><td data-label="What it covers">Faculty pulmonologists and fellowship leaders</td><td data-label="Brief note">Tell us if fellows on the unit count</td></tr>
           </tbody>
         </table>
       </div>
@@ -191,20 +197,20 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="pulm-count">
+  <section class="ed-section ed-tint" aria-labelledby="pulm-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
         <h2 id="pulm-count">How many pulmonologist contacts can you get?</h2>
       </div>
       <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, settings and locations you set. Department chiefs and subspecialists return far fewer rows than pulmonologists in private practice. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+        <p>The three groups together have about 19,000 doctors on file with Medicare. Sleep medicine alone is small with 1,149, because many sleep doctors keep lung or nerve disease as their main field.</p>
+        <p>The national register shows 24,004 people with a lung, intensive care or sleep code (<a class="ed-inline" href="https://download.cms.gov/nppes/NPI_Files.html">December 2026</a>). 1,695 of them have a sleep code. Unit directors and sleep lab managers come on top.</p>
       </div>
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="pulm-for">
+  <section class="ed-section" aria-labelledby="pulm-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -217,14 +223,14 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="pulm-filters">
+  <section class="ed-section ed-tint" aria-labelledby="pulm-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="pulm-filters">Pulmonologist filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Pick one of the three names first. Then use the <a class="ed-inline" href="/calculator">calculator</a> for the volume.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Pulmonologist filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -237,38 +243,39 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
           <tbody>
             <tr><th scope="row">Role</th><td data-label="What you can set">Pulmonologist, subspecialist, department chief, owner or practice administrator</td></tr>
             <tr><th scope="row">Setting</th><td data-label="What you can set">private pulmonary practices, hospital pulmonary and critical care departments, sleep centers, multi specialty groups or academic medical centers</td></tr>
-            <tr><th scope="row">Practice size</th><td data-label="What you can set">Number of physicians or employee band</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What you can set">The locations you want</td></tr>
-            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Your clients, current customers or any organizations to leave out</td></tr>
+            <tr><th scope="row">Practice size</th><td data-label="What you can set">One office, a sleep center or a health system</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">States or the region of one service team</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Units and sleep labs you already supply</td></tr>
           </tbody>
         </table>
       </div>
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="pulm-standard">
+  <section class="ed-section" aria-labelledby="pulm-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">THE SAME IN EVERY ORDER</p>
-        <h2 id="pulm-standard">What stays the same in every pulmonologist list</h2>
+        <p class="ed-kicker">THE ROW</p>
+        <h2 id="pulm-standard">What you know about each lung or sleep specialist</h2>
       </div>
       <div>
-        <p><strong>In each row:</strong> name, exact title, practice, hospital or group, verified work email and the company phone where one is listed. A mobile is added where one is found and it is marked. Patient data, license numbers and NPI numbers are not fields. See <a class="ed-inline" href="/whats-in-the-file">every field in the file</a>.</p>
-        <p><strong>How it is built:</strong> researched to your brief after you order. Every business email is verified and every list passes a final quality check against your brief before delivery. See <a class="ed-inline" href="/services/custom-lists">how we build a list</a>.</p>
-        <p><strong>Why not a prebuilt file:</strong> it may use one name for a field that has three. See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-        <p><strong>Data and removal:</strong> business contacts only, with no personal emails. We remove anyone who asks. See <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+        <p><strong>Doctor:</strong> name, title with the field in it, work email and LinkedIn link where one exists. A mobile is added where found</p>
+        <p><strong>Place of work:</strong> practice, sleep center or hospital unit with domain, phone, staff band and city. All fields are in the <a class="ed-inline" href="/whats-in-the-file">column guide</a></p>
+        <p><strong>Research:</strong> researched to your brief after you order. Every business email is verified before delivery. See <a class="ed-inline" href="/services/custom-lists">custom lists</a></p>
+        <p><strong>Ready files:</strong> they use one name for a field that has three. Compare <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a></p>
+        <p><strong>Never included:</strong> patients, sleep studies, license numbers and personal emails. See <a class="ed-inline" href="/data-sources">data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">the law on buying lists</a></p>
       </div>
     </div>
   </section>
 
-  <section class="ed-section" id="packages" aria-labelledby="pulm-pricing">
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="pulm-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
           <h2 id="pulm-pricing">Pulmonologists email list pricing</h2>
         </div>
-        <p>10,000 pulmonologist contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+        <p>One of the three groups in a few states fits into 1,000 contacts for $25. All of them with unit and lab managers fit into 10,000 for $199, paid once. 50,000 are $799 and more is quoted. We rebuild a list free or refund it if it misses the agreed brief. See the <a class="ed-inline" href="/pricing">pricing page</a>.</p>
       </div>
       <div class="ed-plan-cards" id="plan-options">
         {packageRows.map(([name, leads, price, rate, delivery]) => {
@@ -293,7 +300,7 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="pulm-buyers">
+  <section class="ed-section" aria-labelledby="pulm-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -310,35 +317,35 @@ const crumb = hubCrumb("/lists/pulmonologists-email-list");
             </tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Pharmaceutical companies</th><td data-label="How they use the list">Reach pulmonologists who prescribe.</td></tr>
-            <tr><th scope="row">Respiratory and sleep device companies</th><td data-label="How they use the list">Reach pulmonologists and sleep physicians.</td></tr>
-            <tr><th scope="row">Diagnostics companies</th><td data-label="How they use the list">Reach practices about lung function and sleep testing.</td></tr>
-            <tr><th scope="row">Locum and staffing agencies</th><td data-label="How they use the list">Reach ICU directors and chiefs who need coverage. See <a class="ed-inline" href="/for/recruitment">B2B lead lists for recruiters</a>.</td></tr>
-            <tr><th scope="row">Practice software and billing companies</th><td data-label="How they use the list">Reach owners and administrators. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
+            <tr><th scope="row">Makers of ventilators and monitors</th><td data-label="How they use the list">Reach intensive care directors and the team that tests equipment.</td></tr>
+            <tr><th scope="row">Companies with inhalers and biologics</th><td data-label="How they use the list">Reach lung doctors who treat asthma and chronic lung disease.</td></tr>
+            <tr><th scope="row">Sleep therapy companies</th><td data-label="How they use the list">Reach sleep doctors and the managers of sleep labs.</td></tr>
+            <tr><th scope="row">Lung function and imaging companies</th><td data-label="How they use the list">Reach practices that test in house.</td></tr>
+            <tr><th scope="row">Staffing firms</th><td data-label="How they use the list">Reach unit directors with gaps at night. See <a class="ed-inline" href="/for/recruitment">lists for recruiters</a>.</td></tr>
           </tbody>
         </table>
       </div>
       <h3 class="ed-subhead">How to get replies from pulmonologists</h3>
       <ul class="ed-two-lists" role="list">
-        <li>Write early in the morning or late in the day, outside clinic hours.</li>
-        <li>Name one clinical or practice problem in the first line.</li>
-        <li>Lead with evidence, not claims.</li>
-        <li>Keep it short enough to read between patients.</li>
-        <li>Send one follow up at most.</li>
+        <li>Use the right word: lung, intensive care or sleep.</li>
+        <li>Write to intensive care doctors in their week off service.</li>
+        <li>Avoid the flu season for long requests.</li>
+        <li>Send sleep doctors the home test data first.</li>
+        <li>Ask who runs the pulmonary function lab.</li>
       </ul>
     </div>
   </section>
 
-  <FAQ title="Pulmonologists email list FAQ" items={faqs} />
+  <FAQ tint title="Pulmonologists email list FAQ" items={faqs} />
 
-  <section class="ed-section ed-tint" aria-labelledby="pulm-close">
+  <section class="ed-section" aria-labelledby="pulm-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="pulm-close">Get a pulmonologist list sample built to your brief</h2>
         </div>
-        <p>Send the roles, settings and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Send the group, the setting and the states through the <a class="ed-inline" href="/free-sample">free sample form</a>. It takes at most 24 hours. No card, no call and no signup.</p>
       </div>
       <p class="ed-note">Selling to more specialists? See the <a class="ed-inline" href="/lists/physicians-email-list">physicians email list</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

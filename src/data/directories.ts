@@ -278,7 +278,7 @@ export const directories: Directory[] = [
     about: [
       ["What counts as a nursing home here", "A home that is certified by Medicare, by Medicaid or by both. CMS keeps the register and updates it every month."],
       ["What is left out", "Assisted living and independent living communities have state licenses and no Medicare certification, so they are not here. See the [assisted living list](/lists/assisted-living-facilities-email-list) if they are your market."],
-      ["What the chain column shows", "CMS groups homes under the same ownership or control. The column next to it tells you how many homes the chain has. See [who owns the homes in each state](/blog/who-owns-nursing-homes)."],
+      ["What the chain column shows", "CMS groups homes under the same ownership or control. The column next to it tells you how many homes the chain has. CMS files some chains under the name of a person or a family. We publish organizations only, so 598 homes show \"Group under a private name\". See [who owns the homes in each state](/blog/who-owns-nursing-homes)."],
       ["What we left out on purpose", "The CMS file also has star ratings and penalties. They change often and need context, so look them up on the Medicare website for a single home."],
     ],
     use: [

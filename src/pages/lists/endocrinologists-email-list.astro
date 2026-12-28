@@ -9,7 +9,18 @@ import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["Should I order endocrinologists or family doctors for a diabetes product?", "Order endocrinologists if the product needs a specialist to start it, such as an insulin pump. Order family doctors if it is made for prediabetes or a first diagnosis. Both can be in one file and each row keeps its own title."],
+  [
+    "Should I order endocrinologists or family doctors for a diabetes product?",
+    "Order endocrinologists if the product needs a specialist to start it, such as an insulin pump. Order family doctors if it is made for prediabetes or a first diagnosis. Both can be in one file and each row keeps its own title.",
+  ],
+  [
+    "How many endocrinologists are there?",
+    "7,345 are on file with Medicare in December 2026. The national register shows 10,528 codes for adult endocrinology and 2,104 for children. The register is larger because it keeps people who no longer practice.",
+  ],
+  [
+    "Do endocrinologists use telehealth?",
+    "Yes, more than most specialists. 4,945 of 7,345 are marked for telehealth in the Medicare file. A demo by video is therefore normal for them.",
+  ],
   [
     "What is an endocrinologists email list?",
     "An endocrinologists email list is a file of endocrinologists, practice owners and administrators with names, exact titles, verified work emails and practice details. Drug, device and practice service companies use it for outreach. Clean Rows builds each list fresh to the roles and settings you choose.",
@@ -21,18 +32,7 @@ const faqs: [string, string][] = [
   [
     "Do you include pediatric endocrinologists?",
     "Yes, if you ask. Name pediatric endocrinology as a separate rule and each row keeps its own title.",
-  ],
-  [
-    "Does the list include patient data?",
-    "No. The list holds work contacts for physicians and practice staff only and never patient data.",
-  ],
-  [
-    "How much does an endocrinologists email list cost?",
-    "10,000 endocrinologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
-  ],
-  [
-    "Can I get a free sample first?",
-    "Yes. Send the roles, settings and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
+
   ],
 ];
 
@@ -110,7 +110,7 @@ const crumb = hubCrumb("/lists/endocrinologists-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -134,7 +134,7 @@ const crumb = hubCrumb("/lists/endocrinologists-email-list");
           <p class="ed-kicker">THE TITLE MAP</p>
           <h2 id="endo-titles">Which roles an endocrinologists email list can cover</h2>
         </div>
-        <p>Endocrinologists work in private practices, hospital departments and larger groups. The person who buys changes with the setting. You choose the roles and we agree the title map before research starts.</p>
+        <p>The endocrinologist prescribes, the educator teaches and the manager fights for payment. Choose which of the three you want to reach first.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="endo-titles-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which roles an endocrinologists email list can cover" aria-describedby="endo-titles-hint" tabindex="0">
@@ -150,8 +150,8 @@ const crumb = hubCrumb("/lists/endocrinologists-email-list");
             <tr><th scope="row">Endocrinologist</th><td data-label="Who it usually is">Treats diabetes, thyroid and hormone conditions</td><td data-label="Include when">You sell drugs, devices or diagnostics</td></tr>
             <tr><th scope="row">Pediatric Endocrinologist</th><td data-label="Who it usually is">Treats hormone and growth conditions in children</td><td data-label="Include when">You sell pediatric products</td></tr>
             <tr><th scope="row">Diabetes Center Director, Chief of Endocrinology</th><td data-label="Who it usually is">Leads a diabetes center or a hospital division</td><td data-label="Include when">You sell to the center or division</td></tr>
-            <tr><th scope="row">Practice Owner, Managing Partner</th><td data-label="Who it usually is">Owns the practice or group</td><td data-label="Include when">You sell services or software to the practice</td></tr>
-            <tr><th scope="row">Practice Administrator, Office Manager</th><td data-label="Who it usually is">Runs scheduling, billing, ordering and staff</td><td data-label="Include when">You sell software, supplies or billing services</td></tr>
+            <tr><th scope="row">Practice Owner, Managing Partner</th><td data-label="Who it usually is">Owns the office and orders devices and supplies</td><td data-label="Include when">You need one person who can say yes</td></tr>
+            <tr><th scope="row">Practice Administrator, Office Manager</th><td data-label="Who it usually is">Handles device paperwork, prior approval and claims</td><td data-label="Include when">You sell billing, supply or scheduling tools</td></tr>
           </tbody>
         </table>
       </div>
@@ -159,14 +159,25 @@ const crumb = hubCrumb("/lists/endocrinologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="endo-settings">
+  <TableSection
+    id="endo-official"
+    kicker={"WHERE THEY WORK"}
+    heading={"How large is the group of an endocrinologist?"}
+    intro={"Seven in ten work in organizations with 200 or more clinicians. This decides whether a pump, a sensor or a lab test is chosen by one doctor or by a committee."}
+    columns={["Clinicians in the group", "Endocrinologists", "Who chooses the product"]}
+    rows={[["No group on record", "723", "The doctor"], ["2 to 9", "474", "The partners"], ["10 to 49", "414", "Partners with the practice manager"], ["50 to 199", "651", "Administrator of the group"], ["200 to 999", "1,907", "Diabetes center director and pharmacy team"], ["1,000 or more", "3,176", "System committee, the doctor recommends"]]}
+    close={["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6), 7,345 endocrinologists. The last column is our reading. Specialists for children rarely bill Medicare. The [national register](https://download.cms.gov/nppes/NPI_Files.html) shows 2,104 pediatric endocrinologists.", "What to do with it: 1,611 doctors work in groups below fifty. Send them devices with samples and a direct price. For the large groups start with the director of the diabetes center and ask how a new device gets on the list."]}
+    tint
+  />
+
+  <section class="ed-section" aria-labelledby="endo-settings">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">BY PRACTICE SETTING</p>
           <h2 id="endo-settings">Endocrinologist lists by practice setting</h2>
         </div>
-        <p>Name the settings you want in your brief.</p>
+        <p>A diabetes center and a thyroid office have little in common.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="endo-settings-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Endocrinologist lists by practice setting" aria-describedby="endo-settings-hint" tabindex="0">
@@ -183,7 +194,7 @@ const crumb = hubCrumb("/lists/endocrinologists-email-list");
             <tr><th scope="row">Diabetes centers</th><td data-label="What it covers">Diabetes and metabolic care centers</td><td data-label="Brief note">Ask for center directors</td></tr>
             <tr><th scope="row">Hospital endocrinology divisions</th><td data-label="What it covers">Endocrinologists employed by hospitals</td><td data-label="Brief note">Ask for division chiefs</td></tr>
             <tr><th scope="row">Multi specialty groups</th><td data-label="What it covers">Groups that employ endocrinologists alongside other doctors</td><td data-label="Brief note">Kept once per person</td></tr>
-            <tr><th scope="row">Academic medical centers</th><td data-label="What it covers">Faculty endocrinologists and fellowship leaders</td><td data-label="Brief note">Say whether to include training roles</td></tr>
+            <tr><th scope="row">Academic medical centers</th><td data-label="What it covers">Faculty endocrinologists and fellowship leaders</td><td data-label="Brief note">Tell us if fellows in training count</td></tr>
           </tbody>
         </table>
       </div>
@@ -191,20 +202,20 @@ const crumb = hubCrumb("/lists/endocrinologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="endo-count">
+  <section class="ed-section ed-tint" aria-labelledby="endo-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
         <h2 id="endo-count">How many endocrinologist contacts can you get?</h2>
       </div>
       <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, settings and locations you set. Department chiefs and subspecialists return far fewer rows than endocrinologists in private practice. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+        <p>Medicare has 7,345 endocrinologists on file. California has 779, New York 743 and Texas 543. For a country with 40 million people with diabetes that is a small group.</p>
+        <p>Rural areas have almost none. Of 6,433 who billed Medicare in 2024 only 208 had an office outside a metro area (<a class="ed-inline" href="https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider">claims of 2024</a>). There the family doctor treats diabetes.</p>
       </div>
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="endo-for">
+  <section class="ed-section" aria-labelledby="endo-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -217,14 +228,14 @@ const crumb = hubCrumb("/lists/endocrinologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="endo-filters">
+  <section class="ed-section ed-tint" aria-labelledby="endo-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="endo-filters">Endocrinologist filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Take the whole country and filter by group size and focus. The <a class="ed-inline" href="/calculator">calculator</a> shows how small one state is.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Endocrinologist filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -237,38 +248,39 @@ const crumb = hubCrumb("/lists/endocrinologists-email-list");
           <tbody>
             <tr><th scope="row">Role</th><td data-label="What you can set">Endocrinologist, subspecialist, department chief, owner or practice administrator</td></tr>
             <tr><th scope="row">Setting</th><td data-label="What you can set">private endocrinology practices, diabetes centers, hospital endocrinology divisions, multi specialty groups or academic medical centers</td></tr>
-            <tr><th scope="row">Practice size</th><td data-label="What you can set">Number of physicians or employee band</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What you can set">The locations you want</td></tr>
-            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Your clients, current customers or any organizations to leave out</td></tr>
+            <tr><th scope="row">Practice size</th><td data-label="What you can set">One office, a diabetes center or a health system</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">States or a circle around your training sites</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Centers that already use your device</td></tr>
           </tbody>
         </table>
       </div>
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="endo-standard">
+  <section class="ed-section" aria-labelledby="endo-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">THE SAME IN EVERY ORDER</p>
-        <h2 id="endo-standard">What stays the same in every endocrinologist list</h2>
+        <p class="ed-kicker">THE ROW</p>
+        <h2 id="endo-standard">What an endocrinology contact contains</h2>
       </div>
       <div>
-        <p><strong>In each row:</strong> name, exact title, practice, hospital or group, verified work email and the company phone where one is listed. A mobile is added where one is found and it is marked. Patient data, license numbers and NPI numbers are not fields. See <a class="ed-inline" href="/whats-in-the-file">every field in the file</a>.</p>
-        <p><strong>How it is built:</strong> researched to your brief after you order. Every business email is verified and every list passes a final quality check against your brief before delivery. See <a class="ed-inline" href="/services/custom-lists">how we build a list</a>.</p>
-        <p><strong>Why not a prebuilt file:</strong> it is rarely sorted for diabetes, thyroid or pediatric care. See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-        <p><strong>Data and removal:</strong> business contacts only, with no personal emails. We remove anyone who asks. See <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+        <p><strong>Doctor or manager:</strong> name, title as used, work email and LinkedIn link where one exists. A mobile is added where found</p>
+        <p><strong>Place of work:</strong> practice, diabetes center or hospital with domain, phone, staff band and city. All fields are in the <a class="ed-inline" href="/whats-in-the-file">column guide</a></p>
+        <p><strong>Research:</strong> researched to your brief after you order. Every business email is verified before delivery. See <a class="ed-inline" href="/services/custom-lists">custom lists</a></p>
+        <p><strong>Ready files:</strong> they seldom say who treats diabetes and who treats the thyroid. Compare <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a></p>
+        <p><strong>Never included:</strong> patients, prescriptions, license numbers and personal emails. See <a class="ed-inline" href="/data-sources">data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">the law on buying lists</a></p>
       </div>
     </div>
   </section>
 
-  <section class="ed-section" id="packages" aria-labelledby="endo-pricing">
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="endo-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
           <h2 id="endo-pricing">Endocrinologists email list pricing</h2>
         </div>
-        <p>10,000 endocrinologist contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+        <p>All 7,000 or so endocrinologists with their managers and nurses fit into 10,000 contacts for $199, paid once. A first 1,000 is $25. 50,000 are $799 and more is quoted. A list that misses the agreed brief is rebuilt free or refunded. See the <a class="ed-inline" href="/pricing">pricing page</a>.</p>
       </div>
       <div class="ed-plan-cards" id="plan-options">
         {packageRows.map(([name, leads, price, rate, delivery]) => {
@@ -293,7 +305,7 @@ const crumb = hubCrumb("/lists/endocrinologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="endo-buyers">
+  <section class="ed-section" aria-labelledby="endo-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -310,35 +322,35 @@ const crumb = hubCrumb("/lists/endocrinologists-email-list");
             </tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Pharmaceutical companies</th><td data-label="How they use the list">Reach endocrinologists who prescribe.</td></tr>
-            <tr><th scope="row">Diabetes device companies</th><td data-label="How they use the list">Reach endocrinologists and diabetes center directors.</td></tr>
-            <tr><th scope="row">Diagnostics and lab companies</th><td data-label="How they use the list">Reach practices about hormone and metabolic testing.</td></tr>
-            <tr><th scope="row">Clinical trial teams</th><td data-label="How they use the list">Reach endocrinologists at large groups and academic centers.</td></tr>
-            <tr><th scope="row">Practice software and billing companies</th><td data-label="How they use the list">Reach owners and administrators. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
+            <tr><th scope="row">Makers of sensors and insulin pumps</th><td data-label="How they use the list">Reach the doctor who starts the therapy and the nurse who trains the patient.</td></tr>
+            <tr><th scope="row">Companies with drugs for diabetes and weight</th><td data-label="How they use the list">Reach prescribers and the pharmacy team of large groups.</td></tr>
+            <tr><th scope="row">Labs for hormone tests</th><td data-label="How they use the list">Reach doctors with a thyroid or pituitary focus.</td></tr>
+            <tr><th scope="row">Telehealth companies</th><td data-label="How they use the list">Reach the two in three who already see patients by video.</td></tr>
+            <tr><th scope="row">Billing and practice software</th><td data-label="How they use the list">Reach owners of small offices. More ideas are on the page <a class="ed-inline" href="/for/saas">lists for SaaS</a>.</td></tr>
           </tbody>
         </table>
       </div>
       <h3 class="ed-subhead">How to get replies from endocrinologists</h3>
       <ul class="ed-two-lists" role="list">
-        <li>Write early in the morning or late in the day, outside clinic hours.</li>
-        <li>Name one clinical or practice problem in the first line.</li>
-        <li>Lead with evidence, not claims.</li>
-        <li>Keep it short enough to read between patients.</li>
-        <li>Send one follow up at most.</li>
+        <li>Name the device type or the hormone in the subject line.</li>
+        <li>Say who trains the patient and how long it takes.</li>
+        <li>Offer a video call. 67 in 100 use telehealth with Medicare patients.</li>
+        <li>Write to the diabetes educator as well.</li>
+        <li>Bring data on time in range and not only on the average.</li>
       </ul>
     </div>
   </section>
 
-  <FAQ title="Endocrinologists email list FAQ" items={faqs} />
+  <FAQ tint title="Endocrinologists email list FAQ" items={faqs} />
 
-  <section class="ed-section ed-tint" aria-labelledby="endo-close">
+  <section class="ed-section" aria-labelledby="endo-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="endo-close">Get an endocrinologist list sample built to your brief</h2>
         </div>
-        <p>Send the roles, settings and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Send the focus, the group size and the states through the <a class="ed-inline" href="/free-sample">free sample form</a>. We answer within 24 hours and ask for no card, no call and no signup.</p>
       </div>
       <p class="ed-note">Selling to more specialists? See the <a class="ed-inline" href="/lists/physicians-email-list">physicians email list</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

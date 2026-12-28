@@ -10,7 +10,7 @@ import Contact from "../../components/Contact.astro";
 const faqs: [string, string][] = [
   [
     "What is a hospitality industry email list?",
-    "A hospitality industry email list is a file of owners, general managers and department heads at hotels, restaurants, venues and travel businesses with names, exact titles, verified work emails and company details. Suppliers, software companies and agencies use it for outreach. Clean Rows builds each list fresh to the segments and roles you choose.",
+    "It is a file of the people who run hotels, restaurants, venues and travel businesses: owners, general managers and heads of food, sales and operations. You get their titles and business emails with the property or company. Clean Rows researches it to your brief after you order.",
   ],
   [
     "Can I get hotels and restaurants in one list?",
@@ -18,7 +18,7 @@ const faqs: [string, string][] = [
   ],
   [
     "Is this a hospitality mailing list?",
-    "No. We deliver work emails, not postal addresses. Each row has a verified business email plus the company HQ phone where one is listed.",
+    "No. You get business emails and the main phone of each hotel or restaurant group, not postal addresses for direct mail. Most hospitality buyers reach owners and managers faster by email and phone than by post.",
   ],
   [
     "Do you include event venues and caterers?",
@@ -29,8 +29,8 @@ const faqs: [string, string][] = [
     "10,000 hospitality contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
   ],
   [
-    "Can I get a free sample first?",
-    "Yes. Send the segments, roles and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
+    "How many hotels are in the US?",
+    "Census counted 44,704 hotel and motel companies with paid staff and 55,895 properties in 2023, not counting casino hotels. Owners who run a motel without staff are not in that count. Texas and California had the most hotel companies.",
   ],
 ];
 
@@ -108,7 +108,7 @@ const crumb = hubCrumb("/lists/hospitality-industry-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -121,7 +121,7 @@ const crumb = hubCrumb("/lists/hospitality-industry-email-list");
           <p class="ed-kicker">WHAT YOU GET</p>
           <h2 id="hosp-fields">What is in every hospitality contact list</h2>
         </div>
-        <p>Every row carries the same standard fields, so you know what you are buying before you pay. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+        <p>Each row names the property or restaurant, its segment and the person who runs it, so you can split hotels from restaurants before the first send. The <a class="ed-inline" href="/whats-in-the-file">full field specification</a> lists every column.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="hosp-fields-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every hospitality contact list" aria-describedby="hosp-fields-hint" tabindex="0">
@@ -138,10 +138,10 @@ const crumb = hubCrumb("/lists/hospitality-industry-email-list");
             <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example General Manager</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
             <tr><th scope="row">Company</th><td data-label="What it contains">Property, restaurant or company name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Some rows only, marked per row</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found</td><td data-label="Coverage notes">Some rows only, marked per row</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
             <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
@@ -149,7 +149,7 @@ const crumb = hubCrumb("/lists/hospitality-industry-email-list");
           </tbody>
         </table>
       </div>
-      <p class="ed-note">Not included: tech stack data, so we cannot filter by the software an organization runs. Patient data, license numbers and NPI numbers are not fields either. We never include personal emails or consumer data.</p>
+      <p class="ed-note">Not included: guest lists, loyalty members or any other traveler data. A hospitality file holds staff at the business only, never personal emails.</p>
     </div>
   </section>
 
@@ -218,15 +218,35 @@ const crumb = hubCrumb("/lists/hospitality-industry-email-list");
   </section>
 
   <section class="ed-section" aria-labelledby="hosp-count">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">STRAIGHT ANSWER</p>
-        <h2 id="hosp-count">How many hospitality contacts can you get?</h2>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHAT THE COUNTS SHOW</p>
+          <h2 id="hosp-count">How many hospitality contacts can you get?</h2>
+        </div>
+        <p>The market is large but uneven. Census counted 57,656 accommodation companies with paid staff and 70,350 properties in 2023, next to 227,277 full service restaurant companies. Only 609 accommodation companies had 500 or more staff, yet they ran 9,805 properties. So a brief for owners finds tens of thousands of small hotels and restaurants, while a brief for group purchasing directors finds a few hundred companies.</p>
       </div>
-      <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the segments, roles, business size and locations you set. Purchasing leaders at groups return far fewer rows than general managers. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+      <p class="ed-scroll-hint ed-hint-stack" id="hosp-count-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many hospitality contacts can you get?" aria-describedby="hosp-count-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Segment</th><th scope="col">Companies</th><th scope="col">Properties</th><th scope="col">Staff</th><th scope="col">Who decides</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Hotels and motels</th><td data-label="Companies">44,704</td><td data-label="Properties">55,895</td><td data-label="Staff">1,497,840</td><td data-label="Who decides">General manager or group purchasing</td></tr>
+            <tr><th scope="row">Casino hotels</th><td data-label="Companies">311</td><td data-label="Properties">516</td><td data-label="Staff">383,387</td><td data-label="Who decides">Department directors at the resort</td></tr>
+            <tr><th scope="row">RV parks and campgrounds</th><td data-label="Companies">4,564</td><td data-label="Properties">5,018</td><td data-label="Staff">26,333</td><td data-label="Who decides">Owner</td></tr>
+            <tr><th scope="row">Bed and breakfast inns</th><td data-label="Companies">2,279</td><td data-label="Properties">2,304</td><td data-label="Staff">11,933</td><td data-label="Who decides">Owner</td></tr>
+            <tr><th scope="row">Caterers</th><td data-label="Companies">12,833</td><td data-label="Properties">13,222</td><td data-label="Staff">148,684</td><td data-label="Who decides">Owner or catering director</td></tr>
+            <tr><th scope="row">Full service restaurants</th><td data-label="Companies">227,277</td><td data-label="Properties">258,626</td><td data-label="Staff">5,387,020</td><td data-label="Who decides">Owner or group operations</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="ed-note">Source: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html">Census Statistics of U.S. Businesses 2023</a>, read on 28 December 2026. Source area: United States. Census leaves out businesses without paid staff, so owners who run a small inn alone are missing.</p>
+      <p class="ed-note">People: <a class="ed-inline" href="https://www.bls.gov/ooh/management/lodging-managers.htm">BLS lodging managers</a> counted 54,800 lodging manager jobs in 2025, 66 percent in traveler accommodation and 21 percent self employed. <a class="ed-inline" href="https://www.bls.gov/ooh/management/food-service-managers.htm">BLS food service managers</a> counted 344,300 food service manager jobs, 55 percent in restaurants and bars and 31 percent self employed. BLS counts jobs, not companies.</p>
+      <p class="ed-note">What to do with it: casino hotels are few but each one employs more than 1,200 people on average, so write to several department heads per resort. For bed and breakfast inns and RV parks write to the owner only, because there is nobody else.</p>
     </div>
   </section>
 
@@ -251,7 +271,7 @@ const crumb = hubCrumb("/lists/hospitality-industry-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="hosp-filters">Hospitality filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Name the segment before the role, because a revenue manager exists at a hotel and almost never at a restaurant. Our <a class="ed-inline" href="/calculator">list size calculator</a> gives a first idea for hotels and restaurants.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Hospitality filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -280,12 +300,11 @@ const crumb = hubCrumb("/lists/hospitality-industry-email-list");
         <h2 id="hosp-built">How each hospitality industry email list is built</h2>
       </div>
       <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send segments, roles, business size, locations and any businesses to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we research every row fresh from public B2B sources when you order.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks titles, companies and fit against your brief.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+        <li><span>01</span><div><p>Brief: name the segments, such as select service hotels, casino resorts or full service restaurants, plus the roles, the number of properties and the states.</p></div></li>
+        <li><span>02</span><div><p>Research: we find the people who run each property or group after you order, so a general manager who left last season is not in the file.</p></div></li>
+        <li><span>03</span><div><p>Checks: every business email is verified before delivery and front desk inboxes are kept only when you ask for them.</p></div></li>
+        <li><span>04</span><div><p>Duplicates out: a manager who runs two hotels of one group appears once.</p></div></li>
+        <li><span>05</span><div><p>Delivery: a CSV or Google Sheet with the segment named on each row.</p></div></li>
       </ol>
     </div>
   </section>
@@ -329,7 +348,7 @@ const crumb = hubCrumb("/lists/hospitality-industry-email-list");
           <p class="ed-kicker">TWO WAYS TO BUY</p>
           <h2 id="hosp-prebuilt">Prebuilt hospitality database or a list built to your brief</h2>
         </div>
-        <p>Hospitality contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.</p>
+        <p>Hotel and restaurant contacts go out of date fast, so the date a file was gathered matters more here than in most industries.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="hosp-prebuilt-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt hospitality database or a list built to your brief" aria-describedby="hosp-prebuilt-hint" tabindex="0">
@@ -346,12 +365,12 @@ const crumb = hubCrumb("/lists/hospitality-industry-email-list");
             <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
             <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
             <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Segment, role, business size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">Are the emails verified?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Every business email, before delivery</td></tr>
             <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="ed-note">Hospitality has high staff turnover, so the date a file was gathered matters for this list. A list built to your brief is researched after you order. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+      <p class="ed-note">A general manager moves to another property every few seasons and a chef even more often. A file researched after you order lists who runs the kitchen or the front desk now. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
     </div>
   </section>
 
@@ -398,7 +417,7 @@ const crumb = hubCrumb("/lists/hospitality-industry-email-list");
         <h2 id="hosp-sources">Data sources and compliance</h2>
       </div>
       <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Rows hold staff of hotels, restaurants and venues with their business emails and company details, never guest data or personal emails. A person who asks to be removed is taken out at once. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
         <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
       </div>
     </div>
@@ -413,7 +432,7 @@ const crumb = hubCrumb("/lists/hospitality-industry-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="hosp-close">Get a hospitality list sample built to your brief</h2>
         </div>
-        <p>Send the segments, roles and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Tell us the segments, roles and states on the <a class="ed-inline" href="/free-sample">free sample form</a>. We send hotel, restaurant or venue rows back within a day and you need no card or call for it.</p>
       </div>
       <p class="ed-note">Browse every industry on the <a class="ed-inline" href="/lists/by-industry">lists by industry page</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

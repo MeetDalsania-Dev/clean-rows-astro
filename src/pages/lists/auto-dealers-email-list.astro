@@ -29,8 +29,8 @@ const faqs: [string, string][] = [
     "10,000 dealer contacts cost $199, a single payment. 50,000 contacts cost $799 and we quote for 100,000 or more. Independent and franchise dealers are priced the same.",
   ],
   [
-    "Can I try one brand or one city first?",
-    "Yes. Send that brief for a free sample and we return it within 24 hours. There is no card, call or signup.",
+    "How many car dealerships are in the US?",
+    "Census counted 16,349 new car dealer companies with 21,910 stores and 23,169 used car dealer companies with 25,147 lots in 2023. Owners who sell cars without staff are not in that count. Texas had the most used car lots.",
   ],
 ];
 
@@ -108,7 +108,7 @@ const crumb = hubCrumb("/lists/auto-dealers-email-list");
       chips: ["Verified emails", "By dealer type"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -138,10 +138,10 @@ const crumb = hubCrumb("/lists/auto-dealers-email-list");
             <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example General Sales Manager</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
             <tr><th scope="row">Company</th><td data-label="What it contains">Dealership name, with the group where shown</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Varies by list; each one marked</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found</td><td data-label="Coverage notes">Varies by list; each one marked</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
             <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
@@ -251,15 +251,33 @@ const crumb = hubCrumb("/lists/auto-dealers-email-list");
   </section>
 
   <section class="ed-section ed-tint" aria-labelledby="ad-count">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">STRAIGHT ANSWER</p>
-        <h2 id="ad-count">How many auto dealer contacts can you get?</h2>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">DEALERS BY TYPE</p>
+          <h2 id="ad-count">How many auto dealer contacts can you get?</h2>
+        </div>
+        <p>Independent dealers far outnumber franchise stores and most have one public contact, the owner. Franchise stores have fewer rooftops but five or six managers each. Your mix of dealer type and departments therefore decides the number more than the area does. Census confirms the split: used car dealers outnumber new car dealers, but new car stores employ seven times as many people.</p>
       </div>
-      <div>
-        <p>Independent dealers far outnumber franchise stores and most have one public contact, the owner. Franchise stores have fewer rooftops but five or six managers each. Your mix of dealer type and departments therefore decides the number more than the area does.</p>
-        <p>Every list is built fresh to your ICP.</p>
+      <p class="ed-scroll-hint ed-hint-stack" id="ad-count-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many auto dealer contacts can you get?" aria-describedby="ad-count-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Dealer type</th><th scope="col">Companies</th><th scope="col">Stores</th><th scope="col">Staff</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">New car dealers</th><td data-label="Companies">16,349</td><td data-label="Stores">21,910</td><td data-label="Staff">1,131,340</td></tr>
+            <tr><th scope="row">Used car dealers</th><td data-label="Companies">23,169</td><td data-label="Stores">25,147</td><td data-label="Staff">162,048</td></tr>
+            <tr><th scope="row">Recreational vehicle dealers</th><td data-label="Companies">2,080</td><td data-label="Stores">2,972</td><td data-label="Staff">58,913</td></tr>
+            <tr><th scope="row">Boat dealers</th><td data-label="Companies">3,463</td><td data-label="Stores">4,246</td><td data-label="Staff">37,587</td></tr>
+            <tr><th scope="row">New car dealer groups with 500 or more staff</th><td data-label="Companies">210</td><td data-label="Stores">3,802</td><td data-label="Staff">279,593</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="ed-note">Sources: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html">Census Statistics of U.S. Businesses 2023</a> and <a class="ed-inline" href="https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm">BLS automotive service technicians and mechanics</a>, both opened on 28 December 2026. Census counts dealers with paid staff. BLS counted 825,800 automotive technician jobs in 2025 and 32 percent worked at automobile dealers, the largest single employer.</p>
+      <p class="ed-note">What to do with it: tools and shop software sell to dealer service departments, because one technician in three works at a dealer. New car stores run the largest of them. Floor plan, reconditioning and lot software suit used car dealers, where 21,994 of 23,169 companies have fewer than 20 staff and the owner decides.</p>
     </div>
   </section>
 
@@ -284,7 +302,7 @@ const crumb = hubCrumb("/lists/auto-dealers-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="ad-filters">Auto dealer filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Pick franchise or independent before the department. A franchise store has a service director, an independent lot usually has only the owner. The <a class="ed-inline" href="/calculator">calculator</a> gives a first size for each.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Auto dealer filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -314,12 +332,11 @@ const crumb = hubCrumb("/lists/auto-dealers-email-list");
         <h2 id="ad-built">How each auto dealers email list is built</h2>
       </div>
       <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send dealer types, brands, departments, store or group level, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we read dealership staff pages, group websites and professional profiles, then tie each person to a store.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks the department and removes staff listed at a store that has changed name or owner.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+        <li><span>01</span><div><p>Brief: you name the dealer types, brands, departments, store or group level and the area.</p></div></li>
+        <li><span>02</span><div><p>Research: after you order we look at each store's own site and staff page to match departments.</p></div></li>
+        <li><span>03</span><div><p>Checks: every business email is verified before delivery and lead form inboxes stay out.</p></div></li>
+        <li><span>04</span><div><p>Duplicates out: a manager who runs two rooftops of one group appears once.</p></div></li>
+        <li><span>05</span><div><p>Delivery: a CSV or Google Sheet with the dealer type and brands on each row.</p></div></li>
       </ol>
     </div>
   </section>
@@ -380,7 +397,7 @@ const crumb = hubCrumb("/lists/auto-dealers-email-list");
             <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
             <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
             <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Dealer type, brand, department, store or group level, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">Are the emails verified?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Every business email, before delivery</td></tr>
             <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
           </tbody>
         </table>
@@ -432,7 +449,7 @@ const crumb = hubCrumb("/lists/auto-dealers-email-list");
         <h2 id="ad-sources">Data sources and compliance</h2>
       </div>
       <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No car buyer data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Rows hold staff of dealerships and dealer groups. Car buyer data, customer lists and personal emails stay out and every business email is verified before delivery. A manager who asks to be removed is removed. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
         <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
       </div>
     </div>
@@ -447,7 +464,7 @@ const crumb = hubCrumb("/lists/auto-dealers-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="ad-close">Get a dealer list sample for one brand or area</h2>
         </div>
-        <p>Send the dealer type, departments and area you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Name the dealer type, departments and area on the <a class="ed-inline" href="/free-sample">free sample form</a>. Dealer rows for that area come back within a day, free.</p>
       </div>
       <p class="ed-note">Also selling to garages? See the <a class="ed-inline" href="/lists/auto-repair-shop-email-list">auto repair shop email list</a>. The <a class="ed-inline" href="/samples">sample lists page</a> shows the file layout.</p>
     </div>

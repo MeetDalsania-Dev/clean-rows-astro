@@ -1,0 +1,178 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import InlineLinks from "../../components/editorial/InlineLinks.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+import { directories, HUB } from "../../data/directories";
+import { FREE_SOURCES, REGISTERS_CHECKED, registerCount, registerGroups } from "../../data/registers";
+
+const own = new Map(directories.map((d) => [d.data.slug, { path: d.path, name: d.name, total: d.data.total.toLocaleString("en-US") }]));
+const copies = registerGroups.flatMap((g) => g.items).filter((r) => r.own).length;
+const url = `https://www.cleanrowsdata.com${FREE_SOURCES}`;
+const columns = ["Register", "One row is", "Rows", "File and cost", "Updated", "What is missing", "What you can do with it"];
+
+// The visible FAQ and the FAQPage schema both come from this list.
+const faqs: [string, string][] = [
+  ["Where should I start with free business data sources?", "Start with the register of your industry. Banks are at the FDIC, care providers at Medicare, schools at NCES and factories at the EPA. If your industry has no register then use the state business files or the federal contract data."],
+  ["Is there one free list of all US companies?", "No. The US has no single public register of companies. Each state keeps its own and only some states give the whole file away. The Census Bureau counts businesses but it does not name them."],
+  ["Are there free public company databases?", "Yes. The SEC publishes a free file with listed companies, their tickers and their filing numbers. It has no address and no industry in the same file. For private companies you need state registers or an industry register."],
+  ["Do these files have email addresses?", "Most of them do not. A register names the organization and often a phone number, but rarely the person who decides. Some files hold names of owners or officers, so check the privacy rules that apply to you before you use them."],
+  ["May I use the data for my own work?", "Data that a US federal agency makes is usually free of copyright. States, cities and some agencies set their own terms. Read the terms on the page of the source before you publish or sell anything."],
+  ["How often do you check this page?", `We opened every link on ${REGISTERS_CHECKED}. A source that did not open was left out. If a link is broken today then write to sales@cleanrowsdata.com and we correct it.`],
+];
+
+const starts: [string, string, string][] = [
+  ["Who are the companies in one industry?", "The register of that industry", "Banks, clinics, schools, utilities, truck companies and airports all have one. Go to the table below."],
+  ["Which companies are in one state?", "State business registers", "Colorado, Connecticut, New York, Oregon and Texas give the whole file away. Most have no industry code."],
+  ["Which factories make a certain product?", "EPA files", "The Toxics Release Inventory has an industry code and an address for each plant."],
+  ["Who sells to the government?", "SAM.gov and USAspending", "The first names who is registered. The second names who was paid."],
+  ["How many companies exist in an industry?", "Census counts and not a register", "Use our table of [businesses by state and industry](/businesses-by-industry-and-state)."],
+];
+
+const listSchema = {
+  "@type": "ItemList",
+  name: `Free business data sources: ${registerCount} official US registers`,
+  numberOfItems: registerCount,
+  itemListElement: registerGroups.flatMap((g) => g.items).map((r, i) => ({ "@type": "ListItem", position: i + 1, name: `${r.name}, ${r.agency}`, url: r.url })),
+};
+---
+
+<Layout
+  title={`Free Business Data Sources: ${registerCount} Official US Registers`}
+  description={`Free business data sources by industry: ${registerCount} official US registers with what one row is, the file type, the last update and what is missing in it.`}
+  label="Free business data sources"
+  crumb={HUB}
+  faqs={faqs}
+  extraSchema={[listSchema]}
+>
+  <Hero
+    label="Free business data sources"
+    crumb={HUB}
+    title={`Free business data sources: ${registerCount} official US registers`}
+    description={`These ${registerCount} free business data sources come from US agencies, states and cities. Each one names organizations, from banks and hospitals to factories, truck companies and nonprofits. The tables are sorted by industry. They tell you what one row is, how many rows there are, which file you get and what is missing in it.`}
+    cta="See the registers"
+    href="#start"
+    secondary="Need contacts instead?"
+    secondaryHref="#contact"
+    proof={`All free. Every link opened on ${REGISTERS_CHECKED}.`}
+    filePanel={{
+      fileName: "official_registers.xlsx",
+      subline: `${registerCount} registers · checked ${REGISTERS_CHECKED}`,
+      rows: [
+        { initials: "HE", title: "Hospitals, clinics and care providers" },
+        { initials: "EN", title: "Energy, water, mines and factories" },
+        { initials: "ST", title: "State and city business registers" },
+      ],
+      chips: ["Sorted by industry", "Official sources"],
+    }}
+    strip={[
+      { strong: `${registerCount} registers`, sub: `In ${registerGroups.length} groups` },
+      { strong: "Gaps included", sub: "What each file does not have" },
+      { strong: `${copies} cleaned copies`, sub: "Excel and CSV without a signup" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="start" aria-labelledby="reg-start">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">START WITH YOUR QUESTION</p>
+          <h2 id="reg-start">How to find a list of companies by industry</h2>
+        </div>
+        <p>First ask which agency gives your industry a license, pays it or inspects it. That agency often has the list. If there is none then take a state register and filter it.</p>
+      </div>
+      <p class="ed-scroll-hint" id="start-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label="Which source fits which question" aria-describedby="start-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap">
+          <thead><tr><th scope="col">Your question</th><th scope="col">Where to look</th><th scope="col">Good to know</th></tr></thead>
+          <tbody>
+            {starts.map(([q, where, note]) => (<tr><th scope="row">{q}</th><td>{where}</td><td><InlineLinks text={note} /></td></tr>))}
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Go to a group: {registerGroups.map((g, i) => (<Fragment>{i > 0 && " · "}<a class="ed-inline" href={`#${g.id}`}>{g.name}</a></Fragment>))}</p>
+    </div>
+  </section>
+
+  {registerGroups.map((g, i) => (
+    <section class:list={["ed-section", { "ed-tint": i % 2 === 1 }]} id={g.id} aria-labelledby={`reg-${g.id}`}>
+      <div class="ed-wrap">
+        <div class="ed-section-head">
+          <div>
+            <p class="ed-kicker">{`${g.items.length} REGISTERS`}</p>
+            <h2 id={`reg-${g.id}`}>{g.name}</h2>
+          </div>
+          <p>{g.intro}</p>
+        </div>
+        <p class="ed-scroll-hint" id={`hint-${g.id}`}>Scroll sideways to see every column.</p>
+        <div class="ed-table-scroll ed-table-light" role="region" aria-label={g.name} aria-describedby={`hint-${g.id}`} tabindex="0">
+          <table class="ed-table ed-table-wrap">
+            <thead><tr>{columns.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+            <tbody>
+              {g.items.map((r) => {
+                const copy = r.own ? own.get(r.own) : undefined;
+                return (
+                  <tr>
+                    <th scope="row">
+                      <a class="ed-inline" href={r.url} rel="noopener">{r.name}</a>
+                      <br /><small>{r.agency}</small>
+                      {copy && <Fragment><br /><small>Our cleaned copy: <a class="ed-inline" href={copy.path}>{copy.name.toLowerCase()}</a></small></Fragment>}
+                    </th>
+                    <td>{r.row}</td>
+                    <td>{copy ? `${copy.total} ${r.rows}` : r.rows}</td>
+                    <td>{`${r.file}. Free`}</td>
+                    <td>{r.updated}</td>
+                    <td>{r.missing}</td>
+                    <td>{r.use}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  ))}
+
+  <section class="ed-section ed-tint" aria-labelledby="reg-how">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">HOW WE MADE THIS PAGE</p>
+        <h2 id="reg-how">What is in these free data sources and what is not</h2>
+      </div>
+      <ol class="ed-checklist">
+        {[
+          ["Every link was opened", `We opened each page on ${REGISTERS_CHECKED}. Sources that refused us or no longer exist are not on the page, so a few well known files are missing.`],
+          ["Rows come from the source", "Not stated means that the page of the source gives no number. We did not estimate. Where we have our own copy you see the rows of that copy."],
+          ["A row is not always a company", "Read the column One row is before you count. A bank branch, a permit and a yearly report all look like a company in a spreadsheet."],
+          ["Listed is not the same as active", "Many registers keep closed organizations. Filter the status first and check a few names by hand."],
+          ["Our own copies are marked", `We cleaned ${copies} of these files and offer them as Excel and CSV. They are all on the page with [free company lists](/directories).`],
+          ["You may quote this page", `Name it like this: Clean Rows, Free business data sources, checked ${REGISTERS_CHECKED}, ${url.replace("https://www.", "")}. For a single number name the agency as well.`],
+        ].map(([head, text], i) => (<li><span>{`0${i + 1}`}</span><div><h3>{head}</h3><p><InlineLinks text={text} /></p></div></li>))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="reg-people">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WHERE A REGISTER ENDS</p>
+          <h2 id="reg-people">A register gives you the organization and not the person</h2>
+        </div>
+        <p>If you only need to count, compare or study then the files above are enough. If you want to write to the people who decide then you need names, job titles and email addresses.</p>
+      </div>
+      <p>Clean Rows builds that list. It is researched to your brief after you order and every business email is verified before delivery. 10,000 contacts cost $199, paid once. See <a class="ed-inline" href="/pricing">pricing</a> or how we work on the page about our <a class="ed-inline" href="/data-sources">data sources</a>.</p>
+    </div>
+  </section>
+
+  <FAQ title="Questions about free business data" items={faqs} />
+  <Related tint items={[
+    ["/directories", "Free company lists by industry", "Our cleaned copies as Excel and CSV without a signup."],
+    ["/b2b-market-size", "B2B market size data", "60 sourced counts by industry and job title."],
+    ["/businesses-by-industry-and-state", "Businesses by state and industry", "Census counts for every state and 20 industries."],
+  ]} />
+  <Contact sampleOnly team="Other" heading="Test us with" emphasis="a free sample." closing="Costs you nothing." />
+</Layout>

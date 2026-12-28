@@ -29,8 +29,8 @@ const faqs: [string, string][] = [
     "10,000 contacts are $199 and 50,000 are $799, charged once per order. Above that we quote. You are not charged by function or company type.",
   ],
   [
-    "Can I test one function first?",
-    "Yes. Name the function and company type and we send a free sample within 24 hours. It takes no card, no call and no account.",
+    "How many pharmaceutical companies are in the US?",
+    "Census counted 2,255 pharmaceutical and medicine makers with paid staff in 2023 and 1,119 of them made drug preparations. The 208 companies with 500 or more staff employed most of the industry. FDA approved 46 novel drugs in 2025.",
   ],
 ];
 
@@ -108,7 +108,7 @@ const crumb = hubCrumb("/lists/pharmaceutical-industry-email-list");
       chips: ["Verified emails", "By function"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -138,10 +138,10 @@ const crumb = hubCrumb("/lists/pharmaceutical-industry-email-list");
             <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Associate Director, Clinical Operations</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
             <tr><th scope="row">Company</th><td data-label="What it contains">Drug maker, biotech or contract partner name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Only where a public source lists one, marked per row</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found</td><td data-label="Coverage notes">Only where one is found, marked per row</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
             <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
@@ -251,15 +251,33 @@ const crumb = hubCrumb("/lists/pharmaceutical-industry-email-list");
   </section>
 
   <section class="ed-section ed-tint" aria-labelledby="ph-count">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">STRAIGHT ANSWER</p>
-        <h2 id="ph-count">How many pharmaceutical industry contacts can you get?</h2>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">BY PRODUCT TYPE</p>
+          <h2 id="ph-count">How many pharmaceutical industry contacts can you get?</h2>
+        </div>
+        <p>Pharma is concentrated: a small number of large companies hold a large share of the people. A brief that limits you to biotechs under 200 staff returns fewer people per company but far more companies. Think about how many accounts you can handle, then set the contacts per company. Census confirms it: 208 companies with 500 or more staff employed 243,899 of the 321,068 people in drug manufacturing.</p>
       </div>
-      <div>
-        <p>Pharma is concentrated: a small number of large companies hold a large share of the people. A brief that limits you to biotechs under 200 staff returns fewer people per company but far more companies. Think about how many accounts you can handle, then set the contacts per company.</p>
-        <p>Every list is built fresh to your ICP.</p>
+      <p class="ed-scroll-hint ed-hint-stack" id="ph-count-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many pharmaceutical industry contacts can you get?" aria-describedby="ph-count-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Product type</th><th scope="col">Companies</th><th scope="col">Locations</th><th scope="col">Staff</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Pharmaceutical preparations</th><td data-label="Companies">1,119</td><td data-label="Locations">1,436</td><td data-label="Staff">170,029</td></tr>
+            <tr><th scope="row">Biological products</th><td data-label="Companies">310</td><td data-label="Locations">441</td><td data-label="Staff">75,198</td></tr>
+            <tr><th scope="row">In vitro diagnostic substances</th><td data-label="Companies">198</td><td data-label="Locations">267</td><td data-label="Staff">45,459</td></tr>
+            <tr><th scope="row">Medicinal and botanical products</th><td data-label="Companies">703</td><td data-label="Locations">761</td><td data-label="Staff">30,382</td></tr>
+            <tr><th scope="row">All drug and medicine makers</th><td data-label="Companies">2,255</td><td data-label="Locations">2,905</td><td data-label="Staff">321,068</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="ed-note">Sources: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html">Census Statistics of U.S. Businesses 2023</a> and <a class="ed-inline" href="https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025">FDA novel drug approvals for 2025</a>, both opened on 28 December 2026. Census counts makers with paid staff, so virtual biotechs without employees and foreign makers are missing. FDA reported that CDER approved 46 novel drugs in 2025.</p>
+      <p class="ed-note">What to do with it: biological product makers are few but large, with about 240 staff each on average, so write to several functions per company. Botanical makers are small and the founder decides. Contract partners should brief preparation makers first, because they are the largest group.</p>
     </div>
   </section>
 
@@ -284,7 +302,7 @@ const crumb = hubCrumb("/lists/pharmaceutical-industry-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="ph-filters">Pharmaceutical industry filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Choose the company type before the function. A biotech with one drug in trials buys from contract partners, a large maker runs its own plants. The <a class="ed-inline" href="/calculator">calculator</a> gives a first size per company type.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Pharmaceutical industry filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -314,12 +332,11 @@ const crumb = hubCrumb("/lists/pharmaceutical-industry-email-list");
         <h2 id="ph-built">How each pharmaceutical industry email list is built</h2>
       </div>
       <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send functions, company types, therapy areas, seniority, contacts per company and exclusions. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we use company websites, public filings, conference programs and professional profiles to place each person in a function.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks that the function is right and that pharmacists and prescribers have been kept out.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+        <li><span>01</span><div><p>Brief: you name the functions, company types, therapy areas, seniority and contacts per company.</p></div></li>
+        <li><span>02</span><div><p>Research: after you order we match each person to the function on their own profile and the company site.</p></div></li>
+        <li><span>03</span><div><p>Checks: every business email is verified before delivery and generic medical information inboxes stay out.</p></div></li>
+        <li><span>04</span><div><p>Duplicates out: a person listed at a parent and a subsidiary appears once.</p></div></li>
+        <li><span>05</span><div><p>Delivery: a CSV or Google Sheet with the function and company type on each row.</p></div></li>
       </ol>
     </div>
   </section>
@@ -380,7 +397,7 @@ const crumb = hubCrumb("/lists/pharmaceutical-industry-email-list");
             <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
             <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
             <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Function, company type, therapy area, seniority, contacts per company and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">Are the emails verified?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Every business email, before delivery</td></tr>
             <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
           </tbody>
         </table>
@@ -432,7 +449,7 @@ const crumb = hubCrumb("/lists/pharmaceutical-industry-email-list");
         <h2 id="ph-sources">Data sources and compliance</h2>
       </div>
       <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No prescriber data, no patient data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Rows hold staff of drug makers, biotech firms and their contract partners. Prescriber data, patient data and personal emails stay out and every business email is verified before delivery. People who ask to be removed are removed. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
         <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
       </div>
     </div>
@@ -447,7 +464,7 @@ const crumb = hubCrumb("/lists/pharmaceutical-industry-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="ph-close">Get a pharma list sample for one function</h2>
         </div>
-        <p>Send one function, the company type and the seniority you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Name one function, the company type and the seniority on the <a class="ed-inline" href="/free-sample">free sample form</a>. Pharma rows for that function come back within a day, free.</p>
       </div>
       <p class="ed-note">Selling to device makers too? See the <a class="ed-inline" href="/lists/medical-device-manufacturers-email-list">medical device manufacturers email list</a>. For the columns see the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

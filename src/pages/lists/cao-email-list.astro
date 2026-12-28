@@ -29,8 +29,8 @@ const faqs: [string, string][] = [
     "10,000 CAO contacts cost $199 and 50,000 cost $799, each paid once. Larger orders are quoted. Splitting an order between accounting and administrative officers does not change the price.",
   ],
   [
-    "Can I check that you picked the right CAO first?",
-    "Yes. Ask for a free sample and name the meaning you want. It arrives within 24 hours, with no card and no call, so you can read the titles yourself.",
+    "Who reports to a chief accounting officer?",
+    "Controllers and accounting managers, who sit inside the BLS group of financial managers with 879,700 jobs in 2025. Below them work accountants and auditors, with about 1.6 million jobs. A CAO usually exists only at large or listed companies.",
   ],
 ];
 
@@ -108,7 +108,7 @@ const crumb = hubCrumb("/lists/cao-email-list");
       chips: ["Verified emails", "One meaning per list"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -138,10 +138,10 @@ const crumb = hubCrumb("/lists/cao-email-list");
             <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Chief Accounting Officer and Controller</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
             <tr><th scope="row">Company</th><td data-label="What it contains">Company or organization name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Some rows only, marked per row</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found</td><td data-label="Coverage notes">Some rows only, marked per row</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
             <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
@@ -250,15 +250,31 @@ const crumb = hubCrumb("/lists/cao-email-list");
   </section>
 
   <section class="ed-section ed-tint" aria-labelledby="cao-count">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">STRAIGHT ANSWER</p>
-        <h2 id="cao-count">How many CAO contacts can you get?</h2>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THE ACCOUNTING CHAIN</p>
+          <h2 id="cao-count">How many CAO contacts can you get?</h2>
+        </div>
+        <p>Each organization has one CAO at most and many have none, so exact title lists are small. Adding controllers for the accounting side or VPs of administration for the administrative side widens the list without changing who you are talking to. Tell us how strict to be. Official counts back this up: a CAO is rare, the teams below are large.</p>
       </div>
-      <div>
-        <p>Each organization has one CAO at most and many have none, so exact title lists are small. Adding controllers for the accounting side or VPs of administration for the administrative side widens the list without changing who you are talking to. Tell us how strict to be.</p>
-        <p>Every list is built fresh to your ICP.</p>
+      <p class="ed-scroll-hint ed-hint-stack" id="cao-count-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many CAO contacts can you get?" aria-describedby="cao-count-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Level</th><th scope="col">BLS group</th><th scope="col">Jobs 2025</th><th scope="col">Median pay May 2025</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Chief accounting officer, controller</th><td data-label="BLS group">Financial managers</td><td data-label="Jobs 2025">879,700</td><td data-label="Median pay May 2025">$166,570</td></tr>
+            <tr><th scope="row">Accounting staff</th><td data-label="BLS group">Accountants and auditors</td><td data-label="Jobs 2025">1,595,200</td><td data-label="Median pay May 2025">$83,680</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="ed-note">Sources: <a class="ed-inline" href="https://www.bls.gov/ooh/management/financial-managers.htm">BLS financial managers</a> and <a class="ed-inline" href="https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm">BLS accountants and auditors</a>, both opened on 28 December 2026. BLS has no separate count for CAOs. Financial managers include controllers, treasurers and finance directors.</p>
+      <p class="ed-note">Where they work: 32 percent of financial managers work in finance and insurance. 21 percent of accountants work at accounting, tax and payroll firms, so they serve clients and do not buy for an employer. <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html">Census Statistics of U.S. Businesses 2023</a> counted 21,685 companies with 500 or more staff in 2023, the group where a chief accounting officer is common.</p>
+      <p class="ed-note">What to do with it: for audit, close and reporting software, brief companies with 500 or more staff and add controllers as a second contact. For the chief administrative officer meaning, brief cities, counties, hospitals and universities instead.</p>
     </div>
   </section>
 
@@ -282,7 +298,7 @@ const crumb = hubCrumb("/lists/cao-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="cao-filters">CAO filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Say which CAO you mean before anything else. A chief accounting officer at a listed company and a chief administrative officer at a county buy different things. The <a class="ed-inline" href="/calculator">calculator</a> gives a first size for each.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="CAO filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -297,7 +313,7 @@ const crumb = hubCrumb("/lists/cao-email-list");
             <tr><th scope="row">Strictness</th><td data-label="What you can set">Exact title only or nearest equivalent by company size</td></tr>
             <tr><th scope="row">Industry</th><td data-label="What you can set">The sectors you sell to, including hospitals, universities or public bodies</td></tr>
             <tr><th scope="row">Company size</th><td data-label="What you can set">Employee band</td></tr>
-            <tr><th scope="row">Ownership</th><td data-label="What you can set">Listed, private or nonprofit, where public sources show it</td></tr>
+            <tr><th scope="row">Ownership</th><td data-label="What you can set">Listed, private or nonprofit, where the company states it</td></tr>
             <tr><th scope="row">Exclusions</th><td data-label="What you can set">Clients, open deals or companies to leave out</td></tr>
           </tbody>
         </table>
@@ -312,12 +328,11 @@ const crumb = hubCrumb("/lists/cao-email-list");
         <h2 id="cao-built">How each CAO email list is built</h2>
       </div>
       <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send which CAO you mean, how strict the title rule is, industries, company sizes, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we check leadership pages, public filings and professional profiles to see who holds the role now.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person reads every title to be sure accounting and administrative officers have not been mixed.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+        <li><span>01</span><div><p>Brief: you name the CAO meaning, how strict the title rule is, industries, company sizes and locations.</p></div></li>
+        <li><span>02</span><div><p>Research: after you order we match each person to the meaning in their own title.</p></div></li>
+        <li><span>03</span><div><p>Checks: every business email is verified before delivery and shared finance inboxes stay out.</p></div></li>
+        <li><span>04</span><div><p>Duplicates out: a person who is both CAO and controller appears once.</p></div></li>
+        <li><span>05</span><div><p>Delivery: a CSV or Google Sheet with the CAO meaning on each row.</p></div></li>
       </ol>
     </div>
   </section>
@@ -378,7 +393,7 @@ const crumb = hubCrumb("/lists/cao-email-list");
             <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
             <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
             <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Meaning of CAO, title strictness, industry, size, ownership and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">Are the emails verified?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Every business email, before delivery</td></tr>
             <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
           </tbody>
         </table>
@@ -430,7 +445,7 @@ const crumb = hubCrumb("/lists/cao-email-list");
         <h2 id="cao-sources">Data sources and compliance</h2>
       </div>
       <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No company financial data beyond what is public, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Rows hold finance and administration leaders at companies and public bodies. Ledger data and personal emails stay out and every business email is verified before delivery. Anyone who asks to be removed is removed. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
         <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
       </div>
     </div>
@@ -445,7 +460,7 @@ const crumb = hubCrumb("/lists/cao-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="cao-close">Get a CAO sample with full titles</h2>
         </div>
-        <p>Send which CAO you mean, the industries and the company sizes you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Name the CAO meaning you want on the <a class="ed-inline" href="/free-sample">free sample form</a>. Rows for that meaning come back within a day, free.</p>
       </div>
       <p class="ed-note">Need the legal side of the head office? See the <a class="ed-inline" href="/lists/chief-legal-officer-email-list">chief legal officers list</a>. Need the person who runs the finance team? See the <a class="ed-inline" href="/lists/vp-of-finance-email-list">VP finance email list</a>. Selling to finance leaders more widely? See the <a class="ed-inline" href="/lists/cfo-email-list">CFO email list</a> or every role on the <a class="ed-inline" href="/lists/by-job-title">lists by job title page</a>.</p>
       <p>Selling to accounting leaders at banks? See the <a class="ed-inline" href="/lists/banking-email-list">banking industry contacts list</a>. Need outside firms instead of in house teams? See the <a class="ed-inline" href="/lists/accountants-email-list">accounting firm email list</a>.</p>

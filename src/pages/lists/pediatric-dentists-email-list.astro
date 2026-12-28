@@ -9,7 +9,14 @@ import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["Do pediatric dentists buy through dental groups?", "Some do. About 15 percent are affiliated with a dental support organization. The others decide in their own office, so ask for owners first and add regional directors if you also sell to groups."],
+  [
+    "Do pediatric dentists buy through dental groups?",
+    "Some do. About 15 percent are affiliated with a dental support organization. The others decide in their own office, so ask for owners first and add regional directors if you also sell to groups.",
+  ],
+  [
+    "How many pediatric dentists are there?",
+    "11,131 people carry the pediatric dentistry code in the national register of December 2026. California, Texas and New York together have 3,349 of them. Some have retired, so the number in practice is lower.",
+  ],
   [
     "What is a pediatric dentists email list?",
     "A pediatric dentists email list is a file of pediatric dentists, practice owners and office managers at children’s dental practices with names, exact titles, verified work emails and practice details. Dental suppliers, software companies and agencies use it for outreach. Clean Rows builds each list fresh to the roles and practice types you choose.",
@@ -25,14 +32,7 @@ const faqs: [string, string][] = [
   [
     "Can I target dental groups only?",
     "Yes. Name groups or dental service organizations as the practice type and ask for regional leads and office managers.",
-  ],
-  [
-    "How much does a pediatric dentists email list cost?",
-    "10,000 pediatric dentist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
-  ],
-  [
-    "Can I get a free sample first?",
-    "Yes. Send the roles, practice types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
+
   ],
 ];
 
@@ -110,7 +110,7 @@ const crumb = hubCrumb("/lists/pediatric-dentists-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -159,7 +159,18 @@ const crumb = hubCrumb("/lists/pediatric-dentists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="pd-types">
+  <TableSection
+    id="pd-states"
+    kicker={"STATE BY STATE"}
+    heading={"How many pediatric dentists are there next to orthodontists?"}
+    intro={"Both treat children and often share a building. The two numbers show where a list of pediatric dentists is enough and where it needs a second specialty."}
+    columns={["State", "Pediatric dentists", "Orthodontists", "What it means for your brief"]}
+    rows={[["California", "1,355", "1,898", "Large enough for a state campaign"], ["Texas", "1,034", "1,197", "Large enough for a state campaign"], ["New York", "960", "981", "Almost one to one, try shared offices"], ["Florida", "675", "776", "Add office managers"], ["Pennsylvania", "457", "579", "Add office managers"], ["New Jersey", "425", "500", "Add the New York area"], ["Ohio", "325", "425", "Combine with nearby states"]]}
+    close={["Source: [National Provider Identifier file, December 2026](https://download.cms.gov/nppes/NPI_Files.html). The register has 11,131 pediatric dentists and 13,778 orthodontists. It keeps people who retired and did not cancel their number.", "What to do with it: 35 in 100 pediatric dentists say in the register that they are sole proprietors. These owners decide in one conversation. Give them their own email with one product and one price and send the group offices another one."]}
+    tint
+  />
+
+  <section class="ed-section" aria-labelledby="pd-types">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -191,20 +202,20 @@ const crumb = hubCrumb("/lists/pediatric-dentists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="pd-count">
+  <section class="ed-section ed-tint" aria-labelledby="pd-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
         <h2 id="pd-count">How many pediatric dentist contacts can you get?</h2>
       </div>
       <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, practice types and locations you set. Regional leads at dental groups return far fewer rows than pediatric dentists. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+        <p>The national register names 11,131 pediatric dentists. The Bureau of Labor Statistics cannot help here: it counts 5,230 employed dental specialists of several kinds together and leaves out owners (<a class="ed-inline" href="https://data.bls.gov/oesprofile/?year=2025&amp;major_group=290000&amp;occupation=291029&amp;measure=01&amp;areas=INDUSTRY,STATE,MSA">May 2025</a>).</p>
+        <p>Medicare does not help either. Only 17 pediatric dentists are in its <a class="ed-inline" href="https://data.cms.gov/provider-data/dataset/mj5m-pzi6">public file</a>, because it covers older people. If somebody sells you pediatric dentists from Medicare data, ask how.</p>
       </div>
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="pd-for">
+  <section class="ed-section" aria-labelledby="pd-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -217,14 +228,14 @@ const crumb = hubCrumb("/lists/pediatric-dentists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="pd-filters">
+  <section class="ed-section ed-tint" aria-labelledby="pd-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="pd-filters">Pediatric dentist filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Choose owners or groups before you choose states. The <a class="ed-inline" href="/calculator">calculator</a> shows what is left.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Pediatric dentist filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -246,29 +257,30 @@ const crumb = hubCrumb("/lists/pediatric-dentists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="pd-standard">
+  <section class="ed-section" aria-labelledby="pd-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">THE SAME IN EVERY ORDER</p>
-        <h2 id="pd-standard">What stays the same in every pediatric dentist list</h2>
+        <p class="ed-kicker">THE DATA</p>
+        <h2 id="pd-standard">What a pediatric dental contact contains</h2>
       </div>
       <div>
-        <p><strong>In each row:</strong> name, exact title, practice or clinic, verified work email and the company phone where one is listed. A mobile is added where one is found and it is marked. Patient data, license numbers and NPI numbers are not fields. See <a class="ed-inline" href="/whats-in-the-file">every field in the file</a>.</p>
-        <p><strong>How it is built:</strong> researched to your brief after you order. Every business email is verified and every list passes a final quality check against your brief before delivery. See <a class="ed-inline" href="/services/custom-lists">how we build a list</a>.</p>
-        <p><strong>Why not a prebuilt file:</strong> it may not say whether the owner still works in the practice. See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-        <p><strong>Data and removal:</strong> business contacts only, with no personal emails. We remove anyone who asks. See <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+        <p><strong>The dentist or manager:</strong> name, title, work email and profile link</p>
+        <p><strong>The office:</strong> name, website, phone, number of staff and address area. More about the <a class="ed-inline" href="/whats-in-the-file">columns</a></p>
+        <p><strong>The research:</strong> starts after you order and follows your brief. Every business email is verified before delivery. See <a class="ed-inline" href="/services/custom-lists">how it works</a></p>
+        <p><strong>The usual mistake:</strong> buying a general dental file and searching for the word kids. Compare <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a> if you plan more campaigns</p>
+        <p><strong>The limits:</strong> no data about children or parents and no license numbers. Our <a class="ed-inline" href="/data-sources">source rules</a> are public</p>
       </div>
     </div>
   </section>
 
-  <section class="ed-section" id="packages" aria-labelledby="pd-pricing">
+  <section class="ed-section ed-tint" id="packages" aria-labelledby="pd-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
           <h2 id="pd-pricing">Pediatric dentists email list pricing</h2>
         </div>
-        <p>10,000 pediatric dentist contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+        <p>A first 1,000 pediatric dental contacts are $25. 10,000 contacts are $199 and hold dentists, owners and office managers. 50,000 are $799 and larger files are quoted. You pay once. We rebuild a list free or refund it if it misses the agreed brief. See <a class="ed-inline" href="/pricing">all prices</a>.</p>
       </div>
       <div class="ed-plan-cards" id="plan-options">
         {packageRows.map(([name, leads, price, rate, delivery]) => {
@@ -293,7 +305,7 @@ const crumb = hubCrumb("/lists/pediatric-dentists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="pd-buyers">
+  <section class="ed-section" aria-labelledby="pd-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -320,25 +332,25 @@ const crumb = hubCrumb("/lists/pediatric-dentists-email-list");
       </div>
       <h3 class="ed-subhead">How to get replies from pediatric dentists</h3>
       <ul class="ed-two-lists" role="list">
-        <li>Write before or after clinic hours.</li>
-        <li>Name one practice problem in the first line, such as no shows or staffing.</li>
-        <li>Keep it short enough to read on a phone.</li>
-        <li>Offer a sample or a short demo instead of claims.</li>
-        <li>Send one follow up at most.</li>
+        <li>Mention children in the first line, so it does not read like a general dental offer.</li>
+        <li>Write on a school day in the morning. Afternoons are full.</li>
+        <li>Show how a product calms a child or saves a second visit.</li>
+        <li>Ask the office manager about no shows in the summer.</li>
+        <li>Send a sample pack to the office and tell them it is coming.</li>
       </ul>
     </div>
   </section>
 
-  <FAQ title="Pediatric dentists email list FAQ" items={faqs} />
+  <FAQ tint title="Pediatric dentists email list FAQ" items={faqs} />
 
-  <section class="ed-section ed-tint" aria-labelledby="pd-close">
+  <section class="ed-section" aria-labelledby="pd-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="pd-close">Get a pediatric dentist list sample built to your brief</h2>
         </div>
-        <p>Send the roles, practice types and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Say if you want owners, groups or both and add the states in the <a class="ed-inline" href="/free-sample">free sample form</a>. We reply with a sample within 24 hours, without a card, a call or a signup.</p>
       </div>
       <p class="ed-note">Selling software or services to dental offices? See the <a class="ed-inline" href="/lists/dental-clinics-email-list">dental office managers and owners list</a>. Selling to more dental practices? See the <a class="ed-inline" href="/lists/dentists-email-list">dentists email list</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

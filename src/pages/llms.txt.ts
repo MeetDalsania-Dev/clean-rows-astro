@@ -76,6 +76,7 @@ const more: Link[] = [
   ["/tools/market-size-calculator", "B2B market size calculator", "Count companies and locations by industry, state and company size from the 2023 Census table and copy a sourced sentence."],
   ["/tools/lead-list-checker", "Lead list checker", "Count repeated people, empty fields, shared inboxes and other problems in a CSV file. It runs in the browser without an upload."],
   ["/tools/cold-email-checker", "Cold email spam checker", "A free checker for cold email copy."],
+  ["/directories/free-business-data-sources", "Free business data sources", "87 official US registers and data files by industry: what one row is, file type, update and what is missing. Every link opened on 28 December 2026."],
   ["/terms", "Terms of Service"],
   ["/refund", "Refund Policy"],
   ["/privacy", "Privacy Policy"],

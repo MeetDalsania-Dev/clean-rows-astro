@@ -10,7 +10,7 @@ import Contact from "../../components/Contact.astro";
 const faqs: [string, string][] = [
   [
     "What is a property managers email list?",
-    "A property managers email list is a file of property managers, management company owners and maintenance leaders with names, exact titles, verified work emails and company details. Maintenance, software and service vendors use it for outreach. Clean Rows builds each list fresh to the roles and property types you choose.",
+    "It is a file of property managers, regional managers, management company owners and maintenance leaders. Maintenance, software and service firms use it to reach the people who sign vendor contracts for buildings. Clean Rows researches it to your brief after you order.",
   ],
   [
     "Can I target property management companies instead of people?",
@@ -29,8 +29,8 @@ const faqs: [string, string][] = [
     "10,000 property manager contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
   ],
   [
-    "Can I get a free sample first?",
-    "Yes. Send the roles, property types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
+    "How many property management companies are there?",
+    "Census counted 40,756 residential and 15,874 nonresidential property management companies with paid staff in 2023. Many one person firms are not in that count. BLS adds that 31 percent of property managers are self employed.",
   ],
 ];
 
@@ -108,7 +108,7 @@ const crumb = hubCrumb("/lists/property-managers-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -121,7 +121,7 @@ const crumb = hubCrumb("/lists/property-managers-email-list");
           <p class="ed-kicker">WHAT YOU GET</p>
           <h2 id="pm-fields">What is in every property manager contact list</h2>
         </div>
-        <p>Every row carries the same standard fields, so you know what you are buying before you pay. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+        <p>Each row names the manager, the management company and the kind of property it runs, so a roofer can write to apartment managers and skip office towers. The <a class="ed-inline" href="/whats-in-the-file">full field specification</a> lists every column.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="pm-fields-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every property manager contact list" aria-describedby="pm-fields-hint" tabindex="0">
@@ -138,10 +138,10 @@ const crumb = hubCrumb("/lists/property-managers-email-list");
             <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Property Manager</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
             <tr><th scope="row">Company</th><td data-label="What it contains">Management company name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Only where a public source lists one, marked per row</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found</td><td data-label="Coverage notes">Only where one is found, marked per row</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
             <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
@@ -149,7 +149,7 @@ const crumb = hubCrumb("/lists/property-managers-email-list");
           </tbody>
         </table>
       </div>
-      <p class="ed-note">Not included: tech stack data, so we cannot filter by the software an organization runs. Patient data, license numbers and NPI numbers are not fields either. We never include personal emails or consumer data.</p>
+      <p class="ed-note">Not included: tenant names, owner home addresses or any other resident data. The file holds people who work at management companies only.</p>
     </div>
   </section>
 
@@ -218,15 +218,36 @@ const crumb = hubCrumb("/lists/property-managers-email-list");
   </section>
 
   <section class="ed-section" aria-labelledby="pm-count">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">STRAIGHT ANSWER</p>
-        <h2 id="pm-count">How many property manager contacts can you get?</h2>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">TWO KINDS OF MANAGER</p>
+          <h2 id="pm-count">How many property manager contacts can you get?</h2>
+        </div>
+        <p>Residential firms dominate. Census counted 40,756 residential property management companies with paid staff and 60,818 offices in 2023, against 15,874 companies that manage offices, shops and other commercial space. The 269 largest residential firms ran 13,386 offices on their own, so one brief can mean thousands of local branches.</p>
       </div>
-      <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, property types, company size and locations you set. Regional and maintenance leaders return fewer rows than property managers. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+      <p class="ed-scroll-hint ed-hint-stack" id="pm-count-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many property manager contacts can you get?" aria-describedby="pm-count-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">What is counted</th><th scope="col">Residential managers</th><th scope="col">Nonresidential managers</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Companies with paid staff</th><td data-label="Residential managers">40,756</td><td data-label="Nonresidential managers">15,874</td></tr>
+            <tr><th scope="row">Offices</th><td data-label="Residential managers">60,818</td><td data-label="Nonresidential managers">18,068</td></tr>
+            <tr><th scope="row">Staff</th><td data-label="Residential managers">536,933</td><td data-label="Nonresidential managers">170,788</td></tr>
+            <tr><th scope="row">Companies with 500 or more staff</th><td data-label="Residential managers">269</td><td data-label="Nonresidential managers">126</td></tr>
+            <tr><th scope="row">Offices run by those companies</th><td data-label="Residential managers">13,386</td><td data-label="Nonresidential managers">1,119</td></tr>
+            <tr><th scope="row">Offices in California</th><td data-label="Residential managers">10,249</td><td data-label="Nonresidential managers">2,912</td></tr>
+            <tr><th scope="row">Offices in Florida</th><td data-label="Residential managers">5,377</td><td data-label="Nonresidential managers">1,704</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="ed-note">Source: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html">Census Statistics of U.S. Businesses 2023</a>, read on 28 December 2026. Source area: United States. Census counts companies with paid staff, so managers who work alone are missing.</p>
+      <p class="ed-note">People: <a class="ed-inline" href="https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm">BLS property, real estate and community association managers</a> counted 460,400 jobs in 2025. 56 percent were in real estate and 31 percent were self employed. BLS counts people, so one company can hold many of them.</p>
+      <p class="ed-note">What to do with it: for apartment services ask for one contact per regional office of the large residential firms, because each office picks local vendors. For office and retail space the firms are fewer, so a short list of owners and directors covers most of the market.</p>
     </div>
   </section>
 
@@ -251,7 +272,7 @@ const crumb = hubCrumb("/lists/property-managers-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="pm-filters">Property manager filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Name the property type before the title. An apartment portfolio and an office tower need different suppliers. Try the <a class="ed-inline" href="/calculator">size calculator</a> with apartments and offices apart.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Property manager filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -280,12 +301,11 @@ const crumb = hubCrumb("/lists/property-managers-email-list");
         <h2 id="pm-built">How each property managers email list is built</h2>
       </div>
       <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send roles, property types, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we research every row fresh from public B2B sources when you order.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks titles, companies and fit against your brief.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+        <li><span>01</span><div><p>Brief: name the property types, such as apartments, homeowner associations or offices, plus the roles, portfolio size and states.</p></div></li>
+        <li><span>02</span><div><p>Research: after you order we find who runs each management company and each regional office.</p></div></li>
+        <li><span>03</span><div><p>Checks: every business email is verified before delivery and leasing office inboxes are marked as such.</p></div></li>
+        <li><span>04</span><div><p>Duplicates out: a regional manager listed on several property sites appears once.</p></div></li>
+        <li><span>05</span><div><p>Delivery: a CSV or Google Sheet with the property type on each row.</p></div></li>
       </ol>
     </div>
   </section>
@@ -329,7 +349,7 @@ const crumb = hubCrumb("/lists/property-managers-email-list");
           <p class="ed-kicker">TWO WAYS TO BUY</p>
           <h2 id="pm-prebuilt">Prebuilt property manager database or a list built to your brief</h2>
         </div>
-        <p>Property manager contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.</p>
+        <p>Management contracts move between firms every year, so who manages a building changes faster than the building.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="pm-prebuilt-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt property manager database or a list built to your brief" aria-describedby="pm-prebuilt-hint" tabindex="0">
@@ -346,12 +366,12 @@ const crumb = hubCrumb("/lists/property-managers-email-list");
             <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
             <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
             <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Role, property type, company size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">Are the emails verified?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Every business email, before delivery</td></tr>
             <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="ed-note">Property managers move between firms and portfolios change hands often, so the date a file was gathered matters. A list built to your brief is researched after you order. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+      <p class="ed-note">When an owner sells a portfolio or changes manager, the contact for those buildings changes too. A file researched after you order shows the firm that runs them now. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
     </div>
   </section>
 
@@ -398,7 +418,7 @@ const crumb = hubCrumb("/lists/property-managers-email-list");
         <h2 id="pm-sources">Data sources and compliance</h2>
       </div>
       <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>The rows are staff of management companies and associations. Tenant and resident data are never part of it and every business email is verified before delivery. If a manager asks to be removed, we remove the row. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
         <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
       </div>
     </div>
@@ -413,7 +433,7 @@ const crumb = hubCrumb("/lists/property-managers-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="pm-close">Get a property manager list sample built to your brief</h2>
         </div>
-        <p>Send the roles, property types and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Write the property types, roles and states into the <a class="ed-inline" href="/free-sample">free sample form</a>. Property manager rows reach your inbox inside 24 hours. There is nothing to pay and nobody calls you.</p>
       </div>
       <p class="ed-note">Selling to agents too? See the <a class="ed-inline" href="/lists/real-estate-agents-email-list">real estate agents email list</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

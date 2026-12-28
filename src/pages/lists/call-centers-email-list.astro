@@ -29,8 +29,8 @@ const faqs: [string, string][] = [
     "You pay $199 for 10,000 contacts and $799 for 50,000. Payment is one time and there are no seats. Bigger orders are quoted.",
   ],
   [
-    "Can I sample one service type?",
-    "Yes. Pick a service such as technical support and ask for a free sample. It arrives within 24 hours without a card or a call.",
+    "How many call centers are in the US?",
+    "Census counted 2,184 telemarketing and contact center companies with 3,106 sites in 2023, plus 894 telephone answering services. That counts outsourcers only. In house centers sit inside retailers, insurers and other firms, where BLS finds most of the 2.7 million customer service jobs.",
   ],
 ];
 
@@ -108,7 +108,7 @@ const crumb = hubCrumb("/lists/call-centers-email-list");
       chips: ["Verified emails", "Outsourced or in house"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -138,10 +138,10 @@ const crumb = hubCrumb("/lists/call-centers-email-list");
             <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Director of Contact Center Operations</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
             <tr><th scope="row">Company</th><td data-label="What it contains">Outsourcer or parent company name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
             <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
@@ -252,15 +252,36 @@ const crumb = hubCrumb("/lists/call-centers-email-list");
   </section>
 
   <section class="ed-section ed-tint" aria-labelledby="cc-count">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">STRAIGHT ANSWER</p>
-        <h2 id="cc-count">How many call center contacts can you get?</h2>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">OUTSOURCERS AND IN HOUSE</p>
+          <h2 id="cc-count">How many call center contacts can you get?</h2>
+        </div>
+        <p>Outsourcers form a fairly small pool of companies with many managers in each. In house centers are the reverse: thousands of companies with one or two relevant people. Decide which pool you want and the number will follow from size and service filters. Census shows the outsourcer side: 293 contact center companies with 500 or more staff employed 290,836 of the 344,605 people in that industry.</p>
       </div>
-      <div>
-        <p>Outsourcers form a fairly small pool of companies with many managers in each. In house centers are the reverse: thousands of companies with one or two relevant people. Decide which pool you want and the number will follow from size and service filters.</p>
-        <p>Every list is built fresh to your ICP.</p>
+      <p class="ed-scroll-hint ed-hint-stack" id="cc-count-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many call center contacts can you get?" aria-describedby="cc-count-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">What is counted</th><th scope="col">Figure</th><th scope="col">Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Telemarketing and contact center companies</th><td data-label="Figure">2,184</td><td data-label="Source">Census 2023</td></tr>
+            <tr><th scope="row">Their sites</th><td data-label="Figure">3,106</td><td data-label="Source">Census 2023</td></tr>
+            <tr><th scope="row">Of those companies, 500 or more staff</th><td data-label="Figure">293</td><td data-label="Source">Census 2023</td></tr>
+            <tr><th scope="row">Telephone answering service companies</th><td data-label="Figure">894</td><td data-label="Source">Census 2023</td></tr>
+            <tr><th scope="row">Customer service representative jobs</th><td data-label="Figure">2,666,000</td><td data-label="Source">BLS 2025</td></tr>
+            <tr><th scope="row">Share in retail trade</th><td data-label="Figure">15 percent</td><td data-label="Source">BLS 2025</td></tr>
+            <tr><th scope="row">Share at insurance carriers</th><td data-label="Figure">12 percent</td><td data-label="Source">BLS 2025</td></tr>
+            <tr><th scope="row">Share in business support services</th><td data-label="Figure">8 percent</td><td data-label="Source">BLS 2025</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="ed-note">Sources: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html">Census Statistics of U.S. Businesses 2023</a> and <a class="ed-inline" href="https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm">BLS customer service representatives</a>, both opened on 28 December 2026. Census counts outsourcers whose main business is calls. BLS counts every customer service job, including those inside other companies.</p>
+      <p class="ed-note">What to do with it: outsourcers are few and large, so brief them by name and write to the site director and workforce manager. In house centers are where most agents work, so add retailers and insurers to the brief and ask for the head of customer care.</p>
     </div>
   </section>
 
@@ -285,7 +306,7 @@ const crumb = hubCrumb("/lists/call-centers-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="cc-filters">Call center filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Choose outsourcer or in house before the role. A BPO sells seats to clients, an in house center serves its own customers. The <a class="ed-inline" href="/calculator">calculator</a> gives a first size for each.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Call center filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -315,12 +336,11 @@ const crumb = hubCrumb("/lists/call-centers-email-list");
         <h2 id="cc-built">How each call center industry email list is built</h2>
       </div>
       <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send the model, services, roles, company sizes, locations and companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we check outsourcer websites, industry directories, job ads and professional profiles.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks that outsourcers and in house centers have not been mixed up.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+        <li><span>01</span><div><p>Brief: you name the model, the services such as support or collections, the roles, sizes and locations.</p></div></li>
+        <li><span>02</span><div><p>Research: after you order we match each center to the services it shows on its own site.</p></div></li>
+        <li><span>03</span><div><p>Checks: every business email is verified before delivery and shared support inboxes stay out.</p></div></li>
+        <li><span>04</span><div><p>Duplicates out: a director who runs sites in two states appears once.</p></div></li>
+        <li><span>05</span><div><p>Delivery: a CSV or Google Sheet with the model and services on each row.</p></div></li>
       </ol>
     </div>
   </section>
@@ -381,7 +401,7 @@ const crumb = hubCrumb("/lists/call-centers-email-list");
             <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
             <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
             <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Model, service, role, size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">Are the emails verified?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Every business email, before delivery</td></tr>
             <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
           </tbody>
         </table>
@@ -433,7 +453,7 @@ const crumb = hubCrumb("/lists/call-centers-email-list");
         <h2 id="cc-sources">Data sources and compliance</h2>
       </div>
       <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No agent personal data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Rows hold managers at contact centers and the companies that run them. Caller data, call recordings and personal emails stay out and every business email is verified before delivery. Anyone who asks to be removed is removed. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
         <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
       </div>
     </div>
@@ -448,7 +468,7 @@ const crumb = hubCrumb("/lists/call-centers-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="cc-close">Get a call center sample for one model</h2>
         </div>
-        <p>Send outsourced or in house, the service and the roles you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Pick one service type and name it on the <a class="ed-inline" href="/free-sample">free sample form</a>. Contact center rows for that service come back within a day, free.</p>
       </div>
       <p class="ed-note">Selling to branch staff who serve customers in person? See the <a class="ed-inline" href="/lists/bank-tellers-email-list">bank teller contacts list</a>. Selling to the person who plans the shifts? See the <a class="ed-inline" href="/lists/operations-managers-email-list">operations manager contact list</a>. Selling to IT as well? See the <a class="ed-inline" href="/lists/it-decision-makers-email-list">IT decision makers email list</a>. The <a class="ed-inline" href="/samples">sample lists page</a> shows the columns.</p>
     </div>

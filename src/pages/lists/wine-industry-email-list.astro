@@ -10,7 +10,7 @@ import Contact from "../../components/Contact.astro";
 const faqs: [string, string][] = [
   [
     "What is a wine industry email list?",
-    "A wine industry email list is a file of winery owners, winemakers, distributors and wine retailers with names, exact titles, verified work emails and company details. Packaging, equipment and software sellers use it for outreach. Clean Rows builds each list fresh to the segments and roles you choose.",
+    "It is a file of owners, winemakers, sales leaders and buyers at wineries, wine wholesalers and wine stores. Packaging, equipment and software firms use it to reach the people who buy corks, tanks, labels and tools. Clean Rows researches it to your brief after you order.",
   ],
   [
     "Can I get wineries only?",
@@ -22,15 +22,15 @@ const faqs: [string, string][] = [
   ],
   [
     "Is this a winery mailing list?",
-    "No. We deliver work emails, not postal addresses. Each row has a verified business email plus the company HQ phone where one is listed.",
+    "No. You get business emails and the main winery phone, not postal addresses. Owners of small wineries often answer email between harvest and bottling, so email reaches them faster than mail.",
   ],
   [
     "How much does a wine industry email list cost?",
     "10,000 wine industry contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
   ],
   [
-    "Can I get a free sample first?",
-    "Yes. Send the segments, roles and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
+    "How many wineries are in the US?",
+    "TTB counted 9,114 wine industry members filing reports in 2025, down from 9,810 in 2023. Census counted 4,325 winery companies with paid staff in 2023. The difference is mostly small producers without employees.",
   ],
 ];
 
@@ -108,7 +108,7 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -121,7 +121,7 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
           <p class="ed-kicker">WHAT YOU GET</p>
           <h2 id="wine-fields">What is in every wine industry contact list</h2>
         </div>
-        <p>Every row carries the same standard fields, so you know what you are buying before you pay. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
+        <p>Each row says whether the company makes, ships or sells wine, so a cork supplier never writes to a liquor store by mistake. The <a class="ed-inline" href="/whats-in-the-file">full field specification</a> lists every column.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="wine-fields-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every wine industry contact list" aria-describedby="wine-fields-hint" tabindex="0">
@@ -138,10 +138,10 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
             <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Winemaker</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
             <tr><th scope="row">Company</th><td data-label="What it contains">Winery or company name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Some rows only, marked per row</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found</td><td data-label="Coverage notes">Some rows only, marked per row</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
             <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
@@ -149,7 +149,7 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
           </tbody>
         </table>
       </div>
-      <p class="ed-note">Not included: tech stack data, so we cannot filter by the software an organization runs. Patient data, license numbers and NPI numbers are not fields either. We never include personal emails or consumer data.</p>
+      <p class="ed-note">Not included: wine club members, tasting room visitors or any other consumer data. Only people who work at wineries, distributors and stores.</p>
     </div>
   </section>
 
@@ -160,7 +160,7 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
           <p class="ed-kicker">THE TITLE MAP</p>
           <h2 id="wine-titles">Which roles a wine industry email list can cover</h2>
         </div>
-        <p>At a small winery the owner decides on most purchases. Larger producers and distributors have operations, sales and purchasing leaders. You choose the roles and we agree the title map before research starts.</p>
+        <p>Most wineries have fewer than 20 staff, so the owner often signs for barrels, bottles and software alike. Large producers split the work between a winemaker, a director of operations and a sales lead. We agree the title map with you before research starts.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="wine-titles-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which roles a wine industry email list can cover" aria-describedby="wine-titles-hint" tabindex="0">
@@ -213,20 +213,40 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
           </tbody>
         </table>
       </div>
-      <p class="ed-note">Each company is kept once even when it fits two segments.</p>
+      <p class="ed-note">A winery that also runs its own shop or import arm is kept once, under the tier you rank first.</p>
     </div>
   </section>
 
   <section class="ed-section" aria-labelledby="wine-count">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">STRAIGHT ANSWER</p>
-        <h2 id="wine-count">How many wine industry contacts can you get?</h2>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THREE TIERS IN NUMBERS</p>
+          <h2 id="wine-count">How many wine industry contacts can you get?</h2>
+        </div>
+        <p>Two official counts give two answers. TTB counted 9,114 wine industry members filing reports in 2025, while Census counted 4,325 winery companies with paid staff in 2023. The gap is mostly small producers with no employees. California held 1,714 of the 4,560 winery locations, far ahead of Washington and Oregon.</p>
       </div>
-      <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the segments, roles, company size and locations you set. Distributor buyers return fewer rows than winery owners. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+      <p class="ed-scroll-hint ed-hint-stack" id="wine-count-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many wine industry contacts can you get?" aria-describedby="wine-count-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Tier</th><th scope="col">Companies</th><th scope="col">Locations</th><th scope="col">Who buys</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Wineries</th><td data-label="Companies">4,325</td><td data-label="Locations">4,560</td><td data-label="Who buys">Owner, winemaker, operations</td></tr>
+            <tr><th scope="row">Wine and spirits wholesalers</th><td data-label="Companies">2,273</td><td data-label="Locations">2,944</td><td data-label="Who buys">Owner, purchasing, brand managers</td></tr>
+            <tr><th scope="row">Beer, wine and liquor stores</th><td data-label="Companies">32,046</td><td data-label="Locations">36,433</td><td data-label="Who buys">Owner or buyer</td></tr>
+            <tr><th scope="row">Winery locations in California</th><td data-label="Companies">1,578</td><td data-label="Locations">1,714</td><td data-label="Who buys">Mostly owners of small estates</td></tr>
+            <tr><th scope="row">Winery locations in Washington</th><td data-label="Companies">370</td><td data-label="Locations">392</td><td data-label="Who buys">Owner, winemaker</td></tr>
+            <tr><th scope="row">Winery locations in Oregon</th><td data-label="Companies">338</td><td data-label="Locations">344</td><td data-label="Who buys">Owner, winemaker</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="ed-note">Sources: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html">Census Statistics of U.S. Businesses 2023</a> and <a class="ed-inline" href="https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/wine-statistics">TTB wine reports</a> (Wine Yearly Data), both read on 28 December 2026. Source area: United States. Census leaves out companies without paid staff. TTB counts members that file wine premises reports, so the two totals are not the same thing.</p>
+      <p class="ed-note">Only 45 wholesale companies had 500 or more staff, yet they ran 583 locations. Most wine reaches stores through that small group.</p>
+      <p class="ed-note">What to do with it: sell to wineries by state and size, because most have under 20 staff and the owner decides. Sell to wholesalers by name, because a few large firms carry most brands. For stores, write to the owner.</p>
     </div>
   </section>
 
@@ -251,7 +271,7 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="wine-filters">Wine industry filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Choose the tier first: winery, distributor or retailer. A tasting room manager and a distributor sales manager buy different things. The <a class="ed-inline" href="/calculator">calculator</a> shows a first size for each tier.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Wine industry filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -280,12 +300,11 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
         <h2 id="wine-built">How each wine industry email list is built</h2>
       </div>
       <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send segments, roles, company size, locations and any companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we research every row fresh from public B2B sources when you order.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks titles, companies and fit against your brief.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
+        <li><span>01</span><div><p>Brief: name the tiers, such as wineries, wholesalers or wine shops, plus the roles, production size and states.</p></div></li>
+        <li><span>02</span><div><p>Research: after you order we find who owns the winery, who makes the wine and who runs sales, from each company's own site and profiles.</p></div></li>
+        <li><span>03</span><div><p>Checks: every business email is verified before delivery, including the general inbox of a small estate when no person is listed.</p></div></li>
+        <li><span>04</span><div><p>Duplicates out: an owner who is also the winemaker appears once with both roles.</p></div></li>
+        <li><span>05</span><div><p>Delivery: a CSV or Google Sheet with the tier named on each row.</p></div></li>
       </ol>
     </div>
   </section>
@@ -329,7 +348,7 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
           <p class="ed-kicker">TWO WAYS TO BUY</p>
           <h2 id="wine-prebuilt">Prebuilt wine industry database or a list built to your brief</h2>
         </div>
-        <p>Wine industry contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.</p>
+        <p>A winery file ages quickly at harvest time, when cellar teams and tasting room staff change.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="wine-prebuilt-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt wine industry database or a list built to your brief" aria-describedby="wine-prebuilt-hint" tabindex="0">
@@ -346,12 +365,12 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
             <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
             <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
             <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Segment, role, company size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">Are the emails verified?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Every business email, before delivery</td></tr>
             <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="ed-note">Wineries change owners and staff often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
+      <p class="ed-note">Small wineries change owners and winemakers often and new labels open every year. A file researched after you order shows who runs the winery today. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
     </div>
   </section>
 
@@ -398,7 +417,7 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
         <h2 id="wine-sources">Data sources and compliance</h2>
       </div>
       <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Rows hold people who make, ship or sell wine for a living, never wine club members or other consumers. Each business email is checked and every business email is verified before delivery. Anyone can ask to be removed. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
         <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
       </div>
     </div>
@@ -413,7 +432,7 @@ const crumb = hubCrumb("/lists/wine-industry-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="wine-close">Get a wine industry list sample built to your brief</h2>
         </div>
-        <p>Send the segments, roles and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Put the tiers, roles and states on the <a class="ed-inline" href="/free-sample">free sample form</a>. A sample of winery, wholesaler or wine shop rows comes back the next day, free and without a sales call.</p>
       </div>
       <p class="ed-note">Browse every industry on the <a class="ed-inline" href="/lists/by-industry">lists by industry page</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>
