@@ -6,6 +6,10 @@ import InlineLinks from "../../components/editorial/InlineLinks.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 import { CHECKED, directories, fileBase } from "../../data/directories";
+import { getPosts } from "../../lib/blog";
+
+// Every post in the category Market data appears here without further work.
+const stories = (await getPosts()).filter((post) => post.data.category === "market-data");
 
 const rows = directories.map((d) => ({ ...d, total: d.data.total.toLocaleString("en-US") }));
 // The visible FAQ and the FAQPage schema both come from this list.
@@ -120,6 +124,27 @@ const listSchema = {
           ["Add the people", "A register stops at the organization. We add the decision makers with a business email that is verified before delivery. See [pricing](/pricing)."],
         ].map(([head, text], i) => (<li><span>{`0${i + 1}`}</span><div><h3>{head}</h3><p><InlineLinks text={text} /></p></div></li>))}
       </ol>
+    </div>
+  </section>
+
+  <section class="ed-section" id="stories" aria-labelledby="dirs-stories">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">WORTH QUOTING</p>
+          <h2 id="dirs-stories">What the free lists show when you count them</h2>
+        </div>
+        <p>We counted the files and wrote down what surprised us. Every number names its source and date.</p>
+      </div>
+      <div class="ed-related-grid">
+        {stories.map((post) => (
+          <a href={`/blog/${post.id}`}>
+            <span aria-hidden="true">↗</span>
+            <h3>{post.data.title}</h3>
+            <p>{post.data.description}</p>
+          </a>
+        ))}
+      </div>
     </div>
   </section>
 

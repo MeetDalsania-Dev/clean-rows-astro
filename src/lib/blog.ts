@@ -7,6 +7,7 @@ export const categories: Record<Post['data']['category'], string> = {
   'buying-b2b-data': 'Buying B2B data',
   'data-quality': 'Data quality',
   outbound: 'Outbound',
+  'market-data': 'Market data',
 };
 
 // Drafts are visible in `npm run dev` for previewing, never in a production build.

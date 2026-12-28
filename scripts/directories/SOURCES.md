@@ -1,6 +1,8 @@
 # Sources of the free directories
 
 Download the raw files into one folder, then run `python3 scripts/directories/build.py <folder>`.
+Then run `python3 scripts/directories/extra.py`, which writes the extra tables from the finished CSV files.
+Last run `node scripts/directories/states.mjs`, which writes the state pages.
 It needs `pip install xlsxwriter wordfreq`. Add names after the folder to build only some, for example `banks`.
 Afterwards change CHECKED, CHECKED_ISO and the source dates in `src/data/directories.ts` and read the ten pages once.
 

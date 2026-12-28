@@ -10,6 +10,7 @@ import hospices from "./directories/hospices.json";
 import dialysis from "./directories/dialysis_centers.json";
 import healthCenters from "./directories/community_health_centers.json";
 import colleges from "./directories/colleges.json";
+import extra from "./directories/extra.json";
 
 type Data = { slug: string; total: number; columns: string[]; show: number[]; top: string[][]; stateNames: string[][]; states: string[][]; facts: any; bytes: { csv: number; xlsx: number } };
 type Pair = [string, string];
@@ -32,6 +33,7 @@ export type Directory = {
   stateIntro: string;
   stateColumns: string[];
   stateNote: string;
+  extra: { rows: string[][]; kicker: string; heading: string; intro: string; columns: string[]; note: string };
   facts: Pair[];
   about: Pair[];
   use: Pair[];
@@ -45,6 +47,7 @@ export const HUB: [string, string] = ["/directories", "Free directories"];
 export const CHECKED = "27 December 2026";
 export const CHECKED_ISO = "2026-12-27";
 const b = banks.facts, c = creditUnions.facts, h = hospitals.facts, n = nursingHomes.facts, s = surgeryCenters.facts, a = homeHealth.facts, o = hospices.facts, d = dialysis.facts, k = healthCenters.facts, u = colleges.facts;
+const xb = extra.banks.facts, xc = extra.credit_unions.facts, xh = extra.hospitals.facts, xn = extra.nursing_homes.facts, xs = extra.surgery_centers.facts, xa = extra.home_health_agencies.facts, xo = extra.hospices.facts, xd = extra.dialysis_centers.facts, xk = extra.community_health_centers.facts, xu = extra.colleges.facts;
 const longDay = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 const cityList = (rows: string[][], count: number) => rows.slice(0, count).map((r) => `${r[0].split(",")[0]} with ${r[1]}`).join(", ").replace(/, ([^,]*)$/, " and $1");
 
@@ -58,7 +61,7 @@ export const directories: Directory[] = [
     title: `List of Banks in the US: ${b.total}, Free CSV and Excel`,
     meta: `Free list of banks in the US with ${b.total} rows from the FDIC: name, address, website, total assets, branches and founding year. Excel or CSV file.`,
     h1: "List of banks in the US",
-    intro: `This list of banks in the US has all ${b.total} active institutions with FDIC insurance. Each row shows the main office, website, total assets, number of branches and the year it was established. Together they hold ${b.assets} and run ${b.branches} branches. Download the file as Excel or CSV. It is free and needs no signup.`,
+    intro: `There are ${b.total} active banks in the FDIC register of 25 December 2026. This list of banks in the US has all of them with the main office, website, total assets, number of branches and the year each one was established. Together they hold ${b.assets} and run ${b.branches} branches. Download the file as Excel or CSV. It is free and needs no signup.`,
     order: "largest by total assets first",
     tableHeading: "All banks, largest first",
     tableIntro: "Search for a bank or a city. You can also pick a state. The table then shows only those rows and you can download just them.",
@@ -67,6 +70,14 @@ export const directories: Directory[] = [
     stateIntro: "A bank counts in the state of its main office. Assets are for the whole bank, so South Dakota and Ohio stand high because Citibank, Wells Fargo Bank and JPMorgan Chase Bank have their main offices there.",
     stateColumns: ["State", "Banks", "Total assets", "Branches of these banks", "Largest bank"],
     stateNote: "The branches belong to banks with their main office in the state. Many of those branches are in other states.",
+    extra: {
+      rows: extra.banks.rows,
+      kicker: "BY SIZE",
+      heading: "How many banks are there of each size?",
+      intro: "Most banks are small and most money sits in a few. Use the band that fits your product and leave the rest out.",
+      columns: ["Total assets", "Banks", "Share of banks", "Share of all assets", "Branches", "State with the most"],
+      note: `${xb.blank} rows have no asset figure in the FDIC record and are not in this table. A state counts by the main office of the bank.`,
+    },
     facts: [
       [`${b.s[0][0]} has the most banks with ${b.s[0][1]}.`, `${b.s[1][0]} follows with ${b.s[1][1]} and ${b.s[2][0]} with ${b.s[2][1]}.`],
       [`Four banks hold ${b.top4} of all assets.`, "They are JPMorgan Chase Bank, Bank of America, Citibank and Wells Fargo Bank."],
@@ -76,8 +87,8 @@ export const directories: Directory[] = [
       [`${b.since2026} banks were established in 2026.`, `${b.new5} have opened since the start of 2022 and are still active.`],
     ],
     about: [
-      ["What counts as a bank here", `Every active institution with FDIC insurance: national banks, state banks, savings banks and savings associations. ${b.foreign} insured branches of foreign banks are in it too.`],
-      ["What is left out", "Credit unions are insured by another agency, so they have [their own list](/directories/list-of-credit-unions). Banks that closed or merged are not in the file."],
+      ["What counts as a bank here", `Every active institution in the FDIC register: national banks, state banks, savings banks and savings associations. ${b.foreign} insured branches of foreign banks are in it too. ${xb.insured} rows are insured. The register marks ${xb.notInsured} as not insured and the type column shows them.`],
+      ["What is left out", "Credit unions are insured by another agency, so they have [their own list](/directories/list-of-credit-unions). Banks that closed or merged are not in the file. Our count of [how many banks are left](/blog/how-many-banks-are-left) shows how fast that goes."],
       ["What the numbers mean", "Total assets come from the bank's last report to the regulator, in most rows for 30 September 2026. Branches are domestic offices including the main office."],
       ["What we changed", `We put addresses and websites into one format and added the type in plain words. ${b.noweb} banks have no website in the FDIC record, so that field is blank.`],
     ],
@@ -88,7 +99,10 @@ export const directories: Directory[] = [
     ],
     list: { href: "/lists/banking-email-list", label: "banking industry email list", who: "bank presidents, chief lending officers, compliance leaders and branch managers", heading: "Need the people inside these banks?", text: "The FDIC file names the bank and not the person who buys. A Clean Rows list adds the decision makers." },
     faqs: [
-      ["How many banks are there in the US?", `The FDIC listed ${b.total} active insured institutions on 25 December 2026. Its quarterly report gave 4,205 for the end of September 2026. The two counts are three months apart.`],
+      ["How many banks are there in the US?", `${b.total} institutions are active in the FDIC register of 25 December 2026 and ${xb.insured} of them are insured. The quarterly report of the FDIC gave 4,205 insured banks for the end of September 2026. The two counts are three months apart.`],
+      ["Is the number of banks going down?", `Yes. The [St. Louis Fed](https://www.stlouisfed.org/on-the-economy/2026/may/banking-analytics-banks-experience-asset-growth-ongoing-consolidation) counts 4,336 banks for 2025, 13 percent fewer than in 2020. The FDIC register of 25 December 2026 has ${b.total}. Pages with older data therefore show a higher number.`],
+      ["How many small banks are there?", `${xb.under500} banks have less than $500 million in assets. That is ${xb.under500Share} of the list. They hold ${xb.under500Assets} of all bank assets, while the ${b.over100b} banks with $100 billion or more hold ${xb.over100Assets}.`],
+      ["Where can I download a list of all FDIC banks in Excel?", "On this page. The Excel file has every row of the register with a filter on each column. If you want the raw data with more fields, the FDIC offers it at [BankFind](https://banks.data.fdic.gov/bankfind-suite/bankfind)."],
       ["What are the largest banks in the US?", `By total assets the first four are JPMorgan Chase Bank, Bank of America, Citibank and Wells Fargo Bank. JPMorgan Chase Bank has ${b.first[2]}. These are figures for the bank itself and not for the whole group.`],
       ["Does the list have phone numbers or emails?", `No. The FDIC record has an address and a website but no phone number, email or name of a person. ${b.web} rows have a website, so start there.`],
       ["Why is Citibank listed in South Dakota?", "The FDIC lists each bank at its main office on paper. For Citibank that is Sioux Falls, even though the group is run from New York. Use the holding company column when you want to group banks by owner."],
@@ -99,7 +113,7 @@ export const directories: Directory[] = [
       ["/lists/bank-tellers-email-list", "Bank teller email list", "Tellers, head tellers and branch service managers."],
       ["/lists/financial-services-email-list", "Financial services email list", "Wealth, lending, insurance and advisory firms."],
     ],
-    card: "Assets, branches, website and year established for every insured bank.",
+    card: "Assets, branches, website and year established for every active bank in the FDIC register.",
   },
   {
     data: creditUnions,
@@ -110,7 +124,7 @@ export const directories: Directory[] = [
     title: `List of Credit Unions in the US: ${c.total}, Free Download`,
     meta: `Free list of credit unions in the US: all ${c.total} insured credit unions with address, phone, total assets, members and staff. Excel or CSV, no signup.`,
     h1: "List of credit unions in the US",
-    intro: `This list of credit unions in the US has all ${c.total} federally insured credit unions. Each row shows the main office, phone, total assets, members and full time staff at the end of September 2026. They serve ${c.membersM} members and hold ${c.assets}. Download the file as Excel or CSV. It is free and needs no signup.`,
+    intro: `There were ${c.total} federally insured credit unions in the US at the end of September 2026. This list of credit unions in the US has all of them with the main office, phone, total assets, members and full time staff. They serve ${c.membersM} members and hold ${c.assets}. Download the file as Excel or CSV. It is free and needs no signup.`,
     order: "largest by total assets first",
     tableHeading: "All credit unions, largest first",
     tableIntro: "Search for a name or a city. You can also pick a state. The table then shows only those rows and you can download just them.",
@@ -119,6 +133,14 @@ export const directories: Directory[] = [
     stateIntro: "A credit union counts in the state of its main office. Members can live anywhere. That is why Virginia stands out: Navy Federal alone has more members than all credit unions based in California together.",
     stateColumns: ["State", "Credit unions", "Total assets", "Members", "Largest credit union"],
     stateNote: "Members are counted once for each credit union they belong to. A person with two memberships counts twice.",
+    extra: {
+      rows: extra.credit_unions.rows,
+      kicker: "BY SIZE",
+      heading: "Credit unions by assets, members and staff",
+      intro: "The staff column shows the credit union in the middle of each band. It tells you how many people you can expect to find there.",
+      columns: ["Total assets", "Credit unions", "Members", "Full time staff in the middle", "Share of all assets"],
+      note: "Every credit union in the file has an asset figure, so the bands add up to the total.",
+    },
     facts: [
       [`${c.s[0][0]} has the most credit unions with ${c.s[0][1]}.`, `${c.s[1][0]} follows with ${c.s[1][1]} and ${c.s[2][0]} with ${c.s[2][1]}.`],
       [`${c.first[0]} is the largest by far.`, `It has ${c.first[2]} in assets and ${c.first[3]} members. The second, ${c.second[0]}, has ${c.second[1]}.`],
@@ -141,13 +163,16 @@ export const directories: Directory[] = [
     list: { href: "/lists/credit-unions-email-list", label: "credit union email list", who: "chief executives, lending, member services, IT and branch leaders", heading: "Need the people inside these credit unions?", text: "The NCUA file lists the institution and its main phone. A Clean Rows list adds the people who decide." },
     faqs: [
       ["How many credit unions are there in the US?", `There were ${c.total} federally insured credit unions at the end of September 2026. ${c.federal} have a federal charter and ${c.state} have a state charter. Together they reported ${c.members} members.`],
+      ["Is the number of credit unions falling?", `Yes. The [NCUA](https://ncua.gov/files/publications/analysis/quarterly-data-summary-2026-Q3.pdf) counted 4,942 at the end of 2021 and 4,287 at the end of 2025. The file for September 2026 has ${c.total}. A page with a higher number most likely uses an older year.`],
+      ["How many credit unions have more than $10 billion in assets?", `${xc.big} credit unions. They hold ${xc.bigShare} of all assets. At the other end ${xc.small} credit unions have less than $10 million and most of those work with one or two employees.`],
+      ["How do I get a list of credit unions with their asset size?", "Download the Excel file on this page and sort the column with total assets. The figures come from the call report for 30 September 2026. Members and full time employees stand in the columns next to it."],
       ["What is the largest credit union in the US?", `${c.first[0]} is the largest with ${c.first[2]} in assets and ${c.first[3]} members. Its main office is in ${c.first[1]}, Virginia. ${c.second[0]} in North Carolina is second with ${c.second[1]}.`],
       ["Does the list include email addresses?", "No. The NCUA file has the address and phone of the main office. It has no emails and we leave out the names of people. For named contacts see the [credit union email list](/lists/credit-unions-email-list)."],
       ["Are federal and state credit unions both in it?", "Yes. The charter column tells them apart. Both kinds are insured by the National Credit Union Share Insurance Fund."],
       ["When does the data change?", "Credit unions file a call report every quarter and the NCUA publishes the file some weeks later. This page uses the file for September 2026. The date in the source line tells you which quarter you are looking at."],
     ],
     related: [
-      ["/directories/list-of-banks", "List of banks", `${b.total} insured banks with assets, branches and website.`],
+      ["/directories/list-of-banks", "List of banks", `${b.total} banks with assets, branches and website.`],
       ["/lists/banking-email-list", "Banking industry email list", "Bank and credit union executives and branch leaders."],
       ["/lists/fintech", "Fintech companies email list", "Leaders at fintech companies by subsector."],
     ],
@@ -162,7 +187,7 @@ export const directories: Directory[] = [
     title: `List of Hospitals in the US: ${h.total}, Free CSV and Excel`,
     meta: `Free list of hospitals in the US: ${h.total} hospitals with address, phone, type, ownership and number of beds from Medicare files. Excel or CSV, no signup.`,
     h1: "List of hospitals in the US",
-    intro: `This list of hospitals in the US has ${h.total} hospitals registered with Medicare. Each row shows the address, main phone, hospital type, ownership and, where reported, the number of beds. ${h.s[0][0]} has the most with ${h.s[0][1]}, ahead of ${h.s[1][0]} with ${h.s[1][1]}. Download the file as Excel or CSV. It is free and needs no signup.`,
+    intro: `There are ${h.total} hospitals registered with Medicare in the file of 12 November 2026. This list of hospitals in the US shows the address, main phone, hospital type, ownership and, where reported, the number of beds. ${h.s[0][0]} has the most with ${h.s[0][1]}, ahead of ${h.s[1][0]} with ${h.s[1][1]}. Download the file as Excel or CSV. It is free and needs no signup.`,
     order: "most beds first",
     tableHeading: "All hospitals, most beds first",
     tableIntro: "Search for a hospital or a city. You can also pick a state. The table then shows only those rows and you can download just them.",
@@ -171,6 +196,14 @@ export const directories: Directory[] = [
     stateIntro: `Critical access hospitals are small rural hospitals. ${h.cahTop[0][0]} has ${h.cahTop[0][1]}, ${h.cahTop[1][0]} has ${h.cahTop[1][1]} and ${h.cahTop[2][0]} has ${h.cahTop[2][1]}. In ${h.cahMore} states there are more of them than acute care hospitals.`,
     stateColumns: ["State", "Hospitals", "Acute care", "Critical access", "Psychiatric", "Reported beds"],
     stateNote: "The total also has veterans, military, children's, cancer, long term and rural emergency hospitals, so the three type columns do not add up to it.",
+    extra: {
+      rows: extra.hospitals.rows,
+      kicker: "BY BEDS",
+      heading: "How many hospitals are there of each size?",
+      intro: "Beds are the simplest sign of size. The table splits them by hospital type and by owner, so you can see which group fits your product.",
+      columns: ["Beds", "Hospitals", "Acute care", "Critical access", "Nonprofit", "For profit", "Beds together"],
+      note: "Beds are from the 2024 Medicare cost reports. Government, veterans, military and physician owned hospitals are in the total but not in the two owner columns.",
+    },
     facts: [
       [`${h.acute} are acute care hospitals.`, `${h.cah} are critical access hospitals and ${h.psych} are psychiatric hospitals.`],
       [`${h.nonprofitShare} are nonprofit.`, `That is ${h.nonprofit} hospitals. ${h.forprofit} are run for profit.`],
@@ -182,7 +215,7 @@ export const directories: Directory[] = [
     about: [
       ["What counts as a hospital here", "A hospital with its own Medicare number. A number can cover several buildings, so AdventHealth Orlando and New York Presbyterian each stand in one row with the beds of all their campuses."],
       ["Where the beds come from", `Bed counts are from the [2024 Medicare cost reports](https://data.cms.gov/provider-compliance/cost-report/hospital-provider-cost-report). ${h.withBeds} hospitals have one. Veterans and military hospitals do not file that report, so the field is blank.`],
-      ["What is left out", "Hospitals without a Medicare registration are missing. Most rehabilitation and long term care hospitals stand in other Medicare files, so they are not here either. Surgery centers and nursing homes have [their own lists](/directories)."],
+      ["What is left out", "Hospitals without a Medicare registration are missing. Most rehabilitation and long term care hospitals stand in other Medicare files, so they are not here either. Surgery centers and nursing homes have [their own lists](/directories). For the sizes see [how many beds a hospital has](/blog/how-many-beds-does-a-hospital-have) in each state."],
       ["What we changed", "CMS prints names in capitals. We changed them to normal case and wrote the type and the ownership in plain words. The CMS number is unchanged, so you can match each row with other Medicare files."],
     ],
     use: [
@@ -193,9 +226,12 @@ export const directories: Directory[] = [
     list: { href: "/lists/hospitals-email-list", label: "hospital email list", who: "chief executives, finance, nursing, IT and purchasing leaders", heading: "Need the people inside these hospitals?", text: "The Medicare file ends at the switchboard number. A Clean Rows list adds the leaders behind it." },
     faqs: [
       ["How many hospitals are there in the US?", `The Medicare file of November 2026 has ${h.total} hospitals. The American Hospital Association counts [6,100](https://www.aha.org/statistics/fast-facts-us-hospitals) with its own definition. Always name the source when you quote a number.`],
+      ["How many hospitals have fewer than 100 beds?", `${xh.under100} hospitals, which is ${xh.under100Share} of those with a bed figure. Only ${h.over500} have 500 beds or more, yet these hold ${xh.over500BedsShare} of all beds. A seller of large systems and a seller of daily supplies should not use the same list.`],
+      ["What types of hospitals are there?", `The Medicare file has ${h.acute} acute care hospitals, ${h.cah} critical access hospitals and ${h.psych} psychiatric hospitals. Smaller groups are ${h.va} veterans hospitals, ${h.child} children’s hospitals and ${h.reh} rural emergency hospitals. The type column lets you keep one of them.`],
+      ["Is there a list of US hospitals with bed numbers in Excel?", `Yes, the Excel file on this page has a column with beds for ${h.withBeds} hospitals. You can sort it or filter it by state and type. For the other hospitals the field is blank because no figure is reported in that source.`],
       ["What is the largest hospital in the US?", `By beds in the 2024 cost reports it is ${h.first[0]} with ${h.first[2]}. ${h.second[0].replace("-", " ")} follows with ${h.second[1]}. Both numbers cover several campuses under one Medicare number.`],
       ["Which state has the most hospitals?", `${h.s[0][0]} has ${h.s[0][1]}. ${h.s[1][0]} has ${h.s[1][1]}, ${h.s[2][0]} ${h.s[2][1]}, ${h.s[3][0]} ${h.s[3][1]} and ${h.s[4][0]} ${h.s[4][1]}.`],
-      ["Does the list have hospital emails?", "No. It has the main phone and the address of each hospital but no emails and no names. The [hospital CEO email list](/lists/hospital-ceo-email-list) and the [hospital email list](/lists/hospitals-email-list) show what a contact list holds."],
+      ["Does the list have hospital emails?", "No. It has the main phone and the address of each hospital but no emails and no names. The [hospital CEO email list](/lists/hospital-ceo-email-list) and the [hospital email list](/lists/hospitals-email-list) show what a contact list holds. For the technical side see the [hospital IT leaders email list](/lists/hospital-it-directors-email-list)."],
       ["Can I get only one state or one type?", "Yes. Pick the state above the table and download only those rows. In the Excel file each column has a filter, so you can keep one hospital type there."],
     ],
     related: [
@@ -214,7 +250,7 @@ export const directories: Directory[] = [
     title: `List of Nursing Homes in the US: ${n.total}, Free Download`,
     meta: `Free list of nursing homes in the US: ${n.total} homes with address, phone, beds, residents, ownership and chain. Excel or CSV by state, no signup.`,
     h1: "List of nursing homes in the US",
-    intro: `This list of nursing homes in the US has all ${n.total} homes certified by Medicare or Medicaid. Each row shows the address, phone, certified beds, average residents per day, ownership and chain. Together they have ${n.beds} beds and ${n.full} are in use. Download the file as Excel or CSV. It is free and needs no signup.`,
+    intro: `There are ${n.total} nursing homes in the US with a Medicare or Medicaid certification (CMS file of 2 December 2026). This list of nursing homes in the US has all of them with the address, phone, certified beds, average residents per day, ownership and chain. Together they have ${n.beds} beds and ${n.full} are in use. Download the file as Excel or CSV. It is free and needs no signup.`,
     order: "most certified beds first",
     tableHeading: "All nursing homes, most beds first",
     tableIntro: "Search for a home, a chain or a city. You can also pick a state. The table then shows only those rows and you can download just them.",
@@ -223,6 +259,14 @@ export const directories: Directory[] = [
     stateIntro: "Beds in use compares the average residents per day with the certified beds. A low figure points to empty beds, a high one to homes that are close to full.",
     stateColumns: ["State", "Nursing homes", "Certified beds", "Residents per day", "Beds in use", "Homes in a chain"],
     stateNote: "Beds in use is our calculation. It leaves out homes without a resident count.",
+    extra: {
+      rows: extra.nursing_homes.rows,
+      kicker: "LARGEST CHAINS",
+      heading: "The 15 largest nursing home chains",
+      intro: "Chains are ranked by homes. Beds in use compares the average residents per day with the certified beds.",
+      columns: ["Chain", "Homes", "States", "Certified beds", "Residents per day", "Beds in use"],
+      note: `These 15 chains run ${xn.top15} homes, which is ${xn.top15Share} of the file. The grouping is the one CMS uses. A chain can go by other names in daily business.`,
+    },
     facts: [
       [`${n.s[0][0]} has the most nursing homes with ${n.s[0][1]}.`, `${n.s[1][0]} follows with ${n.s[1][1]} and ${n.s[2][0]} with ${n.s[2][1]}.`],
       [`${n.chainShare} of the homes belong to a chain.`, `${n.chains} chains run ${n.chain} homes. ${n.indep} homes have no chain in the file.`],
@@ -234,7 +278,7 @@ export const directories: Directory[] = [
     about: [
       ["What counts as a nursing home here", "A home that is certified by Medicare, by Medicaid or by both. CMS keeps the register and updates it every month."],
       ["What is left out", "Assisted living and independent living communities have state licenses and no Medicare certification, so they are not here. See the [assisted living list](/lists/assisted-living-facilities-email-list) if they are your market."],
-      ["What the chain column shows", "CMS groups homes under the same ownership or control. The column next to it tells you how many homes the chain has."],
+      ["What the chain column shows", "CMS groups homes under the same ownership or control. The column next to it tells you how many homes the chain has. See [who owns the homes in each state](/blog/who-owns-nursing-homes)."],
       ["What we left out on purpose", "The CMS file also has star ratings and penalties. They change often and need context, so look them up on the Medicare website for a single home."],
     ],
     use: [
@@ -245,10 +289,13 @@ export const directories: Directory[] = [
     list: { href: "/lists/nursing-homes-email-list", label: "nursing home email list", who: "administrators, directors of nursing, owners and purchasing leads", heading: "Need the people who run these homes?", text: "The Medicare file has the phone of the front desk. A Clean Rows list adds the administrator and the operator." },
     faqs: [
       ["How many nursing homes are there in the US?", `CMS lists ${n.total} certified nursing homes in its file of December 2026. They have ${n.beds} certified beds. Census shows more locations because it counts in its own way.`],
+      ["Is the number of nursing homes going down?", `Slowly, yes. [KFF](https://www.kff.org/medicaid/a-look-at-nursing-facility-characteristics/) counted 14,742 homes in July 2025, 6 percent fewer than in July 2015. The CMS file of December 2026 has ${n.total}.`],
+      ["How many nursing homes belong to a chain?", `${n.chain} homes, which is ${n.chainShare} of the list. They belong to ${n.chains} chains. The other ${n.indep} have no chain in the file, so the owner or the administrator often decides alone.`],
+      ["How full are nursing homes?", `On average ${n.full} of the certified beds are in use. The table by state shows large differences. A home with many empty beds has other needs than one that is close to full.`],
       ["What is the largest nursing home chain?", `${n.topChains[0][0]} has the most homes in the CMS file with ${n.topChains[0][1]}. ${n.topChains[1][0].replace("Pacs", "PACS")} follows with ${n.topChains[1][1]}, then ${n.topChains[2][0]} with ${n.topChains[2][1]} and ${n.topChains[3][0]} with ${n.topChains[3][1]}.`],
       ["Which state has the most nursing homes?", `${n.s[0][0]} has ${n.s[0][1]} homes and ${n.s[1][0]} has ${n.s[1][1]}. ${n.s[2][0]} is third with ${n.s[2][1]}. The table by state also shows beds and residents.`],
       ["Are assisted living facilities in this list?", "No. They are licensed by the states and are not part of the Medicare register. A nursing home gives medical care around the clock and an assisted living community mostly helps with daily life."],
-      ["Does the file show who the administrator is?", "No. It has the name, address and phone of the home and the name of the chain. For named administrators see the [nursing home email list](/lists/nursing-homes-email-list)."],
+      ["Does the file show who the administrator is?", "No. It has the name, address and phone of the home and the name of the chain. For named administrators see the [nursing home email list](/lists/nursing-homes-email-list). For the nurse in charge see the [email list of nursing directors](/lists/director-of-nursing-email-list)."],
     ],
     related: [
       ["/directories/list-of-home-health-agencies", "List of home health agencies", `${a.total} agencies with services and ownership.`],
@@ -266,7 +313,7 @@ export const directories: Directory[] = [
     title: `List of Ambulatory Surgery Centers: ${s.total}, Free File`,
     meta: `Free list of ambulatory surgery centers: ${s.total} Medicare certified centers with address, phone, specialties and operating rooms. Excel or CSV, no signup.`,
     h1: "List of ambulatory surgery centers",
-    intro: `This list of ambulatory surgery centers in the US has all ${s.total} centers with an active Medicare certification. Each row shows the address, phone, specialties, operating rooms and the date it joined Medicare. ${s.y2025} centers joined since January 2025. Download the file as Excel or CSV. It is free and needs no signup.`,
+    intro: `There are ${s.total} ambulatory surgery centers in the US with an active Medicare certification (1 October 2026). This list of ambulatory surgery centers has all of them with the address, phone, specialties, operating rooms and the date each one joined Medicare. ${s.y2025} centers joined since January 2025. Download the file as Excel or CSV. It is free and needs no signup.`,
     order: "newest in Medicare first",
     tableHeading: "All surgery centers, newest first",
     tableIntro: "Search for a center or a city. You can also pick a state. The table then shows only those rows and you can download just them.",
@@ -275,6 +322,14 @@ export const directories: Directory[] = [
     stateIntro: `${s.s[0][0]} has the most with ${s.s[0][1]}. The specialty columns count every center that names the specialty, so one center can stand in several columns.`,
     stateColumns: ["State", "Surgery centers", "New since January 2025", "Orthopedics", "Eye surgery", "Endoscopy"],
     stateNote: `${s.withSpec} of the ${s.total} centers name at least one of nine specialties in the CMS file. The others are counted in the first column only.`,
+    extra: {
+      rows: extra.surgery_centers.rows,
+      kicker: "BY SPECIALTY",
+      heading: "Which specialties do surgery centers offer?",
+      intro: "A center that does one thing only is easier to reach with one message. The third column shows how many of them there are.",
+      columns: ["Specialty", "Centers", "Only this specialty", "Share of centers with a specialty"],
+      note: `Based on ${s.withSpec} centers that name at least one specialty. A center with three specialties stands in three rows.`,
+    },
     facts: [
       [`${s.s[0][0]} has ${s.s[0][1]} surgery centers.`, `${s.s[1][0]} has ${s.s[1][1]}, ${s.s[2][0]} ${s.s[2][1]}, ${s.s[3][0]} ${s.s[3][1]} and ${s.s[4][0]} ${s.s[4][1]}.`],
       [`${s.y2025} centers joined Medicare since January 2025.`, `${s.y2026} of them joined in 2026. The table starts with these.`],
@@ -297,6 +352,9 @@ export const directories: Directory[] = [
     list: { href: "/lists/ambulatory-surgery-centers-email-list", label: "ambulatory surgery centers email list", who: "administrators, directors of nursing, medical directors and materials managers", heading: "Need the people who run these centers?", text: "The CMS file has the name and phone of the center. A Clean Rows list adds the administrator and the clinical leads." },
     faqs: [
       ["How many ambulatory surgery centers are there in the US?", `${s.total} centers had an active Medicare certification on 1 October 2026. ${s.s[0][0]}, ${s.s[1][0]} and ${s.s[2][0]} have the most. The Medicare Payment Advisory Commission counted [6,436](https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch11_MedPAC_Report_To_Congress_SEC.pdf) for 2024.`],
+      ["Why do some sources count almost 10,000 surgery centers?", `They use a wider definition. [Definitive Healthcare](https://www.definitivehc.com/blog/how-many-ascs-are-in-the-us) gives nearly 10,000 active centers for July 2025 from its own database. Our list has only the ${s.total} centers with an active Medicare certification, so you can check each row in a public file.`],
+      ["Which states have the most ambulatory surgery centers?", `${s.s[0][0]} with ${s.s[0][1]}, ${s.s[1][0]} with ${s.s[1][1]} and ${s.s[2][0]} with ${s.s[2][1]}. ${s.s[3][0]} and ${s.s[4][0]} come next. The table by state on this page covers all 50 states and DC.`],
+      ["How many surgery centers do only one kind of surgery?", `${s.single} centers name one specialty. The largest groups are endoscopy with ${xs.onlyEndo} and eye surgery with ${xs.onlyEye}. ${xs.blank} centers name none of the nine specialties in the CMS file.`],
       ["Which specialties do surgery centers cover?", `Orthopedics, pain management, eye surgery and endoscopy are the four most common. Each stands in about 2,000 records. Plastic surgery, podiatry and ear, nose and throat follow.`],
       ["How do I find new surgery centers?", `Sort by the Medicare start date. ${s.y2026} centers joined in 2026 up to ${longDay(s.latest)}, which is the newest date in the file.`],
       ["Does the list include administrators or emails?", "No. It names the center and gives its address and phone. For people by role see the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list)."],
@@ -318,7 +376,7 @@ export const directories: Directory[] = [
     title: `List of Home Health Agencies: ${a.total}, Free CSV and Excel`,
     meta: `Free list of home health agencies in the US: ${a.total} Medicare certified agencies with address, phone, ownership, services and start date. No signup.`,
     h1: "List of home health agencies in the US",
-    intro: `This list of home health agencies in the US has all ${a.total} agencies in the Medicare file of October 2026. Each row shows the address, phone, ownership, services and the date the agency joined Medicare. ${a.s[0][0]}, ${a.s[1][0]} and ${a.s[2][0]} hold ${a.top3Share} of them. Download the file as Excel or CSV. It is free and needs no signup.`,
+    intro: `There are ${a.total} home health agencies in the Medicare file of 21 October 2026. This list of home health agencies in the US has all of them with the address, phone, ownership, services and the date each agency joined Medicare. ${a.s[0][0]}, ${a.s[1][0]} and ${a.s[2][0]} hold ${a.top3Share} of them. Download the file as Excel or CSV. It is free and needs no signup.`,
     order: "newest in Medicare first",
     tableHeading: "All home health agencies, newest first",
     tableIntro: "Search for an agency or a city. You can also pick a state. The table then shows only those rows and you can download just them.",
@@ -327,6 +385,14 @@ export const directories: Directory[] = [
     stateIntro: `${a.s[0][0]} alone has ${a.s[0][1]}, which is ${a.topShare} of the list. The last columns show how many agencies joined Medicare since January 2025.`,
     stateColumns: ["State", "Agencies", "For profit", "Nonprofit", "New since January 2025", "Share of new agencies"],
     stateNote: `${a.notstated} agencies have no ownership in the CMS file, so the two ownership columns do not add up to the total.`,
+    extra: {
+      rows: extra.home_health_agencies.rows,
+      kicker: "BY CITY",
+      heading: "Which cities have the most home health agencies?",
+      intro: `Agencies sit close together in a few places. These 15 cities have ${xa.top15} of them, which is ${xa.top15Share} of the list.`,
+      columns: ["City", "State", "Agencies", "Share of the state", "Joined since January 2025"],
+      note: "A city counts by the address of the office. Agencies visit patients in the towns around it, so the office is not the whole service area.",
+    },
     facts: [
       [`${a.s[0][0]} has ${a.s[0][1]} agencies.`, `${a.s[1][0]} has ${a.s[1][1]}, ${a.s[2][0]} ${a.s[2][1]}, ${a.s[3][0]} ${a.s[3][1]} and ${a.s[4][0]} ${a.s[4][1]}.`],
       [`${a.new} agencies joined Medicare since January 2025.`, `${a.newStates[0][1]} of them are in ${a.newStates[0][0]}, ${a.newStates[1][1]} in ${a.newStates[1][0]} and ${a.newStates[2][1]} in ${a.newStates[2][0]}.`],
@@ -338,7 +404,7 @@ export const directories: Directory[] = [
     about: [
       ["What counts as a home health agency here", "An agency certified by Medicare to give skilled care at home. One company with several certified offices has one row for each of them."],
       ["What is left out", "Agencies that offer only personal care or companionship need no Medicare certification. They are not in this file."],
-      ["What the start date tells you", `It is the day the agency was certified. The newest date in the file is ${longDay(a.latest)}. Agencies that were certified later will appear in one of the next files.`],
+      ["What the start date tells you", `It is the day the agency was certified. The newest date in the file is ${longDay(a.latest)}. Medicare takes no new agencies since 13 May 2026, so few new rows will come until that stop ends. Our story shows [where new agencies open](/blog/where-new-hospices-and-home-health-agencies-open).`],
       ["What we changed", "Names and addresses are in normal case and the six service columns became one. Quality scores are left out because they need the notes that CMS prints next to them."],
     ],
     use: [
@@ -349,6 +415,9 @@ export const directories: Directory[] = [
     list: { href: "/lists/healthcare-email-list", label: "healthcare email list", who: "administrators, clinical directors, owners and billing leads at home health agencies", heading: "Need the people who run these agencies?", text: "The Medicare file has the office phone. A Clean Rows list adds the administrator, the clinical director and the owner." },
     faqs: [
       ["How many home health agencies are there in the US?", `The Medicare file of October 2026 lists ${a.total} agencies. Agencies that offer only personal care are not in it. That is why state license lists can be longer.`],
+      ["Can a new home health agency join Medicare now?", `Not at the moment. Medicare stopped new enrollments nationwide on 13 May 2026 and extended the stop in November 2026 for another six months ([CMS](https://www.cms.gov/Medicare/Provider-Enrollment-and-Certification/Provider-Enrollment-Moratoria)). Agencies that are already enrolled keep working. The newest start date in this list is ${longDay(a.latest)}.`],
+      ["Is the number of home health agencies growing?", `It was. The [CDC](https://www.cdc.gov/nchs/fastats/home-health-care.htm) counted 11,500 agencies for 2022 and the Medicare file of October 2026 has ${a.total}. The two sources count in their own way, so read them as a trend and not as an exact change.`],
+      ["Which city has the most home health agencies?", `${a.cities[0][0].split(",")[0]} in California with ${a.cities[0][1]}. ${cityList(a.cities.slice(1), 3)} follow. In Nevada most agencies have their office in Las Vegas.`],
       ["Which state has the most home health agencies?", `${a.s[0][0]} has ${a.s[0][1]}, more than ${a.s[1][0]} with ${a.s[1][1]} and ${a.s[2][0]} with ${a.s[2][1]} together. The table by state shows all 50 states and DC.`],
       ["What is the difference between home health and home care?", "Home health is skilled care such as nursing or therapy that a doctor orders. Home care helps with daily tasks such as cooking or bathing. This list has home health agencies only."],
       ["Can I get only new agencies?", `Yes. The file has the date each agency joined Medicare. ${a.new} joined since January 2025. You can filter the start date column in Excel. The table on this page also starts with the newest.`],
@@ -370,7 +439,7 @@ export const directories: Directory[] = [
     title: `List of Hospice Companies in the US: ${o.total}, Free File`,
     meta: `Free list of hospice companies in the US: ${o.total} Medicare certified hospices with address, county, phone, ownership and start date. Excel or CSV.`,
     h1: "List of hospice companies in the US",
-    intro: `This list of hospice companies in the US has all ${o.total} hospices in the Medicare file of November 2026. Each row shows the address, county, phone, ownership and the date the hospice joined Medicare. ${o.fiveShare.charAt(0).toUpperCase() + o.fiveShare.slice(1)} of them joined since January 2021. Download the file as Excel or CSV. It is free and needs no signup.`,
+    intro: `There are ${o.total} hospices in the Medicare file of 20 November 2026. This list of hospice companies in the US has all of them with the address, county, phone, ownership and the date each hospice joined Medicare. ${o.fiveShare.charAt(0).toUpperCase() + o.fiveShare.slice(1)} of them joined since January 2021. Download the file as Excel or CSV. It is free and needs no signup.`,
     order: "newest in Medicare first",
     tableHeading: "All hospices, newest first",
     tableIntro: "Search for a hospice or a city. You can also pick a state. The table then shows only those rows and you can download just them.",
@@ -379,6 +448,14 @@ export const directories: Directory[] = [
     stateIntro: `${o.s[0][0]} has ${o.s[0][1]} hospices and ${o.s[1][0]} has ${o.s[1][1]}. No other state has more than ${o.s[2][1]}.`,
     stateColumns: ["State", "Hospices", "For profit", "Nonprofit", "New since January 2025", "Share of new hospices"],
     stateNote: `${o.notstated} hospices have no ownership in the CMS file and ${o.other} are listed as other, so the two ownership columns do not add up to the total.`,
+    extra: {
+      rows: extra.hospices.rows,
+      kicker: "BY AGE",
+      heading: "When did today’s hospices join Medicare?",
+      intro: "The oldest hospices are mostly nonprofit and the younger ones mostly run for profit. The year tells you a lot about who you will meet.",
+      columns: ["Joined Medicare", "Hospices", "Share of the list", "For profit", "Nonprofit", "State with the most"],
+      note: "Only hospices that are in the file today are counted. Many hospices that joined in 2023 or later have no ownership in the CMS file yet, so the two owner columns are low in the last row.",
+    },
     facts: [
       [`${o.s[0][0]} and ${o.s[1][0]} have ${(Number(o.s[0][1].replace(/,/g, "")) + Number(o.s[1][1].replace(/,/g, ""))).toLocaleString("en-US")} hospices together.`, `${o.s[2][0]} is third with ${o.s[2][1]}, then ${o.s[3][0]} with ${o.s[3][1]}.`],
       [`${o.new} hospices joined Medicare since January 2025.`, `${o.newStates[0][0]} added ${o.newStates[0][1]}, ${o.newStates[1][0]} ${o.newStates[1][1]} and ${o.newStates[2][0]} ${o.newStates[2][1]}.`],
@@ -389,7 +466,8 @@ export const directories: Directory[] = [
     ],
     about: [
       ["What counts as a hospice here", "A hospice program with its own Medicare certification. Most hospice care is given at the home of the patient, so the address is the office and not a building with beds."],
-      ["What is left out", "Hospices that are not certified by Medicare are missing. Palliative care teams inside hospitals belong to the hospital."],
+      ["What is left out", "Hospices that are not certified by Medicare are missing. Palliative care teams inside hospitals belong to the hospital. For the newest names read [new hospices by state](/blog/where-new-hospices-and-home-health-agencies-open)."],
+      ["What the file does not show", "It does not say if a hospice may send bills to Medicare today. The file has 1,024 hospices in Los Angeles County, while [LAist](https://laist.com/news/health/la-county-hospice-fraud-crackdown-warning-signs) counted 553 there that can bill in the Medicare enrollment file of October 2026. Check a hospice before you write to it."],
       ["What the county tells you", "The county is the one of the office. A hospice usually serves several counties around it."],
       ["What we changed", "Names and addresses are in normal case. Survey scores are not in our file. You can look them up for a single hospice on the Medicare website."],
     ],
@@ -401,6 +479,9 @@ export const directories: Directory[] = [
     list: { href: "/lists/healthcare-executives-email-list", label: "healthcare executives email list", who: "administrators, clinical directors, medical directors and owners of hospices", heading: "Need the people who run these hospices?", text: "The Medicare file has the office phone. A Clean Rows list adds the administrator and the clinical lead." },
     faqs: [
       ["How many hospices are there in the US?", `The Medicare file of November 2026 lists ${o.total} hospices. ${o.forprofit} are run for profit and ${o.nonprofit} are nonprofit. ${o.notstated} have no ownership in the file.`],
+      ["Can a new hospice join Medicare now?", `No, not for the time being. A nationwide stop on new hospice enrollments started on 13 May 2026 and CMS extended it in November 2026 by six months ([CMS](https://www.cms.gov/Medicare/Provider-Enrollment-and-Certification/Provider-Enrollment-Moratoria)). Hospices with a Medicare number are not affected. The newest start date in this list is ${longDay(o.latest)}.`],
+      ["Is the number of hospices still growing?", `No, the growth has stopped. A [CMS report](https://www.cms.gov/files/document/hospice-monitoring-report-2026.pdf) counts 6,732 hospices with Medicare patients in fiscal year 2024 and 6,642 in 2025. The Medicare file of November 2026 lists ${o.total}.`],
+      ["How old are the hospices in the US?", `Most are young. ${xo.since2010} joined Medicare in 2010 or later, which is ${xo.since2010Share} of the list. ${o.five} of them joined since January 2021. Sort the start date column to see the exact day for each one.`],
       ["Which state has the most hospices?", `${o.s[0][0]} has ${o.s[0][1]} and ${o.s[1][0]} has ${o.s[1][1]}. Together that is more than four in ten of all hospices in the file.`],
       ["Is a hospice the same as a nursing home?", "No. A hospice is a care program for people near the end of life and it mostly works at home. A nursing home is a building where people live. The [list of nursing homes](/directories/list-of-nursing-homes) is separate."],
       ["How do I find newly opened hospices?", `Sort the file by the Medicare start date. The table on this page already starts with the newest. The latest date in this file is ${longDay(o.latest)}.`],
@@ -422,7 +503,7 @@ export const directories: Directory[] = [
     title: `List of Dialysis Centers in the US: ${d.total}, Free Download`,
     meta: `Free list of dialysis centers in the US: ${d.total} centers with chain, address, phone, stations and services from Medicare. Excel or CSV, no signup.`,
     h1: "List of dialysis centers in the US",
-    intro: `This list of dialysis centers in the US has all ${d.total} centers in the Medicare file of October 2026. Each row shows the chain, address, phone, number of stations and services. DaVita and Fresenius Medical Care run ${d.twoShare} of them. Download the file as Excel or CSV. It is free and needs no signup.`,
+    intro: `There are ${d.total} dialysis centers in the Medicare file of 28 October 2026. This list of dialysis centers in the US has all of them with the chain, address, phone, number of stations and services. DaVita and Fresenius Medical Care run ${d.twoShare} of them. Download the file as Excel or CSV. It is free and needs no signup.`,
     order: "most stations first",
     tableHeading: "All dialysis centers, most stations first",
     tableIntro: "Search for a center, a chain or a city. You can also pick a state. The table then shows only those rows and you can download just them.",
@@ -431,6 +512,14 @@ export const directories: Directory[] = [
     stateIntro: "The last three columns split the centers by operator. In some states two companies run almost everything. In others the independent and smaller groups still matter.",
     stateColumns: ["State", "Centers", "Stations", "DaVita", "Fresenius Medical Care", "All others"],
     stateNote: "A station is one treatment chair or bed with a machine. Centers for home training only can have none.",
+    extra: {
+      rows: extra.dialysis_centers.rows,
+      kicker: "BY OPERATOR",
+      heading: "The largest dialysis companies by number of centers",
+      intro: "Independent is not a company. It is the group of all centers that CMS lists without a chain.",
+      columns: ["Operator", "Centers", "Share of centers", "States and territories", "Stations", "Stations per center", "Train for home hemodialysis"],
+      note: `Operators are the ones CMS records. ${d.chains[6][1]} centers stand under Other and are not in this table.`,
+    },
     facts: [
       [`Two companies run ${d.twoShare} of all centers.`, `DaVita has ${d.davita} and Fresenius Medical Care has ${d.fresenius}.`],
       [`${d.rest} centers belong to someone else.`, `${d.indep} are independent. ${d.chains[3][0].replace(", Inc.", "")} has ${d.chains[3][1]} and ${d.chains[4][0].replace(", Inc.", "")} has ${d.chains[4][1]}.`],
@@ -442,7 +531,7 @@ export const directories: Directory[] = [
     about: [
       ["What counts as a dialysis center here", "A center certified by Medicare for treatment of kidney failure. This can be a clinic with chairs, a home training site or a unit in a hospital."],
       ["How the chain is recorded", "The chain column is the one from CMS. A center can keep an older name after a sale, so trust the chain column more than the name."],
-      ["What is left out", "Survival and hospital figures are in the CMS file but not in ours. They need the ranges and notes that CMS prints with them."],
+      ["What is left out", "Survival and hospital figures are in the CMS file but not in ours. They need the ranges and notes that CMS prints with them. For the owners see [the share of the two largest companies by state](/blog/who-owns-dialysis-centers)."],
       ["What we corrected", "One center shows 254 stations while the next largest has 80. That looks like a typing error, so we left the field blank. Names in capitals are in normal case."],
     ],
     use: [
@@ -453,6 +542,8 @@ export const directories: Directory[] = [
     list: { href: "/lists/healthcare-email-list", label: "healthcare email list", who: "clinic managers, nephrologists, regional directors and purchasing leads", heading: "Need the people who run these centers?", text: "The Medicare file has the phone of the clinic. A Clean Rows list adds the clinic manager and the regional lead." },
     faqs: [
       ["How many dialysis centers are there in the US?", `Medicare listed ${d.total} centers in October 2026. They have ${d.stations} stations in total. ${d.s[0][0]} and ${d.s[1][0]} have the most.`],
+      ["How many dialysis centers does DaVita have in the US?", `${d.davita} centers in the Medicare file of October 2026. Fresenius Medical Care has ${d.fresenius}. Fresenius has slightly more stations, so its average center is a little larger.`],
+      ["How many dialysis centers offer home dialysis?", `${xd.home} centers offer peritoneal dialysis or train patients for hemodialysis at home. ${d.homeonly} centers do only that and treat nobody in a chair. ${xd.inCenter} centers offer treatment at the center.`],
       ["Who are the largest dialysis companies?", `DaVita has ${d.davita} centers and Fresenius Medical Care has ${d.fresenius}. ${d.chains[3][0].replace(", Inc.", "")} is third with ${d.chains[3][1]}, followed by ${d.chains[4][0].replace(", Inc.", "")} with ${d.chains[4][1]} and ${d.chains[5][0]} with ${d.chains[5][1]}.`],
       ["How many dialysis centers are independent?", `CMS marks ${d.indep} centers as independent. Another group belongs to regional chains and hospitals. All centers outside the two largest companies add up to ${d.rest}.`],
       ["What is a dialysis station?", "It is one place where a patient is treated: a chair or bed with a machine. One station serves several patients a week because each treatment takes a few hours."],
@@ -474,7 +565,7 @@ export const directories: Directory[] = [
     title: `List of Community Health Centers: ${k.total} FQHCs, Free File`,
     meta: `Free list of community health centers in the US: ${k.total} FQHC and look alike organizations with address, website, phone and number of sites. No signup.`,
     h1: "List of community health centers",
-    intro: `This list of community health centers in the US has ${k.total} organizations that run ${k.sites} active sites. Each row shows the head office, website, phone and how many permanent, mobile and school sites it has. All of them are federally qualified health centers (FQHC) or look alikes. Download the file as Excel or CSV. It is free and needs no signup.`,
+    intro: `There are ${k.total} community health center organizations in the HRSA file of 27 December 2026. They run ${k.sites} active sites. This list of community health centers in the US shows the head office, website, phone and how many permanent, mobile and school sites each one has. All of them are federally qualified health centers (FQHC) or look alikes. Download the file as Excel or CSV. It is free and needs no signup.`,
     order: "most sites first",
     tableHeading: "All health center organizations, most sites first",
     tableIntro: "Search for a name or a city. You can also pick a state. The table then shows only those rows and you can download just them.",
@@ -483,6 +574,14 @@ export const directories: Directory[] = [
     stateIntro: "An organization counts in the state of its head office. The sites column counts all its sites, also those across a state line.",
     stateColumns: ["State", "Organizations", "Sites", "School sites", "Mobile sites", "Most sites"],
     stateNote: "Territories includes Puerto Rico, Guam, the US Virgin Islands and the Pacific islands. A school site is a clinic inside a school.",
+    extra: {
+      rows: extra.community_health_centers.rows,
+      kicker: "BY SIZE",
+      heading: "How large is a community health center?",
+      intro: "One name can stand for one clinic or for a network of a hundred. The number of sites is the quickest way to tell them apart.",
+      columns: ["Active sites", "Organizations", "Share of organizations", "Sites together", "School sites", "Mobile sites"],
+      note: `Organizations with more than 20 sites are ${xk.over20} in number and run ${xk.over20Share} of all sites.`,
+    },
     facts: [
       [`${k.total} organizations run ${k.sites} sites.`, `That is ${k.avg} sites for each organization on average.`],
       [`${k.s[0][0]} has ${k.s[0][1]} organizations.`, `${k.s[1][0]} has ${k.s[1][1]}, ${k.s[2][0]} ${k.s[2][1]} and ${k.s[3][0]} ${k.s[3][1]}.`],
@@ -505,6 +604,9 @@ export const directories: Directory[] = [
     list: { href: "/lists/clinics-email-list", label: "clinics email list", who: "chief executives, medical directors, operations and IT leaders at health centers", heading: "Need the people who run these centers?", text: "The HRSA file has the site phone. A Clean Rows list adds the chief executive and the leaders under them." },
     faqs: [
       ["How many community health centers are there in the US?", `HRSA listed ${k.sites} active sites on 27 December 2026. They belong to ${k.total} organizations. ${k.fqhc} of these have FQHC status and ${k.look} are look alikes.`],
+      ["Can a for profit clinic be a community health center?", "No. A health center has to be a public body or a private nonprofit organization, as the [Rural Health Information Hub](https://ruralhealthinfo.org/topics/federally-qualified-health-centers) explains. If you sell to for profit clinics, you need another list."],
+      ["Where can I download an FQHC list by state?", "On this page. Pick a state above the table and download only those rows as CSV. The Excel file has all states and a filter on each column. HRSA has the raw file with every single site at its [data download page](https://data.hrsa.gov/data/download)."],
+      ["How many sites does an FQHC have?", `${k.avg} on average, but the average hides a lot. ${xk.one} organizations have one site and ${k.over50} have 50 or more. The table by size shows how the sites are spread.`],
       ["What does FQHC mean?", "It stands for federally qualified health center. It is a clinic that serves an area with too little care and takes patients whether or not they can pay. In return it gets a federal grant and special payment rates."],
       ["What is a look alike?", "A look alike meets the rules for a federally qualified health center but gets no health center grant. It does get the special payment rates. The type column tells the two apart."],
       ["Which health center has the most sites?", `${k.first[0].replace(", Inc.", "")} in ${k.first[1]}, North Carolina has ${k.first[2]} active sites. Many of them are in schools. ${k.over50} organizations have 50 sites or more.`],
@@ -526,7 +628,7 @@ export const directories: Directory[] = [
     title: `List of Colleges and Universities: ${u.total}, Free Download`,
     meta: `Free list of colleges and universities in the US: ${u.total} schools with address, phone, website, control and student numbers. Excel or CSV, no signup.`,
     h1: "List of colleges and universities in the US",
-    intro: `This list of colleges and universities in the US has ${u.total} schools that award degrees. Each row shows the address, phone, website, public or private control and the number of students in a year. Together they taught ${u.studentsM} students in the 2023 to 2024 year. Download the file as Excel or CSV. It is free and needs no signup.`,
+    intro: `There are ${u.total} colleges and universities in the US that award degrees (federal data for 2024 to 2025). This list of colleges and universities in the US has all of them with the address, phone, website, public or private control and the number of students. Together they taught ${u.studentsM} students in the 2023 to 2024 year. Download the file as Excel or CSV. It is free and needs no signup.`,
     order: "most students first",
     tableHeading: "All colleges and universities, most students first",
     tableIntro: "Search for a school or a city. You can also pick a state. The table then shows only those rows and you can download just them.",
@@ -535,6 +637,14 @@ export const directories: Directory[] = [
     stateIntro: "A school counts in the state of its main address. Utah and New Hampshire have many students for their size because Western Governors University and Southern New Hampshire University teach online across the country.",
     stateColumns: ["State", "Colleges", "Public", "Private nonprofit", "Private for profit", "Students", "Largest school"],
     stateNote: "Students are counted once per school over 12 months, full time and part time. A person at two schools counts twice.",
+    extra: {
+      rows: extra.colleges.rows,
+      kicker: "BY TYPE",
+      heading: "How many public and private colleges are there?",
+      intro: "Public schools are fewer than private ones but teach most students. The middle column shows the size of a typical school of each type.",
+      columns: ["Type of school", "Schools", "Students", "Share of students", "Students at a typical school", "Largest school"],
+      note: "Typical means the school in the middle when all schools of that type are sorted by students. Students are counted over 12 months.",
+    },
     facts: [
       [`${u.s[0][0]} has the most colleges with ${u.s[0][1]}.`, `${u.s[1][0]} has ${u.s[1][1]}, ${u.s[2][0]} ${u.s[2][1]} and ${u.s[3][0]} ${u.s[3][1]}.`],
       [`Public schools are ${u.publicShare} of the list and teach ${u.publicStudents} of the students.`, `There are ${u.public} of them.`],
@@ -557,6 +667,9 @@ export const directories: Directory[] = [
     list: { href: "/lists/schools-email-list", label: "schools email list", who: "IT, student services, facilities, admissions and purchasing leaders", heading: "Need the people inside these colleges?", text: "The federal file has the main phone and the website. A Clean Rows list adds the person in the department you sell to." },
     faqs: [
       ["How many colleges and universities are there in the US?", `${u.total} schools that award degrees are active in the federal file for 2024 to 2025. ${u.public} are public, ${u.nonprofit} are private nonprofit and ${u.forprofit} are private for profit.`],
+      ["How many public universities are there in the US?", `${xu.public4} public schools run programs of four years or more. Another ${xu.public2} public schools run two year programs and most of those are community colleges. Together that makes ${u.public} public schools.`],
+      ["Why do some pages say there are almost 6,000 colleges?", "They also count schools that give certificates and no degree. In 2019 to 2020 there were 5,999 schools with access to federal student aid and 3,982 of them awarded degrees ([BestColleges](https://www.bestcolleges.com/blog/how-many-colleges-in-us/) with federal data). This list has only schools that award degrees."],
+      ["Where can I find a list of US colleges in Excel?", `Download it on this page. The Excel file has ${u.total} rows and a filter on state, control, level and students. You can also pick one state above the table and save only that part.`],
       ["What is the largest university in the US?", `By students over 12 months it is ${u.first[0]} with ${u.first[2]}. ${u.second[0]} is second with ${u.second[1]}. Both teach mostly online.`],
       ["Is this list the same as IPEDS?", "It is based on it. IPEDS is the federal survey that every school with federal student aid has to answer. We kept the schools that award degrees and joined the directory with the student numbers."],
       ["Does the list include community colleges?", `Yes. ${u.two} schools in the file have two year programs and ${u.twoPublic} of those are public. Most public two year schools are community colleges, so filter the level and the control column to see them.`],

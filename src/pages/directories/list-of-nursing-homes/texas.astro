@@ -1,0 +1,11 @@
+---
+import Layout from "../../../layouts/EditorialLayout.astro";
+import StateListBody from "../../../components/editorial/StateListBody.astro";
+import { stateList } from "../../../data/state-lists";
+import { stateDatasetSchema } from "../../../lib/directory-schema";
+const page = stateList("/directories/list-of-nursing-homes/texas");
+---
+
+<Layout title={page.title} description={page.meta} label={page.label} crumb={[page.national.path, page.national.name]} faqs={page.faqs} extraSchema={[stateDatasetSchema(page)]}>
+  <StateListBody {page} />
+</Layout>

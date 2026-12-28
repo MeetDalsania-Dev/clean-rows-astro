@@ -1,10 +1,14 @@
 ---
+import InlineLinks from "./InlineLinks.astro";
+import { freeList } from "../../data/free-links";
 const { items, tint = false } = Astro.props;
+const free = freeList(Astro.url.pathname);
 ---
 
 <section class:list={["ed-section ed-related", { "ed-tint": tint }]} aria-labelledby="related-heading">
   <div class="ed-wrap">
     <p class="ed-kicker" id="related-heading">KEEP EXPLORING</p>
+    {free && <p class="ed-free-list"><strong>Free list:</strong> <InlineLinks text={free} /></p>}
     <div class="ed-related-grid">
       {items.map(([href, title, text]) => (
         <a href={href}>

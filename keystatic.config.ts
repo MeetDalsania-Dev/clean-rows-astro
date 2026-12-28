@@ -60,6 +60,7 @@ export default config({
             { label: 'Buying B2B data', value: 'buying-b2b-data' },
             { label: 'Data quality', value: 'data-quality' },
             { label: 'Outbound', value: 'outbound' },
+            { label: 'Market data', value: 'market-data' },
           ],
           defaultValue: 'prospect-lists',
         }),

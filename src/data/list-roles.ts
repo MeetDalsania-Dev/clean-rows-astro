@@ -192,6 +192,2273 @@ export const rolePage = (key: string): RolePage => {
 };
 
 // ---------------------------------------------------------------------------
+// School principals (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "school-principals",
+  slug: "school-principals-email-list",
+  plain: true,
+  meta: {
+    title: "School Principals Email List by School Type | Clean Rows",
+    description:
+      "A school principals email list built to your brief: principals and heads of school by grade level, state and district size. 10,000 contacts for $199.",
+    label: "School principals email list",
+    serviceName: "School principals email list",
+    audience: "B2B teams that sell programs, tools and services to schools",
+  },
+  hero: {
+    title: "School principals email list",
+    accent: "the person who runs the building",
+    intro:
+      "A school principals email list is a file of the people who run one school each, with exact titles, verified business emails and the name of the school. Clean Rows researches it to your brief, so you choose grade level, public or private, state and district size. 10,000 contacts cost $199, paid once. The file comes as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "school_principals_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["PR", "Principal"],
+      ["AP", "Assistant Principal"],
+      ["HS", "Head of School"],
+    ],
+    chips: ["Verified emails", "School level in the title"],
+  },
+  sample: { heading: "Sample rows from a school principals email list", intro: "Real rows with emails and phone numbers masked. Every school principals email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every school principal contact list",
+    intro: "In this file the company field holds the school. The [full CSV field specification](/whats-in-the-file) shows the format of every column.",
+    titleExample: "Principal, Lincoln Middle School",
+    titleNote: "Every row, with the school level where the title shows it",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who leads a school besides the principal?",
+    intro:
+      "A public school has a principal and a private school often has a head of school. The assistant principal handles much of the daily work in the building.",
+    rows: [
+      ["Principal", "Runs one public school, its staff and its own small budget", "Always"],
+      ["Head of School, Headmaster", "The same job at private schools", "You sell to private schools"],
+      ["Assistant Principal, Vice Principal", "Attendance, discipline, schedules and tests", "Your product is used every day in the building"],
+      ["Dean of Students, Dean of Academics", "Student life or teaching plans", "You sell behavior, tutoring or college programs"],
+      ["School Business Manager", "Orders and invoices, mostly at private and charter schools", "You need the person who places the order"],
+      ["Superintendent", "Leads the whole district", "The contract covers several schools"],
+    ],
+    closing:
+      "Principals are the leaders of a building and not of a district. For teachers, district offices and other school staff see the wider [schools email list](/lists/schools-email-list).",
+  },
+  count: {
+    heading: "How many school principals can you reach?",
+    p1: "Every public school has one leader, so the number of schools sets the limit. The country has 99,073 operating public schools in 19,183 districts (National Center for Education Statistics, school year 2024 to 2025). Private schools come on top. Your state, grade level and district size decide how many of them belong in your file.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "SCHOOL OR DISTRICT",
+    heading: "When should you write to the principal and when to the district?",
+    paragraphs: [
+      "Write to the principal if one school can start alone. Assemblies, after school programs, classroom supplies, fundraising, yearbooks, training for one team and small software tools are good examples.",
+      "Write to the district if the product touches every school, student records or the network. Then the principal is the person who asks for it and the district office signs. Order both levels in one brief and mark the principal as the user.",
+      "Time matters more here than in other markets. Principals plan next year's money in spring and hire in early summer. The first weeks of a school year are a bad time for a sales email.",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of a principals list get wrong",
+    intro: "These mistakes cost more replies than a weak subject line.",
+    rows: [
+      ["The list is a year old", "Ask for research after you order. Only 79.6 percent of public school principals stayed at the same school from one school year to the next"],
+      ["Elementary and high school principals get the same email", "Name the grade levels. An elementary school buys reading help and a high school buys career and test programs"],
+      ["The offer needs a district contract", "Add the superintendent or the purchasing office for every district with many schools"],
+    ],
+    close: "The first figure is from the [National Center for Education Statistics](https://nces.ed.gov/programs/digest/d23/tables/dt23_212.20.asp) and compares 2020 to 2021 with 2021 to 2022. Another 5.9 percent moved to a different school and 11.2 percent stopped working as a principal.",
+  },
+  filters: {
+    heading: "School filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["School level", "Elementary, middle, high or combined schools"],
+      ["School type", "Public, charter, private or religious schools"],
+      ["Location", "States, counties, metro areas or rural districts"],
+      ["District size", "Districts with a few schools or with more than fifty"],
+      ["Titles", "Principals only or with assistant principals and heads of school"],
+      ["Exclusions", "Current customers, districts under contract and schools you visited"],
+    ],
+  },
+  built: {
+    heading: "How each school principals list is built",
+    steps: builtSteps(["Brief", "You send the school levels, school types, states, titles and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "School principals email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. There is no yearly license for the file.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the school principals email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a principals list",
+  },
+  prebuilt: {
+    heading: "Prebuilt principals file or a list built to your brief",
+    intro: "School data is sold as ready files for a whole state and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A ready file is fine if you want every school in a state. It gets weak when principals change jobs in summer and the seller updates once a year. A list built to your brief is researched after you order and holds only the levels and districts you sell to. Read [how to buy a B2B email list](/blog/buy-b2b-email-list) before you pay for either one.",
+  },
+  useCases: {
+    heading: "Who uses a school principals email list",
+    rows: [
+      ["Education software companies", "Offer a pilot in one school before the district decides. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Program and assembly providers", "Book visits, workshops and after school courses for one building at a time."],
+      ["Staffing firms", "Offer substitute teachers, aides and tutors. See [lead lists for recruitment agencies](/for/recruitment)."],
+      ["Suppliers and photographers", "Sell furniture, uniforms, signs, yearbooks and school photos."],
+    ],
+    tipsHeading: "How to get replies from principals",
+    tips: [
+      "Write the school level into the first line, so the principal sees it is not a mass email.",
+      "Name one problem of the season: enrollment, attendance, tests or summer staffing.",
+      "Send before 7:30 or after 15:30 local time. The hours between belong to students.",
+      "Say who else has to approve it. Principals like an offer they can start alone.",
+      "Keep the price in the email. A principal with a small budget needs it to answer.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a school principals email list?", "A school principals email list is a file with the name, exact title, school, verified business email and location of people who run a school. Clean Rows researches it to your grade levels and states after you order. 10,000 contacts cost $199, paid once."],
+    ["Does the list include assistant principals and district leaders?", "Yes, if you ask for them in the brief. Assistant principals suit products for daily work in the building. Superintendents suit contracts that cover several schools."],
+    ["Can I get only elementary or only high school principals?", "Yes. Send the levels you sell to and we research only those schools. Public high schools are the smaller group: 23,519 secondary and high schools stand against 70,055 elementary and middle schools (NCES, 2020 to 2021)."],
+    ["How often do principal contacts change?", "Often. In one year 5.9 percent of public school principals moved to another school and 11.2 percent left the job (NCES, 2021 to 2022). A file from last year is wrong for about one school in five."],
+  ],
+  closing: {
+    heading: "Get a school principals list sample built to your brief",
+    body: "Send the school levels, states and district sizes you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to teachers and district offices too? See the [schools email list](/lists/schools-email-list). Selling to colleges? Start with the free [list of colleges and universities](/directories/list-of-colleges-and-universities).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-sp-states",
+      kicker: "PRINCIPAL OR DISTRICT BY STATE",
+      heading: "How many schools does one district run in your state?",
+      intro: "The last column decides your plan. Where a district runs three or four schools the principal is close to the money. Where it runs fifty you need the district first.",
+      columns: ["State", "Public schools", "Districts", "Schools per district", "What it means for your brief"],
+      rows: [
+        ["Florida", "4,186", "83", "50", "District first and principals as users"],
+        ["Texas", "9,192", "1,233", "7.5", "Both levels, start with small districts"],
+        ["California", "10,303", "2,099", "4.9", "Both levels, split by district size"],
+        ["New York", "4,810", "1,077", "4.5", "Principals first outside New York City"],
+        ["Illinois", "4,398", "1,029", "4.3", "Principals first outside Chicago"],
+        ["Pennsylvania", "2,932", "787", "3.7", "Principals first"],
+        ["Ohio", "3,543", "1,061", "3.3", "Principals first"],
+      ],
+      close: [
+        "Source: [National Center for Education Statistics, Common Core of Data, table 2](https://nces.ed.gov/ccd/tables/202425_summary_2.asp), school year 2024 to 2025, read in December 2026. Schools per district is our division of the two columns. The last column is our reading. Charter agencies count as districts in some states, which lowers the average.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-sp-level",
+      kicker: "GRADE LEVEL",
+      heading: "Elementary, high or private school: what changes?",
+      intro: "The same title covers three jobs. Pick the level before you write the email.",
+      columns: ["School level", "Schools", "What the leader asks about"],
+      rows: [
+        ["Public elementary and middle schools", "70,055", "Reading, attendance, parents and after school care"],
+        ["Public secondary and high schools", "23,519", "Career courses, tests, sports and safety"],
+        ["Private elementary schools", "18,870", "Enrollment, tuition and fundraising"],
+        ["Private secondary schools", "3,626", "College results, enrollment and boarding"],
+      ],
+      close: [
+        "Source: [NCES Fast Facts, number of educational institutions](https://nces.ed.gov/fastfacts/display.asp?id=84). Public schools are for 2020 to 2021 and private schools for 2019 to 2020. Schools with all grades are not in the table. The last column is our reading.",
+        "There is little growth in this market. The Bureau of Labor Statistics counted 343,800 principal jobs in 2025 and expects about 20,600 openings a year, almost all because somebody leaves ([BLS, school principals](https://www.bls.gov/ooh/management/elementary-middle-and-high-school-principals.htm)). A new principal is a good reason to write.",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "School principals email list",
+    "School principals, assistant principals and heads of school researched to the buyer's brief by grade level, school type, state and district size. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/school-principals-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/schools-email-list", "Schools", "Teachers, administrators and district staff."],
+    ["/lists/facility-managers-email-list", "Facility managers", "The people who look after buildings."],
+    ["/lists/social-workers-email-list", "Social workers", "Social workers in schools, agencies and care."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Dental clinics (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "dental-clinics",
+  slug: "dental-clinics-email-list",
+  plain: true,
+  meta: {
+    title: "Dental Clinics Email List by Practice Size | Clean Rows",
+    description:
+      "A dental clinics email list built to your brief: owners, office managers and group buyers, sorted by staff size and number of offices. 10,000 for $199.",
+    label: "Dental clinics email list",
+    serviceName: "Dental clinics email list",
+    audience: "B2B teams that sell to dental practices as businesses",
+  },
+  hero: {
+    title: "Dental clinics email list",
+    accent: "the practice as a business",
+    intro:
+      "A dental clinics email list is a file of practices and the people who run them as a business: owners, office managers and the buyers of dental groups. It answers another question than a list of dentists. You choose the staff size, the number of offices and the state. Clean Rows researches 10,000 contacts for $199, paid once, with verified business emails and a phone number for the practice.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "dental_clinics_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["OM", "Office Manager"],
+      ["PO", "Practice Owner"],
+      ["RM", "Regional Manager"],
+    ],
+    chips: ["Verified emails", "Sorted by practice size"],
+  },
+  sample: { heading: "Sample rows from a dental clinics email list", intro: "Real rows with emails and phone numbers masked. Every dental clinics email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every dental clinic contact list",
+    intro: "Each row is one person at one practice. Column formats are in the [full CSV field specification](/whats-in-the-file).",
+    titleExample: "Office Manager, Family Dental Group",
+    titleNote: "Every row, matched to the practice size in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who runs the business side of a dental clinic?",
+    intro:
+      "The dentist treats patients all day. Somebody else opens the invoices. In a small clinic that is the office manager and in a group it is a department.",
+    rows: [
+      ["Practice Owner", "Owns the clinic and signs every larger contract", "Practices with under 20 staff"],
+      ["Office Manager, Practice Manager", "Suppliers, billing, schedules and staff", "Always"],
+      ["Treatment Coordinator", "Explains plans and payment to patients", "You sell patient finance or payment tools"],
+      ["Billing Manager, Insurance Coordinator", "Claims and payments from insurers", "You sell billing, claims or collection services"],
+      ["Regional Manager", "Looks after several offices of one group", "Groups with five offices or more"],
+      ["Director of Procurement, VP of Operations", "Buys for all offices of a group", "You want one contract for many offices"],
+    ],
+    closing:
+      "If you sell to the clinician, for example implants, courses or instruments, use the [dentists email list](/lists/dentists-email-list) with its filters by specialty. If you sell to the practice as a business, stay here.",
+  },
+  count: {
+    heading: "How many dental clinics are there?",
+    p1: "The Census Bureau counted 119,138 companies with 135,665 dental offices in 2023. Most of them have one office. That is why the staff size in your brief changes the file more than the state does.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "ONE OFFICE OR A GROUP",
+    heading: "Why dental groups need their own list",
+    paragraphs: [
+      "A clinic with one office buys like a shop. The owner and the office manager decide in the same week and a phone call helps.",
+      "A dental group buys like a company. A central team chooses the software, the supplies and the lab for every office. The office manager there can like your product and still not order it. The Census figures show the difference: 154 companies with 500 or more staff run 8,559 offices, which is about 56 offices each.",
+      "Do not mix the two in one campaign. Ask for two files or for one file with the number of offices in the company size filter. For children's practices see the [pediatric dentists email list](/lists/pediatric-dentists-email-list) and for braces and aligners see the [orthodontist email list](/lists/orthodontist-email-list).",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of a dental clinic list get wrong",
+    intro: "All three come from the same idea, that a dental clinic is one dentist.",
+    rows: [
+      ["Every row is a dentist", "Ask for office managers in practices with 10 staff or more. They open the business email"],
+      ["Group offices are counted as separate customers", "Ask for one contact for each owner company, not for each office"],
+      ["The brief says dental without a size", "Give a staff band. A clinic with four people does not buy what a clinic with thirty needs"],
+    ],
+    close: "Not sure which band fits? Look at your last ten customers and count their staff. The [ICP brief builder](/tools/icp-brief-builder) turns the answer into a brief.",
+  },
+  filters: {
+    heading: "Dental clinic filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Practice size", "Staff bands such as under 5, 5 to 9, 10 to 19 or 20 and more"],
+      ["Number of offices", "Single offices, small groups or large dental groups"],
+      ["Role", "Owner, office manager, billing or group procurement"],
+      ["Type of practice", "General, orthodontic, pediatric, oral surgery or mixed"],
+      ["Location", "States, metro areas or ZIP codes"],
+      ["Exclusions", "Customers, group brands and dental schools"],
+    ],
+  },
+  built: {
+    heading: "How each dental clinics list is built",
+    steps: builtSteps(["Brief", "You send the practice size, roles, number of offices, states and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Dental clinics email list pricing",
+    lead: "$199 buys 10,000 contacts, so 1,000 contacts cost $19.90. You own the file and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the dental clinics email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a dental clinics list",
+  },
+  prebuilt: {
+    heading: "Prebuilt dental file or a list built to your brief",
+    intro: "Most dental files on sale are lists of license holders. They tell you who may treat patients and not who pays the bills.",
+    rows: PREBUILT_ROWS,
+    close: "Licence files are cheap and complete for dentists. They miss office managers, because those have no license. They also do not say which offices belong to one group. A list built to your brief starts with the practice and then finds the person who buys. See [data subscription or pay per list](/compare/b2b-data-subscriptions) for the cost of both ways.",
+  },
+  useCases: {
+    heading: "Who uses a dental clinics email list",
+    rows: [
+      ["Practice software and phone systems", "Reach the office manager who works with the tool all day. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Billing, payroll and accounting firms", "Offer a service for the office and not for the chair."],
+      ["Dental supply and lab companies", "Ask single offices for a first order and groups for a supplier meeting."],
+      ["Marketing agencies", "Sell websites, reviews and local ads. See [lead lists for agencies](/for/agencies)."],
+    ],
+    tipsHeading: "How to get replies from dental clinics",
+    tips: [
+      "Write to the office manager by name and mention the size of the practice.",
+      "Lead with the front desk: missed calls, empty chairs, unpaid claims.",
+      "Call before the first patient or during lunch.",
+      "Send one page that the manager can put on the owner's desk.",
+      "For groups ask who decides for all offices. People answer this question.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a dental clinic email list?", "A dental clinic email list is a file of dental practices with the people who own or manage them, their titles, verified business emails and practice phone numbers. Clean Rows builds it to the size and location you name. 10,000 contacts cost $199, paid once."],
+    ["What is the difference between a dental clinics list and a dentists list?", "A dentists list is about the person who treats patients. A dental clinics list is about the business: owners, office managers, billing staff and group buyers. Use the first for clinical products and the second for software, services and supplies."],
+    ["Can I reach dental groups with many offices?", "Yes. Ask for companies with several offices and for titles such as regional manager or director of procurement. In 2023 there were 154 dental companies with 500 or more staff (Census Bureau)."],
+    ["Is the office manager or the dentist the better contact?", "Take the office manager for anything used at the front desk and the owner for anything that changes the budget. In practices with fewer than five staff the owner is often the only one who can say yes. Ask for both when the practice has ten or more people."],
+  ],
+  closing: {
+    heading: "Get a dental clinics list sample built to your brief",
+    body: "Send the practice size, roles and states you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the people who clean teeth? See the [dental hygienists email list](/lists/dental-hygienists-email-list). Selling to medical practices as well? See the [medical office managers email list](/lists/medical-office-managers-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-dc-size",
+      kicker: "PRACTICE SIZE",
+      heading: "Dental clinics by staff size and who decides",
+      intro: "Find the band that looks like your best customers. The number of companies tells you how wide the file can get and the last column whom to ask for.",
+      columns: ["Staff in the company", "Companies", "Offices", "Who decides"],
+      rows: [
+        ["Under 5", "45,437", "45,610", "The owner alone"],
+        ["5 to 9", "41,448", "41,889", "The owner, with the office manager as adviser"],
+        ["10 to 19", "25,328", "26,972", "The office manager for daily costs, the owner above that"],
+        ["20 to 99", "6,382", "9,941", "A practice manager or a small management team"],
+        ["100 to 499", "389", "2,694", "Regional managers and a head of operations"],
+        ["500 or more", "154", "8,559", "Central procurement"],
+      ],
+      close: [
+        "Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), offices of dentists, released in December 2026. The last column is our reading and not from the bureau. Source area: United States.",
+        "Almost three of four dental companies have fewer than ten staff. A brief without a size gives you mostly those.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-dc-staff",
+      kicker: "WHERE THE MONEY GOES",
+      heading: "Who works in a dental clinic besides the dentist?",
+      intro: "The staff list shows what a practice pays for. It also shows how few people in the office have a management job.",
+      columns: ["Job in dental offices", "People", "What it tells a seller"],
+      rows: [
+        ["Dental assistants", "354,900", "The biggest team, so hiring and training are daily topics"],
+        ["Dental hygienists", "211,560", "Empty hygiene hours cost the practice money"],
+        ["Dentists in general practice", "111,880", "Owners and employed dentists in one number"],
+        ["Receptionists", "69,930", "Calls, reminders and online booking"],
+        ["Office supervisors", "32,840", "A strong first contact in practices with ten staff or more"],
+        ["Medical and health services managers", "9,240", "Mostly in groups and large practices"],
+      ],
+      close: [
+        "Source: [Bureau of Labor Statistics, occupational employment by industry](https://data.bls.gov/oes/#/industry/621200/2025), offices of dentists, May 2025. All dental offices together employ 1,054,930 people. The last column is our reading.",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "Dental clinics email list",
+    "Dental clinics with owners, office managers, billing managers and group buyers, researched to the buyer's brief by staff size, number of offices and location. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/dental-clinics-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/dentists-email-list", "Dentists", "Dentists by specialty and state."],
+    ["/lists/medical-office-managers-email-list", "Medical office managers", "The same job at medical practices."],
+    ["/lists/dental-hygienists-email-list", "Dental hygienists", "Hygienists at practices and groups."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Healthcare recruiters (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "healthcare-recruiters",
+  slug: "healthcare-recruiters-email-list",
+  plain: true,
+  meta: {
+    title: "Healthcare Recruiters Email List, In House or Agency",
+    description:
+      "A healthcare recruiters email list built to your brief: hospital talent teams, nurse and physician recruiters and staffing firm owners. 10,000 for $199.",
+    label: "Healthcare recruiters email list",
+    serviceName: "Healthcare recruiters email list",
+    audience: "B2B teams that sell to people who hire clinical staff",
+  },
+  hero: {
+    title: "Healthcare recruiters email list",
+    accent: "hospital teams or staffing firms",
+    intro:
+      "A healthcare recruiters email list is a file of the people who hire nurses, doctors and care staff. Some of them work inside a hospital and others at a staffing firm. The two groups buy different things. Tell Clean Rows which side you want. We research 10,000 contacts for $199, paid once, with exact titles, verified business emails and company details.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "healthcare_recruiters_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["TA", "Talent Acquisition Partner"],
+      ["NR", "Nurse Recruiter"],
+      ["PR", "Physician Recruiter"],
+    ],
+    chips: ["Verified emails", "In house or agency"],
+  },
+  sample: { heading: "Sample rows from a healthcare recruiters email list", intro: "Real rows with emails and phone numbers masked. Every healthcare recruiters email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every healthcare recruiter contact list",
+    intro: "The industry column shows if the person hires for a care provider or for a staffing firm. See the [full CSV field specification](/whats-in-the-file).",
+    titleExample: "Senior Nurse Recruiter",
+    titleNote: "Every row, marked as employer or staffing firm through the industry column",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which recruiter hires whom in healthcare?",
+    intro:
+      "Titles in this field name the staff that is hired. A physician recruiter works on a few searches for months. A nurse recruiter fills many open shifts in one week.",
+    rows: [
+      ["Nurse Recruiter", "Hires registered nurses, often for many units at once", "You sell job ads, nurse schools or relocation help"],
+      ["Physician Recruiter, Provider Recruiter", "Looks for doctors, nurse practitioners and physician assistants", "You sell license checks, travel or contract services"],
+      ["Talent Acquisition Partner", "Hires all other staff of a hospital or care group", "You sell recruiting software"],
+      ["Talent Acquisition Manager, Director of Talent", "Leads the recruiters and owns the tools", "The price needs a budget"],
+      ["Account Manager, Staffing Manager", "Sells and fills shifts at a staffing firm", "You sell to agencies"],
+      ["Agency Owner, Managing Director", "Runs a staffing or search firm", "Firms with fewer than 20 staff"],
+    ],
+    closing:
+      "Recruiters outside healthcare are on the [recruiters email list](/lists/recruiters-email-list). For the head of the department see the [HR directors email list](/lists/hr-director-email-list).",
+  },
+  count: {
+    heading: "How many healthcare recruiters can you reach?",
+    p1: "No official count exists for this job, because the Bureau of Labor Statistics puts recruiters together with other human resources specialists. The table on this page shows how many of them work in hospitals and in staffing firms. Use it to choose the side. The brief then decides the size of your file.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "TWO DIFFERENT BUYERS",
+    heading: "In house recruiter or agency recruiter: which one do you need?",
+    paragraphs: [
+      "The in house recruiter has a salary and a hiring goal. This person buys job boards, applicant tracking, background checks, events and employer branding. A new tool goes through HR and often through IT.",
+      "The agency recruiter lives from filled jobs. This person buys leads, candidate data, phone tools, payroll finance and insurance. The owner of a small agency can decide on the same day.",
+      "If you are an agency and look for clients, you do not need recruiters at all. You need the people who have the open shifts, for example on the [nursing homes email list](/lists/nursing-homes-email-list) or the [hospital HR directors email list](/lists/hospital-hr-directors-email-list).",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of a healthcare recruiter list get wrong",
+    intro: "The word recruiter hides more than it says.",
+    rows: [
+      ["In house and agency recruiters are mixed", "Choose one side or ask for two files. One pitch cannot serve both"],
+      ["Physician recruiters are missing", "Name them. Hospitals often keep them in the medical staff office and not in HR"],
+      ["The list is used to find candidates", "Say so before you order. Nurses and doctors stand on their own lists and need another message"],
+    ],
+    close: "If you want to reach the clinical staff itself, see the [nurses email list](/lists/nurses-email-list) or the [physicians email list](/lists/physicians-email-list).",
+  },
+  filters: {
+    heading: "Recruiter filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Side", "Care providers, staffing firms or search firms"],
+      ["Staff they hire", "Nurses, physicians, allied health, home care or all"],
+      ["Level", "Recruiter, manager, director or owner"],
+      ["Type of employer", "Hospitals, nursing homes, clinics, home health or hospice"],
+      ["Company size", "Staff bands or number of sites"],
+      ["Exclusions", "Customers, partners and agencies you compete with"],
+    ],
+  },
+  built: {
+    heading: "How each healthcare recruiters list is built",
+    steps: builtSteps(["Brief", "You send the side, the staff they hire, the level, company size and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Healthcare recruiters email list pricing",
+    lead: "You pay $199 for 10,000 contacts or $25 for a first 1,000. Both are single payments.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the healthcare recruiters email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a healthcare recruiters list",
+  },
+  prebuilt: {
+    heading: "Prebuilt recruiter file or a list built to your brief",
+    intro: "A prebuilt file sorts by the word recruiter. The word healthcare is then taken from the industry of the company.",
+    rows: PREBUILT_ROWS,
+    close: "This is where the good contacts get lost. A nurse recruiter at a staffing firm stands under staffing and not under healthcare. A list built to your brief looks at the person's work and not only at the industry code. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the cost.",
+  },
+  useCases: {
+    heading: "Who uses a healthcare recruiters email list",
+    rows: [
+      ["Recruiting software and job boards", "Show a tool to hospital talent teams before the new budget. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Background and license check firms", "Offer faster checks to people who lose candidates in the waiting time."],
+      ["Nursing schools and training firms", "Bring graduates and courses to employers with open shifts."],
+      ["Finance and payroll providers", "Offer weekly pay and invoice finance to staffing firms. See [lead lists for recruitment agencies](/for/recruitment)."],
+    ],
+    tipsHeading: "How to get replies from healthcare recruiters",
+    tips: [
+      "Name the role they hire. Nurse recruiters delete emails about doctors.",
+      "Talk about days to fill a job, not about features.",
+      "Show the effect on agency cost. Hospitals watch this number.",
+      "Write early in the week. Fridays go to open weekend shifts.",
+      "Recruiters read LinkedIn all day, so send a short note there as well.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a healthcare recruiters email list?", "A healthcare recruiters email list is a file of people who hire clinical and care staff, with names, titles, employers and verified business emails. Clean Rows builds it for hospitals, care groups or staffing firms, as you choose. 10,000 contacts cost $199, paid once."],
+    ["Is a physician recruiter the same as a healthcare recruiter?", "A physician recruiter is one type. This person looks for doctors and other providers, while most healthcare recruiters hire nurses and support staff. Ask for the type in your brief, because the two buy different services."],
+    ["Where do most healthcare recruiters work?", "On both sides. Hospitals employ 27,270 human resources specialists and employment services firms employ 124,520 for all industries together (BLS, May 2025). Only a part of the second group works in healthcare, so the brief has to name it."],
+    ["Can I use the list to find nurses or doctors for a job?", "No, this list holds the people who hire and not the candidates. For nurses and doctors order a list of the profession. Say in the brief that you recruit, so the titles fit."],
+  ],
+  closing: {
+    heading: "Get a healthcare recruiters list sample built to your brief",
+    body: "Send the side, the staff they hire and the regions you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to all recruiters? See the [recruiters email list](/lists/recruiters-email-list). Selling to hospital HR leaders? See the [hospital HR directors email list](/lists/hospital-hr-directors-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-hr-side",
+      kicker: "WHERE THEY WORK",
+      heading: "Hospital, staffing firm or search firm?",
+      intro: "Four kinds of employers pay healthcare recruiters. The official counts show how large each kind is.",
+      columns: ["Employer", "Official count", "What the recruiter buys"],
+      rows: [
+        ["Hospitals", "27,270 human resources specialists, median pay $76,690", "Job boards, applicant tracking, events and checks"],
+        ["Temporary staffing firms", "15,620 companies with 38,254 offices, all industries", "Shift apps, payroll finance and insurance"],
+        ["Placement agencies", "6,596 companies, 3,962 of them with under 5 staff", "Leads, candidate data and phone tools"],
+        ["Executive search firms", "5,613 companies, 4,395 of them with under 5 staff", "Research help, data and office services"],
+      ],
+      close: [
+        "Sources: [Bureau of Labor Statistics, hospitals by occupation](https://data.bls.gov/oes/#/industry/622000/2025), May 2025. [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) for the companies. The company counts cover all industries and not only healthcare. The last column is our reading. Source area: United States.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-hr-demand",
+      kicker: "WHY THEY ARE BUSY",
+      heading: "Which staff do healthcare recruiters look for?",
+      intro: "A recruiter answers when you know the shortage. These figures come from the same official source and help you write the first line.",
+      columns: ["Fact about registered nurses", "Figure", "Use it like this"],
+      rows: [
+        ["Jobs in 2025", "3,465,400", "The largest group a hospital recruiter hires"],
+        ["More jobs expected by 2035", "194,700", "Demand grows, so agency cost stays a topic"],
+        ["Nurses employed in hospitals", "2,020,230", "The main target of in house nurse recruiters"],
+        ["Nurses on the payroll of employment services", "102,110", "The size of the market that staffing firms serve"],
+      ],
+      close: [
+        "Source: [Bureau of Labor Statistics, registered nurses](https://www.bls.gov/ooh/healthcare/registered-nurses.htm) and its [employment tables by industry](https://data.bls.gov/oes/#/industry/561300/2025), May 2025. Read in December 2026.",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "Healthcare recruiters email list",
+    "Healthcare recruiters at hospitals, care groups and staffing firms, researched to the buyer's brief by side, staff type, level and company size. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/healthcare-recruiters-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/recruiters-email-list", "Recruiters", "Recruiters in every industry."],
+    ["/lists/hr-director-email-list", "HR directors", "Heads of human resources by company size."],
+    ["/lists/nurses-email-list", "Nurses", "Nurses by unit, title and state."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Director of nursing (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "director-of-nursing",
+  slug: "director-of-nursing-email-list",
+  plain: true,
+  meta: {
+    title: "Director of Nursing Email List by Facility | Clean Rows",
+    description:
+      "A director of nursing email list built to your brief: DONs at nursing homes, hospitals and home health agencies, by bed size and chain. 10,000 for $199.",
+    label: "Director of nursing email list",
+    serviceName: "Director of nursing email list",
+    audience: "B2B teams that sell to nursing leaders in care facilities",
+  },
+  hero: {
+    title: "Director of nursing email list",
+    accent: "the nurse who answers for the whole facility",
+    intro:
+      "A director of nursing email list is a file of the registered nurses who lead all nursing staff in one facility, with exact titles, verified business emails and the name of the facility. Most of them work in nursing homes, where federal rules require the job. You choose facility type, bed size, chain and state. Clean Rows researches 10,000 contacts for $199, paid once.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "director_of_nursing_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["DN", "Director of Nursing"],
+      ["AD", "Assistant Director of Nursing"],
+      ["DS", "Director of Nursing Services"],
+    ],
+    chips: ["Verified emails", "Facility type on file"],
+  },
+  sample: { heading: "Sample rows from a director of nursing email list", intro: "Real rows with emails and phone numbers masked. Every director of nursing email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every director of nursing contact list",
+    intro: "The company column holds the facility and the size column its staff band. All formats are in the [full CSV field specification](/whats-in-the-file).",
+    titleExample: "Director of Nursing Services",
+    titleNote: "Every row, checked against the facility type in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Director of nursing, DON or CNO: who is who?",
+    intro:
+      "DON is the short form for director of nursing. The title belongs to nursing homes first. Hospitals use it for the head of one area and give the top job another name.",
+    rows: [
+      ["Director of Nursing, DON", "Leads all nurses and aides in one nursing home", "Always"],
+      ["Assistant Director of Nursing, ADON", "Schedules, training and infection control", "Homes with more than 100 beds"],
+      ["Director of Nursing Services, DNS", "The same job under another name", "Always, it belongs in the same file"],
+      ["Regional Director of Clinical Services", "Looks after the DONs of a chain", "You sell to chains"],
+      ["Clinical Manager, Director of Clinical Services", "Leads nurses at a home health or hospice agency", "You sell to care at home"],
+      ["Chief Nursing Officer, CNO", "Leads nursing in a hospital or a whole system", "You sell to hospitals"],
+    ],
+    closing:
+      "For the top nursing job in hospitals see the [chief nursing officer email list](/lists/chief-nursing-officer-email-list). For administrators, owners and buyers in the same buildings see the [nursing homes email list](/lists/nursing-homes-email-list).",
+  },
+  count: {
+    heading: "How many directors of nursing are there?",
+    p1: "Every nursing home that takes Medicare or Medicaid must have one, unless it holds a waiver. Our free list has 14,681 such homes. Hospitals, home health agencies and hospices add more. A chain, a bed size or a group of states makes the file smaller and your message sharper.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHAT THE RULE SAYS",
+    heading: "Why does every nursing home have a director of nursing?",
+    paragraphs: [
+      "Federal rules ask each nursing home to name a registered nurse who works full time as director of nursing. The rule stands in [42 CFR 483.35](https://www.ecfr.gov/current/title-42/section-483.35). It gives you one fixed contact in every building, which few other markets have.",
+      "The same rule lets the director also work as charge nurse if the home has 60 or fewer residents on average. So in a small home your contact is on the floor with patients. In a large one she runs a team and has an office.",
+      "The director decides on clinical products and gives advice on almost everything else. The administrator signs. For a purchase above a small amount write to both, with one message each.",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of a DON list get wrong",
+    intro: "The title is short and the job behind it is not the same everywhere.",
+    rows: [
+      ["Hospital and nursing home directors are mixed", "Name the facility type. A hospital director leads one service and a nursing home director leads the building"],
+      ["Only the letters DON are searched", "Ask for director of nursing services and director of clinical services as well"],
+      ["Chains get one email for each building", "Add the regional director. In a chain the products are often chosen above the single home"],
+    ],
+    close: "Want to look at the buildings first? Download the free [list of nursing homes](/directories/list-of-nursing-homes) with beds, owner type and chain, then mark the homes you want.",
+  },
+  filters: {
+    heading: "Facility filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Facility type", "Nursing homes, hospitals, home health, hospice or assisted living"],
+      ["Size", "Certified beds or average number of residents"],
+      ["Chain", "Independent homes only, chains only or chains by name"],
+      ["Owner type", "For profit, nonprofit or government"],
+      ["Location", "States, metro areas or rural counties"],
+      ["Exclusions", "Customers, chains under contract and homes you do not serve"],
+    ],
+  },
+  built: {
+    heading: "How each director of nursing list is built",
+    steps: builtSteps(["Brief", "You send the facility types, bed sizes, chains, states and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Director of nursing email list pricing",
+    lead: "10,000 contacts are $199 in one payment. A first file of 1,000 contacts is $25.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the director of nursing email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a director of nursing list",
+  },
+  prebuilt: {
+    heading: "Prebuilt DON file or a list built to your brief",
+    intro: "Files of nursing leaders are sold by state or as part of a large healthcare file.",
+    rows: PREBUILT_ROWS,
+    close: "The weak point is age. When a director leaves, the home must find another registered nurse and the old email stops. A list built to your brief is researched after you order, so it follows the change. Our guide on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) shows how to test a file you already own.",
+  },
+  useCases: {
+    heading: "Who uses a director of nursing email list",
+    rows: [
+      ["Medical supply companies", "Offer wound care, gloves, lifts and beds to the person who chooses them."],
+      ["Nurse staffing firms", "Fill open shifts before the weekend. See [lead lists for recruitment agencies](/for/recruitment)."],
+      ["Care software companies", "Show charting, medication or schedule tools. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Training and consulting firms", "Prepare a home for its next inspection."],
+    ],
+    tipsHeading: "How to get replies from directors of nursing",
+    tips: [
+      "Start with staffing or inspections. Both are on the desk every week.",
+      "Write short. Many read email between rounds.",
+      "Mention the bed size, so it is clear that you know the building.",
+      "Offer a sample or a visit of ten minutes instead of a webinar.",
+      "Call the main number in the early afternoon and ask for the DON by name.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a director of nursing email list?", "A director of nursing email list is a file of the nurses who lead the nursing staff of a facility, with names, exact titles, facility and verified business emails. Clean Rows researches it by facility type, bed size and state. 10,000 contacts cost $199, paid once."],
+    ["Is a director of nursing the same as a chief nursing officer?", "Mostly not. The director of nursing leads one nursing home or one hospital service, while the chief nursing officer leads all nursing in a hospital or health system. In small hospitals one person can hold both jobs."],
+    ["Does every nursing home have a director of nursing?", "Yes, with few exceptions. Federal rules ask for a registered nurse who works full time in this role, unless the home has a waiver (42 CFR 483.35). That makes the title one of the safest filters in healthcare."],
+    ["What do directors of nursing buy?", "They choose clinical supplies, staffing agencies, training and care software or give the deciding advice. The administrator signs larger contracts. In a chain the regional clinical director often picks the supplier for all homes."],
+  ],
+  closing: {
+    heading: "Get a director of nursing list sample built to your brief",
+    body: "Send the facility types, bed sizes and states you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the nurse in charge of infection control? See the [infection control directors email list](/lists/infection-control-directors-email-list). Selling to senior living without nursing care? See the [assisted living facilities email list](/lists/assisted-living-facilities-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-dn-beds",
+      kicker: "FROM OUR FREE LIST",
+      heading: "Nursing homes by bed size and what the director does there",
+      intro: "We counted the homes on our own free list. The third column shows where the director may also work as charge nurse, because the home has 60 or fewer residents on average.",
+      columns: ["Certified beds", "Homes", "60 or fewer residents", "In a chain", "What it means for your message"],
+      rows: [
+        ["Under 50", "1,684", "1,663", "787", "The director works on the floor. Keep it very short"],
+        ["50 to 99", "5,595", "2,920", "3,887", "Half are on the floor, half have an office"],
+        ["100 to 149", "5,013", "334", "3,931", "A full time manager with an assistant director"],
+        ["150 to 199", "1,543", "21", "1,159", "Several unit managers report to the director"],
+        ["200 or more", "833", "4", "506", "A department with its own budget talks"],
+      ],
+      close: [
+        "Source: our [list of nursing homes](/directories/list-of-nursing-homes), 14,681 homes from the public data of the Centers for Medicare and Medicaid Services, December 2026. For 13 homes the number of beds is missing. The last column is our reading.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-dn-rules",
+      kicker: "THE JOB BY FACILITY",
+      heading: "What is the nursing leader called in each type of facility?",
+      intro: "The rules name a nursing leader in several places. The title and the power behind it change with the building.",
+      columns: ["Facility", "What federal rules ask for", "Title to put in the brief"],
+      rows: [
+        ["[Nursing homes](/lists/nursing-homes-email-list)", "A registered nurse as full time director of nursing ([42 CFR 483.35](https://www.ecfr.gov/current/title-42/section-483.35))", "Director of Nursing, Director of Nursing Services"],
+        ["[Hospitals](/lists/hospitals-email-list)", "A licensed registered nurse as director of the nursing service, who sets the staff numbers ([42 CFR 482.23](https://www.ecfr.gov/current/title-42/section-482.23))", "Chief Nursing Officer, Director of Nursing"],
+        ["Home health agencies", "A clinical manager who is available in all opening hours ([42 CFR 484.105](https://www.ecfr.gov/current/title-42/section-484.105))", "Clinical Manager, Director of Clinical Services"],
+      ],
+      close: [
+        "All three rules were read in the Electronic Code of Federal Regulations in December 2026. They cover facilities that take part in Medicare or Medicaid. Nursing care facilities employ 142,270 registered nurses, with a median pay of $85,510 ([BLS, May 2025](https://data.bls.gov/oes/#/industry/623100/2025)).",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "Director of nursing email list",
+    "Directors of nursing at nursing homes, hospitals and home health agencies, researched to the buyer's brief by facility type, bed size, chain and state. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/director-of-nursing-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/nursing-homes-email-list", "Nursing homes", "Administrators, owners and buyers."],
+    ["/lists/chief-nursing-officer-email-list", "Chief nursing officers", "Nursing leaders at hospitals."],
+    ["/lists/assisted-living-facilities-email-list", "Assisted living facilities", "Executive directors and owners."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Hospital IT directors (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "hospital-it-directors",
+  slug: "hospital-it-directors-email-list",
+  plain: true,
+  meta: {
+    title: "Hospital IT Directors Email List by Bed Size | Clean Rows",
+    description:
+      "A hospital IT directors email list built to your brief: IT directors, clinical systems and security leads by bed size and state. 10,000 contacts for $199.",
+    label: "Hospital IT directors email list",
+    serviceName: "Hospital IT directors email list",
+    audience: "B2B teams that sell software, networks and security to hospitals",
+  },
+  hero: {
+    title: "Hospital IT directors email list",
+    accent: "the people who keep the systems running",
+    intro:
+      "A hospital IT directors email list is a file of the people who run networks, support, clinical systems and security in hospitals, with exact titles, verified business emails and hospital details. They stand between the CIO and the technicians and they test what the hospital buys. Clean Rows researches the list to bed size, ownership and state. 10,000 contacts cost $199, paid once.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "hospital_it_directors_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["IT", "Director of Information Technology"],
+      ["CA", "Director of Clinical Applications"],
+      ["IS", "Information Security Manager"],
+    ],
+    chips: ["Verified emails", "Bed size as a filter"],
+  },
+  sample: { heading: "Sample rows from a hospital IT directors email list", intro: "Real rows with emails and phone numbers masked. Every hospital IT directors email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every hospital IT director contact list",
+    intro: "We do not add the software a hospital uses, so plan to ask for it. The [full CSV field specification](/whats-in-the-file) shows what you get.",
+    titleExample: "Director of Clinical Applications",
+    titleNote: "Every row, matched to the IT area in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which IT director in a hospital owns your topic?",
+    intro:
+      "A large hospital splits IT into four or five areas. A small one has a single manager for all of them. The title tells you which case you have.",
+    rows: [
+      ["Director of IT, Director of Information Services", "Runs the whole department and reports to the CIO or CFO", "Always"],
+      ["Director of Clinical Applications", "Health record, lab, imaging and pharmacy systems", "Your product connects to the health record"],
+      ["Director of Infrastructure, Network Manager", "Servers, networks, phones and devices", "You sell hardware, cloud or phone systems"],
+      ["Information Security Manager, Security Officer", "Protects patient data and systems", "You sell security products or services"],
+      ["IT Manager", "The only IT leader in a small hospital", "Hospitals with fewer than 100 beds"],
+      ["Director of Clinical Informatics", "Often a nurse who links care teams and IT", "Doctors or nurses use your product"],
+    ],
+    closing:
+      "The person above this group is on the [hospital CIO email list](/lists/hospital-cio-email-list). For IT buyers in every other industry see the [IT decision makers email list](/lists/it-decision-makers-email-list).",
+  },
+  count: {
+    heading: "How many hospital IT directors are there?",
+    p1: "Hospitals employ 11,200 computer and information systems managers (Bureau of Labor Statistics, May 2025). Our free list has 5,435 hospitals, so there are about two IT leaders for each one. The figure hides a wide gap: large hospitals have several and small ones share a manager with their system.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "CIO OR DIRECTOR",
+    heading: "When is the IT director a better contact than the CIO?",
+    paragraphs: [
+      "Take the director if somebody has to install, connect or support your product. Backup, network, printing, device management, help desk and interface tools are typical. The director knows what is broken and can say what a test needs.",
+      "Take the CIO if the project changes the plan of the year or the main record system. Then the director writes the technical review that the [CIO](/lists/hospital-cio-email-list) reads before the meeting.",
+      "Take both if a hospital belongs to a system. Many decisions sit with the parent company, while the local director still runs the building. Ask for the system name in the brief if you sell to the center.",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of a hospital IT list get wrong",
+    intro: "Hospital IT looks like other IT departments from outside. Inside it follows the size of the building.",
+    rows: [
+      ["Small hospitals are asked for a security director", "Under 100 beds ask for the IT manager. The special titles do not exist there"],
+      ["The pitch is a first health record system", "Leave it out. More than 99 percent of non federal acute care hospitals already use a certified one"],
+      ["The list is expected to show the installed software", "Ask in the first email. We do not sell software data and a wrong guess ends the talk"],
+    ],
+    close: "The second figure is for 2024 and comes from the [federal health IT office](https://www.healthit.gov/data/quickstats/national-trends-hospital-and-physician-adoption-electronic-health-records). It means your product has to work with a system that is already in place.",
+  },
+  filters: {
+    heading: "Hospital IT filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Bed size", "Under 25, 26 to 99, 100 to 199, 200 to 399 or 400 and more"],
+      ["IT area", "Whole department, clinical systems, infrastructure or security"],
+      ["Hospital type", "Acute care, critical access, psychiatric, children's or veterans"],
+      ["Ownership", "Nonprofit, for profit, public or federal"],
+      ["System", "Independent hospitals or members of a named system"],
+      ["Exclusions", "Customers, open tenders and systems you cannot serve"],
+    ],
+  },
+  built: {
+    heading: "How each hospital IT directors list is built",
+    steps: builtSteps(["Brief", "You send the bed sizes, IT areas, hospital types, states and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Hospital IT directors email list pricing",
+    lead: "The price is $199 for 10,000 contacts. If hospitals alone do not fill that number, start with 1,000 contacts for $25.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the hospital IT directors email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a hospital IT list",
+  },
+  prebuilt: {
+    heading: "Prebuilt hospital IT file or a list built to your brief",
+    intro: "Hospital IT contacts are sold inside large healthcare databases with a yearly contract.",
+    rows: PREBUILT_ROWS,
+    close: "Such a database makes sense if a whole team works on hospitals all year and needs system maps. For one product and one campaign you pay for much that you do not use. A list built to your brief holds the IT area and bed sizes you sell to. Compare both in [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses a hospital IT directors email list",
+    rows: [
+      ["Security vendors", "Offer tests, monitoring and backup to the person who gets the night call."],
+      ["Health software companies", "Clear the technical questions before the demo. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["IT service providers", "Take over help desk, networks or phones for smaller hospitals."],
+      ["IT staffing firms", "Fill analyst and network jobs. See [lead lists for recruitment agencies](/for/recruitment)."],
+    ],
+    tipsHeading: "How to get replies from hospital IT directors",
+    tips: [
+      "Say in the first line which systems you connect to.",
+      "Name the effort for their team in hours. This is the real price for them.",
+      "Attach a one page security answer. They have to ask for it anyway.",
+      "Avoid the weeks around a record system upgrade.",
+      "Offer a talk with a technician instead of a sales call.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a hospital IT directors email list?", "A hospital IT directors email list is a file of the people who run IT departments or IT areas in hospitals, with exact titles, verified business emails and hospital details. Clean Rows researches it by bed size, IT area and state. 10,000 contacts cost $199, paid once."],
+    ["Who makes IT decisions in a hospital?", "The CIO owns the plan and the budget, while the IT director tests, compares and runs the systems. In hospitals with fewer than 100 beds one IT manager often does both. Doctors and nurses join the decision when a product touches patient care."],
+    ["Does the list show which health record system a hospital uses?", "No. We do not collect data about installed software. Ask for it in your first email or use the system name if the hospital publishes it."],
+    ["Are small hospitals worth contacting?", "Yes, if your product needs little work. 1,647 hospitals on our free list have 25 beds or fewer and most of them run an emergency service. They have few IT staff, so a service that saves hours is welcome."],
+  ],
+  closing: {
+    heading: "Get a hospital IT directors list sample built to your brief",
+    body: "Send the bed sizes, IT areas and states you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Need the hospitals before the people? Download the free [list of hospitals](/directories/list-of-hospitals). Selling to purchasing? See the [hospital procurement email list](/lists/hospital-procurement-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-it-beds",
+      kicker: "FROM OUR FREE LIST",
+      heading: "Hospitals by bed size and the IT title to ask for",
+      intro: "We counted the hospitals on our own free list. The number of beds is the best sign for the size of the IT team.",
+      columns: ["Beds", "Hospitals", "With emergency service", "IT title to ask for"],
+      rows: [
+        ["25 or fewer", "1,647", "1,458", "IT Manager or a shared director of the parent system"],
+        ["26 to 99", "1,189", "863", "IT Manager, Director of IT"],
+        ["100 to 199", "1,029", "817", "Director of IT, Clinical Applications Manager"],
+        ["200 to 399", "790", "698", "Directors for infrastructure and clinical systems"],
+        ["400 or more", "423", "398", "Directors for each area, with a security team"],
+      ],
+      close: [
+        "Source: our [list of hospitals](/directories/list-of-hospitals), 5,435 hospitals from the public data of the Centers for Medicare and Medicaid Services, December 2026. 357 hospitals have no bed number in the source, among them all veterans hospitals. The last column is our reading.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-it-team",
+      kicker: "THE TEAM BEHIND THE TITLE",
+      heading: "Who works in hospital IT?",
+      intro: "The director speaks for this team. The numbers show which jobs are common and which are rare.",
+      columns: ["IT job in hospitals", "People", "What it tells a seller"],
+      rows: [
+        ["Computer systems analysts", "27,950", "Most IT work is about clinical systems, not about cables"],
+        ["Computer user support specialists", "15,010", "Fewer support calls is a strong argument"],
+        ["Computer and information systems managers", "11,200", "Your list, with a median pay of $167,390"],
+        ["Network and computer systems administrators", "8,340", "Small network teams look for outside help"],
+        ["Information security analysts", "3,070", "Less than one for each hospital, so services sell better than tools"],
+      ],
+      close: [
+        "Source: [Bureau of Labor Statistics, hospitals by occupation](https://data.bls.gov/oes/#/industry/622000/2025), May 2025, read in December 2026. The last column is our reading. Source area: United States.",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "Hospital IT directors email list",
+    "Hospital IT directors, clinical application directors, infrastructure and security leads, researched to the buyer's brief by bed size, hospital type and state. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/hospital-it-directors-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/hospital-cio-email-list", "Hospital CIOs", "The IT leaders above the directors."],
+    ["/lists/hospitals-email-list", "Hospitals", "Leaders and buyers in every department."],
+    ["/lists/it-decision-makers-email-list", "IT decision makers", "IT buyers in every industry."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// CPO, chief product officer (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "cpo",
+  slug: "cpo-email-list",
+  plain: true,
+  meta: {
+    title: "CPO Email List: Chief Product Officers | Clean Rows",
+    description:
+      "A CPO email list of chief product officers built to your brief: CPOs, VPs and heads of product at software companies by staff size. 10,000 for $199.",
+    label: "CPO email list",
+    serviceName: "CPO email list",
+    audience: "B2B teams that sell to product leaders",
+  },
+  hero: {
+    title: "CPO email list",
+    accent: "chief product officers and heads of product",
+    intro:
+      "A CPO email list on this page means chief product officers: the people who decide what a software company builds next. The same three letters also stand for procurement, people and privacy, so say which one you need. Clean Rows researches product leaders by company size, product type and location. 10,000 contacts cost $199, paid once, with verified business emails.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "cpo_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["CP", "Chief Product Officer"],
+      ["VP", "VP of Product"],
+      ["HP", "Head of Product"],
+    ],
+    chips: ["Verified emails", "Product leaders only"],
+  },
+  sample: { heading: "Sample rows from a CPO email list", intro: "Real rows with emails and phone numbers masked. Every CPO email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every CPO contact list",
+    intro: "The title column shows the full title and never only CPO. All columns are in the [full CSV field specification](/whats-in-the-file).",
+    titleExample: "Chief Product Officer",
+    titleNote: "Every row, with the title written out so no other CPO slips in",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Chief product officer or VP of product: who holds the job?",
+    intro:
+      "Many software companies have no CPO. The person who does the job then has a title one step lower. A list that looks only for the three letters misses them.",
+    rows: [
+      ["Chief Product Officer", "Owns the product plan and sits with the CEO", "Companies with more than 200 staff"],
+      ["VP of Product, SVP Product", "The top product job in many mid sized firms", "Always"],
+      ["Head of Product", "The first product leader at a startup", "Companies with 20 to 200 staff"],
+      ["Chief Product and Technology Officer", "Leads product and engineering together", "You sell tools for both teams"],
+      ["Group Product Manager, Director of Product", "Leads one product line", "Your product is used by the team"],
+      ["Founder", "Does the job until the first hire", "Companies with fewer than 20 staff"],
+    ],
+    closing:
+      "If engineering decides, take the [CTO email list](/lists/cto-email-list). If you want the whole top team in one file, take the [C level executives email list](/lists/c-level-executives-email-list).",
+  },
+  count: {
+    heading: "How many chief product officers can you reach?",
+    p1: "There is no official count of this title. The number of software companies that are large enough gives you the frame and it stands in the table on this page. We research every CPO email list to your brief, so company size and product type decide the rest.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHAT THEY BUY",
+    heading: "What does a chief product officer spend money on?",
+    paragraphs: [
+      "The CPO pays for things that show what users want: research, analytics, feedback tools, prototypes and outside designers. The team picks the tool and the CPO approves the yearly contract.",
+      "The CPO also joins decisions about data, payments and partners that become part of the product. Here the CTO checks the technology and the CPO asks if customers will notice it.",
+      "Things that only save cost are hard to sell to this person. Talk to [finance leaders](/lists/vp-of-finance-email-list) about cost and to product leaders about growth, speed and users who stay.",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of a CPO list get wrong",
+    intro: "Most bad CPO campaigns go wrong before the first email is written.",
+    rows: [
+      ["The file mixes four different jobs", "Write the full title in the brief and leave out procurement, people and privacy by name"],
+      ["Only the title CPO is ordered", "Add VP of product and head of product. Smaller firms do not use the C title"],
+      ["Factories and retailers are in the list", "Limit the industry. A product leader at a food brand works on recipes and packs, not on software"],
+    ],
+    close: "Not sure if product leaders are your buyer at all? The [ICP brief builder](/tools/icp-brief-builder) helps you to check it with your last customers.",
+  },
+  filters: {
+    heading: "Product leader filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Meaning of CPO", "Chief product officer, with the other three left out"],
+      ["Level", "C level, VP, head or director"],
+      ["Product type", "Business software, consumer apps, finance, health or marketplaces"],
+      ["Company size", "Staff bands from startups to large groups"],
+      ["Company age", "New companies or established ones, where the founding year is public"],
+      ["Exclusions", "Customers, competitors and agencies"],
+    ],
+  },
+  built: {
+    heading: "How each CPO list is built",
+    steps: builtSteps(["Brief", "You send the product types, levels, company sizes, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "CPO email list pricing",
+    lead: "$199 for 10,000 product leaders and nothing after that. Smaller tests start at $25 for 1,000.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the CPO email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a CPO list",
+  },
+  prebuilt: {
+    heading: "Prebuilt CPO file or a list built to your brief",
+    intro: "On most sites you filter a database by the title CPO and export what comes back.",
+    rows: PREBUILT_ROWS,
+    close: "The export then holds product, people, procurement and privacy leaders side by side. You can sort them by hand or you can order a file where only one of them is allowed in. The page [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) shows what each way costs in a year.",
+  },
+  useCases: {
+    heading: "Who uses a CPO email list",
+    rows: [
+      ["Analytics and research tools", "Show product teams what users do. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Design and development agencies", "Offer extra hands for a launch. See [lead lists for agencies](/for/agencies)."],
+      ["Executive search firms", "Reach product leaders for a senior role. See [lead lists for recruitment agencies](/for/recruitment)."],
+      ["Event and podcast teams", "Find speakers and guests who run a product."],
+    ],
+    tipsHeading: "How to get replies from product leaders",
+    tips: [
+      "Use the product before you write and mention one thing you saw.",
+      "Ask about one decision, for example how they choose what to build next.",
+      "Leave out long feature lists. They write such lists themselves.",
+      "Send a working example instead of slides.",
+      "Watch for new releases. The weeks after a launch are good for research offers.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a CPO email list?", "A CPO email list is a file of chief product officers with names, exact titles, companies and verified business emails. Clean Rows adds VPs and heads of product, because many software companies use these titles for the same job. 10,000 contacts cost $199, paid once."],
+    ["Does CPO mean chief product officer or chief procurement officer?", "Both are in use. On this page CPO means chief product officer. For the head of buying use our purchasing directors list and write the full title in your brief."],
+    ["Which companies have a chief product officer?", "Mostly companies that sell software or a digital service. The title gets common once a firm has several product teams. Below that size look for a VP or head of product."],
+    ["Is a CPO higher than a CTO?", "No, both usually report to the CEO. The CPO decides what gets built and the CTO decides how. Some companies give both jobs to one person, called chief product and technology officer."],
+  ],
+  closing: {
+    heading: "Get a CPO list sample built to your brief",
+    body: "Send the product types, titles and company sizes you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Did you mean another CPO? For procurement see the [purchasing directors email list](/lists/purchasing-directors-email-list), for people see the [HR directors email list](/lists/hr-director-email-list) and for privacy see the [chief compliance officers email list](/lists/cco-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-cpo-meaning",
+      kicker: "FOUR JOBS, THREE LETTERS",
+      heading: "Which CPO do you need?",
+      intro: "Decide this before you order anything. The four jobs have different budgets and none of them forwards your email to the other.",
+      columns: ["CPO means", "What the person decides", "Where to order"],
+      rows: [
+        ["Chief Product Officer", "What the company builds and for whom", "This page"],
+        ["Chief Procurement Officer", "Which suppliers get a contract and at what price", "[Purchasing directors email list](/lists/purchasing-directors-email-list)"],
+        ["Chief People Officer", "Hiring, pay and benefits", "[HR directors email list](/lists/hr-director-email-list)"],
+        ["Chief Privacy Officer", "How personal data is used and protected", "[Chief compliance officers email list](/lists/cco-email-list)"],
+      ],
+      close: [
+        "For a new product you may need the first and the second at the same time: the product leader wants it and the procurement leader sets the terms. Order two files then, because the messages have nothing in common.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-cpo-size",
+      kicker: "WHERE CPOS WORK",
+      heading: "How many software companies are large enough for a CPO?",
+      intro: "Three official industry groups hold most software companies. We show only the sizes where a product leader is likely.",
+      columns: ["Industry group", "100 to 499 staff", "500 or more staff", "Whom to ask for"],
+      rows: [
+        ["Software publishers", "814", "464", "Chief product officer, VP of product"],
+        ["Data processing and hosting", "693", "615", "VP of product, head of platform"],
+        ["Custom programming", "1,150", "617", "Head of product, often next to a services team"],
+      ],
+      close: [
+        "Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), number of firms, released in December 2026. The three rows add up to 4,353 companies. The last column is our reading. Source area: United States.",
+        "There are 14,430 software publishers in total. So nine of ten have fewer than 100 people and mostly no CPO. Ask for founders and heads of product there.",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "CPO email list",
+    "Chief product officers, VPs of product and heads of product, researched to the buyer's brief by product type, company size and location. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/cpo-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/cto-email-list", "CTOs", "CTOs, VPs and heads of engineering."],
+    ["/lists/cdo-email-list", "CDOs", "Chief data and digital officers."],
+    ["/lists/c-level-executives-email-list", "C level executives", "The whole top team in one file."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Med spas (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "med-spas",
+  slug: "med-spas-email-list",
+  plain: true,
+  meta: {
+    title: "Med Spas Email List: Owners and Directors | Clean Rows",
+    description:
+      "A med spas email list built to your brief: owners, medical directors and spa managers by state, number of locations and services. 10,000 for $199.",
+    label: "Med spas email list",
+    serviceName: "Med spas email list",
+    audience: "B2B teams that sell to medical spas",
+  },
+  hero: {
+    title: "Med spas email list",
+    accent: "owners, medical directors and managers",
+    intro:
+      "A med spas email list is a file of medical spas and the people who run them: owners, medical directors and spa managers, with verified business emails and a phone number for the business. State law decides who may own a med spa, so the right contact in one state is the wrong one in the next. Clean Rows researches 10,000 contacts to your states and services for $199, paid once.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "med_spas_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["OW", "Med Spa Owner"],
+      ["MD", "Medical Director"],
+      ["SM", "Spa Manager"],
+    ],
+    chips: ["Verified emails", "Role by state"],
+  },
+  sample: { heading: "Sample rows from a med spas email list", intro: "Real rows with emails and phone numbers masked. Every med spas email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every med spa contact list",
+    intro: "A med spa often trades under a brand name, so the file holds the domain as well. See the [full CSV field specification](/whats-in-the-file).",
+    titleExample: "Owner and Nurse Practitioner",
+    titleNote: "Every row, with the license in the title where the person shows it",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who makes the decision in a med spa?",
+    intro:
+      "Three people can say yes and each of them looks at another part. The owner looks at income, the medical director at safety and the manager at the calendar.",
+    rows: [
+      ["Owner, Founder", "Signs for devices, rent and marketing", "Always"],
+      ["Medical Director", "The physician who answers for the treatments", "You sell injectables, devices or training"],
+      ["Nurse Practitioner, Physician Assistant", "Treats clients and owns the business in some states", "States that allow it"],
+      ["Spa Manager, Practice Manager", "Bookings, stock and staff", "You sell software, supplies or payment tools"],
+      ["Lead Injector, Aesthetic Nurse", "Chooses products and brings clients", "You sell courses or product samples"],
+      ["Regional Director, VP of Operations", "Looks after the locations of a brand", "Brands with several locations"],
+    ],
+    closing:
+      "Skin doctors with their own practice are on the [dermatologists email list](/lists/dermatologists-email-list). Surgeons who run a med spa next to the operating room are on the [plastic surgeons email list](/lists/plastic-surgeons-email-list).",
+  },
+  count: {
+    heading: "How many med spas can you reach?",
+    p1: "We found no official national count of med spas and we do not quote one that we cannot check. Some states now register them, others treat them as a normal medical practice. For your states we research every business that offers medical skin treatments, so the brief sets the size.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "SPA OR CLINIC",
+    heading: "What is the difference between a med spa and a day spa?",
+    paragraphs: [
+      "A med spa offers treatments that count as medicine, such as injections and strong lasers. A day spa offers massage, facials and nails. The [Medical Board of California](https://www.mbc.ca.gov/Download/Documents/medical-spas-business.pdf) puts it plainly: using prescription drugs or devices for looks is the practice of medicine.",
+      "This decides what you can sell. A device maker needs a business with a medical director. A towel or booking supplier can serve both kinds and should order both.",
+      "Texas shows why names do not help. Its licensing department says that a salon, a medical office or a med spa follows the same esthetic rules whatever it is called, while medical acts belong to the medical board ([Texas Department of Licensing and Regulation](https://www.tdlr.texas.gov/barbering-and-cosmetology/medical-spas.htm)).",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of a med spa list get wrong",
+    intro: "Each of them fills the file with people who cannot buy.",
+    rows: [
+      ["Day spas and nail salons are in the file", "Name the treatments you need, for example injectables, laser or body shaping"],
+      ["Only doctors are contacted", "Add owners and managers. The medical director may not be there every day"],
+      ["The same role is ordered in every state", "Read the table on this page and set the role for each state"],
+    ],
+    close: "For salons and beauty professionals without medical treatments use the [cosmetologists email list](/lists/cosmetologists-email-list).",
+  },
+  filters: {
+    heading: "Med spa filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Treatments", "Injectables, laser, skin tightening, body shaping or intravenous drips"],
+      ["Role", "Owner, medical director, manager or lead injector"],
+      ["Number of locations", "Single business, small group or brand"],
+      ["Owner's license", "Physician, nurse practitioner or other, where it is shown"],
+      ["Location", "States, metro areas or ZIP codes"],
+      ["Exclusions", "Customers, day spas, franchises or hospital groups"],
+    ],
+  },
+  built: {
+    heading: "How each med spas list is built",
+    steps: builtSteps(["Brief", "You send the treatments, roles, states, number of locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Med spas email list pricing",
+    lead: "10,000 contacts for $199. For one state a file of 1,000 contacts for $25 is the better start.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the med spas email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a med spas list",
+  },
+  prebuilt: {
+    heading: "Prebuilt med spa file or a list built to your brief",
+    intro: "Many med spa files come from map listings. They hold the name, the address and an info mailbox.",
+    rows: PREBUILT_ROWS,
+    close: "A map listing is fine for a postcard. For an email campaign you need the person behind the business. A list built to your brief starts with the business and adds the owner or director by name. Our article on [what a B2B lead list costs](/blog/b2b-lead-list-cost) helps you to compare the two prices.",
+  },
+  useCases: {
+    heading: "Who uses a med spas email list",
+    rows: [
+      ["Device and product makers", "Offer lasers, needles and skin care to the owner and the medical director."],
+      ["Booking and payment software", "Show the manager how to fill empty hours. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Marketing agencies", "Sell local ads, reviews and before and after pages. See [lead lists for agencies](/for/agencies)."],
+      ["Insurance, law and finance firms", "Help owners with cover, contracts and device loans."],
+    ],
+    tipsHeading: "How to get replies from med spas",
+    tips: [
+      "Mention one treatment from their price list in the first line.",
+      "Show the time until a device pays for itself.",
+      "Never promise medical results in an email. The medical director reads it too.",
+      "Write on Tuesday or Wednesday. Clients fill the end of the week.",
+      "Follow up by phone. The front desk knows who orders.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a med spas email list?", "A med spas email list is a file of medical spas with owners, medical directors or managers, their verified business emails and the phone number of the business. Clean Rows researches it by state, treatment and number of locations. 10,000 contacts cost $199, paid once."],
+    ["Can I filter the med spa list by state, metro or treatment?", "Yes. Send the states or metro areas and the treatments that matter to you. We leave out businesses that do not offer them, such as day spas."],
+    ["Who owns a med spa, a doctor or an investor?", "That depends on the state. In California a physician or a medical corporation with a majority of physician owners must own it. Other states only ask for a medical director, so there the owner can be a nurse or an investor."],
+    ["What should I write to a med spa?", "Write about their next clients or their next device and name one treatment. A general message about growth looks like every other agency email. Keep medical claims out of it."],
+  ],
+  closing: {
+    heading: "Get a med spas list sample built to your brief",
+    body: "Send the states, treatments and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to wellness businesses as well? See the [massage therapist email list](/lists/massage-therapist-email-list). Selling to every kind of medical practice? See the [clinics email list](/lists/clinics-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-ms-states",
+      kicker: "WHO MAY RUN IT",
+      heading: "Med spa rules in seven states and the contact they lead to",
+      intro: "Read the rule of your state first. It tells you whether the owner is a physician or if a physician only supervises.",
+      columns: ["State", "What the state asks for", "Whom to put in the brief"],
+      rows: [
+        ["California", "A physician owned practice or a medical corporation with a physician majority", "The physician owner, then the manager"],
+        ["Tennessee", "A medical director with an active practice in the state and a yearly registration for each location", "The owner and the medical director"],
+        ["Utah", "A physician or an advanced practice nurse on site before a business may advertise as a medical spa", "The nurse or physician on site"],
+        ["Rhode Island", "A license as a health care facility and a physician or nurse practitioner as medical director, under a law from 2025", "The medical director"],
+        ["Massachusetts", "A clinic license, unless the practice belongs fully to its own practitioners", "The clinic administrator or the owner"],
+        ["Connecticut", "A trained physician, physician assistant or advanced practice nurse who sees the client first", "The owner and this clinician"],
+        ["New Mexico", "Injections only by a physician, physician assistant or advanced practice nurse", "The injector and the owner"],
+      ],
+      close: [
+        "Sources: [Connecticut Office of Legislative Research, Medical Spas](https://www.cga.ct.gov/2025/rpt/pdf/2025-R-0159.pdf), September 2025, for the first six states and the [New Mexico Medical Board policy](https://www.nmmb.state.nm.us/wp-content/uploads/2024/06/NM-Medical-Spa-Policy-2025.pdf), revised in September 2025. The last column is our reading. This is a guide for your list and not legal advice, because the rules change.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-ms-pay",
+      kicker: "THE TEAM",
+      heading: "What do skin care specialists earn in a medical office?",
+      intro: "Pay is a good sign of the business you write to. Medical places pay more than beauty salons for the same job title.",
+      columns: ["Skincare specialists", "Figure", "What it tells a seller"],
+      rows: [
+        ["Jobs in 2025", "104,200", "A small group, so every contact counts"],
+        ["Growth until 2035", "9 percent", "Owners will keep hiring"],
+        ["Median pay an hour in personal care services", "$21.10", "Day spas and salons"],
+        ["Median pay an hour in physician offices", "$24.81", "The medical side pays about 18 percent more"],
+        ["Share who work for themselves", "29 percent", "Small businesses where one person decides"],
+      ],
+      close: [
+        "Source: [Bureau of Labor Statistics, skincare specialists](https://www.bls.gov/ooh/personal-care-and-service/skincare-specialists.htm), May 2025, read in December 2026. The difference in percent is our calculation and the last column our reading.",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "Med spas email list",
+    "Med spa owners, medical directors and spa managers, researched to the buyer's brief by state, treatment and number of locations. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/med-spas-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/dermatologists-email-list", "Dermatologists", "Skin doctors and practice owners."],
+    ["/lists/cosmetologists-email-list", "Cosmetologists", "Salon owners and beauty professionals."],
+    ["/lists/plastic-surgeons-email-list", "Plastic surgeons", "Surgeons and practice managers."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Chief legal officer (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "chief-legal-officer",
+  slug: "chief-legal-officer-email-list",
+  plain: true,
+  meta: {
+    title: "Chief Legal Officer Email List and General Counsel",
+    description:
+      "A chief legal officer email list built to your brief: CLOs, general counsel and heads of legal by company size and industry. 10,000 contacts for $199.",
+    label: "Chief legal officer email list",
+    serviceName: "Chief legal officer email list",
+    audience: "B2B teams that sell to legal departments",
+  },
+  hero: {
+    title: "Chief legal officer email list",
+    accent: "CLOs, general counsel and heads of legal",
+    intro:
+      "A chief legal officer email list is a file of the people who lead the legal department of a company, with exact titles, verified business emails and company details. Most of them are called general counsel and not CLO, so a good list holds both titles. Clean Rows researches it to your company size, industry and location. 10,000 contacts cost $199, paid once.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "chief_legal_officer_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["CL", "Chief Legal Officer"],
+      ["GC", "General Counsel"],
+      ["HL", "Head of Legal"],
+    ],
+    chips: ["Verified emails", "CLO and general counsel"],
+  },
+  sample: { heading: "Sample rows from a chief legal officer email list", intro: "Real rows with emails and phone numbers masked. Every chief legal officer email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every chief legal officer contact list",
+    intro: "In house lawyers often hold two titles and the file shows both. See the [full CSV field specification](/whats-in-the-file).",
+    titleExample: "General Counsel and Corporate Secretary",
+    titleNote: "Every row, written as the person uses it, with the second role",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Chief legal officer or general counsel: which title do you need?",
+    intro:
+      "The job is nearly the same. The word chief usually means a seat in the top team. General counsel is the older and more common name.",
+    rows: [
+      ["Chief Legal Officer, CLO", "Leads legal and reports to the CEO", "Large companies and groups"],
+      ["General Counsel", "The same job in most companies", "Always"],
+      ["Deputy or Associate General Counsel", "Leads one area, such as contracts or disputes", "You sell to the legal team and not to the top"],
+      ["Head of Legal, Legal Director", "The first lawyer in a growing company", "Companies with fewer than 500 staff"],
+      ["Head of Legal Operations", "Runs tools, outside firms and the legal budget", "You sell legal software or services"],
+      ["Corporate Secretary", "Board papers and shareholder meetings", "You sell board tools or filing services"],
+    ],
+    closing:
+      "Lawyers in private practice are another market. They are on the [law firms email list](/lists/law-firms-email-list). For the person who watches rules and audits see the [chief compliance officers email list](/lists/cco-email-list).",
+  },
+  count: {
+    heading: "How many chief legal officers can you reach?",
+    p1: "Company size sets the limit, because small firms use an outside lawyer. The table on this page shows how many companies stand in each size band. We research every chief legal officer email list to your brief and add general counsel and heads of legal unless you leave them out.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHAT THE CLO SIGNS",
+    heading: "What does a chief legal officer buy?",
+    paragraphs: [
+      "The first item is outside law firms. After that come contract software, research services, e discovery, entity management, insurance advice and training. The head of legal operations compares the offers and the CLO signs.",
+      "The CLO also has a voice in purchases of other teams. Data protection, new markets, artificial intelligence and large contracts pass this desk. If a deal is stuck in legal, this is the person who can end the wait.",
+      "In public companies the role has a duty of its own. Federal rules for lawyers name the chief legal officer as the person who has to look into reports about serious breaches of law ([17 CFR part 205](https://www.ecfr.gov/current/title-17/part-205)). Products for investigations and reporting lines fit here.",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of a CLO list get wrong",
+    intro: "Lawyers forgive less than other readers, so the file has to be right.",
+    rows: [
+      ["Only the title chief legal officer is ordered", "Add general counsel. It is still the most common title for the top lawyer"],
+      ["Law firm partners are mixed in", "Leave out law firms by industry. A partner sells legal work and the CLO buys it"],
+      ["CLO is read as chief learning officer", "Write the title in full. The same letters are used for the head of training"],
+    ],
+    close: "Before you write to lawyers, check your own emails. Our guide on [whether B2B cold email is legal](/blog/is-b2b-cold-email-legal) lists the rules by region.",
+  },
+  filters: {
+    heading: "Legal leader filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Title", "Chief legal officer, general counsel, head of legal or legal operations"],
+      ["Company size", "Staff bands from 100 up to 5,000 and more"],
+      ["Ownership", "Public, private, investor owned or nonprofit"],
+      ["Industry", "Any, with regulated sectors as a separate group"],
+      ["Location", "States, metro areas or head offices only"],
+      ["Exclusions", "Law firms, customers and companies with a conflict"],
+    ],
+  },
+  built: {
+    heading: "How each chief legal officer list is built",
+    steps: builtSteps(["Brief", "You send the titles, company sizes, industries, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Chief legal officer email list pricing",
+    lead: "One payment of $199 for 10,000 contacts. That is about two cents for each name.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the chief legal officer email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a legal leaders list",
+  },
+  prebuilt: {
+    heading: "Prebuilt legal file or a list built to your brief",
+    intro: "Legal contacts are often sold as one block: attorneys, judges, paralegals and general counsel together.",
+    rows: PREBUILT_ROWS,
+    close: "Such a block is large and mostly wrong for you, because few of the people in it buy for a company. A list built to your brief takes only lawyers inside companies of your size. You can check the idea with a [free sample](/free-sample) before you pay.",
+  },
+  useCases: {
+    heading: "Who uses a chief legal officer email list",
+    rows: [
+      ["Legal software companies", "Offer contract, matter or research tools. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Law firms", "Reach the people who choose outside counsel, within the advertising rules of their state."],
+      ["Consultants and expert services", "Help with investigations, privacy or a new market."],
+      ["Legal recruiters", "Fill in house roles. See [lead lists for recruitment agencies](/for/recruitment)."],
+    ],
+    tipsHeading: "How to get replies from chief legal officers",
+    tips: [
+      "Write like a letter: short, exact and without big words.",
+      "Give the source of every number.",
+      "Name the risk or the cost, not both.",
+      "Mention two or three companies of their size only if you may name them.",
+      "Offer the contract terms early. It is the first thing they read.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["Who belongs on a chief legal officer email list?", "The top lawyer inside a company belongs on it, whatever the title says. That means chief legal officers, general counsel and heads of legal. Clean Rows leaves out law firm partners unless you ask for them."],
+    ["Is a chief legal officer the same as a general counsel?", "Mostly yes. In a survey of 1,049 legal leaders in 2026 the title general counsel was used by 55 percent and chief legal officer by 34 percent (Association of Corporate Counsel). Where a company has both, the CLO stands above the general counsel."],
+    ["Who does the chief legal officer report to?", "To the CEO in most companies. The same survey puts it at 84 percent worldwide and at 87 percent in the United States. The others mostly report to the CFO."],
+    ["At what size does a company hire its own lawyer?", "There is no fixed line. Many firms use outside lawyers until contracts or rules take up a full working week. For a first list ask for companies with 500 staff or more and test smaller ones later."],
+  ],
+  closing: {
+    heading: "Get a chief legal officer list sample built to your brief",
+    body: "Send the titles, company sizes and industries you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the whole top team? See the [C level executives email list](/lists/c-level-executives-email-list). Selling to law firms? See the [law firms email list](/lists/law-firms-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-clo-size",
+      kicker: "TITLE BY COMPANY SIZE",
+      heading: "Which legal title fits which company size?",
+      intro: "The official count shows how many companies stand in each band. Choose the band first and the title follows.",
+      columns: ["Staff in the company", "Companies", "Title to ask for"],
+      rows: [
+        ["100 to 499", "95,531", "Head of legal or general counsel, often the only lawyer"],
+        ["500 to 999", "10,696", "General counsel with a small team"],
+        ["1,000 to 4,999", "8,659", "General counsel or chief legal officer, with a deputy"],
+        ["5,000 or more", "2,330", "Chief legal officer, several deputies and legal operations"],
+      ],
+      close: [
+        "Source: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), all industries, released in December 2026. We added the smaller size classes of the bureau. The last column is our reading. Source area: United States.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-clo-duties",
+      kicker: "MORE THAN LEGAL",
+      heading: "What else does the top lawyer look after?",
+      intro: "Many legal leaders run a second function. If your product belongs to one of them, the CLO may be the buyer and nobody else.",
+      columns: ["Function", "Share of legal leaders who oversee it", "What you could offer"],
+      rows: [
+        ["Compliance", "64 percent", "Training, policy and reporting tools"],
+        ["Ethics", "41 percent", "Hotlines and case handling"],
+        ["Privacy", "40 percent", "Data requests, consent and reviews"],
+        ["Risk", "35 percent", "Risk registers and insurance advice"],
+        ["Government affairs", "24 percent", "Monitoring of new laws"],
+        ["Human resources", "13 percent", "Employment law and investigations"],
+      ],
+      close: [
+        "Source: 2026 Chief Legal Officers Survey of the [Association of Corporate Counsel](https://www.acc.com/about/newsroom/news/changing-c-suite-clos-grow-strategic-leadership-ai-and-global-uncertainty) with 1,049 answers from 43 countries, figures as reported by the [Society for Corporate Governance](https://www.societycorpgov.org/blogs/randi-morrison/2026/02/25/chief-legal-officer-general-counsel-benchmarking). The last column is our reading.",
+        "Head offices of companies employ 24,980 lawyers with a median pay of $223,560 ([BLS, May 2025](https://data.bls.gov/oes/#/industry/551100/2025)). The number holds the whole team and not only its leader.",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "Chief legal officer email list",
+    "Chief legal officers, general counsel and heads of legal, researched to the buyer's brief by title, company size, industry and location. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/chief-legal-officer-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/law-firms-email-list", "Law firms", "Partners and managers at law firms."],
+    ["/lists/cco-email-list", "Chief compliance officers", "Compliance, risk and privacy leaders."],
+    ["/lists/c-level-executives-email-list", "C level executives", "The whole top team in one file."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Urgent care centers (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "urgent-care-centers",
+  slug: "urgent-care-centers-email-list",
+  plain: true,
+  meta: {
+    title: "Urgent Care Centers Email List by Owner | Clean Rows",
+    description:
+      "An urgent care centers email list built to your brief: owners, center managers and medical directors by owner type and number of sites. 10,000 for $199.",
+    label: "Urgent care centers email list",
+    serviceName: "Urgent care centers email list",
+    audience: "B2B teams that sell to urgent care operators",
+  },
+  hero: {
+    title: "Urgent care centers email list",
+    accent: "the operator behind the sign",
+    intro:
+      "An urgent care centers email list is a file of walk in centers and the people who run them, from the owner of one site to the operations team of a chain. The name on the door is often not the company that pays. That is why Clean Rows starts with the operator and then finds the manager and the medical director. 10,000 contacts cost $199, paid once, with verified business emails.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "urgent_care_centers_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["CM", "Center Manager"],
+      ["MD", "Medical Director"],
+      ["VO", "VP of Operations"],
+    ],
+    chips: ["Verified emails", "Owner type on request"],
+  },
+  sample: { heading: "Sample rows from an urgent care centers email list", intro: "Real rows with emails and phone numbers masked. Every urgent care centers email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every urgent care contact list",
+    intro: "Ask for the operator name if you sell to chains, so you can group the sites. Formats are in the [full CSV field specification](/whats-in-the-file).",
+    titleExample: "Regional Operations Manager, Urgent Care",
+    titleNote: "Every row, matched to the owner type in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who buys for an urgent care center?",
+    intro:
+      "In a single center you find everybody in one hallway. In a chain the center manager may order gloves and nothing else.",
+    rows: [
+      ["Owner, Founding Physician", "Runs one center or a few of them", "Independent centers"],
+      ["Center Manager, Clinic Manager", "Staff, stock and waiting times at one site", "You sell something used every day"],
+      ["Medical Director", "Tests, protocols and clinical quality", "You sell tests, devices or clinical software"],
+      ["Regional Manager", "Looks after five to fifteen sites", "Chains"],
+      ["VP of Operations, COO", "New sites, systems and contracts", "You want one contract for all sites"],
+      ["Director of Ambulatory Services", "Runs the centers of a hospital", "Centers with a hospital name"],
+    ],
+    closing:
+      "Family doctors, specialists and other walk in practices are on the wider [clinics email list](/lists/clinics-email-list).",
+  },
+  count: {
+    heading: "How many urgent care centers are there?",
+    p1: "It depends on who counts. The Urgent Care Association counted 14,075 centers in 2022, up from 9,553 in 2017, as quoted in a report of the Maryland Health Care Commission. The same report warns that payers and states define the term in different ways. So tell us which kind of center you mean and we research those.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHAT COUNTS",
+    heading: "What is an urgent care center and what is not?",
+    paragraphs: [
+      "Medicare has its own code for it. An urgent care facility treats people without an appointment who need attention now. It is a separate place and not an emergency room, an office or a normal clinic ([CMS place of service code 20](https://www.cms.gov/medicare/coding-billing/place-of-service-codes/code-sets)).",
+      "A small clinic inside a store has another code, number 17. It offers prevention and simple care and is run by the store or its partner. An emergency room that stands alone is again something else, with other equipment and other prices.",
+      "These lines matter for your list. X ray equipment sells to the first group, not to the second. If you want surgery instead of walk in care, see the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list).",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of an urgent care list get wrong",
+    intro: "Most lists count doors. You need the people behind them.",
+    rows: [
+      ["Every site gets the same email", "Ask for one contact for each operator and a second file with center managers"],
+      ["Store clinics are counted as urgent care", "Leave them out by name. They buy through the head office of the store"],
+      ["Hospital owned centers are missing or mixed in", "Decide first. Their contracts go through the purchasing team of the hospital"],
+    ],
+    close: "For centers that belong to a hospital the buyer is often on the [hospital procurement email list](/lists/hospital-procurement-email-list).",
+  },
+  filters: {
+    heading: "Urgent care filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Owner type", "Physician owned, chain, hospital owned or joint venture"],
+      ["Number of sites", "One, two to ten or more than ten"],
+      ["Role", "Owner, center manager, medical director or operations"],
+      ["Services", "X ray, lab tests, occupational health or children only"],
+      ["Location", "States, metro areas or a radius around a city"],
+      ["Exclusions", "Customers, store clinics and emergency rooms"],
+    ],
+  },
+  built: {
+    heading: "How each urgent care centers list is built",
+    steps: builtSteps(["Brief", "You send the owner types, number of sites, roles, states and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Urgent care centers email list pricing",
+    lead: "10,000 contacts are $199. If you want only operators and not every site, 1,000 contacts for $25 may be enough.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the urgent care centers email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order an urgent care list",
+  },
+  prebuilt: {
+    heading: "Prebuilt urgent care file or a list built to your brief",
+    intro: "Files of urgent care centers are usually lists of addresses with one phone number for each site.",
+    rows: PREBUILT_ROWS,
+    close: "An address file cannot tell you that thirty of its rows belong to one company. You then call the same operator thirty times. A list built to your brief can hold one decision maker for each operator. For the cost of each way see [B2B data subscription or pay per list](/compare/b2b-data-subscriptions).",
+  },
+  useCases: {
+    heading: "Who uses an urgent care centers email list",
+    rows: [
+      ["Test and device suppliers", "Sell quick tests, X ray and supplies to centers that treat walk in patients."],
+      ["Health software companies", "Show check in, billing or record tools. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Medical staffing firms", "Fill evening and weekend shifts. See [lead lists for recruitment agencies](/for/recruitment)."],
+      ["Property and building firms", "Find operators who open new sites."],
+    ],
+    tipsHeading: "How to get replies from urgent care centers",
+    tips: [
+      "Talk about minutes: waiting, check in and time in the room.",
+      "Avoid Monday morning and the flu season.",
+      "Name the number of sites when you write to a chain.",
+      "Offer a test in one center for four weeks.",
+      "Ask the center manager who decides. It is an easy question and gets an answer.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is an urgent care centers email list?", "An urgent care centers email list is a file of walk in medical centers with the people who own or manage them, their titles and verified business emails. Clean Rows builds it by owner type, number of sites and state. 10,000 contacts cost $199, paid once."],
+    ["How many urgent care centers are there?", "The Urgent Care Association counted 14,075 centers in 2022. The figure is quoted in a 2024 report of the Maryland Health Care Commission, which adds that definitions differ between states. A brief with a clear definition gives you a cleaner file."],
+    ["Can you reach the operator behind multiple centers?", "Yes. Ask for one contact for each operator with a title such as VP of Operations or COO. You can add the center managers as a second group for the daily contact."],
+    ["Are urgent care centers owned by hospitals?", "Many are. The Maryland report quotes the industry association with 53 percent for hospitals and health systems in 2022, up from 25 percent in 2008. Ask for the owner type in your brief, because hospital centers buy in another way."],
+  ],
+  closing: {
+    heading: "Get an urgent care centers list sample built to your brief",
+    body: "Send the owner types, roles and states you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to every walk in practice? See the [clinics email list](/lists/clinics-email-list). Selling to the front office? See the [medical office managers email list](/lists/medical-office-managers-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-uc-owner",
+      kicker: "ONE STATE AS AN EXAMPLE",
+      heading: "Who owns urgent care centers? A look at Maryland",
+      intro: "Few states publish the owners. Maryland asked its operators with several sites in 2023 and shows how the market is split.",
+      columns: ["Owner", "Sites in Maryland", "Who decides"],
+      rows: [
+        ["Health system", "78", "Director of ambulatory services and hospital purchasing"],
+        ["Company that works together with a health system", "41", "Operations team of the partner, with hospital rules"],
+        ["Independent operator", "79", "Owner, COO or VP of operations"],
+      ],
+      close: [
+        "Source: [Maryland Health Care Commission, health IT among urgent care centers](https://mhcc.maryland.gov/sites/default/files/reports/hit_ucc_rpt.pdf), survey from July to August 2023. It covers 198 sites of 20 operators. The independent group includes 36 clinics inside stores of one pharmacy chain. The last column is our reading.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-uc-type",
+      kicker: "FOUR PLACES, FOUR CODES",
+      heading: "Urgent care, store clinic, office or emergency room?",
+      intro: "The billing code of a place is the cleanest way to say what you want in the file.",
+      columns: ["Place", "Medicare code", "Put it in the file when"],
+      rows: [
+        ["Urgent care facility", "20", "Always"],
+        ["Walk in retail health clinic", "17", "You sell simple tests or vaccines"],
+        ["Office", "11", "The practice also takes walk in patients"],
+        ["Emergency room of a hospital", "23", "You sell equipment for serious cases"],
+      ],
+      close: [
+        "Source: [Centers for Medicare and Medicaid Services, place of service codes](https://www.cms.gov/medicare/coding-billing/place-of-service-codes/code-sets), read in December 2026. The last column is our reading.",
+        "The demand is broad. In 2019 29.2 percent of adults had been to an urgent care center or a store clinic at least once in the past year ([National Center for Health Statistics](https://www.cdc.gov/nchs/products/databriefs/db409.htm)).",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "Urgent care centers email list",
+    "Urgent care center owners, center managers, medical directors and operations leaders, researched to the buyer's brief by owner type, number of sites and state. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/urgent-care-centers-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/clinics-email-list", "Clinics", "Walk in practices and specialty clinics."],
+    ["/lists/ambulatory-surgery-centers-email-list", "Ambulatory surgery centers", "Administrators and owners."],
+    ["/lists/medical-office-managers-email-list", "Medical office managers", "The people who run the front office."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Infection control directors (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "infection-control-directors",
+  slug: "infection-control-directors-email-list",
+  plain: true,
+  meta: {
+    title: "Infection Control Directors Email List | Clean Rows",
+    description:
+      "An infection control directors email list built to your brief: directors and infection preventionists at hospitals and nursing homes. 10,000 for $199.",
+    label: "Infection control directors email list",
+    serviceName: "Infection control directors email list",
+    audience: "B2B teams that sell infection prevention products and services",
+  },
+  hero: {
+    title: "Infection control directors email list",
+    accent: "and the infection preventionists beside them",
+    intro:
+      "An infection control directors email list is a file of the people who lead infection prevention in hospitals, nursing homes and surgery centers, with exact titles, verified business emails and facility details. Federal rules name this job in some buildings and only ask for a program in others. The rules therefore tell you where a contact exists. Clean Rows researches 10,000 contacts for $199, paid once.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "infection_control_directors_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["IC", "Director of Infection Control"],
+      ["IP", "Infection Preventionist"],
+      ["EP", "Hospital Epidemiologist"],
+    ],
+    chips: ["Verified emails", "Facility type on file"],
+  },
+  sample: { heading: "Sample rows from an infection control directors email list", intro: "Real rows with emails and phone numbers masked. Every infection control directors email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every infection control contact list",
+    intro: "In nursing homes this person often has a second job, which the title column shows. See the [full CSV field specification](/whats-in-the-file).",
+    titleExample: "Director of Infection Prevention and Control",
+    titleNote: "Every row, with the second role where one person holds two",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Infection control director or infection preventionist?",
+    intro:
+      "The older word is control and the newer one is prevention. Both are in use. The director leads a team and the preventionist does the work in one building.",
+    rows: [
+      ["Director of Infection Prevention and Control", "Leads the program of a hospital or system", "Always"],
+      ["Infection Preventionist", "Tracks cases, trains staff and checks rooms", "Always, it is the title in the federal rules"],
+      ["Hospital Epidemiologist", "A physician who advises the program", "You sell tests, medicine or studies"],
+      ["Assistant Director of Nursing, Infection Preventionist", "Holds both jobs in a nursing home", "You sell to nursing homes"],
+      ["Director of Environmental Services", "Leads the cleaning team", "You sell cleaning or disinfection products"],
+      ["Director of Quality", "Reports infections and safety figures", "You sell software or reporting"],
+    ],
+    closing:
+      "For the nursing leaders who sign beside this person see the [director of nursing email list](/lists/director-of-nursing-email-list) and the [chief nursing officer email list](/lists/chief-nursing-officer-email-list).",
+  },
+  count: {
+    heading: "How many infection control directors can you reach?",
+    p1: "The rules give a good estimate. Hospitals and nursing homes must name a person, which is 5,435 and 14,681 facilities on our free lists. In a hospital group one director can lead several buildings. Surgery centers add more contacts, mostly nurses who hold the job next to another one.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHAT THEY CHOOSE",
+    heading: "What does an infection control director decide?",
+    paragraphs: [
+      "This person rarely owns a large budget. The power lies in the word no. A disinfectant, a catheter dressing or a cleaning robot does not enter the building without this review.",
+      "So the first goal is a review and not an order. Send the evidence, the contact time and the materials that the product may damage. The buyer in [hospital procurement](/lists/hospital-procurement-email-list) comes afterwards.",
+      "In a nursing home the way is shorter. The preventionist, the director of nursing and the administrator sit in the same corridor and meet in the same quality committee.",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of an infection control list get wrong",
+    intro: "The group is small. A few wrong rules cost you a large part of it.",
+    rows: [
+      ["Only the word director is searched", "Add infection preventionist. In many buildings nobody has the title director"],
+      ["Dialysis and home health are expected to have the same job", "Use the table on this page. There the medical director or clinical manager carries the topic"],
+      ["Cleaning managers are left out", "Add environmental services if your product is used by the cleaning team"],
+    ],
+    close: "To see the buildings first, download our free lists of [hospitals](/directories/list-of-hospitals), [nursing homes](/directories/list-of-nursing-homes) or [surgery centers](/directories/list-of-ambulatory-surgery-centers).",
+  },
+  filters: {
+    heading: "Infection control filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Facility type", "Hospitals, nursing homes, surgery centers or health systems"],
+      ["Title", "Director, preventionist, epidemiologist or quality leader"],
+      ["Size", "Hospital beds or nursing home beds"],
+      ["Second role", "With or without people who also lead nursing or training"],
+      ["Location", "States, metro areas or systems by name"],
+      ["Exclusions", "Customers, open trials and facilities under contract"],
+    ],
+  },
+  built: {
+    heading: "How each infection control directors list is built",
+    steps: builtSteps(["Brief", "You send the facility types, titles, bed sizes, states and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Infection control directors email list pricing",
+    lead: "$199 pays for 10,000 contacts. For hospitals only, start with 1,000 contacts for $25 and see how the title mix looks.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the infection control directors email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order an infection control list",
+  },
+  prebuilt: {
+    heading: "Prebuilt infection control file or a list built to your brief",
+    intro: "Large healthcare files mark this group with one title code, mostly under nursing or quality.",
+    rows: PREBUILT_ROWS,
+    close: "One code cannot show who really holds the job in a nursing home. A list built to your brief looks at the facility and finds the person who carries the role, even if the first title is another one. Ask any seller how old the rows are. Our article on [B2B data decay](/blog/b2b-data-decay) explains why this matters.",
+  },
+  useCases: {
+    heading: "Who uses an infection control directors email list",
+    rows: [
+      ["Disinfection and hygiene brands", "Ask for a product review before the next contract round."],
+      ["Test and lab companies", "Offer faster results for outbreaks. Labs are on the [lab directors email list](/lists/lab-directors-email-list)."],
+      ["Surveillance software companies", "Show how to report cases with less typing. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Training firms and consultants", "Teach staff before an inspection."],
+    ],
+    tipsHeading: "How to get replies from infection control directors",
+    tips: [
+      "Put the study or the test standard in the first email.",
+      "Name the germ or the infection type, not only clean and safe.",
+      "Ask for a review date. Many committees meet once a month.",
+      "Do not use fear. They work with facts all day.",
+      "Wait with your email while a winter outbreak keeps the wards busy.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is an infection control directors email list?", "An infection control directors email list is a file of the people who lead infection prevention in healthcare facilities, with names, exact titles, facility and verified business emails. Clean Rows builds it by facility type, title and state. 10,000 contacts cost $199, paid once."],
+    ["Does every hospital have an infection control director?", "Every hospital that takes Medicare must appoint at least one qualified infection preventionist (42 CFR 482.42). The title differs. Small hospitals often give the job to a nurse who also works in quality or employee health."],
+    ["Do nursing homes have an infection preventionist?", "Yes. The rule asks for a trained person who works at least part time in the building and sits on the quality committee (42 CFR 483.80). In small homes it is often a nurse with a second role."],
+    ["Is infection control the same as infection prevention?", "In job titles, yes. Prevention is the newer word and many hospitals use both in one title. Order both. With one word you miss a part of the group."],
+  ],
+  closing: {
+    heading: "Get an infection control directors list sample built to your brief",
+    body: "Send the facility types, titles and states you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to all heads of departments in hospitals? See the [hospital department chiefs email list](/lists/hospital-department-chiefs-email-list). Selling to surgery centers? See the [ambulatory surgery centers email list](/lists/ambulatory-surgery-centers-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-ic-rules",
+      kicker: "WHO MUST NAME A PERSON",
+      heading: "Which facilities must have an infection control lead?",
+      intro: "Federal rules are different for each type of facility. The table shows the rule, the number of facilities on our free lists and the person to ask for.",
+      columns: ["Facility", "On our free list", "What the rule asks for", "Whom to put in the brief"],
+      rows: [
+        ["Hospitals", "5,435", "One or more infection preventionists, appointed by the governing body ([42 CFR 482.42](https://www.ecfr.gov/current/title-42/section-482.42))", "Director of infection prevention, infection preventionist"],
+        ["Nursing homes", "14,681", "A trained preventionist who works at least part time in the building ([42 CFR 483.80](https://www.ecfr.gov/current/title-42/section-483.80))", "Infection preventionist, assistant director of nursing"],
+        ["Surgery centers", "6,665", "A program led by a qualified professional ([42 CFR 416.51](https://www.ecfr.gov/current/title-42/section-416.51))", "Clinical director, infection control nurse"],
+        ["Dialysis centers", "7,471", "Staff report problems to the medical director ([42 CFR 494.30](https://www.ecfr.gov/current/title-42/section-494.30))", "Medical director, clinic manager"],
+        ["Home health agencies", "12,409", "A program for the whole agency, no named job ([42 CFR 484.70](https://www.ecfr.gov/current/title-42/section-484.70))", "Clinical manager"],
+        ["Hospices", "6,470", "A program for the whole agency, no named job ([42 CFR 418.60](https://www.ecfr.gov/current/title-42/section-418.60))", "Clinical director"],
+      ],
+      close: [
+        "Sources: the Electronic Code of Federal Regulations, read in December 2026. The counts are from our [free directories](/directories), which use public data of the Centers for Medicare and Medicaid Services from December 2026. The rules apply to facilities that take part in Medicare or Medicaid. The last column is our reading.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-ic-work",
+      kicker: "HOSPITAL OR NURSING HOME",
+      heading: "Same title, two different working weeks",
+      intro: "Both read the same guidelines. Their days have little in common, so write two emails.",
+      columns: ["Question", "In a hospital", "In a nursing home"],
+      rows: [
+        ["Who appoints the person?", "The governing body, after advice from doctors and nursing leaders", "The home itself"],
+        ["Is it a full time job?", "Often a team in large hospitals", "At least part time, often next to nursing"],
+        ["Which committee decides?", "Infection control and product review", "Quality committee, where the preventionist is a member"],
+        ["What helps in the first email?", "A study and the test standard", "A checklist for staff and a price for one building"],
+      ],
+      close: [
+        "The first three rows follow 42 CFR 482.42 and 42 CFR 483.80, with our reading of daily practice. Hospitals also employ 1,220 epidemiologists ([BLS, May 2025](https://data.bls.gov/oes/#/industry/622000/2025)), a small group that you can order as an extra.",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "Infection control directors email list",
+    "Infection control directors, infection preventionists and hospital epidemiologists, researched to the buyer's brief by facility type, title, size and state. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/infection-control-directors-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/hospital-department-chiefs-email-list", "Hospital department chiefs", "Chiefs and directors by department."],
+    ["/lists/nurses-email-list", "Nurses", "Nurses by unit, title and state."],
+    ["/lists/lab-directors-email-list", "Lab directors", "Directors of clinical labs."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Chief investment officer (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "chief-investment-officer",
+  slug: "chief-investment-officer-email-list",
+  plain: true,
+  meta: {
+    title: "Chief Investment Officer Email List | Clean Rows",
+    description:
+      "A chief investment officer email list built to your brief: CIOs at advisers, pension plans, insurers and endowments by assets. 10,000 contacts for $199.",
+    label: "Chief investment officer email list",
+    serviceName: "Chief investment officer email list",
+    audience: "B2B teams that sell to institutional investors and asset managers",
+  },
+  hero: {
+    title: "Chief investment officer email list",
+    accent: "the CIO who manages money, not computers",
+    intro:
+      "A chief investment officer email list is a file of the people who decide how a pension plan, an adviser, an insurer or an endowment invests its money. The short form CIO also means chief information officer, so an unchecked list mixes in technology leaders. Clean Rows researches the investment side only, by type of institution and assets. 10,000 contacts cost $199, paid once.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "chief_investment_officer_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["CI", "Chief Investment Officer"],
+      ["DI", "Director of Investments"],
+      ["HI", "Head of Investments"],
+    ],
+    chips: ["Verified emails", "Investment CIOs only"],
+  },
+  sample: { heading: "Sample rows from a chief investment officer email list", intro: "Real rows with emails and phone numbers masked. Every chief investment officer email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every chief investment officer contact list",
+    intro: "The industry column separates advisers, insurers, funds and nonprofits. The [full CSV field specification](/whats-in-the-file) has the details.",
+    titleExample: "Deputy Chief Investment Officer",
+    titleNote: "Every row, with chief information officers removed",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Which titles do the job of a chief investment officer?",
+    intro:
+      "A large pension fund has a chief investment officer with a team. A foundation may have one director of investments. A small company plan has a committee and no CIO at all.",
+    rows: [
+      ["Chief Investment Officer", "Owns the investment plan and picks managers", "Always"],
+      ["Deputy Chief Investment Officer", "Runs part of the portfolio and prepares decisions", "Large funds"],
+      ["Director of Investments, Head of Investments", "The same job at foundations and smaller funds", "Always"],
+      ["Portfolio Manager", "Chooses single positions inside the plan", "You sell data, research or trading tools"],
+      ["Treasurer, VP Treasury", "Looks after the pension plan of a company", "You sell to company plans"],
+      ["Managing Director, External Managers", "Selects outside funds", "You raise money for a fund"],
+    ],
+    closing:
+      "For private equity, venture capital and family offices see the [investor email list](/lists/investor-email-list). If you did want the technology leader, take the [CIO email list](/lists/cio-email-list).",
+  },
+  count: {
+    heading: "How many chief investment officers can you reach?",
+    p1: "It is a small group with a lot of money. The tables on this page show how many institutions exist and how few of them are large. We research every chief investment officer email list to your brief. The type of institution and the size of its assets decide how many names fit.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHO DECIDES WITH THEM",
+    heading: "Does the chief investment officer decide alone?",
+    paragraphs: [
+      "Rarely. In a pension plan a board or a committee approves new managers. The chief investment officer proposes them and a consultant writes an opinion. Plan for three readers and for months, not weeks.",
+      "At an investment adviser the way is shorter. The CIO sets the models for all clients and can add a fund, a data feed or a research service without a board.",
+      "The answer also depends on the money. Research and software come from the running budget. A new fund manager is paid from the assets and needs the full process. Say in the first email which of the two you are.",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of a CIO list get wrong",
+    intro: "The first mistake is so common that we check every row for it.",
+    rows: [
+      ["Chief information officers are in the file", "Write chief investment officer in full and ask for technology titles to be left out"],
+      ["All institutions get the same offer", "Split advisers from pension plans, insurers and endowments. Their rules and their pace differ"],
+      ["Small plans are treated like large ones", "Set a floor for assets. Below it a committee and an adviser decide, not a CIO"],
+    ],
+    close: "If you market a fund, ask your lawyer about the rules for contacting investors before you send anything. This page is about finding the right person and not about legal advice.",
+  },
+  filters: {
+    heading: "Investment filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Type of institution", "Advisers, public or company pension plans, insurers, endowments, foundations or family offices"],
+      ["Assets", "A floor or a band, where the institution publishes it"],
+      ["Title", "Chief, deputy, director or head of investments"],
+      ["Focus", "Shares, bonds, property, private markets or all"],
+      ["Location", "States, metro areas or financial centers"],
+      ["Exclusions", "Technology leaders, customers and existing investors"],
+    ],
+  },
+  built: {
+    heading: "How each chief investment officer list is built",
+    steps: builtSteps(["Brief", "You send the types of institution, asset size, titles, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Chief investment officer email list pricing",
+    lead: "1,000 contacts cost $25 and 10,000 cost $199. For this group the smaller file is often the right one.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the chief investment officer email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order an investment officers list",
+  },
+  prebuilt: {
+    heading: "Prebuilt investor file or a list built to your brief",
+    intro: "Investor databases are deep and expensive. They show mandates, returns and meetings for a yearly fee.",
+    rows: PREBUILT_ROWS,
+    close: "If you raise a fund you may need that depth. If you sell software, research, events or services you need the name, the title and an email that works. For this a list built to your brief is enough. See what a lead costs in each model in our article on [cost per lead](/blog/cost-per-lead-b2b).",
+  },
+  useCases: {
+    heading: "Who uses a chief investment officer email list",
+    rows: [
+      ["Research and data providers", "Offer a trial to the person who feels the gap."],
+      ["Investment software companies", "Show risk, reporting or portfolio tools. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Conference teams", "Invite speakers and guests from pension plans and endowments."],
+      ["Executive search firms", "Fill senior investment jobs. See [lead lists for recruitment agencies](/for/recruitment)."],
+    ],
+    tipsHeading: "How to get replies from chief investment officers",
+    tips: [
+      "Say in one line what you are: fund, data, software or service.",
+      "Use a figure from their own annual report.",
+      "Leave out forecasts and promised returns.",
+      "Write after a quarter has closed and the reports are done.",
+      "Offer a paper of two pages. A call comes later.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["Who belongs on a chief investment officer email list?", "People who decide on the investments of an institution belong on it: chief investment officers, their deputies and directors of investments. They work at advisers, pension plans, insurers, endowments and foundations. Technology leaders with the same three letters do not belong on it."],
+    ["What is the difference between a chief investment officer and a chief information officer?", "The chief investment officer manages money and the chief information officer manages computer systems. Both are shortened to CIO. Write the full title in every brief. Otherwise you pay for the wrong half."],
+    ["Does a pension plan always have a chief investment officer?", "No. Of 870,810 private retirement plans only 776 hold 2.5 billion dollars or more (Department of Labor, plan year 2024). Smaller plans usually work with a committee and an outside adviser. Ask for a minimum size."],
+    ["Can I filter by assets under management?", "Yes, for institutions that publish the figure. Registered advisers report it to the SEC and large pension plans print it in their annual report. For others we use the type and the number of staff."],
+  ],
+  closing: {
+    heading: "Get a chief investment officer list sample built to your brief",
+    body: "Send the types of institution, asset size and titles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the whole finance sector? See the [financial services email list](/lists/financial-services-email-list). Selling to the finance chief of a company? See the [CFO email list](/lists/cfo-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-inv-plans",
+      kicker: "PENSION PLANS BY SIZE",
+      heading: "How many retirement plans are large enough for a chief investment officer?",
+      intro: "These are private retirement plans of companies. The first column is the money in the plan, the third one shows classic pensions with a promised benefit.",
+      columns: ["Assets in the plan", "Plans", "Classic pensions", "Who decides on investments"],
+      rows: [
+        ["$100 to $249.9 million", "5,930", "959", "A committee with an outside adviser"],
+        ["$250 to $499.9 million", "2,533", "496", "The treasurer and a committee"],
+        ["$500 to $999.9 million", "1,617", "374", "The treasurer or a director of investments"],
+        ["$1 to $2.49 billion", "1,173", "290", "A director of investments or a CIO"],
+        ["$2.5 billion or more", "776", "235", "A chief investment officer with a team"],
+      ],
+      close: [
+        "Source: [Department of Labor, Private Pension Plan Bulletin](https://www.dol.gov/sites/dolgov/files/ebsa/researchers/statistics/retirement-bulletins/private-pension-plan-bulletins-abstract-2024.pdf), plan year 2024, table B2. We added the three groups between 100 and 249.9 million. The last column is our reading. Public pension funds, endowments and insurers are not in this table.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-inv-types",
+      kicker: "WHERE THEY WORK",
+      heading: "Which institutions employ chief investment officers?",
+      intro: "Pick one or two rows. A message that fits all of them fits none.",
+      columns: ["Institution", "Official count", "What the CIO buys"],
+      rows: [
+        ["Investment advisers that report to the SEC", "22,932 in 2025, with firms that report under an exemption", "Research, data, portfolio and trading software"],
+        ["Portfolio management companies", "23,314 companies, 326 of them with 500 or more staff", "Models, risk tools and compliance help"],
+        ["Insurance carriers", "6,074 companies, 411 of them with 500 or more staff", "Bond research, reporting and outside managers"],
+        ["Private nonprofit colleges", "1,681 on our free list", "Outside managers and reporting for the endowment"],
+      ],
+      close: [
+        "Sources: [SEC, Investment Adviser Statistics](https://www.sec.gov/data-research/statistics-data-visualizations/investment-adviser-statistics), report of August 2026, [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) and our [list of colleges and universities](/directories/list-of-colleges-and-universities). Not each of them has a CIO. The last column is our reading.",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "Chief investment officer email list",
+    "Chief investment officers, deputies and directors of investments at advisers, pension plans, insurers, endowments and foundations, researched to the buyer's brief by type and assets. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/chief-investment-officer-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/investor-email-list", "Investors", "Funds, family offices and angels."],
+    ["/lists/financial-services-email-list", "Financial services", "Leaders at banks, advisers and insurers."],
+    ["/lists/cfo-email-list", "CFOs", "Finance chiefs by company size."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Hospital HR directors (Build 17, part A)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "hospital-hr-directors",
+  slug: "hospital-hr-directors-email-list",
+  plain: true,
+  meta: {
+    title: "Hospital HR Directors Email List by Owner | Clean Rows",
+    description:
+      "A hospital HR directors email list built to your brief: CHROs, HR directors and benefits leads by bed size, owner and state. 10,000 contacts for $199.",
+    label: "Hospital HR directors email list",
+    serviceName: "Hospital HR directors email list",
+    audience: "B2B teams that sell HR services, benefits and software to hospitals",
+  },
+  hero: {
+    title: "Hospital HR directors email list",
+    accent: "the people who hire, pay and keep the staff",
+    intro:
+      "A hospital HR directors email list is a file of the people who lead hiring, pay, benefits and employee relations in hospitals, with exact titles, verified business emails and hospital details. The owner of the hospital changes the job: a county hospital buys in another way than a private group. Clean Rows researches the list to owner, bed size and state. 10,000 contacts cost $199, paid once.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "hospital_hr_directors_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [
+      ["HR", "Director of Human Resources"],
+      ["CH", "Chief Human Resources Officer"],
+      ["BM", "Benefits Manager"],
+    ],
+    chips: ["Verified emails", "Owner type as a filter"],
+  },
+  sample: { heading: "Sample rows from a hospital HR directors email list", intro: "Real rows with emails and phone numbers masked. Every hospital HR directors email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every hospital HR director contact list",
+    intro: "The company column shows the hospital or its parent system, as you prefer. See the [full CSV field specification](/whats-in-the-file).",
+    titleExample: "Director of Human Resources, Regional Medical Center",
+    titleNote: "Every row, matched to the HR area in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who does what in the HR department of a hospital?",
+    intro:
+      "Hospital HR is large and split into desks. The director answers for all of them. In a small hospital the same person also runs payroll and training.",
+    rows: [
+      ["Chief Human Resources Officer, VP of HR", "Leads HR for a system or a large hospital", "You sell one contract for many sites"],
+      ["Director of Human Resources", "Runs HR in one hospital", "Always"],
+      ["HR Business Partner, HR Manager", "Helps the managers of single departments", "You sell training or coaching"],
+      ["Benefits Manager, Total Rewards Manager", "Health plans, pensions and pay bands", "You sell benefits, insurance or pay data"],
+      ["Director of Talent Acquisition", "Leads recruiting", "You sell job ads or recruiting tools"],
+      ["Director of Employee Health", "Staff health checks and injuries", "You sell tests, vaccines or safety"],
+    ],
+    closing:
+      "HR leaders outside hospitals are on the [HR directors email list](/lists/hr-director-email-list). Recruiters in healthcare have their own [healthcare recruiters email list](/lists/healthcare-recruiters-email-list).",
+  },
+  count: {
+    heading: "How many hospital HR directors are there?",
+    p1: "Hospitals employ 6,850 human resources managers (Bureau of Labor Statistics, May 2025). With 6.7 million hospital staff that is one HR manager for about 980 people. So the group is small, busy and easy to describe. Ownership and bed size decide which part of it you need.",
+    p2: COUNT_P2,
+  },
+  extra: {
+    kicker: "WHY THIS HR TEAM IS DIFFERENT",
+    heading: "What makes hospital HR different from other HR departments?",
+    paragraphs: [
+      "A hospital never closes. HR has to plan for nights, weekends and holidays and for jobs that need a valid license. A product for office staff does not help here if it cannot handle shifts.",
+      "The second difference is the cost of an empty job. A missing nurse is replaced by an agency nurse on the same day. HR directors listen to everything that makes this bill smaller.",
+      "The third is the way to a contract. HR chooses, [procurement](/lists/hospital-procurement-email-list) sets the terms and the [hospital CFO](/lists/hospital-cfo-email-list) checks the total. Prepare one page for each of them.",
+    ],
+  },
+  briefProblems: {
+    heading: "Three things buyers of a hospital HR list get wrong",
+    intro: "These errors are easy to avoid once you know how hospitals are owned.",
+    rows: [
+      ["Every hospital is treated as independent", "Ask for the parent system. Many HR choices are made there and not in the building"],
+      ["Public hospitals get a private sector pitch", "Mention tenders and budget years. Public owners follow fixed buying rules"],
+      ["Recruiters and HR directors are mixed", "Order them as two groups. A recruiter wants candidates and a director wants lower turnover"],
+    ],
+    close: "The table on this page shows how many hospitals stand in each owner group. You can get all of them by name in the free [list of hospitals](/directories/list-of-hospitals).",
+  },
+  filters: {
+    heading: "Hospital HR filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [
+      ["Owner", "Nonprofit, for profit, public or federal"],
+      ["Bed size", "Small, middle or large hospitals, with your own limits"],
+      ["HR area", "Whole department, benefits, recruiting, training or employee health"],
+      ["Level", "System, hospital or department"],
+      ["Location", "States, metro areas or rural hospitals only"],
+      ["Exclusions", "Customers, systems under contract and staffing partners"],
+    ],
+  },
+  built: {
+    heading: "How each hospital HR directors list is built",
+    steps: builtSteps(["Brief", "You send the owner types, bed sizes, HR areas, states and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Hospital HR directors email list pricing",
+    lead: "You pay $25 for 1,000 or $199 for 10,000 contacts. For hospitals alone the first size covers a region well.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the hospital HR directors email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a hospital HR list",
+  },
+  prebuilt: {
+    heading: "Prebuilt hospital HR file or a list built to your brief",
+    intro: "HR contacts are sold in files for all industries, with hospital as one of many filters.",
+    rows: PREBUILT_ROWS,
+    close: "The filter hospital then also brings clinics, nursing homes and staffing firms, because their industry code is close. A list built to your brief starts from the hospitals themselves. You can check the result against our free [list of hospitals](/directories/list-of-hospitals).",
+  },
+  useCases: {
+    heading: "Who uses a hospital HR directors email list",
+    rows: [
+      ["Benefits and insurance brokers", "Offer a review before the yearly enrollment."],
+      ["HR software companies", "Show shift, pay or training tools. See [lead lists for SaaS sales teams](/for/saas)."],
+      ["Nurse staffing firms", "Get on the supplier list. See [lead lists for recruitment agencies](/for/recruitment)."],
+      ["Wellbeing and training providers", "Help staff to stay in hard jobs."],
+    ],
+    tipsHeading: "How to get replies from hospital HR directors",
+    tips: [
+      "Open with turnover or agency cost. Both have a number in every hospital.",
+      "Write to benefits managers in spring, long before enrollment.",
+      "Say how your product works for night staff without a desk.",
+      "Offer a pilot in one unit, for example the emergency department.",
+      "Add a sentence for procurement, so the email can be passed on.",
+    ],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [
+    ["What is a hospital HR directors email list?", "A hospital HR directors email list is a file of the people who lead human resources in hospitals, with names, exact titles, hospital details and verified business emails. Clean Rows builds it by owner, bed size and HR area. 10,000 contacts cost $199, paid once."],
+    ["Is the HR director or the recruiter the right contact?", "Take the HR director for benefits, software, training and contracts. Take the recruiter for job ads and candidates. In hospitals with under 100 beds one person often does both."],
+    ["Can I get HR contacts for a whole health system?", "Yes. Ask for the system level and for titles such as chief human resources officer or VP of HR. Add the local HR directors if the hospitals decide by themselves."],
+    ["What does a hospital HR director earn?", "Human resources managers in hospitals have a median pay of $139,380 a year (BLS, May 2025). That is a senior job, so write as you would to any department head. Leaders of a whole system stand one level higher."],
+  ],
+  closing: {
+    heading: "Get a hospital HR directors list sample built to your brief",
+    body: "Send the owner types, bed sizes and states you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to every leader in a hospital? See the [hospitals email list](/lists/hospitals-email-list). Selling to the top job? See the [hospital CEO email list](/lists/hospital-ceo-email-list).",
+  },
+  tableSections: [
+    {
+      at: "afterTitles",
+      id: "role-hh-owner",
+      kicker: "FROM OUR FREE LIST",
+      heading: "Hospitals by owner and what it changes for HR",
+      intro: "We grouped the hospitals on our own free list by owner. The owner decides about pay rules, benefits and the way a contract is signed.",
+      columns: ["Owner", "Hospitals", "How HR buys there"],
+      rows: [
+        ["Nonprofit", "2,952", "HR and procurement choose, often for a whole system"],
+        ["For profit or physician owned", "1,144", "The company office decides for all its hospitals"],
+        ["State, county, city or hospital district", "1,115", "Public tender above a limit, fixed budget year"],
+        ["Federal and tribal", "224", "Federal buying rules, so work with a contract holder"],
+      ],
+      close: [
+        "Source: our [list of hospitals](/directories/list-of-hospitals), 5,435 hospitals from the public data of the Centers for Medicare and Medicaid Services, December 2026. We put 12 owner groups into four. The last column is our reading.",
+      ],
+    },
+    {
+      at: "afterExtra",
+      id: "role-hh-team",
+      kicker: "THE HR TEAM IN NUMBERS",
+      heading: "How large is the HR team of a hospital?",
+      intro: "The figures cover all hospitals together. They show that specialists do most of the work and that managers are few.",
+      columns: ["HR job in hospitals", "People", "Ask for this title when you sell"],
+      rows: [
+        ["Human resources specialists", "27,270", "Recruiting, onboarding and checks"],
+        ["Training and development specialists", "18,560", "Courses, license tracking and simulation"],
+        ["Human resources managers", "6,850", "Contracts for the whole department"],
+        ["Training and development managers", "1,800", "Learning systems"],
+        ["Compensation and benefits managers", "690", "Health plans, pensions and pay data"],
+      ],
+      close: [
+        "Source: [Bureau of Labor Statistics, hospitals by occupation](https://data.bls.gov/oes/#/industry/622000/2025), May 2025, read in December 2026. All hospitals together employ 6,712,760 people. The last column is our reading. Source area: United States.",
+        "The 690 benefits managers show why the exact title matters. Most hospitals have none, so the HR director holds this job too.",
+      ],
+    },
+  ],
+  serviceSchema: serviceSchema(
+    "Hospital HR directors email list",
+    "Hospital HR directors, chief human resources officers and benefits managers, researched to the buyer's brief by owner, bed size, HR area and state. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/hospital-hr-directors-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [
+    ["/lists/hr-director-email-list", "HR directors", "Heads of human resources in every industry."],
+    ["/lists/hospitals-email-list", "Hospitals", "Leaders and buyers in every department."],
+    ["/lists/healthcare-recruiters-email-list", "Healthcare recruiters", "Hospital talent teams and staffing firms."],
+  ],
+});
+
+// ---------------------------------------------------------------------------
 // Bank tellers (Build 15, part A)
 // ---------------------------------------------------------------------------
 rolePages.push({
@@ -752,7 +3019,7 @@ rolePages.push({
   closing: {
     heading: "Get a VP of Finance email list sample built to your brief",
     body: "Send the company size, industries, titles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Need the chief role? See the [CFO email list](/lists/cfo-email-list). Need VPs in other functions? See the [VP email list](/lists/vp-email-list). Selling to outside accountants? See the [accountants email list](/lists/accountants-email-list).",
+    crossLink: "Selling investment research? See the [list of chief investment officers](/lists/chief-investment-officer-email-list). Need the chief role? See the [CFO email list](/lists/cfo-email-list). Need VPs in other functions? See the [VP email list](/lists/vp-email-list). Selling to outside accountants? See the [accountants email list](/lists/accountants-email-list).",
   },
   tableSections: [
     {"at": "afterTitles", "id": "role-vpf-decides", "kicker": "WHO DECIDES WHAT", "heading": "What does the VP of Finance decide alone?", "intro": "Find your offer in the first column and put the names in the other two in your brief.", "columns": ["Your offer", "Part of the VP of Finance", "Second person to add"], "rows": [["Accounting or closing software", "Chooses and runs the test", "Controller"], ["Budget and forecast tools", "Chooses, the analysts test", "VP of Financial Planning and Analysis"], ["Expense cards and payments", "Compares offers and signs small contracts", "Treasurer or Controller"], ["Audit and tax services", "Prepares the choice", "CFO, who signs"], ["Loans and credit lines", "Collects the papers", "CFO or owner"], ["Payroll and benefits", "Checks the cost", "HR director, who owns the topic"], ["Tools for other departments", "Can stop it over price", "The head of that department"]], "close": ["The last row is easy to forget. If your price is above what a department can pay alone, a short note to the VP of Finance helps your contact. For HR leaders see the [HR directors email list](/lists/hr-director-email-list)."]},
@@ -1423,7 +3690,7 @@ rolePages.push({
   closing: {
     heading: "Get a CEO sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the whole leadership team? See the [C level executives email list](/lists/c-level-executives-email-list). Browse every list [by job title](/lists/by-job-title) or [by industry](/lists/by-industry). Need several audiences in one order? See [business mailing lists](/lists/business-mailing-lists). Raising money or selling to funds? See the [investor email list](/lists/investor-email-list).",
+    crossLink: "Need the lawyer next to the CEO? See the [CLO and general counsel list](/lists/chief-legal-officer-email-list). Selling to the whole leadership team? See the [C level executives email list](/lists/c-level-executives-email-list). Browse every list [by job title](/lists/by-job-title) or [by industry](/lists/by-industry). Need several audiences in one order? See [business mailing lists](/lists/business-mailing-lists). Raising money or selling to funds? See the [investor email list](/lists/investor-email-list).",
   },  extra: {
     "kicker": "CEO EMAIL DATABASE",
     "heading": "CEO email database, CEO mailing list or a list built to your brief",
@@ -1661,7 +3928,7 @@ rolePages.push({
   closing: {
     heading: "Get an HR Director sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Need vice presidents in other departments? See the [VP mailing list by function](/lists/vp-email-list). Selling to sales or company leaders too? See our [VP and head of sales contacts](/lists/vp-of-sales-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists). Selling to teams that answer phones all day? See the [call centers email list](/lists/call-centers-email-list).",
+    crossLink: "Only hospitals? See the [hospital HR directors email list](/lists/hospital-hr-directors-email-list). Need vice presidents in other departments? See the [VP mailing list by function](/lists/vp-email-list). Selling to sales or company leaders too? See our [VP and head of sales contacts](/lists/vp-of-sales-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists). Selling to teams that answer phones all day? See the [call centers email list](/lists/call-centers-email-list).",
   },  extra: {
     "kicker": "CHRO AND HR EXECUTIVES",
     "heading": "CHRO email list and HR executives email list",
@@ -1827,7 +4094,7 @@ rolePages.push({
   closing: {
     heading: "Get a Marketing Director sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to sales leaders as well? See our [chief and VP of sales list](/lists/vp-of-sales-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists). Selling to hotels? See the [hotel email list](/lists/hotel-email-list). Selling to travel brands? See the [travel and tourism email list](/lists/travel-and-tourism-email-list). Selling to people who plan events? See the [event organizers email list](/lists/event-organizers-email-list).",
+    crossLink: "Selling to print shops? See the [list of commercial printers](/lists/printing-industry-email-list). Selling to jewelers? See the [jewelry chain buyer contacts](/lists/jewelry-stores-email-list). Selling to sales leaders as well? See our [chief and VP of sales list](/lists/vp-of-sales-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists). Selling to hotels? See the [hotel email list](/lists/hotel-email-list). Selling to travel brands? See the [travel and tourism email list](/lists/travel-and-tourism-email-list). Selling to people who plan events? See the [event organizers email list](/lists/event-organizers-email-list).",
   },  extra: {
     "kicker": "MANAGERS AND DIRECTORS",
     "heading": "Marketing directors email list and marketing managers",
@@ -2000,7 +4267,7 @@ rolePages.push({
   closing: {
     heading: "Get a CFO sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Selling to hospital finance teams? See the [hospital CFO email list](/lists/hospital-cfo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists). Selling to finance firms of every kind? See the [financial services email list](/lists/financial-services-email-list). Raising money or selling to funds? See the [investor email list](/lists/investor-email-list). Need the person who signs supplier contracts? See the [purchasing directors email list](/lists/purchasing-directors-email-list).",
+    crossLink: "A contract stuck in legal? See the [list of general counsel](/lists/chief-legal-officer-email-list). Selling to the person who invests the money? See the [investment officers email list](/lists/chief-investment-officer-email-list). Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Selling to hospital finance teams? See the [hospital CFO email list](/lists/hospital-cfo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists). Selling to finance firms of every kind? See the [financial services email list](/lists/financial-services-email-list). Raising money or selling to funds? See the [investor email list](/lists/investor-email-list). Need the person who signs supplier contracts? See the [purchasing directors email list](/lists/purchasing-directors-email-list).",
   },  extra: {
     "kicker": "ONE INDUSTRY ONLY",
     "heading": "Finance leaders in one industry",
@@ -2163,7 +4430,7 @@ rolePages.push({
   closing: {
     heading: "Get a CTO sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Need vice presidents outside technology? See the [VP list for several functions](/lists/vp-email-list). Selling to the whole IT buying group? See the [IT decision makers email list](/lists/it-decision-makers-email-list). Selling to data and analytics leaders too? See the [CDO email list](/lists/cdo-email-list). Selling to the engineers on their team? See the [software developers email list](/lists/software-engineers-email-list). Selling to the people who build AI? See the [AI and machine learning professionals email list](/lists/ai-machine-learning-professionals-email-list). Selling to the person who runs the company too? See our [CEO and founder email lists](/lists/ceo-email-list). Need another role? We build it as a [custom lead list to your brief](/services/custom-lists). Selling to phone and internet providers? See the [telecom industry email list](/lists/telecom-industry-email-list).",
+    crossLink: "Selling to chip makers? See the [email list of semiconductor firms](/lists/semiconductor-industry-email-list). Need the person who decides what gets built? See the [CPO email list](/lists/cpo-email-list). Need vice presidents outside technology? See the [VP list for several functions](/lists/vp-email-list). Selling to the whole IT buying group? See the [IT decision makers email list](/lists/it-decision-makers-email-list). Selling to data and analytics leaders too? See the [CDO email list](/lists/cdo-email-list). Selling to the engineers on their team? See the [software developers email list](/lists/software-engineers-email-list). Selling to the people who build AI? See the [AI and machine learning professionals email list](/lists/ai-machine-learning-professionals-email-list). Selling to phone and internet providers? See the [telecom industry email list](/lists/telecom-industry-email-list).",
   },
   preview: {
     "heading": "How a CTO list row is laid out",
@@ -2391,7 +4658,7 @@ rolePages.push({
   closing: {
     heading: "Get a CIO sample built to your brief",
     body: "Send the IT titles, industries, company size and locations you want. We deliver a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to engineering leaders as well? See the [CTO email list](/lists/cto-email-list). Selling to AI teams? See the [AI and machine learning professionals email list](/lists/ai-machine-learning-professionals-email-list). Need security or data leaders too? See the [CSO email list](/lists/cso-email-list) or the [CDO email list](/lists/cdo-email-list). Need finance sign off too? See the [CFO email list](/lists/cfo-email-list). Need the officer who runs administration or accounting? See the [CAO email list](/lists/cao-email-list). Selling to phone and internet providers? See the [telecom industry email list](/lists/telecom-industry-email-list).",
+    crossLink: "Selling to power, gas or water utilities? See the [utility IT leaders list](/lists/utilities-industry-email-list). Did you mean the CIO who invests money? See the [chief investment officer email list](/lists/chief-investment-officer-email-list). Selling to healthcare IT below the CIO? See the [hospital IT managers list](/lists/hospital-it-directors-email-list). Selling to AI teams? See the [AI and machine learning professionals email list](/lists/ai-machine-learning-professionals-email-list). Need security or data leaders too? See the [CSO email list](/lists/cso-email-list) or the [CDO email list](/lists/cdo-email-list). Need the officer who runs administration or accounting? See the [CAO email list](/lists/cao-email-list). Selling to phone and internet providers? See the [telecom industry email list](/lists/telecom-industry-email-list).",
   },
   preview: {
     heading: "How a CIO list row is laid out",
@@ -2574,7 +4841,7 @@ rolePages.push({
   closing: {
     heading: "Get a lawyers email list sample built to your brief",
     body: "Send the practice areas, firm sizes, locations and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to accounting firms too? See the [accountants email list](/lists/accountants-email-list). Selling to the owners of small firms in any field? See the [small business email list](/lists/business-owners-email-list).",
+    crossLink: "Need lawyers inside companies? See the [chief legal officer email list](/lists/chief-legal-officer-email-list). Selling to accounting firms too? See the [accountants email list](/lists/accountants-email-list). Selling to the owners of small firms in any field? See the [small business email list](/lists/business-owners-email-list).",
   },
   preview: {
     "heading": "How a law firm list row is laid out",
@@ -2897,7 +5164,7 @@ rolePages.push({
   closing: {
     heading: "Get a recruiters email list sample built to your brief",
     body: "Send the roles, staffing or industry focus, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Hiring for bank branches? See the [email list of bank tellers](/lists/bank-tellers-email-list). Selling to HR leaders too? See the [HR director email list](/lists/hr-director-email-list). Recruiting AI engineers? See the [AI and machine learning professionals email list](/lists/ai-machine-learning-professionals-email-list). Selling to the owners of small firms in any field? See the [small business email list](/lists/business-owners-email-list). Working with dental hygienists too? See the [dental hygienists email list](/lists/dental-hygienists-email-list).",
+    crossLink: "Only recruiters who hire nurses and doctors? See the [healthcare recruiters email list](/lists/healthcare-recruiters-email-list). Hiring for bank branches? See the [email list of bank tellers](/lists/bank-tellers-email-list). Selling to HR leaders too? See the [HR director email list](/lists/hr-director-email-list). Recruiting AI engineers? See the [AI and machine learning professionals email list](/lists/ai-machine-learning-professionals-email-list). Selling to the owners of small firms in any field? See the [small business email list](/lists/business-owners-email-list). Working with dental hygienists too? See the [dental hygienists email list](/lists/dental-hygienists-email-list).",
   },
   preview: {
     heading: "How a recruiters list row is laid out",
@@ -3312,7 +5579,7 @@ rolePages.push({
   closing: {
     heading: "Get a real estate agents email list sample built to your brief",
     body: "Send the roles, focus, brokerage sizes and markets you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to the notaries who handle closings? See the [notary signing agents email list](/lists/notary-signing-agents-email-list). Selling insurance products? See the [insurance agents email list](/lists/insurance-agents-email-list). Selling to people who furnish the space? See the [interior designers email list](/lists/interior-designers-email-list). Raising money or selling to funds? See the [investor email list](/lists/investor-email-list).",
+    crossLink: "Selling to advisors who manage client money? See the [contacts at advisory firms](/lists/financial-advisors-email-list). Selling to the companies that own property? See the [real estate investors email list](/lists/real-estate-investors-email-list). Selling to the notaries who handle closings? See the [notary signing agents email list](/lists/notary-signing-agents-email-list). Selling insurance products? See the [insurance agents email list](/lists/insurance-agents-email-list). Selling to people who furnish the space? See the [interior designers email list](/lists/interior-designers-email-list). Raising money or selling to funds? See the [investor email list](/lists/investor-email-list).",
   },
   preview: {
     heading: "How a real estate list row is laid out",
@@ -3521,7 +5788,7 @@ rolePages.push({
   closing: {
     heading: "Get an insurance agents email list sample built to your brief",
     body: "Send the roles, lines of business, agency sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling member insurance through credit unions? See the [credit union email list by asset size](/lists/credit-unions-email-list). Selling to real estate agents too? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to accounting firms? See the [accountants email list](/lists/accountants-email-list). Selling to financial technology companies? See the [fintech companies email list](/lists/fintech). Selling to people who look after buildings? See the [property managers email list](/lists/property-managers-email-list).",
+    crossLink: "Selling to advisors who manage client money? See the [financial advisors email list](/lists/financial-advisors-email-list). Selling to the companies that own property? See the [landlord company contacts](/lists/real-estate-investors-email-list). Selling to jewelers? See the [email list of jewelry retailers](/lists/jewelry-stores-email-list). Selling member insurance through credit unions? See the [credit union email list by asset size](/lists/credit-unions-email-list). Selling to real estate agents too? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to accounting firms? See the [accountants email list](/lists/accountants-email-list). Selling to financial technology companies? See the [fintech companies email list](/lists/fintech). Selling to people who look after buildings? See the [property managers email list](/lists/property-managers-email-list).",
   },
   preview: {
     heading: "How an insurance list row is laid out",
@@ -3727,7 +5994,7 @@ rolePages.push({
   closing: {
     heading: "Get a dentists email list sample built to your brief",
     body: "Send the roles, specialties, practice sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to small business owners too? See the [small business email list](/lists/business-owners-email-list). Selling to office managers at medical practices? See the [medical office managers email list](/lists/medical-office-managers-email-list). Selling to the people who hire for practices? See the [HR director email list](/lists/hr-director-email-list).",
+    crossLink: "Selling to the practice as a business? See the [dental clinics email list](/lists/dental-clinics-email-list). Selling to small business owners too? See the [small business email list](/lists/business-owners-email-list). Selling to office managers at medical practices? See the [medical office managers email list](/lists/medical-office-managers-email-list). Selling to the people who hire for practices? See the [HR director email list](/lists/hr-director-email-list).",
   },
   preview: {
     heading: "How a dental list row is laid out",
@@ -3943,7 +6210,7 @@ rolePages.push({
   closing: {
     heading: "Get a construction companies email list sample built to your brief",
     body: "Send the roles, trades, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to manufacturers too? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to design firms? See the [architects email list](/lists/architects-email-list). Selling to the shops that service work trucks? See the [auto repair shop email list](/lists/auto-repair-shop-email-list). Selling to real estate agents? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to engineers? See the [engineering email list](/lists/engineering-email-list). Selling to schools? See the [schools email list](/lists/schools-email-list).",
+    crossLink: "Selling to distributors? See the [building supply wholesalers list](/lists/wholesalers-email-list). Selling to the companies that own property? See the [property owner email list](/lists/real-estate-investors-email-list). Selling to chemical plants? See the [paint and coatings makers list](/lists/chemical-industry-email-list). Selling to power, gas or water utilities? See the [list of utility companies](/lists/utilities-industry-email-list). Selling to quality teams? See the [QA manager contacts](/lists/quality-managers-email-list). Selling to the shops that service work trucks? See the [auto repair shop email list](/lists/auto-repair-shop-email-list). Selling to engineers? See the [engineering email list](/lists/engineering-email-list). Selling to schools? See the [schools email list](/lists/schools-email-list).",
   },
   preview: {
     heading: "How a construction list row is laid out",
@@ -4159,7 +6426,7 @@ rolePages.push({
     ["Can I get telemedicine or medical billing companies?", "Yes. Name the company type and the roles you want, such as founder, CEO or head of operations. We research companies that offer that service and leave clinics out."],
     ["Can I get a case management director list?", "Yes. Ask for Director of Case Management or Care Management Director at hospitals and health plans. Add social work leaders if discharge planning matters to your product."],
     ["What is a healthcare email list?", "A healthcare email list is a file of practice owners, administrators and operations and purchasing leaders at care providers with names, titles, verified business emails and organization details. Medical suppliers, health software and staffing companies use it for outreach. Clean Rows builds each healthcare email list fresh to the roles and care settings you choose."],
-    ["Which care settings can I choose?", "You can choose clinics, group practices, hospitals, home care, senior care or outpatient centers. We check each organization's own website for the settings you name. Free lists of [home health agencies](/directories/list-of-home-health-agencies) and [hospices](/directories/list-of-hospice-companies) show how many there are in each state."],
+    ["Which care settings can I choose?", "You can choose clinics, group practices, hospitals, home care, senior care or outpatient centers. We check each organization's own website for the settings you name. Free lists of [home health agencies](/directories/list-of-home-health-agencies) and [hospices](/directories/list-of-hospice-companies) show how many there are in each state. To reach young agencies look at [where the newest ones are](/blog/where-new-hospices-and-home-health-agencies-open)."],
     ["Does the healthcare email list include patient data?", "No. The list holds business contact data from public B2B sources only, such as names, titles, work emails and organization details. It never includes patient data or personal emails."],
     ["Do you verify medical licenses?", "No. We match each person by the title and organization they list in public sources. We do not check medical licenses or credentials."],
     ["Can someone ask to be removed?", "Yes. We honor every removal request and leave that person out of future lists. Your outreach should also include a clear opt out."],
@@ -4168,7 +6435,7 @@ rolePages.push({
   closing: {
     heading: "Get a healthcare email list sample built to your brief",
     body: "Send the roles, care settings, organization sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Selling to nursing leaders? See the [nurses email list](/lists/nurses-email-list).",
+    crossLink: "Selling to labs as businesses? See the [medical lab email list](/lists/medical-laboratories-email-list). Selling to talent teams? See the [recruiters in healthcare list](/lists/healthcare-recruiters-email-list). Selling benefits or HR software? See the [hospital HR contact list](/lists/hospital-hr-directors-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Selling to nursing leaders? See the [nurses email list](/lists/nurses-email-list).",
   },
   preview: {
     heading: "How a healthcare list row is laid out",
@@ -4617,7 +6884,7 @@ rolePages.push({
   closing: {
     heading: "Get a nurses email list sample built to your brief",
     body: "Send the roles, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to newborn intensive care? See the [NICU contact list](/lists/neonatologists-email-list). Selling to nurse practitioners? See the [nurse practitioners email list](/lists/nurse-practitioners-email-list). Selling to behavioral health teams? See the [mental health professionals email list](/lists/mental-health-professionals-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Working with dental hygienists too? See the [dental hygienists email list](/lists/dental-hygienists-email-list). Selling to social workers? See the [social workers email list](/lists/social-workers-email-list).",
+    crossLink: "Want the people who hire nurses? See the [nurse recruiter contact list](/lists/healthcare-recruiters-email-list). Want the nurse in charge of a nursing home? See the [list of directors of nursing](/lists/director-of-nursing-email-list). Selling to newborn intensive care? See the [NICU contact list](/lists/neonatologists-email-list). Selling to nurse practitioners? See the [nurse practitioners email list](/lists/nurse-practitioners-email-list). Selling to behavioral health teams? See the [mental health professionals email list](/lists/mental-health-professionals-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Working with dental hygienists too? See the [dental hygienists email list](/lists/dental-hygienists-email-list). Selling to social workers? See the [social workers email list](/lists/social-workers-email-list).",
   },
   preview: {
     heading: "How a nursing list row is laid out",
@@ -4858,7 +7125,7 @@ rolePages.push({
   closing: {
     heading: "Get a physicians email list sample built to your brief",
     body: "Send the specialties, roles, practice sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to primary care doctors? See the [general practitioners email list](/lists/general-practitioners-email-list). Selling to neurology practices? See the [neurologist email list](/lists/neurologists-email-list). Selling to surgeons? See the [surgeons email list](/lists/surgeons-email-list). Selling to ear, nose and throat doctors? See the [ENT specialist email list](/lists/ent-specialists-email-list). Want the clinic instead of one doctor? See the [clinics email list](/lists/clinics-email-list). Selling to blood specialists? See the [hematologists email list](/lists/hematologists-email-list).",
+    crossLink: "Selling to labs as businesses? See the [list of clinical labs](/lists/medical-laboratories-email-list). Want the people who hire doctors? See the [physician recruiter email list](/lists/healthcare-recruiters-email-list). Selling to primary care doctors? See the [general practitioners email list](/lists/general-practitioners-email-list). Selling to neurology practices? See the [neurologist email list](/lists/neurologists-email-list). Selling to surgeons? See the [surgeons email list](/lists/surgeons-email-list). Selling to ear, nose and throat doctors? See the [ENT specialist email list](/lists/ent-specialists-email-list). Want the clinic instead of one doctor? See the [clinics email list](/lists/clinics-email-list). Selling to blood specialists? See the [hematologists email list](/lists/hematologists-email-list).",
   },
   preview: {
     heading: "How a physician list row is laid out",
@@ -5317,7 +7584,7 @@ rolePages.push({
   closing: {
     heading: "Get a CMO email list sample built to your brief",
     body: "Send the titles, industries, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to vice presidents in every department? See the [list of vice presidents](/lists/vp-email-list). Selling to marketing directors too? See the [marketing directors email list](/lists/marketing-director-email-list). Selling to the whole leadership team? See the [C level executives email list](/lists/c-level-executives-email-list). Selling to people who plan events? See the [event organizers email list](/lists/event-organizers-email-list).",
+    crossLink: "Selling to print shops? See the [printing company contacts](/lists/printing-industry-email-list). Selling to jewelers? See the [jewelry store email list](/lists/jewelry-stores-email-list). Launching with product teams? See the [list of chief product officers](/lists/cpo-email-list). Selling to vice presidents in every department? See the [list of vice presidents](/lists/vp-email-list). Selling to marketing directors too? See the [marketing directors email list](/lists/marketing-director-email-list). Selling to the whole leadership team? See the [C level executives email list](/lists/c-level-executives-email-list). Selling to people who plan events? See the [event organizers email list](/lists/event-organizers-email-list).",
   },
   preview: {
     heading: "How a CMO list row is laid out",
@@ -5516,7 +7783,7 @@ rolePages.push({
   closing: {
     heading: "Get a COO email list sample built to your brief",
     body: "Send the titles, industries, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to the person who runs one site day to day? See the [operation managers list](/lists/operations-managers-email-list). Selling to the whole leadership team? See the [C level executives email list](/lists/c-level-executives-email-list). Selling to finance leaders? See the [CFO email list](/lists/cfo-email-list). Selling to teams that answer phones all day? See the [call centers email list](/lists/call-centers-email-list). Need the officer who runs administration or accounting? See the [CAO email list](/lists/cao-email-list).",
+    crossLink: "Selling to quality teams? See the [quality leader email list](/lists/quality-managers-email-list). Selling to the person who runs one site day to day? See the [operation managers list](/lists/operations-managers-email-list). Selling to the whole leadership team? See the [C level executives email list](/lists/c-level-executives-email-list). Selling to finance leaders? See the [CFO email list](/lists/cfo-email-list). Selling to teams that answer phones all day? See the [call centers email list](/lists/call-centers-email-list). Need the officer who runs administration or accounting? See the [CAO email list](/lists/cao-email-list).",
   },
   preview: {
     heading: "How a COO list row is laid out",
@@ -5700,7 +7967,7 @@ rolePages.push({
   closing: {
     heading: "Get a VP of Operations email list sample built to your brief",
     body: "Tell us the titles, industries, company size and locations you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to vice presidents in other functions too? See the [vice president email list](/lists/vp-email-list). Need the person one level closer to the floor? See the [operations managers email list](/lists/operations-managers-email-list). Targeting the executive suite or site leaders instead? See our [COO email list](/lists/coo-email-list), [general managers email list](/lists/general-managers-email-list) or [VP of Sales email list](/lists/vp-of-sales-email-list). Selling to operations leaders at mines and quarries? See the [mining industry email list](/lists/mining-industry-email-list). Selling to car makers and parts suppliers? See the [automobile industry email list](/lists/automobile-industry-email-list). Need the person who signs supplier contracts? See the [purchasing directors email list](/lists/purchasing-directors-email-list). Selling to carriers and freight firms? See the [transportation industry email list](/lists/transportation-industry-email-list).",
+    crossLink: "Selling to quality teams? See the [email list of quality engineers](/lists/quality-managers-email-list). Selling to vice presidents in other functions too? See the [vice president email list](/lists/vp-email-list). Need the person one level closer to the floor? See the [operations managers email list](/lists/operations-managers-email-list). Selling to operations leaders at mines and quarries? See the [mining industry email list](/lists/mining-industry-email-list). Selling to car makers and parts suppliers? See the [automobile industry email list](/lists/automobile-industry-email-list). Selling to carriers and freight firms? See the [transportation industry email list](/lists/transportation-industry-email-list).",
   },
   extra: {
     kicker: "OPERATIONS TITLE SCOPE",
@@ -5884,7 +8151,7 @@ rolePages.push({
   closing: {
     heading: "Get a C level executives email list sample built to your brief",
     body: "Send the titles, industries, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Need the level below the chiefs? See the [VP contact list by function](/lists/vp-email-list). Need one title only? See the [CEO email list](/lists/ceo-email-list) or the [CFO email list](/lists/cfo-email-list). Selling to the operations leader below the C suite? See the [VP of Operations email list](/lists/vp-of-operations-email-list).",
+    crossLink: "Need product leaders only? See the [CPO contact list](/lists/cpo-email-list). Need the top lawyer only? See the [CLO email list](/lists/chief-legal-officer-email-list). Need the level below the chiefs? See the [VP contact list by function](/lists/vp-email-list). Need one title only? See the [CEO email list](/lists/ceo-email-list) or the [CFO email list](/lists/cfo-email-list). Selling to the operations leader below the C suite? See the [VP of Operations email list](/lists/vp-of-operations-email-list).",
   },
   preview: {
     heading: "How a C level list row is laid out",
@@ -6087,7 +8354,7 @@ rolePages.push({
   closing: {
     heading: "Get a mortgage brokers email list sample built to your brief",
     body: "Send the roles, loan focus, firm sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Need the counter team of a bank? See the [bank branch staff list](/lists/bank-tellers-email-list). Selling to member owned lenders? See the [credit union contact list](/lists/credit-unions-email-list). Selling to real estate agents too? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to insurance agents? See the [insurance agents email list](/lists/insurance-agents-email-list). Selling to finance firms of every kind? See the [financial services email list](/lists/financial-services-email-list).",
+    crossLink: "Selling to advisors who manage client money? See the [financial advisor email list](/lists/financial-advisors-email-list). Selling to the companies that own property? See the [list of property investors](/lists/real-estate-investors-email-list). Need the counter team of a bank? See the [bank branch staff list](/lists/bank-tellers-email-list). Selling to member owned lenders? See the [credit union contact list](/lists/credit-unions-email-list). Selling to real estate agents too? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to insurance agents? See the [insurance agents email list](/lists/insurance-agents-email-list). Selling to finance firms of every kind? See the [financial services email list](/lists/financial-services-email-list).",
   },
   preview: {
     heading: "How a mortgage list row is laid out",
@@ -6286,7 +8553,7 @@ rolePages.push({
   closing: {
     heading: "Get an oil and gas industry email list sample built to your brief",
     body: "Send the roles, segments, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to manufacturers too? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to mines and quarries? See the [mining industry email list](/lists/mining-industry-email-list). Selling to airlines and airports? See the [aviation industry email list](/lists/aviation-industry-email-list). Selling to contractors? See the [construction companies email list](/lists/construction-companies-email-list). Selling to engineers? See the [engineering email list](/lists/engineering-email-list).",
+    crossLink: "Selling to c stores? See the [fuel station store email list](/lists/convenience-stores-email-list). Selling to chemical plants? See the [list of chemical manufacturers](/lists/chemical-industry-email-list). Selling to power, gas or water utilities? See the [utilities industry email list](/lists/utilities-industry-email-list). Selling to manufacturers too? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to mines and quarries? See the [mining industry email list](/lists/mining-industry-email-list). Selling to airlines and airports? See the [aviation industry email list](/lists/aviation-industry-email-list). Selling to contractors? See the [construction companies email list](/lists/construction-companies-email-list). Selling to engineers? See the [engineering email list](/lists/engineering-email-list).",
   },
   preview: {
     heading: "How an oil and gas list row is laid out",
@@ -6491,7 +8758,7 @@ rolePages.push({
   closing: {
     heading: "Get a hospital CEO email list sample built to your brief",
     body: "Send the titles, hospital types, sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to the whole leadership team? See the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to the clinical lead? See the [chief medical officer email list](/lists/chief-medical-officer-email-list). Selling to the nursing lead? See the [chief nursing officer email list](/lists/chief-nursing-officer-email-list). Selling to surgery centers? Try the [ASC administrators contact list](/lists/ambulatory-surgery-centers-email-list) instead. Need the doctor who leads one department? See the [hospital department chiefs email list](/lists/hospital-department-chiefs-email-list).",
+    crossLink: "Need the head of HR below the CEO? See the [hospital CHRO and HR director list](/lists/hospital-hr-directors-email-list). Need the walk in centers of a system? See the [urgent care leaders list](/lists/urgent-care-centers-email-list). Selling to the whole leadership team? See the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to the clinical lead? See the [chief medical officer email list](/lists/chief-medical-officer-email-list). Selling to the nursing lead? See the [chief nursing officer email list](/lists/chief-nursing-officer-email-list). Selling to surgery centers? Try the [ASC administrators contact list](/lists/ambulatory-surgery-centers-email-list) instead. Need the doctor who leads one department? See the [hospital department chiefs email list](/lists/hospital-department-chiefs-email-list).",
   },
   preview: {
     heading: "How a hospital CEO list row is laid out",
@@ -6505,7 +8772,7 @@ rolePages.push({
     ],
   },
   tableSections: [
-{"at": "afterExtra", "id": "role-hosp-market", "kicker": "HOSPITAL MARKET DATA", "heading": "How many hospitals are there and how many leaders run them?", "intro": "A few hundred large systems run most hospital sites. That is why the number of hospitals and the number of chief executives are very different.", "columns": ["What is counted", "Figure", "Year", "Source"], "rows": [["Hospital organizations", "3,071 firms", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Hospital locations", "7,523", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["General medical and surgical locations", "5,777", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Psychiatric and substance use locations", "751", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Hospital organizations with 5,000 or more staff", "337 firms", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Locations run by those 337 organizations", "4,105", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["State with the most hospital locations: Texas", "712", "2023", "[Census state tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Medical and health services manager jobs in hospitals", "28 percent of 640,400", "2025", "[BLS health services managers](https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm)"]], "close": ["Source area: United States. Census counts each site of an organization as one location. No row is a count of CEOs. For names, beds and phone numbers download the free [list of hospitals](/directories/list-of-hospitals).", "This is a small market with two kinds of leader. The 337 largest organizations run more than half of all hospital locations. There the system CEO sets direction while each site has its own president or administrator. Say which one you want, since the site leader is easier to reach but rarely signs a system contract. The other organizations are mostly single hospitals where the CEO is close to every purchase. Hospital CEOs alone will not fill an order of 10,000 contacts, because there are only 7,523 locations. Add the COO, CFO and chief nursing officer to the same hospitals and you gain reach without leaving your market."]},
+{"at": "afterExtra", "id": "role-hosp-market", "kicker": "HOSPITAL MARKET DATA", "heading": "How many hospitals are there and how many leaders run them?", "intro": "A few hundred large systems run most hospital sites. That is why the number of hospitals and the number of chief executives are very different.", "columns": ["What is counted", "Figure", "Year", "Source"], "rows": [["Hospital organizations", "3,071 firms", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Hospital locations", "7,523", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["General medical and surgical locations", "5,777", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Psychiatric and substance use locations", "751", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Hospital organizations with 5,000 or more staff", "337 firms", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Locations run by those 337 organizations", "4,105", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["State with the most hospital locations: Texas", "712", "2023", "[Census state tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Medical and health services manager jobs in hospitals", "28 percent of 640,400", "2025", "[BLS health services managers](https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm)"]], "close": ["Source area: United States. Census counts each site of an organization as one location. No row is a count of CEOs. For names, beds and phone numbers download the free [list of hospitals](/directories/list-of-hospitals). The typical one is smaller than most people think, as the [median number of beds by state](/blog/how-many-beds-does-a-hospital-have) shows.", "This is a small market with two kinds of leader. The 337 largest organizations run more than half of all hospital locations. There the system CEO sets direction while each site has its own president or administrator. Say which one you want, since the site leader is easier to reach but rarely signs a system contract. The other organizations are mostly single hospitals where the CEO is close to every purchase. Hospital CEOs alone will not fill an order of 10,000 contacts, because there are only 7,523 locations. Add the COO, CFO and chief nursing officer to the same hospitals and you gain reach without leaving your market."]},
     {"at": "afterTitles", "id": "role-hosp-exec", "kicker": "ONE HOSPITAL, SEVERAL LEADERS", "heading": "Hospital CEO, CFO, CIO or COO: who to email first", "intro": "The CEO is rarely the only reader. Use the subject of your offer to choose the first contact.", "columns": ["Your offer is about", "Email first", "List to order"], "rows": [["Growth, partnerships or reputation", "CEO or President", "This page"], ["Cost, billing or finance systems", "CFO", "[Hospital CFO email list](/lists/hospital-cfo-email-list)"], ["Software, data or security", "CIO", "Ask for hospital CIO in your brief"], ["Daily operations and facilities", "COO", "Ask for hospital COO in your brief"], ["Clinical quality", "Chief Medical Officer", "[Chief medical officer email list](/lists/chief-medical-officer-email-list)"], ["Several of these at once", "The whole executive team", "[Healthcare executives email list](/lists/healthcare-executives-email-list)"]], "close": ["At a health system each hospital can have its own president under one system CEO. Tell us which level you want.", "For the team that buys supplies see the [hospital procurement email list](/lists/hospital-procurement-email-list). For the head of IT see the [hospital CIO email list](/lists/hospital-cio-email-list)."]},
     {
       at: "afterTitles",
@@ -6694,7 +8961,7 @@ rolePages.push({
   closing: {
     heading: "Get a medical device manufacturers email list sample built to your brief",
     body: "Send the roles, device categories, company sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to manufacturers in other sectors? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to pharma sales teams? See the [pharmaceutical sales representatives email list](/lists/pharmaceutical-sales-reps-email-list). Selling to heart specialists? See the [cardiologist email list](/lists/cardiologists-email-list). Selling to animal clinics? See the [veterinarians email list](/lists/veterinarians-email-list).",
+    crossLink: "Selling to box, bag and bottle makers? See the [packaging plant contacts](/lists/packaging-industry-email-list). Selling to quality teams? See the [list of QA and QC managers](/lists/quality-managers-email-list). Selling to manufacturers in other sectors? See the [manufacturing email list](/lists/manufacturing-email-list). Selling to pharma sales teams? See the [pharmaceutical sales representatives email list](/lists/pharmaceutical-sales-reps-email-list). Selling to heart specialists? See the [cardiologist email list](/lists/cardiologists-email-list). Selling to animal clinics? See the [veterinarians email list](/lists/veterinarians-email-list).",
   },
   preview: {
     heading: "How a medical device list row is laid out",
@@ -6900,7 +9167,7 @@ rolePages.push({
   closing: {
     heading: "Get an ambulatory surgery centers email list sample built to your brief",
     body: "Send the roles, specialties, center sizes and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to hospitals too? See the [hospital CEO email list](/lists/hospital-ceo-email-list). Selling to the doctors who operate? See the [surgeons email list](/lists/surgeons-email-list). Selling to clinical leaders at hospitals? See the [chief medical officer email list](/lists/chief-medical-officer-email-list).",
+    crossLink: "Need centers without surgery? See the [urgent care contact list](/lists/urgent-care-centers-email-list). Need the nurse who leads infection control? See the [infection prevention contacts list](/lists/infection-control-directors-email-list). Selling to hospitals too? See the [hospital CEO email list](/lists/hospital-ceo-email-list). Selling to the doctors who operate? See the [surgeons email list](/lists/surgeons-email-list). Selling to clinical leaders at hospitals? See the [chief medical officer email list](/lists/chief-medical-officer-email-list).",
   },
   preview: {
     heading: "How a surgery center list row is laid out",
@@ -7115,7 +9382,7 @@ rolePages.push({
   closing: {
     heading: "Get a manufacturing list sample built to your brief",
     body: "Send the sub sectors, company size, locations and roles you want. A free sample reaches you within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the people who plan each shift? See the [operations manager email list](/lists/operations-managers-email-list). Selling to the owner or the top of the company? See the [CEO email list](/lists/ceo-email-list). Selling into heavy extraction? See the [mining industry email list](/lists/mining-industry-email-list). Selling to airlines, airports or MRO shops? See the [aviation industry email list](/lists/aviation-industry-email-list). Need finance approval too? See the [CFO email list](/lists/cfo-email-list). Selling to engineers? See the [engineering email list](/lists/engineering-email-list). Selling to drug makers? See the [pharmaceutical industry email list](/lists/pharmaceutical-industry-email-list). Selling to carriers and freight firms? See the [transportation industry email list](/lists/transportation-industry-email-list).",
+    crossLink: "Selling to print shops? See the [printing industry email list](/lists/printing-industry-email-list). Selling to distributors? See the [wholesalers email list](/lists/wholesalers-email-list). Selling to box, bag and bottle makers? See the [packaging industry email list](/lists/packaging-industry-email-list). Selling to chemical plants? See the [chemical industry email list](/lists/chemical-industry-email-list). Selling to chip makers? See the [semiconductor industry email list](/lists/semiconductor-industry-email-list). Selling to quality teams? See the [quality managers email list](/lists/quality-managers-email-list). Selling into heavy extraction? See the [mining industry email list](/lists/mining-industry-email-list). Selling to engineers? See the [engineering email list](/lists/engineering-email-list).",
   },
   preview: {
     heading: "How a manufacturing list row is laid out",
@@ -7291,7 +9558,7 @@ rolePages.push({
   closing: {
     heading: "Get an accountants email list sample built to your brief",
     body: "Send the firm sizes, services, locations and roles you want. We send a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the person who leads a finance team? See the [VPs of Finance list](/lists/vp-of-finance-email-list). Selling to finance leaders inside companies? See the [CFO email list](/lists/cfo-email-list). Selling to other professional firms? See the [lawyers email list](/lists/law-firms-email-list). Need more than one industry? See [business mailing lists](/lists/business-mailing-lists). Need the officer who runs administration or accounting? See the [CAO email list](/lists/cao-email-list). Selling to finance firms of every kind? See the [financial services email list](/lists/financial-services-email-list).",
+    crossLink: "Selling to advisors who manage client money? See the [list of financial planners](/lists/financial-advisors-email-list). Selling to the companies that own property? See the [list of real estate investment firms](/lists/real-estate-investors-email-list). Selling to the person who leads a finance team? See the [VPs of Finance list](/lists/vp-of-finance-email-list). Selling to finance leaders inside companies? See the [CFO email list](/lists/cfo-email-list). Selling to other professional firms? See the [lawyers email list](/lists/law-firms-email-list). Need more than one industry? See [business mailing lists](/lists/business-mailing-lists). Need the officer who runs administration or accounting? See the [CAO email list](/lists/cao-email-list). Selling to finance firms of every kind? See the [financial services email list](/lists/financial-services-email-list).",
   },
   tableSections: [
 {"at": "afterExtra", "id": "role-acct-market", "kicker": "ACCOUNTING MARKET DATA", "heading": "Accounting firms by type and size", "intro": "Four kinds of firm sit under the word accounting and most accountants work at none of them. These counts help you decide which group you mean.", "columns": ["What is counted", "Figure", "Year", "Source"], "rows": [["CPA firms", "50,134", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["CPA firms with fewer than 5 staff", "34,489", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Other accounting service firms", "46,741", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Tax preparation firms", "19,564", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Payroll service firms", "4,650", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["State with the most CPA firms: California", "6,940", "2023", "[Census state tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Accountant and auditor jobs", "1,595,200", "2025", "[BLS accountants and auditors](https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm)"], ["Share who work at accounting firms", "21 percent", "2025", "[BLS accountants and auditors](https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm)"]], "close": ["Source area: United States. Firm counts leave out accountants who work alone with no employees. Job counts include every level from junior staff to partner.", "Decide first between firms and people. Only about one accountant in five works at an accounting firm. Most of the rest are inside companies, banks and government. If you sell practice software, ask for partners at CPA firms and leave everyone else out. If you sell a course or a tool that one accountant can use, brief in house titles such as Controller and Accounting Manager instead. Type matters as well. CPA firms are only about four in ten of the firms above, so a seller of bookkeeping or tax tools should name those firm types too. At the 34,489 CPA firms with fewer than 5 staff, one owner decides everything."]},
@@ -7449,7 +9716,7 @@ rolePages.push({
   closing: {
     heading: "Get a small business email list sample built to your brief",
     body: "Send the business types, company size, locations and owner titles you want. You get a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the CEOs of larger companies? See the [CEO email list](/lists/ceo-email-list). Selling to the people who run operations? See the [general managers email list](/lists/general-managers-email-list). Selling to principals at design firms? See the [architects email list](/lists/architects-email-list). Selling to online stores? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to hotels? See the [hotel email list](/lists/hotel-email-list). Selling to travel agencies? See the [travel and tourism email list](/lists/travel-and-tourism-email-list). Selling to car dealerships? See the [auto dealers email list](/lists/auto-dealers-email-list). Raising money or selling to funds? See the [investor email list](/lists/investor-email-list). Selling to massage practices and spas? See the [massage therapist email list](/lists/massage-therapist-email-list). Selling to animal clinics? See the [veterinarians email list](/lists/veterinarians-email-list).",
+    crossLink: "Selling to advisors who manage client money? See the [email list of RIA founders](/lists/financial-advisors-email-list). Selling to jewelers? See the [jewelry store owner contacts](/lists/jewelry-stores-email-list). Selling to c stores? See the [c store owner contacts](/lists/convenience-stores-email-list). Looking for owners of dental practices? See the [list of dental practice owners](/lists/dental-clinics-email-list). Looking for owners of beauty clinics? See the [med spa owners list](/lists/med-spas-email-list). Selling to online stores? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to car dealerships? See the [auto dealers email list](/lists/auto-dealers-email-list). Selling to massage practices and spas? See the [massage therapist email list](/lists/massage-therapist-email-list).",
   },
   tableSections: [
 {"at": "afterExtra", "id": "role-smb-market", "kicker": "SMALL BUSINESS MARKET DATA", "heading": "How many small businesses are there?", "intro": "The official total is over 36 million, but four in five of those businesses have no employees at all. The size bands below are the ones you can use in a brief.", "columns": ["What is counted", "Figure", "Year", "Source"], "rows": [["Small businesses of every kind", "36,207,130", "2022", "[SBA Office of Advocacy](https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf)"], ["Small businesses with no employees", "29,811,495", "2022", "[SBA Office of Advocacy](https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf)"], ["Small businesses with paid staff", "6,395,635", "2022", "[SBA Office of Advocacy](https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf)"], ["Firms with fewer than 5 staff", "4,054,568", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Firms with 5 to 19 staff", "1,695,829", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Firms with 20 to 99 staff", "570,276", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Firms with paid staff that are family owned", "26.1 percent", "2022", "[SBA Office of Advocacy](https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf)"], ["New employer locations that last five years", "49.2 percent", "1994 to 2022", "[SBA Office of Advocacy](https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf)"]], "close": ["Source area: United States. The SBA calls a business small when it has fewer than 500 staff. These are market totals and not a count of owners we can reach.", "Decide where small starts for you. Most small businesses are one person with no staff. They rarely buy software seats, payroll or insurance for a team, so set a floor of 5 people for those offers. That leaves about 1.7 million firms with 5 to 19 staff, still a huge pool, which is why industry should be your second filter. From 20 to 99 staff the owner has managers, so add a General Manager or Office Manager as a second contact. Age matters as well. Only about half of new locations reach five years, so ask for companies with a history if you offer credit or long contracts.", "Compare this with [other company and job counts](/b2b-market-size) or with [the number of businesses in each state](/businesses-by-industry-and-state)."]},
@@ -7757,7 +10024,7 @@ rolePages.push({
   closing: {
     heading: "Get a retail industry email list sample built to your brief",
     body: "Send the categories, store counts, channels and roles you want. A free sample arrives within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to online stores on Shopify? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to local shop owners? See the [small business email list](/lists/business-owners-email-list). Selling to hotels? See the [hotel email list](/lists/hotel-email-list). Selling to restaurants? See the [restaurant email list](/lists/restaurant-email-list). Selling to people who furnish the space? See the [interior designers email list](/lists/interior-designers-email-list). Selling to eye exam practices? See the [optometrists email list](/lists/optometrists-email-list). Selling to wineries? See the [wine industry email list](/lists/wine-industry-email-list).",
+    crossLink: "Selling to distributors? See the [list of wholesale distributors](/lists/wholesalers-email-list). Selling to jewelers? See the [jewelry stores email list](/lists/jewelry-stores-email-list). Selling to box, bag and bottle makers? See the [email list of packaging companies](/lists/packaging-industry-email-list). Selling to c stores? See the [convenience stores email list](/lists/convenience-stores-email-list). Selling to online stores on Shopify? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list). Selling to people who furnish the space? See the [interior designers email list](/lists/interior-designers-email-list). Selling to eye exam practices? See the [optometrists email list](/lists/optometrists-email-list). Selling to wineries? See the [wine industry email list](/lists/wine-industry-email-list).",
   },
   preview: {
     "heading": "How a retail list row is laid out",
@@ -7968,7 +10235,7 @@ rolePages.push({
   faqs: [
 ["How do I check that a bank still exists?", "Look it up in FDIC BankFind for banks and in the NCUA locator for credit unions. Both are free. Do this before you write to a list that is older than a year, because banks merge often and the old email domain can stop working."],
     ["Who approves a new vendor at a bank?", "Usually more than one person. The department head wants the service, vendor risk and information security check the supplier and legal agrees the contract. At a small bank the president or chief operating officer can fill several of these roles."],
-    ["How many banks and credit unions are there?", "The FDIC reported 4,205 insured banks and savings institutions at the end of September 2026. Census counted 4,410 credit unions with paid staff in 2023. Tell us the institution type and asset size you want and we research only those. The free [list of banks](/directories/list-of-banks) has every name."],
+    ["How many banks and credit unions are there?", "The FDIC reported 4,205 insured banks and savings institutions at the end of September 2026. Census counted 4,410 credit unions with paid staff in 2023. Tell us the institution type and asset size you want and we research only those. The free [list of banks](/directories/list-of-banks) has every name. Our count shows [why the number of banks keeps falling](/blog/how-many-banks-are-left)."],
 ["How many banks are in Texas?", "486 commercial banks had staff in Texas in 2023, more than in any other state. They run 6,553 branches and offices. For software and services write to the head office. For local offers ask for branch managers."],
     ["Who buys a bank teller email list?", "Recruiters, training companies and firms that sell branch tools are the usual buyers. If you sell software or services to the bank itself, ask for branch managers and heads of retail banking instead. They approve the spend."],
     ["What is the difference between a bank email list and a banking and finance email list?", "A bank email list stays with banks and credit unions. A banking and finance list is wider and can add lenders, wealth managers and payment companies. Tell us which one you want and we set the brief to match."],
@@ -7987,7 +10254,7 @@ rolePages.push({
   closing: {
     heading: "Get a banking industry email list sample built to your brief",
     body: "Send the institution types, sizes, locations and roles you want. We deliver a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to credit unions only? See the [credit union email list](/lists/credit-unions-email-list). Selling to fintech companies too? See the [fintech companies email list](/lists/fintech). Selling to finance leaders outside banking? See the [CFO email list](/lists/cfo-email-list). Raising money or selling to funds? See the [investor email list](/lists/investor-email-list).",
+    crossLink: "Selling to advisors who manage client money? See the [wealth advisor contacts](/lists/financial-advisors-email-list). Selling to the companies that own property? See the [real estate investor contacts](/lists/real-estate-investors-email-list). Selling to c stores? See the [convenience store chain contacts](/lists/convenience-stores-email-list). Selling to asset managers instead of banks? See the [investment CIO contact list](/lists/chief-investment-officer-email-list). Selling to credit unions only? See the [credit union email list](/lists/credit-unions-email-list). Selling to fintech companies too? See the [fintech companies email list](/lists/fintech). Selling to finance leaders outside banking? See the [CFO email list](/lists/cfo-email-list). Raising money or selling to funds? See the [investor email list](/lists/investor-email-list).",
   },
   tableSections: [
 {"at": "afterExtra", "id": "role-bank-market", "kicker": "BANKING MARKET DATA", "heading": "Banks and credit unions by number and size", "intro": "The number of banks keeps falling as banks merge. Here is the latest count, the split by asset size and the size of the credit union and teller groups.", "columns": ["What is counted", "Figure", "Year", "Source"], "rows": [["Insured banks and savings institutions", "4,205", "September 2026", "[FDIC Quarterly Banking Profile](https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf)"], ["Same count one year earlier", "4,379", "September 2025", "[FDIC Quarterly Banking Profile](https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf)"], ["Institutions with under $1 billion in assets", "3,159", "September 2026", "[FDIC Quarterly Banking Profile](https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf)"], ["Institutions with over $10 billion in assets", "157", "September 2026", "[FDIC Quarterly Banking Profile](https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf)"], ["People employed, as full time jobs", "2,021,211", "September 2026", "[FDIC Quarterly Banking Profile](https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf)"], ["Credit unions", "4,410 firms", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Credit unions with fewer than 20 staff", "2,511 firms", "2023", "[Census firm size tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Bank teller jobs", "339,200", "2025", "[BLS tellers](https://www.bls.gov/ooh/office-and-administrative-support/tellers.htm)"]], "close": ["Source area: United States. The FDIC counts insured banks and savings institutions. Credit unions are not in that count, so their figure comes from Census.", "Three in four insured institutions hold less than $1 billion in assets. At that size the president, the chief operating officer or the head of lending often picks vendors, so ask for two or three senior titles per bank and skip department heads. The 157 institutions above $10 billion need the opposite brief: name the department, the seniority and the region. Mergers matter for timing. The count fell by 174 in a year, so ask us to check that each bank still trades under its own name. If tellers are your audience, note that BLS expects their jobs to fall by 13 percent by 2035."]},
@@ -8304,7 +10571,7 @@ rolePages.push({
   closing: {
     heading: "Get a software engineers email list sample built to your brief",
     body: "Send the specialties, seniority, company types and locations you want. We deliver a free sample in 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the person who signs for engineering tools? See the [CTO email list](/lists/cto-email-list). Selling data tools? See the [CDO email list](/lists/cdo-email-list). Recruiting? See [B2B lead lists for recruiters](/for/recruitment).",
+    crossLink: "Selling to chip makers? See the [list of chip makers](/lists/semiconductor-industry-email-list). Need the product side of the team? See the [heads of product list](/lists/cpo-email-list). Selling to the person who signs for engineering tools? See the [CTO email list](/lists/cto-email-list). Selling data tools? See the [CDO email list](/lists/cdo-email-list). Recruiting? See [B2B lead lists for recruiters](/for/recruitment).",
   },
   tableSections: [
 {"at": "afterExtra", "id": "role-se-market", "kicker": "DEVELOPER MARKET DATA", "heading": "Where software developers work by industry, state and metro area", "intro": "Only one developer job in ten is at a software publisher. These figures show which employers and places hold the rest.", "columns": ["What is counted", "Figure", "Year", "Source"], "rows": [["Software developer jobs", "1,717,800", "2025", "[BLS software developers](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)"], ["Share in computer systems design", "29 percent", "2025", "[BLS software developers](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)"], ["Share in finance and insurance", "11 percent", "2025", "[BLS software developers](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)"], ["Share at software publishers", "10 percent", "2025", "[BLS software developers](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)"], ["State with the most: California", "284,390 jobs", "May 2025", "[BLS developer profile](https://data.bls.gov/oesprofile/?year=2025&major_group=150000&occupation=151252&measure=01&areas=INDUSTRY,STATE,MSA)"], ["Largest metro area: New York", "121,000 jobs", "May 2025", "[BLS developer profile](https://data.bls.gov/oesprofile/?year=2025&major_group=150000&occupation=151252&measure=01&areas=INDUSTRY,STATE,MSA)"], ["Second metro area: Seattle", "92,770 jobs", "May 2025", "[BLS developer profile](https://data.bls.gov/oesprofile/?year=2025&major_group=150000&occupation=151252&measure=01&areas=INDUSTRY,STATE,MSA)"], ["Openings a year for developers and testers", "106,100", "2025 to 2035", "[BLS software developers](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)"]], "close": ["Source area: United States. Each figure counts jobs held and says nothing about how many rows a list will have. Metro figures leave out self employed developers.", "If you recruit, look past product companies. Finance and insurance employs slightly more developers than software publishers do, so name that industry in your first line when you write to them. Systems design firms hold 29 percent of the jobs. Many of those people build for clients, so leave these firms out if you sell a tool that a product team must adopt. Place matters too. New York is the largest metro area, ahead of Seattle, San Jose and San Francisco. For a role that needs office days, brief one metro area and two levels of seniority. For remote roles drop the location and narrow the specialty instead."]},
@@ -8493,7 +10760,7 @@ rolePages.push({
   closing: {
     heading: "Get an AI and machine learning list sample built to your brief",
     body: "Send the titles, seniority, company types and locations you want through the [free sample form](/free-sample). We deliver a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to the person who signs for AI tools? See the [CTO email list](/lists/cto-email-list). Need every engineer? See the [software engineers email list](/lists/software-engineers-email-list). Selling to the executive who owns data? See the [CDO email list](/lists/cdo-email-list).",
+    crossLink: "Selling to chip makers? See the [semiconductor company contacts](/lists/semiconductor-industry-email-list). Selling to the person who signs for AI tools? See the [CTO email list](/lists/cto-email-list). Need every engineer? See the [software engineers email list](/lists/software-engineers-email-list). Selling to the executive who owns data? See the [CDO email list](/lists/cdo-email-list).",
   },
   serviceSchema: (() => {
     const s = serviceSchema(
@@ -8649,7 +10916,7 @@ rolePages.push({
   closing: {
     heading: "Get a Shopify store owners email list sample built to your brief",
     body: "Send the product categories, store sizes, locations and roles you want. You get a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to retailers with physical stores? See the [retail industry email list](/lists/retail-email-list). Selling to owners of local businesses? See the [small business email list](/lists/business-owners-email-list). Selling to salons and beauty professionals? See the [cosmetologists email list](/lists/cosmetologists-email-list).",
+    crossLink: "Selling to print shops? See the [email list of print shops](/lists/printing-industry-email-list). Selling to jewelers? See the [list of independent jewelers](/lists/jewelry-stores-email-list). Selling to box, bag and bottle makers? See the [packaging supplier contacts](/lists/packaging-industry-email-list). Selling to retailers with physical stores? See the [retail industry email list](/lists/retail-email-list). Selling to owners of local businesses? See the [small business email list](/lists/business-owners-email-list). Selling to salons and beauty professionals? See the [cosmetologists email list](/lists/cosmetologists-email-list).",
   },
   preview: {
     "heading": "How a Shopify store list row is laid out",
@@ -8873,7 +11140,7 @@ rolePages.push({
   closing: {
     heading: "Get an IT decision makers sample built to your brief",
     body: "Send the IT roles, industries, company size and locations you want. A free sample built to that brief arrives within 24 hours. No card, no call and no signup.",
-    crossLink: "Need vice presidents in every function? See the [VP email database](/lists/vp-email-list). Need only the most senior IT leader at each company? See the [CIO email list](/lists/cio-email-list). Selling to product and engineering teams? See the [CTO email list](/lists/cto-email-list). Selling to data leaders? See the [CDO email list](/lists/cdo-email-list). Selling to car makers and parts suppliers? See the [automobile industry email list](/lists/automobile-industry-email-list). Selling to schools? See the [schools email list](/lists/schools-email-list).",
+    crossLink: "Selling to chip makers? See the [fab and chip plant email list](/lists/semiconductor-industry-email-list). Selling to power, gas or water utilities? See the [email list of utilities](/lists/utilities-industry-email-list). Selling IT to hospitals? See the [hospital IT contacts list](/lists/hospital-it-directors-email-list). Selling to the people who plan the product? See the [chief product officers list](/lists/cpo-email-list). Need vice presidents in every function? See the [VP email database](/lists/vp-email-list). Selling to data leaders? See the [CDO email list](/lists/cdo-email-list). Selling to car makers and parts suppliers? See the [automobile industry email list](/lists/automobile-industry-email-list). Selling to schools? See the [schools email list](/lists/schools-email-list).",
   },
   tableSections: [
     {"at": "afterTitles", "id": "role-itdm-sell", "kicker": "PICK BY WHAT YOU SELL", "heading": "Which IT decision maker to contact by product", "intro": "More than one person takes part in an IT purchase. Start with the one who feels the problem.", "columns": ["You sell", "Start with", "Copy or add"], "rows": [["Managed IT services", "IT Director or IT Manager", "[CFO](/lists/cfo-email-list) at smaller companies"], ["Security tools", "Head of Security, CISO", "CIO for budget"], ["Cloud and hosting", "Head of Infrastructure", "[CTO](/lists/cto-email-list) at software companies"], ["Business software", "CIO or VP of IT", "The head of the team that will use it"], ["Hardware and telecom", "IT Manager, Procurement Manager", "IT Director for contracts"]], "close": ["Selling only to the top IT job? Order the [CIO email list](/lists/cio-email-list). It is the same order with one title rule.", "For leaders who own process and tools see the [VP of Operations email list](/lists/vp-of-operations-email-list)."]},
@@ -9020,7 +11287,7 @@ rolePages.push({
   closing: {
     heading: "Get a nurse practitioners email list sample built to your brief",
     body: "Send the NP focus areas, practice types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to neonatal units? See the [neonatologists and NICU leaders list](/lists/neonatologists-email-list). Selling to nursing leaders too? See the [nurses email list](/lists/nurses-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Selling to homes for older adults? See the [assisted living facilities email list](/lists/assisted-living-facilities-email-list). Want the clinic instead of one doctor? See the [clinics email list](/lists/clinics-email-list). Selling to women’s health practices? See the [gynecologists email list](/lists/gynecologists-email-list).",
+    crossLink: "Want the people who hire nurse practitioners? See the [provider recruiters list](/lists/healthcare-recruiters-email-list). Many work in aesthetics, see the [email list of medical spas](/lists/med-spas-email-list). Selling to neonatal units? See the [neonatologists and NICU leaders list](/lists/neonatologists-email-list). Selling to nursing leaders too? See the [nurses email list](/lists/nurses-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Selling to homes for older adults? See the [assisted living facilities email list](/lists/assisted-living-facilities-email-list). Want the clinic instead of one doctor? See the [clinics email list](/lists/clinics-email-list). Selling to women’s health practices? See the [gynecologists email list](/lists/gynecologists-email-list).",
   },
   preview: {
     heading: "How a nurse practitioner list row is laid out",
@@ -9823,7 +12090,7 @@ rolePages.push({
   closing: {
     heading: "Get a plastic surgeons email list sample built to your brief",
     body: "Send the focus areas, roles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to surgeons in every specialty? See the [surgeons email list](/lists/surgeons-email-list). Selling to eye surgeons? See the [ophthalmologist email list](/lists/ophthalmologists-email-list). Selling to skin specialists? See the [dermatologist email list](/lists/dermatologists-email-list). Selling to salons and beauty professionals? See the [cosmetologists email list](/lists/cosmetologists-email-list). Selling to practices that fit braces and aligners? See the [orthodontist email list](/lists/orthodontist-email-list).",
+    crossLink: "Selling injectables or devices? See the [medical spa contact list](/lists/med-spas-email-list). Selling to surgeons in every specialty? See the [surgeons email list](/lists/surgeons-email-list). Selling to eye surgeons? See the [ophthalmologist email list](/lists/ophthalmologists-email-list). Selling to skin specialists? See the [dermatologist email list](/lists/dermatologists-email-list). Selling to salons and beauty professionals? See the [cosmetologists email list](/lists/cosmetologists-email-list). Selling to practices that fit braces and aligners? See the [orthodontist email list](/lists/orthodontist-email-list).",
   },
   preview: {
     heading: "How a plastic surgeon list row is laid out",
@@ -10224,7 +12491,7 @@ rolePages.push({
   closing: {
     heading: "Get a general practitioners email list sample built to your brief",
     body: "Send the roles, practice types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to doctors in every specialty? See the [physicians email list](/lists/physicians-email-list). Selling to NPs in primary care? See the [nurse practitioners email list](/lists/nurse-practitioners-email-list). Selling to hearing care clinics? See the [audiologist email list](/lists/audiologists-email-list). Want the clinic instead of one doctor? See the [clinics email list](/lists/clinics-email-list). Selling diabetes or hormone products? See the [endocrinologists email list](/lists/endocrinologists-email-list). Want the people who see patients next to the doctor? See the [physician assistants email list](/lists/physician-assistants-email-list). Selling foot care products? See the [podiatrist email list](/lists/podiatrist-email-list).",
+    crossLink: "Selling to walk in medicine as well? See the [email list of urgent care centers](/lists/urgent-care-centers-email-list). Selling to doctors in every specialty? See the [physicians email list](/lists/physicians-email-list). Selling to NPs in primary care? See the [nurse practitioners email list](/lists/nurse-practitioners-email-list). Selling to hearing care clinics? See the [audiologist email list](/lists/audiologists-email-list). Want the clinic instead of one doctor? See the [clinics email list](/lists/clinics-email-list). Selling diabetes or hormone products? See the [endocrinologists email list](/lists/endocrinologists-email-list). Want the people who see patients next to the doctor? See the [physician assistants email list](/lists/physician-assistants-email-list). Selling foot care products? See the [podiatrist email list](/lists/podiatrist-email-list).",
   },
   preview: {
     heading: "How a general practitioner list row is laid out",
@@ -10643,7 +12910,7 @@ rolePages.push({
   closing: {
     heading: "Get an oncologist email list sample built to your brief",
     body: "Send the subspecialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to imaging teams? See the [radiologist email list](/lists/radiologists-email-list). Selling to doctors across specialties? See the [physicians email list](/lists/physicians-email-list). Selling to heart care teams as well? See the [cardiologist email list](/lists/cardiologists-email-list). Selling to women’s health practices? See the [gynecologists email list](/lists/gynecologists-email-list). Selling lab equipment or tests? See the [lab directors email list](/lists/lab-directors-email-list). Selling to lung specialists? See the [pulmonologists email list](/lists/pulmonologists-email-list). Selling to urology practices? See the [urologists email list](/lists/urologists-email-list).",
+    crossLink: "Selling to labs as businesses? See the [independent lab contacts](/lists/medical-laboratories-email-list). Selling to imaging teams? See the [radiologist email list](/lists/radiologists-email-list). Selling to doctors across specialties? See the [physicians email list](/lists/physicians-email-list). Selling to heart care teams as well? See the [cardiologist email list](/lists/cardiologists-email-list). Selling to women’s health practices? See the [gynecologists email list](/lists/gynecologists-email-list). Selling lab equipment or tests? See the [lab directors email list](/lists/lab-directors-email-list). Selling to lung specialists? See the [pulmonologists email list](/lists/pulmonologists-email-list). Selling to urology practices? See the [urologists email list](/lists/urologists-email-list).",
   },
   preview: {
     heading: "How an oncologist list row is laid out",
@@ -10844,7 +13111,7 @@ rolePages.push({
   closing: {
     heading: "Get a pathologist email list sample built to your brief",
     body: "Send the roles, lab types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to cancer care teams? Try the [oncologist email list](/lists/oncologists-email-list) instead. Selling to hospital purchasing? Try the [hospital procurement email list](/lists/hospital-procurement-email-list) instead. Selling to blood specialists? See the [hematologists email list](/lists/hematologists-email-list). Hiring field sales people for drug makers? See the [pharmaceutical sales representatives email list](/lists/pharmaceutical-sales-reps-email-list).",
+    crossLink: "Selling to labs as businesses? See the [reference lab contacts](/lists/medical-laboratories-email-list). Selling to cancer care teams? Try the [oncologist email list](/lists/oncologists-email-list) instead. Selling to hospital purchasing? Try the [hospital procurement email list](/lists/hospital-procurement-email-list) instead. Selling to blood specialists? See the [hematologists email list](/lists/hematologists-email-list). Hiring field sales people for drug makers? See the [pharmaceutical sales representatives email list](/lists/pharmaceutical-sales-reps-email-list).",
   },
   preview: {
     heading: "How a pathologist list row is laid out",
@@ -11435,7 +13702,7 @@ rolePages.push({
   closing: {
     heading: "Get a hospitals email list sample built to your brief",
     body: "Send the departments, hospital types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to the newborn intensive care unit? See the [neonatology email list](/lists/neonatologists-email-list). Selling to hospital leadership? See the [healthcare executives email list](/lists/healthcare-executives-email-list). Selling to hospital buyers? Try the [hospital procurement email list](/lists/hospital-procurement-email-list) instead. Selling to the anesthesia team? See the [anesthesiologists email list](/lists/anesthesiologists-email-list). Selling to homes for older adults? See the [assisted living facilities email list](/lists/assisted-living-facilities-email-list). Selling to dentists who treat children? See the [pediatric dentists email list](/lists/pediatric-dentists-email-list). Selling to the hospital pharmacy? See the [pharmacy directors email list](/lists/pharmacy-directors-email-list).",
+    crossLink: "Selling to labs as businesses? See the [medical laboratories email list](/lists/medical-laboratories-email-list). Selling IT? See the [list of IT directors in hospitals](/lists/hospital-it-directors-email-list). Selling hygiene or disinfection? See the [infection control email list](/lists/infection-control-directors-email-list). Selling HR services? See the [HR directors at hospitals list](/lists/hospital-hr-directors-email-list). Selling to the newborn intensive care unit? See the [neonatology email list](/lists/neonatologists-email-list). Selling to the anesthesia team? See the [anesthesiologists email list](/lists/anesthesiologists-email-list). Selling to dentists who treat children? See the [pediatric dentists email list](/lists/pediatric-dentists-email-list). Selling to the hospital pharmacy? See the [pharmacy directors email list](/lists/pharmacy-directors-email-list).",
   },
   preview: {
     heading: "How a hospital list row is laid out",
@@ -11656,7 +13923,7 @@ rolePages.push({
   closing: {
     heading: "Get a hospital procurement email list sample built to your brief",
     body: "Send the purchasing roles, hospital types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling equipment for newborn care? See the [NICU doctors list](/lists/neonatologists-email-list). Selling to every hospital department? Try the [hospitals email list](/lists/hospitals-email-list) instead. Selling to finance leaders? Try the [hospital CFO email list](/lists/hospital-cfo-email-list) instead. Selling lab equipment or tests? See the [lab directors email list](/lists/lab-directors-email-list).",
+    crossLink: "Selling to labs as businesses? See the [email list of lab buyers](/lists/medical-laboratories-email-list). Need the technical reviewer of an IT purchase? See the [hospital technology leaders list](/lists/hospital-it-directors-email-list). Selling benefits or staffing? See the [hospital human resources list](/lists/hospital-hr-directors-email-list). Selling equipment for newborn care? See the [NICU doctors list](/lists/neonatologists-email-list). Selling to every hospital department? Try the [hospitals email list](/lists/hospitals-email-list) instead. Selling to finance leaders? Try the [hospital CFO email list](/lists/hospital-cfo-email-list) instead. Selling lab equipment or tests? See the [lab directors email list](/lists/lab-directors-email-list).",
   },
   preview: {
     heading: "How a hospital procurement list row is laid out",
@@ -11857,7 +14124,7 @@ rolePages.push({
   closing: {
     heading: "Get a healthcare executives email list sample built to your brief",
     body: "Send the executive roles, organization types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Need the top role only? Try the [hospital CEO email list](/lists/hospital-ceo-email-list) instead. Selling to finance? See the [hospital CFO email list](/lists/hospital-cfo-email-list). Selling to homes for older adults? See the [assisted living facilities email list](/lists/assisted-living-facilities-email-list). Selling to long term care? See the [nursing homes email list](/lists/nursing-homes-email-list).",
+    crossLink: "Selling to labs as businesses? See the [lab operations leaders list](/lists/medical-laboratories-email-list). Need nursing leaders below the executive team? See the [directors of nursing list](/lists/director-of-nursing-email-list). Need the people who run the systems? See the [IT directors at hospitals list](/lists/hospital-it-directors-email-list). Need the top role only? Try the [hospital CEO email list](/lists/hospital-ceo-email-list) instead. Selling to finance? See the [hospital CFO email list](/lists/hospital-cfo-email-list). Selling to homes for older adults? See the [assisted living facilities email list](/lists/assisted-living-facilities-email-list). Selling to long term care? See the [nursing homes email list](/lists/nursing-homes-email-list).",
   },
   preview: {
     heading: "How a healthcare executive list row is laid out",
@@ -12052,7 +14319,7 @@ rolePages.push({
   closing: {
     heading: "Get a chief medical officer email list sample built to your brief",
     body: "Send the roles, organization types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to the whole leadership team? Try the [healthcare executives email list](/lists/healthcare-executives-email-list) instead. Selling to doctors? See the [physicians email list](/lists/physicians-email-list).",
+    crossLink: "Need the person who leads infection prevention? See the [list of infection preventionists](/lists/infection-control-directors-email-list). Need the person who hires the medical staff? See the [hospital HR leaders list](/lists/hospital-hr-directors-email-list). Selling to the whole leadership team? Try the [healthcare executives email list](/lists/healthcare-executives-email-list) instead. Selling to doctors? See the [physicians email list](/lists/physicians-email-list).",
   },
   preview: {
     heading: "How a chief medical officer list row is laid out",
@@ -12248,7 +14515,7 @@ rolePages.push({
   closing: {
     heading: "Get a dermatologist email list sample built to your brief",
     body: "Send the focus areas, roles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to cosmetic surgeons? Try the [plastic surgeons email list](/lists/plastic-surgeons-email-list) instead. Selling to doctors across specialties? See the [physicians email list](/lists/physicians-email-list). Selling allergy tests or treatments? See the [allergists and immunologists email list](/lists/allergists-immunologists-email-list). Selling to salons and beauty professionals? See the [cosmetologists email list](/lists/cosmetologists-email-list). Selling arthritis treatments? See the [rheumatologists email list](/lists/rheumatologists-email-list).",
+    crossLink: "Selling lasers or skin care to aesthetic businesses? See the [med spas email list](/lists/med-spas-email-list). Selling to cosmetic surgeons? Try the [plastic surgeons email list](/lists/plastic-surgeons-email-list) instead. Selling to doctors across specialties? See the [physicians email list](/lists/physicians-email-list). Selling allergy tests or treatments? See the [allergists and immunologists email list](/lists/allergists-immunologists-email-list). Selling to salons and beauty professionals? See the [cosmetologists email list](/lists/cosmetologists-email-list). Selling arthritis treatments? See the [rheumatologists email list](/lists/rheumatologists-email-list).",
   },
   preview: {
     heading: "How a dermatologist list row is laid out",
@@ -12836,7 +15103,7 @@ rolePages.push({
   closing: {
     heading: "Get a radiologist email list sample built to your brief",
     body: "Send the subspecialties, care settings and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to neurology practices too? See the [neurologist email list](/lists/neurologists-email-list). Selling to cancer care? See the [oncologist email list](/lists/oncologists-email-list). Selling to hospital buyers? See the [hospital procurement email list](/lists/hospital-procurement-email-list). Selling to blood specialists? See the [hematologists email list](/lists/hematologists-email-list). Selling to urology practices? See the [urologists email list](/lists/urologists-email-list).",
+    crossLink: "Selling X ray equipment to walk in centers? See the [urgent care clinics list](/lists/urgent-care-centers-email-list). Selling to neurology practices too? See the [neurologist email list](/lists/neurologists-email-list). Selling to cancer care? See the [oncologist email list](/lists/oncologists-email-list). Selling to hospital buyers? See the [hospital procurement email list](/lists/hospital-procurement-email-list). Selling to blood specialists? See the [hematologists email list](/lists/hematologists-email-list). Selling to urology practices? See the [urologists email list](/lists/urologists-email-list).",
   },
   preview: {
     heading: "How a radiologist list row is laid out",
@@ -13230,7 +15497,7 @@ rolePages.push({
   closing: {
     heading: "Get an aviation industry email list sample built to your brief",
     body: "Send the company types, roles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to travel companies as well? Try the [travel and tourism email list](/lists/travel-and-tourism-email-list).",
+    crossLink: "Selling to chip makers? See the [chip and component makers list](/lists/semiconductor-industry-email-list). Selling to quality teams? See the [quality control managers list](/lists/quality-managers-email-list). Selling to travel companies as well? Try the [travel and tourism email list](/lists/travel-and-tourism-email-list).",
   },
   preview: {
     heading: "How an aviation list row is laid out",
@@ -13431,7 +15698,7 @@ rolePages.push({
   closing: {
     heading: "Get a food and beverage industry email list sample built to your brief",
     body: "Send the company types, categories and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to farms and growers too? Try the [agriculture industry email list](/lists/agriculture-email-list). Selling across hotels, venues and catering? See the [hospitality industry email list](/lists/hospitality-industry-email-list). Selling to schools? See the [schools email list](/lists/schools-email-list). Selling to carriers and freight firms? See the [transportation industry email list](/lists/transportation-industry-email-list).",
+    crossLink: "Selling to print shops? See the [label and packaging printers list](/lists/printing-industry-email-list). Selling to distributors? See the [food and grocery wholesalers list](/lists/wholesalers-email-list). Selling to box, bag and bottle makers? See the [list of packaging manufacturers](/lists/packaging-industry-email-list). Selling to c stores? See the [list of convenience store owners](/lists/convenience-stores-email-list). Selling to chemical plants? See the [email list of chemical companies](/lists/chemical-industry-email-list). Selling to quality teams? See the [food safety and quality contacts](/lists/quality-managers-email-list). Selling to farms and growers too? Try the [agriculture industry email list](/lists/agriculture-email-list). Selling across hotels, venues and catering? See the [hospitality industry email list](/lists/hospitality-industry-email-list).",
   },
   preview: {
     heading: "How a food and beverage list row is laid out",
@@ -13630,7 +15897,7 @@ rolePages.push({
   closing: {
     heading: "Get a mining industry email list sample built to your brief",
     body: "Send the commodities, company types and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to plants that process what mines produce? Try the [manufacturing email list](/lists/manufacturing-email-list). Selling heavy equipment to farms too? Try the [agriculture industry email list](/lists/agriculture-email-list).",
+    crossLink: "Selling to chemical plants? See the [chemical plant contacts](/lists/chemical-industry-email-list). Selling to power, gas or water utilities? See the [utility leaders contacts](/lists/utilities-industry-email-list). Selling to plants that process what mines produce? Try the [manufacturing email list](/lists/manufacturing-email-list). Selling heavy equipment to farms too? Try the [agriculture industry email list](/lists/agriculture-email-list).",
   },
   preview: {
     heading: "How a mining list row is laid out",
@@ -13830,7 +16097,7 @@ rolePages.push({
   closing: {
     heading: "Get a restaurant email list sample built to your brief",
     body: "Send the restaurant types, ownership and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to the managers who plan staff and supplies? See the [operations managers contact list](/lists/operations-managers-email-list). Selling to the brands that supply restaurants? Try the [food and beverage industry email list](/lists/food-and-beverage-email-list). Selling to people who plan events? See the [event organizers email list](/lists/event-organizers-email-list). Selling to wineries? See the [wine industry email list](/lists/wine-industry-email-list).",
+    crossLink: "Selling to print shops? See the [printing company email list](/lists/printing-industry-email-list). Selling to distributors? See the [foodservice distributor contacts](/lists/wholesalers-email-list). Selling to c stores? See the [email list of convenience stores](/lists/convenience-stores-email-list). Selling to the managers who plan staff and supplies? See the [operations managers contact list](/lists/operations-managers-email-list). Selling to the brands that supply restaurants? Try the [food and beverage industry email list](/lists/food-and-beverage-email-list). Selling to people who plan events? See the [event organizers email list](/lists/event-organizers-email-list). Selling to wineries? See the [wine industry email list](/lists/wine-industry-email-list).",
   },
   preview: {
     heading: "How a restaurant list row is laid out",
@@ -14258,7 +16525,7 @@ rolePages.push({
   closing: {
     heading: "Get an agriculture industry email list sample built to your brief",
     body: "Send the farm types, company types and roles you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling farm equipment through manufacturers? Try the [manufacturing email list](/lists/manufacturing-email-list). Selling heavy equipment to mines? Try the [mining industry email list](/lists/mining-industry-email-list). Selling to animal clinics? See the [veterinarians email list](/lists/veterinarians-email-list). Selling to wineries? See the [wine industry email list](/lists/wine-industry-email-list).",
+    crossLink: "Selling to distributors? See the [farm supply wholesaler contacts](/lists/wholesalers-email-list). Selling to box, bag and bottle makers? See the [packaging makers list](/lists/packaging-industry-email-list). Selling to chemical plants? See the [fertilizer and chemical makers list](/lists/chemical-industry-email-list). Selling farm equipment through manufacturers? Try the [manufacturing email list](/lists/manufacturing-email-list). Selling heavy equipment to mines? Try the [mining industry email list](/lists/mining-industry-email-list). Selling to animal clinics? See the [veterinarians email list](/lists/veterinarians-email-list). Selling to wineries? See the [wine industry email list](/lists/wine-industry-email-list).",
   },
   preview: {
     heading: "How an agriculture list row is laid out",
@@ -14864,7 +17131,7 @@ rolePages.push({
   closing: {
     heading: "Get a CDO email list sample built to your brief",
     body: "Send the CDO meaning, industries and company sizes you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to the data teams below the CDO? Try the [AI and machine learning professionals email list](/lists/ai-machine-learning-professionals-email-list).",
+    crossLink: "Selling to product teams? See the [product leaders email list](/lists/cpo-email-list). Selling to the data teams below the CDO? Try the [AI and machine learning professionals email list](/lists/ai-machine-learning-professionals-email-list).",
   },
   preview: {
     heading: "How a CDO list row is laid out",
@@ -15062,7 +17329,7 @@ rolePages.push({
   closing: {
     heading: "Get a hospital CFO email list sample built to your brief",
     body: "Send the finance roles, hospital types and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
-    crossLink: "Selling to finance teams outside hospitals? See the [vice president of finance list](/lists/vp-of-finance-email-list). Selling to the rest of the hospital leadership team? Try the [healthcare executives email list](/lists/healthcare-executives-email-list). Need the person who runs IT? See the [hospital CIO email list](/lists/hospital-cio-email-list). Need the doctor who leads one department? See the [hospital department chiefs email list](/lists/hospital-department-chiefs-email-list).",
+    crossLink: "Selling benefits or pay services? See the [HR and benefits leaders in hospitals list](/lists/hospital-hr-directors-email-list). Selling to finance teams outside hospitals? See the [vice president of finance list](/lists/vp-of-finance-email-list). Selling to the rest of the hospital leadership team? Try the [healthcare executives email list](/lists/healthcare-executives-email-list). Need the person who runs IT? See the [hospital CIO email list](/lists/hospital-cio-email-list). Need the doctor who leads one department? See the [hospital department chiefs email list](/lists/hospital-department-chiefs-email-list).",
   },
   preview: {
     heading: "How a hospital CFO list row is laid out",
@@ -15303,7 +17570,7 @@ rolePages.push({
   closing: {
     heading: "Get an HVAC contractors list sample built to your brief",
     body: "Send the roles, company types and locations you want through the [free sample form](/free-sample). We deliver a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to more trades? See the [construction companies email list](/lists/construction-companies-email-list). Selling to the architects who specify equipment? See the [architects email list](/lists/architects-email-list). See the format first on the [sample lists page](/samples). Selling to people who look after buildings? See the [property managers email list](/lists/property-managers-email-list).",
+    crossLink: "Selling to distributors? See the [HVAC and plumbing distributors list](/lists/wholesalers-email-list). Selling to power, gas or water utilities? See the [gas and water utility contacts](/lists/utilities-industry-email-list). Selling to more trades? See the [construction companies email list](/lists/construction-companies-email-list). Selling to the architects who specify equipment? See the [architects email list](/lists/architects-email-list). See the format first on the [sample lists page](/samples). Selling to people who look after buildings? See the [property managers email list](/lists/property-managers-email-list).",
   },
   tableSections: [
     {"at": "afterExtra", "id": "mkt-hvac-contractors", "kicker": "BY SEASON", "heading": "When to write to an HVAC company", "intro": "Few trades depend on the calendar as much as this one. An email sent in a heat wave competes with emergency calls.", "columns": ["Time of year", "What the shop is doing", "What to offer then"], "rows": [["Spring", "Cooling check ups before the first hot days", "Maintenance plan software, booking tools, filters and parts"], ["Summer", "Emergency calls for cooling, long days", "Nothing that needs a meeting. Fast parts and overflow call answering"], ["Fall", "Heating check ups before the cold", "Financing, training, vans and tools for the new year"], ["Winter", "Emergency calls for heating", "Short offers to commercial and refrigeration firms, which are busy all year"]], "close": ["ENERGY STAR tells home owners to book cooling checks in spring and heating checks in fall, because contractors get busy in summer and winter ([ENERGY STAR checklist](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist)). Shift the calendar for warm regions, where cooling runs most of the year.", "Order the list six to eight weeks before the season you want, so that you can test the message on a small part first. The service manager feels the season most and the owner decides on contracts. BLS counts 440,900 heating and cooling technician jobs in 2025 and 68 percent of them are at contractors ([BLS HVAC technicians](https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm))."]},
@@ -15723,7 +17990,7 @@ rolePages.push({
   closing: {
     heading: "Get an electricians email list sample built to your brief",
     body: "Send the roles, company types and locations you want through the [free sample form](/free-sample). We deliver a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling to more trades? See the [construction companies email list](/lists/construction-companies-email-list). Selling to the firms that draw the plans? See the [architects email list](/lists/architects-email-list). See the format first on the [sample lists page](/samples). Selling to phone and internet providers? See the [telecom industry email list](/lists/telecom-industry-email-list).",
+    crossLink: "Selling to power, gas or water utilities? See the [electric utility email list](/lists/utilities-industry-email-list). Selling to more trades? See the [construction companies email list](/lists/construction-companies-email-list). Selling to the firms that draw the plans? See the [architects email list](/lists/architects-email-list). See the format first on the [sample lists page](/samples). Selling to phone and internet providers? See the [telecom industry email list](/lists/telecom-industry-email-list).",
   },
   tableSections: [
     {"at": "afterExtra", "id": "mkt-electricians", "kicker": "CONTRACTOR OR PLANT", "heading": "Contractor, plant or public building: where electricians work", "intro": "Most electricians work for a contractor. The rest look after one plant or one group of buildings and they have a different boss with a different budget.", "columns": ["Employer", "Share of electrician jobs, 2025", "Who buys", "Source"], "rows": [["Electrical contractors", "66 percent", "Owner, Purchasing Manager, Project Manager", "[BLS electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)"], ["Self employed", "7 percent", "The electrician", "[BLS electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)"], ["Manufacturing", "6 percent", "Maintenance Manager or Plant Manager, see the [manufacturing email list](/lists/manufacturing-email-list)", "[BLS electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)"], ["Government, without schools and hospitals", "3 percent", "Facilities department through a tender", "[BLS electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)"], ["Employment services", "2 percent", "Staffing firms, rarely a buyer of material", "[BLS electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)"]], "close": ["Source area: United States. BLS counts 821,000 electrician jobs in 2025 and expects 9 percent growth from 2025 to 2035.", "This page is about the 66 percent. A contractor list should name the owner at small firms and the purchasing manager at large ones, because the electrician on site seldom chooses the wholesaler. If you sell panels, drives or controls for machines, order maintenance managers at manufacturers in a second segment. They never show up in a contractor list, although they keep electricians on the payroll."]},
@@ -16137,7 +18404,7 @@ rolePages.push({
   closing: {
     heading: "Get a medical office managers list sample built to your brief",
     body: "Send the roles, practice types and locations you want through the [free sample form](/free-sample). We deliver a free sample within 24 hours. No card, no call and no signup.",
-    crossLink: "Selling across healthcare? See the [healthcare email list](/lists/healthcare-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Selling to eye exam practices? See the [optometrists email list](/lists/optometrists-email-list). Selling to practices that fit braces and aligners? See the [orthodontist email list](/lists/orthodontist-email-list). Selling to dentists who treat children? See the [pediatric dentists email list](/lists/pediatric-dentists-email-list).",
+    crossLink: "Selling to dental front offices? See the [email list of dental clinics](/lists/dental-clinics-email-list). Selling to walk in centers? See the [urgent care managers list](/lists/urgent-care-centers-email-list). Selling across healthcare? See the [healthcare email list](/lists/healthcare-email-list). Selling to doctors? See the [physicians email list](/lists/physicians-email-list). Selling to eye exam practices? See the [optometrists email list](/lists/optometrists-email-list). Selling to practices that fit braces and aligners? See the [orthodontist email list](/lists/orthodontist-email-list). Selling to dentists who treat children? See the [pediatric dentists email list](/lists/pediatric-dentists-email-list).",
   },
   tableSections: [
     {
@@ -16177,4 +18444,1168 @@ rolePages.push({
     ["/lists/physicians-email-list", "Physicians", "Doctors, practice owners and medical directors."],
     ["/lists/dentists-email-list", "Dentists", "Practice owners, office managers and DSO leaders."],
   ],
+});
+
+// ---------------------------------------------------------------------------
+// Printing industry email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "printing-industry",
+  slug: "printing-industry-email-list",
+  plain: true,
+  meta: {
+    title: "Printing Industry Email List by Print Type | Clean Rows",
+    description:
+      "A printing industry email list built to your brief: owners, production managers and estimators at commercial, screen and label printers. 10,000 for $199.",
+    label: "Printing industry email list",
+    serviceName: "Printing industry email list",
+    audience: "Suppliers of paper, ink, presses, software and services to printing companies",
+  },
+  hero: {
+    title: "Printing industry email list",
+    accent: "the people who run the presses",
+    intro:
+      "A printing industry email list is a file of owners, plant managers, production managers and estimators at commercial, screen, label and book printers, with exact titles, verified business emails and company details. Clean Rows researches the list to your brief after you order, by print type, company size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "printing_industry_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["OW", "Owner, Commercial Printer"], ["PM", "Production Manager"], ["ES", "Estimator"]],
+    chips: ["Verified emails", "Print type set by you"],
+  },
+  sample: { heading: "Sample rows from a printing industry email list", intro: "Real rows with emails and phone numbers masked. Every printing industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every printing industry contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a printing industry email list.",
+    titleExample: "Pressroom Manager",
+    titleNote: "Every row, checked against the print types in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who buys at a print shop: owner, production manager or estimator?",
+    intro:
+      "Most print shops are small, so one person often holds two jobs. In larger plants the work splits and each role buys something different.",
+    rows: [["Owner or President", "Signs for presses, finishing lines and large software contracts", "Always at shops under 20 staff"], ["Production Manager, Plant Manager", "Runs the floor, machine time and paper stock", "You sell consumables, maintenance or workflow tools"], ["Prepress Manager", "Files, plates, proofs and color", "You sell prepress software, plates or proofing"], ["Estimator, Customer Service Manager", "Prices jobs and talks to print buyers", "You sell estimating or web to print software"], ["Purchasing Manager", "Buys paper, ink and substrates", "Plants with 100 staff or more"], ["Sales Manager", "Wins print work from brands and agencies", "You sell lead generation or sales tools"]],
+    closing:
+      "Order the owner alone for small shops. For plants above 100 staff add the production manager and the buyer, because the owner rarely compares ink prices.",
+  },
+  count: {
+    heading: "How many printing companies can you reach?",
+    p1: "Census counted 20,909 printing companies with paid staff in 2023 and more than half of them had fewer than 5 people. The number in your file depends on the print types, sizes and states in your brief. We research it after you order, so there is no fixed total.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "PRINT TYPE FIRST", "heading": "Printing company email list: name the print type before the title", "paragraphs": ["A commercial printer, a screen printer and a label printer buy different presses, inks and software. A list that mixes them gives you three messages in one file. Start with the type, then pick the title.", "Screen printers are often apparel decorators with a few staff. Commercial printers run offset and digital presses for brands and agencies. Book printers are few and large. See the [manufacturing industry email list](/lists/manufacturing-email-list) if you sell to plants of every kind."]},
+  extraSections: [{"id": "role-printing-industry-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of a printing list make", "at": "afterExtra", "paragraphs": ["Each one fills the file with people who will never buy from you."], "list": ["Mixing screen printers with commercial printers. They use different inks, presses and software, so one message fits neither.", "Leaving the size open. More than half of all printers have fewer than 5 staff and there the owner reads every email, so a title such as purchasing manager finds nobody.", "Counting print brokers and marketing agencies as printers. They buy print but own no press, so they never need your consumables or service."]}],
+  filters: {
+    heading: "Printing industry filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Print type", "Commercial offset and digital, screen printing, labels, books or support services such as prepress"], ["Company size", "Employee bands, for example 5 to 19 or 100 and more"], ["Location", "States, metro areas or regions"], ["Title", "Owner, production, prepress, estimating or purchasing"], ["Contacts per company", "One for each company or one for each plant"], ["Exclusions", "Customers, open deals and print brokers without a press"]],
+  },
+  built: {
+    heading: "How each printing industry list is built",
+    steps: builtSteps(["Brief", "You send the print types, titles, company size, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Printing industry email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the printing industry email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a printing industry list",
+  },
+  prebuilt: {
+    heading: "Prebuilt printing industry file or a list built to your brief",
+    intro: "Printing contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file often lists every company with print in its name, from sign makers to print brokers who own no press. A list built to your brief starts from the print type and the size you sell to. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a printing industry email list",
+    rows: [["Paper, ink and substrate suppliers", "Reach the production manager and the buyer at plants that use your grade."], ["Press and finishing makers", "Write to owners of shops that are about to replace a press."], ["Print software companies", "Show estimating, MIS or web to print tools to estimators and owners. See [lead lists for SaaS sales teams](/for/saas)."], ["Service and repair firms", "Offer maintenance contracts to plants in one region."]],
+    tipsHeading: "How to get replies from print shop owners",
+    tips: ["Name the print type in the first line, for example digital labels or wide format.", "Give a number they know, such as makeready minutes or waste per job.", "Write before the busy season of their customers, not during it.", "Offer a test on one press or one job.", "Call the main number next. Owners are often on the floor."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["How do I build a printing industry email list?", "Name the print types you sell to, the company size and the states. Then add the titles that buy your product, usually the owner in small shops and the production manager in larger plants. Clean Rows researches the list to that brief after you order and verifies every business email before delivery."], ["How many printing companies are in the US?", "Census counted 20,909 printing companies with paid staff in 2023, with 22,301 locations. Of those companies 13,984 were commercial printers and 5,776 were screen printers. Shops run by one person without staff are not in these figures."], ["Can I get commercial printers only?", "Yes. Name commercial printing as the only print type and we leave out screen printers, sign makers and print brokers. Add a size range if you only want plants with their own pressroom staff."], ["Who should I contact at a printing company?", "At shops under 20 staff the owner decides almost everything. In larger plants write to the production manager about consumables and maintenance and to the estimator about software that prices jobs."]],
+  closing: {
+    heading: "Get a printing industry email list sample built to your brief",
+    body: "Send the print types, titles, company size and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to plants of every kind? See the wider [manufacturing industry email list](/lists/manufacturing-email-list). Selling packaging that printers convert? See the [packaging industry email list](/lists/packaging-industry-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-prt-types", "kicker": "PRINTERS BY TYPE", "heading": "Printing companies by type and what each one buys", "intro": "Census splits printing into four groups. The last column tells you who to ask for in each.", "columns": ["Print type", "Companies with paid staff", "What they buy", "Ask for"], "rows": [["Commercial printing (offset, digital, labels)", "13,984", "Presses, plates, paper, ink and job software", "Owner, Production Manager, Estimator"], ["Screen printing", "5,776", "Screens, inks, dryers and apparel blanks", "Owner, Shop Manager"], ["Support activities (prepress, binding)", "889", "Prepress software, plates and finishing tools", "Owner, Prepress Manager"], ["Books printing", "331", "Large presses, paper contracts and binding lines", "Plant Manager, Purchasing Manager"]], "close": ["Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}, {"at": "afterExtra", "id": "role-prt-size", "kicker": "SIZE AND STATE", "heading": "How large are printing companies and where are they?", "intro": "Most printers are small. The size you choose decides the title you ask for.", "columns": ["What is counted", "Figure"], "rows": [["Printing companies with fewer than 5 staff", "11,048"], ["Companies with 20 to 99 staff", "2,417"], ["Companies with 100 or more staff", "688"], ["Locations in California", "2,758"], ["Locations in Texas", "1,669"], ["Locations in Florida", "1,525"]], "close": ["More than half of all printing companies have fewer than 5 people, so the owner is the right contact at most of them. Only 688 companies have 100 staff or more and that is where a production manager or a buyer sits apart from the owner.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}],
+  serviceSchema: serviceSchema(
+    "Printing industry email list",
+    "Printing industry email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/printing-industry-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/manufacturing-email-list", "Manufacturing", "Plant managers and owners at manufacturers."], ["/lists/packaging-industry-email-list", "Packaging industry", "Box, label and container makers."], ["/lists/marketing-director-email-list", "Marketing directors", "The people who buy print for brands."]],
+});
+
+// ---------------------------------------------------------------------------
+// Wholesalers email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "wholesalers",
+  slug: "wholesalers-email-list",
+  plain: true,
+  meta: {
+    title: "Wholesalers Email List by Product Line | Clean Rows",
+    description:
+      "A wholesalers email list built to your brief: owners, buyers and sales leaders at distributors of durable and nondurable goods. 10,000 contacts for $199.",
+    label: "Wholesalers email list",
+    serviceName: "Wholesalers email list",
+    audience: "Manufacturers, brands, software and logistics companies that sell to wholesalers and distributors",
+  },
+  hero: {
+    title: "Wholesalers email list",
+    accent: "distributors by product line",
+    intro:
+      "A wholesalers email list is a file of owners, purchasing managers, sales leaders and warehouse managers at merchant wholesalers and distributors, with exact titles, verified business emails and company details. Clean Rows researches the list to your brief after you order, by product line, company size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "wholesalers_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["PR", "President, Industrial Distributor"], ["PU", "Purchasing Manager"], ["WM", "Warehouse Manager"]],
+    chips: ["Verified emails", "Product line set by you"],
+  },
+  sample: { heading: "Sample rows from a wholesalers email list", intro: "Real rows with emails and phone numbers masked. Every wholesalers email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every wholesalers contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a wholesalers email list.",
+    titleExample: "Category Manager, Fasteners",
+    titleNote: "Every row, checked against the product lines in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who decides at a wholesaler?",
+    intro:
+      "A wholesaler buys from makers and sells to other businesses. That gives two kinds of buyer: one for the goods and one for the tools that move them.",
+    rows: [["Owner or President", "Signs new product lines and large contracts", "Companies under 50 staff"], ["Purchasing Manager, Buyer, Category Manager", "Chooses which makers to stock", "You want to be carried as a supplier"], ["VP of Sales, Sales Manager", "Runs the reps who sell to dealers and stores", "You sell sales tools or training"], ["Warehouse Manager, Operations Manager", "Runs stock, picking and trucks", "You sell racking, scanners, forklifts or freight"], ["Controller, CFO", "Handles credit, invoices and payment terms", "You sell finance or credit tools"]],
+    closing:
+      "Write to the buyer if you want your product on their shelf. Write to the warehouse or operations manager if you sell what keeps the goods moving. For transport leaders see the [logistics email list](/lists/logistics-email-list).",
+  },
+  count: {
+    heading: "How many wholesale contacts can you get?",
+    p1: "Census counted 272,954 wholesale companies with paid staff in 2023. Most of them work in one product line, so the line you choose shapes the file far more than the total. We research the list after you order, so there is no fixed size.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "WHOLESALER OR DISTRIBUTOR", "heading": "Wholesale distributors email list: three kinds of wholesale company", "paragraphs": ["Merchant wholesalers own the stock and sell it on. Most people call them distributors. Agents and brokers arrange the sale but never own the goods, so they do not buy racking or trucks.", "Census groups the merchants into durable goods, such as machines, parts and building supplies. The other group is nondurable goods, such as food, chemicals and clothing. Pick one side or name the lines you want. For the makers behind the goods see the [manufacturing industry email list](/lists/manufacturing-email-list)."]},
+  extraSections: [{"id": "role-wholesalers-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of a wholesaler list make", "at": "afterExtra", "paragraphs": ["Each one costs replies before the first email goes out."], "list": ["Writing to the sales reps. A wholesaler has many reps and few buyers. The reps sell for the company. They do not choose new suppliers.", "Mixing agents and brokers with merchants. Agents own no stock, so they never buy racking, scanners or trucks.", "Ordering every product line at once. A food distributor and an electrical distributor need two different messages, so name the lines you serve."]}],
+  filters: {
+    heading: "Wholesalers filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Product line", "Industrial supplies, building materials, food and grocery, medical, electrical, chemicals or any line you name"], ["Wholesaler type", "Merchant wholesalers only or agents and brokers as well"], ["Company size", "Employee bands or number of locations"], ["Location", "States, metro areas or regions"], ["Title", "Owner, buyer, sales, warehouse or finance"], ["Exclusions", "Customers, open deals and competitors"]],
+  },
+  built: {
+    heading: "How each wholesalers list is built",
+    steps: builtSteps(["Brief", "You send the product lines, titles, company size, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Wholesalers email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the wholesalers email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a wholesalers list",
+  },
+  prebuilt: {
+    heading: "Prebuilt wholesalers file or a list built to your brief",
+    intro: "Wholesaler contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file mixes stores, makers and brokers that call themselves wholesale. A list built to your brief keeps the product lines and the wholesaler type you name. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a wholesalers email list",
+    rows: [["Manufacturers and brands", "Find distributors who could carry your product in a new region."], ["Logistics and warehouse suppliers", "Reach the people who run stock, picking and trucks."], ["Software companies", "Show inventory, ordering and B2B ecommerce tools. See [lead lists for SaaS sales teams](/for/saas)."], ["Finance and insurance firms", "Offer credit, factoring or cargo cover to owners and controllers."]],
+    tipsHeading: "How to get replies from wholesale buyers",
+    tips: ["Name the product line and the region in the first line.", "Show the margin or the turn rate they can expect, not only your price.", "Say which retailers or dealers already ask for your product.", "Offer a small first order with clear terms.", "Follow up before their line review, not after it."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["What is a wholesaler email list?", "A wholesaler email list is a file of decision makers at companies that buy goods in bulk and sell them to other businesses. It holds names, exact titles, verified business emails and company details. Clean Rows builds it to the product lines and regions you name."], ["How many wholesalers are there in the US?", "Census counted 272,954 wholesale companies with paid staff in 2023, with 382,081 locations. Of those 150,635 sold durable goods and 90,467 sold nondurable goods. Another 32,909 were agents and brokers who do not own the goods."], ["Can I get distributors and wholesalers in one list?", "Yes. In the US both words mean merchant wholesalers in most cases, so one brief covers both. Tell us if you also want agents and brokers, because they buy different things."], ["Who should I contact at a wholesaler?", "Ask for the buyer or category manager if you want your product stocked. Ask for the warehouse or operations manager if you sell equipment, software or freight. At small companies the owner does both."]],
+  closing: {
+    heading: "Get a wholesalers email list sample built to your brief",
+    body: "Send the product lines, titles, company size and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the makers instead? See the [manufacturing industry email list](/lists/manufacturing-email-list). Selling to stores further down the chain? See the [retail industry email list](/lists/retail-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-whl-lines", "kicker": "WHOLESALERS BY LINE", "heading": "Wholesale companies by type and product line", "intro": "The group you name decides who is in the file and what they buy.", "columns": ["Group", "Companies with paid staff", "What they sell", "Ask for"], "rows": [["Merchant wholesalers, durable goods", "150,635", "Machines, parts, building and electrical supplies", "Buyer, Warehouse Manager"], ["Merchant wholesalers, nondurable goods", "90,467", "Food, chemicals, paper and clothing", "Category Manager, Operations Manager"], ["Agents and brokers", "32,909", "Arrange sales for makers without owning stock", "Owner, Principal"], ["Grocery wholesalers (part of nondurable)", "27,396", "Food and grocery for stores and restaurants", "Category Manager, Purchasing Manager"], ["Professional and commercial equipment (part of durable)", "21,209", "Office, medical and computer equipment", "Sales Manager, Purchasing Manager"]], "close": ["A company that works in two groups is counted in both, so do not add the rows.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}, {"at": "afterExtra", "id": "role-whl-size", "kicker": "SIZE AND PEOPLE", "heading": "How large are wholesalers and who sells for them?", "intro": "Most wholesalers are small. The large ones run many branches.", "columns": ["What is counted", "Figure", "Source"], "rows": [["Wholesale companies with fewer than 5 staff", "158,793", "Census 2023"], ["Companies with 500 or more staff", "3,368", "Census 2023"], ["Locations run by those 3,368 companies", "75,674", "Census 2023"], ["Wholesale and manufacturing sales representative jobs", "1,571,400", "BLS 2025"], ["Share of reps outside technical products who work for merchant wholesalers of durable goods", "33 percent", "BLS 2025"]], "close": ["The 3,368 largest wholesalers run 75,674 branches, so ask for one contact per branch if each branch buys for itself.", "Sources: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) (2023) and [BLS wholesale and manufacturing sales representatives](https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm) (jobs in 2025, read on 28 December 2026). Source area: United States."]}],
+  serviceSchema: serviceSchema(
+    "Wholesalers email list",
+    "Wholesalers email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/wholesalers-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/manufacturing-email-list", "Manufacturing", "Plant managers and owners at manufacturers."], ["/lists/logistics-email-list", "Logistics", "Warehouse, transport and supply chain leaders."], ["/lists/retail-email-list", "Retail", "Store owners, buyers and retail leaders."]],
+});
+
+// ---------------------------------------------------------------------------
+// Financial advisors email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "financial-advisors",
+  slug: "financial-advisors-email-list",
+  plain: true,
+  meta: {
+    title: "Financial Advisors Email List for B2B Sales | Clean Rows",
+    description:
+      "A financial advisors email list built to your brief: advisors, RIA founders and wealth managers at independent and broker firms. 10,000 for $199 paid once.",
+    label: "Financial advisors email list",
+    serviceName: "Financial advisors email list",
+    audience: "Fintech, compliance, marketing and asset management firms that sell to financial advisors",
+  },
+  hero: {
+    title: "Financial advisors email list",
+    accent: "for companies that sell to advisors",
+    intro:
+      "A financial advisors email list is a file of financial advisors, wealth managers, RIA founders and the compliance and operations leads at their firms, with exact titles, verified business emails and firm details. It is for companies that sell to advisors, not a list of investors for advisors to call. Clean Rows researches it to your brief after you order. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "financial_advisors_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["FA", "Financial Advisor, Independent RIA"], ["CC", "Chief Compliance Officer"], ["WM", "Wealth Manager"]],
+    chips: ["Verified emails", "Firm type set by you"],
+  },
+  sample: { heading: "Sample rows from a financial advisors email list", intro: "Real rows with emails and phone numbers masked. Every financial advisors email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every financial advisors contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a financial advisors email list.",
+    titleExample: "Founder and Wealth Advisor",
+    titleNote: "Every row, checked against the firm types in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Advisor, founder or compliance officer: who buys what?",
+    intro:
+      "An advisor at a large firm uses the tools that head office picks. An advisor who owns the firm buys them alone. Choose the title by the firm type.",
+    rows: [["Founder, Principal, Managing Partner", "Owns an independent advisory firm and signs every tool", "Always for independent firms"], ["Financial Advisor, Wealth Manager", "Works with clients and uses planning tools", "Your product is used in client meetings"], ["Chief Compliance Officer", "Keeps records, reviews marketing and files reports", "You sell compliance, archiving or review tools"], ["Director of Operations, COO", "Runs custody, onboarding and the software of the firm", "You sell software or outsourced services"], ["Branch Manager", "Leads advisors in one office of a large firm", "You sell local events or office services"]],
+    closing:
+      "For independent firms one founder plus the compliance officer covers most buying. For advisors inside banks and large broker dealers the decision sits at head office, so see the [financial services email list](/lists/financial-services-email-list).",
+  },
+  count: {
+    heading: "How many financial advisor contacts can you get?",
+    p1: "BLS counted 299,400 personal financial advisor jobs in 2025, but many of them work inside banks and large broker dealers where head office buys. The firm types in your brief decide the size of the file. We research it after you order.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "NOT A CONSUMER LIST", "heading": "Financial advisor email list: for selling to advisors, not to their clients", "paragraphs": ["Many people who search for this list are advisors who want new clients. We do not sell consumer data or lists of private investors. This page is for companies whose customers are advisors: software, compliance, marketing, research and asset management.", "If you are an advisor who wants to reach business owners for retirement plans or employee benefits, see the [small business email list](/lists/business-owners-email-list). Those are business contacts at companies."]},
+  extraSections: [{"id": "role-financial-advisors-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of an advisor list make", "at": "afterExtra", "paragraphs": ["Each one sends your email to someone who cannot buy."], "list": ["Treating every registered representative as a buyer. Most work at large firms where head office chooses the software.", "Mixing advisors with insurance agents. Many insurance agents sell no investments, so a planning or portfolio tool does not fit them. They have their own [insurance agents email list](/lists/insurance-agents-email-list).", "Writing to advisors about compliance. The chief compliance officer owns that budget, so a compliance tool needs that title in the brief."]}],
+  filters: {
+    heading: "Financial advisors filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Firm type", "Independent RIAs, hybrid firms, broker dealer branches, insurance based advisors or bank advisors"], ["Firm size", "Number of advisors or staff"], ["Location", "States, metro areas or regions"], ["Title", "Founder, advisor, compliance, operations or branch manager"], ["Specialty", "Retirement plans, wealth management, financial planning or insurance"], ["Exclusions", "Customers, open deals and firms you already serve"]],
+  },
+  built: {
+    heading: "How each financial advisors list is built",
+    steps: builtSteps(["Brief", "You send the firm types, titles, firm size, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Financial advisors email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the financial advisors email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a financial advisors list",
+  },
+  prebuilt: {
+    heading: "Prebuilt financial advisors file or a list built to your brief",
+    intro: "Advisor contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file often counts every registered person, including people at large firms who cannot buy anything alone. A list built to your brief starts from the firm type, so the people in it can say yes. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a financial advisors email list",
+    rows: [["Wealth tech and planning software", "Reach founders of independent firms who pick their own tools. See [lead lists for SaaS sales teams](/for/saas)."], ["Compliance and archiving vendors", "Write to chief compliance officers about books and records."], ["Asset managers and model portfolio providers", "Reach advisors who build portfolios themselves."], ["Marketing agencies for advisors", "Offer websites, content and events to small firms."]],
+    tipsHeading: "How to get replies from financial advisors",
+    tips: ["Say what your product does for their clients, not only for the firm.", "Name the firm type in the first line, for example independent RIA.", "Keep claims plain. Advisors read marketing rules every day and notice big promises.", "Write to compliance about rules and to founders about growth.", "Avoid the last weeks of a quarter, when reviews and reports pile up."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["Should financial advisors buy email lists of investors?", "We do not sell lists of private investors or consumers. This page is for companies that sell to advisors. Advisors who want business clients can order business contacts, such as owners of companies that need a retirement plan."], ["How many financial advisors are in the US?", "BLS counted 299,400 personal financial advisor jobs in 2025. FINRA counted 639,723 registered representatives at broker dealer firms at the end of 2025, a wider group that includes people who are not advisors. Census counted 22,083 investment advice firms with paid staff in 2023."], ["Who buys a financial advisor email list?", "Software, compliance, research and asset management firms buy it to reach advisors and firm owners. Marketing agencies that serve advisory firms use it too. The firm type in the brief decides who can say yes."], ["Can I target independent RIAs only?", "Yes. Name independent registered investment advisers as the firm type and we leave out bank branches and large broker dealers. Add the number of advisors per firm if you sell to a certain size."]],
+  closing: {
+    heading: "Get a financial advisors email list sample built to your brief",
+    body: "Send the firm types, titles, firm size and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to banks, insurers and asset managers as companies? See the wider [financial services email list](/lists/financial-services-email-list). Selling to the people who sell insurance? See the [insurance agents email list](/lists/insurance-agents-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-fa-types", "kicker": "ADVISORS BY FIRM TYPE", "heading": "Four kinds of advisor and who decides for them", "intro": "The firm type tells you who regulates the advisor and who picks the tools.", "columns": ["Firm type", "Who oversees it", "Who picks tools and vendors"], "rows": [["Independent registered investment adviser", "The SEC for larger firms, the state for smaller ones", "The founder or principal"], ["Broker dealer firm", "FINRA", "Head office, with branch managers for local spend"], ["Hybrid advisor", "Both of the above", "The founder for the advisory side, head office for the brokerage side"], ["Bank or insurance based advisor", "Bank or insurance regulators and FINRA", "Head office of the bank or insurer"]], "close": ["The BLS page on personal financial advisors says small firms that manage client money register with state regulators and large firms register with the SEC. Read it on [BLS personal financial advisors](https://www.bls.gov/ooh/business-and-financial/personal-financial-advisors.htm) (read on 28 December 2026)."]}, {"at": "afterExtra", "id": "role-fa-facts", "kicker": "ADVISOR MARKET DATA", "heading": "Financial advisors in numbers", "intro": "Three official counts show how the advisor market splits.", "columns": ["What is counted", "Figure", "Year", "Source"], "rows": [["Personal financial advisor jobs", "299,400", "2025", "[BLS](https://www.bls.gov/ooh/business-and-financial/personal-financial-advisors.htm)"], ["Share of those jobs at securities and investment firms", "65 percent", "2025", "[BLS](https://www.bls.gov/ooh/business-and-financial/personal-financial-advisors.htm)"], ["Share of advisors who are self employed", "10 percent", "2025", "[BLS](https://www.bls.gov/ooh/business-and-financial/personal-financial-advisors.htm)"], ["FINRA registered representatives", "639,723", "End of 2025", "[FINRA Industry Snapshot 2026](https://www.finra.org/sites/default/files/2026-05/2026-Industry-Snapshot.pdf)"], ["FINRA member firms", "3,184", "End of 2025", "[FINRA Industry Snapshot 2026](https://www.finra.org/sites/default/files/2026-05/2026-Industry-Snapshot.pdf)"], ["Investment advice firms with paid staff", "22,083", "2023", "[Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"], ["Of those, firms with fewer than 5 staff", "18,782", "2023", "[Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)"]], "close": ["Most investment advice firms are very small, so the founder is the buyer. The 639,723 FINRA representatives sit at only 3,184 member firms, which is why tools for them are bought at head office. Read on 28 December 2026. Source area: United States."]}],
+  serviceSchema: serviceSchema(
+    "Financial advisors email list",
+    "Financial advisors email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/financial-advisors-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/financial-services-email-list", "Financial services", "Leaders at banks, insurers, lenders and asset managers."], ["/lists/insurance-agents-email-list", "Insurance agents", "Agency owners, producers and brokers."], ["/lists/accountants-email-list", "Accountants", "CPAs, partners and accounting firm owners."]],
+});
+
+// ---------------------------------------------------------------------------
+// Real estate investors email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "real-estate-investors",
+  slug: "real-estate-investors-email-list",
+  plain: true,
+  meta: {
+    title: "Real Estate Investors Email List by Property | Clean Rows",
+    description:
+      "A real estate investors email list built to your brief: owners and acquisition leads at landlord firms, property funds and storage firms. 10,000 for $199.",
+    label: "Real estate investors email list",
+    serviceName: "Real estate investors email list",
+    audience: "Lenders, brokers, property service firms and software companies that sell to real estate investors",
+  },
+  hero: {
+    title: "Real estate investors email list",
+    accent: "the companies that own property",
+    intro:
+      "A real estate investors email list is a file of owners, principals and acquisition leads at companies that buy and hold property: landlord companies, commercial owners, self storage operators and property funds, with exact titles, verified business emails and company details. Clean Rows researches it to your brief after you order, by property type, size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "real_estate_investors_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["PR", "Principal, Multifamily Investor"], ["AQ", "Director of Acquisitions"], ["AM", "Asset Manager"]],
+    chips: ["Verified emails", "Property type set by you"],
+  },
+  sample: { heading: "Sample rows from a real estate investors email list", intro: "Real rows with emails and phone numbers masked. Every real estate investors email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every real estate investors contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a real estate investors email list.",
+    titleExample: "Director of Acquisitions",
+    titleNote: "Every row, checked against the property types in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who decides at a real estate investment company?",
+    intro:
+      "An investment company has people who buy property and people who run it. Each buys something else from you.",
+    rows: [["Principal, Managing Partner, Owner", "Decides on deals, loans and partners", "Always"], ["Director of Acquisitions", "Finds and prices new properties", "You sell deal flow, data or brokerage"], ["Asset Manager", "Raises the value of properties already owned", "You sell renovation, energy or tenant services"], ["Property Manager", "Runs daily work at the buildings", "You sell maintenance, software or supplies"], ["CFO, Controller", "Handles loans, investors and reporting", "You sell lending or fund administration"]],
+    closing:
+      "Ask for principals and acquisition directors when you sell money or deals. Ask for asset and property managers when you sell work on buildings. For property managers at every kind of owner see the [property managers email list](/lists/property-managers-email-list).",
+  },
+  count: {
+    heading: "How many real estate investor contacts can you get?",
+    p1: "Census counted 99,647 companies with paid staff whose main business was leasing real estate in 2023. Many private investors hold property through small companies with no staff and no website, so they rarely appear in any business list. We research your list after you order.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "NOT AGENTS, NOT VENTURE INVESTORS", "heading": "Real estate investor email list: companies that own property", "paragraphs": ["Agents and brokers help others buy and sell. Investors own the property. If you want people who list homes, see the [real estate agents email list](/lists/real-estate-agents-email-list).", "Venture and private equity investors who buy stakes in companies are a different group with its own [investor email list](/lists/investor-email-list). On this page an investor is a company that owns buildings or land."]},
+  extraSections: [{"id": "role-real-estate-investors-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of an investor list make", "at": "afterExtra", "paragraphs": ["Each one fills the list with people who do not own the property you care about."], "list": ["Expecting every small landlord. Many private owners have no company website or business email, so no lawful business list can reach them all.", "Mixing agents and investors. An agent helps a deal happen but does not take a loan or renovate a building.", "Searching for investors and getting venture capital firms. Name real estate and the property type in the brief."]}],
+  filters: {
+    heading: "Real estate investors filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Property type", "Apartments, single family rentals, offices, retail, industrial, self storage or land"], ["Investor type", "Landlord companies, property funds, syndicators or family offices"], ["Portfolio size", "Number of properties or units, where public"], ["Location", "States or metro areas where they own property"], ["Title", "Principal, acquisitions, asset management, property management or finance"], ["Exclusions", "Customers, open deals and brokerages"]],
+  },
+  built: {
+    heading: "How each real estate investors list is built",
+    steps: builtSteps(["Brief", "You send the property types, investor types, titles, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Real estate investors email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the real estate investors email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a real estate investors list",
+  },
+  prebuilt: {
+    heading: "Prebuilt real estate investors file or a list built to your brief",
+    intro: "Investor contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file often mixes agents, private buyers from deed records and investors. A list built to your brief keeps the companies that own the property type you name. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a real estate investors email list",
+    rows: [["Lenders and mortgage brokers", "Offer bridge, construction or rental loans to principals. See the [mortgage brokers email list](/lists/mortgage-brokers-email-list) for the other side."], ["Property service firms", "Sell renovation, cleaning, security or energy work to asset managers."], ["Property software companies", "Show leasing, accounting or maintenance tools to operators. See [lead lists for SaaS sales teams](/for/saas)."], ["Brokers and deal sourcers", "Bring off market deals to acquisition directors."]],
+    tipsHeading: "How to get replies from property investors",
+    tips: ["Name the property type and the market in the first line.", "Give a number they use, such as cost per unit or days to close.", "Send one deal or one case, not a brochure.", "Write to acquisitions about buying and to asset managers about holding.", "Follow up after month end, when reports are done."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["How do I get a quality email list of real estate investors?", "Decide which property type and which market you serve first. Then name the investor type, such as landlord companies or property funds. Add the titles that buy from you. Clean Rows researches the list to that brief after you order and verifies every business email before delivery."], ["Is a real estate investor list the same as a cash buyers list?", "No. A cash buyers list usually comes from deed records of private people. Our list holds business contacts at companies that own property. We do not sell consumer data."], ["Can I get real estate investors in one state?", "Yes. Name the states or metro areas where the companies own property. Census counted the most leasing locations in California, New York and Texas in 2023."], ["Do you include individual landlords?", "Only when they run a company with a business website or a business email. Private people who own a few homes in their own name are consumers and are not in our lists."]],
+  closing: {
+    heading: "Get a real estate investors email list sample built to your brief",
+    body: "Send the property types, investor types, titles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to the agents who list the property? See the [real estate agents email list](/lists/real-estate-agents-email-list). Selling to the managers who run the buildings? See the [property managers email list](/lists/property-managers-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-rei-types", "kicker": "INVESTORS BY PROPERTY TYPE", "heading": "Real estate owners by property type", "intro": "Census counts companies whose main business is renting out property. The type changes the buyer and the message.", "columns": ["Property type", "Companies with paid staff", "Locations", "Ask for"], "rows": [["Residential buildings (apartments and homes)", "53,449", "74,459", "Principal, Asset Manager, Property Manager"], ["Nonresidential buildings (offices, retail, industrial)", "30,955", "34,559", "Principal, Director of Acquisitions"], ["Self storage", "8,312", "18,564", "Owner, Operations Director"], ["Other property, such as land", "7,250", "8,957", "Owner, Principal"]], "close": ["Self storage owners run more than two sites each on average, so one contact at head office can cover many locations.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}, {"at": "afterExtra", "id": "role-rei-facts", "kicker": "SIZE AND STATE", "heading": "How large are property owning companies and where are they?", "intro": "Most companies that lease property are small. A few run thousands of sites.", "columns": ["What is counted", "Figure", "Source"], "rows": [["Companies that lease real estate, with paid staff", "99,647", "Census 2023"], ["Of those, companies with fewer than 5 staff", "80,211", "Census 2023"], ["Locations in California", "18,148", "Census 2023"], ["Locations in New York", "15,695", "Census 2023"], ["Locations in Texas", "12,399", "Census 2023"], ["Property, real estate and community association manager jobs", "460,400", "BLS 2025"]], "close": ["Sources: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) (2023) and [BLS property, real estate and community association managers](https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm) (jobs in 2025). Read on 28 December 2026. Source area: United States."]}],
+  serviceSchema: serviceSchema(
+    "Real estate investors email list",
+    "Real estate investors email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/real-estate-investors-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/real-estate-agents-email-list", "Real estate agents", "Agents, brokers and brokerage owners."], ["/lists/property-managers-email-list", "Property managers", "Property and community association managers."], ["/lists/mortgage-brokers-email-list", "Mortgage brokers", "Loan officers and brokerage owners."]],
+});
+
+// ---------------------------------------------------------------------------
+// Jewelry stores email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "jewelry-stores",
+  slug: "jewelry-stores-email-list",
+  plain: true,
+  meta: {
+    title: "Jewelry Stores Email List: Owners and Buyers | Clean Rows",
+    description:
+      "A jewelry stores email list built to your brief: owners, buyers and store managers at independent jewelers and chains, by state. 10,000 contacts for $199.",
+    label: "Jewelry stores email list",
+    serviceName: "Jewelry stores email list",
+    audience: "Jewelry makers, wholesalers, software, insurance and display suppliers that sell to jewelry stores",
+  },
+  hero: {
+    title: "Jewelry stores email list",
+    accent: "owners and buyers at jewelers",
+    intro:
+      "A jewelry stores email list is a file of owners, buyers and store managers at independent jewelers, bridal and diamond stores and jewelry chains, with exact titles, verified business emails and store details. Clean Rows researches it to your brief after you order, by store type, number of stores and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "jewelry_stores_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["OW", "Owner, Independent Jeweler"], ["BU", "Jewelry Buyer"], ["SM", "Store Manager"]],
+    chips: ["Verified emails", "Store type set by you"],
+  },
+  sample: { heading: "Sample rows from a jewelry stores email list", intro: "Real rows with emails and phone numbers masked. Every jewelry stores email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every jewelry stores contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a jewelry stores email list.",
+    titleExample: "Owner and Bench Jeweler",
+    titleNote: "Every row, checked against the store types in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who buys for a jewelry store?",
+    intro:
+      "At an independent store the owner chooses almost everything. At a chain the buyers sit at head office.",
+    rows: [["Owner, President", "Chooses brands, lines, software and insurance", "Independent stores, always"], ["Buyer, Merchandise Manager", "Picks the lines a chain carries", "Chains with several stores"], ["Store Manager", "Runs staff, displays and events at one store", "You sell local services or store supplies"], ["Bench Jeweler", "Does repairs, sizing and custom work", "You sell tools, findings or repair services"], ["Marketing Manager", "Runs ads, email and events", "You sell marketing services or software"]],
+    closing:
+      "Ask for the owner at independent jewelers. Ask for buyers at chains, because a store manager there cannot add a new line.",
+  },
+  count: {
+    heading: "How many jewelry store contacts can you get?",
+    p1: "Census counted 14,143 jewelry store companies with paid staff and 19,897 stores in 2023. About seven in ten companies had fewer than 5 staff, so most files hold one owner per store. We research the list after you order.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "INDEPENDENT OR CHAIN", "heading": "Jewelry store owners email list: independents and chains need two messages", "paragraphs": ["Independent jewelers buy from reps and trade shows and decide quickly. Chains decide at head office on a fixed calendar. Split the two in your brief and write to each in its own way.", "Jewelry wholesalers and makers are a different group. Census counted 6,750 jewelry and precious metal wholesale companies in 2023. Tell us if you want them in a separate part of the file. For stores of every kind see the [retail industry email list](/lists/retail-email-list)."]},
+  extraSections: [{"id": "role-jewelry-stores-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of a jewelry store list make", "at": "afterExtra", "paragraphs": ["Each one sends a good offer to someone who cannot say yes."], "list": ["Writing to store managers at chains. The buying office decides what the chain carries.", "Mailing in the holiday season. Owners are on the floor from November to December and read little email.", "Mixing stores with makers and wholesalers. They buy stones and tools, not displays and store software."]}],
+  filters: {
+    heading: "Jewelry stores filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Store type", "Independent jewelers, bridal and diamond stores, watch retailers, chains or online jewelers"], ["Number of stores", "One store, small groups or chains"], ["Location", "States, metro areas or regions"], ["Title", "Owner, buyer, store manager, bench jeweler or marketing"], ["Contacts per company", "One for each company or one for each store"], ["Exclusions", "Customers, open deals and stores you already supply"]],
+  },
+  built: {
+    heading: "How each jewelry stores list is built",
+    steps: builtSteps(["Brief", "You send the store types, titles, number of stores, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Jewelry stores email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the jewelry stores email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a jewelry stores list",
+  },
+  prebuilt: {
+    heading: "Prebuilt jewelry stores file or a list built to your brief",
+    intro: "Jewelry store contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file often mixes jewelry stores with pawn shops, gift shops and makers. A list built to your brief keeps the store types you name. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a jewelry stores email list",
+    rows: [["Jewelry makers and brands", "Find independent stores that could carry your line."], ["Wholesalers of diamonds and findings", "Reach owners and bench jewelers who buy stones and parts."], ["Point of sale and inventory software", "Show tools to owners of single stores and small groups. See [lead lists for SaaS sales teams](/for/saas)."], ["Insurance and security firms", "Offer jewelers block cover, safes and alarms to owners."]],
+    tipsHeading: "How to get replies from jewelry store owners",
+    tips: ["Name the category they sell, such as bridal or watches.", "Show what sells through in stores like theirs.", "Write before the busy season, not in November or December.", "Offer a small first order or memo terms.", "Call the store next. Owners often work the counter."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["How many jewelry stores are in the US?", "Census counted 19,897 jewelry stores run by 14,143 companies with paid staff in 2023. Most companies are small: 9,953 had fewer than 5 staff. Stores run by one owner without staff are not in that count."], ["Can I get independent jewelers only?", "Yes. Name independent jewelers as the store type and set one to three stores per company. We leave out chains, department stores and online only sellers."], ["How do I find jewelry store owner emails?", "For a few stores, check the store website, the contact page and the owner's profile, then verify the address. For hundreds of stores a list built to your brief saves the research. Clean Rows verifies every business email before delivery."], ["Does the list include jewelry wholesalers?", "Only if you ask. Wholesalers and makers buy different things from stores, so we keep them in a separate part of the file with their own label."]],
+  closing: {
+    heading: "Get a jewelry stores email list sample built to your brief",
+    body: "Send the store types, titles, number of stores and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to stores of every kind? See the wider [retail industry email list](/lists/retail-email-list). Selling to jewelers who sell online? See the [Shopify store owners email list](/lists/shopify-store-owners-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-jwl-size", "kicker": "STORES BY COMPANY SIZE", "heading": "Independent jewelers and chains in numbers", "intro": "A few large companies run many stores. Thousands of small owners run one each.", "columns": ["Company size", "Companies", "Stores", "Who to write to"], "rows": [["Fewer than 5 staff", "9,953", "9,979", "The owner"], ["5 to 19 staff", "3,752", "3,997", "Owner, then store manager"], ["20 to 499 staff", "407", "1,345", "Owner and buyer"], ["500 or more staff", "31", "4,576", "Buyer at head office"]], "close": ["Rows for 5 to 19 staff and 20 to 499 staff are our sums of Census size bands. The 31 largest companies run 4,576 stores, close to one store in four. A store manager there does not pick new lines, so write to the buying office.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}, {"at": "afterExtra", "id": "role-jwl-facts", "kicker": "STATE AND PEOPLE", "heading": "Where jewelry stores are and who works there", "intro": "Four states hold close to four in ten jewelry stores.", "columns": ["What is counted", "Figure", "Source"], "rows": [["Jewelry stores in California", "2,623", "Census 2023"], ["Jewelry stores in New York", "1,947", "Census 2023"], ["Jewelry stores in Florida", "1,868", "Census 2023"], ["Jewelry stores in Texas", "1,575", "Census 2023"], ["Jeweler and precious stone and metal worker jobs", "32,800", "BLS 2025"], ["Share of those jewelers who are self employed", "32 percent", "BLS 2025"]], "close": ["Sources: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) (2023) and [BLS jewelers and precious stone and metal workers](https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm) (2025). Read on 28 December 2026. Source area: United States."]}],
+  serviceSchema: serviceSchema(
+    "Jewelry stores email list",
+    "Jewelry stores email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/jewelry-stores-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/retail-email-list", "Retail", "Store owners, buyers and retail leaders."], ["/lists/shopify-store-owners-email-list", "Shopify store owners", "Owners and ecommerce leads at online stores."], ["/lists/business-owners-email-list", "Small business", "Owners and founders of small companies."]],
+});
+
+// ---------------------------------------------------------------------------
+// Packaging industry email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "packaging-industry",
+  slug: "packaging-industry-email-list",
+  plain: true,
+  meta: {
+    title: "Packaging Industry Email List by Material | Clean Rows",
+    description:
+      "A packaging industry email list built to your brief: plant managers, buyers and packaging engineers at box, bag, bottle and can makers. 10,000 for $199.",
+    label: "Packaging industry email list",
+    serviceName: "Packaging industry email list",
+    audience: "Suppliers of resin, board, machines, inks and services to packaging makers",
+  },
+  hero: {
+    title: "Packaging industry email list",
+    accent: "makers of boxes, bags, bottles and cans",
+    intro:
+      "A packaging industry email list is a file of plant managers, purchasing managers, packaging engineers and sales leaders at companies that make boxes, bags, bottles, cans and labels, with exact titles, verified business emails and company details. Clean Rows researches it to your brief after you order, by material, company size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "packaging_industry_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["PL", "Plant Manager, Corrugated Boxes"], ["PU", "Purchasing Manager"], ["PE", "Packaging Engineer"]],
+    chips: ["Verified emails", "Material set by you"],
+  },
+  sample: { heading: "Sample rows from a packaging industry email list", intro: "Real rows with emails and phone numbers masked. Every packaging industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every packaging industry contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a packaging industry email list.",
+    titleExample: "Plant Manager, Folding Cartons",
+    titleNote: "Every row, checked against the materials in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who buys at a packaging plant?",
+    intro:
+      "Packaging plants run around the clock. The person who buys depends on what you sell.",
+    rows: [["Plant Manager", "Runs output, staff and machine time at one plant", "You sell equipment, maintenance or services"], ["Purchasing Manager, Buyer", "Buys board, resin, film, ink and glue", "You sell raw materials"], ["Packaging Engineer", "Designs packs and tests materials", "You sell new materials or design tools"], ["Quality Manager", "Keeps food and medical packs to standard", "You sell testing or inspection"], ["VP of Sales", "Wins contracts from brands", "You sell sales tools or market data"]],
+    closing:
+      "Large packaging companies run many plants, so ask for one plant manager per plant and one buyer at head office. For quality leaders in every industry see the [quality managers email list](/lists/quality-managers-email-list).",
+  },
+  count: {
+    heading: "How many packaging industry contacts can you get?",
+    p1: "Packaging is spread over several industry codes, from paper boxes to glass bottles, so no single count covers it. The tables below show the main groups. We research your list after you order, to the materials you name.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "MAKERS OR BUYERS OF PACKAGING", "heading": "Packaging companies email list: makers and buyers are two lists", "paragraphs": ["A box maker buys board, glue and machines. A food brand buys finished boxes. If you sell packaging, your buyers are brands and their packaging engineers, so see the [food and beverage industry email list](/lists/food-and-beverage-email-list) or the [manufacturing industry email list](/lists/manufacturing-email-list).", "This page is for selling to the makers of packaging and to contract packers who fill and label goods for others."]},
+  extraSections: [{"id": "role-packaging-industry-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of a packaging list make", "at": "afterExtra", "paragraphs": ["Each one sends a message to the wrong side of the supply chain."], "list": ["Mixing makers of packaging with brands that buy it. A box maker needs board and machines. A brand needs boxes.", "Writing only to head office. In box and can companies each plant has its own manager who feels the problem first.", "Ordering all materials at once. Glass, plastic and paper plants use different machines and buy from different suppliers."]}],
+  filters: {
+    heading: "Packaging industry filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Material", "Corrugated, folding cartons, paper bags, plastic film and bags, bottles, cans, glass or labels"], ["Company type", "Makers or contract packers and labelers"], ["Company size", "Employee bands or number of plants"], ["Location", "States, metro areas or regions"], ["Title", "Plant, purchasing, engineering, quality or sales"], ["Exclusions", "Customers, open deals and competitors"]],
+  },
+  built: {
+    heading: "How each packaging industry list is built",
+    steps: builtSteps(["Brief", "You send the materials, titles, company size, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Packaging industry email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the packaging industry email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a packaging industry list",
+  },
+  prebuilt: {
+    heading: "Prebuilt packaging industry file or a list built to your brief",
+    intro: "Packaging contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file often mixes makers, distributors and brands that only buy packaging. A list built to your brief keeps the materials and company types you name. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a packaging industry email list",
+    rows: [["Raw material suppliers", "Reach buyers of board, resin, film and ink at plants that use your grade."], ["Machine makers", "Write to plant managers about forming, filling and printing lines."], ["Testing and inspection firms", "Offer checks to quality managers at food and medical packaging plants."], ["Software and automation firms", "Show planning and line software to plant leaders. See [lead lists for SaaS sales teams](/for/saas)."]],
+    tipsHeading: "How to get replies from packaging plants",
+    tips: ["Name the material and the process in the first line.", "Give a number they track, such as scrap rate or line speed.", "Say which standard you meet if they serve food or medical brands.", "Offer a trial run on one line.", "Write to the plant, not only to head office."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["What is a packaging industry email list?", "A packaging industry email list is a file of decision makers at companies that make boxes, bags, bottles, cans and labels. It holds names, exact titles, verified business emails and company details. Clean Rows builds it to the materials and regions you name."], ["How many packaging companies are in the US?", "No single count exists, because Census files packaging under several codes. In 2023 it counted 2,037 converted paper product companies, including 550 corrugated box makers, plus 183 plastic bottle makers, 62 metal can makers and 35 glass container makers with paid staff."], ["Can I target corrugated box makers only?", "Yes. Name corrugated and solid fiber boxes as the only material. Census counted 550 such companies with 1,165 plants in 2023, so ask for one contact per plant if each plant buys for itself."], ["Does the list include companies that buy packaging?", "Only if you ask. Brands that buy packaging are a different group. We build them as their own part of the file, by industry, for example food, cosmetics or medical devices."]],
+  closing: {
+    heading: "Get a packaging industry email list sample built to your brief",
+    body: "Send the materials, titles, company size and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to plants of every kind? See the wider [manufacturing industry email list](/lists/manufacturing-email-list). Selling to the printers who print labels and cartons? See the [printing industry email list](/lists/printing-industry-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-pkg-materials", "kicker": "PACKAGING BY MATERIAL", "heading": "Packaging makers by material: companies and plants", "intro": "Some groups have thousands of small companies. Others have a few dozen with many plants each.", "columns": ["Material", "Companies with paid staff", "Plants", "Plants per company"], "rows": [["Corrugated and solid fiber boxes", "550", "1,165", "2.1"], ["Folding paperboard boxes", "278", "462", "1.7"], ["Paper bags and coated paper", "497", "715", "1.4"], ["Plastic bags and pouches", "281", "376", "1.3"], ["Plastic packaging film and sheet", "321", "426", "1.3"], ["Plastic bottles", "183", "474", "2.6"], ["Metal cans", "62", "170", "2.7"], ["Glass containers", "35", "75", "2.1"], ["Packaging and labeling services", "1,654", "1,972", "1.2"]], "close": ["Can, bottle and box makers run more than two plants each on average, so a buyer at head office often buys for several plants. Plants per company is our own division.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}, {"at": "afterExtra", "id": "role-pkg-states", "kicker": "WHERE THE PLANTS ARE", "heading": "Converted paper packaging plants by state", "intro": "Paper and board packaging is spread across the Midwest as well as the coasts.", "columns": ["State", "Companies", "Plants", "Staff"], "rows": [["California", "245", "323", "17,964"], ["Ohio", "174", "240", "19,068"], ["Texas", "156", "215", "13,144"], ["Illinois", "163", "209", "14,856"], ["Pennsylvania", "162", "205", "17,588"], ["Wisconsin", "126", "169", "19,208"]], "close": ["Wisconsin has fewer plants than California but more staff, so its plants are larger on average.", "Converted paper product manufacturing, which includes boxes, cartons and paper bags. Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}],
+  serviceSchema: serviceSchema(
+    "Packaging industry email list",
+    "Packaging industry email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/packaging-industry-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/manufacturing-email-list", "Manufacturing", "Plant managers and owners at manufacturers."], ["/lists/printing-industry-email-list", "Printing industry", "Owners and production leads at printers."], ["/lists/food-and-beverage-email-list", "Food and beverage", "Leaders at food and drink makers and brands."]],
+});
+
+// ---------------------------------------------------------------------------
+// Convenience stores email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "convenience-stores",
+  slug: "convenience-stores-email-list",
+  plain: true,
+  meta: {
+    title: "Convenience Stores Email List for Owners | Clean Rows",
+    description:
+      "A convenience stores email list built to your brief: owners, district managers and category buyers at c stores and fuel station stores. 10,000 for $199.",
+    label: "Convenience stores email list",
+    serviceName: "Convenience stores email list",
+    audience: "Food, drink, tobacco, payment and equipment suppliers that sell to convenience stores",
+  },
+  hero: {
+    title: "Convenience stores email list",
+    accent: "owners and buyers of c stores",
+    intro:
+      "A convenience stores email list is a file of owners, district managers, store managers and category buyers at convenience stores and at fuel stations with a store, with exact titles, verified business emails and store details. Clean Rows researches it to your brief after you order, by store type, number of stores and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "convenience_stores_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["OW", "Owner, 6 Store Chain"], ["DM", "District Manager"], ["CM", "Category Manager, Beverages"]],
+    chips: ["Verified emails", "Fuel or no fuel, set by you"],
+  },
+  sample: { heading: "Sample rows from a convenience stores email list", intro: "Real rows with emails and phone numbers masked. Every convenience stores email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every convenience stores contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a convenience stores email list.",
+    titleExample: "Category Manager, Packaged Beverages",
+    titleNote: "Every row, checked against the store types in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who decides at a convenience store chain?",
+    intro:
+      "Single stores are run by the owner. Chains split the buying between head office and the field.",
+    rows: [["Owner, President", "Signs for equipment, payment systems and suppliers", "Single stores and small chains"], ["Category Manager, Buyer", "Picks the drinks, snacks and tobacco a chain carries", "Chains with central buying"], ["Director of Operations", "Runs store standards, staff and equipment", "Chains with 10 stores or more"], ["District Manager", "Looks after a group of stores in one area", "You sell services or need store visits"], ["Store Manager", "Runs one store day to day", "Single stores owned by a larger company"]],
+    closing:
+      "Ask for owners at small chains and category managers at large ones. A store manager in a chain follows head office on what to stock.",
+  },
+  count: {
+    heading: "How many convenience store contacts can you get?",
+    p1: "Census counts convenience stores in two places: stores without fuel and fuel stations with a store. Together that was 132,994 locations in 2023, most of them at fuel stations. We research your list after you order, to the store types you name.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "FUEL OR NO FUEL", "heading": "Convenience store owners email list: do not forget the fuel stations", "paragraphs": ["Most convenience stores in the US sell fuel. Census files them as gasoline stations with convenience stores, not as convenience stores. A brief that asks only for convenience stores misses most of the market.", "Stores without fuel are more often single shops in cities. Stores with fuel are more often part of chains along roads. For food shops of every size see the [food and beverage industry email list](/lists/food-and-beverage-email-list) and for stores of every kind the [retail industry email list](/lists/retail-email-list)."]},
+  extraSections: [{"id": "role-convenience-stores-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of a convenience store list make", "at": "afterExtra", "paragraphs": ["Each one makes the list smaller or slower than it needs to be."], "list": ["Leaving out fuel stations. Census counts most convenience stores as fuel stations with a store.", "Writing to store managers at chains. Category managers at head office choose what goes on the shelf.", "Treating each store as a separate owner. Many owners run several stores under different names, so ask for one contact per company if you sell to owners."]}],
+  filters: {
+    heading: "Convenience stores filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Store type", "Convenience stores without fuel, fuel stations with a store or both"], ["Number of stores", "Single stores, small chains or large chains"], ["Location", "States, metro areas or highway corridors"], ["Title", "Owner, category manager, operations, district or store manager"], ["Contacts per company", "One for each company or one for each store"], ["Exclusions", "Customers, open deals and stores you already supply"]],
+  },
+  built: {
+    heading: "How each convenience stores list is built",
+    steps: builtSteps(["Brief", "You send the store types, titles, number of stores, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Convenience stores email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the convenience stores email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a convenience stores list",
+  },
+  prebuilt: {
+    heading: "Prebuilt convenience stores file or a list built to your brief",
+    intro: "Convenience store contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file often holds store phone numbers and no named owner. A list built to your brief names the owner or the buyer at each company you choose. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a convenience stores email list",
+    rows: [["Food and drink brands", "Find owners and category managers who add new lines."], ["Payment and point of sale firms", "Offer checkout and card systems to owners of small chains. See [lead lists for SaaS sales teams](/for/saas)."], ["Equipment and service firms", "Sell coolers, coffee machines, ATMs and repairs."], ["Distributors", "Reach stores in a new delivery area."]],
+    tipsHeading: "How to get replies from store owners",
+    tips: ["Name the category and the margin per unit in the first line.", "Say which stores near them already carry it.", "Keep it to a short email they can read on a phone.", "Offer a starter case or a trial month.", "Call the store in the quiet hours of mid morning."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["How many convenience stores are in the US?", "Census counted 36,992 convenience stores without fuel and 96,002 fuel stations with a convenience store in 2023, all with paid staff. That makes 132,994 locations. Most of them sell fuel."], ["Can I get convenience store owners only?", "Yes. Ask for owners and set one to nine stores per company. We leave out store managers at large chains, who do not choose suppliers."], ["Does the list include gas stations?", "Only if you ask. In most cases you should. Fuel stations with a store make up most of the convenience market in Census counts."], ["Where can I buy a convenience store email list?", "You can buy a prebuilt file from a data seller or order a list built to your brief. Clean Rows researches the list after you order and verifies every business email before delivery. 10,000 contacts cost $199, paid once."]],
+  closing: {
+    heading: "Get a convenience stores email list sample built to your brief",
+    body: "Send the store types, titles, number of stores and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to stores of every kind? See the wider [retail industry email list](/lists/retail-email-list). Selling to fuel companies upstream? See the [oil and gas industry email list](/lists/oil-and-gas-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-cs-types", "kicker": "STORES WITH AND WITHOUT FUEL", "heading": "Convenience stores with and without fuel", "intro": "The two groups differ in size, owners and what they buy.", "columns": ["What is counted", "Stores without fuel", "Fuel stations with a store"], "rows": [["Companies with paid staff", "34,675", "53,268"], ["Locations", "36,992", "96,002"], ["Companies with fewer than 5 staff", "25,240", "28,998"], ["Companies with 500 or more staff", "57", "225"], ["Locations run by those large companies", "1,420", "33,733"]], "close": ["Large chains run about one in three fuel station stores but very few stores without fuel. That is why a brief for chains should name fuel stations and a brief for single owners can include both.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}, {"at": "afterExtra", "id": "role-cs-states", "kicker": "STORES BY STATE", "heading": "Where the convenience stores are", "intro": "The leading states differ between the two groups.", "columns": ["State", "Stores without fuel", "Fuel stations with a store"], "rows": [["Texas", "3,965", "9,720"], ["California", "3,112", "6,766"], ["Florida", "3,208", "5,539"], ["New York", "4,264", "3,560"], ["Georgia", "1,899", "4,644"]], "close": ["New York has more stores without fuel than any other state and fewer fuel station stores than Texas, California or Florida. City stores and highway stores need different offers.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}],
+  serviceSchema: serviceSchema(
+    "Convenience stores email list",
+    "Convenience stores email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/convenience-stores-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/retail-email-list", "Retail", "Store owners, buyers and retail leaders."], ["/lists/food-and-beverage-email-list", "Food and beverage", "Leaders at food and drink makers and brands."], ["/lists/business-owners-email-list", "Small business", "Owners and founders of small companies."]],
+});
+
+// ---------------------------------------------------------------------------
+// Chemical industry email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "chemical-industry",
+  slug: "chemical-industry-email-list",
+  plain: true,
+  meta: {
+    title: "Chemical Industry Email List by Product Group | Clean Rows",
+    description:
+      "A chemical industry email list built to your brief: plant managers, EHS, procurement and R and D leaders at chemical makers by product. 10,000 for $199.",
+    label: "Chemical industry email list",
+    serviceName: "Chemical industry email list",
+    audience: "Suppliers of equipment, safety, lab, logistics and software to chemical manufacturers",
+  },
+  hero: {
+    title: "Chemical industry email list",
+    accent: "plant, safety and buying leaders",
+    intro:
+      "A chemical industry email list is a file of plant managers, EHS managers, procurement leaders, R and D directors and quality managers at chemical manufacturers, with exact titles, verified business emails and company details. Clean Rows researches it to your brief after you order, by product group, company size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "chemical_industry_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["PL", "Plant Manager, Specialty Chemicals"], ["EH", "EHS Manager"], ["PR", "Procurement Director"]],
+    chips: ["Verified emails", "Product group set by you"],
+  },
+  sample: { heading: "Sample rows from a chemical industry email list", intro: "Real rows with emails and phone numbers masked. Every chemical industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every chemical industry contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a chemical industry email list.",
+    titleExample: "EHS Manager, Coatings Plant",
+    titleNote: "Every row, checked against the product groups in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who buys at a chemical plant?",
+    intro:
+      "Safety, quality and buying are separate jobs at most chemical plants. Each one owns a budget.",
+    rows: [["Plant Manager, Site Director", "Runs output, staff and capital spending at one site", "You sell equipment or plant services"], ["EHS Manager", "Owns safety, permits and environmental reports", "You sell safety gear, monitoring or compliance tools"], ["Procurement Director, Buyer", "Buys raw materials, packaging and services", "You sell raw materials or freight"], ["R and D Director, Lab Manager", "Runs product development and testing", "You sell lab equipment or new ingredients"], ["Quality Manager", "Keeps each batch to specification", "You sell testing or inspection"], ["Process Engineer", "Improves yield and uptime", "You sell process equipment or software"]],
+    closing:
+      "Name two titles when your product touches both safety and output. For lab leaders in every industry see the [lab directors email list](/lists/lab-directors-email-list).",
+  },
+  count: {
+    heading: "How many chemical industry contacts can you get?",
+    p1: "Census counted 10,317 chemical companies with paid staff and 14,543 plants in 2023. That count also holds drug makers, which have their own page. We research your list after you order, to the product groups you name.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "PRODUCT GROUP FIRST", "heading": "Chemical companies email list: product group decides the buyer", "paragraphs": ["A paint maker, a fertilizer plant and a soap factory all count as chemical makers. They buy different raw materials and follow different rules. Start the brief with the product group.", "Drug makers are part of chemical manufacturing in Census tables but sell into health care. See the [pharmaceutical industry email list](/lists/pharmaceutical-industry-email-list) for them. For fuels and refining see the [oil and gas industry email list](/lists/oil-and-gas-email-list)."]},
+  extraSections: [{"id": "role-chemical-industry-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of a chemical list make", "at": "afterExtra", "paragraphs": ["Each one sends the right message to the wrong person."], "list": ["Leaving drug makers in the file. They count as chemical makers in Census tables but buy like health care companies.", "Writing to the plant manager about safety tools. The EHS manager owns that budget and the plant manager passes it on.", "Mixing makers and distributors. A distributor buys freight and storage, not reactors or lab instruments."]}],
+  filters: {
+    heading: "Chemical industry filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Product group", "Basic chemicals, resins, agricultural chemicals, paints and coatings, soaps and cleaners or other chemical products"], ["Company size", "Employee bands or number of plants"], ["Location", "States, metro areas or regions"], ["Title", "Plant, EHS, procurement, R and D, quality or engineering"], ["Contacts per company", "One for each company or one for each plant"], ["Exclusions", "Customers, open deals, distributors and drug makers"]],
+  },
+  built: {
+    heading: "How each chemical industry list is built",
+    steps: builtSteps(["Brief", "You send the product groups, titles, company size, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Chemical industry email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the chemical industry email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a chemical industry list",
+  },
+  prebuilt: {
+    heading: "Prebuilt chemical industry file or a list built to your brief",
+    intro: "Chemical industry contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file often mixes makers with chemical distributors and labs. A list built to your brief keeps the product groups and company types you name. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a chemical industry email list",
+    rows: [["Equipment and valve makers", "Reach plant managers and process engineers."], ["Safety and environmental firms", "Write to EHS managers about monitoring, training and permits."], ["Lab equipment suppliers", "Offer instruments to R and D and quality leaders."], ["Logistics and packaging firms", "Reach procurement about drums, totes and hazardous freight."]],
+    tipsHeading: "How to get replies from chemical plants",
+    tips: ["Name the product group and the process in the first line.", "Lead with safety or uptime, the two numbers plants watch most.", "Say which standards or rules your product helps them meet.", "Offer a site visit or a trial at one plant.", "Write to the plant manager and the EHS manager in separate emails."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["What is a chemical industry email list?", "A chemical industry email list is a file of decision makers at companies that make chemicals, from basic chemicals to paints and cleaners. It holds names, exact titles, verified business emails and company details. Clean Rows builds it to the product groups and regions you name."], ["How many chemical companies are in the US?", "Census counted 10,317 chemical manufacturing companies with paid staff and 14,543 plants in 2023. That includes 2,255 drug makers. Soap and cleaning product makers were the largest group outside drugs with 2,220 companies."], ["Who should I contact at a chemical company?", "It depends on what you sell. Safety and compliance tools go to the EHS manager, raw materials to procurement and lab tools to R and D. The plant manager signs larger equipment orders."], ["Can I leave out chemical distributors?", "Yes. Name manufacturers only and we leave out companies that resell chemicals. Tell us if you want distributors in a separate part of the file."]],
+  closing: {
+    heading: "Get a chemical industry email list sample built to your brief",
+    body: "Send the product groups, titles, company size and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to plants of every kind? See the wider [manufacturing industry email list](/lists/manufacturing-email-list). Selling to the quality leaders at these plants? See the [quality managers email list](/lists/quality-managers-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-chm-groups", "kicker": "CHEMICAL MAKERS BY GROUP", "heading": "Chemical manufacturers by product group", "intro": "Each group buys different raw materials and has a different typical size.", "columns": ["Product group", "Companies with paid staff", "Plants", "Staff"], "rows": [["Soap, cleaning and personal care products", "2,220", "2,502", "106,155"], ["Other chemical products, such as inks and explosives", "1,758", "2,251", "86,668"], ["Paints, coatings and adhesives", "1,282", "1,664", "77,815"], ["Basic chemicals", "1,275", "2,621", "168,047"], ["Resins, synthetic rubber and fibers", "1,163", "1,567", "114,089"], ["Fertilizers and agricultural chemicals", "758", "1,033", "37,403"]], "close": ["Basic chemical makers are few but large: they run two plants per company on average and have the most staff. Drug makers (2,255 companies) are left out of this table and have their own list.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}, {"at": "afterExtra", "id": "role-chm-facts", "kicker": "SIZE, STATE AND LABS", "heading": "Chemical plants by state and the people in their labs", "intro": "Texas and California lead, but Ohio and Illinois follow close behind.", "columns": ["What is counted", "Figure", "Source"], "rows": [["Chemical plants in California", "1,700", "Census 2023"], ["Chemical plants in Texas", "1,277", "Census 2023"], ["Chemical plants in Ohio", "696", "Census 2023"], ["Chemical companies with 500 or more staff", "724", "Census 2023"], ["Chemical technician jobs", "60,000", "BLS 2025"], ["Share of chemical technicians who work in chemical manufacturing", "30 percent", "BLS 2025"]], "close": ["Sources: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) (2023) and [BLS chemical technicians](https://www.bls.gov/ooh/life-physical-and-social-science/chemical-technicians.htm) (2025). Read on 28 December 2026. Source area: United States."]}],
+  serviceSchema: serviceSchema(
+    "Chemical industry email list",
+    "Chemical industry email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/chemical-industry-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/manufacturing-email-list", "Manufacturing", "Plant managers and owners at manufacturers."], ["/lists/pharmaceutical-industry-email-list", "Pharmaceutical industry", "Leaders at drug makers and pharma companies."], ["/lists/oil-and-gas-email-list", "Oil and gas", "Leaders at oil, gas and fuel companies."]],
+});
+
+// ---------------------------------------------------------------------------
+// Medical laboratories email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "medical-laboratories",
+  slug: "medical-laboratories-email-list",
+  plain: true,
+  meta: {
+    title: "Medical Laboratories Email List by Lab Type | Clean Rows",
+    description:
+      "A medical laboratories email list built to your brief: owners, lab managers and buyers at reference, independent and hospital labs. 10,000 for $199.",
+    label: "Medical laboratories email list",
+    serviceName: "Medical laboratories email list",
+    audience: "Suppliers of analyzers, reagents, lab software, courier and billing services to medical laboratories",
+  },
+  hero: {
+    title: "Medical laboratories email list",
+    accent: "the labs as businesses",
+    intro:
+      "A medical laboratories email list is a file of owners, lab managers, operations directors and purchasing leaders at reference labs, independent clinical labs, patient service centers and hospital labs, with exact titles, verified business emails and lab details. Clean Rows researches it to your brief after you order, by lab type, size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "medical_laboratories_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["LM", "Laboratory Manager"], ["OD", "Director of Lab Operations"], ["PU", "Purchasing Manager, Reference Lab"]],
+    chips: ["Verified emails", "Lab type set by you"],
+  },
+  sample: { heading: "Sample rows from a medical laboratories email list", intro: "Real rows with emails and phone numbers masked. Every medical laboratories email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every medical laboratories contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a medical laboratories email list.",
+    titleExample: "Laboratory Operations Manager",
+    titleNote: "Every row, checked against the lab types in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who buys for a medical lab?",
+    intro:
+      "Large labs split the work between science, operations and buying. In small independent labs the owner does most of it.",
+    rows: [["Owner, CEO", "Signs contracts, payer deals and large equipment", "Independent labs"], ["Laboratory Manager", "Runs staff, workflow and supplies on the bench", "Always"], ["Director of Lab Operations", "Runs several sites or patient service centers", "You sell courier, software or staffing"], ["Purchasing Manager, Supply Chain", "Buys reagents, tubes and analyzers", "Reference labs and hospital groups"], ["Revenue Cycle or Billing Manager", "Handles claims and payer rules", "You sell billing or coding services"], ["Laboratory Director", "Medical lead who signs off on tests", "You sell new tests or quality tools"]],
+    closing:
+      "For the medical leads who sign off on tests see the [lab directors email list](/lists/lab-directors-email-list). This page is for the people who run and buy for the lab as a business.",
+  },
+  count: {
+    heading: "How many medical lab contacts can you get?",
+    p1: "Census counted 4,315 medical laboratory companies with paid staff and 16,635 locations in 2023. A few large companies run most of the locations, so one contact at head office and one per region often covers a whole chain. We research the list after you order.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "FEW COMPANIES, MANY SITES", "heading": "Clinical laboratory email list: few owners run most sites", "paragraphs": ["The 83 largest lab companies run 11,644 of the 16,635 locations Census counted. Most of those sites are patient service centers where blood is drawn and sent on. They do not buy analyzers. Head office does.", "Independent labs are the other side: about half of all lab companies have fewer than 5 staff. There the owner or the lab manager decides. Split the two in your brief. For hospital labs see the [hospitals email list](/lists/hospitals-email-list)."]},
+  extraSections: [{"id": "role-medical-laboratories-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of a lab list make", "at": "afterExtra", "paragraphs": ["Each one fills the file with sites that never buy."], "list": ["Counting collection sites as labs. Most locations of the big chains draw blood and send it on, so they buy no analyzers or reagents.", "Using the CLIA count as the market. Most of the 320,000 entities are doctor offices that run simple tests, not labs that buy at scale.", "Writing only to the laboratory director. The director signs off on tests, but the lab manager and the buyer choose supplies."]}],
+  filters: {
+    heading: "Medical laboratories filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Lab type", "Reference labs, independent clinical labs, toxicology, molecular, pathology groups or hospital labs"], ["Company size", "Employee bands or number of sites"], ["Location", "States, metro areas or regions"], ["Title", "Owner, lab manager, operations, purchasing or billing"], ["Contacts per company", "One for each company or one for each site"], ["Exclusions", "Customers, open deals, diagnostic imaging centers and patient service centers"]],
+  },
+  built: {
+    heading: "How each medical laboratories list is built",
+    steps: builtSteps(["Brief", "You send the lab types, titles, company size, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Medical laboratories email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the medical laboratories email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a medical laboratories list",
+  },
+  prebuilt: {
+    heading: "Prebuilt medical laboratories file or a list built to your brief",
+    intro: "Lab contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file often lists every collection site as a lab, so most rows point to a draw station that buys nothing. A list built to your brief keeps the testing labs and the buyers you name. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a medical laboratories email list",
+    rows: [["Analyzer and reagent makers", "Reach lab managers and buyers at labs that run your test menu."], ["Lab software companies", "Show information systems and workflow tools to operations leaders. See [lead lists for SaaS sales teams](/for/saas)."], ["Courier and logistics firms", "Offer specimen pickup to labs with many collection sites."], ["Billing and staffing firms", "Reach owners and billing managers at independent labs."]],
+    tipsHeading: "How to get replies from lab managers",
+    tips: ["Name the test area, such as chemistry, molecular or toxicology.", "Give a number they track, such as turnaround time or cost per test.", "Say how your product fits their accreditation and quality checks.", "Offer a validation plan, not only a demo.", "Write to the lab manager about the bench and to the owner about money."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["How many medical laboratories are in the US?", "Census counted 16,635 medical laboratory locations run by 4,315 companies with paid staff in 2023. CMS says CLIA covers about 320,000 laboratory entities, a far wider group that includes doctor offices running simple tests. The right number depends on which labs you sell to."], ["Can I get independent labs only?", "Yes. Name independent clinical labs as the lab type and set a size range. We leave out national reference chains, hospital labs and collection sites."], ["Who buys at a medical laboratory?", "The lab manager runs supplies and workflow. In larger labs a purchasing team buys reagents and equipment and the owner or CEO signs large contracts. The laboratory director signs off on new tests."], ["Is this the same as the lab directors list?", "No. The [lab directors email list](/lists/lab-directors-email-list) holds the medical and scientific leads. This list holds the people who run and buy for labs as businesses, with lab directors added only if you ask."]],
+  closing: {
+    heading: "Get a medical laboratories email list sample built to your brief",
+    body: "Send the lab types, titles, company size and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to care providers of every kind? See the wider [healthcare email list](/lists/healthcare-email-list). Selling to the doctors who read the results? See the [pathologists email list](/lists/pathologists-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-lab-size", "kicker": "LABS BY COMPANY SIZE", "heading": "Lab companies by size and how many sites they run", "intro": "The largest companies run seven in ten lab locations. Pick your side before you pick the title.", "columns": ["Company size", "Companies", "Locations", "Who to write to"], "rows": [["Fewer than 5 staff", "2,109", "2,118", "Owner or lab manager"], ["5 to 99 staff", "1,823", "2,043", "Owner, lab manager, billing manager"], ["100 to 499 staff", "189", "263", "Operations director, purchasing"], ["500 or more staff", "194", "12,211", "Head office buyers and regional operations"], ["Of those, 5,000 or more staff", "83", "11,644", "Head office buyers"]], "close": ["The row for 5 to 99 staff is our sum of Census size bands.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}, {"at": "afterExtra", "id": "role-lab-facts", "kicker": "STATE AND STAFF", "heading": "Where the labs are and who works in them", "intro": "Lab locations follow population and the big reference chains.", "columns": ["What is counted", "Figure", "Source"], "rows": [["Medical lab locations in Texas", "2,128", "Census 2023"], ["Medical lab locations in California", "1,784", "Census 2023"], ["Medical lab locations in Florida", "1,025", "Census 2023"], ["Laboratory entities covered by CLIA", "About 320,000", "CMS"], ["Clinical laboratory technologist and technician jobs", "343,000", "BLS 2025"], ["Share of those jobs in medical and diagnostic labs", "19 percent", "BLS 2025"]], "close": ["Most lab staff work in hospitals, not in labs that stand alone: 36 percent are in private hospitals. Some states also require lab staff to be licensed or registered.", "Sources: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) (2023), [CMS CLIA](https://www.cms.gov/medicare/quality/clinical-laboratory-improvement-amendments) and [BLS clinical laboratory technologists and technicians](https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm) (2025). Read on 28 December 2026. Source area: United States."]}],
+  serviceSchema: serviceSchema(
+    "Medical laboratories email list",
+    "Medical laboratories email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/medical-laboratories-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/lab-directors-email-list", "Lab directors", "Medical and scientific leads of labs."], ["/lists/pathologists-email-list", "Pathologists", "Pathologists and pathology group leaders."], ["/lists/hospitals-email-list", "Hospitals", "Leaders at hospitals and health systems."]],
+});
+
+// ---------------------------------------------------------------------------
+// Semiconductor industry email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "semiconductor-industry",
+  slug: "semiconductor-industry-email-list",
+  plain: true,
+  meta: {
+    title: "Semiconductor Industry Email List for Fabs | Clean Rows",
+    description:
+      "A semiconductor industry email list built to your brief: fab managers, process engineers and procurement leads at chip makers and fabs. 10,000 for $199.",
+    label: "Semiconductor industry email list",
+    serviceName: "Semiconductor industry email list",
+    audience: "Suppliers of materials, tools, parts, software and services to chip makers",
+  },
+  hero: {
+    title: "Semiconductor industry email list",
+    accent: "fab, process and buying leaders",
+    intro:
+      "A semiconductor industry email list is a file of fab managers, process and equipment engineers, procurement leaders and quality managers at chip makers, foundries and component makers, with exact titles, verified business emails and company details. Clean Rows researches it to your brief after you order, by company type, size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "semiconductor_industry_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["FM", "Fab Manager"], ["PE", "Process Engineer, Etch"], ["SC", "Supply Chain Director"]],
+    chips: ["Verified emails", "Company type set by you"],
+  },
+  sample: { heading: "Sample rows from a semiconductor industry email list", intro: "Real rows with emails and phone numbers masked. Every semiconductor industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every semiconductor industry contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a semiconductor industry email list.",
+    titleExample: "Equipment Engineering Manager",
+    titleNote: "Every row, checked against the company types in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who buys at a chip maker?",
+    intro:
+      "Chip plants buy through engineers who test first and buyers who sign later. Name both if your product needs a trial.",
+    rows: [["Fab Manager, Site Director", "Runs output, yield and staff at one fab", "You sell services for the whole site"], ["Process Engineer", "Owns one step, such as etch, deposition or lithography", "You sell materials or parts for that step"], ["Equipment Engineer", "Keeps tools running and plans spare parts", "You sell parts, repair or tool upgrades"], ["Procurement Director, Commodity Manager", "Buys materials, gases and tools", "You need to become an approved supplier"], ["Quality Manager", "Owns yield data, audits and supplier quality", "You sell testing or inspection"], ["VP of Engineering, CTO", "Picks design tools and new technology", "You sell design software or research services"]],
+    closing:
+      "Start with the engineer who owns the process step, then add procurement. For leaders who pick design software see the [CTO email list](/lists/cto-email-list).",
+  },
+  count: {
+    heading: "How many semiconductor contacts can you get?",
+    p1: "Census counted 711 companies with paid staff whose main business was making semiconductors in 2023. The group is small but the plants are large, so a few hundred companies can still hold thousands of engineers. We research your list after you order.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "CHIPS OR COMPONENTS", "heading": "Semiconductor companies email list: chips, components and design firms", "paragraphs": ["Census separates chip makers from the wider group of electronic component makers, which also make circuit boards, connectors and capacitors. Census counted 3,156 component companies in 2023. Say which group you sell to.", "Chip design firms without a fab are often counted as software or design services. Name them in the brief if you want them. For the engineers who write the code see the [software engineers email list](/lists/software-engineers-email-list)."]},
+  extraSections: [{"id": "role-semiconductor-industry-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of a semiconductor list make", "at": "afterExtra", "paragraphs": ["Each one sends the email to someone who cannot approve a supplier."], "list": ["Writing only to procurement. In fabs the engineer must qualify a new material or part before a buyer can order it.", "Mixing chip makers with distributors. Distributors buy stock and freight, not process materials.", "Asking for one contact per company. Large plants hold hundreds of engineers in separate process steps, so name the step."]}],
+  filters: {
+    heading: "Semiconductor industry filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Company type", "Chip makers with a fab, foundries, design firms, packaging and test or component makers"], ["Company size", "Employee bands or number of plants"], ["Location", "States, metro areas or regions"], ["Title", "Fab, process, equipment, procurement, quality or engineering leadership"], ["Process step", "Lithography, etch, deposition, test or packaging"], ["Exclusions", "Customers, open deals and distributors"]],
+  },
+  built: {
+    heading: "How each semiconductor industry list is built",
+    steps: builtSteps(["Brief", "You send the company types, process steps, titles, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Semiconductor industry email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the semiconductor industry email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a semiconductor industry list",
+  },
+  prebuilt: {
+    heading: "Prebuilt semiconductor industry file or a list built to your brief",
+    intro: "Semiconductor contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file often mixes chip makers with distributors and every company that uses chips. A list built to your brief keeps the company types and process steps you name. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a semiconductor industry email list",
+    rows: [["Materials and gas suppliers", "Reach process engineers and commodity managers."], ["Tool and parts makers", "Write to equipment engineers about spare parts and upgrades."], ["Software and data firms", "Show yield, design or factory software to engineering leaders. See [lead lists for SaaS sales teams](/for/saas)."], ["Staffing and training firms", "Offer engineers and technicians to fabs that are growing."]],
+    tipsHeading: "How to get replies from chip engineers",
+    tips: ["Name the process step and the node or wafer size in the first line.", "Give a number they track, such as yield, defects or tool uptime.", "Say which plants already use your product, if you may.", "Offer test data or a qualification plan.", "Write to the engineer first. Procurement follows a good trial."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["How many semiconductor companies are in the US?", "Census counted 711 semiconductor and related device companies with paid staff and 822 plants in 2023. The wider group of electronic component makers held 3,156 companies. Design firms without a fab are counted elsewhere."], ["Where are semiconductor plants in the US?", "Census counted the most chip plants in California with 280, then Texas with 96 and Arizona with 40 in 2023. By staff Texas and Oregon lead, because their plants are larger."], ["Who should I contact at a semiconductor company?", "Write to the process or equipment engineer who owns the step your product touches. Add the commodity manager or procurement director for the order. Fab managers buy services for the whole site."], ["Can I target only fabs and leave out distributors?", "Yes. Name chip makers with a fab or foundries as the company type. We leave out distributors and companies that only buy chips."]],
+  closing: {
+    heading: "Get a semiconductor industry email list sample built to your brief",
+    body: "Send the company types, process steps, titles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to plants of every kind? See the wider [manufacturing industry email list](/lists/manufacturing-email-list). Selling to the people who build AI on these chips? See the [AI and machine learning professionals email list](/lists/ai-machine-learning-professionals-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-semi-states", "kicker": "PLANTS AND STAFF BY STATE", "heading": "Where chip plants are and where the staff work", "intro": "California has the most plants. Texas and Oregon have the most staff.", "columns": ["State", "Plants", "Staff", "Staff per plant"], "rows": [["California", "280", "14,418", "51"], ["Texas", "96", "20,758", "216"], ["Arizona", "40", "12,141", "304"], ["Oregon", "35", "20,322", "581"]], "close": ["Oregon has one eighth of the plants of California but more staff, so one Oregon plant can hold hundreds of engineers. Ask for several contacts per plant there. Staff per plant is our own division.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}, {"at": "afterExtra", "id": "role-semi-size", "kicker": "SIZE OF THE GROUP", "heading": "Semiconductor companies by size", "intro": "Many small firms and a few very large ones.", "columns": ["What is counted", "Figure"], "rows": [["Semiconductor companies with paid staff", "711"], ["Plants", "822"], ["Companies with fewer than 5 staff", "273"], ["Companies with 500 or more staff", "75"], ["Electronic component companies (wider group)", "3,156"], ["Computer and electronic product companies (whole sector)", "9,604"]], "close": ["The 75 largest companies hold most of the staff. The 273 smallest are often design or test shops with a few people, where the founder buys.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}],
+  serviceSchema: serviceSchema(
+    "Semiconductor industry email list",
+    "Semiconductor industry email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/semiconductor-industry-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/manufacturing-email-list", "Manufacturing", "Plant managers and owners at manufacturers."], ["/lists/cto-email-list", "CTOs", "CTOs and engineering leaders."], ["/lists/software-engineers-email-list", "Software engineers", "Engineers and engineering managers."]],
+});
+
+// ---------------------------------------------------------------------------
+// Utilities industry email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "utilities-industry",
+  slug: "utilities-industry-email-list",
+  plain: true,
+  meta: {
+    title: "Utilities Industry Email List: Power and Water | Clean Rows",
+    description:
+      "A utilities industry email list built to your brief: operations, engineering and procurement leaders at electric, gas and water utilities. 10,000 for $199.",
+    label: "Utilities industry email list",
+    serviceName: "Utilities industry email list",
+    audience: "Suppliers of equipment, software, field services and contractors to utilities",
+  },
+  hero: {
+    title: "Utilities industry email list",
+    accent: "power, gas and water",
+    intro:
+      "A utilities industry email list is a file of operations, engineering, procurement, IT and safety leaders at electric, natural gas and water utilities, with exact titles, verified business emails and company details. Clean Rows researches it to your brief after you order, by utility type, ownership, size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "utilities_industry_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["OP", "Director of Distribution Operations"], ["PR", "Procurement Manager"], ["EN", "Substation Engineering Manager"]],
+    chips: ["Verified emails", "Utility type set by you"],
+  },
+  sample: { heading: "Sample rows from a utilities industry email list", intro: "Real rows with emails and phone numbers masked. Every utilities industry email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every utilities industry contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a utilities industry email list.",
+    titleExample: "Water Operations Superintendent",
+    titleNote: "Every row, checked against the utility types in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Who buys at a utility?",
+    intro:
+      "Utilities buy slowly and through several people. The engineer writes the spec and procurement runs the bid.",
+    rows: [["Director of Operations, Superintendent", "Runs plants, lines and field crews", "You sell field services or equipment"], ["Engineering Manager", "Writes specs for substations, pipes and meters", "You need your product in the spec"], ["Procurement Manager", "Runs bids and approved supplier lists", "Every sale above a small amount"], ["IT Director, CIO", "Owns billing, outage and grid software", "You sell software or security"], ["Safety Manager", "Owns training, gear and incident reports", "You sell safety products or training"], ["General Manager", "Runs a small municipal or cooperative utility", "Utilities with few staff"]],
+    closing:
+      "At small water and power utilities the general manager decides. At large ones, write to the engineer first and procurement second. For IT leaders see the [CIO email list](/lists/cio-email-list).",
+  },
+  count: {
+    heading: "How many utility contacts can you get?",
+    p1: "Census counted 6,988 utility companies with paid staff in 2023, but that count leaves out most city and county utilities, which are part of government. EPA alone counts over 148,000 public water systems. We research your list after you order, to the types and ownership you name.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "WHO OWNS THE UTILITY", "heading": "Utility companies email list: investor owned, public and cooperative", "paragraphs": ["Investor owned utilities, city utilities and member cooperatives all deliver power, gas or water. They buy in different ways. City utilities often must post bids in public. Cooperatives answer to a board of members.", "Name the ownership types in your brief. Census business counts miss most city utilities, so we research them from their own sites and public records. For fuel producers see the [oil and gas industry email list](/lists/oil-and-gas-email-list)."]},
+  extraSections: [{"id": "role-utilities-industry-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of a utility list make", "at": "afterExtra", "paragraphs": ["Each one makes the list smaller or slower than it should be."], "list": ["Using only business records. Most city and county utilities are part of government and do not appear in Census business counts.", "Writing only to procurement. If your product is not in the engineer's spec, the bid goes to someone else.", "Mixing energy retailers with utilities. Retailers sell power plans but own no lines, pipes or plants."]}],
+  filters: {
+    heading: "Utilities industry filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Utility type", "Electric generation, transmission and distribution, natural gas distribution, water supply or sewer"], ["Ownership", "Investor owned, municipal, cooperative or district"], ["Size", "Employee bands or customers served, where public"], ["Location", "States, regions or service areas"], ["Title", "Operations, engineering, procurement, IT, safety or general manager"], ["Exclusions", "Customers, open deals and energy retailers"]],
+  },
+  built: {
+    heading: "How each utilities industry list is built",
+    steps: builtSteps(["Brief", "You send the utility types, ownership, titles, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Utilities industry email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the utilities industry email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a utilities industry list",
+  },
+  prebuilt: {
+    heading: "Prebuilt utilities industry file or a list built to your brief",
+    intro: "Utility contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file built from business records misses most city utilities. A list built to your brief adds them when you name municipal ownership. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a utilities industry email list",
+    rows: [["Equipment makers", "Reach engineers who write specs for meters, pipes, valves and transformers."], ["Field service contractors", "Offer line, pipe and tree work to operations leaders. See the [construction companies email list](/lists/construction-companies-email-list) for crews."], ["Software companies", "Show billing, outage and asset tools to IT and operations. See [lead lists for SaaS sales teams](/for/saas)."], ["Safety and training firms", "Write to safety managers about gear and courses."]],
+    tipsHeading: "How to get replies from utility leaders",
+    tips: ["Name the utility type and the asset in the first line.", "Say which standards your product meets.", "Ask how they buy: bid, approved list or direct order.", "Offer a pilot at one plant or one district.", "Plan for long cycles. Budgets are often set a year ahead."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["How many utility companies are in the US?", "Census counted 6,988 utility companies with paid staff and 20,379 locations in 2023, mostly investor owned and private. That count leaves out most utilities run by cities and counties. EPA counts over 148,000 public water systems, many of them very small."], ["Does the list include municipal utilities?", "Yes, when you name municipal ownership in the brief. We research city and county utilities from their own websites and public records, because business counts leave most of them out."], ["Who should I contact at a utility?", "Write to the engineering manager if your product must be in the spec. Write to the procurement manager about bids and supplier lists. At small utilities the general manager decides."], ["Can I target water utilities only?", "Yes. Name water supply or sewer as the only utility type. Census counted 4,040 water, sewage and other system companies with paid staff in 2023, before city utilities are added."]],
+  closing: {
+    heading: "Get a utilities industry email list sample built to your brief",
+    body: "Send the utility types, ownership, titles and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to fuel producers and pipelines? See the [oil and gas industry email list](/lists/oil-and-gas-email-list). Selling to the electricians who work on the lines? See the [electricians email list](/lists/electricians-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-utl-types", "kicker": "UTILITIES BY TYPE", "heading": "Utility companies by type", "intro": "Electric companies run the most sites. Water companies are the most numerous.", "columns": ["Utility type", "Companies with paid staff", "Locations", "Ask for"], "rows": [["Water, sewage and other systems", "4,040", "5,210", "General Manager, Operations Superintendent"], ["Electric power generation, transmission and distribution", "2,564", "12,735", "Engineering Manager, Procurement"], ["Of those, electric power distribution", "1,333", "8,183", "Operations Director, Engineering Manager"], ["Natural gas distribution", "448", "2,434", "Operations Director, Safety Manager"]], "close": ["These counts leave out most city and county utilities, which Census treats as government.", "Source: [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html), Statistics of U.S. Businesses 2023, read on 28 December 2026. Source area: United States. Census counts businesses with paid staff, so owners who work alone are not in it."]}, {"at": "afterExtra", "id": "role-utl-facts", "kicker": "SIZE, STATE AND PEOPLE", "heading": "Utilities in numbers", "intro": "A few large companies run many sites and thousands of small systems run one.", "columns": ["What is counted", "Figure", "Source"], "rows": [["Public water systems", "Over 148,000", "EPA"], ["Utility companies with 5,000 or more staff", "66", "Census 2023"], ["Locations run by those 66 companies", "8,679", "Census 2023"], ["Utility locations in Texas", "2,206", "Census 2023"], ["Power plant operator, distributor and dispatcher jobs", "43,700", "BLS 2025"], ["Share of those jobs at utilities", "69 percent", "BLS 2025"]], "close": ["Sources: [EPA public water systems](https://www.epa.gov/dwreginfo/information-about-public-water-systems), [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) (2023) and [BLS power plant operators, distributors and dispatchers](https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm) (2025). Read on 28 December 2026. Source area: United States."]}],
+  serviceSchema: serviceSchema(
+    "Utilities industry email list",
+    "Utilities industry email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/utilities-industry-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/oil-and-gas-email-list", "Oil and gas", "Leaders at oil, gas and fuel companies."], ["/lists/electricians-email-list", "Electricians", "Electrical contractors and their owners."], ["/lists/construction-companies-email-list", "Construction", "Owners and project leaders at builders."]],
+});
+
+// ---------------------------------------------------------------------------
+// Quality managers email list (Build 17, part B)
+// ---------------------------------------------------------------------------
+rolePages.push({
+  key: "quality-managers",
+  slug: "quality-managers-email-list",
+  plain: true,
+  meta: {
+    title: "Quality Managers Email List: QA and QC Leaders | Clean Rows",
+    description:
+      "A quality managers email list built to your brief: QA and QC managers, quality engineers and directors at manufacturers by industry. 10,000 for $199.",
+    label: "Quality managers email list",
+    serviceName: "Quality managers email list",
+    audience: "Sellers of inspection, testing, audit, training and quality software to manufacturers",
+  },
+  hero: {
+    title: "Quality managers email list",
+    accent: "QA and QC leaders by industry",
+    intro:
+      "A quality managers email list is a file of quality managers, QA and QC managers, quality engineers and directors of quality at manufacturers and other regulated companies, with exact titles, verified business emails and company details. Clean Rows researches it to your brief after you order, by industry, company size and location. 10,000 contacts cost $199, paid once, as a CSV or Google Sheet in about 2 days.",
+    proof: "10,000 contacts for $199. One time. No seats.",
+  },
+  heroFile: {
+    fileName: "quality_managers_email_list.csv",
+    subline: "10,000 contacts · 10 field groups",
+    rows: [["QM", "Quality Manager"], ["QE", "Supplier Quality Engineer"], ["DQ", "Director of Quality"]],
+    chips: ["Verified emails", "Industry set by you"],
+  },
+  sample: { heading: "Sample rows from a quality managers email list", intro: "Real rows with emails and phone numbers masked. Every quality managers email list you order has these columns.", columns: SAMPLE_COLUMNS, rows: [] },
+  fields: {
+    heading: "What is in every quality managers contact list",
+    intro: "See the [full CSV field specification](/whats-in-the-file) for the column formats in a quality managers email list.",
+    titleExample: "QA Manager, Food Safety",
+    titleNote: "Every row, checked against the industries in your brief",
+    notIncluded: NOT_INCLUDED,
+  },
+  titleMap: {
+    heading: "Quality manager, QA, QC or quality engineer: who is who?",
+    intro:
+      "The titles sound alike but own different budgets. QA builds the system. QC checks the product. The engineer fixes the cause.",
+    rows: [["Quality Manager", "Runs the quality system and the audits at one site", "Always"], ["QA Manager", "Owns procedures, documents and certification", "You sell audit, document or training tools"], ["QC Manager", "Runs inspection and tests on the line", "You sell gauges, testing or inspection"], ["Quality Engineer, Supplier Quality Engineer", "Finds causes of defects and checks suppliers", "You sell analysis tools or measuring equipment"], ["Director or VP of Quality", "Leads quality across several sites", "You sell to all sites at once"], ["Regulatory Affairs Manager", "Files with regulators in food, drugs and devices", "You sell regulatory services"]],
+    closing:
+      "Name the titles your product touches. For plant leaders who sign for the site see the [manufacturing industry email list](/lists/manufacturing-email-list).",
+  },
+  count: {
+    heading: "How many quality manager contacts can you get?",
+    p1: "BLS does not count quality managers as their own group. It counts them with industrial production managers, often called quality control systems managers. Census counted 236,707 manufacturing companies in 2023, but most are too small for a quality manager. We research your list after you order.",
+    p2: COUNT_P2,
+  },
+  extra: {"kicker": "NOT ON EVERY PAYROLL", "heading": "Quality control professionals email list: who has a quality manager", "paragraphs": ["About three in four manufacturers have fewer than 20 staff. In those firms the owner or the plant manager owns quality. A separate quality manager is common from about 100 staff. It is also common in food, medical device, aerospace and auto supply plants that must hold a certification.", "Name the industries and the size in your brief. In food and medical plants also ask for regulatory roles. See the [medical device manufacturers email list](/lists/medical-device-manufacturers-email-list) and the [food and beverage industry email list](/lists/food-and-beverage-email-list)."]},
+  extraSections: [{"id": "role-quality-managers-mistakes", "kicker": "AVOID THESE", "heading": "Three mistakes buyers of a quality list make", "at": "afterExtra", "paragraphs": ["Each one fills the file with people outside the plant."], "list": ["Searching for the word quality alone. That adds quality analysts in call centers and software testers who buy nothing for a plant.", "Ordering firms of every size. Most small manufacturers have no quality manager, so set a size floor.", "Mixing inspectors with managers. Inspectors use the tools but rarely choose them."]}],
+  filters: {
+    heading: "Quality managers filters you set",
+    kicker: "FILTERS YOU SET",
+    rows: [["Industry", "Food, medical devices, drugs, aerospace, auto parts, chemicals, electronics or any industry you name"], ["Company size", "Employee bands or number of plants"], ["Location", "States, metro areas or regions"], ["Title", "Quality manager, QA, QC, quality engineer or director of quality"], ["Certification", "Industries where certification is common, where public"], ["Exclusions", "Customers, open deals and consultants"]],
+  },
+  built: {
+    heading: "How each quality managers list is built",
+    steps: builtSteps(["Brief", "You send the industries, titles, company size, locations and exclusions. A short form or an email to sales@cleanrowsdata.com is enough."]),
+    delivery: DELIVERY_ROWS,
+  },
+  packages: {
+    heading: "Quality managers email list pricing",
+    lead: "10,000 contacts cost $199, which is $19.90 per 1,000. You pay once and nothing renews.",
+    rows: PACKAGE_ROWS,
+    note: "Every package has the same standard fields. If the quality managers email list misses the agreed brief, we rebuild it free or refund you.",
+    cta: "Order a quality managers list",
+  },
+  prebuilt: {
+    heading: "Prebuilt quality managers file or a list built to your brief",
+    intro: "Quality contacts are sold as prebuilt files and as lists researched for one order.",
+    rows: PREBUILT_ROWS,
+    close: "A prebuilt file searches for the word quality and adds call center quality analysts and quality consultants. A list built to your brief keeps the industries and titles you name. See [B2B data subscription or pay per list](/compare/b2b-data-subscriptions) for the difference in cost.",
+  },
+  useCases: {
+    heading: "Who uses a quality managers email list",
+    rows: [["Inspection and testing firms", "Reach QC managers who send out tests or buy gauges."], ["Quality software companies", "Show document, audit and corrective action tools. See [lead lists for SaaS sales teams](/for/saas)."], ["Auditors and certification bodies", "Write to QA managers before a certification renewal."], ["Training providers", "Offer courses for inspectors and quality engineers."]],
+    tipsHeading: "How to get replies from quality managers",
+    tips: ["Name the standard or the audit they face in the first line.", "Give a number they track, such as defect rate or audit findings.", "Offer a template or a checklist they can use at once.", "Write before audit season, not in the week of the audit.", "Keep claims exact. Quality people check numbers."],
+  },
+  sources: { heading: "Data sources and compliance", p1: SOURCES_P1, p2: SOURCES_P2 },
+  faqs: [["What is a quality managers email list?", "A quality managers email list is a file of people who run quality systems, inspection and audits at manufacturers and other regulated companies. It holds names, exact titles, verified business emails and company details. Clean Rows builds it to the industries and sizes you name."], ["How many quality control professionals are in the US?", "BLS counted 602,000 quality control inspector jobs in 2025, 64 percent of them in manufacturing. Quality managers are counted with industrial production managers, so there is no separate official count for them."], ["What is the difference between QA and QC managers?", "A QA manager builds and keeps the quality system, such as procedures and certification. A QC manager runs inspection and tests on the product. Order both if your product fits the whole quality team."], ["Which companies have a quality manager?", "Mostly manufacturers with about 100 staff or more and plants in food, medical devices, drugs, aerospace and auto supply. In small firms the owner or the plant manager handles quality."]],
+  closing: {
+    heading: "Get a quality managers email list sample built to your brief",
+    body: "Send the industries, titles, company size and locations you want. Your free sample arrives within 24 hours, with no card, no call and no signup.",
+    crossLink: "Selling to plant leaders above quality? See the wider [manufacturing industry email list](/lists/manufacturing-email-list). Selling to operations leaders who run the lines? See the [operations managers email list](/lists/operations-managers-email-list).",
+  },
+  tableSections: [{"at": "afterTitles", "id": "role-qm-industry", "kicker": "QUALITY TITLES BY INDUSTRY", "heading": "What quality leaders are called in each industry", "intro": "Copy the titles of your industry into the brief. The last column tells you what they answer for.", "columns": ["Industry", "Titles that do this job", "What they answer for"], "rows": [["[Food and beverage](/lists/food-and-beverage-email-list)", "Food Safety Manager, QA Manager", "Food safety plans and customer audits"], ["[Medical devices](/lists/medical-device-manufacturers-email-list)", "Quality Assurance Manager, Regulatory Affairs Manager", "Quality system and filings with regulators"], ["[Aviation](/lists/aviation-industry-email-list)", "Quality Manager, Quality Inspector Lead", "Parts records and customer certification"], ["[Chemicals](/lists/chemical-industry-email-list)", "QC Lab Manager, Quality Manager", "Batch tests and product specifications"], ["[Semiconductors](/lists/semiconductor-industry-email-list)", "Yield Engineer, Supplier Quality Engineer", "Yield data and supplier audits"], ["Auto parts", "Supplier Quality Engineer, Quality Manager", "Parts approval and defect reports to car makers"]], "close": ["The last column is our reading of each industry and not from an official source."]}, {"at": "afterExtra", "id": "role-qm-facts", "kicker": "QUALITY IN NUMBERS", "heading": "Quality jobs and the companies that have them", "intro": "Official counts show where quality work happens.", "columns": ["What is counted", "Figure", "Source"], "rows": [["Quality control inspector jobs", "602,000", "BLS 2025"], ["Share of those jobs in manufacturing", "64 percent", "BLS 2025"], ["Openings for inspectors each year", "66,700", "BLS 2025 to 2035"], ["Manufacturing companies with paid staff", "236,707", "Census 2023"], ["Of those, companies with fewer than 20 staff", "175,482", "Census 2023"], ["Of those, companies with 100 or more staff", "16,523", "Census 2023"]], "close": ["The 16,523 manufacturers with 100 staff or more are where a separate quality manager is most common.", "Sources: [BLS quality control inspectors](https://www.bls.gov/ooh/production/quality-control-inspectors.htm), [BLS industrial production managers](https://www.bls.gov/ooh/management/industrial-production-managers.htm) (2025) and [Census firm tables](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) (2023). Read on 28 December 2026. Source area: United States."]}],
+  serviceSchema: serviceSchema(
+    "Quality managers email list",
+    "Quality managers email list researched to the buyer's brief. Every business email is verified before delivery. Delivered as a CSV or Google Sheet.",
+    `${site}/lists/quality-managers-email-list`,
+    "Growth: 10,000 contacts"
+  ),
+  related: [["/lists/manufacturing-email-list", "Manufacturing", "Plant managers and owners at manufacturers."], ["/lists/medical-device-manufacturers-email-list", "Medical device makers", "Leaders at medical device companies."], ["/lists/operations-managers-email-list", "Operations managers", "People who run daily work at a site."]],
 });

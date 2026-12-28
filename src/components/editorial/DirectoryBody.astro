@@ -9,6 +9,7 @@ import InlineLinks from "./InlineLinks.astro";
 import Contact from "../Contact.astro";
 import { asset } from "../../lib/asset";
 import { CHECKED, HUB, fileBase, size, type Directory } from "../../data/directories";
+import { statePath } from "../../data/state-lists";
 const { dir } = Astro.props as { dir: Directory };
 const { data } = dir;
 const total = data.total.toLocaleString("en-US");
@@ -99,7 +100,30 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
   </div>
 </section>
 
-<section class="ed-section" id="by-state" aria-labelledby="dir-state-heading">
+<section class="ed-section" id="more-numbers" aria-labelledby="dir-extra-heading">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">{dir.extra.kicker}</p>
+        <h2 id="dir-extra-heading">{dir.extra.heading}</h2>
+      </div>
+      <p>{dir.extra.intro}</p>
+    </div>
+    <div class="ed-table-scroll ed-table-light" role="region" aria-label={dir.extra.heading} tabindex="0">
+      <table class="ed-table ed-table-wrap ed-table-stack">
+        <thead><tr>{dir.extra.columns.map((t) => <th scope="col">{t}</th>)}</tr></thead>
+        <tbody>
+          {dir.extra.rows.map((row) => (
+            <tr><th scope="row">{row[0]}</th>{row.slice(1).map((cell, i) => <td data-label={dir.extra.columns[i + 1]}>{cell}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="ed-note">{dir.extra.note} Source: <a class="ed-inline" href={dir.source.url} rel="noopener">{dir.source.name}</a>, {dir.source.date}. Our count.</p>
+  </div>
+</section>
+
+<section class="ed-section ed-tint" id="by-state" aria-labelledby="dir-state-heading">
   <div class="ed-wrap">
     <div class="ed-section-head">
       <div>
@@ -114,7 +138,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
         <thead><tr>{dir.stateColumns.map((t) => <th scope="col">{t}</th>)}</tr></thead>
         <tbody>
           {data.states.map((row) => (
-            <tr><th scope="row">{row[0]}</th>{row.slice(1).map((cell) => <td>{cell}</td>)}</tr>
+            <tr><th scope="row">{statePath(dir.path, row[0]) ? <a class="ed-inline" href={statePath(dir.path, row[0])}>{row[0]}</a> : row[0]}</th>{row.slice(1).map((cell) => <td>{cell}</td>)}</tr>
           ))}
         </tbody>
       </table>
@@ -123,7 +147,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
   </div>
 </section>
 
-<section class="ed-section ed-tint" aria-labelledby="dir-facts">
+<section class="ed-section" aria-labelledby="dir-facts">
   <div class="ed-wrap ed-split">
     <div>
       <p class="ed-kicker">WORTH QUOTING</p>
@@ -135,7 +159,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
   </div>
 </section>
 
-<section class="ed-section" aria-labelledby="dir-people">
+<section class="ed-section ed-tint" aria-labelledby="dir-people">
   <div class="ed-wrap">
     <div class="ed-section-head">
       <div>
@@ -166,7 +190,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
   </div>
 </section>
 
-<section class="ed-section ed-tint" aria-labelledby="dir-use">
+<section class="ed-section" aria-labelledby="dir-use">
   <div class="ed-wrap ed-split">
     <div>
       <p class="ed-kicker">HOW TO USE IT</p>
@@ -178,7 +202,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
   </div>
 </section>
 
-<section class="ed-section" aria-labelledby="dir-about">
+<section class="ed-section ed-tint" aria-labelledby="dir-about">
   <div class="ed-wrap ed-split">
     <div>
       <p class="ed-kicker">METHOD</p>
@@ -192,7 +216,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
   </div>
 </section>
 
-<section class="ed-section ed-tint" aria-labelledby="dir-cite">
+<section class="ed-section" aria-labelledby="dir-cite">
   <div class="ed-wrap ed-split">
     <div>
       <p class="ed-kicker">CITE</p>
@@ -210,7 +234,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
   </div>
 </section>
 
-<FAQ title={`Questions about the ${dir.name.replace("List of", "list of")}`} items={dir.faqs} />
-<Related tint items={[[dir.list.href, cap(dir.list.label), `Contacts by role: ${dir.list.who}.`], ...dir.related, [HUB[0], "All free company lists", "Ten lists from official registers as Excel and CSV."], ["/pricing", "Pricing", "10,000 contacts for $199, paid once. No seats."]]} />
+<FAQ tint title={`Questions about the ${dir.name.replace("List of", "list of")}`} items={dir.faqs} />
+<Related items={[[dir.list.href, cap(dir.list.label), `Contacts by role: ${dir.list.who}.`], ...dir.related, [HUB[0], "All free company lists", "Ten lists from official registers as Excel and CSV."], ["/pricing", "Pricing", "10,000 contacts for $199, paid once. No seats."]]} />
 <Contact sampleOnly team="Other" heading="Test us with" emphasis="a free sample." closing="Costs you nothing." />
 <script is:inline defer src={asset("/directory.js")} data-id={id}></script>

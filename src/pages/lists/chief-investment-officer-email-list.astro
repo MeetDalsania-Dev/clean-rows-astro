@@ -1,0 +1,10 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import RoleListBody from "../../components/editorial/RoleListBody.astro";
+import { rolePage } from "../../data/list-roles";
+const role = rolePage("chief-investment-officer");
+---
+
+<Layout title={role.meta.title} description={role.meta.description} label={role.meta.label} crumb={role.crumb} faqs={role.faqs} extraSchema={[role.serviceSchema]}>
+  <RoleListBody {role} />
+</Layout>

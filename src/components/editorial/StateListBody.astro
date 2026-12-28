@@ -1,0 +1,184 @@
+---
+// One state page of a free list: every row on the page, counties, operators, a
+// comparison with the country and the state license. The text and all numbers come
+// from src/data/state-lists.ts and the JSON file of the state.
+import Hero from "./Hero.astro";
+import FAQ from "./FAQ.astro";
+import Related from "./Related.astro";
+import InlineLinks from "./InlineLinks.astro";
+import Contact from "../Contact.astro";
+import { asset } from "../../lib/asset";
+import { CHECKED, HUB, size } from "../../data/directories";
+import { stateLists, type StateList } from "../../data/state-lists";
+const { page } = Astro.props as { page: StateList };
+const { data, national, state } = page;
+const total = data.total.toLocaleString("en-US");
+const many = national.many;
+const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+const place = data.columns.indexOf("County");
+const counties = [...new Set(data.rows.map((r) => r[place]).filter(Boolean))].sort();
+const initials = (t: string) => t.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
+const others = stateLists.filter((x) => x.path !== page.path && (x.state === state || x.national.path === national.path)).slice(0, 3);
+const Source = national.source;
+---
+
+<Hero
+  label={page.label}
+  crumb={[national.path, national.name]}
+  title={page.h1}
+  description={page.intro}
+  cta="See the list"
+  href="#state-list"
+  secondary="Count by county"
+  secondaryHref="#counties"
+  proof={`Source: ${national.source.label}. No signup.`}
+  filePanel={{
+    fileName: page.file.split("/").pop()!.replace("_clean_rows", ""),
+    subline: `${total} rows · ${data.fileColumns.length} columns`,
+    rows: data.rows.slice(0, 3).map((r) => ({ initials: initials(r[0]), title: r[0] })),
+    chips: ["CSV for Excel", `Checked ${CHECKED}`],
+  }}
+  strip={[
+    { strong: "Official register", sub: `${national.source.name}, ${national.source.date}` },
+    { strong: "Every home by name", sub: "All rows stand on this page" },
+    { strong: "Organizations only", sub: "No names of people and no email addresses" },
+  ]}
+/>
+
+<section class="ed-section ed-tint" id="state-list" aria-labelledby="st-list">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">THE LIST</p>
+        <h2 id="st-list">{`All ${total} ${many} in ${state}`}</h2>
+      </div>
+      <p>Type a name, a city or a chain or pick a county. The table shows only the rows that match and you can download just them.</p>
+    </div>
+    <div class="ed-dir-bar" data-state-list={page.file} data-many={many} data-order={national.order}>
+      <div class="ed-dir-tools" id="st-tools" hidden>
+        <label for="st-q"><span>Name, city or chain</span><input id="st-q" type="search" autocomplete="off" placeholder="Type to search" /></label>
+        <label for="st-county"><span>County</span>
+          <select id="st-county" autocomplete="off">
+            <option value="">All counties</option>
+            {counties.map((c) => <option value={c}>{c}</option>)}
+          </select>
+        </label>
+      </div>
+      <div class="ed-dir-files">
+        <a class="ed-button ed-primary" href={page.file} download id="st-save">Download CSV <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <p class="ed-dir-status" id="st-status" role="status" aria-live="polite">{`${total} ${many}, ${national.order}. CSV ${size(data.bytes)}, opens in Excel.`}</p>
+    <p class="ed-scroll-hint" id="st-hint">Scroll inside the table to see every row and column.</p>
+    <div class="ed-table-scroll ed-table-light ed-state-rows" role="region" aria-labelledby="st-list" aria-describedby="st-hint" tabindex="0">
+      <table class="ed-table ed-table-wrap ed-dir-table">
+        <thead><tr>{data.columns.map((t) => <th scope="col">{t}</th>)}</tr></thead>
+        <tbody id="st-rows">
+          {data.rows.map((row) => (<tr><th scope="row">{row[0]}</th>{row.slice(1).map((cell) => <td>{cell}</td>)}</tr>))}
+        </tbody>
+      </table>
+    </div>
+    <div class="ed-dir-ask">
+      <div>
+        <h3>{page.people.heading}</h3>
+        <p>{page.people.text}</p>
+      </div>
+      <a class="ed-button ed-primary" href="#contact" data-sample>Contact us <span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="ed-note">Source: <a class="ed-inline" href={Source.url} rel="noopener">{Source.name}</a>, {Source.date}. The CSV file has {data.fileColumns.length} columns, also the address, ZIP, ownership and the CMS number.</p>
+  </div>
+</section>
+
+<section class="ed-section" id="counties" aria-labelledby="st-counties">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">BY COUNTY</p>
+        <h2 id="st-counties">{`Which counties in ${state} have the most ${many}?`}</h2>
+      </div>
+      <p>{page.countyText}</p>
+    </div>
+    <p class="ed-scroll-hint">Scroll sideways to see every column.</p>
+    <div class="ed-table-scroll ed-table-light" role="region" aria-labelledby="st-counties" tabindex="0">
+      <table class="ed-table ed-table-wrap ed-dir-table">
+        <thead><tr>{["County", cap(many), "Certified beds", "Residents per day", "Beds in use", "Homes in a chain"].map((t) => <th scope="col">{t}</th>)}</tr></thead>
+        <tbody>
+          {data.counties.map((row) => (<tr><th scope="row">{row[0]}</th>{row.slice(1).map((cell) => <td>{cell}</td>)}</tr>))}
+        </tbody>
+      </table>
+    </div>
+    <p class="ed-note">The 20 counties with the most homes. Pick any other county in the list above. Our count from the same file.</p>
+  </div>
+</section>
+
+<section class="ed-section ed-tint" aria-labelledby="st-compare">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">{`${state.toUpperCase()} AND THE US`}</p>
+        <h2 id="st-compare">{page.compareHeading}</h2>
+      </div>
+      <p>{page.compareText}</p>
+    </div>
+    <div class="ed-table-scroll ed-table-light" role="region" aria-labelledby="st-compare" tabindex="0">
+      <table class="ed-table ed-table-wrap ed-table-stack">
+        <thead><tr><th scope="col">Measure</th><th scope="col">{state}</th><th scope="col">All states</th></tr></thead>
+        <tbody>
+          {data.compare.map(([a, b, c]) => (<tr><th scope="row">{a}</th><td data-label={state}>{b}</td><td data-label="All states">{c}</td></tr>))}
+        </tbody>
+      </table>
+    </div>
+    <p class="ed-note">{page.compareNote}</p>
+  </div>
+</section>
+
+<section class="ed-section" aria-labelledby="st-chains">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">OPERATORS</p>
+        <h2 id="st-chains">{`The 15 largest chains in ${state}`}</h2>
+      </div>
+      <p>{page.chainText}</p>
+    </div>
+    <p class="ed-scroll-hint">Scroll sideways to see every column.</p>
+    <div class="ed-table-scroll ed-table-light" role="region" aria-labelledby="st-chains" tabindex="0">
+      <table class="ed-table ed-table-wrap ed-dir-table">
+        <thead><tr>{["Chain", `Homes in ${state}`, "Homes in the US", `Beds in ${state}`, "Beds in use"].map((t) => <th scope="col">{t}</th>)}</tr></thead>
+        <tbody>
+          {data.chains.map((row) => (<tr><th scope="row">{row[0]}</th>{row.slice(1).map((cell) => <td>{cell}</td>)}</tr>))}
+        </tbody>
+      </table>
+    </div>
+    <p class="ed-note">CMS groups homes under the same ownership or control. A chain can go by other names in daily business.</p>
+  </div>
+</section>
+
+<section class="ed-section ed-tint" aria-labelledby="st-license">
+  <div class="ed-wrap ed-split">
+    <div>
+      <p class="ed-kicker">LICENSE</p>
+      <h2 id="st-license">{page.license.heading}</h2>
+      <p>{page.license.intro}</p>
+    </div>
+    <div>
+      {page.license.points.map(([head, text]) => (<><h3 class="ed-subhead">{head}</h3><p><InlineLinks text={text} /></p></>))}
+      <p class="ed-note">Clean Rows is not part of the state office or of Medicare. If a row is wrong, the register is the place to correct it.</p>
+    </div>
+  </div>
+</section>
+
+<FAQ title={`Questions about ${many} in ${state}`} items={page.faqs} />
+<Related tint items={[
+  [national.path, national.h1, `All ${national.data.total.toLocaleString("en-US")} ${many} with a filter by state.`],
+  [national.list.href, cap(national.list.label), `Contacts by role: ${national.list.who}.`],
+  ...others.map((x) => [x.path, x.h1, `${x.data.total.toLocaleString("en-US")} rows with counties and operators.`]),
+  [HUB[0], "All free company lists", "Ten lists from official registers as Excel and CSV."],
+]} />
+<Contact sampleOnly team="Other" heading="Test us with" emphasis="a free sample." closing="Costs you nothing." />
+<style>
+  .ed-state-rows { max-height: 640px; overflow: auto; }
+  .ed-state-rows td:last-child { white-space: nowrap; }
+  .ed-state-rows thead th { position: sticky; top: 0; z-index: 1; }
+</style>
+<script is:inline defer src={asset("/state-list.js")}></script>

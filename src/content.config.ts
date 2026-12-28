@@ -14,7 +14,7 @@ const posts = defineCollection({
       publishedDate: z.coerce.date(),
       updatedDate: z.coerce.date().optional().nullable(),
       author: reference('authors').optional().nullable(),
-      category: z.enum(['prospect-lists', 'buying-b2b-data', 'data-quality', 'outbound']).default('prospect-lists'),
+      category: z.enum(['prospect-lists', 'buying-b2b-data', 'data-quality', 'outbound', 'market-data']).default('prospect-lists'),
       coverImage: image().optional().nullable(),
       coverAlt: z.string().optional().nullable(),
       faqs: z.array(z.object({ question: z.string(), answer: z.string() })).default([]),

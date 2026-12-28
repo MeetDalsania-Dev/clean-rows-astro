@@ -1,0 +1,760 @@
+{
+ "banks": {
+  "rows": [
+   [
+    "Less than $100 million",
+    "522",
+    "12 percent",
+    "less than 1 percent",
+    "790",
+    "Illinois"
+   ],
+   [
+    "$100 million to $500 million",
+    "1,882",
+    "45 percent",
+    "2 percent",
+    "7,360",
+    "Illinois"
+   ],
+   [
+    "$500 million to $1 billion",
+    "736",
+    "18 percent",
+    "2 percent",
+    "5,709",
+    "Texas"
+   ],
+   [
+    "$1 billion to $10 billion",
+    "885",
+    "21 percent",
+    "9 percent",
+    "18,163",
+    "Texas"
+   ],
+   [
+    "$10 billion to $100 billion",
+    "128",
+    "3 percent",
+    "14 percent",
+    "13,428",
+    "New York"
+   ],
+   [
+    "$100 billion or more",
+    "33",
+    "less than 1 percent",
+    "73 percent",
+    "31,083",
+    "Ohio"
+   ]
+  ],
+  "facts": {
+   "blank": "4",
+   "insured": "4,187",
+   "notInsured": "3",
+   "under500": "2,404",
+   "under500Share": "57 percent",
+   "under500Assets": "2 percent",
+   "over100Assets": "73 percent"
+  }
+ },
+ "credit_unions": {
+  "rows": [
+   [
+    "Less than $10 million",
+    "751",
+    "513,196",
+    "1",
+    "less than 1 percent"
+   ],
+   [
+    "$10 million to $50 million",
+    "1,108",
+    "2,813,521",
+    "5",
+    "1 percent"
+   ],
+   [
+    "$50 million to $100 million",
+    "559",
+    "3,108,183",
+    "13",
+    "2 percent"
+   ],
+   [
+    "$100 million to $500 million",
+    "1,017",
+    "15,373,957",
+    "39",
+    "9 percent"
+   ],
+   [
+    "$500 million to $1 billion",
+    "280",
+    "12,371,627",
+    "124",
+    "8 percent"
+   ],
+   [
+    "$1 billion to $10 billion",
+    "445",
+    "70,434,592",
+    "312",
+    "52 percent"
+   ],
+   [
+    "$10 billion or more",
+    "26",
+    "42,851,968",
+    "2,140",
+    "28 percent"
+   ]
+  ],
+  "facts": {
+   "blank": "0",
+   "small": "751",
+   "big": "26",
+   "bigShare": "28 percent"
+  }
+ },
+ "hospitals": {
+  "rows": [
+   [
+    "Fewer than 25 beds",
+    "849",
+    "198",
+    "569",
+    "390",
+    "117",
+    "13,887"
+   ],
+   [
+    "25 to 49 beds",
+    "1,333",
+    "472",
+    "789",
+    "733",
+    "185",
+    "40,994"
+   ],
+   [
+    "50 to 99 beds",
+    "654",
+    "460",
+    "0",
+    "318",
+    "221",
+    "48,603"
+   ],
+   [
+    "100 to 199 beds",
+    "1,029",
+    "818",
+    "0",
+    "605",
+    "299",
+    "146,528"
+   ],
+   [
+    "200 to 499 beds",
+    "943",
+    "841",
+    "1",
+    "630",
+    "164",
+    "291,553"
+   ],
+   [
+    "500 beds or more",
+    "270",
+    "256",
+    "0",
+    "197",
+    "19",
+    "205,585"
+   ],
+   [
+    "No bed figure",
+    "357",
+    "49",
+    "27",
+    "79",
+    "59",
+    "Not reported"
+   ]
+  ],
+  "facts": {
+   "under100": "2,836",
+   "under100Share": "56 percent",
+   "over500BedsShare": "28 percent",
+   "gov": "1,158"
+  }
+ },
+ "nursing_homes": {
+  "rows": [
+   [
+    "The Ensign Group",
+    "350",
+    "17",
+    "38,448",
+    "31,052",
+    "81 percent"
+   ],
+   [
+    "PACS Group",
+    "279",
+    "16",
+    "31,863",
+    "28,393",
+    "89 percent"
+   ],
+   [
+    "Life Care Centers of America",
+    "194",
+    "26",
+    "25,336",
+    "17,932",
+    "71 percent"
+   ],
+   [
+    "Genesis Healthcare",
+    "183",
+    "18",
+    "21,423",
+    "18,290",
+    "85 percent"
+   ],
+   [
+    "Creative Solutions in Healthcare",
+    "148",
+    "1",
+    "17,589",
+    "10,096",
+    "58 percent"
+   ],
+   [
+    "Avir Health Group",
+    "134",
+    "1",
+    "14,570",
+    "8,885",
+    "61 percent"
+   ],
+   [
+    "Trilogy Health Services",
+    "127",
+    "5",
+    "8,491",
+    "7,199",
+    "85 percent"
+   ],
+   [
+    "Saber Healthcare Group",
+    "126",
+    "6",
+    "13,568",
+    "11,654",
+    "86 percent"
+   ],
+   [
+    "CommuniCare Health",
+    "109",
+    "5",
+    "11,767",
+    "10,302",
+    "88 percent"
+   ],
+   [
+    "Legacy Healthcare",
+    "97",
+    "4",
+    "12,203",
+    "9,644",
+    "79 percent"
+   ],
+   [
+    "Pruitthealth",
+    "97",
+    "4",
+    "10,607",
+    "9,033",
+    "85 percent"
+   ],
+   [
+    "Good Samaritan Society",
+    "92",
+    "9",
+    "5,878",
+    "4,785",
+    "81 percent"
+   ],
+   [
+    "Marquis Health Services",
+    "91",
+    "9",
+    "12,707",
+    "11,149",
+    "89 percent"
+   ],
+   [
+    "American Senior Communities",
+    "90",
+    "1",
+    "8,948",
+    "6,905",
+    "77 percent"
+   ],
+   [
+    "Complete Care",
+    "85",
+    "8",
+    "12,081",
+    "9,887",
+    "82 percent"
+   ]
+  ],
+  "facts": {
+   "top15": "2,202",
+   "top15Share": "15 percent",
+   "small": "140"
+  }
+ },
+ "surgery_centers": {
+  "rows": [
+   [
+    "Orthopedics",
+    "2,217",
+    "226",
+    "39 percent"
+   ],
+   [
+    "Pain management",
+    "2,216",
+    "490",
+    "39 percent"
+   ],
+   [
+    "Eye surgery",
+    "2,064",
+    "834",
+    "37 percent"
+   ],
+   [
+    "Endoscopy",
+    "1,958",
+    "950",
+    "35 percent"
+   ],
+   [
+    "Plastic surgery",
+    "1,679",
+    "224",
+    "30 percent"
+   ],
+   [
+    "Podiatry",
+    "1,643",
+    "100",
+    "29 percent"
+   ],
+   [
+    "Ear, nose and throat",
+    "1,385",
+    "45",
+    "25 percent"
+   ],
+   [
+    "Obstetrics and gynecology",
+    "1,068",
+    "47",
+    "19 percent"
+   ],
+   [
+    "Dental",
+    "476",
+    "74",
+    "8 percent"
+   ]
+  ],
+  "facts": {
+   "blank": "1,046",
+   "onlyEndo": "950",
+   "onlyEye": "834"
+  }
+ },
+ "home_health_agencies": {
+  "rows": [
+   [
+    "Glendale",
+    "California",
+    "383",
+    "12 percent",
+    "53"
+   ],
+   [
+    "Van Nuys",
+    "California",
+    "274",
+    "9 percent",
+    "69"
+   ],
+   [
+    "Columbus",
+    "Ohio",
+    "265",
+    "32 percent",
+    "9"
+   ],
+   [
+    "Houston",
+    "Texas",
+    "253",
+    "14 percent",
+    "10"
+   ],
+   [
+    "Burbank",
+    "California",
+    "234",
+    "7 percent",
+    "17"
+   ],
+   [
+    "Las Vegas",
+    "Nevada",
+    "193",
+    "85 percent",
+    "28"
+   ],
+   [
+    "Miami",
+    "Florida",
+    "168",
+    "15 percent",
+    "9"
+   ],
+   [
+    "Los Angeles",
+    "California",
+    "143",
+    "4 percent",
+    "16"
+   ],
+   [
+    "Dallas",
+    "Texas",
+    "129",
+    "7 percent",
+    "2"
+   ],
+   [
+    "North Hollywood",
+    "California",
+    "106",
+    "3 percent",
+    "24"
+   ],
+   [
+    "Sherman Oaks",
+    "California",
+    "84",
+    "3 percent",
+    "10"
+   ],
+   [
+    "Encino",
+    "California",
+    "78",
+    "2 percent",
+    "16"
+   ],
+   [
+    "Pasadena",
+    "California",
+    "76",
+    "2 percent",
+    "9"
+   ],
+   [
+    "Tampa",
+    "Florida",
+    "75",
+    "6 percent",
+    "5"
+   ],
+   [
+    "San Antonio",
+    "Texas",
+    "75",
+    "4 percent",
+    "1"
+   ]
+  ],
+  "facts": {
+   "top15": "2,536",
+   "top15Share": "20 percent"
+  }
+ },
+ "hospices": {
+  "rows": [
+   [
+    "Before 1990",
+    "492",
+    "8 percent",
+    "126",
+    "287",
+    "California"
+   ],
+   [
+    "1990 to 1999",
+    "827",
+    "13 percent",
+    "358",
+    "318",
+    "California"
+   ],
+   [
+    "2000 to 2009",
+    "988",
+    "15 percent",
+    "795",
+    "96",
+    "Texas"
+   ],
+   [
+    "2010 to 2019",
+    "1,720",
+    "27 percent",
+    "1,515",
+    "76",
+    "California"
+   ],
+   [
+    "2020 to 2022",
+    "1,611",
+    "25 percent",
+    "1,420",
+    "17",
+    "California"
+   ],
+   [
+    "2023 or later",
+    "832",
+    "13 percent",
+    "265",
+    "10",
+    "Texas"
+   ]
+  ],
+  "facts": {
+   "blank": "0",
+   "since2010": "4,163",
+   "since2010Share": "64 percent"
+  }
+ },
+ "dialysis_centers": {
+  "rows": [
+   [
+    "DaVita",
+    "2,801",
+    "37 percent",
+    "47",
+    "48,992",
+    "18",
+    "718"
+   ],
+   [
+    "Fresenius Medical Care",
+    "2,688",
+    "36 percent",
+    "51",
+    "50,648",
+    "19",
+    "1,052"
+   ],
+   [
+    "Independent",
+    "737",
+    "10 percent",
+    "52",
+    "10,055",
+    "14",
+    "205"
+   ],
+   [
+    "US Renal Care",
+    "466",
+    "6 percent",
+    "32",
+    "8,211",
+    "18",
+    "161"
+   ],
+   [
+    "Dialysis Clinic",
+    "240",
+    "3 percent",
+    "30",
+    "4,502",
+    "19",
+    "67"
+   ],
+   [
+    "American Renal Associates",
+    "216",
+    "3 percent",
+    "27",
+    "4,107",
+    "19",
+    "80"
+   ],
+   [
+    "Kaiser Permanente",
+    "22",
+    "less than 1 percent",
+    "5",
+    "98",
+    "6",
+    "1"
+   ],
+   [
+    "Wake Forest University",
+    "19",
+    "less than 1 percent",
+    "1",
+    "549",
+    "29",
+    "11"
+   ],
+   [
+    "Northwest Kidney Centers",
+    "19",
+    "less than 1 percent",
+    "1",
+    "378",
+    "20",
+    "14"
+   ]
+  ],
+  "facts": {
+   "inCenter": "6,959",
+   "home": "4,225"
+  }
+ },
+ "community_health_centers": {
+  "rows": [
+   [
+    "1 site",
+    "72",
+    "5 percent",
+    "72",
+    "0",
+    "0"
+   ],
+   [
+    "2 to 5 sites",
+    "507",
+    "33 percent",
+    "1,757",
+    "121",
+    "174"
+   ],
+   [
+    "6 to 10 sites",
+    "394",
+    "26 percent",
+    "3,068",
+    "395",
+    "335"
+   ],
+   [
+    "11 to 20 sites",
+    "328",
+    "21 percent",
+    "4,716",
+    "986",
+    "392"
+   ],
+   [
+    "21 to 50 sites",
+    "195",
+    "13 percent",
+    "5,853",
+    "1,752",
+    "435"
+   ],
+   [
+    "More than 50 sites",
+    "36",
+    "2 percent",
+    "3,014",
+    "1,584",
+    "107"
+   ]
+  ],
+  "facts": {
+   "one": "72",
+   "over20": "231",
+   "over20Share": "48 percent"
+  }
+ },
+ "colleges": {
+  "rows": [
+   [
+    "Public, four years or more",
+    "848",
+    "11,892,235",
+    "47 percent",
+    "8,138",
+    "Lone Star College System"
+   ],
+   [
+    "Public, two years",
+    "764",
+    "6,433,140",
+    "25 percent",
+    "5,328",
+    "Ivy Tech Community College"
+   ],
+   [
+    "Private nonprofit, four years or more",
+    "1,596",
+    "5,299,672",
+    "21 percent",
+    "1,280",
+    "Western Governors University"
+   ],
+   [
+    "Private nonprofit, two years",
+    "85",
+    "65,668",
+    "less than 1 percent",
+    "257",
+    "Ultimate Medical Academy"
+   ],
+   [
+    "Private for profit, four years or more",
+    "326",
+    "1,438,771",
+    "6 percent",
+    "768",
+    "Grand Canyon University"
+   ],
+   [
+    "Private for profit, two years",
+    "370",
+    "301,330",
+    "1 percent",
+    "588",
+    "Auguste Escoffier School of Culinary Arts-Boulder"
+   ]
+  ],
+  "facts": {
+   "public4": "848",
+   "public2": "764",
+   "nonprofit4": "1,596"
+  }
+ }
+}
