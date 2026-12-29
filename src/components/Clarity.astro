@@ -14,12 +14,29 @@ const CLARITY_ID = 'z0a1bzdzgx';
       var clarityLoaded = false, clarityStopped = false;
       function loadClarity() {
         if (clarityLoaded || !window.crPrivacy.allowed()) return;
+        if (document.readyState !== 'complete') { window.addEventListener('load', loadClarity, { once: true }); return; }
         clarityLoaded = true;
         // First in the queue, so it is read before any event.
         (window.clarity.q = window.clarity.q || []).unshift(['consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' }]);
+        // Clarity's tag also calls c.clarity.ms/c.gif, which sets Microsoft's advertising
+        // cookie (MUID). We promise no advertising cookies, so that one image is not loaded.
+        // The tag calls it while it runs, once the page has loaded; every other image is untouched.
+        var PageImage = window.Image;
+        window.Image = function (w, h) {
+          var image = new PageImage(w, h);
+          Object.defineProperty(image, 'src', {
+            configurable: true,
+            get: function () { return image.getAttribute('src') || ''; },
+            set: function (value) { if (!/^https:\/\/c\.clarity\.ms\//.test(value)) image.setAttribute('src', value); }
+          });
+          return image;
+        };
+        window.Image.prototype = PageImage.prototype;
         var script = document.createElement('script');
         script.src = 'https://www.clarity.ms/tag/' + CLARITY_ID;
         script.async = true;
+        script.crossOrigin = 'anonymous';
+        script.onload = script.onerror = function () { window.Image = PageImage; };
         document.head.appendChild(script);
       }
       // Loaded late, like GA4, so it stays out of the first paint.
