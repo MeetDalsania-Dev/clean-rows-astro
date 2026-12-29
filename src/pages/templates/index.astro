@@ -1,0 +1,130 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import Hero from "../../components/editorial/Hero.astro";
+import FAQ from "../../components/editorial/FAQ.astro";
+import InlineLinks from "../../components/editorial/InlineLinks.astro";
+import Related from "../../components/editorial/Related.astro";
+import Contact from "../../components/Contact.astro";
+import { size } from "../../data/directories";
+import { templates } from "../../data/templates";
+
+const faqs: [string, string][] = [
+  ["Are the sales templates free?", "Yes. Each file downloads with one click and without a form, an account or an email address. You can change the files and use them for client work."],
+  ["Do the templates work in Google Sheets?", "Yes. Open an empty Google Sheet, choose File, then Import and then Upload. Drop downs, colors and formulas come along. You can also save the file back as Excel."],
+  ["Which template should I start with?", "Start with the ideal customer profile if you are not sure whom to contact. Take the prospect list if you know the companies and need the people. The lead tracker is for everyone who already heard from you."],
+  ["Do the files contain contacts?", "No. They hold three example rows in capital letters that show the format. For company names by industry see the [free company lists](/directories) and for people with business emails see [what a Clean Rows file has](/whats-in-the-file)."],
+];
+const listSchema = {
+  "@type": "ItemList",
+  name: "Free sales templates",
+  itemListElement: templates.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, url: `https://www.cleanrowsdata.com${t.path}` })),
+};
+---
+
+<Layout
+  title="Free Sales Templates for Excel and Google Sheets"
+  description="Free sales templates for Excel and Google Sheets: an ideal customer profile, a prospect list that checks itself and a lead tracker. No signup needed."
+  label="Free templates"
+  faqs={faqs}
+  extraSchema={[listSchema]}
+>
+  <Hero
+    label="Free templates"
+    title="Free sales templates for Excel and Google Sheets"
+    description="These free sales templates cover the way from the first idea to the order. One describes the customer you want, one collects the people and one keeps every open deal moving. Each is a working Excel file with drop downs and formulas. Download it without a signup."
+    cta="Choose a template"
+    href="#all-templates"
+    secondary="Need a finished list instead?"
+    secondaryHref="#contact"
+    proof="Three files. No signup. No email address needed."
+    filePanel={{
+      fileName: "free_templates.xlsx",
+      subline: "3 files · Excel and Google Sheets",
+      rows: [
+        { initials: "ID", title: "Ideal customer profile" },
+        { initials: "PR", title: "Prospect list" },
+        { initials: "LE", title: "Sales lead tracker" },
+      ],
+      chips: ["No signup", "No macros"],
+    }}
+    strip={[
+      { strong: "Files that work", sub: "Drop downs, checks and sums are built in" },
+      { strong: "Every column explained", sub: "In the file and on the page" },
+      { strong: "Yours to change", sub: "Edit the choices in one sheet" },
+    ]}
+  />
+
+  <section class="ed-section ed-tint" id="all-templates" aria-labelledby="tpls-heading">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">THREE FREE FILES</p>
+          <h2 id="tpls-heading">Free sales templates to download</h2>
+        </div>
+        <p>Open a page to see every column, the example rows and how to fill the file.</p>
+      </div>
+      <div class="ed-related-grid">
+        {templates.map((t) => (
+          <a href={t.path}>
+            <span aria-hidden="true">↗</span>
+            <h3>{t.name}</h3>
+            <p>{t.card}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section" aria-labelledby="tpls-files">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">ALL DOWNLOADS</p>
+          <h2 id="tpls-files">Download the Excel files directly</h2>
+        </div>
+        <p>The files belong together but each one also works alone.</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Download the Excel files directly" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead><tr><th scope="col">Template</th><th scope="col">Use it</th><th scope="col">Sheets</th><th scope="col">File</th></tr></thead>
+          <tbody>
+            {templates.map((t) => (
+              <tr>
+                <th scope="row"><a class="ed-inline" href={t.path}>{t.link.replace(/^./, (m) => m.toUpperCase())}</a></th>
+                <td data-label="Use it">{t.when}</td>
+                <td data-label="Sheets">{t.data.sheets.join(", ").replace(/, ([^,]*)$/, " and $1")}</td>
+                <td data-label="File"><a class="ed-inline" href={t.data.file} download aria-label={`${t.name}, Excel`}>{`Excel, ${size(t.data.bytes)}`}</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ed-section ed-tint" aria-labelledby="tpls-order">
+    <div class="ed-wrap ed-split">
+      <div>
+        <p class="ed-kicker">THE ORDER</p>
+        <h2 id="tpls-order">How the three files work together</h2>
+      </div>
+      <ol class="ed-checklist">
+        {[
+          ["Describe the customer", "Fill the profile and test it on ten companies you know. If you prefer to answer questions in the browser, use the [ICP builder](/tools/icp-brief-builder)."],
+          ["Count the market", "Check that enough companies fit before you collect names. The [market size calculator](/tools/market-size-calculator) counts by industry, state and size."],
+          ["Collect the people", "Add names, titles and emails to the prospect list until each row says Ready. Or send us the profile and [get the list built](/services/custom-lists)."],
+          ["Follow every answer", "Move a company to the lead tracker after the first contact. Give it a next step and a date."],
+        ].map(([head, text], i) => (<li><span>{`0${i + 1}`}</span><div><h3>{head}</h3><p><InlineLinks text={text} /></p></div></li>))}
+      </ol>
+    </div>
+  </section>
+
+  <FAQ title="Questions about the free templates" items={faqs} />
+  <Related tint items={[
+    ["/directories", "Free company lists", "Ten lists from official registers as Excel and CSV."],
+    ["/tools/lead-list-checker", "Lead list checker", "Find repeated people and gaps in a CSV."],
+    ["/samples", "Sample previews", "How rows in a finished list look."],
+    ["/pricing", "Pricing", "10,000 contacts for $199, paid once. No seats."],
+  ]} />
+  <Contact sampleOnly team="Other" heading="Test us with" emphasis="a free sample." closing="Costs you nothing." />
+</Layout>

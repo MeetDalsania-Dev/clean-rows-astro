@@ -6,7 +6,7 @@ description: >-
   How many domains and inboxes do you need for a cold email campaign? Work it
   out from daily volume, sends per inbox and inboxes per domain. A worked plan.
 publishedDate: 2026-12-04
-updatedDate: 2026-12-25
+updatedDate: 2027-01-05
 author: meet-dalsania
 category: outbound
 faqs:
@@ -99,6 +99,20 @@ These examples use 40 sends per inbox per day and three inboxes per domain, both
 
 Daily sends here assume the sequence is full, so every step is going out each day. In the first days of a campaign, sends are lower because only first emails go out.
 
+### The same table for larger senders, with prices
+
+Here we use the careful numbers: 30 sends per inbox a day and two inboxes per domain. The cost uses [$7 per inbox a month](https://workspace.google.com/pricing) at Google Workspace and [$11.81 per domain a year](https://porkbun.com/tld/com) at Porkbun, both read on 28 December 2026.
+
+| Sends a day | Inboxes | Domains | Cost a month without the sending tool |
+| --- | --- | --- | --- |
+| 100 | 4 | 2 | $29.97 |
+| 300 | 10 | 5 | $74.92 |
+| 500 | 17 | 9 | $127.86 |
+| 1,000 | 34 | 17 | $254.73 |
+| 2,000 | 67 | 34 | $502.46 |
+
+Other senders use other numbers. [Smartlead](https://www.smartlead.ai/faq/how-many-mailboxes-and-domains) counts 25 to 30 sends per mailbox and three to five mailboxes per domain. [LeadHaste](https://leadhaste.com/blog/how-many-domains-do-you-need-for-cold-email) uses three inboxes per domain and reaches 12 domains for 1,000 emails a day. With fewer inboxes per domain you pay for more domains and risk less on each one. A domain costs about a dollar a month, so that is cheap insurance.
+
 Add one spare domain with its inboxes warming up for each few active domains. If one domain starts to show problems, you can rest it and move volume to the spare.
 
 ## Why spread volume across domains
@@ -116,6 +130,12 @@ Spreading volume across domains limits the damage from one bad send. It is not a
 {% /checklist %}
 
 Google's sender guidelines also recommend that large senders send at a consistent rate, avoid bursts and reduce volume if messages start bouncing or being deferred.
+
+### Do subdomains count as separate domains?
+
+Not for Gmail. Google adds up [all messages from the same primary domain](https://support.google.com/a/answer/14229414) when it decides who is a bulk sender. So mail.yourcompany.com and news.yourcompany.com count together. The line is close to 5,000 messages a day to personal Gmail accounts and a domain that crosses it once stays a bulk sender for good.
+
+Every domain has to pass the same checks. Outlook.com [rejects mail](https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem/4399730) from domains that send more than 5,000 emails a day without SPF, DKIM and DMARC. Yahoo [names no number](https://senders.yahooinc.com/faqs) at all.
 
 ## Main domain or separate domains?
 
@@ -206,6 +226,6 @@ Our guide on [how to generate B2B leads](/blog/how-to-generate-b2b-leads) shows 
 
 ## Where Clean Rows fits
 
-Clean Rows builds the list your domains send to. Each list is researched fresh from public B2B sources for your ICP, with exact job titles and verified business emails. Every row is verified with two tools and deduplicated, then a person reviews the list so bounces do not eat into your inbox capacity. 10,000 contacts cost $199, paid once. Compare the packages on [pricing](/pricing) or start from a role on [lists by job title](/lists/by-job-title).
+Clean Rows builds the list your domains send to. Each list is researched fresh from public B2B sources for your ICP, with exact job titles and verified business emails. Every business email is verified before delivery and the list is researched to your brief after you order. 10,000 contacts cost $199, paid once. Compare the packages on [pricing](/pricing) or start from a role on [lists by job title](/lists/by-job-title).
 
 Want to test a list before you size your setup? The [free sample form](/free-sample) takes a couple of minutes. Expect your rows within 24 hours, with no card, no sales call and no signup.

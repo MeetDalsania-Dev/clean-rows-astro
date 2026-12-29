@@ -3,6 +3,7 @@ import base from "../data/llms.md?raw";
 import { getPosts } from "../lib/blog";
 import { directories, fileBase } from "../data/directories";
 import { stateLists } from "../data/state-lists";
+import { templates } from "../data/templates";
 import { industryLists, jobTitleLists, INDUSTRY_HUB, JOB_TITLE_HUB } from "../data/list-hubs";
 
 // llms.txt: the hand written About block (src/data/llms.md), then every live URL
@@ -95,6 +96,10 @@ export const GET: APIRoute = async ({ site }) => {
       ["/directories", "All free company lists", "Ten lists of US organizations from official registers. Names, addresses and sizes, no emails and no names of people."],
       ...directories.map((d): Link => [d.path, d.h1, `${d.data.total.toLocaleString("en-US")} ${d.many} from ${d.source.name}, ${d.source.date}. CSV: https://www.cleanrowsdata.com${fileBase(d)}.csv`]),
       ...stateLists.map((d): Link => [d.path, d.h1, `${d.data.total.toLocaleString("en-US")} ${d.national.many} from ${d.national.source.name}, ${d.national.source.date}. CSV: https://www.cleanrowsdata.com${d.file}`]),
+    ]),
+    group("Free templates (Excel files, no signup)", [
+      ["/templates", "All free templates", "Three Excel files for sales teams that also work in Google Sheets: customer profile, prospect list and lead tracker."],
+      ...templates.map((t): Link => [t.path, t.h1, `${t.card} File: https://www.cleanrowsdata.com${t.data.file}`]),
     ]),
     group("Lists by industry", [[INDUSTRY_HUB[0], "All lists by industry", "Hub of every industry list."], ...industryLists]),
     group("Lists by job title", [[JOB_TITLE_HUB[0], "All lists by job title", "Hub of every role list."], ...jobTitleLists]),

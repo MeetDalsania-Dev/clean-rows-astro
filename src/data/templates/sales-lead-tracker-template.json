@@ -1,0 +1,438 @@
+{
+ "slug": "sales-lead-tracker-template",
+ "title": "Sales lead tracker template",
+ "file": "/templates/files/sales_lead_tracker_template_clean_rows.xlsx",
+ "tables": [
+  {
+   "sheet": "Leads",
+   "about": "One row for each company. The three green columns fill themselves.",
+   "rows": 500,
+   "columns": [
+    {
+     "name": "Company",
+     "how": "One row for each company you want to win.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Contact",
+     "how": "The person you talk to.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Job title",
+     "how": "The exact title. It tells you if the person can decide.",
+     "format": "Text",
+     "need": "Useful",
+     "list": ""
+    },
+    {
+     "name": "Email",
+     "how": "The work address.",
+     "format": "name@example.com",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Phone",
+     "how": "Start with the country code.",
+     "format": "Text, starts with +",
+     "need": "Optional",
+     "list": ""
+    },
+    {
+     "name": "Date added",
+     "how": "The day the lead came in.",
+     "format": "Date",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Source",
+     "how": "Where the lead came from. The summary counts wins for each source.",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Source"
+    },
+    {
+     "name": "Stage",
+     "how": "Where the deal stands today.",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Stage"
+    },
+    {
+     "name": "Deal value",
+     "how": "What the deal is worth, without a currency sign.",
+     "format": "Number",
+     "need": "Useful",
+     "list": ""
+    },
+    {
+     "name": "Chance",
+     "how": "Comes from the stage. Change the percentages in Lists.",
+     "format": "Formula",
+     "need": "Fills itself",
+     "list": ""
+    },
+    {
+     "name": "Weighted value",
+     "how": "Deal value times chance.",
+     "format": "Formula",
+     "need": "Fills itself",
+     "list": ""
+    },
+    {
+     "name": "Owner",
+     "how": "One name. A lead with two owners has none.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Last contact",
+     "how": "The day of the last email, call or meeting.",
+     "format": "Date",
+     "need": "Useful",
+     "list": ""
+    },
+    {
+     "name": "Next step",
+     "how": "Something you can do in one go, such as send the quote.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Next step date",
+     "how": "Every open lead needs one.",
+     "format": "Date",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Due",
+     "how": "Overdue, today, next 7 days, later or no date.",
+     "format": "Formula",
+     "need": "Fills itself",
+     "list": ""
+    },
+    {
+     "name": "Notes",
+     "how": "What the buyer said in the buyer's own words.",
+     "format": "Text",
+     "need": "Optional",
+     "list": ""
+    }
+   ],
+   "examples": [
+    [
+     "COMPANY 1",
+     "FULL NAME 1",
+     "JOB TITLE 1",
+     "NAME@EXAMPLE.COM",
+     "+1 PHONE",
+     "5 Jan 2027",
+     "Cold email",
+     "Meeting held",
+     "5,000",
+     "40%",
+     "2,000",
+     "YOUR NAME",
+     "9 Jan 2027",
+     "SEND THE QUOTE",
+     "1 Dec 2027",
+     "Later",
+     "WHAT THE BUYER SAID"
+    ],
+    [
+     "COMPANY 2",
+     "FULL NAME 2",
+     "JOB TITLE 2",
+     "NAME@EXAMPLE.NET",
+     "+1 PHONE",
+     "6 Jan 2027",
+     "Cold call",
+     "Contacted",
+     "3,000",
+     "10%",
+     "300",
+     "YOUR NAME",
+     "10 Jan 2027",
+     "CALL AGAIN",
+     "",
+     "No date",
+     "WHAT THE BUYER SAID"
+    ],
+    [
+     "COMPANY 3",
+     "FULL NAME 3",
+     "JOB TITLE 3",
+     "NAME@EXAMPLE.ORG",
+     "+1 PHONE",
+     "7 Jan 2027",
+     "Referral",
+     "Won",
+     "2,000",
+     "100%",
+     "2,000",
+     "YOUR NAME",
+     "11 Jan 2027",
+     "HAND OVER",
+     "",
+     "Closed",
+     "WHAT THE BUYER SAID"
+    ]
+   ]
+  },
+  {
+   "sheet": "Call log",
+   "about": "One row for each call, also for calls that nobody answers.",
+   "rows": 500,
+   "columns": [
+    {
+     "name": "Date",
+     "how": "The day of the call.",
+     "format": "Date",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Time",
+     "how": "Local time of the person you call. Sort by it after some weeks to see which hour works.",
+     "format": "hh:mm",
+     "need": "Useful",
+     "list": ""
+    },
+    {
+     "name": "Company",
+     "how": "Spell it as in the sheet Leads.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Contact",
+     "how": "Who you asked for.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Phone",
+     "how": "The number you dialed.",
+     "format": "Text, starts with +",
+     "need": "Useful",
+     "list": ""
+    },
+    {
+     "name": "Outcome",
+     "how": "What happened. One call, one outcome.",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Call outcome"
+    },
+    {
+     "name": "Call back on",
+     "how": "Only if you agreed on a day.",
+     "format": "Date",
+     "need": "Optional",
+     "list": ""
+    },
+    {
+     "name": "Due",
+     "how": "Turns red when the day has passed. Clear the date after you called.",
+     "format": "Formula",
+     "need": "Fills itself",
+     "list": ""
+    },
+    {
+     "name": "Notes",
+     "how": "One line. Write down the name of the person at reception too.",
+     "format": "Text",
+     "need": "Useful",
+     "list": ""
+    }
+   ],
+   "examples": [
+    [
+     "12 Jan 2027",
+     "10:30",
+     "COMPANY 1",
+     "FULL NAME 1",
+     "+1 PHONE",
+     "Voicemail",
+     "",
+     "",
+     "ONE LINE"
+    ],
+    [
+     "13 Jan 2027",
+     "11:30",
+     "COMPANY 2",
+     "FULL NAME 2",
+     "+1 PHONE",
+     "Call back",
+     "1 Dec 2027",
+     "Later",
+     "ONE LINE"
+    ],
+    [
+     "14 Jan 2027",
+     "12:30",
+     "COMPANY 3",
+     "FULL NAME 3",
+     "+1 PHONE",
+     "Talked",
+     "",
+     "",
+     "ONE LINE"
+    ]
+   ]
+  }
+ ],
+ "sheets": [
+  "Leads",
+  "Call log",
+  "Summary",
+  "How to fill",
+  "Lists"
+ ],
+ "bytes": 47419,
+ "lists": [
+  {
+   "name": "Stage",
+   "values": [
+    "New",
+    "Contacted",
+    "Replied",
+    "Meeting held",
+    "Proposal sent",
+    "Won",
+    "Lost"
+   ],
+   "rows": [
+    [
+     "New",
+     "5 percent",
+     "Open"
+    ],
+    [
+     "Contacted",
+     "10 percent",
+     "Open"
+    ],
+    [
+     "Replied",
+     "20 percent",
+     "Open"
+    ],
+    [
+     "Meeting held",
+     "40 percent",
+     "Open"
+    ],
+    [
+     "Proposal sent",
+     "60 percent",
+     "Open"
+    ],
+    [
+     "Won",
+     "100 percent",
+     "Closed"
+    ],
+    [
+     "Lost",
+     "0 percent",
+     "Closed"
+    ]
+   ]
+  },
+  {
+   "name": "Source",
+   "values": [
+    "Cold email",
+    "Cold call",
+    "LinkedIn",
+    "Website",
+    "Referral",
+    "Event",
+    "Ads",
+    "Other"
+   ],
+   "rows": [
+    [
+     "Cold email"
+    ],
+    [
+     "Cold call"
+    ],
+    [
+     "LinkedIn"
+    ],
+    [
+     "Website"
+    ],
+    [
+     "Referral"
+    ],
+    [
+     "Event"
+    ],
+    [
+     "Ads"
+    ],
+    [
+     "Other"
+    ]
+   ]
+  },
+  {
+   "name": "Call outcome",
+   "values": [
+    "No answer",
+    "Voicemail",
+    "Reception",
+    "Talked",
+    "Call back",
+    "Meeting booked",
+    "Not interested",
+    "Wrong number",
+    "Do not call"
+   ],
+   "rows": [
+    [
+     "No answer"
+    ],
+    [
+     "Voicemail"
+    ],
+    [
+     "Reception"
+    ],
+    [
+     "Talked"
+    ],
+    [
+     "Call back"
+    ],
+    [
+     "Meeting booked"
+    ],
+    [
+     "Not interested"
+    ],
+    [
+     "Wrong number"
+    ],
+    [
+     "Do not call"
+    ]
+   ]
+  }
+ ]
+}

@@ -6,7 +6,7 @@ description: >-
   B2B contact data explained: what it is, the field groups in a good record,
   how fast it decays and how it is sourced and verified before you use it.
 publishedDate: 2026-12-02
-updatedDate: 2026-12-26
+updatedDate: 2027-01-05
 author: meet-dalsania
 category: data-quality
 faqs:
@@ -73,6 +73,20 @@ B2B contact data is business information about people at companies. It differs f
 
 Teams use B2B contact data for cold email and calling, account based marketing, enriching CRM records, sizing a market and routing inbound leads to the right rep.
 
+## Five kinds of B2B data and how contact data differs
+
+Contact data tells you who and how. The other four tell you which company and when.
+
+| Kind | Example | Goes out of date | Answers |
+| --- | --- | --- | --- |
+| Contact data | Name, title and business email | When a person moves | Who do I write to? |
+| Company data | Industry, size and location | Slowly | Does the company fit? |
+| Technology data | Software that a company uses | When a contract ends | Does my product fit in? |
+| Intent data | Topics a company reads about | Within weeks | Is it looking right now? |
+| Event data | New leader, new site or open roles | Within weeks | Why should I write today? |
+
+Most outreach needs only the first two. Clean Rows delivers those. Event data is often free, because employers publish their open roles. In October 2026 there were [7.7 million of them in the US](https://www.bls.gov/news.release/jolts.t01.htm) (Bureau of Labor Statistics).
+
 ## How teams use B2B contact data
 
 Different teams rely on different fields from the same record:
@@ -137,11 +151,20 @@ Clean Rows lists do not include tech stack data or personal email addresses. The
 
 ## How B2B contact data decays
 
-People change jobs, get promoted and leave companies. Companies merge, rebrand and move to new domains. Each change makes a record wrong. [HubSpot](https://www.hubspot.com/database-decay) cites older MarketingSherpa research that puts B2B data decay at about 2.1% a month, so treat it as a rough guide.
+People change jobs, get promoted and leave companies. Companies merge, rebrand and move to new domains. Each change makes a record wrong. In October 2026 alone [3.3 percent of US jobs](https://www.bls.gov/news.release/jolts.nr0.htm) ended.
 
 Official figures show the scale. In the United States half of all workers had been with their employer for [less than 4.1 years](https://www.bls.gov/news.release/tenure.nr0.htm) in January 2026 and 20.6 percent had been there a year or less.
 
-Decay affects each field group differently:
+Some roles move faster than others. This tells you which rows to check first.
+
+| Group of employees | Median years with the same employer, January 2026 |
+| --- | --- |
+| Management | [6.1](https://www.bls.gov/news.release/tenure.nr0.htm) |
+| Professional jobs | [4.6](https://www.bls.gov/news.release/tenure.t06.htm) |
+| All employees | [4.1](https://www.bls.gov/news.release/tenure.nr0.htm) |
+| Sales jobs | [3.3](https://www.bls.gov/news.release/tenure.t06.htm) |
+
+So check sales titles first and managers last. Decay also affects each field group differently:
 
 - **Person fields** go stale when someone changes role or employer.
 - **Contact fields** go stale when an email domain changes or a mailbox is closed. The result is a bounce.
@@ -185,7 +208,7 @@ Verification checks that each email can receive mail at the time of the check. I
 6. **Human review.** A person checks rows against the brief before delivery.
 {% /steps %}
 
-At Clean Rows, every business email is checked with two verification tools, duplicates are removed and a person reviews the list before it ships as a CSV or Google Sheet. Our post on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) explains each check and where it stops working.
+At Clean Rows every business email is verified before delivery and you get a CSV or Google Sheet. Our post on [how to verify and clean a B2B email list](/blog/how-to-verify-clean-b2b-email-list) explains each check and where it stops working.
 
 A verified email is a checked email, not a promise. It does not guarantee inbox placement or a reply.
 
@@ -196,13 +219,27 @@ Ask any seller the same questions:
 {% checklist %}
 - Which public sources does the data come from?
 - When was each record gathered or last checked?
-- How was each email verified and with how many tools?
+- How was each email verified and when?
 - Are titles exact or grouped into categories?
 - Which fields can be empty and how is that marked?
 - Are personal emails excluded?
 - Are removal requests honored?
 - What happens if the data misses your brief?
 {% /checklist %}
+
+### A test sheet you can copy
+
+Take 50 rows, check each one by hand and give points. This is our own scale.
+
+| Test on 50 rows | How to check | Points if at least 45 pass |
+| --- | --- | --- |
+| The person works there today | Company page or LinkedIn | 3 |
+| The title is exact and current | LinkedIn | 2 |
+| The email passes your own tool | Verification tool | 3 |
+| Size and industry are right | Company website | 1 |
+| No person appears twice | Sort by name and domain | 1 |
+
+Eight points or more: use it. Five to seven: ask the seller to fix it. Below five: ask for your money back. If you know some of the companies already, test with those, because you can see mistakes at once.
 
 Our post on [what to check before you buy a B2B email list](/blog/buy-b2b-email-list) goes through eight of these checks in detail.
 

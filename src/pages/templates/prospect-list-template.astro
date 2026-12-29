@@ -1,0 +1,11 @@
+---
+import Layout from "../../layouts/EditorialLayout.astro";
+import TemplateBody from "../../components/editorial/TemplateBody.astro";
+import { TEMPLATE_HUB, template } from "../../data/templates";
+import { templateSchema } from "../../lib/template-schema";
+const t = template("/templates/prospect-list-template");
+---
+
+<Layout title={t.title} description={t.meta} label={t.name} crumb={TEMPLATE_HUB} faqs={t.faqs} extraSchema={[templateSchema(t)]}>
+  <TemplateBody template={t} />
+</Layout>

@@ -110,7 +110,7 @@ const crumb = hubCrumb("/lists/telecom-industry-email-list");
       chips: ["Verified emails", "By segment"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -140,10 +140,10 @@ const crumb = hubCrumb("/lists/telecom-industry-email-list");
             <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Senior Manager, Outside Plant Construction</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
             <tr><th scope="row">Company</th><td data-label="What it contains">Carrier, provider, builder or vendor name</td><td data-label="Coverage notes">Every row</td></tr>
             <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
+            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email, verified before delivery</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
+            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
             <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
+            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where one is found</td></tr>
             <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
             <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
             <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
@@ -264,15 +264,33 @@ const crumb = hubCrumb("/lists/telecom-industry-email-list");
   />
 
   <section class="ed-section ed-tint" aria-labelledby="tel-count">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">STRAIGHT ANSWER</p>
-        <h2 id="tel-count">How many telecom contacts can you get?</h2>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">CARRIERS BY TYPE</p>
+          <h2 id="tel-count">How many telecom contacts can you get?</h2>
+        </div>
+        <p>National carriers are few but employ thousands of people with similar titles, so team and seniority matter there. Regional providers and builders are many with only a few leaders each. A mixed order works if you cap the number of contacts per company. Census counts give the shape: a few large carriers run most locations, while thousands of small carriers and resellers run one or two.</p>
       </div>
-      <div>
-        <p>National carriers are few but employ thousands of people with similar titles, so team and seniority matter there. Regional providers and builders are many with only a few leaders each. A mixed order works if you cap the number of contacts per company.</p>
-        <p>Every list is built fresh to your ICP.</p>
+      <p class="ed-scroll-hint ed-hint-stack" id="tel-count-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many telecom contacts can you get?" aria-describedby="tel-count-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Carrier type</th><th scope="col">Companies</th><th scope="col">Locations</th><th scope="col">Staff</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Wired carriers, including cable and fiber</th><td data-label="Companies">3,207</td><td data-label="Locations">28,618</td><td data-label="Staff">593,911</td></tr>
+            <tr><th scope="row">Wireless carriers</th><td data-label="Companies">4,781</td><td data-label="Locations">24,269</td><td data-label="Staff">241,720</td></tr>
+            <tr><th scope="row">Telecom resellers</th><td data-label="Companies">1,590</td><td data-label="Locations">3,744</td><td data-label="Staff">40,319</td></tr>
+            <tr><th scope="row">Satellite telecommunications</th><td data-label="Companies">367</td><td data-label="Locations">429</td><td data-label="Staff">9,919</td></tr>
+            <tr><th scope="row">All telecommunications</th><td data-label="Companies">11,566</td><td data-label="Locations">58,992</td><td data-label="Staff">912,645</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="ed-note">Sources: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html">Census Statistics of U.S. Businesses 2023</a> and <a class="ed-inline" href="https://www.bls.gov/ooh/installation-maintenance-and-repair/telecommunications-equipment-installers-and-repairers-except-line-installers.htm">BLS telecommunications technicians</a>, both opened on 29 December 2026. Census counts companies with paid staff. BLS counted 257,800 telecom technician jobs in 2025, 61 percent at telecom companies and 13 percent at specialty trade contractors.</p>
+      <p class="ed-note">What to do with it: 179 telecom companies with 500 or more staff run 43,699 of the 58,992 locations, so equipment sellers should brief those carriers by region. Construction and tower crews are often contractors, so add specialty trade contractors to a field services brief.</p>
     </div>
   </section>
 
@@ -329,9 +347,9 @@ const crumb = hubCrumb("/lists/telecom-industry-email-list");
       <ol class="ed-checklist">
         <li><span>01</span><div><p>Brief: you send segments, teams, seniority, company sizes, locations and a cap per company. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
         <li><span>02</span><div><p>Research: we read provider websites, public filings, build announcements and professional profiles.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
+        <li><span>03</span><div><p>Email verification: every business email is verified before delivery.</p></div></li>
         <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks the team behind each title and applies your cap per company.</p></div></li>
+        <li><span>05</span><div><p>Cap per company: we apply your limit of contacts per carrier.</p></div></li>
         <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
       </ol>
     </div>
@@ -393,7 +411,7 @@ const crumb = hubCrumb("/lists/telecom-industry-email-list");
             <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
             <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
             <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Segment, team, seniority, company size, location and cap per company</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
+            <tr><th scope="row">Is every business email verified?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
             <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
           </tbody>
         </table>
@@ -445,7 +463,7 @@ const crumb = hubCrumb("/lists/telecom-industry-email-list");
         <h2 id="tel-sources">Data sources and compliance</h2>
       </div>
       <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No subscriber data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
+        <p>Every row is researched to your brief after you order, from professional profiles, company websites, directories and filings. No subscriber data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
         <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
       </div>
     </div>

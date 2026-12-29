@@ -9,14 +9,21 @@ import TableSection from "../../components/editorial/TableSection.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["How many beauty salons are in New Jersey?", "New Jersey had 3,727 beauty salons with paid staff in 2023. 3,594 companies own them, so almost every owner has a single salon in the state. Write to the owner by name."],
+  [
+    "How many beauty salons are in New Jersey?",
+    "New Jersey had 3,727 beauty salons with paid staff in 2023. 3,594 companies own them, so almost every owner has a single salon in the state. Write to the owner by name.",
+  ],
+  [
+    "How big is the hair salon industry in the US?",
+    "73,853 companies with staff ran 84,176 hair and beauty salons in 2023 and employed 391,064 people. Another 838,264 stylists worked without staff and took in $25.5 billion.",
+  ],
+  [
+    "What state has the most hair salons?",
+    "California with 8,733 salons that have staff, followed by Florida with 7,534 and New York with 7,124. For each resident New Jersey has the most. Among stylists without staff California leads again with 91,170, then Texas with 84,397.",
+  ],
   [
     "What is a cosmetologists email list?",
     "A cosmetologists email list is a file of salon owners, salon managers and cosmetologists with names, exact titles, verified work emails and business details. Beauty brands, software companies and educators use it for outreach. Clean Rows builds each list fresh to the roles and salon types you choose.",
-  ],
-  [
-    "Can I get salon owners only?",
-    "Yes. Ask for salon owners as the only role. Each owner is one row with their salon details.",
   ],
   [
     "Do you include nail salons and barbershops?",
@@ -25,14 +32,7 @@ const faqs: [string, string][] = [
   [
     "Why are some stylists left out?",
     "Many stylists who rent a booth have no public business email. We keep only rows with a verified business email and never add personal emails.",
-  ],
-  [
-    "How much does a cosmetologists email list cost?",
-    "10,000 cosmetologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
-  ],
-  [
-    "Can I get a free sample first?",
-    "Yes. Send the roles, salon types and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
+
   ],
 ];
 
@@ -110,59 +110,20 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="cos-fields">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">WHAT YOU GET</p>
-          <h2 id="cos-fields">What is in every cosmetologist contact list</h2>
-        </div>
-        <p>Every row carries the same standard fields, so you know what you are buying before you pay. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="cos-fields-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every cosmetologist contact list" aria-describedby="cos-fields-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Field</th>
-              <th scope="col">What it contains</th>
-              <th scope="col">Coverage notes</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Salon Owner</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
-            <tr><th scope="row">Company</th><td data-label="What it contains">Salon or business name</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Present when publicly listed, marked</td></tr>
-            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
-            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
-            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Not included: tech stack data, so we cannot filter by the software an organization runs. Patient data, license numbers and NPI numbers are not fields either. We never include personal emails or consumer data.</p>
-    </div>
-  </section>
-
-  <section class="ed-section" aria-labelledby="cos-titles">
+  <section class="ed-section ed-tint" aria-labelledby="cos-titles">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">THE TITLE MAP</p>
           <h2 id="cos-titles">Which roles a cosmetologists email list can cover</h2>
         </div>
-        <p>Most salons are small and the owner decides on products and software. Chains and franchises add managers and regional leads. You choose the roles and we agree the title map before research starts.</p>
+        <p>Behind most salon doors one person cuts, hires and pays. In a chain three people share this work. Take the rows that match the size you sell to.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="cos-titles-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which roles a cosmetologists email list can cover" aria-describedby="cos-titles-hint" tabindex="0">
@@ -187,14 +148,35 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cos-salon">
+  <TableSection
+    id="cos-official"
+    kicker={"WITH AND WITHOUT STAFF"}
+    heading={"How many salons have employees and how many are one person?"}
+    intro={"For each hair salon with staff there are eleven stylists in business on their own. They rent a chair, a room or work at home and they seldom show a business email."}
+    columns={["Kind of business", "Companies with staff", "Their locations", "Businesses without staff"]}
+    rows={[["Hair and beauty salons", "73,853", "84,176", "838,264"], ["Nail salons", "34,268", "34,417", "295,977"], ["Barber shops", "6,994", "7,789", "141,769"]]}
+    close={["Sources: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) and [Census Bureau, businesses without employees 2023](https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2023/historical-datasets/). Skin care studios are counted with other personal care services and are not in the table.", "A stylist without staff took in about $30,000 on average in 2023, before costs. A contract with a monthly fee is hard to sell there.", "What to do with it: for software, furniture and insurance take companies with staff. For color, tools and courses the solo stylists are a large market, but you reach them through suppliers, schools and social media and not with a business email list."]}
+  />
+
+  <TableSection
+    id="cos-size"
+    kicker={"SALON SIZE"}
+    heading={"How large are hair and beauty salons?"}
+    intro={"Seven in ten have fewer than five employees. A salon with a manager is the exception."}
+    columns={["Employees", "Companies", "Locations", "Who orders"]}
+    rows={[["Fewer than 5", "53,363", "53,442", "The owner, between two customers"], ["5 to 9", "10,936", "11,002", "The owner"], ["10 to 19", "6,197", "6,487", "Owner or salon manager"], ["20 to 99", "3,124", "6,396", "Manager and owner"], ["100 or more", "233", "6,849", "Head office of a chain or franchise"]]}
+    close={["Same Census source for companies with staff. The last column is our reading."]}
+    tint
+  />
+
+  <section class="ed-section" aria-labelledby="cos-salon">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
           <p class="ed-kicker">BY SALON TYPE</p>
           <h2 id="cos-salon">Cosmetologist lists by salon type</h2>
         </div>
-        <p>Name the salon types you want in your brief.</p>
+        <p>Hair, nails, skin and beards need different products and different words.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="cos-salon-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Cosmetologist lists by salon type" aria-describedby="cos-salon-hint" tabindex="0">
@@ -219,15 +201,15 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cos-count">
+  <section class="ed-section ed-tint" aria-labelledby="cos-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
         <h2 id="cos-count">How many cosmetologist contacts can you get?</h2>
       </div>
       <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, salon types and locations you set. Many stylists who rent a booth have no public business email. We keep only rows with a verified one. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+        <p>We research salons with a team or a website, because a booth renter seldom has a business email. That is a part of the 73,853 companies with staff and not the 305,710 employed stylists that the labor bureau counts (<a class="ed-inline" href="https://data.bls.gov/oesprofile/?year=2025&amp;major_group=390000&amp;occupation=395012&amp;measure=01&amp;areas=INDUSTRY,STATE,MSA">Bureau of Labor Statistics, May 2025</a>).</p>
+        <p>Employed stylists work mostly in California with 27,080, Florida with 23,530 and Texas with 22,440. For owners look at the state table on this page.</p>
       </div>
     </div>
   </section>
@@ -255,7 +237,7 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="cos-filters">Cosmetologist filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Set the smallest team first. Five employees is a good line for software. The <a class="ed-inline" href="/calculator">calculator</a> shows the rest.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Cosmetologist filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -268,29 +250,28 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
           <tbody>
             <tr><th scope="row">Role</th><td data-label="What you can set">Salon owner, manager, cosmetologist, esthetician, nail technician or educator</td></tr>
             <tr><th scope="row">Salon type</th><td data-label="What you can set">Hair, nail, skin care, barbershop or franchise</td></tr>
-            <tr><th scope="row">Business size</th><td data-label="What you can set">Single salon, small group or chain</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What you can set">The locations you want</td></tr>
-            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Your clients, current customers or any salons to leave out</td></tr>
+            <tr><th scope="row">Business size</th><td data-label="What you can set">One chair, a team or a chain</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">States and cities where your reps drive</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Brands, franchises and salons you already serve</td></tr>
           </tbody>
         </table>
       </div>
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cos-built">
+  <section class="ed-section" aria-labelledby="cos-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">HOW IT IS BUILT</p>
-        <h2 id="cos-built">How each cosmetologists email list is built</h2>
+        <p class="ed-kicker">THE ROW</p>
+        <h2 id="cos-standard">What a salon row looks like</h2>
       </div>
-      <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send roles, salon types, business size, locations and any salons to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we research every row fresh from public B2B sources when you order.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks titles, companies and fit against your brief.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
-      </ol>
+      <div>
+        <p><strong>Person:</strong> owner, manager or stylist with name, title, work email and LinkedIn link where one exists. A mobile is added where found</p>
+        <p><strong>Place of work:</strong> salon name, website, phone, staff band and city. All fields are in the <a class="ed-inline" href="/whats-in-the-file">column guide</a></p>
+        <p><strong>Research:</strong> researched to your brief after you order. Every business email is verified before delivery. See <a class="ed-inline" href="/services/custom-lists">custom lists</a></p>
+        <p><strong>Ready files:</strong> salons open and close quickly and stylists take their customers to the next one. Compare <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a></p>
+        <p><strong>Never included:</strong> customers, license numbers and personal emails. See <a class="ed-inline" href="/data-sources">data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">the law on buying lists</a></p>
+      </div>
     </div>
   </section>
 
@@ -301,7 +282,7 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
           <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
           <h2 id="cos-pricing">Cosmetologists email list pricing</h2>
         </div>
-        <p>10,000 cosmetologist contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+        <p>Salon owners of one state fit into 1,000 contacts for $25. Owners and managers across the country are $199 for 10,000 contacts, paid once. 50,000 are $799 and more is quoted. We rebuild a list free or refund it if it misses the agreed brief. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a>.</p>
       </div>
       <div class="ed-plan-cards" id="plan-options">
         {packageRows.map(([name, leads, price, rate, delivery]) => {
@@ -326,38 +307,6 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cos-prebuilt">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">TWO WAYS TO BUY</p>
-          <h2 id="cos-prebuilt">Prebuilt cosmetologist database or a list built to your brief</h2>
-        </div>
-        <p>Cosmetologist contacts are sold as prebuilt databases and as lists researched for one order. Here is how they differ.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="cos-prebuilt-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt cosmetologist database or a list built to your brief" aria-describedby="cos-prebuilt-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Question</th>
-              <th scope="col">Prebuilt list</th>
-              <th scope="col">Clean Rows list built to your ICP</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">When is the data gathered?</th><td data-label="Prebuilt list">Before you buy, on the seller’s own refresh schedule</td><td data-label="Clean Rows list built to your ICP">For your order, after you brief us</td></tr>
-            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
-            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
-            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Role, salon type, business size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
-            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Salons open and change owners often, so the date a file was gathered matters for this list. A list built to your brief is researched after you order. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-    </div>
-  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="cos-buyers">
     <div class="ed-wrap">
@@ -376,35 +325,22 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
             </tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Professional beauty brands</th><td data-label="How they use the list">Reach salon owners and stylists who choose products.</td></tr>
-            <tr><th scope="row">Salon booking and payment software</th><td data-label="How they use the list">Reach owners and managers. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
-            <tr><th scope="row">Beauty schools and educators</th><td data-label="How they use the list">Reach cosmetologists about advanced courses.</td></tr>
-            <tr><th scope="row">Salon furniture and equipment companies</th><td data-label="How they use the list">Reach owners planning a fit out.</td></tr>
-            <tr><th scope="row">Marketing agencies</th><td data-label="How they use the list">Reach owners who want more bookings. See <a class="ed-inline" href="/for/agencies">B2B lead lists for agencies</a>.</td></tr>
+            <tr><th scope="row">Color and care brands</th><td data-label="How they use the list">Reach owners who choose the line on the shelf.</td></tr>
+            <tr><th scope="row">Booking and payment software</th><td data-label="How they use the list">Reach owners with five or more on the team. See <a class="ed-inline" href="/for/saas">lists for SaaS</a>.</td></tr>
+            <tr><th scope="row">Furniture and light suppliers</th><td data-label="How they use the list">Reach owners who open or rebuild.</td></tr>
+            <tr><th scope="row">Schools and educators</th><td data-label="How they use the list">Reach managers who send stylists to courses.</td></tr>
+            <tr><th scope="row">Agencies for local marketing</th><td data-label="How they use the list">Reach owners with empty chairs. See <a class="ed-inline" href="/for/agencies">lists for agencies</a>.</td></tr>
           </tbody>
         </table>
       </div>
       <h3 class="ed-subhead">How to get replies from salon owners</h3>
       <ul class="ed-two-lists" role="list">
-        <li>Write early in the week, when salons are often quieter.</li>
-        <li>Name one salon problem in the first line, such as no shows or retail sales.</li>
-        <li>Keep it short and friendly.</li>
-        <li>Offer a sample or a free trial instead of claims.</li>
-        <li>Send one follow up at most.</li>
+        <li>Write on Monday, when many salons are closed.</li>
+        <li>Show one look or one number, not a catalog.</li>
+        <li>Offer a test product for two stylists.</li>
+        <li>Talk about no shows and rebooking.</li>
+        <li>Use the first name. This trade is informal.</li>
       </ul>
-    </div>
-  </section>
-
-  <section class="ed-section" aria-labelledby="cos-sources">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
-        <h2 id="cos-sources">Data sources and compliance</h2>
-      </div>
-      <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
-        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
-      </div>
     </div>
   </section>
 
@@ -417,7 +353,7 @@ const crumb = hubCrumb("/lists/cosmetologists-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="cos-close">Get a cosmetologist list sample built to your brief</h2>
         </div>
-        <p>Send the roles, salon types and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Send the salon type, the smallest team and the states through the <a class="ed-inline" href="/free-sample">free sample form</a>. We build the sample within 24 hours. No card, no call and no signup.</p>
       </div>
       <p class="ed-note">Need businesses with medical skin treatments? See the <a class="ed-inline" href="/lists/med-spas-email-list">med spa email list</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

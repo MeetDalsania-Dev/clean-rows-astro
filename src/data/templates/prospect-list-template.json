@@ -1,0 +1,478 @@
+{
+ "slug": "prospect-list-template",
+ "title": "Prospect list template",
+ "file": "/templates/files/prospect_list_template_clean_rows.xlsx",
+ "tables": [
+  {
+   "sheet": "Prospects",
+   "about": "One row for each person. Row 1 holds the column names, so the sheet can go straight into a CRM as CSV.",
+   "rows": 1000,
+   "columns": [
+    {
+     "name": "First name",
+     "how": "One name in each cell. No Mr or Dr.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Last name",
+     "how": "In its own column, so you can find the same person twice.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Job title",
+     "how": "The exact title the person uses today.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Seniority",
+     "how": "Pick the level. It lets you filter without reading every title.",
+     "format": "Drop down",
+     "need": "Useful",
+     "list": "Seniority"
+    },
+    {
+     "name": "Company",
+     "how": "The name as the company writes it.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Domain",
+     "how": "The website without www. One spelling for every person at the company.",
+     "format": "example.com",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Business email",
+     "how": "A work address. Leave personal addresses out.",
+     "format": "name@example.com",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Email status",
+     "how": "The result of your email verification tool.",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Email status"
+    },
+    {
+     "name": "Mobile",
+     "how": "Only if you may call it. Start with the country code.",
+     "format": "Text, starts with +",
+     "need": "Optional",
+     "list": ""
+    },
+    {
+     "name": "Company phone",
+     "how": "The main number of the company.",
+     "format": "Text, starts with +",
+     "need": "Optional",
+     "list": ""
+    },
+    {
+     "name": "LinkedIn profile",
+     "how": "Link to the person. Open it to check that the job is still current.",
+     "format": "Link",
+     "need": "Useful",
+     "list": ""
+    },
+    {
+     "name": "Company LinkedIn",
+     "how": "Link to the company page.",
+     "format": "Link",
+     "need": "Optional",
+     "list": ""
+    },
+    {
+     "name": "Company size",
+     "how": "Employees as a range.",
+     "format": "Drop down",
+     "need": "Useful",
+     "list": "Company size"
+    },
+    {
+     "name": "Industry",
+     "how": "Use the same word every time. Two spellings split one industry in two.",
+     "format": "Text",
+     "need": "Useful",
+     "list": ""
+    },
+    {
+     "name": "City",
+     "how": "Where the person works.",
+     "format": "Text",
+     "need": "Optional",
+     "list": ""
+    },
+    {
+     "name": "State",
+     "how": "State, region or province.",
+     "format": "Text",
+     "need": "Useful",
+     "list": ""
+    },
+    {
+     "name": "Country",
+     "how": "Decides which contact rules apply.",
+     "format": "Text",
+     "need": "Useful",
+     "list": ""
+    },
+    {
+     "name": "Source",
+     "how": "Where the row came from: a website, an event or a register.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Date added",
+     "how": "The day you found the person. Old rows need a new check.",
+     "format": "Date",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Status",
+     "how": "What happened so far.",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Status"
+    },
+    {
+     "name": "Check",
+     "how": "Says what is missing. A row with Ready can go into your campaign.",
+     "format": "Formula",
+     "need": "Fills itself",
+     "list": ""
+    },
+    {
+     "name": "Notes",
+     "how": "One line that helps you write a better first sentence.",
+     "format": "Text",
+     "need": "Optional",
+     "list": ""
+    }
+   ],
+   "examples": [
+    [
+     "FIRST NAME 1",
+     "LAST NAME 1",
+     "JOB TITLE 1",
+     "Director",
+     "COMPANY 1",
+     "EXAMPLE.COM",
+     "NAME@EXAMPLE.COM",
+     "Valid",
+     "+1 MOBILE",
+     "+1 PHONE",
+     "LINK TO PROFILE",
+     "LINK TO COMPANY PAGE",
+     "50 to 99",
+     "INDUSTRY",
+     "CITY",
+     "STATE",
+     "COUNTRY",
+     "SOURCE",
+     "5 Jan 2027",
+     "Not contacted",
+     "Ready",
+     "ONE USEFUL FACT"
+    ],
+    [
+     "FIRST NAME 2",
+     "LAST NAME 2",
+     "JOB TITLE 2",
+     "Manager",
+     "COMPANY 2",
+     "EXAMPLE.NET",
+     "NAME@EXAMPLE.NET",
+     "Not checked",
+     "+1 MOBILE",
+     "+1 PHONE",
+     "LINK TO PROFILE",
+     "LINK TO COMPANY PAGE",
+     "20 to 49",
+     "INDUSTRY",
+     "CITY",
+     "STATE",
+     "COUNTRY",
+     "SOURCE",
+     "6 Jan 2027",
+     "Not contacted",
+     "Verify the email",
+     "ONE USEFUL FACT"
+    ],
+    [
+     "FIRST NAME 3",
+     "LAST NAME 3",
+     "JOB TITLE 3",
+     "Owner",
+     "COMPANY 3",
+     "EXAMPLE.ORG",
+     "NAME@EXAMPLE.ORG",
+     "Valid",
+     "+1 MOBILE",
+     "+1 PHONE",
+     "LINK TO PROFILE",
+     "LINK TO COMPANY PAGE",
+     "5 to 19",
+     "INDUSTRY",
+     "CITY",
+     "STATE",
+     "COUNTRY",
+     "SOURCE",
+     "7 Jan 2027",
+     "Not contacted",
+     "Do not contact",
+     "ONE USEFUL FACT"
+    ]
+   ]
+  },
+  {
+   "sheet": "Do not contact",
+   "about": "People and companies you must not write to. The column Check in Prospects reads this sheet.",
+   "rows": 1000,
+   "columns": [
+    {
+     "name": "Email or domain",
+     "how": "One address. A domain blocks the whole company.",
+     "format": "name@example.com or example.com",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Company",
+     "how": "Only so you can find the row again.",
+     "format": "Text",
+     "need": "Optional",
+     "list": ""
+    },
+    {
+     "name": "Reason",
+     "how": "Why the row is here.",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Reason"
+    },
+    {
+     "name": "Date added",
+     "how": "For an opt out, the day the request came in.",
+     "format": "Date",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Added by",
+     "how": "Who made the entry.",
+     "format": "Text",
+     "need": "Optional",
+     "list": ""
+    },
+    {
+     "name": "Matches in the list",
+     "how": "How many rows in Prospects this entry blocks.",
+     "format": "Formula",
+     "need": "Fills itself",
+     "list": ""
+    }
+   ],
+   "examples": [
+    [
+     "NAME@EXAMPLE.ORG",
+     "COMPANY 3",
+     "Opted out",
+     "8 Jan 2027",
+     "YOUR NAME",
+     "1"
+    ],
+    [
+     "EXAMPLE.EDU",
+     "COMPANY 4",
+     "Customer",
+     "8 Jan 2027",
+     "YOUR NAME",
+     "0"
+    ],
+    [
+     "COMPANY5.EXAMPLE",
+     "COMPANY 5",
+     "Competitor",
+     "8 Jan 2027",
+     "YOUR NAME",
+     "0"
+    ]
+   ]
+  }
+ ],
+ "sheets": [
+  "Prospects",
+  "Do not contact",
+  "Summary",
+  "How to fill",
+  "Lists"
+ ],
+ "bytes": 90832,
+ "lists": [
+  {
+   "name": "Seniority",
+   "values": [
+    "Owner",
+    "C level",
+    "Vice president",
+    "Director",
+    "Manager",
+    "Other"
+   ],
+   "rows": [
+    [
+     "Owner"
+    ],
+    [
+     "C level"
+    ],
+    [
+     "Vice president"
+    ],
+    [
+     "Director"
+    ],
+    [
+     "Manager"
+    ],
+    [
+     "Other"
+    ]
+   ]
+  },
+  {
+   "name": "Email status",
+   "values": [
+    "Valid",
+    "Catch all",
+    "Invalid",
+    "Not checked"
+   ],
+   "rows": [
+    [
+     "Valid"
+    ],
+    [
+     "Catch all"
+    ],
+    [
+     "Invalid"
+    ],
+    [
+     "Not checked"
+    ]
+   ]
+  },
+  {
+   "name": "Company size",
+   "values": [
+    "1 to 4",
+    "5 to 19",
+    "20 to 49",
+    "50 to 99",
+    "100 to 499",
+    "500 to 999",
+    "1,000 to 4,999",
+    "5,000 or more"
+   ],
+   "rows": [
+    [
+     "1 to 4"
+    ],
+    [
+     "5 to 19"
+    ],
+    [
+     "20 to 49"
+    ],
+    [
+     "50 to 99"
+    ],
+    [
+     "100 to 499"
+    ],
+    [
+     "500 to 999"
+    ],
+    [
+     "1,000 to 4,999"
+    ],
+    [
+     "5,000 or more"
+    ]
+   ]
+  },
+  {
+   "name": "Status",
+   "values": [
+    "Not contacted",
+    "Contacted",
+    "Replied",
+    "Meeting booked",
+    "Not interested",
+    "Opted out"
+   ],
+   "rows": [
+    [
+     "Not contacted"
+    ],
+    [
+     "Contacted"
+    ],
+    [
+     "Replied"
+    ],
+    [
+     "Meeting booked"
+    ],
+    [
+     "Not interested"
+    ],
+    [
+     "Opted out"
+    ]
+   ]
+  },
+  {
+   "name": "Reason",
+   "values": [
+    "Opted out",
+    "Customer",
+    "Open deal",
+    "Competitor",
+    "Other"
+   ],
+   "rows": [
+    [
+     "Opted out"
+    ],
+    [
+     "Customer"
+    ],
+    [
+     "Open deal"
+    ],
+    [
+     "Competitor"
+    ],
+    [
+     "Other"
+    ]
+   ]
+  }
+ ]
+}

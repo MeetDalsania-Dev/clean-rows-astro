@@ -9,7 +9,18 @@ import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["How many hospital and independent labs are there?", "Federal records from December 2026 show 9,229 hospital sites and 7,777 independent laboratories. Large hospitals can hold several certificates, so the number of organizations is lower than the number of sites."],
+  [
+    "How many hospital and independent labs are there?",
+    "Federal records from December 2026 show 9,229 hospital sites and 7,777 independent laboratories. Large hospitals can hold several certificates, so the number of organizations is lower than the number of sites.",
+  ],
+  [
+    "What does a lab director do?",
+    "The director answers for the quality of the results, approves the methods and makes sure that the staff is qualified. In many labs a manager runs the day and orders the supplies. So ask for both titles if you sell reagents or instruments.",
+  ],
+  [
+    "How large is the staff of a clinical lab?",
+    "About 14 people for each site. In 2023 there were 4,315 companies with 16,635 sites and 232,333 employees whose main business is a medical laboratory. The source is the [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html). Labs inside hospitals and doctor offices are not in this number.",
+  ],
   [
     "What is a lab director email list?",
     "It is a file of the people who lead laboratories, with exact titles, lab names and verified work emails. It can include directors, managers and heads of section. Clean Rows builds it by type of lab.",
@@ -25,14 +36,7 @@ const faqs: [string, string][] = [
   [
     "Do you include quality control labs in factories?",
     "Yes. Ask for industrial labs and name the product, for example food, water or medicines. These managers usually report to a plant or quality head.",
-  ],
-  [
-    "How much does a lab director email list cost?",
-    "It is $199 for 10,000 lab contacts and $799 for 50,000, with no renewal. We quote from 100,000. You can mix lab types within an order.",
-  ],
-  [
-    "Can I see a sample for my field of testing?",
-    "Yes. Tell us the type of lab and the field, such as microbiology. A free sample arrives within 24 hours, without a card or a call.",
+
   ],
 ];
 
@@ -110,50 +114,12 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
       chips: ["Verified emails", "By type of lab"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
   />
 
-  <section class="ed-section" aria-labelledby="ld-fields">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">WHAT YOU GET</p>
-          <h2 id="ld-fields">What is in every lab director contact list</h2>
-        </div>
-        <p>Lab names can hide the owner, so we show the lab and its hospital, university or company where that is public. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="ld-fields-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every lab director contact list" aria-describedby="ld-fields-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Field</th>
-              <th scope="col">What it contains</th>
-              <th scope="col">Coverage notes</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Laboratory Director, Molecular Diagnostics</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
-            <tr><th scope="row">Company</th><td data-label="What it contains">Laboratory name, with the parent organization where shown</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
-            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
-            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
-            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Not included: test results, patient data, accreditation files, license numbers, NPI numbers, personal emails and tech stack data.</p>
-    </div>
-  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="ld-titles">
     <div class="ed-wrap">
@@ -188,7 +154,17 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="ld-type">
+  <TableSection
+    id="labdir-official"
+    kicker={"LABS THAT RUN EVERY TEST"}
+    heading={"How many labs in your state need a real lab director?"}
+    intro={"31,058 labs may run moderate and complex tests. Only these have a director and a team that a supplier can sell to. The rest use simple tests with a waiver or a microscope."}
+    columns={["State", "Labs of this kind", "In hospitals", "Independent", "In doctor offices"]}
+    rows={[["Texas", "3,131", "629", "387", "1,164"], ["California", "2,514", "511", "526", "930"], ["Florida", "2,425", "378", "304", "1,322"], ["New York", "1,425", "223", "164", "827"], ["North Carolina", "1,195", "169", "133", "663"], ["Puerto Rico", "988", "61", "746", "16"], ["Georgia", "986", "172", "83", "517"], ["Illinois", "862", "231", "112", "310"]]}
+    close={["Source: [CMS, file of clinical laboratories, July 2026](https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-clinical-laboratories), our count of active certificates of compliance and of accreditation. Other places, such as clinics and blood banks, make up the rest of each total. One director can sign for several labs, so people are fewer than labs.", "What to do with it: a reference lab should start with the last column, because those offices send difficult tests out. A maker of large analyzers should start with hospitals and independent labs. Puerto Rico is a market of its own, since three in four labs there are independent."]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="ld-type">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -221,7 +197,7 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="ld-buyer">
+  <section class="ed-section" aria-labelledby="ld-buyer">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -261,9 +237,10 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     columns={["Type of site", "Certified sites, December 2026", "Who signs for lab products", "Source"]}
     rows={[["Physician offices", "114,976", "The doctor or the practice manager", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Pharmacies", "22,492", "The pharmacy chain or owner", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Nursing facilities", "14,143", "Director of Nursing", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Hospitals", "9,229", "Laboratory Manager and hospital purchasing", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Independent laboratories", "7,777", "Laboratory Director, Laboratory Manager", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Industrial", "1,523", "Site or health manager", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["Public health laboratories", "1,052", "Laboratory Director through a tender", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"], ["All types", "296,849", "", "[CMS laboratory statistics](https://www.cms.gov/files/document/laboratory-statistics.pdf)"]]}
     close={["Source area: United States. The table shows seven of the types in the federal file, so the rows do not add up to the total.", "About four in five sites hold a waiver, which means that they may only run simple tests. They buy test kits and seldom have a laboratory manager. For analyzers, reagents, software and quality products the market is much smaller. Hospitals and independent laboratories together are about 17,000 sites. Name these two in the brief first and add physician offices only if your product is a simple test."]}
+    tint
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="ld-count">
+  <section class="ed-section" aria-labelledby="ld-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
@@ -276,7 +253,7 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="ld-for">
+  <section class="ed-section ed-tint" aria-labelledby="ld-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -290,7 +267,7 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="ld-filters">
+  <section class="ed-section" aria-labelledby="ld-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -320,24 +297,23 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="ld-built">
+  <section class="ed-section ed-tint" aria-labelledby="ld-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">HOW IT IS BUILT</p>
-        <h2 id="ld-built">How each lab director email list is built</h2>
+        <p class="ed-kicker">THE ROW</p>
+        <h2 id="ld-standard">What you get for each lab director</h2>
       </div>
-      <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send types of lab, roles, fields of testing, sizes, locations and labs to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we use laboratory and hospital websites, public lab registers, faculty pages and professional profiles.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks the type of lab and looks for directors who appear at more than one site.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
-      </ol>
+      <div>
+        <p><strong>Person:</strong> name, exact title, work email and LinkedIn link where one exists. A mobile is added where found</p>
+        <p><strong>Place of work:</strong> lab name with the hospital, university or company behind it, website, phone, staff band and city. All fields are in the <a class="ed-inline" href="/whats-in-the-file">column guide</a></p>
+        <p><strong>Research:</strong> researched to your brief after you order. Every business email is verified before delivery. See <a class="ed-inline" href="/services/custom-lists">custom lists</a></p>
+        <p><strong>Ready files:</strong> they come from public registers and list every clinic that runs one simple test. Compare <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a></p>
+        <p><strong>Never included:</strong> patient results, consumer data and personal emails. See <a class="ed-inline" href="/data-sources">data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">the law on buying lists</a></p>
+      </div>
     </div>
   </section>
 
-  <section class="ed-section ed-tint" id="packages" aria-labelledby="ld-pricing">
+  <section class="ed-section" id="packages" aria-labelledby="ld-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -366,39 +342,7 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
           );
         })}
       </div>
-    </div>
-  </section>
 
-  <section class="ed-section" aria-labelledby="ld-prebuilt">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">TWO WAYS TO BUY</p>
-          <h2 id="ld-prebuilt">Prebuilt lab director database or a list built to your brief</h2>
-        </div>
-        <p>Lab files built from public registers list every registered site, including clinics that run one simple test.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="ld-prebuilt-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt lab director database or a list built to your brief" aria-describedby="ld-prebuilt-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Question</th>
-              <th scope="col">Prebuilt list</th>
-              <th scope="col">Clean Rows list built to your ICP</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">When is the data gathered?</th><td data-label="Prebuilt list">Before you buy, on the seller’s own refresh schedule</td><td data-label="Clean Rows list built to your ICP">For your order, after you brief us</td></tr>
-            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
-            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
-            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Type of lab, role, field of testing, size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
-            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Independent labs are bought and merged often. The site may stay open under a new owner with the manager in place and the director replaced. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
     </div>
   </section>
 
@@ -438,22 +382,9 @@ const crumb = hubCrumb("/lists/lab-directors-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="ld-sources">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
-        <h2 id="ld-sources">Data sources and compliance</h2>
-      </div>
-      <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No patient results, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
-        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
-      </div>
-    </div>
-  </section>
+  <FAQ title="Lab director email list FAQ" items={faqs} />
 
-  <FAQ tint title="Lab director email list FAQ" items={faqs} />
-
-  <section class="ed-section" aria-labelledby="ld-close">
+  <section class="ed-section ed-tint" aria-labelledby="ld-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>

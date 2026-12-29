@@ -2,6 +2,7 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
@@ -13,16 +14,21 @@ const faqs: [string, string][] = [
     "It can mean chief compliance officer, chief customer officer or chief commercial officer. Most sellers of CCO lists mean compliance. At Clean Rows you name the meaning in your brief and the file holds that one only.",
   ],
   [
+    "Who should the chief compliance officer report to?",
+    "In health care the government gives a clear answer. The compliance officer should report to the CEO with direct access to the board or to the board itself, says the [HHS Office of Inspector General, compliance guidance of November 2023](https://oig.hhs.gov/compliance/general-compliance-program-guidance/). For a seller this means that the CCO can take your topic to the top without the finance chief.",
+  ],
+  [
+    "What does a chief compliance officer do at a hospital?",
+    "The CCO writes the rules, trains staff, runs audits and looks into reports about wrong conduct. The same person prepares the hospital for audits. Tools for training, screening and billing checks belong on this desk.",
+  ],
+  [
     "Which companies always have a chief compliance officer?",
     "Registered investment advisers, registered funds and FINRA member firms must name one. Medicare Advantage organizations must name a compliance officer too. Many other companies have the role by choice.",
   ],
   [
     "Can I get compliance directors where there is no CCO?",
     "Yes. Add heads, vice presidents and directors of compliance as a second title rule. Each row keeps the exact title, so you can tell the levels apart.",
-  ],
-  [
-    "How much does a CCO email list cost?",
-    "It is $199 for 10,000 contacts and $799 for 50,000, with no renewal. From 100,000 contacts we send a quote. You can check a free sample first, without a card or a call.",
+
   ],
 ];
 
@@ -178,7 +184,18 @@ const crumb = hubCrumb("/lists/cco-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cco-facts">
+  <TableSection
+    id="cco-official"
+    kicker={"WHERE COMPLIANCE STAFF WORK"}
+    heading={"How many compliance officers work for companies?"}
+    intro={"Fewer than the total suggests. A third of all compliance officers work for a government and will never buy from you."}
+    columns={["Employer", "Compliance officers", "For your list"]}
+    rows={[["Federal government", "66,840", "Leave out"], ["State governments", "44,300", "Leave out"], ["Local governments", "31,750", "Leave out"], ["Head offices of companies", "23,550", "Core of a CCO list"], ["Banks and lenders", "15,140", "Ask for BSA and AML officers too"]]}
+    close={["Source: [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=130000&occupation=131041&measure=01&areas=INDUSTRY,STATE,MSA), 417,070 employees. Chief compliance officers are only a small part of them. The other 235,490 are spread over many industries.", "What to do with it: use the table to check a seller. A file with hundreds of thousands of compliance contacts is full of inspectors and clerks from public offices. For companies count firms and not people: 1,852 firms in finance and insurance have 500 or more employees and 4,544 in health care and social assistance ([Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html)). Start with those two groups, because both work under strict rules."]}
+    tint
+  />
+
+  <section class="ed-section" aria-labelledby="cco-facts">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -210,7 +227,7 @@ const crumb = hubCrumb("/lists/cco-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cco-second">
+  <section class="ed-section ed-tint" aria-labelledby="cco-second">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -242,7 +259,7 @@ const crumb = hubCrumb("/lists/cco-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cco-count">
+  <section class="ed-section" aria-labelledby="cco-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
@@ -255,7 +272,7 @@ const crumb = hubCrumb("/lists/cco-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cco-for">
+  <section class="ed-section ed-tint" aria-labelledby="cco-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -269,7 +286,7 @@ const crumb = hubCrumb("/lists/cco-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cco-filters">
+  <section class="ed-section" aria-labelledby="cco-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -299,7 +316,7 @@ const crumb = hubCrumb("/lists/cco-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cco-built">
+  <section class="ed-section ed-tint" aria-labelledby="cco-built">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">HOW IT IS BUILT</p>
@@ -316,7 +333,7 @@ const crumb = hubCrumb("/lists/cco-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" id="packages" aria-labelledby="cco-pricing">
+  <section class="ed-section" id="packages" aria-labelledby="cco-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -348,7 +365,7 @@ const crumb = hubCrumb("/lists/cco-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cco-prebuilt">
+  <section class="ed-section ed-tint" aria-labelledby="cco-prebuilt">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -381,7 +398,7 @@ const crumb = hubCrumb("/lists/cco-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cco-buyers">
+  <section class="ed-section" aria-labelledby="cco-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -417,7 +434,7 @@ const crumb = hubCrumb("/lists/cco-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cco-sources">
+  <section class="ed-section ed-tint" aria-labelledby="cco-sources">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
@@ -430,9 +447,9 @@ const crumb = hubCrumb("/lists/cco-email-list");
     </div>
   </section>
 
-  <FAQ tint title="CCO email list FAQ" items={faqs} />
+  <FAQ title="CCO email list FAQ" items={faqs} />
 
-  <section class="ed-section" aria-labelledby="cco-close">
+  <section class="ed-section ed-tint" aria-labelledby="cco-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>

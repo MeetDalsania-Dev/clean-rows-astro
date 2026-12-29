@@ -6,13 +6,14 @@ description: >-
   How much does cold email infrastructure cost? Domains, mailboxes, a sending
   tool, verification and warm up. What each part is and how to total it up.
 publishedDate: 2026-12-04
+updatedDate: 2027-01-05
 author: meet-dalsania
 category: outbound
 faqs:
   - question: How much does cold email infrastructure cost?
     answer: >-
-      It depends on how many domains and mailboxes you run and which tools
-      you choose. The main parts are sending domains, mailboxes billed per
+      About $70 a month for three mailboxes and about $180 for ten, with
+      prices read in December 2026. The main parts are sending domains, mailboxes billed per
       user, a sending tool, email verification and warm up. Price each part
       on the vendor's own pricing page and multiply by your setup.
   - question: What are the main parts of cold email infrastructure?
@@ -36,7 +37,7 @@ faqs:
       bounces do not burn domains and review tool plans every few months. A
       tighter list means fewer sends for the same number of conversations.
 ---
-How much does cold email infrastructure cost? It depends on how many domains and mailboxes you run and which tools you pick. The infrastructure has five main parts: sending domains, mailboxes on those domains, a sending tool, email verification and a warm up process. Domains are usually billed per year, mailboxes per user per month and tools per month by plan. We only quote prices we could open on a vendor's own page and when we checked in December 2026, none of the vendor pricing pages we tried could be loaded from our research setup. So this guide shows you what to price, where to find each price and how to add it up for your setup.
+How much does cold email infrastructure cost? It depends on how many domains and mailboxes you run and which tools you pick. The infrastructure has five main parts: sending domains, mailboxes on those domains, a sending tool, email verification and a warm up process. Domains are usually billed per year, mailboxes per user per month and tools per month by plan. We only quote prices we could open on a vendor's own page. This guide shows you what to price, what five vendors charged on 28 December 2026 and how to add it up for your setup.
 
 {% takeaways %}
 - Cold email infrastructure has five parts: domains, mailboxes, sending tool, verification and warm up.
@@ -58,6 +59,37 @@ How much does cold email infrastructure cost? It depends on how many domains and
 | Warm up | A gradual increase in volume on new mailboxes, sometimes run by a tool | Included in some sending tools, separate in others |
 
 A list of contacts sits alongside these. It is not infrastructure, but without it the rest has nothing to send.
+
+## What each part costs today
+
+Ten mailboxes with a sending tool cost about $180 a month. We read these prices on the vendors' own pages on 28 December 2026.
+
+| Part | Vendor and plan | Price |
+| --- | --- | --- |
+| Domain | [Porkbun, .com](https://porkbun.com/tld/com) | $11.81 a year |
+| Mailbox | [Google Workspace Business Starter](https://workspace.google.com/pricing) | $7 per user a month, half price for new customers until February 2027 |
+| Mailbox | [Microsoft 365 Business Basic](https://www.microsoft.com/en-us/microsoft-365/business/compare-all-microsoft-365-business-products) | $7 per user a month, paid yearly |
+| Sending tool | [Instantly Growth](https://instantly.ai/pricing) | $47 a month for 5,000 emails and 1,000 contacts |
+| Sending tool | [Instantly Hypergrowth](https://instantly.ai/pricing) | $107 a month for 125,000 emails and 25,000 contacts |
+| Sending tool | [Smartlead Base](https://www.smartlead.ai/pricing) | $32 a month paid yearly for 6,000 emails and 2,000 contacts |
+
+### Three setups added up
+
+All three use 30 emails per mailbox a day, 21 sending days and two mailboxes per domain. The volumes are our example.
+
+| | Small | Medium | Large |
+| --- | --- | --- | --- |
+| Emails a day | 90 | 300 | 900 |
+| Mailboxes | 3 | 10 | 30 |
+| Domains | 2 | 5 | 15 |
+| Mailboxes a month | $21.00 | $70.00 | $210.00 |
+| Domains a month | $1.97 | $4.92 | $14.76 |
+| Sending tool | $47.00 | $107.00 | $107.00 |
+| Total a month | $69.97 | $181.92 | $331.76 |
+| Emails a month | 1,890 | 6,300 | 18,900 |
+| Cost per 1,000 emails | $37.02 | $28.88 | $17.55 |
+
+Verification and lists come on top. A list of 10,000 contacts costs [$199 at Clean Rows](/pricing), paid once.
 
 ## Part 1: Sending domains
 
@@ -83,7 +115,7 @@ Google Workspace and Microsoft 365 publish per user sending limits in their admi
 
 ## Part 3: DNS and authentication
 
-Every sending domain needs SPF, DKIM and DMARC. Google's [email sender guidelines](https://support.google.com/mail/answer/81126?hl=en) require all three for senders of more than 5,000 messages a day to Gmail accounts and ask every sender to set up SPF or DKIM.
+Every sending domain needs SPF, DKIM and DMARC. Google's [email sender guidelines](https://support.google.com/mail/answer/81126?hl=en) require all three for senders of more than 5,000 messages a day to Gmail accounts and ask every sender to set up SPF or DKIM. Outlook.com has [rejected mail from large senders without them](https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem/4399730) since May 2025.
 
 **What to price:** usually nothing extra. DNS hosting is often included with the domain. The cost here is time: setting records up correctly on each domain and checking them.
 
@@ -164,6 +196,6 @@ If you would rather not run infrastructure yourself, a cold email agency can pro
 
 ## Where Clean Rows fits
 
-Clean Rows does not provide sending infrastructure. We build the list it sends to: B2B lead lists fresh to your ICP from public B2B sources, with exact job titles and verified business emails. Every email is checked with two verification tools, duplicates are removed and a person reviews each list, so fewer of your sends are wasted on bounces. 10,000 contacts cost $199, paid once. See [pricing](/pricing) or use the [cost calculator](/calculator).
+Clean Rows does not provide sending infrastructure. We build the list it sends to: B2B lead lists fresh to your ICP from public B2B sources, with exact job titles and verified business emails. Every business email is verified before delivery and the list is researched to your brief after you order. 10,000 contacts cost $199, paid once. See [pricing](/pricing) or use the [cost calculator](/calculator).
 
 Want to test a list on your setup before you scale it? Ask for a sample on the [free sample form](/free-sample). It arrives within 24 hours and needs no payment details, no call and no account.

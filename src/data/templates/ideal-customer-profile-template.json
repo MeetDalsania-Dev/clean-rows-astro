@@ -1,0 +1,555 @@
+{
+ "slug": "ideal-customer-profile-template",
+ "title": "Ideal customer profile template",
+ "file": "/templates/files/ideal_customer_profile_template_clean_rows.xlsx",
+ "tables": [
+  {
+   "sheet": "Titles",
+   "about": "The job titles behind part 3 of the profile, in the order you want them.",
+   "rows": 200,
+   "columns": [
+    {
+     "name": "Job title",
+     "how": "One title in each row. Add the other spellings as rows of their own.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Priority",
+     "how": "Whom to look for first and whom next.",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Priority"
+    },
+    {
+     "name": "Role in the deal",
+     "how": "What this person can do for or against the purchase.",
+     "format": "Drop down",
+     "need": "Useful",
+     "list": "Role in the deal"
+    },
+    {
+     "name": "What to say",
+     "how": "The one thing this title cares about.",
+     "format": "Text",
+     "need": "Useful",
+     "list": ""
+    }
+   ],
+   "examples": [
+    [
+     "JOB TITLE 1",
+     "First choice",
+     "Decides",
+     "RESULT THE PERSON IS MEASURED ON"
+    ],
+    [
+     "JOB TITLE 2",
+     "Second choice",
+     "Uses the product",
+     "DAILY PROBLEM"
+    ],
+    [
+     "JOB TITLE 3",
+     "Leave out",
+     "Gives advice",
+     "WHY YOU LEAVE IT OUT"
+    ]
+   ]
+  },
+  {
+   "sheet": "Fit check",
+   "about": "Test the profile on real companies before you build a list. Customers you want more of should come out as Good fit.",
+   "rows": 200,
+   "columns": [
+    {
+     "name": "Company",
+     "how": "A customer, a lost deal or a company you want to win.",
+     "format": "Text",
+     "need": "Yes",
+     "list": ""
+    },
+    {
+     "name": "Domain",
+     "how": "The website without www.",
+     "format": "example.com",
+     "need": "Useful",
+     "list": ""
+    },
+    {
+     "name": "Industry fits",
+     "how": "Is it one of the industries in part 2?",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Yes or no"
+    },
+    {
+     "name": "Size fits",
+     "how": "Is it between your smallest and largest size?",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Yes or no"
+    },
+    {
+     "name": "Place fits",
+     "how": "Can you deliver there?",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Yes or no"
+    },
+    {
+     "name": "Right title exists",
+     "how": "Does somebody there hold one of your titles?",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Yes or no"
+    },
+    {
+     "name": "Good sign seen",
+     "how": "Do you see the sign from part 4?",
+     "format": "Drop down",
+     "need": "Useful",
+     "list": "Yes or no"
+    },
+    {
+     "name": "On the leave out list",
+     "how": "Yes beats every other answer.",
+     "format": "Drop down",
+     "need": "Yes",
+     "list": "Yes or no"
+    },
+    {
+     "name": "Score",
+     "how": "Share of the points. The weights stand in Lists.",
+     "format": "Formula",
+     "need": "Fills itself",
+     "list": ""
+    },
+    {
+     "name": "Fit",
+     "how": "Good fit from 80 percent, maybe from 50 percent. You can change both in Lists.",
+     "format": "Formula",
+     "need": "Fills itself",
+     "list": ""
+    },
+    {
+     "name": "Notes",
+     "how": "Why you think so.",
+     "format": "Text",
+     "need": "Optional",
+     "list": ""
+    }
+   ],
+   "examples": [
+    [
+     "COMPANY 1",
+     "EXAMPLE.COM",
+     "Yes",
+     "Yes",
+     "Yes",
+     "Yes",
+     "Yes",
+     "No",
+     "100%",
+     "Good fit",
+     "WHY"
+    ],
+    [
+     "COMPANY 2",
+     "EXAMPLE.NET",
+     "Yes",
+     "No",
+     "Yes",
+     "Yes",
+     "Not sure",
+     "No",
+     "58%",
+     "Maybe",
+     "WHY"
+    ],
+    [
+     "COMPANY 3",
+     "EXAMPLE.ORG",
+     "Yes",
+     "Yes",
+     "Yes",
+     "Yes",
+     "Yes",
+     "Yes",
+     "100%",
+     "Leave out",
+     "WHY"
+    ]
+   ]
+  }
+ ],
+ "form": [
+  {
+   "part": "1. What we sell",
+   "lines": [
+    {
+     "q": "Our offer in one line",
+     "how": "What the customer gets, without product names.",
+     "format": "One sentence",
+     "need": "Yes"
+    },
+    {
+     "q": "Problem it solves",
+     "how": "What goes wrong today and what that costs.",
+     "format": "One sentence",
+     "need": "Yes"
+    }
+   ]
+  },
+  {
+   "part": "2. Companies we want",
+   "lines": [
+    {
+     "q": "Industries",
+     "how": "Two or three narrow ones. Dental offices is better than healthcare.",
+     "format": "Text, commas between",
+     "need": "Yes"
+    },
+    {
+     "q": "Smallest number of employees",
+     "how": "Below this the deal is not worth your time.",
+     "format": "Drop down",
+     "need": "Yes"
+    },
+    {
+     "q": "Largest number of employees",
+     "how": "Above this they buy in another way.",
+     "format": "Drop down",
+     "need": "Yes"
+    },
+    {
+     "q": "Places",
+     "how": "States, cities or countries where you can deliver.",
+     "format": "Text, commas between",
+     "need": "Yes"
+    },
+    {
+     "q": "Who decides",
+     "how": "The head office or each site?",
+     "format": "Drop down",
+     "need": "Useful"
+    }
+   ]
+  },
+  {
+   "part": "3. People we want",
+   "lines": [
+    {
+     "q": "First job title",
+     "how": "One title as it stands on a business card. More go into the sheet Titles.",
+     "format": "One title",
+     "need": "Yes"
+    },
+    {
+     "q": "What this person is measured on",
+     "how": "The number or result the person has to deliver.",
+     "format": "One sentence",
+     "need": "Useful"
+    }
+   ]
+  },
+  {
+   "part": "4. Good sign right now",
+   "lines": [
+    {
+     "q": "A sign you can see from outside",
+     "how": "New site, job ads, a new rule or a new manager.",
+     "format": "One sentence",
+     "need": "Useful"
+    }
+   ]
+  },
+  {
+   "part": "5. Leave out",
+   "lines": [
+    {
+     "q": "Companies to leave out",
+     "how": "Customers, open deals, competitors and types that never buy.",
+     "format": "Text, commas between",
+     "need": "Yes"
+    },
+    {
+     "q": "Reasons you lose",
+     "how": "What your last lost deals had in common.",
+     "format": "One sentence",
+     "need": "Useful"
+    }
+   ]
+  },
+  {
+   "part": "6. Proof",
+   "lines": [
+    {
+     "q": "Three customers that fit",
+     "how": "Customers you would like to have ten times. The profile should describe all three.",
+     "format": "Three names",
+     "need": "Yes"
+    },
+    {
+     "q": "What they have in common",
+     "how": "Look for the thing that a list can filter.",
+     "format": "One sentence",
+     "need": "Yes"
+    }
+   ]
+  },
+  {
+   "part": "7. How we reach them",
+   "lines": [
+    {
+     "q": "Channel",
+     "how": "Decides if you need emails, phone numbers or profiles.",
+     "format": "Drop down",
+     "need": "Yes"
+    },
+    {
+     "q": "People for each company",
+     "how": "One is enough for small firms.",
+     "format": "Number",
+     "need": "Useful"
+    }
+   ]
+  }
+ ],
+ "must": 11,
+ "sheets": [
+  "ICP",
+  "Titles",
+  "Fit check",
+  "How to fill",
+  "Lists"
+ ],
+ "bytes": 22465,
+ "lists": [
+  {
+   "name": "Yes or no",
+   "values": [
+    "Yes",
+    "No",
+    "Not sure"
+   ],
+   "rows": [
+    [
+     "Yes"
+    ],
+    [
+     "No"
+    ],
+    [
+     "Not sure"
+    ]
+   ]
+  },
+  {
+   "name": "Smallest or largest size",
+   "values": [
+    "1 employee",
+    "5 employees",
+    "10 employees",
+    "20 employees",
+    "50 employees",
+    "100 employees",
+    "200 employees",
+    "500 employees",
+    "1,000 employees",
+    "5,000 employees",
+    "No limit"
+   ],
+   "rows": [
+    [
+     "1 employee"
+    ],
+    [
+     "5 employees"
+    ],
+    [
+     "10 employees"
+    ],
+    [
+     "20 employees"
+    ],
+    [
+     "50 employees"
+    ],
+    [
+     "100 employees"
+    ],
+    [
+     "200 employees"
+    ],
+    [
+     "500 employees"
+    ],
+    [
+     "1,000 employees"
+    ],
+    [
+     "5,000 employees"
+    ],
+    [
+     "No limit"
+    ]
+   ]
+  },
+  {
+   "name": "Who decides",
+   "values": [
+    "One decision for the whole company",
+    "Each location decides",
+    "Not sure yet"
+   ],
+   "rows": [
+    [
+     "One decision for the whole company"
+    ],
+    [
+     "Each location decides"
+    ],
+    [
+     "Not sure yet"
+    ]
+   ]
+  },
+  {
+   "name": "Priority",
+   "values": [
+    "First choice",
+    "Second choice",
+    "Third choice",
+    "Leave out"
+   ],
+   "rows": [
+    [
+     "First choice"
+    ],
+    [
+     "Second choice"
+    ],
+    [
+     "Third choice"
+    ],
+    [
+     "Leave out"
+    ]
+   ]
+  },
+  {
+   "name": "Role in the deal",
+   "values": [
+    "Decides",
+    "Holds the budget",
+    "Uses the product",
+    "Gives advice",
+    "Can say no"
+   ],
+   "rows": [
+    [
+     "Decides"
+    ],
+    [
+     "Holds the budget"
+    ],
+    [
+     "Uses the product"
+    ],
+    [
+     "Gives advice"
+    ],
+    [
+     "Can say no"
+    ]
+   ]
+  },
+  {
+   "name": "Channel",
+   "values": [
+    "Email",
+    "Phone",
+    "LinkedIn",
+    "Email and phone",
+    "Email and LinkedIn",
+    "All three"
+   ],
+   "rows": [
+    [
+     "Email"
+    ],
+    [
+     "Phone"
+    ],
+    [
+     "LinkedIn"
+    ],
+    [
+     "Email and phone"
+    ],
+    [
+     "Email and LinkedIn"
+    ],
+    [
+     "All three"
+    ]
+   ]
+  },
+  {
+   "name": "Question in Fit check",
+   "values": [
+    "Industry fits",
+    "Size fits",
+    "Place fits",
+    "Right title exists",
+    "Good sign seen"
+   ],
+   "rows": [
+    [
+     "Industry fits",
+     "3"
+    ],
+    [
+     "Size fits",
+     "3"
+    ],
+    [
+     "Place fits",
+     "2"
+    ],
+    [
+     "Right title exists",
+     "2"
+    ],
+    [
+     "Good sign seen",
+     "2"
+    ]
+   ]
+  },
+  {
+   "name": "Result",
+   "values": [
+    "Good fit",
+    "Maybe",
+    "Poor fit"
+   ],
+   "rows": [
+    [
+     "Good fit",
+     "80 percent"
+    ],
+    [
+     "Maybe",
+     "50 percent"
+    ],
+    [
+     "Poor fit",
+     "0 percent"
+    ]
+   ]
+  }
+ ]
+}

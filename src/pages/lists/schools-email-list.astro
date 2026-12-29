@@ -9,7 +9,18 @@ import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["How many school districts are there?", "There were 19,183 operating districts in the 2024 to 2025 school year and 99,073 public schools. If the district signs your contract, start with superintendents, business managers and technology directors."],
+  [
+    "How many school districts are there?",
+    "There were 19,183 operating districts in the 2024 to 2025 school year and 99,073 public schools. If the district signs your contract, start with superintendents, business managers and technology directors.",
+  ],
+  [
+    "How do I email a school principal?",
+    "Use Mr., Ms. or Dr. and the last name. Say in one line which grades you help and what you ask for. Many schools list the principal on the staff page. Send early in the morning and avoid the first and the last weeks of the school year.",
+  ],
+  [
+    "Who is the leader of a school district?",
+    "The superintendent. An elected or appointed school board stands above this person and approves large contracts. For small orders the business manager or the principal is often enough.",
+  ],
   [
     "What is a schools email list?",
     "It is a file of staff at schools and districts, with their titles, school names and verified work emails. Suppliers and education companies use it for outreach. Clean Rows builds it by school type and role rather than selling one fixed file.",
@@ -25,10 +36,7 @@ const faqs: [string, string][] = [
   [
     "Do you sell parent or student email addresses?",
     "No. We never collect them. The list covers school and district staff only.",
-  ],
-  [
-    "How much does a schools email list cost?",
-    "A list of 10,000 school contacts is $199, paid once. For 50,000 it is $799 and larger lists are quoted. Public and private schools are priced alike.",
+
   ],
   [
     "Can I check one district first?",
@@ -110,50 +118,12 @@ const crumb = hubCrumb("/lists/schools-email-list");
       chips: ["Verified emails", "School or district office"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
   />
 
-  <section class="ed-section" aria-labelledby="sch-fields">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">WHAT YOU GET</p>
-          <h2 id="sch-fields">What is in every school contact list</h2>
-        </div>
-        <p>For public schools we show the school and, where it is published, the district it belongs to. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="sch-fields-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every school contact list" aria-describedby="sch-fields-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Field</th>
-              <th scope="col">What it contains</th>
-              <th scope="col">Coverage notes</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Principal, Middle School</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
-            <tr><th scope="row">Company</th><td data-label="What it contains">School name, with the district where shown</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Marked on the rows that have one</td></tr>
-            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
-            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
-            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Not included: student data, parent contacts, test scores, personal emails and tech stack data. The list holds staff work contacts only.</p>
-    </div>
-  </section>
 
   <section class="ed-section ed-tint" aria-labelledby="sch-titles">
     <div class="ed-wrap">
@@ -188,7 +158,17 @@ const crumb = hubCrumb("/lists/schools-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="sch-type">
+  <TableSection
+    id="sch-official"
+    kicker={"DISTRICT SIZE"}
+    heading={"How large is a school district in your state?"}
+    intro={"Florida has 83 districts and Ohio has 1,061. That changes how you sell more than any other number."}
+    columns={["State", "Districts", "Students", "Students for each district"]}
+    rows={[["Florida", "83", "2,859,600", "34,453"], ["Georgia", "253", "1,744,662", "6,896"], ["Texas", "1,233", "5,545,640", "4,498"], ["California", "2,099", "5,805,510", "2,766"], ["New York", "1,077", "2,527,258", "2,347"], ["Pennsylvania", "787", "1,691,456", "2,149"], ["Illinois", "1,029", "1,842,881", "1,791"], ["Ohio", "1,061", "1,665,566", "1,570"], ["United States", "19,183", "49,269,882", "2,568"]]}
+    close={["Source: [National Center for Education Statistics, school year 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp), our division. Only public schools. Charter schools that run as their own district count as one, so the average looks smaller than a normal district in some states.", "The [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=110000&occupation=119032&measure=01&areas=INDUSTRY,STATE,MSA) counts 328,330 administrators at schools from kindergarten to grade 12, 37,140 of them in Texas. This group is principals, assistant principals and district leaders together.", "What to do with it: in Florida a few contracts cover the state, so write to district leaders and plan a tender. In Ohio and Illinois write to many superintendents, because each one can decide faster."]}
+  />
+
+  <section class="ed-section ed-tint" aria-labelledby="sch-type">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -221,7 +201,7 @@ const crumb = hubCrumb("/lists/schools-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="sch-season">
+  <section class="ed-section" aria-labelledby="sch-season">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -261,9 +241,10 @@ const crumb = hubCrumb("/lists/schools-email-list");
     columns={["What is counted", "Figure", "Year", "Source"]}
     rows={[["Public schools", "99,073", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["School districts", "19,183", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["Private schools", "30,492", "2019 to 2020", "[NCES fast facts](https://nces.ed.gov/fastfacts/display.asp?id=84)"], ["Public schools in California", "10,303", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["Texas", "9,192", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["New York", "4,810", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["Illinois", "4,398", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"], ["Florida", "4,186", "2024 to 2025", "[NCES table for 2024 to 2025](https://nces.ed.gov/ccd/tables/202425_summary_2.asp)"]]}
     close={["Source area: United States. The private school count is the newest one on that page. Selling to higher education? Start with our free [list of colleges and universities](/directories/list-of-colleges-and-universities).", "Order districts when your product is used in every school, such as software, buses, food or insurance. About 19,000 districts with two or three contacts each is a complete market. Order schools when a principal can decide alone, for example on events, fundraising or small supplies. Private schools have no district behind them, so the head of school is the buyer. They need their own segment and their own message."]}
+    tint
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="sch-count">
+  <section class="ed-section" aria-labelledby="sch-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
@@ -276,7 +257,7 @@ const crumb = hubCrumb("/lists/schools-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="sch-for">
+  <section class="ed-section ed-tint" aria-labelledby="sch-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -290,7 +271,7 @@ const crumb = hubCrumb("/lists/schools-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="sch-filters">
+  <section class="ed-section" aria-labelledby="sch-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -320,24 +301,23 @@ const crumb = hubCrumb("/lists/schools-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="sch-built">
+  <section class="ed-section ed-tint" aria-labelledby="sch-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">HOW IT IS BUILT</p>
-        <h2 id="sch-built">How each schools email list is built</h2>
+        <p class="ed-kicker">THE ROW</p>
+        <h2 id="sch-standard">What you get for each school contact</h2>
       </div>
-      <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send school types, roles, school and district sizes, locations and schools to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we work from school and district websites, public school directories and professional profiles.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person checks that the contact still appears at the school and that no student or parent address slipped in.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
-      </ol>
+      <div>
+        <p><strong>Person:</strong> name, exact title, work email and LinkedIn link where one exists. A mobile is added where found</p>
+        <p><strong>Place of work:</strong> school with its district where that is published, website, phone and city. All fields are in the <a class="ed-inline" href="/whats-in-the-file">column guide</a></p>
+        <p><strong>Research:</strong> researched to your brief after you order. Every business email is verified before delivery. See <a class="ed-inline" href="/services/custom-lists">custom lists</a></p>
+        <p><strong>Ready files:</strong> principals change schools in summer, so a file from last spring greets the wrong person. Compare <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a></p>
+        <p><strong>Never included:</strong> students, parents, consumer data and personal emails. See <a class="ed-inline" href="/data-sources">data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">the law on buying lists</a></p>
+      </div>
     </div>
   </section>
 
-  <section class="ed-section ed-tint" id="packages" aria-labelledby="sch-pricing">
+  <section class="ed-section" id="packages" aria-labelledby="sch-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -366,39 +346,7 @@ const crumb = hubCrumb("/lists/schools-email-list");
           );
         })}
       </div>
-    </div>
-  </section>
 
-  <section class="ed-section" aria-labelledby="sch-prebuilt">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">TWO WAYS TO BUY</p>
-          <h2 id="sch-prebuilt">Prebuilt school database or a list built to your brief</h2>
-        </div>
-        <p>Education lists are an old market with plenty of prebuilt files. Most are updated once a year, around the start of term.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="sch-prebuilt-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt school database or a list built to your brief" aria-describedby="sch-prebuilt-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Question</th>
-              <th scope="col">Prebuilt list</th>
-              <th scope="col">Clean Rows list built to your ICP</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">When is the data gathered?</th><td data-label="Prebuilt list">Before you buy, on the seller’s own refresh schedule</td><td data-label="Clean Rows list built to your ICP">For your order, after you brief us</td></tr>
-            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
-            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
-            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">School type, role, school size, district size, location and exclusions</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
-            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">School leaders change jobs in summer. A file checked in spring can miss a whole round of new principals by September. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
     </div>
   </section>
 
@@ -438,22 +386,9 @@ const crumb = hubCrumb("/lists/schools-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="sch-sources">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
-        <h2 id="sch-sources">Data sources and compliance</h2>
-      </div>
-      <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No student or parent data, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
-        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
-      </div>
-    </div>
-  </section>
+  <FAQ title="Schools email list FAQ" items={faqs} />
 
-  <FAQ tint title="Schools email list FAQ" items={faqs} />
-
-  <section class="ed-section" aria-labelledby="sch-close">
+  <section class="ed-section ed-tint" aria-labelledby="sch-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>

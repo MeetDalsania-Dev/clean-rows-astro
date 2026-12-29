@@ -198,6 +198,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
     </div>
     <ol class="ed-checklist">
       {dir.use.map(([head, text], i) => (<li><span>{String(i + 1).padStart(2, "0")}</span><div><h3>{head}</h3><p><InlineLinks text={text} /></p></div></li>))}
+      <li><span>{String(dir.use.length + 1).padStart(2, "0")}</span><div><h3>Keep the rows you want in one sheet</h3><p><InlineLinks text={`Copy those ${dir.data.slug === "community_health_centers" ? "health centers" : dir.many} into the free [prospect list template](/templates/prospect-list-template) and add the people. It marks duplicates and missing emails.`} /></p></div></li>
     </ol>
   </div>
 </section>

@@ -1,0 +1,161 @@
+---
+// One free template page: hero, columns with the download, example rows, a second
+// table, steps, the second sheet, FAQ and the way to a finished list. All text comes
+// from src/data/templates.ts and uses the blocks of the free directories.
+import Hero from "./Hero.astro";
+import FAQ from "./FAQ.astro";
+import Related from "./Related.astro";
+import InlineLinks from "./InlineLinks.astro";
+import Contact from "../Contact.astro";
+import { size } from "../../data/directories";
+import { TEMPLATE_HUB, type Template } from "../../data/templates";
+const { template: t } = Astro.props as { template: Template };
+const { data } = t;
+const file = data.file.split("/").pop()!;
+const sample = data.tables.find((x) => x.sheet === t.example.sheet)!;
+const names = data.sheets.join(", ").replace(/, ([^,]*)$/, " and $1");
+const pad = (i: number) => String(i + 1).padStart(2, "0");
+---
+
+<Hero
+  label={t.name}
+  crumb={TEMPLATE_HUB}
+  title={t.h1}
+  description={t.intro}
+  cta="Get the free file"
+  href="#file"
+  secondary={t.secondary}
+  secondaryHref={t.secondaryHref}
+  proof="Free. No signup. No email address needed."
+  filePanel={{
+    fileName: file.replace("_clean_rows", ""),
+    subline: `${data.sheets.length} sheets · ${size(data.bytes)}`,
+    rows: t.panel.map(([initials, title]) => ({ initials, title })),
+    chips: t.chips,
+  }}
+  strip={t.strip.map(([strong, sub]) => ({ strong, sub }))}
+/>
+
+<section class="ed-section ed-tint" id="file" aria-labelledby="tpl-file">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">{t.main.kicker}</p>
+        <h2 id="tpl-file">{t.main.heading}</h2>
+      </div>
+      <p>{t.main.intro}</p>
+    </div>
+    <div class="ed-dir-bar">
+      <div class="ed-dir-files">
+        <a class="ed-button ed-primary" href={data.file} download data-dir-file="xlsx">Download Excel <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <p class="ed-dir-status">{`${data.sheets.length} sheets: ${names}. Excel, ${size(data.bytes)}, no macros. For Google Sheets open an empty sheet, choose File, then Import and then Upload.`}</p>
+    <p class="ed-scroll-hint" id="tpl-file-hint">Scroll sideways to see every column.</p>
+    <div class="ed-table-scroll ed-table-light" role="region" aria-label={t.main.heading} aria-describedby="tpl-file-hint" tabindex="0">
+      <table class="ed-table ed-table-wrap">
+        <thead><tr>{t.main.columns.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{t.main.rows.map((row) => (<tr><th scope="row">{row[0]}</th>{row.slice(1).map((cell) => <td>{cell}</td>)}</tr>))}</tbody>
+      </table>
+    </div>
+    {t.main.note && <p class="ed-note">{t.main.note}</p>}
+  </div>
+</section>
+
+<section class="ed-section" aria-labelledby="tpl-example">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">EXAMPLE ROWS</p>
+        <h2 id="tpl-example">{t.example.heading}</h2>
+      </div>
+      <p>{t.example.intro}</p>
+    </div>
+    <p class="ed-scroll-hint" id="tpl-example-hint">Scroll sideways to see every column.</p>
+    <div class="ed-table-scroll ed-table-light" role="region" aria-label={t.example.heading} aria-describedby="tpl-example-hint" tabindex="0">
+      <table class="ed-table">
+        <thead><tr>{sample.columns.map((c) => <th scope="col">{c.name}</th>)}</tr></thead>
+        <tbody>{sample.examples.map((row) => (<tr><th scope="row">{row[0]}</th>{row.slice(1).map((cell) => <td>{cell}</td>)}</tr>))}</tbody>
+      </table>
+    </div>
+    <p class="ed-note">{t.example.note}</p>
+  </div>
+</section>
+
+<section class="ed-section ed-tint" id="extra" aria-labelledby="tpl-extra">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">{t.extra.kicker}</p>
+        <h2 id="tpl-extra">{t.extra.heading}</h2>
+      </div>
+      <p>{t.extra.intro}</p>
+    </div>
+    <div class="ed-table-scroll ed-table-light" role="region" aria-label={t.extra.heading} tabindex="0">
+      <table class="ed-table ed-table-wrap ed-table-stack">
+        <thead><tr>{t.extra.columns.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{t.extra.rows.map((row) => (<tr><th scope="row">{row[0]}</th>{row.slice(1).map((cell, i) => <td data-label={t.extra.columns[i + 1]}>{cell}</td>)}</tr>))}</tbody>
+      </table>
+    </div>
+    {t.extra.note && <p class="ed-note">{t.extra.note}</p>}
+  </div>
+</section>
+
+<section class="ed-section" id="how-to-fill" aria-labelledby="tpl-steps">
+  <div class="ed-wrap ed-split">
+    <div>
+      <p class="ed-kicker">HOW TO FILL IT</p>
+      <h2 id="tpl-steps">{t.steps.heading}</h2>
+      <p>{t.steps.intro}</p>
+    </div>
+    <ol class="ed-checklist">
+      {t.steps.items.map(([head, text], i) => (<li><span>{pad(i)}</span><div><h3>{head}</h3><p><InlineLinks text={text} /></p></div></li>))}
+    </ol>
+  </div>
+</section>
+
+<section class="ed-section ed-tint" id="second-sheet" aria-labelledby="tpl-second">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">{t.second.kicker}</p>
+        <h2 id="tpl-second">{t.second.heading}</h2>
+      </div>
+      <p>{t.second.intro}</p>
+    </div>
+    <p class="ed-scroll-hint" id="tpl-second-hint">Scroll sideways to see every column.</p>
+    <div class="ed-table-scroll ed-table-light" role="region" aria-label={t.second.heading} aria-describedby="tpl-second-hint" tabindex="0">
+      <table class="ed-table ed-table-wrap">
+        <thead><tr>{t.second.columns.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{t.second.rows.map((row) => (<tr><th scope="row">{row[0]}</th>{row.slice(1).map((cell) => <td>{cell}</td>)}</tr>))}</tbody>
+      </table>
+    </div>
+    {t.second.note && <p class="ed-note"><InlineLinks text={t.second.note} /></p>}
+  </div>
+</section>
+
+<section class="ed-section" aria-labelledby="tpl-build">
+  <div class="ed-wrap">
+    <div class="ed-section-head">
+      <div>
+        <p class="ed-kicker">YOU OR US</p>
+        <h2 id="tpl-build">{t.build.heading}</h2>
+      </div>
+      <p>{t.build.text}</p>
+    </div>
+    <div class="ed-table-scroll ed-table-light ed-table-gap" role="region" aria-label={t.build.heading} tabindex="0">
+      <table class="ed-table ed-table-wrap ed-table-stack">
+        <thead><tr><th scope="col">Question</th><th scope="col">You do it</th><th scope="col">Clean Rows does it</th></tr></thead>
+        <tbody>{t.build.rows.map(([a, b, c]) => (<tr><th scope="row">{a}</th><td data-label="You do it">{b}</td><td data-label="Clean Rows does it">{c}</td></tr>))}</tbody>
+      </table>
+    </div>
+    <div class="ed-actions">
+      <a class="ed-button ed-primary" href="/free-sample">Ask for a free sample <span aria-hidden="true">↗</span></a>
+      <a class="ed-text-link" href="/pricing">See the prices <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<FAQ tint title={`Questions about the ${t.h1.replace(/^./, (m) => m.toLowerCase())}`} items={t.faqs} />
+<Related items={[...t.related, [TEMPLATE_HUB[0], "All free templates", "Three Excel files from the profile to the order."]]} />
+<Contact sampleOnly team="Other" heading="Test us with" emphasis="a free sample." closing="Costs you nothing." />

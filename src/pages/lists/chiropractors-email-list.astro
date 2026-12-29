@@ -2,9 +2,10 @@
 import Layout from "../../layouts/EditorialLayout.astro";
 import RoleListBody from "../../components/editorial/RoleListBody.astro";
 import { rolePage } from "../../data/list-roles";
+import { b27a3 } from "../../data/build27/a3";
 // BreadcrumbList and FAQPage come from EditorialLayout; the doc specific
 // Service block (offers) is passed separately so no schema block is duplicated.
-const role = rolePage("chiropractors");
+const role = b27a3(rolePage("chiropractors"));
 ---
 
 <Layout

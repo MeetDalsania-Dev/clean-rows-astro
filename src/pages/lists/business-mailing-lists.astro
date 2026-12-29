@@ -111,7 +111,7 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
       chips: ["Verified emails", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -161,15 +161,34 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
   </section>
 
   <section class="ed-section ed-tint" aria-labelledby="bml-count">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">STRAIGHT ANSWER</p>
-        <h2 id="bml-count">How many business contacts can you get?</h2>
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">US COMPANIES BY SIZE</p>
+          <h2 id="bml-count">How many business contacts can you get?</h2>
+        </div>
+        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the industries, roles, company size and locations you set. The count is known only after the build runs. Census shows why the size band matters more than the industry: most companies are too small to have a separate head of each function.</p>
       </div>
-      <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the industries, roles, company size and locations you set. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+      <p class="ed-scroll-hint ed-hint-stack" id="bml-count-hint">Scroll sideways to see every column.</p>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How many business contacts can you get?" aria-describedby="bml-count-hint" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Company size</th><th scope="col">Companies</th><th scope="col">Locations</th><th scope="col">Staff</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Fewer than 5 staff</th><td data-label="Companies">4,054,568</td><td data-label="Locations">4,062,256</td><td data-label="Staff">6,341,503</td></tr>
+            <tr><th scope="row">Fewer than 20 staff</th><td data-label="Companies">5,750,397</td><td data-label="Locations">5,808,444</td><td data-label="Staff">22,093,104</td></tr>
+            <tr><th scope="row">20 to 99 staff</th><td data-label="Companies">570,276</td><td data-label="Locations">756,706</td><td data-label="Staff">22,347,199</td></tr>
+            <tr><th scope="row">100 to 499 staff</th><td data-label="Companies">95,531</td><td data-label="Locations">389,827</td><td data-label="Staff">18,705,241</td></tr>
+            <tr><th scope="row">500 or more staff</th><td data-label="Companies">21,685</td><td data-label="Locations">1,406,365</td><td data-label="Staff">76,686,198</td></tr>
+            <tr><th scope="row">All companies with paid staff</th><td data-label="Companies">6,437,889</td><td data-label="Locations">8,361,342</td><td data-label="Staff">139,831,742</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="ed-note">Source: <a class="ed-inline" href="https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html">Census Statistics of U.S. Businesses 2023</a>, opened on 29 December 2026. Census counts companies with paid staff, so the millions of firms run by one person alone are not in these rows. The rows for fewer than 5 and fewer than 20 staff overlap, because the second includes the first.</p>
+      <p class="ed-note">What to do with it: a list of owners can reach millions of small firms, but a list of HR or IT heads only makes sense from about 100 staff, where 117,216 companies sit. Set the size band first and the title second. That avoids rows for jobs that do not exist.</p>
     </div>
   </section>
 
@@ -298,9 +317,46 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
     </div>
   </section>
 
-  <FAQ tint title="Business mailing lists FAQ" items={faqs} />
+  <section class="ed-section ed-tint" aria-labelledby="bml-age">
+    <div class="ed-wrap">
+      <div class="ed-section-head">
+        <div>
+          <p class="ed-kicker">LOCATIONS THAT OPEN AND CLOSE</p>
+          <h2 id="bml-age">How fast does a business mailing list go out of date?</h2>
+        </div>
+        <p>Companies open and close all the time. In the three months to June 2025 about one in 30 business locations in the US closed for good and about as many opened. The pace depends on the industry.</p>
+      </div>
+      <div class="ed-table-scroll ed-table-light" role="region" aria-label="How fast does a business mailing list go out of date?" tabindex="0">
+        <table class="ed-table ed-table-wrap ed-table-stack">
+          <thead>
+            <tr>
+              <th scope="col">Industry</th><th scope="col">New locations</th><th scope="col">Locations that closed for good</th><th scope="col">Closed, as a share of all</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Information</th><td data-label="New locations">10,000</td><td data-label="Locations that closed for good">11,000</td><td data-label="Closed, as a share of all">5.0 percent</td></tr>
+            <tr><th scope="row">Professional and business services</th><td data-label="New locations">77,000</td><td data-label="Locations that closed for good">84,000</td><td data-label="Closed, as a share of all">4.4 percent</td></tr>
+            <tr><th scope="row">Transportation and warehousing</th><td data-label="New locations">8,000</td><td data-label="Locations that closed for good">9,000</td><td data-label="Closed, as a share of all">3.6 percent</td></tr>
+            <tr><th scope="row">Construction</th><td data-label="New locations">22,000</td><td data-label="Locations that closed for good">25,000</td><td data-label="Closed, as a share of all">3.3 percent</td></tr>
+            <tr><th scope="row">Financial activities</th><td data-label="New locations">25,000</td><td data-label="Locations that closed for good">27,000</td><td data-label="Closed, as a share of all">3.1 percent</td></tr>
+            <tr><th scope="row">Wholesale trade</th><td data-label="New locations">13,000</td><td data-label="Locations that closed for good">16,000</td><td data-label="Closed, as a share of all">3.0 percent</td></tr>
+            <tr><th scope="row">Education and health services</th><td data-label="New locations">73,000</td><td data-label="Locations that closed for good">56,000</td><td data-label="Closed, as a share of all">3.0 percent</td></tr>
+            <tr><th scope="row">Manufacturing</th><td data-label="New locations">7,000</td><td data-label="Locations that closed for good">9,000</td><td data-label="Closed, as a share of all">2.6 percent</td></tr>
+            <tr><th scope="row">Leisure and hospitality</th><td data-label="New locations">22,000</td><td data-label="Locations that closed for good">21,000</td><td data-label="Closed, as a share of all">2.5 percent</td></tr>
+            <tr><th scope="row">Retail trade</th><td data-label="New locations">16,000</td><td data-label="Locations that closed for good">22,000</td><td data-label="Closed, as a share of all">2.3 percent</td></tr>
+            <tr><th scope="row">All private industries</th><td data-label="New locations">309,000</td><td data-label="Locations that closed for good">310,000</td><td data-label="Closed, as a share of all">3.3 percent</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ed-note">Sources: BLS Business Employment Dynamics, <a class="ed-inline" href="https://www.bls.gov/web/cewbd/table9_1.txt">locations opened and closed</a> and <a class="ed-inline" href="https://www.bls.gov/web/cewbd/table10_1.txt">the same as a share</a>, with one table for each industry on the <a class="ed-inline" href="https://www.bls.gov/bdm/bdmind.htm">BLS industry page</a>, opened on 29 December 2026. June 2025 is the newest quarter with closings, because BLS waits three quarters to be sure a location stays closed. The counts are adjusted for the season and rounded to the nearest thousand.</p>
+      <p class="ed-note">These numbers count locations and not people. Contacts who change jobs at a company that stays open come on top.</p>
+      <p class="ed-note">What to do with it: ask every seller when the rows were gathered. The answer matters most for lists of software, media, consulting and agency contacts, because locations in those two industries close about twice as often as stores do. Check an older file again before you send.</p>
+    </div>
+  </section>
 
-  <section class="ed-section" aria-labelledby="bml-close">
+  <FAQ title="Business mailing lists FAQ" items={faqs} />
+
+  <section class="ed-section ed-tint" aria-labelledby="bml-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -313,7 +369,7 @@ const crumb = hubCrumb("/lists/business-mailing-lists");
     </div>
   </section>
 
-  <Related tint
+  <Related
     items={[
       ["/buy-b2b-leads", "Buy B2B email lists", "How to buy B2B leads and every list by role and industry."],
       ["/lead-lists", "Lead lists", "Lead lists built to your ICP, paid once, with 10,000 contacts for $199."],

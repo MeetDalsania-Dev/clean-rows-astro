@@ -2,6 +2,7 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
@@ -13,16 +14,21 @@ const faqs: [string, string][] = [
     "It is a file of the people who lead nursing at hospitals and care facilities, with exact titles, facility names and verified work emails. It can include associate CNOs, VPs of patient care and directors of nursing. Clean Rows builds it by care setting.",
   ],
   [
+    "What does a chief nursing officer do at a hospital?",
+    "The CNO is responsible for all nursing care, for the staffing plan and for the nursing budget. The same person speaks for the nurses in the executive team. Bedside tools, schedules and training need a yes from this desk.",
+  ],
+  [
+    "Can a CNO become a CEO?",
+    "Yes. Some nurse leaders move on to run operations and then the whole hospital. For a seller this means that a good contact can move up. We research titles after you order, so the row shows the job that the person holds now.",
+  ],
+  [
     "What is the difference between a CNO and a director of nursing?",
     "A CNO leads nursing for a whole hospital and works with the other executives. A director of nursing leads several units at a large hospital or all nursing at a small facility such as a nursing home. Choose both if you sell to both kinds of facility.",
   ],
   [
     "Can I get CNOs at hospitals only?",
     "Yes. Name hospitals as the care setting and we leave nursing homes, home health and surgery centers out. You can add an employee band and locations too.",
-  ],
-  [
-    "How much does a CNO email list cost?",
-    "It is $199 for 10,000 nursing leader contacts and $799 for 50,000, without a renewal. From 100,000 contacts you get a quote. Ask for a free sample first, it needs no card and no call.",
+
   ],
 ];
 
@@ -178,7 +184,18 @@ const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cno-facts">
+  <TableSection
+    id="cno-official"
+    kicker={"NURSES WANTED"}
+    heading={"In which states does a CNO have the hardest job?"}
+    intro={"Where nurses are missing. A CNO in such a state listens to anything that finds, keeps or relieves nurses."}
+    columns={["State", "Registered nurses 2026", "Needed 2026", "Need covered"]}
+    rows={[["Idaho", "11,880", "18,090", "66 percent"], ["Virginia", "59,100", "84,250", "70 percent"], ["New Mexico", "13,430", "18,970", "71 percent"], ["Oklahoma", "30,680", "41,860", "73 percent"], ["West Virginia", "16,520", "21,930", "75 percent"], ["Arkansas", "26,400", "33,280", "79 percent"], ["United States", "3,019,950", "3,223,640", "94 percent"]]}
+    close={["Source: [Health Resources and Services Administration, workforce projections 2026](https://data.hrsa.gov/topics/health-workforce/nchwa/workforce-projections), full time positions in every place of work, not only in hospitals. It is a government model. Nurses who live in one state and work in the next can shift the result.", "The gap is a rural one. Outside metro areas the country covers 76 percent of its need for nurses and inside them 97 percent.", "What to do with it: sell staffing, float pools and training in the first six states. Wyoming, Alaska, Vermont and Hawaii show more nurses than they need, so lead with safety, time or cost there."]}
+    tint
+  />
+
+  <section class="ed-section" aria-labelledby="cno-facts">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -212,7 +229,7 @@ const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cno-second">
+  <section class="ed-section ed-tint" aria-labelledby="cno-second">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -245,7 +262,7 @@ const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cno-count">
+  <section class="ed-section" aria-labelledby="cno-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
@@ -258,7 +275,7 @@ const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cno-for">
+  <section class="ed-section ed-tint" aria-labelledby="cno-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -272,7 +289,7 @@ const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cno-filters">
+  <section class="ed-section" aria-labelledby="cno-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -302,7 +319,7 @@ const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cno-built">
+  <section class="ed-section ed-tint" aria-labelledby="cno-built">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">HOW IT IS BUILT</p>
@@ -319,7 +336,7 @@ const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" id="packages" aria-labelledby="cno-pricing">
+  <section class="ed-section" id="packages" aria-labelledby="cno-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -351,7 +368,7 @@ const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cno-prebuilt">
+  <section class="ed-section ed-tint" aria-labelledby="cno-prebuilt">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -384,7 +401,7 @@ const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="cno-buyers">
+  <section class="ed-section" aria-labelledby="cno-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -420,7 +437,7 @@ const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="cno-sources">
+  <section class="ed-section ed-tint" aria-labelledby="cno-sources">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
@@ -433,9 +450,9 @@ const crumb = hubCrumb("/lists/chief-nursing-officer-email-list");
     </div>
   </section>
 
-  <FAQ tint title="Chief nursing officer email list FAQ" items={faqs} />
+  <FAQ title="Chief nursing officer email list FAQ" items={faqs} />
 
-  <section class="ed-section" aria-labelledby="cno-close">
+  <section class="ed-section ed-tint" aria-labelledby="cno-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>

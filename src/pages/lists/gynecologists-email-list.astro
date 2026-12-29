@@ -9,30 +9,25 @@ import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["Can I order fertility clinics only?", "Yes. Ask for reproductive endocrinologists, clinic directors and laboratory directors at fertility clinics. It is a small market with 457 reporting clinics in 2022, so expect a short list with several people per clinic."],
+  [
+    "Can I order fertility clinics only?",
+    "Yes. Ask for reproductive endocrinologists, clinic directors and laboratory directors at fertility clinics. It is a small market with 457 reporting clinics in 2022, so expect a short list with several people per clinic.",
+  ],
+  [
+    "How many OB GYNs are there in the US?",
+    "34,947 bill Medicare, 60,024 hold a code in the national register and 21,260 are employees by the count of the labor bureau in May 2025. For active doctors the government model shows 50,040 full time positions in 2026.",
+  ],
+  [
+    "What is the average salary of an OB GYN?",
+    "The median was $292,910 in May 2025 for employed doctors ([Bureau of Labor Statistics](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291218&measure=01&areas=INDUSTRY,STATE,MSA)). Owners are not in it. For recruiters call duty is often a stronger argument than pay.",
+  ],
   [
     "What is a gynecologists email list?",
     "A gynecologists email list is a file of gynecologists, practice owners and administrators with names, exact titles, verified work emails and practice details. Drug, device and practice service companies use it for outreach. Clean Rows builds each list fresh to the roles and settings you choose.",
   ],
   [
-    "Does the list include obstetricians?",
-    "Yes. Most gynecologists also practice obstetrics, so the title map covers both. Ask for gynecology only if you want to leave obstetrics out.",
-  ],
-  [
     "Can I target fertility specialists?",
     "Yes. Name reproductive endocrinology or fertility clinics as a separate rule and we research those specialists.",
-  ],
-  [
-    "Does the list include patient data?",
-    "No. The list holds work contacts for physicians and practice staff only and never patient data.",
-  ],
-  [
-    "How much does a gynecologists email list cost?",
-    "10,000 gynecologist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
-  ],
-  [
-    "Can I get a free sample first?",
-    "Yes. Send the roles, settings and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
   ],
 ];
 
@@ -110,7 +105,7 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -134,7 +129,7 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
           <p class="ed-kicker">THE TITLE MAP</p>
           <h2 id="gyn-titles">Which roles a gynecologists email list can cover</h2>
         </div>
-        <p>Gynecologists work in private practices, hospital departments and larger groups. The person who buys changes with the setting. You choose the roles and we agree the title map before research starts.</p>
+        <p>The same doctor sees patients in an office and delivers babies in a hospital. The office pays for the first and the hospital for the second.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="gyn-titles-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which roles a gynecologists email list can cover" aria-describedby="gyn-titles-hint" tabindex="0">
@@ -151,14 +146,35 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
             <tr><th scope="row">Gynecologic Oncologist, Reproductive Endocrinologist</th><td data-label="Who it usually is">Subspecialist in cancer or fertility care</td><td data-label="Include when">You sell to one subspecialty</td></tr>
             <tr><th scope="row">Chair of Obstetrics and Gynecology</th><td data-label="Who it usually is">Leads a hospital department</td><td data-label="Include when">You sell to the department as a whole</td></tr>
             <tr><th scope="row">Midwifery Director, Labor and Delivery Director</th><td data-label="Who it usually is">Leads birth services at a hospital</td><td data-label="Include when">You sell labor and delivery products or services</td></tr>
-            <tr><th scope="row">Practice Owner, Managing Partner</th><td data-label="Who it usually is">Owns the practice or group</td><td data-label="Include when">You sell services or software to the practice</td></tr>
-            <tr><th scope="row">Practice Administrator, Office Manager</th><td data-label="Who it usually is">Runs scheduling, billing, ordering and staff</td><td data-label="Include when">You sell software, supplies or billing services</td></tr>
+            <tr><th scope="row">Practice Owner, Managing Partner</th><td data-label="Who it usually is">Owns the office with one or more partners</td><td data-label="Include when">You need one person who can say yes</td></tr>
+            <tr><th scope="row">Practice Administrator, Office Manager</th><td data-label="Who it usually is">Handles bookings, claims and stock</td><td data-label="Include when">You sell claims, booking or supply tools</td></tr>
           </tbody>
         </table>
       </div>
       <p class="ed-note">Nurses and other clinical staff are left out unless you add them as a separate rule. For every specialty in one list see the <a class="ed-inline" href="/lists/physicians-email-list">physicians email list</a>.</p>
     </div>
   </section>
+
+  <TableSection
+    id="gyn-official"
+    kicker={"FIELDS IN NUMBERS"}
+    heading={"How many gynecologists work in each field?"}
+    intro={"Most of them do everything. The special fields are small and each of them buys something else."}
+    columns={["Field in the national register", "Doctors", "What they buy"]}
+    rows={[["Obstetrics and gynecology, general", "46,350", "Contraception, ultrasound, office tests"], ["Gynecology only", "3,878", "Office surgery, menopause products"], ["High risk pregnancy", "3,320", "Ultrasound, genetic tests, monitoring"], ["Cancer surgery", "1,916", "Robot supplies, drugs, trials"], ["Fertility", "1,823", "Lab equipment, drugs, freezing"], ["Obstetrics only", "1,416", "Delivery room products"], ["Pelvic floor surgery", "1,106", "Implants, bladder treatment"]]}
+    close={["Source: [National Provider Identifier file, December 2026](https://download.cms.gov/nppes/NPI_Files.html), 60,024 people. Retired doctors are still in it. The Medicare file has 34,947 and the labor bureau 21,260 employees ([Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=290000&occupation=291218&measure=01&areas=INDUSTRY,STATE,MSA)). The last column is our reading.", "What to do with it: choose the general field by state and all special fields for the whole country. 1,823 fertility doctors do not fill a state list. Add the lab director there, because the lab chooses the equipment."]}
+    tint
+  />
+
+  <TableSection
+    id="gyn-births"
+    kicker={"WHO DELIVERS BABIES"}
+    heading={"Where do midwives matter as much as doctors?"}
+    intro={"A product for the delivery room needs both. The forecast shows fewer doctors and more midwives."}
+    columns={["Group", "Positions 2026", "Positions 2039", "Needed 2039"]}
+    rows={[["Obstetricians and gynecologists", "50,040", "45,970", "52,530"], ["The same, outside metro areas", "3,290", "2,850", "5,960"], ["Nurse midwives", "12,750", "17,040", "13,040"]]}
+    close={["Source: [Health Resources and Services Administration, workforce projections 2026](https://data.hrsa.gov/topics/health-workforce/nchwa/workforce-projections), full time positions. It is a government model that starts from a balance in 2024.", "Idaho has the largest gap: by 2039 half of the doctors needed there. Order midwives as a second rule in the West and in rural counties. 2,242 hospitals carry the birthing friendly mark of Medicare ([CMS, Hospital General Information, November 2026](https://data.cms.gov/provider-data/dataset/xubh-q36u)). California has 190 and Texas 177. That is the list for products used at birth."]}
+  />
 
   <section class="ed-section ed-tint" aria-labelledby="gyn-settings">
     <div class="ed-wrap">
@@ -167,7 +183,7 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
           <p class="ed-kicker">BY PRACTICE SETTING</p>
           <h2 id="gyn-settings">Gynecologist lists by practice setting</h2>
         </div>
-        <p>Name the settings you want in your brief.</p>
+        <p>A birth unit, a fertility lab and an office share one specialty and nothing else.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="gyn-settings-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Gynecologist lists by practice setting" aria-describedby="gyn-settings-hint" tabindex="0">
@@ -184,7 +200,7 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
             <tr><th scope="row">Women’s health groups</th><td data-label="What it covers">Groups with several locations</td><td data-label="Brief note">Ask for administrators too</td></tr>
             <tr><th scope="row">Hospital departments</th><td data-label="What it covers">Obstetrics and gynecology departments and labor and delivery units</td><td data-label="Brief note">Ask for chairs and directors</td></tr>
             <tr><th scope="row">Fertility clinics</th><td data-label="What it covers">Reproductive endocrinology and fertility practices</td><td data-label="Brief note">Brief as a separate rule</td></tr>
-            <tr><th scope="row">Academic medical centers</th><td data-label="What it covers">Faculty and residency leaders</td><td data-label="Brief note">Say whether to include training roles</td></tr>
+            <tr><th scope="row">Academic medical centers</th><td data-label="What it covers">Faculty and residency leaders</td><td data-label="Brief note">Tell us if residents count</td></tr>
           </tbody>
         </table>
       </div>
@@ -199,8 +215,8 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
         <h2 id="gyn-count">How many gynecologist contacts can you get?</h2>
       </div>
       <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, settings and locations you set. Department chiefs and subspecialists return far fewer rows than gynecologists in private practice. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+        <p>34,947 gynecologists are on file with Medicare. California has 3,654, New York 2,622 and Texas 2,603. For each 100,000 residents Connecticut has 17, New York 13 and Texas 8 (<a class="ed-inline" href="https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html">Census population estimates 2025</a>).</p>
+        <p>Six in ten work in groups with 200 or more clinicians. 5,245 are alone or in groups with fewer than ten. Those are the owners.</p>
       </div>
     </div>
   </section>
@@ -226,7 +242,7 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="gyn-filters">Gynecologist filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Birth, surgery or fertility comes first and the state second. The <a class="ed-inline" href="/calculator">calculator</a> shows both effects.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Gynecologist filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -239,9 +255,9 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
           <tbody>
             <tr><th scope="row">Role</th><td data-label="What you can set">Gynecologist, subspecialist, department chief, owner or practice administrator</td></tr>
             <tr><th scope="row">Setting</th><td data-label="What you can set">private women’s health practices, women’s health groups, hospital departments, fertility clinics or academic medical centers</td></tr>
-            <tr><th scope="row">Practice size</th><td data-label="What you can set">Number of physicians or employee band</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What you can set">The locations you want</td></tr>
-            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Your clients, current customers or any organizations to leave out</td></tr>
+            <tr><th scope="row">Practice size</th><td data-label="What you can set">One doctor, a group or a health system</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">States or cities with a birth hospital</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Practices and hospitals under contract with you</td></tr>
           </tbody>
         </table>
       </div>
@@ -251,14 +267,15 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
   <section class="ed-section ed-tint" aria-labelledby="gyn-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">THE SAME IN EVERY ORDER</p>
-        <h2 id="gyn-standard">What stays the same in every gynecologist list</h2>
+        <p class="ed-kicker">THE ROW</p>
+        <h2 id="gyn-standard">What you get for each gynecologist</h2>
       </div>
       <div>
-        <p><strong>In each row:</strong> name, exact title, practice, hospital or clinic, verified work email and the company phone where one is listed. A mobile is added where one is found and it is marked. Patient data, license numbers and NPI numbers are not fields. See <a class="ed-inline" href="/whats-in-the-file">every field in the file</a>.</p>
-        <p><strong>How it is built:</strong> researched to your brief after you order. Every business email is verified and every list passes a final quality check against your brief before delivery. See <a class="ed-inline" href="/services/custom-lists">how we build a list</a>.</p>
-        <p><strong>Why not a prebuilt file:</strong> it may put birth, surgery and fertility in one group. See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-        <p><strong>Data and removal:</strong> business contacts only, with no personal emails. We remove anyone who asks. See <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+        <p><strong>Person:</strong> name, title with the field, work email and LinkedIn link where one exists. A mobile is added where found</p>
+        <p><strong>Place of work:</strong> practice, clinic or hospital with domain, phone, staff band and city. All fields are in the <a class="ed-inline" href="/whats-in-the-file">column guide</a></p>
+        <p><strong>Research:</strong> researched to your brief after you order. Every business email is verified before delivery. See <a class="ed-inline" href="/services/custom-lists">custom lists</a></p>
+        <p><strong>Ready files:</strong> they mix delivery rooms, fertility clinics and private offices. Compare <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a></p>
+        <p><strong>Never included:</strong> patients, birth data, license numbers and personal emails. See <a class="ed-inline" href="/data-sources">data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">the law on buying lists</a></p>
       </div>
     </div>
   </section>
@@ -270,7 +287,7 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
           <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
           <h2 id="gyn-pricing">Gynecologists email list pricing</h2>
         </div>
-        <p>10,000 gynecologist contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+        <p>Gynecologists of a large state fit into 1,000 to 10,000 contacts, at $25 or $199. The whole country with midwives and managers fits into 50,000 for $799. You pay once and more is quoted. A list that misses the agreed brief is rebuilt free or refunded. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a>.</p>
       </div>
       <div class="ed-plan-cards" id="plan-options">
         {packageRows.map(([name, leads, price, rate, delivery]) => {
@@ -312,21 +329,21 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
             </tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Pharmaceutical companies</th><td data-label="How they use the list">Reach gynecologists and obstetricians who prescribe.</td></tr>
-            <tr><th scope="row">Medical device companies</th><td data-label="How they use the list">Reach gynecologic surgeons and labor and delivery leaders.</td></tr>
-            <tr><th scope="row">Diagnostics and lab companies</th><td data-label="How they use the list">Reach practices about screening and prenatal tests.</td></tr>
-            <tr><th scope="row">Practice software and billing companies</th><td data-label="How they use the list">Reach owners and administrators. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
-            <tr><th scope="row">Healthcare staffing agencies</th><td data-label="How they use the list">Reach department chairs who hire. See <a class="ed-inline" href="/for/recruitment">B2B lead lists for recruiters</a>.</td></tr>
+            <tr><th scope="row">Makers of contraceptives</th><td data-label="How they use the list">Reach prescribers in offices and clinics.</td></tr>
+            <tr><th scope="row">Ultrasound and test companies</th><td data-label="How they use the list">Reach practices that test in house.</td></tr>
+            <tr><th scope="row">Delivery room suppliers</th><td data-label="How they use the list">Reach the head of labor and delivery and the midwife lead.</td></tr>
+            <tr><th scope="row">Fertility suppliers</th><td data-label="How they use the list">Reach the doctor and the laboratory director.</td></tr>
+            <tr><th scope="row">Staffing firms</th><td data-label="How they use the list">Reach department chairs with open posts. See <a class="ed-inline" href="/for/recruitment">lists for recruiters</a>.</td></tr>
           </tbody>
         </table>
       </div>
       <h3 class="ed-subhead">How to get replies from gynecologists</h3>
       <ul class="ed-two-lists" role="list">
-        <li>Write early in the morning or late in the day, outside clinic hours.</li>
-        <li>Name one clinical or practice problem in the first line.</li>
-        <li>Lead with evidence, not claims.</li>
-        <li>Keep it short enough to read between patients.</li>
-        <li>Send one follow up at most.</li>
+        <li>Say birth, surgery or fertility in the first line.</li>
+        <li>Expect late answers. Births do not follow a calendar.</li>
+        <li>Add the midwife lead for delivery products.</li>
+        <li>Give the billing code for office procedures.</li>
+        <li>Avoid pink pictures and slogans.</li>
       </ul>
     </div>
   </section>
@@ -340,7 +357,7 @@ const crumb = hubCrumb("/lists/gynecologists-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="gyn-close">Get a gynecologist list sample built to your brief</h2>
         </div>
-        <p>Send the roles, settings and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Send birth, surgery or fertility, the setting and the states through the <a class="ed-inline" href="/free-sample">free sample form</a>. The sample follows within 24 hours. No card, no call and no signup.</p>
       </div>
       <p class="ed-note">Selling to the team that cares for the newborn? See the <a class="ed-inline" href="/lists/neonatologists-email-list">email list of neonatologists</a>. Selling to more specialists? See the <a class="ed-inline" href="/lists/physicians-email-list">physicians email list</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

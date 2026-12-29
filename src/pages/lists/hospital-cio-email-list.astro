@@ -2,6 +2,7 @@
 import { orgRef } from "../../data/entity";
 import { hubCrumb } from "../../data/list-hubs";
 import Layout from "../../layouts/EditorialLayout.astro";
+import TableSection from "../../components/editorial/TableSection.astro";
 import Hero from "../../components/editorial/Hero.astro";
 import FAQ from "../../components/editorial/FAQ.astro";
 import Related from "../../components/editorial/Related.astro";
@@ -13,16 +14,21 @@ const faqs: [string, string][] = [
     "It is a file of the people who lead IT at hospitals and health systems, with exact titles, hospital names and verified work emails. It can also hold informatics leaders, IT directors and security officers. Clean Rows builds it to your brief.",
   ],
   [
+    "What does a CIO do at a hospital?",
+    "The CIO is responsible for the record system, the network, security and the IT budget. In a hospital the job also means that doctors and nurses can work day and night without a break. That is why a CIO asks first about downtime and only then about price.",
+  ],
+  [
+    "Does a hospital CIO report to the CEO?",
+    "Often, but not always. In smaller hospitals the CIO can report to the finance chief or the operations chief. Ask who signs. If it is finance, write a second email about cost.",
+  ],
+  [
     "How many hospital CIOs are there?",
     "We know of no official count of the role. The American Hospital Association counts 6,100 hospitals and 3,567 of the community hospitals belong to a system. One CIO can cover several of them, so add IT directors if you need more contacts.",
   ],
   [
     "Can I choose hospitals by type or size?",
     "Yes. Set nonprofit, for profit, government, psychiatric or teaching hospitals, then add an employee band. You can also leave out whole systems that you already serve.",
-  ],
-  [
-    "How much does a hospital CIO email list cost?",
-    "It is $199 for 10,000 hospital IT contacts and $799 for 50,000, paid once. We quote from 100,000 contacts. A free sample arrives within 24 hours, without a card or a call.",
+
   ],
 ];
 
@@ -179,7 +185,18 @@ const crumb = hubCrumb("/lists/hospital-cio-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="hcio-facts">
+  <TableSection
+    id="hcio-official"
+    kicker={"HOSPITAL SIZE"}
+    heading={"How large must a hospital be to have its own CIO?"}
+    intro={"No rule exists. The number of staff is a good guide, because each of them needs a login, a device and support."}
+    columns={["Beds", "Hospitals", "Full time staff, median", "IT leader you can expect"]}
+    rows={[["1 to 25", "1,597", "133", "IT manager who does everything or a service firm"], ["26 to 99", "966", "333", "IT director, often shared with a system"], ["100 to 199", "825", "801", "IT director or CIO"], ["200 to 399", "706", "1,598", "CIO, security officer, application lead"], ["400 or more", "400", "4,179", "CIO with vice presidents and informatics leaders"]]}
+    close={["Source: [Medicare cost reports of 2024](https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report), general and critical access hospitals, latest report of each, our calculation. 53 reports give no beds. The last column is our reading.", "What to do with it: below 100 beds sell a service and not a project, because nobody has time to run it. From 200 beds ask for the CIO and the security officer together. The labor bureau counted 11,200 IT managers in hospitals in May 2025 ([Bureau of Labor Statistics](https://data.bls.gov/oes/#/industry/622000/2025)). The Census counts 7,523 hospital locations, so that is about three IT managers for two locations."]}
+    tint
+  />
+
+  <section class="ed-section" aria-labelledby="hcio-facts">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -212,7 +229,7 @@ const crumb = hubCrumb("/lists/hospital-cio-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="hcio-second">
+  <section class="ed-section ed-tint" aria-labelledby="hcio-second">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -245,7 +262,7 @@ const crumb = hubCrumb("/lists/hospital-cio-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="hcio-count">
+  <section class="ed-section" aria-labelledby="hcio-count">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">STRAIGHT ANSWER</p>
@@ -258,7 +275,7 @@ const crumb = hubCrumb("/lists/hospital-cio-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="hcio-for">
+  <section class="ed-section ed-tint" aria-labelledby="hcio-for">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">WHO IT IS FOR</p>
@@ -272,7 +289,7 @@ const crumb = hubCrumb("/lists/hospital-cio-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="hcio-filters">
+  <section class="ed-section" aria-labelledby="hcio-filters">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -302,7 +319,7 @@ const crumb = hubCrumb("/lists/hospital-cio-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="hcio-built">
+  <section class="ed-section ed-tint" aria-labelledby="hcio-built">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">HOW IT IS BUILT</p>
@@ -319,7 +336,7 @@ const crumb = hubCrumb("/lists/hospital-cio-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" id="packages" aria-labelledby="hcio-pricing">
+  <section class="ed-section" id="packages" aria-labelledby="hcio-pricing">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -351,7 +368,7 @@ const crumb = hubCrumb("/lists/hospital-cio-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="hcio-prebuilt">
+  <section class="ed-section ed-tint" aria-labelledby="hcio-prebuilt">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -384,7 +401,7 @@ const crumb = hubCrumb("/lists/hospital-cio-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="hcio-buyers">
+  <section class="ed-section" aria-labelledby="hcio-buyers">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -420,7 +437,7 @@ const crumb = hubCrumb("/lists/hospital-cio-email-list");
     </div>
   </section>
 
-  <section class="ed-section" aria-labelledby="hcio-sources">
+  <section class="ed-section ed-tint" aria-labelledby="hcio-sources">
     <div class="ed-wrap ed-split">
       <div>
         <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
@@ -433,9 +450,9 @@ const crumb = hubCrumb("/lists/hospital-cio-email-list");
     </div>
   </section>
 
-  <FAQ tint title="Hospital CIO email list FAQ" items={faqs} />
+  <FAQ title="Hospital CIO email list FAQ" items={faqs} />
 
-  <section class="ed-section" aria-labelledby="hcio-close">
+  <section class="ed-section ed-tint" aria-labelledby="hcio-close">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>

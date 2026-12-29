@@ -9,30 +9,25 @@ import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["Can I combine allergists with dermatologists or pulmonologists?", "Yes. Name each specialty in the same brief. Every person has one row with the specialty in its own column, so you can send a different message to each group."],
+  [
+    "Can I combine allergists with dermatologists or pulmonologists?",
+    "Yes. Name each specialty in the same brief. Every person has one row with the specialty in its own column, so you can send a different message to each group.",
+  ],
+  [
+    "Are immunologists the same as allergists?",
+    "Mostly yes. One board certifies both fields together. Only 76 people in the national register name clinical and laboratory immunology as their field. They look at immune defects and not at hay fever.",
+  ],
+  [
+    "How many allergists are there in the US?",
+    "3,617 bill Medicare and 5,667 have an allergy code in the national register. The government model counts 5,410 full time positions for 2026. The numbers differ because many treat children or work part time.",
+  ],
   [
     "What is an allergists immunologists email list?",
     "An allergists immunologists email list is a file of allergists and immunologists, practice owners and administrators with names, exact titles, verified work emails and practice details. Drug, device and practice service companies use it for outreach. Clean Rows builds each list fresh to the roles and settings you choose.",
   ],
   [
-    "Can I get allergists only, without immunologists?",
-    "Yes. Most allergists are certified in both, so the title map covers both by default. Ask for clinical immunologists as a separate rule if you need them alone.",
-  ],
-  [
     "Do you include pediatric allergists?",
     "Yes, if you ask. Name pediatric allergy as a separate rule and each row keeps its own title.",
-  ],
-  [
-    "Does the list include patient data?",
-    "No. The list holds work contacts for physicians and practice staff only and never patient data.",
-  ],
-  [
-    "How much does an allergists immunologists email list cost?",
-    "10,000 allergist contacts cost $199 at Clean Rows, paid once. 50,000 contacts cost $799 and 100,000 or more get a custom quote. There are no seats or subscriptions.",
-  ],
-  [
-    "Can I get a free sample first?",
-    "Yes. Send the roles, settings and locations you want and we deliver a free sample within 24 hours. No card, no call and no signup.",
   ],
 ];
 
@@ -110,7 +105,7 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
       chips: ["Business emails only", "CSV or Google Sheet"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
@@ -134,7 +129,7 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
           <p class="ed-kicker">THE TITLE MAP</p>
           <h2 id="alg-titles">Which roles an allergists immunologists email list can cover</h2>
         </div>
-        <p>Allergists and immunologists work in private practices, hospital departments and larger groups. The person who buys changes with the setting. You choose the roles and we agree the title map before research starts.</p>
+        <p>An allergist sees the patient once and the shot nurse sees the same patient every week. Think about which of them works with your product.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="alg-titles-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Which roles an allergists immunologists email list can cover" aria-describedby="alg-titles-hint" tabindex="0">
@@ -150,14 +145,35 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
             <tr><th scope="row">Allergist, Allergist and Immunologist</th><td data-label="Who it usually is">Treats allergies, asthma and immune conditions</td><td data-label="Include when">You sell drugs, testing or immunotherapy products</td></tr>
             <tr><th scope="row">Pediatric Allergist</th><td data-label="Who it usually is">Treats allergies in children</td><td data-label="Include when">You sell pediatric allergy products</td></tr>
             <tr><th scope="row">Clinical Immunologist, Chief of Allergy and Immunology</th><td data-label="Who it usually is">Treats immune disorders or leads a hospital division</td><td data-label="Include when">You sell specialty drugs or to the division</td></tr>
-            <tr><th scope="row">Practice Owner, Managing Partner</th><td data-label="Who it usually is">Owns the practice or group</td><td data-label="Include when">You sell services or software to the practice</td></tr>
-            <tr><th scope="row">Practice Administrator, Office Manager</th><td data-label="Who it usually is">Runs scheduling, billing, ordering and staff</td><td data-label="Include when">You sell software, supplies or billing services</td></tr>
+            <tr><th scope="row">Practice Owner, Managing Partner</th><td data-label="Who it usually is">Owns the office and often mixes extracts there</td><td data-label="Include when">One signature is enough for you</td></tr>
+            <tr><th scope="row">Practice Administrator, Office Manager</th><td data-label="Who it usually is">Runs shot hours, stock and claims</td><td data-label="Include when">You sell stock, claims or booking tools</td></tr>
           </tbody>
         </table>
       </div>
       <p class="ed-note">Nurses and other clinical staff are left out unless you add them as a separate rule. For every specialty in one list see the <a class="ed-inline" href="/lists/physicians-email-list">physicians email list</a>.</p>
     </div>
   </section>
+
+  <TableSection
+    id="alg-official"
+    kicker={"OWNER OR EMPLOYEE"}
+    heading={"How many allergists still run a small practice?"}
+    intro={"Almost four in ten. That is a high share for a medical specialty and it makes allergy one of the last fields where the doctor also orders the supplies."}
+    columns={["Clinicians in the group", "Allergists", "How they buy"]}
+    rows={[["No group on record", "583", "The doctor orders alone"], ["2 to 9", "804", "Partners decide in one meeting"], ["10 to 49", "460", "The manager compares, a partner signs"], ["50 to 199", "435", "One contract for all offices"], ["200 to 999", "445", "Pharmacy and purchasing decide"], ["1,000 or more", "890", "University or health system, long process"]]}
+    close={["Source: [CMS, Doctors and Clinicians file, December 2026](https://data.cms.gov/provider-data/dataset/mj5m-pzi6), 3,617 allergists and immunologists. The last column is our reading. Allergists who treat only children are partly missing, because few children have Medicare.", "What to do with it: extracts, skin test kits and shot software belong to the first three rows, 1,847 doctors. Write to them by name. For biologic drugs take the last two rows as well and add the pharmacy lead."]}
+    tint
+  />
+
+  <TableSection
+    id="alg-shortage"
+    kicker={"SUPPLY AND NEED"}
+    heading={"Is there a shortage of allergists?"}
+    intro={"In the cities hardly. Outside of them there is one allergist where four are needed."}
+    columns={["Area", "Allergists 2026", "Needed 2026", "Allergists 2039", "Needed 2039"]}
+    rows={[["Metro areas", "5,270", "5,100", "5,240", "5,420"], ["Outside metro areas", "140", "590", "110", "560"], ["United States", "5,410", "5,690", "5,350", "5,980"]]}
+    close={["Source: [Health Resources and Services Administration, workforce projections 2026](https://data.hrsa.gov/topics/health-workforce/nchwa/workforce-projections), full time positions. The model assumes that the country as a whole was in balance in 2024. It is a forecast and not a count.", "For a seller this means two offers. Telehealth, home tests and shot programs in family practices fill the gap in small towns. In the cities allergists compete for patients and buy marketing."]}
+  />
 
   <section class="ed-section ed-tint" aria-labelledby="alg-settings">
     <div class="ed-wrap">
@@ -166,7 +182,7 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
           <p class="ed-kicker">BY PRACTICE SETTING</p>
           <h2 id="alg-settings">Allergist lists by practice setting</h2>
         </div>
-        <p>Name the settings you want in your brief.</p>
+        <p>A private office mixes its own extracts. A hospital division rarely does.</p>
       </div>
       <p class="ed-scroll-hint ed-hint-stack" id="alg-settings-hint">Scroll sideways to see every column.</p>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Allergist lists by practice setting" aria-describedby="alg-settings-hint" tabindex="0">
@@ -183,7 +199,7 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
             <tr><th scope="row">Allergy groups</th><td data-label="What it covers">Groups with several locations</td><td data-label="Brief note">Ask for administrators too</td></tr>
             <tr><th scope="row">Hospital allergy and immunology divisions</th><td data-label="What it covers">Allergists employed by hospitals</td><td data-label="Brief note">Ask for division chiefs</td></tr>
             <tr><th scope="row">Pediatric allergy practices</th><td data-label="What it covers">Practices that treat children only</td><td data-label="Brief note">Brief as a separate rule</td></tr>
-            <tr><th scope="row">Academic medical centers</th><td data-label="What it covers">Faculty allergists and fellowship leaders</td><td data-label="Brief note">Say whether to include training roles</td></tr>
+            <tr><th scope="row">Academic medical centers</th><td data-label="What it covers">Faculty allergists and fellowship leaders</td><td data-label="Brief note">Tell us if fellows in training count</td></tr>
           </tbody>
         </table>
       </div>
@@ -198,8 +214,8 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
         <h2 id="alg-count">How many allergist contacts can you get?</h2>
       </div>
       <div>
-        <p>There is no standard size, because we do not sell a fixed file. Each list is researched for your order, so the number of rows depends on the roles, settings and locations you set. Department chiefs and subspecialists return far fewer rows than allergists and immunologists in private practice. The count is known only after the build runs.</p>
-        <p>Every list is built fresh to your ICP.</p>
+        <p>Medicare has 3,617 allergists on file. California has 449, New York 312 and Texas 300. In Vermont there is one. The field is so small that a list by state makes sense only in the ten largest.</p>
+        <p>The national register has 5,667 people with an allergy code and 1,606 of them name allergy alone or allergy in children (<a class="ed-inline" href="https://download.cms.gov/nppes/NPI_Files.html">December 2026</a>).</p>
       </div>
     </div>
   </section>
@@ -224,7 +240,7 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
           <p class="ed-kicker">FILTERS YOU SET</p>
           <h2 id="alg-filters">Allergist filters you set</h2>
         </div>
-        <p><a class="ed-inline" href="/calculator">Estimate the size of your list</a> with our calculator, then send us the brief.</p>
+        <p>Group size is the filter that tells you who orders. The <a class="ed-inline" href="/calculator">calculator</a> shows what is left after it.</p>
       </div>
       <div class="ed-table-scroll ed-table-light" role="region" aria-label="Allergist filters you set" tabindex="0">
         <table class="ed-table ed-table-wrap ed-table-stack">
@@ -237,9 +253,9 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
           <tbody>
             <tr><th scope="row">Role</th><td data-label="What you can set">Allergist, subspecialist, department chief, owner or practice administrator</td></tr>
             <tr><th scope="row">Setting</th><td data-label="What you can set">private allergy practices, allergy groups, hospital allergy and immunology divisions, pediatric allergy practices or academic medical centers</td></tr>
-            <tr><th scope="row">Practice size</th><td data-label="What you can set">Number of physicians or employee band</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What you can set">The locations you want</td></tr>
-            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Your clients, current customers or any organizations to leave out</td></tr>
+            <tr><th scope="row">Practice size</th><td data-label="What you can set">One office, a group or a health system</td></tr>
+            <tr><th scope="row">Location</th><td data-label="What you can set">States or the region of your sales team</td></tr>
+            <tr><th scope="row">Exclusions</th><td data-label="What you can set">Practices that already use your extracts or tests</td></tr>
           </tbody>
         </table>
       </div>
@@ -249,14 +265,15 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
   <section class="ed-section ed-tint" aria-labelledby="alg-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">THE SAME IN EVERY ORDER</p>
-        <h2 id="alg-standard">What stays the same in every allergist list</h2>
+        <p class="ed-kicker">THE ROW</p>
+        <h2 id="alg-standard">What you get for each allergist</h2>
       </div>
       <div>
-        <p><strong>In each row:</strong> name, exact title, practice, hospital or group, verified work email and the company phone where one is listed. A mobile is added where one is found and it is marked. Patient data, license numbers and NPI numbers are not fields. See <a class="ed-inline" href="/whats-in-the-file">every field in the file</a>.</p>
-        <p><strong>How it is built:</strong> researched to your brief after you order. Every business email is verified and every list passes a final quality check against your brief before delivery. See <a class="ed-inline" href="/services/custom-lists">how we build a list</a>.</p>
-        <p><strong>Why not a prebuilt file:</strong> it follows the groups of the seller and not the allergy you sell for. See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
-        <p><strong>Data and removal:</strong> business contacts only, with no personal emails. We remove anyone who asks. See <a class="ed-inline" href="/data-sources">our data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
+        <p><strong>Person:</strong> name, title with the focus, work email and LinkedIn link where one exists. A mobile is added where found</p>
+        <p><strong>Place of work:</strong> practice, group or hospital with domain, phone, staff band and city. All fields are in the <a class="ed-inline" href="/whats-in-the-file">column guide</a></p>
+        <p><strong>Research:</strong> researched to your brief after you order. Every business email is verified before delivery. See <a class="ed-inline" href="/services/custom-lists">custom lists</a></p>
+        <p><strong>Ready files:</strong> they group allergy with asthma or with skin and you pay for doctors who never give a shot. Compare <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a></p>
+        <p><strong>Never included:</strong> patients, test results, license numbers and personal emails. See <a class="ed-inline" href="/data-sources">data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">the law on buying lists</a></p>
       </div>
     </div>
   </section>
@@ -268,7 +285,7 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
           <p class="ed-kicker">ONE TIME PACKAGES. NO SEAT FEES.</p>
           <h2 id="alg-pricing">Allergists immunologists email list pricing</h2>
         </div>
-        <p>10,000 allergist contacts cost $199, paid once, with no seats and no subscription. 50,000 contacts cost $799 and 100,000 or more get a custom quote. Every package has the same standard fields. If the list misses the agreed brief, we rebuild it free or refund you. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a> for full package details.</p>
+        <p>The whole field with managers and nurses fits into 10,000 contacts for $199, paid once. Doctors alone fit into 1,000 to 5,000 contacts and 1,000 are $25. 50,000 are $799 and more is quoted. A list that misses the agreed brief is rebuilt free or refunded. See the <a class="ed-inline" href="/pricing">B2B lead list pricing page</a>.</p>
       </div>
       <div class="ed-plan-cards" id="plan-options">
         {packageRows.map(([name, leads, price, rate, delivery]) => {
@@ -310,21 +327,21 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
             </tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Pharmaceutical companies</th><td data-label="How they use the list">Reach allergists and immunologists who prescribe.</td></tr>
-            <tr><th scope="row">Allergy testing and immunotherapy companies</th><td data-label="How they use the list">Reach practices that test and treat in house.</td></tr>
-            <tr><th scope="row">Practice software and billing companies</th><td data-label="How they use the list">Reach owners and administrators. See <a class="ed-inline" href="/for/saas">lead lists for SaaS sales teams</a>.</td></tr>
-            <tr><th scope="row">Clinical trial teams</th><td data-label="How they use the list">Reach allergists at large groups and academic centers.</td></tr>
-            <tr><th scope="row">Medical education providers</th><td data-label="How they use the list">Reach allergists about courses and meetings.</td></tr>
+            <tr><th scope="row">Makers of extracts and test kits</th><td data-label="How they use the list">Reach doctors who mix and test in the office.</td></tr>
+            <tr><th scope="row">Companies with biologic drugs</th><td data-label="How they use the list">Reach prescribers for asthma, eczema and hives.</td></tr>
+            <tr><th scope="row">Makers of epinephrine devices</th><td data-label="How they use the list">Reach doctors who treat food allergy.</td></tr>
+            <tr><th scope="row">Shot and injection software</th><td data-label="How they use the list">Reach the nurse who runs the shot room and the owner. See <a class="ed-inline" href="/for/saas">lists for SaaS</a>.</td></tr>
+            <tr><th scope="row">Lab companies</th><td data-label="How they use the list">Reach practices that send out blood tests.</td></tr>
           </tbody>
         </table>
       </div>
       <h3 class="ed-subhead">How to get replies from allergists and immunologists</h3>
       <ul class="ed-two-lists" role="list">
-        <li>Write early in the morning or late in the day, outside clinic hours.</li>
-        <li>Name one clinical or practice problem in the first line.</li>
-        <li>Lead with evidence, not claims.</li>
-        <li>Keep it short enough to read between patients.</li>
-        <li>Send one follow up at most.</li>
+        <li>Write in winter. Spring and fall are the busiest months.</li>
+        <li>Name the allergy: food, pollen, insects or drugs.</li>
+        <li>Say how long a visit takes with your test.</li>
+        <li>Add the nurse who runs the shot room.</li>
+        <li>Send one study and mark the page that matters.</li>
       </ul>
     </div>
   </section>
@@ -338,7 +355,7 @@ const crumb = hubCrumb("/lists/allergists-immunologists-email-list");
           <p class="ed-kicker">FREE SAMPLE. NO CARD. NO CALL.</p>
           <h2 id="alg-close">Get an allergist list sample built to your brief</h2>
         </div>
-        <p>Send the roles, settings and locations you want through the <a class="ed-inline" href="/free-sample">free sample form</a>. We deliver a free sample within 24 hours. No card, no call and no signup.</p>
+        <p>Send the allergy type, the practice size and the states through the <a class="ed-inline" href="/free-sample">free sample form</a>. You have the sample within 24 hours. No card, no call and no signup.</p>
       </div>
       <p class="ed-note">Selling to more specialists? See the <a class="ed-inline" href="/lists/physicians-email-list">physicians email list</a>. See the format first on the <a class="ed-inline" href="/samples">sample lists page</a>.</p>
     </div>

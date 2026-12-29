@@ -9,7 +9,18 @@ import TableSection from "../../components/editorial/TableSection.astro";
 import Contact from "../../components/Contact.astro";
 
 const faqs: [string, string][] = [
-  ["How many engineering firms are in Texas?", "Engineering services in Texas came from 4,553 firms with 5,772 offices in 2023. The state gained 112 offices in one year. Tell us the discipline you want, because civil and process engineers buy different things."],
+  [
+    "How many engineering firms are in Texas?",
+    "Engineering services in Texas came from 4,553 firms with 5,772 offices in 2023. The state gained 112 offices in one year. Tell us the discipline you want, because civil and process engineers buy different things.",
+  ],
+  [
+    "How many engineering firms are there in the United States?",
+    "45,746 firms with staff and 63,233 offices in 2023, says the Census. Together they employ 1,260,577 people. Another 87,884 engineers and small firms work without employees.",
+  ],
+  [
+    "Who approves a purchase at an engineering firm?",
+    "At a small firm the owner. At a larger one the project engineer asks, the department manager approves and procurement checks the contract. Name two levels in your brief if you sell to firms with 100 staff or more.",
+  ],
   [
     "Which engineers are on this list?",
     "Civil, structural, mechanical, electrical, chemical, process, industrial and environmental engineers, plus engineering managers. You choose the disciplines. Software engineers are kept on a separate list.",
@@ -25,10 +36,7 @@ const faqs: [string, string][] = [
   [
     "Can I filter by design software?",
     "No. We have no tech stack data. Filter by discipline, role and industry instead, then ask about software when they reply.",
-  ],
-  [
-    "How much does an engineering email list cost?",
-    "A list of 10,000 engineers costs $199 and one of 50,000 costs $799. Both are single payments with no user fees. Ask for a quote from 100,000.",
+
   ],
   [
     "Can I see one discipline before I buy?",
@@ -110,52 +118,13 @@ const crumb = hubCrumb("/lists/engineering-email-list");
       chips: ["Verified emails", "By discipline"],
     }}
     strip={[
-      { strong: "Every business email passes two verification tools", sub: "" },
+      { strong: "Every business email is verified before delivery", sub: "" },
       { strong: "A free rebuild or a refund if the list misses the agreed brief", sub: "" },
       { strong: "CSV or Google Sheet", sub: "" },
     ]}
   />
 
-  <section class="ed-section ed-tint" aria-labelledby="eng-fields">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">WHAT YOU GET</p>
-          <h2 id="eng-fields">What is in every engineering contact list</h2>
-        </div>
-        <p>Engineering titles are full of local shorthand, so we keep the wording and group rows by discipline during review. See the <a class="ed-inline" href="/whats-in-the-file">full field specification</a> for column formats.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="eng-fields-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="What is in every engineering contact list" aria-describedby="eng-fields-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Field</th>
-              <th scope="col">What it contains</th>
-              <th scope="col">Coverage notes</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">First name and last name</th><td data-label="What it contains">The name as the person writes it on their professional profile</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Exact job title</th><td data-label="What it contains">The title they use today, for example Senior Mechanical Design Engineer</td><td data-label="Coverage notes">Every row, checked against your title map</td></tr>
-            <tr><th scope="row">Company</th><td data-label="What it contains">Engineering firm, manufacturer or project owner name</td><td data-label="Coverage notes">Every row</td></tr>
-            <tr><th scope="row">Domain</th><td data-label="What it contains">The company website domain</td><td data-label="Coverage notes">Every row, useful for CRM matching</td></tr>
-            <tr><th scope="row">Verified business email</th><td data-label="What it contains">Work email checked with two verification tools</td><td data-label="Coverage notes">Every row. No personal emails</td></tr>
-            <tr><th scope="row">Mobile number</th><td data-label="What it contains">Direct mobile where one is found in public sources</td><td data-label="Coverage notes">Only where a public source lists one, marked per row</td></tr>
-            <tr><th scope="row">Company HQ phone</th><td data-label="What it contains">The main company number</td><td data-label="Coverage notes">A second route when no mobile is found</td></tr>
-            <tr><th scope="row">Personal LinkedIn URL</th><td data-label="What it contains">Link to the person’s own profile</td><td data-label="Coverage notes">Where found in public sources</td></tr>
-            <tr><th scope="row">Company LinkedIn URL</th><td data-label="What it contains">Link to the company page</td><td data-label="Coverage notes">Where found</td></tr>
-            <tr><th scope="row">Company size</th><td data-label="What it contains">Employee range</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Industry</th><td data-label="What it contains">The company’s industry</td><td data-label="Coverage notes">Every row, matched to your brief</td></tr>
-            <tr><th scope="row">Location</th><td data-label="What it contains">Location for each row</td><td data-label="Coverage notes">Every row, filtered to your brief</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Not included: license or stamp numbers, project drawings, personal emails and tech stack data. We cannot filter engineers by the design software they use.</p>
-    </div>
-  </section>
-
-  <section class="ed-section" aria-labelledby="eng-titles">
+  <section class="ed-section ed-tint" aria-labelledby="eng-titles">
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
@@ -187,6 +156,16 @@ const crumb = hubCrumb("/lists/engineering-email-list");
       <p class="ed-note">Looking for developers? They have their own page: the <a class="ed-inline" href="/lists/software-engineers-email-list">software engineers email list</a>.</p>
     </div>
   </section>
+
+  <TableSection
+    id="eng-official"
+    kicker={"FIRM SIZE"}
+    heading={"How large is a typical engineering firm?"}
+    intro={"Small. Six in ten have fewer than five people. The 729 largest firms run 12,603 of the 63,233 offices."}
+    columns={["Staff of the firm", "Firms", "Offices", "Who decides"]}
+    rows={[["No employees", "87,884", "Not counted", "The engineer alone"], ["1 to 4", "27,990", "28,020", "The owner"], ["5 to 9", "6,320", "6,380", "The owner"], ["20 to 99", "4,807", "6,619", "Partners and an office manager"], ["100 to 499", "1,268", "4,816", "Department managers"], ["500 or more", "729", "12,603", "Head office, IT and procurement"]]}
+    close={["Sources: [Census Bureau, Statistics of U.S. Businesses 2023](https://www.census.gov/data/tables/2023/econ/susb/2023-susb-annual.html) for firms with staff and [Census Bureau, businesses without employees 2023](https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2023/historical-datasets/) for the first row. The group from 10 to 19 staff has 4,632 firms. The last column is our reading.", "Engineering managers inside other companies are a second market. The [Bureau of Labor Statistics, May 2025](https://data.bls.gov/oesprofile/?year=2025&major_group=110000&occupation=119041&measure=01&areas=INDUSTRY,STATE,MSA) counts 220,260 architectural and engineering managers. Only 57,730 of them work at architecture and engineering firms. Michigan has 14,820, more than Ohio with 9,690.", "What to do with it: sell software by the seat to firms with 20 staff or more. For tools that one person buys the 27,990 smallest firms are the larger field."]}
+  />
 
   <section class="ed-section ed-tint" aria-labelledby="eng-discipline">
     <div class="ed-wrap">
@@ -311,20 +290,19 @@ const crumb = hubCrumb("/lists/engineering-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="eng-built">
+  <section class="ed-section" aria-labelledby="eng-standard">
     <div class="ed-wrap ed-split">
       <div>
-        <p class="ed-kicker">HOW IT IS BUILT</p>
-        <h2 id="eng-built">How each engineering email list is built</h2>
+        <p class="ed-kicker">THE ROW</p>
+        <h2 id="eng-standard">What you get for each engineer</h2>
       </div>
-      <ol class="ed-checklist">
-        <li><span>01</span><div><p>Brief: you send disciplines, roles, industries, employer types, locations and companies to leave out. A short form or an email to sales@cleanrowsdata.com is enough.</p></div></li>
-        <li><span>02</span><div><p>Research: we match titles to disciplines using professional profiles, firm websites and project pages.</p></div></li>
-        <li><span>03</span><div><p>Email verification: each business email passes two verification tools.</p></div></li>
-        <li><span>04</span><div><p>Deduplication: duplicate people and rows are removed.</p></div></li>
-        <li><span>05</span><div><p>Human review: a person removes sales engineers, trainees and software roles unless you asked for them.</p></div></li>
-        <li><span>06</span><div><p>Delivery: you get a CSV or Google Sheet file, ready for your CRM or sequencing tool.</p></div></li>
-      </ol>
+      <div>
+        <p><strong>Person:</strong> name, exact title with the discipline, work email and LinkedIn link where one exists. A mobile is added where found</p>
+        <p><strong>Place of work:</strong> firm, factory or project owner with website, phone, staff band and city. All fields are in the <a class="ed-inline" href="/whats-in-the-file">column guide</a></p>
+        <p><strong>Research:</strong> researched to your brief after you order. Every business email is verified before delivery. See <a class="ed-inline" href="/services/custom-lists">custom lists</a></p>
+        <p><strong>Ready files:</strong> they take anyone with engineer in the title, from sales engineers to sound engineers. Compare <a class="ed-inline" href="/compare/b2b-data-subscriptions">data subscription or pay per list</a></p>
+        <p><strong>Never included:</strong> license numbers, consumer data and personal emails. See <a class="ed-inline" href="/data-sources">data sources</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">the law on buying lists</a></p>
+      </div>
     </div>
   </section>
 
@@ -357,39 +335,7 @@ const crumb = hubCrumb("/lists/engineering-email-list");
           );
         })}
       </div>
-    </div>
-  </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="eng-prebuilt">
-    <div class="ed-wrap">
-      <div class="ed-section-head">
-        <div>
-          <p class="ed-kicker">TWO WAYS TO BUY</p>
-          <h2 id="eng-prebuilt">Prebuilt engineering database or a list built to your brief</h2>
-        </div>
-        <p>Files sold as engineers often include anyone with engineer in the title, from sales engineers to sound engineers.</p>
-      </div>
-      <p class="ed-scroll-hint ed-hint-stack" id="eng-prebuilt-hint">Scroll sideways to see every column.</p>
-      <div class="ed-table-scroll ed-table-light" role="region" aria-label="Prebuilt engineering database or a list built to your brief" aria-describedby="eng-prebuilt-hint" tabindex="0">
-        <table class="ed-table ed-table-wrap ed-table-stack">
-          <thead>
-            <tr>
-              <th scope="col">Question</th>
-              <th scope="col">Prebuilt list</th>
-              <th scope="col">Clean Rows list built to your ICP</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">When is the data gathered?</th><td data-label="Prebuilt list">Before you buy, on the seller’s own refresh schedule</td><td data-label="Clean Rows list built to your ICP">For your order, after you brief us</td></tr>
-            <tr><th scope="row">Who decides which titles count?</th><td data-label="Prebuilt list">The seller’s title rules</td><td data-label="Clean Rows list built to your ICP">You, agreed with us before research</td></tr>
-            <tr><th scope="row">How many contacts?</th><td data-label="Prebuilt list">A fixed total for the whole file</td><td data-label="Clean Rows list built to your ICP">Researched for your brief, so the number follows your filters</td></tr>
-            <tr><th scope="row">How do you filter?</th><td data-label="Prebuilt list">By the seller’s categories</td><td data-label="Clean Rows list built to your ICP">Discipline, role, industry, employer type, size and location</td></tr>
-            <tr><th scope="row">Is it reviewed by a person?</th><td data-label="Prebuilt list">Depends on the seller</td><td data-label="Clean Rows list built to your ICP">Yes, every list before delivery</td></tr>
-            <tr><th scope="row">How is it priced?</th><td data-label="Prebuilt list">Set by each seller</td><td data-label="Clean Rows list built to your ICP">$199 for 10,000 contacts, one time</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="ed-note">Engineers move with projects. When a plant is finished the team disperses, which is why a project engineer row ages faster than a plant manager row. Comparing with a seat based platform? See <a class="ed-inline" href="/compare/b2b-data-subscriptions">B2B data subscription or pay per list</a>.</p>
     </div>
   </section>
 
@@ -429,18 +375,6 @@ const crumb = hubCrumb("/lists/engineering-email-list");
     </div>
   </section>
 
-  <section class="ed-section ed-tint" aria-labelledby="eng-sources">
-    <div class="ed-wrap ed-split">
-      <div>
-        <p class="ed-kicker">SOURCES AND COMPLIANCE</p>
-        <h2 id="eng-sources">Data sources and compliance</h2>
-      </div>
-      <div>
-        <p>We use public B2B sources only: professional profiles, company websites, public directories and public filings. No license numbers, no consumer data and no personal emails. If someone asks to be removed, we remove them. Read <a class="ed-inline" href="/data-sources">where our B2B data comes from</a> and <a class="ed-inline" href="/gdpr">how we handle GDPR and data rights</a>.</p>
-        <p>Before you send, read our guides on <a class="ed-inline" href="/blog/how-to-verify-clean-b2b-email-list">how to verify and clean a B2B email list</a> and <a class="ed-inline" href="/blog/is-it-legal-to-buy-b2b-email-list">whether it is legal to buy a B2B email list</a>.</p>
-      </div>
-    </div>
-  </section>
 
   <FAQ title="Engineering email list FAQ" items={faqs} />
 
@@ -458,7 +392,7 @@ const crumb = hubCrumb("/lists/engineering-email-list");
   </section>
 
   <Related
-    tint
+
     items={[
       ["/lists/architects-email-list", "Architects", "Principals, project architects and specifiers at architecture firms."],
       ["/lists/software-engineers-email-list", "Software engineers", "Engineers and engineering managers by specialty."],
