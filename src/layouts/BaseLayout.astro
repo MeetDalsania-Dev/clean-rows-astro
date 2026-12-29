@@ -110,7 +110,7 @@ const graph = [
   {editorial && <link rel="stylesheet" href={asset('/editorial.css')}>}
   {Astro.url.pathname.startsWith('/b2b-data/') && <style is:inline set:html={readFileSync(join(process.cwd(), 'public', 'uk.astro.css'), 'utf-8')}></style>}
   
-  <!-- Google Analytics 4 with Consent Mode: no analytics cookies until the visitor accepts in the cookie banner. -->
+  <!-- Google Analytics 4 with Consent Mode. In the EEA, the UK, Switzerland and Quebec there are no analytics cookies until the visitor accepts. -->
   <script is:inline>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -136,14 +136,15 @@ const graph = [
     if (crInternalParam === '1' || (crOldFlag === '1' && crInternalParam !== '0')) document.cookie = 'cr_internal=1; Path=/; Max-Age=31536000; SameSite=Lax; Secure' + crDomain;
     else if (crInternalParam === '0') document.cookie = 'cr_internal=; Path=/; Max-Age=0; SameSite=Lax; Secure' + crDomain;
     var crInternal = /(?:^|;\s*)cr_internal=1/.test(document.cookie) ? '1' : null;
-    // Consent defaults by region: opt in for the EEA, UK and Switzerland, analytics on
+    // Consent defaults by region: opt in for the EEA, UK, Switzerland and Quebec, analytics on
     // elsewhere. Advertising storage is denied everywhere. A stored choice overrides both.
+    // The same places are listed in src/pages/api/region.ts, which picks the popup.
     gtag('consent', 'default', {
       ad_storage: 'denied',
       ad_user_data: 'denied',
       ad_personalization: 'denied',
       analytics_storage: 'denied',
-      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH','CA-QC']
     });
     gtag('consent', 'default', {
       ad_storage: 'denied',
@@ -152,6 +153,49 @@ const graph = [
       analytics_storage: 'granted'
     });
     if (crConsent === 'granted' || crConsent === 'denied') gtag('consent', 'update', { analytics_storage: crConsent });
+    // One place that knows if analytics is allowed: the visitor's own choice first, else the
+    // place they visit from. Clarity, the traffic source and the cookie popup all ask here.
+    window.crPrivacy = (function () {
+      var choice = crConsent === 'granted' || crConsent === 'denied' ? crConsent : null;
+      var ask = null, waiting = [], watching = [];
+      function allowed() { return choice ? choice === 'granted' : ask === false; }
+      function settle(value) {
+        ask = value;
+        try { sessionStorage.setItem('cr_ask', value ? '1' : '0'); } catch (e) {}
+        if (value && !choice) gtag('consent', 'update', { analytics_storage: 'denied' });
+        waiting.splice(0).forEach(function (f) { f(); });
+      }
+      var api = {
+        choice: function () { return choice; },
+        askFirst: function () { return ask !== false; },
+        allowed: allowed,
+        // Runs once the choice or the place is known.
+        ready: function (f) { if (choice || ask !== null) f(); else waiting.push(f); },
+        onChange: function (f) { watching.push(f); },
+        set: function (value) {
+          choice = value;
+          try { localStorage.setItem('cr_consent', value); } catch (e) {}
+          // Shared with app.cleanrowsdata.com, so the client portal does not ask again.
+          if (crDomain) document.cookie = 'cr_consent=' + value + crDomain + '; Path=/; Max-Age=31536000; SameSite=Lax; Secure';
+          gtag('consent', 'update', { analytics_storage: value });
+          waiting.splice(0).forEach(function (f) { f(); });
+          watching.forEach(function (f) { f(allowed()); });
+        }
+      };
+      if (!choice) {
+        var known = null;
+        try { known = sessionStorage.getItem('cr_ask'); } catch (e) {}
+        if (known === '1' || known === '0') settle(known === '1');
+        else {
+          var timer = setTimeout(function () { if (ask === null) settle(true); }, 4000);
+          fetch('/api/region').then(function (r) { return r.json(); }).then(function (r) { return r.ask !== false; }, function () { return true; }).then(function (value) {
+            clearTimeout(timer);
+            if (ask === null) settle(value);
+          });
+        }
+      }
+      return api;
+    })();
     gtag('js', new Date());
     gtag('config', 'G-HH1KL43KHB', crInternal === '1' ? { traffic_type: 'internal' } : {});
     
@@ -171,6 +215,12 @@ const graph = [
     ['scroll','mousemove','touchstart','keydown'].forEach(e => window.addEventListener(e, loadGA, {once: true, passive: true}));
   </script>
   {recording && <Clarity />}
+  {/* Vercel Web Analytics: page view counts without cookies. The team's own visits are left out. */}
+  {import.meta.env.PROD && <script is:inline>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    window.va('beforeSend', function (event) { return /(?:^|;\s*)cr_internal=1/.test(document.cookie) ? null : event; });
+  </script>}
+  {import.meta.env.PROD && <script is:inline defer src="/_vercel/insights/script.js"></script>}
   <link rel="alternate" type="application/rss+xml" title="Clean Rows blog" href="/rss.xml" />
   <slot name="head" />
 </head>
@@ -184,17 +234,34 @@ const graph = [
       if (a && a.pathname === location.pathname) document.documentElement.classList.add('cv-off');
     }, true);
   </script>
-  <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie preferences" hidden>
-    <p><strong>Can we use analytics cookies?</strong> <span class="cookie-more">They show us which pages help visitors. No advertising cookies.</span> See our <a href="/privacy#cookies">Privacy Policy</a>.</p>
+  {/* Cookie popup: site-ui.js shows one of these once crPrivacy (in the head) knows the place. */}
+  <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie preferences" hidden></div>
+  <template id="cookie-notice">
+    <p><strong>Your privacy matters to us</strong>We use cookies to see what works on our site and make it better. No advertising cookies. <a href="/privacy#cookies">Privacy Policy</a></p>
+    <div class="cookie-actions is-notice">
+      <button type="button" class="cookie-link" data-cookie-settings>Cookie settings</button>
+      <button type="button" class="button is-main" data-consent="granted">Accept</button>
+    </div>
+  </template>
+  <template id="cookie-ask">
+    <p><strong>Your privacy matters to us</strong>Can we use analytics cookies to see what works on our site and make it better? No advertising cookies. <a href="/privacy#cookies">Privacy Policy</a></p>
     <div class="cookie-actions">
       <button type="button" class="button" data-consent="denied">Reject</button>
       <button type="button" class="button" data-consent="granted">Accept</button>
     </div>
-  </div>
-  <script is:inline>
-    // Show the banner in the first paint when no choice is stored (site-ui.js handles the buttons).
-    (function () { var c = null; try { c = localStorage.getItem('cr_consent'); } catch (e) {} if (c !== 'granted' && c !== 'denied') document.getElementById('cookie-banner').hidden = false; })();
-  </script>
+  </template>
+  <template id="cookie-panel">
+    <p><strong>Cookie settings</strong>Choose what we can use. You can change this any time at the bottom of every page.</p>
+    <div class="cookie-option">
+      <p><b>Necessary cookies</b>Remember your choice and keep our request form and referral links working.</p>
+      <span class="cookie-always">Always on</span>
+    </div>
+    <label class="cookie-option">
+      <span><b>Analytics cookies</b>Show us which pages help visitors. Clicks and scrolling are recorded with form entries hidden. We also note which link brought you here.</span>
+      <input type="checkbox" role="switch" class="cookie-switch" aria-label="Analytics cookies">
+    </label>
+    <button type="button" class="button is-main cookie-save" data-cookie-save>Save my choice</button>
+  </template>
   <div id="reading-progress" aria-hidden="true"></div>
   
   <header class="header">

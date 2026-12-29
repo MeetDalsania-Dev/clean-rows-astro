@@ -6,25 +6,35 @@ const CLARITY_ID = 'z0a1bzdzgx';
 {CLARITY_ID && (
   <>
     <script is:inline define:vars={{ CLARITY_ID }}>
-      // Queue calls until the tag loads and pass the cookie banner choice: without consent,
-      // Clarity runs without cookies (site-ui.js sends the update when the visitor chooses).
+      // Queue calls until the tag loads. It loads only when analytics is allowed (crPrivacy in
+      // BaseLayout): after a yes in the EEA, UK, Switzerland and Quebec, elsewhere until the
+      // visitor turns analytics off.
       window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
-      var crClarityConsent = null;
-      try { crClarityConsent = localStorage.getItem('cr_consent'); } catch (e) {}
-      window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: crClarityConsent === 'granted' ? 'granted' : 'denied' });
 
-      // Loaded late, like GA4, so it stays out of the first paint.
-      var clarityLoaded = false;
+      var clarityLoaded = false, clarityStopped = false;
       function loadClarity() {
-        if (clarityLoaded) return;
+        if (clarityLoaded || !window.crPrivacy.allowed()) return;
         clarityLoaded = true;
+        // First in the queue, so it is read before any event.
+        (window.clarity.q = window.clarity.q || []).unshift(['consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' }]);
         var script = document.createElement('script');
         script.src = 'https://www.clarity.ms/tag/' + CLARITY_ID;
         script.async = true;
         document.head.appendChild(script);
       }
-      setTimeout(loadClarity, 4000);
-      ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(function (e) { window.addEventListener(e, loadClarity, { once: true, passive: true }); });
+      // Loaded late, like GA4, so it stays out of the first paint.
+      window.crPrivacy.ready(function () {
+        setTimeout(loadClarity, 4000);
+        ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(function (e) { window.addEventListener(e, loadClarity, { once: true, passive: true }); });
+      });
+      window.crPrivacy.onChange(function (allowed) {
+        if (allowed && !clarityLoaded) { loadClarity(); return; }
+        if (!clarityLoaded) return;
+        window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: allowed ? 'granted' : 'denied' });
+        // Clarity restarts without cookies after a no, so stop it as well.
+        if (!allowed) { clarityStopped = true; setTimeout(function () { if (clarityStopped) window.clarity('stop'); }, 1000); }
+        else if (clarityStopped) { clarityStopped = false; window.clarity('start'); }
+      });
     </script>
     {/* Clarity events: page tags, CTA clicks, lead form start and submit (queued until the tag loads). */}
     <script is:inline>

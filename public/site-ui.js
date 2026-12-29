@@ -105,31 +105,52 @@
   addEventListener('scroll',()=>{if(!framePending){framePending=true;requestAnimationFrame(onScroll);}},{passive:true});requestAnimationFrame(onScroll);
 })();
 
-// Cookie consent: analytics cookies stay off until the visitor accepts.
-// The choice is stored locally and can be changed from "Cookie settings".
+// Cookie popup and settings. crPrivacy (BaseLayout) holds the choice and knows the place:
+// where the law asks for a yes first the popup asks, elsewhere it is a notice.
 (() => {
   const banner = document.getElementById('cookie-banner');
-  if (!banner) return;
-  let saved = null;
-  try { saved = localStorage.getItem('cr_consent'); } catch {}
-  const show = () => { banner.hidden = false; };
-  if (saved !== 'granted' && saved !== 'denied') show();
-  banner.addEventListener('click', (event) => {
-    const button = event.target.closest('[data-consent]');
-    if (!button) return;
-    const choice = button.dataset.consent;
-    try { localStorage.setItem('cr_consent', choice); } catch {}
-    // Shared with app.cleanrowsdata.com, so the client portal does not ask again.
-    if (location.hostname.endsWith('cleanrowsdata.com')) document.cookie = `cr_consent=${choice}; Domain=.cleanrowsdata.com; Path=/; Max-Age=31536000; SameSite=Lax; Secure`;
-    if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: choice });
-    if (typeof window.clarity === 'function') window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: choice });
-    banner.hidden = true;
-  });
-  document.querySelectorAll('[data-cookie-settings]').forEach((button) => {
-    button.addEventListener('click', () => {
-      show();
-      banner.querySelector('[data-consent="granted"]').focus();
+  const privacy = window.crPrivacy;
+  if (!banner || !privacy) return;
+  let opener = null;
+  const show = (name) => {
+    banner.replaceChildren(document.getElementById(name).content.cloneNode(true));
+    banner.classList.toggle('is-panel', name === 'cookie-panel');
+    banner.hidden = false;
+  };
+  const ask = () => { if (privacy.choice()) banner.hidden = true; else show(privacy.askFirst() ? 'cookie-ask' : 'cookie-notice'); };
+  const forgetCookies = () => {
+    document.cookie.split(';').map((c) => c.split('=')[0].trim()).filter((n) => /^(_ga|_clck|_clsk)/.test(n)).forEach((n) => {
+      ['', '; Domain=.cleanrowsdata.com', `; Domain=${location.hostname}`].forEach((d) => { document.cookie = `${n}=; Path=/; Max-Age=0${d}`; });
     });
+  };
+  const choose = (value) => {
+    privacy.set(value);
+    if (value === 'denied') { forgetCookies(); setTimeout(forgetCookies, 1000); }
+    banner.hidden = true;
+    if (opener && document.contains(opener)) opener.focus({ preventScroll: true });
+    opener = null;
+  };
+  const openPanel = (from) => {
+    if (from && !banner.contains(from)) opener = from;
+    show('cookie-panel');
+    const toggle = banner.querySelector('.cookie-switch');
+    toggle.checked = privacy.allowed();
+    toggle.focus({ preventScroll: true });
+  };
+  document.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-cookie-settings], #cookie-banner [data-consent], #cookie-banner [data-cookie-save]');
+    if (!button) return;
+    if (button.hasAttribute('data-cookie-settings')) privacy.ready(() => openPanel(button));
+    else if (button.dataset.consent) choose(button.dataset.consent);
+    else choose(banner.querySelector('.cookie-switch').checked ? 'granted' : 'denied');
   });
+  banner.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || !banner.classList.contains('is-panel')) return;
+    ask();
+    const target = opener || banner.querySelector('[data-cookie-settings]');
+    if (target) target.focus({ preventScroll: true });
+    opener = null;
+  });
+  if (!privacy.choice()) privacy.ready(() => { if (banner.hidden) ask(); });
 })();
 
