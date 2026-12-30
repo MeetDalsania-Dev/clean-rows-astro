@@ -4,7 +4,7 @@
 "Community Health Center, Incorporated",635 Main St,Middletown,CT,06457,(860) 347 6971,www.chc1.com,181,170,5,151,2,FQHC,012080
 ARcare,117 S 2nd St,Augusta,AR,72006,(870) 347 2534,www.arcare.net,128,126,2,13,5,FQHC,060940
 AltaMed Health Services Corporation,2040 Camfield Ave,Commerce,CA,90040,(888) 499 9303,www.altamed.org,125,80,9,39,2,FQHC,093110
-"Sunset Park Health Council, Inc.",150 55th St,Brooklyn,NY,11220,(718) 630 7095,www.lmcmc.com,101,80,0,69,2,FQHC,0218870
+"Sunset Park Health Council, Inc.",150 55th St,Brooklyn,NY,11220,(718) 630 7095,nyulangone.org,101,80,0,69,2,FQHC,0218870
 "Blue Ridge Community Health Services, Inc.",2579 Chimney Rock Rd,Hendersonville,NC,28792,(828) 692 4289,www.brchs.com,92,46,2,45,1,FQHC,040940
 Sea Mar Community Health Centers,1040 S Henderson St,Seattle,WA,98108,(206) 763 5277,www.seamar.org,84,79,2,5,2,FQHC,101020
 "Community Care of West Virginia, Inc.",78 Queens Alley Rd,Rock Cave,WV,26234,(304) 924 6262,www.ccwv.org,81,55,1,55,1,FQHC,034210
@@ -13,9 +13,9 @@ Access Health Louisiana,2900 Indiana Ave,Kenner,LA,70065,(504) 575 3700,www.acce
 "Sun River Health, Inc.",1037 Main St,Peekskill,NY,10566,(631) 416 5482,www.sunriver.org,78,67,5,9,1,FQHC,021510
 Butler County Community Health Consortium,300 High St,Hamilton,OH,45011,(937) 535 5060,www.myprimaryhealthsolutions.org,77,16,1,65,1,FQHC,0534830
 Jessie Trice Community Health System Inc,5607 NW 27th Ave,Miami,FL,33142,(305) 637 6400,www.jtchs.org,76,11,2,63,2,FQHC,040330
-"Lakes Community Health Center, Inc the",7665 US Highway 2,Iron River,WI,54847,(715) 372 5001,www.northlakesclinic.org,76,45,0,55,2,FQHC,0537600
+"Lakes Community Health Center, Inc the",7665 US Highway 2,Iron River,WI,54847,(715) 372 5001,nlccwi.org,76,45,0,55,2,FQHC,0537600
 "Compass Health, Inc",1800 Community,Clinton,MO,64735,(660) 890 8195,compasshealthnetwork.org,74,68,6,1,1,FQHC,07E01084
-Presbyterian Medical Services,1422 Paseo DE Peralta,Santa Fe,NM,87501,(505) 986 9633,www.pms-inc.org,72,48,0,26,2,FQHC,063450
+Presbyterian Medical Services,1422 Paseo DE Peralta,Santa Fe,NM,87501,(505) 986 9633,www.pmsnm.org,72,48,0,26,2,FQHC,063450
 "Primary Care Providers for A Healthy Feliciana, Inc.",11990 Jackson St,Clinton,LA,70722,(225) 683 5292,www.rkmcare.org,71,8,0,61,2,FQHC,0618980
 "Mountain Area Health Education Center, Inc.",121 Hendersonville Rd,Asheville,NC,28803,(828) 652 7711,mahec.net,70,12,0,58,1,FQHC look alike,04E01452
 Legacy Community Health Services Inc,1415 California St,Houston,TX,77006,(713) 830 3000,www.legacycommunityhealth.org,69,29,0,40,2,FQHC,0625340
@@ -942,7 +942,7 @@ St. Hope Foundation,"6200 Savoy Dr, Ste 540",Houston,TX,77036,(832) 431 5162,www
 Start Corporation,420 Magnolia St,Houma,LA,70360,(985) 333 2020,www.startcorp.org/chc,6,5,1,0,1,FQHC,06E01206
 "The Clinic, Inc.",3834 S Western Ave,Los Angeles,CA,90062,(323) 730 1920,www.tohelpeveryone.org,6,5,1,2,1,FQHC,092440
 The West Oakland Health Council,700 Adeline St,Oakland,CA,94607,(510) 835 9610,,6,6,0,0,1,FQHC,090540
-Todos Para la Salud,4420 N 1st St Ste 123,Fresno,CA,93726,(559) 231 5366,www.todosclinic.com,6,5,1,0,1,FQHC look alike,09E01360
+Todos Para la Salud,4420 N 1st St Ste 123,Fresno,CA,93726,(559) 231 5366,,6,5,1,0,1,FQHC look alike,09E01360
 "Tri-County Family Medicine Program, Inc.",10869 State Route 36,Dansville,NY,14437,(585) 468 2528,www.tcfmedicine.org,6,6,0,0,1,FQHC look alike,02E01238
 Tri-State Community Health Center,130 W High St,Hancock,MD,21750,(301) 678 5187,www.tschc.com,6,5,1,0,3,FQHC,031600
 "Union Community Health Center, Inc.",260 E 188th St,Bronx,NY,10458,(718) 220 2020,www.uchcbronx.org,6,4,2,0,2,FQHC,02E01143
@@ -992,7 +992,7 @@ Equity Health,229 7th St,San Francisco,CA,94103,(415) 503 6000,www.equityhealth.
 Family Christian Health Center,31 W 155th St,Harvey,IL,60426,(708) 596 5177,www.familychristianhealthcenter.org,5,4,1,0,1,FQHC,059300
 Family Health Center Clark COU,"1319 Duncan Ave, Suite 2",Jeffersonville,IN,47130,(812) 283 2308,www.fhcenters.org,5,4,1,0,1,FQHC,0537610
 "Family Health Center of Southern Oklahoma, Inc.",610 E 24th St,Tishomingo,OK,73460,(580) 371 2343,www.fhcso.org,5,5,0,0,1,FQHC,0614360
-FirstMed Health and Wellness Center,"4730 S Fort Apache Rd, Suite 180",Las Vegas,NV,89147,(702) 731 0909,www.firstmednv.org,5,5,0,0,1,FQHC,09E00231
+FirstMed Health and Wellness Center,"4730 S Fort Apache Rd, Suite 180",Las Vegas,NV,89147,(702) 731 0909,,5,5,0,0,1,FQHC,09E00231
 Florida Department of Health,"4052 Bald Cypress Way, #BIN",Tallahassee,FL,32399,(850) 892 8015,www.doh.state.fl.us/chdwalton,5,3,2,0,1,FQHC,04E00465
 "Foothills Community Health Care, Inc.",110 Liberty Dr,Clemson,SC,29631,(864) 224 0822,www.myfchc.org,5,4,1,0,1,FQHC,04E00503
 Frederiksted Health Care Inc,516 Strand St,Frederiksted,VI,00840,(340) 772 0260,fhc-inc.net,5,4,1,0,1,FQHC,025320
@@ -1132,7 +1132,7 @@ Hot Springs Health Program Inc,590 Medical Park Dr,Marshall,NC,28753,(828) 649 3
 "Hunter Health Clinic, Inc.",527 N Grove St,Wichita,KS,67214,(316) 262 2415,www.hunterhealth.org,4,4,0,0,1,FQHC,070150
 Infant Welfare Society of Chicago,3600 W Fullerton Ave,Chicago,IL,60647,(773) 782 2800,www.infantwelfare.org,4,4,0,0,1,FQHC,05E01413
 "Institute for Population Health, Inc.",19830 James Couzens Fwy,Detroit,MI,48235,,www.ipophealth.org,4,3,1,1,1,FQHC,05E01257
-"Kedren Community Health Center, Inc.",4211 Avalon Blvd,Los Angeles,CA,90011,(323) 432 5122,www.kedrenmentalhealth.com,4,3,1,0,2,FQHC,09E00280
+"Kedren Community Health Center, Inc.",4211 Avalon Blvd,Los Angeles,CA,90011,(323) 432 5122,,4,3,1,0,2,FQHC,09E00280
 "Kentucky Mountain Health Alliance, Inc.","279 E Main St, Suite 300",Hazard,KY,41701,(606) 487 9505,,4,3,1,0,1,FQHC,0450640
 Kiamichi Family Medical Center Inc,6026 Battiest Pickens Rd,Broken Bow,OK,74728,(580) 447 2910,www.kiamichimed.org,4,4,0,0,1,FQHC,0611930
 Ko'Olauloa Health Center,56-119 Pualalea St,Kahuku,HI,96731,(808) 293 9231,www.koolauloachc.org,4,3,1,1,1,FQHC,0925370
@@ -1289,7 +1289,7 @@ Panhandle Counseling and Health Center Inc,1309 N East St,Guymon,OK,73942,(580) 
 "Pennyroyal Healthcare Services, Inc",402 N Jefferson St,Princeton,KY,42445,(270) 632 6741,www.communitymedicalclinic.org,3,3,0,0,1,FQHC,04E01090
 Peoples Community Clinic,2909 N Interstate 35,Austin,TX,78722,(512) 478 4939,www.austinpcc.org,3,3,0,1,1,FQHC,06E00497
 Plaquemines Parish Hospital Service District Number One,27136 Highway 23,Port Sulphur,LA,70083,(504) 564 3344,www.plaqueminesmedicalcenter.com,3,1,2,0,1,FQHC,06E01370
-Precision Health Center,709 N Hill St Ste 18,Los Angeles,CA,90012,(213) 687 0888,precisionhealthnetwork.com,3,3,0,0,1,FQHC look alike,09E01460
+Precision Health Center,709 N Hill St Ste 18,Los Angeles,CA,90012,(213) 687 0888,,3,3,0,0,1,FQHC look alike,09E01460
 "Progressive Community Health Centers, Inc",3522 W Lisbon Ave,Milwaukee,WI,53208,(414) 935 8000,www.progressivechc.org,3,3,0,0,1,FQHC,0511020
 Project Hope,"519 West St, #525",Camden,NJ,08103,(856) 968 2320,,3,3,0,1,1,FQHC,02E00053
 PryMed Medical Care Inc.,13 Carr 149,Ciales,PR,00638,(787) 871 0601,,3,2,1,0,1,FQHC,021250
@@ -1352,7 +1352,7 @@ Clay-Battelle Health Services Association,5861 Mason Dixon Hwy,Blacksville,WV,26
 Columbia River Health,450 Tatone St,Boardman,OR,97818,(541) 481 7212,,2,2,0,0,1,FQHC,107200
 Common Ground Health Clinic,441 Wall Blvd,Gretna,LA,70056,(504) 361 9800,,2,2,0,0,1,FQHC,06E01048
 Community Action Partnership of Western Nebraska,3350 10th St,Gering,NE,69341,(308) 432 8124,www.capwn.org,2,2,0,0,1,FQHC,073080
-"Community Health Center of the Black Hills, Inc.",350 Pine St,Rapid City,SD,57701,(605) 721 8939,www.chcbh.com,2,2,0,0,1,FQHC,081890
+"Community Health Center of the Black Hills, Inc.",350 Pine St,Rapid City,SD,57701,(605) 721 8939,,2,2,0,0,1,FQHC,081890
 Community Health Foundation of Puerto Rico Inc,C17 Calle Marginal,Bayamon,PR,00957,,www.chfpr.org,2,2,0,0,1,FQHC,02E01268
 Community Health Initiatives Inc.,1419 Mermaid Ave,Brooklyn,NY,11224,(718) 210 3110,www.chihealthcenter.com,2,2,0,0,1,FQHC,02E01157
 "Community Health Services, Incorporated",500 Albany Ave,Hartford,CT,06120,(860) 249 9625,www.chshartford.org,2,2,0,0,1,FQHC,011260
@@ -1404,7 +1404,7 @@ Lutheran Social Services of Central Ohio,"1105 Schrock Rd, Suite 100",Columbus,O
 MQVN Community Development Corporation,13085 Chef Menteur Hwy,New Orleans,LA,70129,(504) 255 8665,www.noelachc.org,2,2,0,0,1,FQHC,06E01066
 Mattapan Community Health Center Inc,1575 Blue Hill Ave,Mattapan,MA,02126,(617) 296 0061,www.mattapanchc.org,2,1,0,1,1,FQHC,012010
 Mazzoni Center,1348 Bainbridge St,Philadelphia,PA,19147,(215) 563 0652,mazzonicenter.org,2,2,0,0,1,FQHC look alike,03E01482
-Metropolitan Family Health Network Inc,935 Garfield Ave,Jersey City,NJ,07304,(201) 478 5802,www.metrofhn.com,2,2,0,0,1,FQHC,0217710
+Metropolitan Family Health Network Inc,935 Garfield Ave,Jersey City,NJ,07304,(201) 478 5802,,2,2,0,0,1,FQHC,0217710
 "Milwaukee Health Services, Inc.",2555 N Dr Martin Luther King Jr Dr,Milwaukee,WI,53212,(414) 760 3900,www.mhsi.org,2,2,0,0,1,FQHC,052090
 "Mora Valley Community Health Services, Inc",3 Mora Valley Clinic Rd,Mora,NM,87732,(877) 271 2201,www.mvchs.org,2,2,0,1,1,FQHC,060300
 Native American Community Clinic,1213 E Franklin Ave,Minneapolis,MN,55404,(612) 872 8086,www.nacc-healthcare.org,2,2,0,0,1,FQHC,0530890

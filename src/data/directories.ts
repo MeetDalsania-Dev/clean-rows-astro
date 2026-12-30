@@ -593,7 +593,7 @@ export const directories: Directory[] = [
     about: [
       ["What counts as a health center here", `An organization with at least one active site in the HRSA file: ${k.fqhc} with FQHC status and ${k.look} look alikes. We grouped the sites by the organization number of HRSA.`],
       ["Why we list organizations and not sites", "The head office signs contracts for all sites. A list of 18,000 sites would send you to school nurses and mobile vans. The number of sites is in its own column."],
-      ["Where phone and website come from", `HRSA stores them for each site. We took the phone of the head office address where there is one and the website most sites use. ${k.web} rows have a website.`],
+      ["Where phone and website come from", `HRSA stores them for each site. We took the phone of the head office address where there is one and the website most sites use. ${k.web} rows have a website. Where an old web address belongs to somebody else today, the field is blank.`],
       ["What is left out", "Private clinics, rural health clinics and free clinics without FQHC status are in other registers."],
     ],
     use: [

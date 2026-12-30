@@ -139,6 +139,9 @@ def zip5(z):
     return (d.zfill(5) if len(d) <= 5 else d.zfill(9))[:5]
 
 
+WEBSITES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "websites.json"), encoding="utf-8")) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "websites.json")) else {}
+
+
 def web(u):
     u = (u or "").strip().lower()
     u = re.sub(r"^https?:/*", "", u)
@@ -146,6 +149,8 @@ def web(u):
     host = u.split("/")[0]
     if re.search(r"/(index|default|home)?[^/]*\.(aspx?|html?|php|cfm|jsp)$", u):
         u = host
+    u = WEBSITES.get(u, u)  # moved, expired or taken over by somebody else
+    host = u.split("/")[0]
     return u if re.fullmatch(r"[a-z0-9][a-z0-9.\-]*\.[a-z]{2,}(:\d+)?", host) and "@" not in u else ""
 
 

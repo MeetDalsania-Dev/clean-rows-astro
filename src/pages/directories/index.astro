@@ -101,7 +101,7 @@ const listSchema = {
                 <td>{d.total}</td>
                 <td><a class="ed-inline" href={d.source.url} rel="noopener">{d.source.name}</a></td>
                 <td>{d.source.date}</td>
-                <td><a class="ed-inline" href={`${fileBase(d)}.xlsx`} download aria-label={`${d.name}, Excel`}>Excel</a> &nbsp; <a class="ed-inline" href={`${fileBase(d)}.csv`} download aria-label={`${d.name}, CSV`}>CSV</a></td>
+                <td><a class="ed-inline dir-file" href={`${fileBase(d)}.xlsx`} download aria-label={`${d.name}, Excel`}>Excel</a> <a class="ed-inline dir-file" href={`${fileBase(d)}.csv`} download aria-label={`${d.name}, CSV`}>CSV</a></td>
               </tr>
             ))}
           </tbody>
@@ -156,3 +156,8 @@ const listSchema = {
   ]} />
   <Contact sampleOnly team="Other" heading="Test us with" emphasis="a free sample." closing="Costs you nothing." />
 </Layout>
+<style>
+  /* Large enough to tap on a phone. */
+  td:has(.dir-file) { white-space: nowrap; }
+  .dir-file { display: inline-block; min-width: 28px; padding: 5px 0; margin-right: 12px; }
+</style>

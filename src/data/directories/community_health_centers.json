@@ -71,7 +71,7 @@
    "Brooklyn",
    "NY",
    "101",
-   "www.lmcmc.com",
+   "nyulangone.org",
    "(718) 630 7095"
   ],
   [
@@ -143,7 +143,7 @@
    "Iron River",
    "WI",
    "76",
-   "www.northlakesclinic.org",
+   "nlccwi.org",
    "(715) 372 5001"
   ],
   [
@@ -159,7 +159,7 @@
    "Santa Fe",
    "NM",
    "72",
-   "www.pms-inc.org",
+   "www.pmsnm.org",
    "(505) 986 9633"
   ],
   [
@@ -944,12 +944,12 @@
    "Gastonia",
    "279"
   ],
-  "web": "1,446",
+  "web": "1,440",
   "phone": "1,524",
   "multi": "220"
  },
  "bytes": {
-  "csv": 201441,
-  "xlsx": 169488
+  "csv": 201308,
+  "xlsx": 169416
  }
 }

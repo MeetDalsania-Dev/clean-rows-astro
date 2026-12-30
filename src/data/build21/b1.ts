@@ -270,7 +270,7 @@ const overrides: Record<string, Override> = {
           ]
         ],
         "close": [
-          "Source: [USDA 2022 Census of Agriculture highlights](https://data-origin.nass.usda.gov/Publications/Highlights/2024/Census22_HL_FarmsFarmland.pdf), opened on 28 December 2026. USDA counts every place that sold or would normally sell $1,000 of farm products, so many hobby farms are included. The last column is our reading.",
+          "Source: USDA, Farms and Farmland (ACH22 3) from the [2022 Census of Agriculture](https://www.nass.usda.gov/Publications/AgCensus/2022/), opened on 28 December 2026. USDA counts every place that sold or would normally sell $1,000 of farm products, so many hobby farms are included. The last column is our reading.",
           "People: [BLS farmers, ranchers and other agricultural managers](https://www.bls.gov/ooh/management/farmers-ranchers-and-other-agricultural-managers.htm) counted 788,700 jobs in 2025 and 67 percent were self employed. BLS counts people, USDA counts farms, so the two totals differ.",
           "What to do with it: for equipment, inputs and finance, brief farms from 1,000 acres up and add cooperatives in the same states. For services to small farms, write through the cooperatives and ag retailers they buy from."
         ]
