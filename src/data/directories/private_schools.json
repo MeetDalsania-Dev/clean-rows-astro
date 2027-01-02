@@ -1,0 +1,1014 @@
+{
+ "slug": "private_schools",
+ "total": 21728,
+ "columns": [
+  "School",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "County",
+  "Phone",
+  "Grades",
+  "Students",
+  "Teachers",
+  "Religion",
+  "Type",
+  "NCES school ID"
+ ],
+ "show": [
+  0,
+  2,
+  3,
+  8,
+  10,
+  6
+ ],
+ "top": [
+  [
+   "UTA of Kiryas Joel, Kahan",
+   "Monroe",
+   "NY",
+   "9,214",
+   "Jewish",
+   "(845) 783 5800"
+  ],
+  [
+   "Career Online High School",
+   "Pompano Beach",
+   "FL",
+   "6,353",
+   "Not religious",
+   "(877) 221 5151"
+  ],
+  [
+   "Sheri Torah V'Yoel Moshe",
+   "Monroe",
+   "NY",
+   "5,075",
+   "Jewish",
+   "(845) 782 8800"
+  ],
+  [
+   "Ahavath Israel Viznitz",
+   "Bedford Hills",
+   "NY",
+   "4,730",
+   "Jewish",
+   "(845) 731 3700"
+  ],
+  [
+   "Punahou School",
+   "Honolulu",
+   "HI",
+   "3,700",
+   "Not religious",
+   "(808) 943 3669"
+  ],
+  [
+   "American Heritage- Broward Campus",
+   "Plantation",
+   "FL",
+   "2,977",
+   "Not religious",
+   "(954) 472 0022"
+  ],
+  [
+   "Kellenberg Memorial High School",
+   "Uniondale",
+   "NY",
+   "2,692",
+   "Roman Catholic",
+   "(516) 292 0200"
+  ],
+  [
+   "Woodward Academy",
+   "College Park",
+   "GA",
+   "2,627",
+   "Not religious",
+   "(404) 765 4001"
+  ],
+  [
+   "Seton Catholic Schools",
+   "Saint Francis",
+   "WI",
+   "2,624",
+   "Roman Catholic",
+   "(414) 831 8401"
+  ],
+  [
+   "Talmud Torah Meorhachaim Viznitz",
+   "Monsey",
+   "NY",
+   "2,602",
+   "Jewish",
+   "(845) 304 4022"
+  ],
+  [
+   "Individual Education Plan Academy, Inc",
+   "Kissimmee",
+   "FL",
+   "2,570",
+   "Other religion",
+   "(662) 688 7798"
+  ],
+  [
+   "Beth Rachel School for Girls",
+   "Brooklyn",
+   "NY",
+   "2,509",
+   "Jewish",
+   "(718) 963 9260"
+  ],
+  [
+   "St Francis Prep",
+   "Fresh Meadows",
+   "NY",
+   "2,480",
+   "Roman Catholic",
+   "(718) 423 8810"
+  ],
+  [
+   "St Anthony's High School",
+   "Huntington Station",
+   "NY",
+   "2,435",
+   "Roman Catholic",
+   "(631) 271 2020"
+  ],
+  [
+   "Fairmont Private School",
+   "Anaheim",
+   "CA",
+   "2,391",
+   "Not religious",
+   "(714) 234 2781"
+  ],
+  [
+   "Ignite Christian Academy",
+   "Rock Rapids",
+   "IA",
+   "2,257",
+   "Christian, no denomination",
+   "(800) 682 7396"
+  ],
+  [
+   "Sioux Falls Catholic School",
+   "Sioux Falls",
+   "SD",
+   "2,231",
+   "Roman Catholic",
+   "(603) 575 3338"
+  ],
+  [
+   "Iolani School",
+   "Honolulu",
+   "HI",
+   "2,203",
+   "Episcopal",
+   "(808) 949 5355"
+  ],
+  [
+   "Forsyth Country Day School",
+   "Lewisville",
+   "NC",
+   "2,150",
+   "Not religious",
+   "(336) 945 3151"
+  ],
+  [
+   "Faith Lutheran Middle School & High School",
+   "Las Vegas",
+   "NV",
+   "2,142",
+   "Lutheran, Missouri Synod",
+   "(702) 804 4444"
+  ],
+  [
+   "Gulliver Preparatory School Inc",
+   "Pinecrest",
+   "FL",
+   "2,139",
+   "Not religious",
+   "(305) 666 7937"
+  ],
+  [
+   "Yeshiva Ahavath Isreal Bnos Visnitzs",
+   "Monsey",
+   "NY",
+   "2,123",
+   "Jewish",
+   "(845) 304 4022"
+  ],
+  [
+   "Tova Bais",
+   "Lakewood",
+   "NJ",
+   "2,122",
+   "Not religious",
+   "(732) 905 9590"
+  ],
+  [
+   "Cornerstone Christian Schools",
+   "San Antonio",
+   "TX",
+   "2,098",
+   "Christian, no denomination",
+   "(210) 979 9203"
+  ],
+  [
+   "St Thomas Aquinas High School",
+   "Fort Lauderdale",
+   "FL",
+   "2,094",
+   "Roman Catholic",
+   "(954) 581 0700"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "253",
+   "46,991",
+   "30",
+   "163",
+   "60"
+  ],
+  [
+   "Alaska",
+   "23",
+   "2,315",
+   "5",
+   "12",
+   "6"
+  ],
+  [
+   "Arizona",
+   "297",
+   "51,339",
+   "57",
+   "122",
+   "118"
+  ],
+  [
+   "Arkansas",
+   "117",
+   "19,208",
+   "23",
+   "70",
+   "24"
+  ],
+  [
+   "California",
+   "2,217",
+   "398,794",
+   "524",
+   "688",
+   "1,005"
+  ],
+  [
+   "Colorado",
+   "261",
+   "35,559",
+   "47",
+   "110",
+   "104"
+  ],
+  [
+   "Connecticut",
+   "230",
+   "37,989",
+   "71",
+   "36",
+   "123"
+  ],
+  [
+   "Delaware",
+   "70",
+   "10,703",
+   "14",
+   "39",
+   "17"
+  ],
+  [
+   "District of Columbia",
+   "48",
+   "15,067",
+   "17",
+   "10",
+   "21"
+  ],
+  [
+   "Florida",
+   "1,891",
+   "355,157",
+   "189",
+   "936",
+   "766"
+  ],
+  [
+   "Georgia",
+   "587",
+   "115,325",
+   "34",
+   "355",
+   "198"
+  ],
+  [
+   "Hawaii",
+   "99",
+   "24,008",
+   "20",
+   "44",
+   "35"
+  ],
+  [
+   "Idaho",
+   "113",
+   "16,168",
+   "17",
+   "56",
+   "40"
+  ],
+  [
+   "Illinois",
+   "947",
+   "150,687",
+   "349",
+   "303",
+   "295"
+  ],
+  [
+   "Indiana",
+   "585",
+   "95,774",
+   "163",
+   "350",
+   "72"
+  ],
+  [
+   "Iowa",
+   "180",
+   "39,982",
+   "94",
+   "64",
+   "22"
+  ],
+  [
+   "Kansas",
+   "161",
+   "30,312",
+   "83",
+   "57",
+   "21"
+  ],
+  [
+   "Kentucky",
+   "259",
+   "52,172",
+   "105",
+   "107",
+   "47"
+  ],
+  [
+   "Louisiana",
+   "274",
+   "83,518",
+   "129",
+   "97",
+   "48"
+  ],
+  [
+   "Maine",
+   "102",
+   "10,681",
+   "9",
+   "21",
+   "72"
+  ],
+  [
+   "Maryland",
+   "522",
+   "98,372",
+   "123",
+   "203",
+   "196"
+  ],
+  [
+   "Massachusetts",
+   "494",
+   "82,761",
+   "133",
+   "82",
+   "279"
+  ],
+  [
+   "Michigan",
+   "544",
+   "95,028",
+   "178",
+   "294",
+   "72"
+  ],
+  [
+   "Minnesota",
+   "395",
+   "63,636",
+   "155",
+   "180",
+   "60"
+  ],
+  [
+   "Mississippi",
+   "166",
+   "35,236",
+   "22",
+   "119",
+   "25"
+  ],
+  [
+   "Missouri",
+   "480",
+   "77,642",
+   "193",
+   "200",
+   "87"
+  ],
+  [
+   "Montana",
+   "105",
+   "9,174",
+   "22",
+   "46",
+   "37"
+  ],
+  [
+   "Nebraska",
+   "172",
+   "31,611",
+   "97",
+   "63",
+   "12"
+  ],
+  [
+   "Nevada",
+   "90",
+   "17,788",
+   "10",
+   "44",
+   "36"
+  ],
+  [
+   "New Hampshire",
+   "127",
+   "11,817",
+   "24",
+   "28",
+   "75"
+  ],
+  [
+   "New Jersey",
+   "772",
+   "130,368",
+   "168",
+   "265",
+   "339"
+  ],
+  [
+   "New Mexico",
+   "118",
+   "13,343",
+   "23",
+   "54",
+   "41"
+  ],
+  [
+   "New York",
+   "1,216",
+   "274,774",
+   "333",
+   "509",
+   "374"
+  ],
+  [
+   "North Carolina",
+   "576",
+   "115,447",
+   "45",
+   "332",
+   "199"
+  ],
+  [
+   "North Dakota",
+   "48",
+   "9,824",
+   "25",
+   "17",
+   "6"
+  ],
+  [
+   "Ohio",
+   "973",
+   "150,930",
+   "312",
+   "502",
+   "159"
+  ],
+  [
+   "Oklahoma",
+   "139",
+   "28,062",
+   "29",
+   "85",
+   "25"
+  ],
+  [
+   "Oregon",
+   "282",
+   "40,528",
+   "56",
+   "112",
+   "114"
+  ],
+  [
+   "Pennsylvania",
+   "1,524",
+   "176,543",
+   "329",
+   "763",
+   "432"
+  ],
+  [
+   "Rhode Island",
+   "87",
+   "14,282",
+   "35",
+   "10",
+   "42"
+  ],
+  [
+   "South Carolina",
+   "287",
+   "48,744",
+   "30",
+   "184",
+   "73"
+  ],
+  [
+   "South Dakota",
+   "66",
+   "11,867",
+   "24",
+   "29",
+   "13"
+  ],
+  [
+   "Tennessee",
+   "362",
+   "67,170",
+   "32",
+   "225",
+   "105"
+  ],
+  [
+   "Texas",
+   "1,265",
+   "202,161",
+   "207",
+   "600",
+   "458"
+  ],
+  [
+   "Utah",
+   "133",
+   "12,361",
+   "15",
+   "23",
+   "95"
+  ],
+  [
+   "Vermont",
+   "88",
+   "5,788",
+   "12",
+   "11",
+   "65"
+  ],
+  [
+   "Virginia",
+   "638",
+   "89,627",
+   "74",
+   "266",
+   "298"
+  ],
+  [
+   "Washington",
+   "497",
+   "73,028",
+   "89",
+   "186",
+   "222"
+  ],
+  [
+   "West Virginia",
+   "98",
+   "8,974",
+   "21",
+   "64",
+   "13"
+  ],
+  [
+   "Wisconsin",
+   "721",
+   "117,255",
+   "248",
+   "399",
+   "74"
+  ],
+  [
+   "Wyoming",
+   "29",
+   "1,513",
+   "6",
+   "12",
+   "11"
+  ],
+  [
+   "Total",
+   "21,728",
+   "3,707,403",
+   "5,050",
+   "9,547",
+   "7,131"
+  ]
+ ],
+ "facts": {
+  "total": "21,728",
+  "students": "3,707,403",
+  "studentsM": "3.7 million",
+  "s": [
+   [
+    "California",
+    "2,217"
+   ],
+   [
+    "Florida",
+    "1,891"
+   ],
+   [
+    "Pennsylvania",
+    "1,524"
+   ],
+   [
+    "Texas",
+    "1,265"
+   ],
+   [
+    "New York",
+    "1,216"
+   ]
+  ],
+  "relig": "14,597",
+  "religS": "67 percent",
+  "cath": "5,050",
+  "cathS": "23 percent",
+  "cathSt": "37 percent",
+  "non": "7,131",
+  "middle": "89",
+  "under50": "7,826",
+  "under50S": "36 percent",
+  "over1000": "342",
+  "over500": "1,511",
+  "home": "115",
+  "hs": "715",
+  "out": "782",
+  "answered": "22,510",
+  "private": "886",
+  "named": "22",
+  "both": "70",
+  "ratio50": "117",
+  "phone": "20,714",
+  "mont": "1,917",
+  "sped": "1,580",
+  "early": "1,579",
+  "regular": "15,232",
+  "boys": "599",
+  "girls": "471",
+  "amish": "885",
+  "jewish": "809",
+  "jewishMid": "131",
+  "amishMid": "26",
+  "official": "30,553",
+  "officialStudents": "5,096,365"
+ },
+ "bytes": {
+  "csv": 3213352,
+  "xlsx": 2010082
+ },
+ "extra": [
+  [
+   "Not religious",
+   "7,131",
+   "33 percent",
+   "788,729",
+   "42",
+   "7.1"
+  ],
+  [
+   "Roman Catholic",
+   "5,050",
+   "23 percent",
+   "1,374,808",
+   "204",
+   "12.3"
+  ],
+  [
+   "Christian, no denomination",
+   "3,036",
+   "14 percent",
+   "613,864",
+   "117",
+   "10.7"
+  ],
+  [
+   "Baptist",
+   "1,090",
+   "5 percent",
+   "165,278",
+   "82",
+   "10.5"
+  ],
+  [
+   "Amish",
+   "885",
+   "4 percent",
+   "24,737",
+   "26",
+   "15.3"
+  ],
+  [
+   "Jewish",
+   "809",
+   "4 percent",
+   "211,410",
+   "131",
+   "8.8"
+  ],
+  [
+   "Lutheran, Missouri Synod",
+   "753",
+   "3 percent",
+   "105,313",
+   "101",
+   "12.3"
+  ],
+  [
+   "Seventh Day Adventist",
+   "538",
+   "2 percent",
+   "38,243",
+   "42",
+   "11.9"
+  ],
+  [
+   "Lutheran, Wisconsin Synod",
+   "300",
+   "1 percent",
+   "34,812",
+   "80",
+   "13.1"
+  ],
+  [
+   "Episcopal",
+   "284",
+   "1 percent",
+   "83,876",
+   "174",
+   "7.9"
+  ],
+  [
+   "Mennonite",
+   "260",
+   "1 percent",
+   "17,185",
+   "37",
+   "9.6"
+  ],
+  [
+   "Islamic",
+   "259",
+   "1 percent",
+   "52,332",
+   "147",
+   "9.2"
+  ]
+ ]
+}

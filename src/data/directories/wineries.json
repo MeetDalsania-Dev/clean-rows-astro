@@ -1,0 +1,1062 @@
+{
+ "slug": "wineries",
+ "total": 16556,
+ "columns": [
+  "Winery",
+  "Company",
+  "City",
+  "State",
+  "ZIP",
+  "County",
+  "Other permits",
+  "TTB permit number"
+ ],
+ "show": [
+  0,
+  1,
+  2,
+  3,
+  5,
+  6
+ ],
+ "top": [
+  [
+   "49th State Brewing",
+   "Alaska Pacifc Beverage Company LLC",
+   "Anchorage",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "61 Degrees North Winery",
+   "Csmasm LLC",
+   "Anchorage",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Bell's Vineyard and Winery LLC",
+   "Bell's Vineyard and Winery LLC",
+   "Anchorage",
+   "AK",
+   "Anchorage",
+   "None"
+  ],
+  [
+   "Cirque Cider Company",
+   "Onsite Brewing Company, LLC",
+   "Anchorage",
+   "AK",
+   "Municipality of Anchorage",
+   "None"
+  ],
+  [
+   "Double Shovel Cider Company, LLC",
+   "Double Shovel Cider Company, LLC",
+   "Anchorage",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Hive Mind Meadery LLC",
+   "Hive Mind Meadery LLC",
+   "Anchorage",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "King Street Brewing Company",
+   "King Street Brewing LLC",
+   "Anchorage",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Ravens Ring Brewing Company",
+   "Ravens Ring, LLC",
+   "Anchorage",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Two Seasons Meadery",
+   "Two Seasons Mead, LLC",
+   "Anchorage",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Zip Kombucha",
+   "Zip Kombucha LLC",
+   "Anchorage",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Beard Brother's Meadery LLC",
+   "Beard Brother's Meadery LLC",
+   "Fairbanks",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Black Spruce Fruit Project",
+   "Black Spruce Brewing Company, LLC",
+   "Fairbanks",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Lat 65 Ciderhouse",
+   "Latitude 65 Brewing Company, LLC",
+   "Fairbanks",
+   "AK",
+   "Fnsb",
+   "None"
+  ],
+  [
+   "Three Northmen",
+   "Beard Brothers Handiworks LLC",
+   "Haines",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Bear Creek Winery, LLC",
+   "Bear Creek Winery, LLC",
+   "Homer",
+   "AK",
+   "Kenai Peninsula",
+   "None"
+  ],
+  [
+   "Odin Mead",
+   "Odin, Inc.",
+   "Homer",
+   "AK",
+   "Kenai Peninsula Borough",
+   "None"
+  ],
+  [
+   "Ring of Fire Meadery",
+   "Alaska Meads LLC",
+   "Homer",
+   "AK",
+   "Kenai Peninsula",
+   "None"
+  ],
+  [
+   "Sweetgale Wines",
+   "Sweetgale Wines, LLC",
+   "Homer",
+   "AK",
+   "Kenai Peninsula Borough",
+   "None"
+  ],
+  [
+   "Devil's Club Brewing LLC",
+   "Devil's Club Brewing LLC",
+   "Juneau",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Alaska legends",
+   "Alaska Legends LLC",
+   "Ketchikan",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Legends of Alaska Lumberjack cove",
+   "Triton LLC",
+   "Ketchikan",
+   "AK",
+   "",
+   "Spirits producer"
+  ],
+  [
+   "Double Shovel Cider Kodiak",
+   "Double Shovel Cider Company, LLC",
+   "Kodiak",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Friends by the Ocean",
+   "Friends by the Ocean, LLC",
+   "Kodiak",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Swamp Donkey Beverage Company",
+   "The Rustic Peony, LLC",
+   "Ninilchik",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Harbor Mountain Brewing Company",
+   "Harbor Mountain Brewing Company LLC",
+   "Sitka",
+   "AK",
+   "",
+   "Spirits producer"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "74",
+   "49",
+   "15",
+   "7",
+   "Huntsville (9)"
+  ],
+  [
+   "Alaska",
+   "30",
+   "13",
+   "3",
+   "0",
+   "Anchorage (10)"
+  ],
+  [
+   "Arizona",
+   "168",
+   "53",
+   "17",
+   "22",
+   "Willcox (21)"
+  ],
+  [
+   "Arkansas",
+   "43",
+   "27",
+   "3",
+   "4",
+   "Altus (5)"
+  ],
+  [
+   "California",
+   "5,554",
+   "437",
+   "275",
+   "1,663",
+   "Napa (747)"
+  ],
+  [
+   "Colorado",
+   "264",
+   "90",
+   "6",
+   "28",
+   "Palisade (31)"
+  ],
+  [
+   "Connecticut",
+   "112",
+   "73",
+   "5",
+   "3",
+   "Wallingford (6)"
+  ],
+  [
+   "Delaware",
+   "14",
+   "10",
+   "2",
+   "2",
+   "Wilmington (4)"
+  ],
+  [
+   "District of Columbia",
+   "11",
+   "2",
+   "2",
+   "2",
+   "Washington (10)"
+  ],
+  [
+   "Florida",
+   "210",
+   "127",
+   "35",
+   "19",
+   "Miami (9)"
+  ],
+  [
+   "Georgia",
+   "212",
+   "113",
+   "38",
+   "32",
+   "Atlanta (21)"
+  ],
+  [
+   "Hawaii",
+   "23",
+   "18",
+   "6",
+   "3",
+   "Honolulu (3)"
+  ],
+  [
+   "Idaho",
+   "121",
+   "45",
+   "5",
+   "11",
+   "Caldwell (22)"
+  ],
+  [
+   "Illinois",
+   "191",
+   "139",
+   "11",
+   "11",
+   "Chicago (20)"
+  ],
+  [
+   "Indiana",
+   "164",
+   "117",
+   "13",
+   "4",
+   "Indianapolis (11)"
+  ],
+  [
+   "Iowa",
+   "156",
+   "118",
+   "11",
+   "5",
+   "Dubuque (5)"
+  ],
+  [
+   "Kansas",
+   "79",
+   "59",
+   "5",
+   "6",
+   "Lawrence (5)"
+  ],
+  [
+   "Kentucky",
+   "137",
+   "86",
+   "12",
+   "7",
+   "Lexington (11)"
+  ],
+  [
+   "Louisiana",
+   "21",
+   "17",
+   "3",
+   "5",
+   "New Orleans (4)"
+  ],
+  [
+   "Maine",
+   "74",
+   "61",
+   "10",
+   "5",
+   "Portland (7)"
+  ],
+  [
+   "Maryland",
+   "210",
+   "102",
+   "23",
+   "18",
+   "Baltimore (16)"
+  ],
+  [
+   "Massachusetts",
+   "174",
+   "120",
+   "41",
+   "22",
+   "Boston (19)"
+  ],
+  [
+   "Michigan",
+   "737",
+   "293",
+   "244",
+   "30",
+   "Traverse City (42)"
+  ],
+  [
+   "Minnesota",
+   "153",
+   "114",
+   "17",
+   "4",
+   "Minneapolis (10)"
+  ],
+  [
+   "Mississippi",
+   "13",
+   "12",
+   "0",
+   "1",
+   "Natchez (2)"
+  ],
+  [
+   "Missouri",
+   "343",
+   "171",
+   "37",
+   "88",
+   "St. Louis (24)"
+  ],
+  [
+   "Montana",
+   "44",
+   "24",
+   "1",
+   "1",
+   "Bozeman (7)"
+  ],
+  [
+   "Nebraska",
+   "40",
+   "35",
+   "1",
+   "1",
+   "Lincoln (4)"
+  ],
+  [
+   "Nevada",
+   "18",
+   "11",
+   "1",
+   "1",
+   "Pahrump (4)"
+  ],
+  [
+   "New Hampshire",
+   "74",
+   "58",
+   "3",
+   "2",
+   "Concord (4)"
+  ],
+  [
+   "New Jersey",
+   "100",
+   "78",
+   "5",
+   "7",
+   "Cape May (4)"
+  ],
+  [
+   "New Mexico",
+   "127",
+   "55",
+   "14",
+   "30",
+   "Albuquerque (29)"
+  ],
+  [
+   "New York",
+   "794",
+   "339",
+   "70",
+   "81",
+   "Mattituck (37)"
+  ],
+  [
+   "North Carolina",
+   "288",
+   "152",
+   "29",
+   "56",
+   "Asheville (12)"
+  ],
+  [
+   "North Dakota",
+   "25",
+   "19",
+   "1",
+   "2",
+   "Fargo (4)"
+  ],
+  [
+   "Ohio",
+   "529",
+   "294",
+   "47",
+   "21",
+   "Cincinnati (27)"
+  ],
+  [
+   "Oklahoma",
+   "109",
+   "68",
+   "0",
+   "1",
+   "Tulsa (8)"
+  ],
+  [
+   "Oregon",
+   "940",
+   "134",
+   "40",
+   "294",
+   "Newberg (96)"
+  ],
+  [
+   "Pennsylvania",
+   "582",
+   "343",
+   "35",
+   "24",
+   "Philadelphia (24)"
+  ],
+  [
+   "Rhode Island",
+   "33",
+   "24",
+   "2",
+   "3",
+   "Chepachet (3)"
+  ],
+  [
+   "South Carolina",
+   "59",
+   "42",
+   "7",
+   "4",
+   "Greenville (4)"
+  ],
+  [
+   "South Dakota",
+   "40",
+   "27",
+   "4",
+   "1",
+   "Rapid City (4)"
+  ],
+  [
+   "Tennessee",
+   "122",
+   "68",
+   "8",
+   "8",
+   "Nashville (14)"
+  ],
+  [
+   "Texas",
+   "965",
+   "348",
+   "75",
+   "115",
+   "Houston (58)"
+  ],
+  [
+   "Utah",
+   "37",
+   "26",
+   "4",
+   "2",
+   "Salt Lake City (5)"
+  ],
+  [
+   "Vermont",
+   "98",
+   "73",
+   "16",
+   "5",
+   "Milton (4)"
+  ],
+  [
+   "Virginia",
+   "631",
+   "249",
+   "29",
+   "31",
+   "Charlottesville (32)"
+  ],
+  [
+   "Washington",
+   "1,310",
+   "208",
+   "53",
+   "85",
+   "Walla Walla (221)"
+  ],
+  [
+   "West Virginia",
+   "41",
+   "32",
+   "4",
+   "0",
+   "Spencer (4)"
+  ],
+  [
+   "Wisconsin",
+   "243",
+   "149",
+   "48",
+   "18",
+   "Milwaukee (10)"
+  ],
+  [
+   "Wyoming",
+   "19",
+   "14",
+   "0",
+   "4",
+   "Cheyenne (4)"
+  ],
+  [
+   "Total",
+   "16,556",
+   "5,336",
+   "1,336",
+   "2,799",
+   "Napa, California (747)"
+  ]
+ ],
+ "facts": {
+  "total": "16,556",
+  "raw": "18,156",
+  "out": "1,600",
+  "companies": "15,028",
+  "s": [
+   [
+    "California",
+    "5,554"
+   ],
+   [
+    "Washington",
+    "1,310"
+   ],
+   [
+    "Texas",
+    "965"
+   ],
+   [
+    "Oregon",
+    "940"
+   ],
+   [
+    "New York",
+    "794"
+   ],
+   [
+    "Michigan",
+    "737"
+   ]
+  ],
+  "topS": "34 percent",
+  "top3S": "47 percent",
+  "few": [
+   [
+    "Mississippi",
+    "13"
+   ],
+   [
+    "Delaware",
+    "14"
+   ],
+   [
+    "Nevada",
+    "18"
+   ]
+  ],
+  "o1": "1,336",
+  "o1S": "8 percent",
+  "o2": "2,799",
+  "o2S": "17 percent",
+  "alone": "12,768",
+  "aloneS": "77 percent",
+  "brew": "1,102",
+  "cider": "794",
+  "mead": "499",
+  "cities": [
+   [
+    "Napa",
+    "California",
+    "747"
+   ],
+   [
+    "Paso Robles",
+    "California",
+    "394"
+   ],
+   [
+    "St. Helena",
+    "California",
+    "329"
+   ],
+   [
+    "Healdsburg",
+    "California",
+    "284"
+   ],
+   [
+    "Santa Rosa",
+    "California",
+    "225"
+   ]
+  ],
+  "places": "5,336",
+  "multi": "1,128",
+  "over10": "5",
+  "store": "11"
+ },
+ "bytes": {
+  "csv": 1504890,
+  "xlsx": 870011
+ },
+ "extra": [
+  [
+   "Napa",
+   "California",
+   "747",
+   "13 percent",
+   "301",
+   "23"
+  ],
+  [
+   "Paso Robles",
+   "California",
+   "394",
+   "7 percent",
+   "75",
+   "21"
+  ],
+  [
+   "St. Helena",
+   "California",
+   "329",
+   "6 percent",
+   "134",
+   "13"
+  ],
+  [
+   "Healdsburg",
+   "California",
+   "284",
+   "5 percent",
+   "98",
+   "19"
+  ],
+  [
+   "Santa Rosa",
+   "California",
+   "225",
+   "4 percent",
+   "84",
+   "6"
+  ],
+  [
+   "Walla Walla",
+   "Washington",
+   "221",
+   "17 percent",
+   "14",
+   "4"
+  ],
+  [
+   "Sonoma",
+   "California",
+   "217",
+   "4 percent",
+   "82",
+   "8"
+  ],
+  [
+   "Calistoga",
+   "California",
+   "156",
+   "3 percent",
+   "49",
+   "4"
+  ],
+  [
+   "Woodinville",
+   "Washington",
+   "148",
+   "11 percent",
+   "10",
+   "6"
+  ],
+  [
+   "Buellton",
+   "California",
+   "119",
+   "2 percent",
+   "32",
+   "0"
+  ],
+  [
+   "Sebastopol",
+   "California",
+   "108",
+   "2 percent",
+   "40",
+   "5"
+  ],
+  [
+   "Lompoc",
+   "California",
+   "104",
+   "2 percent",
+   "28",
+   "1"
+  ],
+  [
+   "Lodi",
+   "California",
+   "99",
+   "2 percent",
+   "35",
+   "6"
+  ],
+  [
+   "Temecula",
+   "California",
+   "99",
+   "2 percent",
+   "7",
+   "3"
+  ],
+  [
+   "Newberg",
+   "Oregon",
+   "96",
+   "10 percent",
+   "36",
+   "4"
+  ]
+ ]
+}

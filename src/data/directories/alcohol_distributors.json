@@ -1,0 +1,1115 @@
+{
+ "slug": "alcohol_distributors",
+ "total": 35867,
+ "columns": [
+  "Distributor",
+  "Company",
+  "City",
+  "State",
+  "ZIP",
+  "County",
+  "Other permits",
+  "Kind by name",
+  "TTB permit number"
+ ],
+ "show": [
+  0,
+  1,
+  2,
+  3,
+  7,
+  6
+ ],
+ "top": [
+  [
+   "Alaska Team Imports",
+   "Alaska Team Imports",
+   "Anchorage",
+   "AK",
+   "Importer or trader",
+   "None"
+  ],
+  [
+   "Anzilotti's Tuscan Market & Distributorship",
+   "Anzilotti's Tuscan Market, Inc.",
+   "Anchorage",
+   "AK",
+   "Distributor",
+   "None"
+  ],
+  [
+   "Avalanche Spirits",
+   "Bill's Distributing, Inc.",
+   "Anchorage",
+   "AK",
+   "Distributor",
+   "None"
+  ],
+  [
+   "Co-HO Imports AK",
+   "GFA Corporation",
+   "Anchorage",
+   "AK",
+   "Importer or trader",
+   "None"
+  ],
+  [
+   "Columbia Distributing",
+   "Coho Distributing LLC",
+   "Anchorage",
+   "AK",
+   "Distributor",
+   "None"
+  ],
+  [
+   "Costco Wholesale #10",
+   "Costco Wholesale Corporation",
+   "Anchorage",
+   "AK",
+   "Store, bar or restaurant",
+   "None"
+  ],
+  [
+   "Costco Wholesale #1661",
+   "Costco Wholesale Corporation",
+   "Anchorage",
+   "AK",
+   "Store, bar or restaurant",
+   "None"
+  ],
+  [
+   "Costco Wholesale #63",
+   "Costco Wholesale Corporation",
+   "Anchorage",
+   "AK",
+   "Store, bar or restaurant",
+   "None"
+  ],
+  [
+   "Costco Wholesale 10",
+   "Costco Wholesale Corporation",
+   "Anchorage",
+   "AK",
+   "Store, bar or restaurant",
+   "None"
+  ],
+  [
+   "Costco Wholesale 63",
+   "Costco Wholesale Corporation",
+   "Anchorage",
+   "AK",
+   "Store, bar or restaurant",
+   "None"
+  ],
+  [
+   "Croft Vineyards",
+   "Croft Vineyards, LLC",
+   "Anchorage",
+   "AK",
+   "Producer or wine brand",
+   "None"
+  ],
+  [
+   "Glacier Spirits Inc.",
+   "Glacier Spirits Inc.",
+   "Anchorage",
+   "AK",
+   "Not clear from the name",
+   "None"
+  ],
+  [
+   "Howard Bellew Imports",
+   "Howard Bellew Imports LLC",
+   "Anchorage",
+   "AK",
+   "Importer or trader",
+   "None"
+  ],
+  [
+   "Jade Mountain Spirits LLC",
+   "Jade Mountain Spirits LLC",
+   "Anchorage",
+   "AK",
+   "Not clear from the name",
+   "None"
+  ],
+  [
+   "K & L Distributors",
+   "K & L Distributors, Inc.",
+   "Anchorage",
+   "AK",
+   "Distributor",
+   "None"
+  ],
+  [
+   "K&L Distributors AK",
+   "SFR X Holdings, LLC",
+   "Anchorage",
+   "AK",
+   "Distributor",
+   "None"
+  ],
+  [
+   "K&L Distributors Alaska",
+   "White Mountain Beverage LLC",
+   "Anchorage",
+   "AK",
+   "Distributor",
+   "None"
+  ],
+  [
+   "KPQ Wines",
+   "KPQ Wines LLC",
+   "Anchorage",
+   "AK",
+   "Producer or wine brand",
+   "None"
+  ],
+  [
+   "Odom COA Licensing LLC",
+   "Odom COA Licensing LLC",
+   "Anchorage",
+   "AK",
+   "Not clear from the name",
+   "None"
+  ],
+  [
+   "Open Wine Distributors",
+   "49th State Imports & Distribution LLC",
+   "Anchorage",
+   "AK",
+   "Distributor",
+   "None"
+  ],
+  [
+   "Paragon Distributing LLC",
+   "Paragon Distributing LLC",
+   "Anchorage",
+   "AK",
+   "Distributor",
+   "None"
+  ],
+  [
+   "Polaris Distributor",
+   "Koala Inc",
+   "Anchorage",
+   "AK",
+   "Distributor",
+   "None"
+  ],
+  [
+   "Republic National Distributing Company of Alaska",
+   "K & L Beverage Company, LLC",
+   "Anchorage",
+   "AK",
+   "Distributor",
+   "None"
+  ],
+  [
+   "RNDC Alaska, LLC",
+   "RNDC Alaska, LLC",
+   "Anchorage",
+   "AK",
+   "Not clear from the name",
+   "None"
+  ],
+  [
+   "Roger Rom Wine Imports LLC",
+   "Roger Rom Wine Imports LLC",
+   "Anchorage",
+   "AK",
+   "Importer or trader",
+   "None"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "140",
+   "31",
+   "10",
+   "4",
+   "26",
+   "Birmingham (22)"
+  ],
+  [
+   "Alaska",
+   "70",
+   "28",
+   "5",
+   "11",
+   "7",
+   "Anchorage (35)"
+  ],
+  [
+   "Arizona",
+   "390",
+   "65",
+   "36",
+   "8",
+   "66",
+   "Phoenix (106)"
+  ],
+  [
+   "Arkansas",
+   "250",
+   "36",
+   "4",
+   "123",
+   "13",
+   "Little Rock (30)"
+  ],
+  [
+   "California",
+   "7,875",
+   "444",
+   "590",
+   "191",
+   "2,897",
+   "Napa (651)"
+  ],
+  [
+   "Colorado",
+   "768",
+   "138",
+   "80",
+   "22",
+   "153",
+   "Denver (256)"
+  ],
+  [
+   "Connecticut",
+   "428",
+   "43",
+   "56",
+   "8",
+   "65",
+   "Stamford (56)"
+  ],
+  [
+   "Delaware",
+   "178",
+   "18",
+   "20",
+   "2",
+   "16",
+   "Wilmington (69)"
+  ],
+  [
+   "District of Columbia",
+   "159",
+   "12",
+   "22",
+   "9",
+   "19",
+   "Washington (156)"
+  ],
+  [
+   "Florida",
+   "2,685",
+   "297",
+   "375",
+   "96",
+   "206",
+   "Miami (557)"
+  ],
+  [
+   "Georgia",
+   "672",
+   "110",
+   "52",
+   "16",
+   "104",
+   "Atlanta (163)"
+  ],
+  [
+   "Hawaii",
+   "129",
+   "30",
+   "4",
+   "8",
+   "14",
+   "Honolulu (55)"
+  ],
+  [
+   "Idaho",
+   "168",
+   "45",
+   "11",
+   "2",
+   "32",
+   "Boise (47)"
+  ],
+  [
+   "Illinois",
+   "1,127",
+   "198",
+   "137",
+   "38",
+   "109",
+   "Chicago (357)"
+  ],
+  [
+   "Indiana",
+   "256",
+   "65",
+   "13",
+   "12",
+   "24",
+   "Indianapolis (82)"
+  ],
+  [
+   "Iowa",
+   "899",
+   "52",
+   "5",
+   "623",
+   "36",
+   "Des Moines (45)"
+  ],
+  [
+   "Kansas",
+   "740",
+   "46",
+   "12",
+   "453",
+   "34",
+   "Wichita (85)"
+  ],
+  [
+   "Kentucky",
+   "422",
+   "85",
+   "9",
+   "11",
+   "87",
+   "Louisville (142)"
+  ],
+  [
+   "Louisiana",
+   "193",
+   "39",
+   "14",
+   "7",
+   "30",
+   "New Orleans (46)"
+  ],
+  [
+   "Maine",
+   "388",
+   "16",
+   "10",
+   "246",
+   "16",
+   "Portland (32)"
+  ],
+  [
+   "Maryland",
+   "512",
+   "71",
+   "45",
+   "10",
+   "84",
+   "Baltimore (77)"
+  ],
+  [
+   "Massachusetts",
+   "539",
+   "81",
+   "81",
+   "23",
+   "91",
+   "Boston (49)"
+  ],
+  [
+   "Michigan",
+   "454",
+   "119",
+   "46",
+   "13",
+   "53",
+   "Detroit (27)"
+  ],
+  [
+   "Minnesota",
+   "312",
+   "52",
+   "16",
+   "8",
+   "58",
+   "Minneapolis (69)"
+  ],
+  [
+   "Mississippi",
+   "469",
+   "29",
+   "1",
+   "203",
+   "45",
+   "Jackson (28)"
+  ],
+  [
+   "Missouri",
+   "495",
+   "100",
+   "30",
+   "5",
+   "157",
+   "St. Louis (92)"
+  ],
+  [
+   "Montana",
+   "110",
+   "33",
+   "3",
+   "12",
+   "12",
+   "Missoula (16)"
+  ],
+  [
+   "Nebraska",
+   "81",
+   "35",
+   "2",
+   "8",
+   "13",
+   "Omaha (27)"
+  ],
+  [
+   "Nevada",
+   "393",
+   "65",
+   "29",
+   "12",
+   "31",
+   "Las Vegas (235)"
+  ],
+  [
+   "New Hampshire",
+   "82",
+   "15",
+   "9",
+   "0",
+   "9",
+   "Manchester (10)"
+  ],
+  [
+   "New Jersey",
+   "738",
+   "71",
+   "130",
+   "32",
+   "88",
+   "Newark (28)"
+  ],
+  [
+   "New Mexico",
+   "161",
+   "27",
+   "5",
+   "3",
+   "73",
+   "Albuquerque (53)"
+  ],
+  [
+   "New York",
+   "2,688",
+   "292",
+   "310",
+   "79",
+   "350",
+   "New York (550)"
+  ],
+  [
+   "North Carolina",
+   "950",
+   "117",
+   "83",
+   "23",
+   "278",
+   "Raleigh (303)"
+  ],
+  [
+   "North Dakota",
+   "56",
+   "27",
+   "1",
+   "0",
+   "6",
+   "Fargo (17)"
+  ],
+  [
+   "Ohio",
+   "572",
+   "103",
+   "65",
+   "20",
+   "75",
+   "Columbus (79)"
+  ],
+  [
+   "Oklahoma",
+   "106",
+   "28",
+   "8",
+   "4",
+   "9",
+   "Oklahoma City (30)"
+  ],
+  [
+   "Oregon",
+   "1,360",
+   "88",
+   "36",
+   "16",
+   "754",
+   "Portland (309)"
+  ],
+  [
+   "Pennsylvania",
+   "925",
+   "191",
+   "96",
+   "22",
+   "101",
+   "Philadelphia (134)"
+  ],
+  [
+   "Rhode Island",
+   "128",
+   "20",
+   "22",
+   "2",
+   "32",
+   "Pawtucket (10)"
+  ],
+  [
+   "South Carolina",
+   "874",
+   "68",
+   "28",
+   "288",
+   "54",
+   "Charleston (72)"
+  ],
+  [
+   "South Dakota",
+   "35",
+   "16",
+   "0",
+   "3",
+   "3",
+   "Sioux Falls (15)"
+  ],
+  [
+   "Tennessee",
+   "394",
+   "63",
+   "20",
+   "8",
+   "55",
+   "Nashville (115)"
+  ],
+  [
+   "Texas",
+   "2,087",
+   "328",
+   "172",
+   "396",
+   "230",
+   "Houston (378)"
+  ],
+  [
+   "Utah",
+   "86",
+   "13",
+   "6",
+   "2",
+   "15",
+   "Salt Lake City (25)"
+  ],
+  [
+   "Vermont",
+   "131",
+   "45",
+   "8",
+   "2",
+   "22",
+   "Burlington (9)"
+  ],
+  [
+   "Virginia",
+   "688",
+   "126",
+   "114",
+   "11",
+   "108",
+   "Richmond (50)"
+  ],
+  [
+   "Washington",
+   "1,798",
+   "192",
+   "101",
+   "801",
+   "182",
+   "Seattle (290)"
+  ],
+  [
+   "West Virginia",
+   "185",
+   "34",
+   "2",
+   "95",
+   "5",
+   "Charleston (14)"
+  ],
+  [
+   "Wisconsin",
+   "432",
+   "90",
+   "24",
+   "21",
+   "88",
+   "Milwaukee (69)"
+  ],
+  [
+   "Wyoming",
+   "89",
+   "22",
+   "5",
+   "1",
+   "7",
+   "Sheridan (19)"
+  ],
+  [
+   "Total",
+   "35,867",
+   "4,359",
+   "2,963",
+   "4,013",
+   "7,042",
+   "Napa, California (651)"
+  ]
+ ],
+ "facts": {
+  "total": "35,867",
+  "raw": "38,931",
+  "out": "3,064",
+  "companies": "30,083",
+  "s": [
+   [
+    "California",
+    "7,875"
+   ],
+   [
+    "New York",
+    "2,688"
+   ],
+   [
+    "Florida",
+    "2,685"
+   ],
+   [
+    "Texas",
+    "2,087"
+   ],
+   [
+    "Washington",
+    "1,798"
+   ],
+   [
+    "Oregon",
+    "1,360"
+   ]
+  ],
+  "topS": "22 percent",
+  "top3S": "37 percent",
+  "few": [
+   [
+    "South Dakota",
+    "35"
+   ],
+   [
+    "North Dakota",
+    "56"
+   ],
+   [
+    "Alaska",
+    "70"
+   ]
+  ],
+  "o1": "2,540",
+  "o1S": "7 percent",
+  "o2": "842",
+  "o2S": "2 percent",
+  "alone": "32,771",
+  "aloneS": "91 percent",
+  "brew": "1,113",
+  "cider": "107",
+  "mead": "47",
+  "cities": [
+   [
+    "Napa",
+    "California",
+    "651"
+   ],
+   [
+    "Miami",
+    "Florida",
+    "557"
+   ],
+   [
+    "New York",
+    "New York",
+    "550"
+   ],
+   [
+    "Los Angeles",
+    "California",
+    "413"
+   ],
+   [
+    "Houston",
+    "Texas",
+    "378"
+   ]
+  ],
+  "places": "6,986",
+  "multi": "2,339",
+  "over10": "69",
+  "store": "1,987",
+  "kinds": [
+   [
+    "Not clear from the name",
+    "17,490",
+    "49 percent"
+   ],
+   [
+    "Producer or wine brand",
+    "7,042",
+    "20 percent"
+   ],
+   [
+    "Distributor",
+    "4,359",
+    "12 percent"
+   ],
+   [
+    "Store, bar or restaurant",
+    "4,013",
+    "11 percent"
+   ],
+   [
+    "Importer or trader",
+    "2,963",
+    "8 percent"
+   ]
+  ],
+  "dist": "4,359",
+  "storeN": "4,013",
+  "storeS": "11 percent"
+ },
+ "bytes": {
+  "csv": 4008712,
+  "xlsx": 1842451
+ },
+ "extra": [
+  [
+   "Hy-Vee, Inc.",
+   "304",
+   "5",
+   "Iowa"
+  ],
+  [
+   "Safeway Inc.",
+   "181",
+   "2",
+   "Washington"
+  ],
+  [
+   "Spec's Family Corp.",
+   "178",
+   "1",
+   "Texas"
+  ],
+  [
+   "Thrifty Payless Inc",
+   "141",
+   "1",
+   "Washington"
+  ],
+  [
+   "Fareway Stores, Inc.",
+   "134",
+   "6",
+   "Iowa"
+  ],
+  [
+   "Fred Meyer Stores, Inc.",
+   "122",
+   "1",
+   "Washington"
+  ],
+  [
+   "Hannaford Bros. Co., LLC",
+   "65",
+   "1",
+   "Maine"
+  ],
+  [
+   "Costco Wholesale Corporation",
+   "59",
+   "5",
+   "Washington"
+  ],
+  [
+   "Walgreen Eastern Co., Inc.",
+   "50",
+   "2",
+   "Maine"
+  ],
+  [
+   "Southern Glazer's Wine and Spirits, LLC",
+   "43",
+   "5",
+   "California"
+  ],
+  [
+   "Anheuser-Busch, LLC",
+   "42",
+   "15",
+   "Oregon"
+  ],
+  [
+   "RD America, LLC",
+   "42",
+   "10",
+   "Florida"
+  ],
+  [
+   "Walgreen Co.",
+   "42",
+   "2",
+   "West Virginia"
+  ],
+  [
+   "Spec's Family Partners, Ltd.",
+   "39",
+   "1",
+   "Texas"
+  ],
+  [
+   "The Odom Corporation",
+   "37",
+   "5",
+   "Washington"
+  ]
+ ]
+}

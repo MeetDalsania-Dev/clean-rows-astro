@@ -5,19 +5,22 @@ import FAQ from "../../components/editorial/FAQ.astro";
 import InlineLinks from "../../components/editorial/InlineLinks.astro";
 import Related from "../../components/editorial/Related.astro";
 import Contact from "../../components/Contact.astro";
-import { CHECKED, directories, fileBase } from "../../data/directories";
+import { directories, fileBase } from "../../data/directories";
 import { getPosts } from "../../lib/blog";
 
 // Every post in the category Market data appears here without further work.
 const stories = (await getPosts()).filter((post) => post.data.category === "market-data");
 
+const word = ["ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty"][directories.length - 10] ?? String(directories.length);
+const Word = word.charAt(0).toUpperCase() + word.slice(1);
+const count = (path: string) => rows.find((d) => d.path === path)!.total;
 const rows = directories.map((d) => ({ ...d, total: d.data.total.toLocaleString("en-US") }));
 // The visible FAQ and the FAQPage schema both come from this list.
 const faqs: [string, string][] = [
   ["Are these company lists really free?", "Yes. Each file downloads as Excel or CSV without a form, an account or an email address. The records come from public registers of US agencies."],
   ["What is in each list?", "Every list has the name, address, city, state and ZIP of each organization. Most also have a phone number, the ownership and a size such as beds, assets or students. The page of each list names every column."],
   ["Do the free lists have emails or names of people?", "No. They name organizations only. If you need the people who decide, Clean Rows builds a contact list to your brief and 10,000 contacts cost $199, paid once."],
-  ["How current is the data?", `We took all ten files on ${CHECKED}. Each page shows the date the agency gives for its own file. Agencies update at different times, some every month and some once a year.`],
+  ["How current is the data?", `We took the files at the end of December 2026. Each page shows the day and the date the agency gives for its own file. Agencies update at different times, some every month and some once a year.`],
   ["Can I download only one state?", "Yes. Open a list, pick the state above the table and download only those rows. The Excel file also has a filter on every column."],
 ];
 const listSchema = {
@@ -37,24 +40,24 @@ const listSchema = {
   <Hero
     label="Free directories"
     title="Free company lists by industry"
-    description="These free company lists by industry come from official registers. There are ten of them, from banks and credit unions to hospitals, nursing homes and colleges. Each one has every organization in the register with its address and, where the register has it, phone, size and ownership. Download the full file as Excel or CSV without a signup."
+    description={`These free company lists by industry come from official registers. There are ${word} of them, from banks, hospitals and nursing homes to school districts, wineries and distilleries. Each one has every organization in the register with its address and, where the register has it, phone, size and ownership. Download the full file as Excel or CSV without a signup.`}
     cta="Choose a list"
     href="#all-lists"
     secondary="Need contacts instead?"
     secondaryHref="#contact"
-    proof="Ten registers. Full files. No signup."
+    proof={`${Word} lists. Full files. No signup.`}
     filePanel={{
       fileName: "free_directories.xlsx",
-      subline: `10 lists · checked ${CHECKED}`,
+      subline: `${directories.length} lists · December 2026`,
       rows: [
-        { initials: "BK", title: `${rows[0].total} banks` },
-        { initials: "HO", title: `${rows[2].total} hospitals` },
-        { initials: "CO", title: `${rows[9].total} colleges and universities` },
+        { initials: "BK", title: `${count("/directories/list-of-banks")} banks` },
+        { initials: "HO", title: `${count("/directories/list-of-hospitals")} hospitals` },
+        { initials: "SD", title: `${count("/directories/list-of-school-districts")} school districts` },
       ],
       chips: ["Excel and CSV", "Official registers"],
     }}
     strip={[
-      { strong: "Official registers", sub: "FDIC, NCUA, Medicare, HRSA and NCES" },
+      { strong: "Official registers", sub: "FDIC, NCUA, Medicare, NCES, TTB, HUD and FAA" },
       { strong: "Full files", sub: "Every row and not a preview" },
       { strong: "Organizations only", sub: "No names of people and no email addresses" },
     ]}
@@ -64,7 +67,7 @@ const listSchema = {
     <div class="ed-wrap">
       <div class="ed-section-head">
         <div>
-          <p class="ed-kicker">TEN FREE LISTS</p>
+          <p class="ed-kicker">{word.toUpperCase()} FREE LISTS</p>
           <h2 id="dirs-heading">Pick a free company list</h2>
         </div>
         <p>Open a list to search it, count it by state or download one state only.</p>
@@ -118,7 +121,7 @@ const listSchema = {
       </div>
       <ol class="ed-checklist">
         {[
-          ["Size a market", "Count how many organizations fit before you plan a campaign. For other industries use the [market size data](/b2b-market-size)."],
+          ["Size a market", "Count how many organizations fit before you plan a campaign. One of our stories [compares all ten lists by state](/blog/banks-hospitals-and-nursing-homes-per-person-by-state). For other industries use the [market size data](/b2b-market-size)."],
           ["Build a target list", "Filter by state and size, then keep the names you want. That short list makes a clear brief for us."],
           ["Check a list you bought", "Match names and addresses with the register. Rows that are not in it deserve a second look. The [lead list checker](/tools/lead-list-checker) finds other problems."],
           ["Add the people", "A register stops at the organization. We add the decision makers with a business email that is verified before delivery. See [pricing](/pricing)."],

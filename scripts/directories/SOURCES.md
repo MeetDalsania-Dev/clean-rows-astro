@@ -21,4 +21,20 @@ Afterwards change CHECKED, CHECKED_ISO and the source dates in `src/data/directo
 | hrsa.csv | https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv | taken 27 December 2026 |
 | ipeds_x/HD2024.csv, effy/EFFY2024.csv | https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip and EFFY2024.zip | 2024 to 2025 |
 
+Build 23, taken on 28 December 2026 and built again on 30 December 2026. Run `python3 scripts/directories/more.py <folder> <slug>` for one list at a time (school districts and private schools together, the three TTB lists together), because the names of one list teach the spelling of the next. Then run `python3 scripts/directories/check.py <slugs>`, which counts again.
+
+| Raw file | Where it comes from | Date of the file | Licence |
+| --- | --- | --- | --- |
+| ccd/ccd_lea_029_2526_w_0a_050626.csv | https://nces.ed.gov/ccd/Data/zip/ccd_lea_029_2526_w_0a_050626.zip | 2025 to 2026 school year, preliminary, July 2026 | No terms on the page. The NCES record for district office locations on data.gov says public domain |
+| pss/pss2324_pu.csv | https://nces.ed.gov/surveys/pss/zip/pss2324_pu_csv.zip | 2023 to 2024 school year, September 2026 | The manual says public domain unless noted |
+| ttb/FRL_*.csv | https://www.ttb.gov/public-information/foia/list-of-permittees | 28 December 2026 | CC0 in the data.gov record |
+| eia/*_2025.xlsx | https://www.eia.gov/electricity/data/eia861/ | 2025, final, released on 7 October 2026 | Public domain, EIA asks for its name and the date |
+| ntd/jm7a-9hsy.csv and .json | https://data.transportation.gov/resource/jm7a-9hsy.csv?$limit=20000 and https://data.transportation.gov/api/views/jm7a-9hsy.json | Report year 2025, updated on 14 October 2026 | US government works in the data.gov record |
+| private_names.json | our own list of rows that name a person and that the rules in more.py cannot see, kept in Drive and never in this repo | 30 December 2026 | |
+| hud/h.csv | https://catalog.data.gov/dataset/public-housing-authorities, CSV | 6 October 2026 | Access is public. The page has no licence field, a work of a federal agency |
+| faa/APT_*.csv | https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-12-24 | 24 December 2026 | Free of charge without registration in the FAA readme, a work of a federal agency |
+| lmop/l.xlsx | https://www.epa.gov/lmop/landfill-technical-data, landfill level data | September 2024 | CC0 in the data.gov record of the LMOP map, a work of a federal agency |
+
+websites.json in this folder corrects web addresses from the registers that have moved, expired or belong to somebody else today. Open the websites again when a list is built again.
+
 Rules: organizations only, never names of people. Values that look like typing errors are left blank and the page says so.

@@ -1,0 +1,1028 @@
+{
+ "slug": "housing_authorities",
+ "total": 3775,
+ "columns": [
+  "Housing authority",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "Phone",
+  "Programs",
+  "Public housing homes",
+  "Vouchers",
+  "Homes and vouchers",
+  "Public housing occupied in percent",
+  "HUD rating",
+  "Fiscal year ends",
+  "Yearly Capital Fund grant in dollars",
+  "HUD agency code"
+ ],
+ "show": [
+  0,
+  2,
+  3,
+  7,
+  8,
+  5
+ ],
+ "top": [
+  [
+   "New York City Housing Authority",
+   "New York",
+   "NY",
+   "143,420",
+   "122,873",
+   "(212) 306 3000"
+  ],
+  [
+   "Chicago Housing Authority",
+   "Chicago",
+   "IL",
+   "14,687",
+   "61,032",
+   "(312) 742 8500"
+  ],
+  [
+   "Puerto Rico Public Housing Administration",
+   "San Juan",
+   "PR",
+   "53,573",
+   "12,452",
+   "(787) 759 9407"
+  ],
+  [
+   "Housing Authority of the City of Los Angeles",
+   "Los Angeles",
+   "CA",
+   "5,824",
+   "53,456",
+   "(833) 422 5248"
+  ],
+  [
+   "NYS Housing Trust Fund Corporation",
+   "New York",
+   "NY",
+   "0",
+   "52,215",
+   "(212) 480 7221"
+  ],
+  [
+   "NYC Department of Housing Preservation and Development",
+   "New York City",
+   "NY",
+   "0",
+   "42,419",
+   "(917) 286 4300"
+  ],
+  [
+   "Philadelphia Housing Authority",
+   "Philadelphia",
+   "PA",
+   "10,712",
+   "25,124",
+   "(215) 684 4174"
+  ],
+  [
+   "Michigan State Housing Development Authority",
+   "Lansing",
+   "MI",
+   "0",
+   "32,481",
+   "(517) 241 0809"
+  ],
+  [
+   "Los Angeles County Development Authority",
+   "Alhambra",
+   "CA",
+   "2,962",
+   "27,201",
+   "(626) 586 1500"
+  ],
+  [
+   "Housing Authority of Baltimore City",
+   "Baltimore",
+   "MD",
+   "5,767",
+   "21,552",
+   "(410) 396 3232"
+  ],
+  [
+   "Miami Dade Housing and Community Development",
+   "Miami",
+   "FL",
+   "5,556",
+   "21,469",
+   "(786) 469 4106"
+  ],
+  [
+   "Boston Housing Authority",
+   "Boston",
+   "MA",
+   "7,818",
+   "17,760",
+   "(617) 988 4000"
+  ],
+  [
+   "State of NJ Department Of Comm. Affairs",
+   "Trenton",
+   "NJ",
+   "0",
+   "25,336",
+   "(609) 633 6204"
+  ],
+  [
+   "D.C Housing Authority",
+   "Washington",
+   "DC",
+   "7,704",
+   "16,478",
+   "(202) 535 1500"
+  ],
+  [
+   "Housing Authority of the City of Atlanta Georgia",
+   "Atlanta",
+   "GA",
+   "1,805",
+   "22,186",
+   "(404) 892 4700"
+  ],
+  [
+   "Housing Authority of the City of Dallas",
+   "Dallas",
+   "TX",
+   "3,196",
+   "20,375",
+   "(214) 951 8300"
+  ],
+  [
+   "Executive Office Housing & Livable Communities",
+   "Boston",
+   "MA",
+   "0",
+   "23,272",
+   "(617) 573 1250"
+  ],
+  [
+   "Houston Housing Authority",
+   "Houston",
+   "TX",
+   "2,416",
+   "19,488",
+   "(713) 260 0500"
+  ],
+  [
+   "San Antonio Housing Authority",
+   "San Antonio",
+   "TX",
+   "6,072",
+   "14,593",
+   "(210) 477 6000"
+  ],
+  [
+   "Housing Authority of New Orleans",
+   "New Orleans",
+   "LA",
+   "2,221",
+   "18,318",
+   "(504) 670 3300"
+  ],
+  [
+   "Cuyahoga Metropolitan Housing Authority",
+   "Cleveland",
+   "OH",
+   "3,972",
+   "16,025",
+   "(216) 348 5000"
+  ],
+  [
+   "Georgia Residential Finance",
+   "Atlanta",
+   "GA",
+   "0",
+   "18,272",
+   "(404) 679 4940"
+  ],
+  [
+   "Seattle Housing Authority",
+   "Seattle",
+   "WA",
+   "5,230",
+   "12,641",
+   "(206) 615 3300"
+  ],
+  [
+   "Housing Authority of the City & County of SF",
+   "San Francisco",
+   "CA",
+   "331",
+   "16,331",
+   "(415) 715 3276"
+  ],
+  [
+   "San Diego Housing Commission",
+   "San Diego",
+   "CA",
+   "189",
+   "16,385",
+   "(619) 231 9400"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "MP",
+   "Northern Mariana Islands"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "142",
+   "124",
+   "28,318",
+   "41,572",
+   "Housing Authority of the Birmingham District"
+  ],
+  [
+   "Alaska",
+   "2",
+   "1",
+   "1,240",
+   "5,009",
+   "Alaska Housing Finance Corporation"
+  ],
+  [
+   "Arizona",
+   "23",
+   "11",
+   "3,487",
+   "26,980",
+   "City of Phoenix Housing Department"
+  ],
+  [
+   "Arkansas",
+   "127",
+   "87",
+   "10,070",
+   "28,826",
+   "Housing Authority of the City of Little Rock"
+  ],
+  [
+   "California",
+   "96",
+   "37",
+   "21,715",
+   "371,095",
+   "Housing Authority of the City of Los Angeles"
+  ],
+  [
+   "Colorado",
+   "59",
+   "34",
+   "6,229",
+   "38,665",
+   "Housing Authority of the City and County of Denver"
+  ],
+  [
+   "Connecticut",
+   "50",
+   "30",
+   "11,770",
+   "47,087",
+   "Connecticut Department of Housing"
+  ],
+  [
+   "Delaware",
+   "6",
+   "4",
+   "1,854",
+   "7,202",
+   "Wilmington Housing Authority"
+  ],
+  [
+   "District of Columbia",
+   "2",
+   "1",
+   "7,704",
+   "16,776",
+   "D.C Housing Authority"
+  ],
+  [
+   "Florida",
+   "97",
+   "72",
+   "22,109",
+   "131,982",
+   "Miami Dade Housing and Community Development"
+  ],
+  [
+   "Georgia",
+   "178",
+   "147",
+   "24,788",
+   "72,106",
+   "Housing Authority of the City of Atlanta Georgia"
+  ],
+  [
+   "Hawaii",
+   "6",
+   "1",
+   "4,671",
+   "14,660",
+   "City and County of Honolulu"
+  ],
+  [
+   "Idaho",
+   "10",
+   "8",
+   "610",
+   "8,098",
+   "Idaho Housing and Finance Association"
+  ],
+  [
+   "Illinois",
+   "106",
+   "92",
+   "40,224",
+   "119,220",
+   "Chicago Housing Authority"
+  ],
+  [
+   "Indiana",
+   "54",
+   "39",
+   "10,267",
+   "46,334",
+   "Indianapolis Housing Agency"
+  ],
+  [
+   "Iowa",
+   "63",
+   "44",
+   "3,964",
+   "24,467",
+   "Des Moines Municipal Housing Agency"
+  ],
+  [
+   "Kansas",
+   "102",
+   "88",
+   "7,841",
+   "15,081",
+   "Kansas City, KS Housing Authority"
+  ],
+  [
+   "Kentucky",
+   "117",
+   "100",
+   "20,603",
+   "40,839",
+   "Louisville Metro Housing Authority"
+  ],
+  [
+   "Louisiana",
+   "153",
+   "93",
+   "17,128",
+   "60,040",
+   "Housing Authority of New Orleans"
+  ],
+  [
+   "Maine",
+   "24",
+   "15",
+   "2,554",
+   "15,870",
+   "Maine State Housing Authority"
+  ],
+  [
+   "Maryland",
+   "30",
+   "16",
+   "9,472",
+   "60,092",
+   "Housing Authority of Baltimore City"
+  ],
+  [
+   "Massachusetts",
+   "129",
+   "64",
+   "29,303",
+   "102,751",
+   "Boston Housing Authority"
+  ],
+  [
+   "Michigan",
+   "126",
+   "104",
+   "16,535",
+   "68,026",
+   "Michigan State Housing Development Authority"
+  ],
+  [
+   "Minnesota",
+   "135",
+   "110",
+   "14,171",
+   "39,790",
+   "PHA in and for the City of Minneapolis"
+  ],
+  [
+   "Mississippi",
+   "52",
+   "39",
+   "8,445",
+   "28,738",
+   "Mississippi Regional Housing Authority No. VIII"
+  ],
+  [
+   "Missouri",
+   "123",
+   "105",
+   "15,564",
+   "49,089",
+   "Housing Authority of Kansas City, Missouri"
+  ],
+  [
+   "Montana",
+   "12",
+   "7",
+   "1,250",
+   "7,901",
+   "Montana Department of Commerce"
+  ],
+  [
+   "Nebraska",
+   "105",
+   "94",
+   "6,369",
+   "14,746",
+   "Omaha Housing Authority"
+  ],
+  [
+   "Nevada",
+   "3",
+   "2",
+   "2,306",
+   "17,796",
+   "Southern Nevada Regional Housing Authority"
+  ],
+  [
+   "New Hampshire",
+   "20",
+   "10",
+   "3,388",
+   "12,154",
+   "New Hampshire Housing Finance Agency"
+  ],
+  [
+   "New Jersey",
+   "99",
+   "52",
+   "26,986",
+   "90,682",
+   "State of NJ Department Of Comm. Affairs"
+  ],
+  [
+   "New Mexico",
+   "26",
+   "20",
+   "3,688",
+   "16,037",
+   "City of Albuquerque Housing Authority"
+  ],
+  [
+   "New York",
+   "158",
+   "58",
+   "167,669",
+   "299,514",
+   "New York City Housing Authority"
+  ],
+  [
+   "North Carolina",
+   "123",
+   "81",
+   "23,075",
+   "73,722",
+   "Inlivian"
+  ],
+  [
+   "North Dakota",
+   "26",
+   "14",
+   "1,296",
+   "10,317",
+   "Fargo Housing and Redevelopment Authority"
+  ],
+  [
+   "Ohio",
+   "75",
+   "46",
+   "30,860",
+   "107,367",
+   "Cuyahoga Metropolitan Housing Authority"
+  ],
+  [
+   "Oklahoma",
+   "104",
+   "100",
+   "9,711",
+   "29,541",
+   "Oklahoma Housing Finance Agency"
+  ],
+  [
+   "Oregon",
+   "22",
+   "12",
+   "2,373",
+   "43,499",
+   "Housing Authority of Portland"
+  ],
+  [
+   "Pennsylvania",
+   "85",
+   "72",
+   "54,051",
+   "102,085",
+   "Philadelphia Housing Authority"
+  ],
+  [
+   "Rhode Island",
+   "28",
+   "24",
+   "8,962",
+   "11,616",
+   "Housing Authority Providence"
+  ],
+  [
+   "South Carolina",
+   "42",
+   "34",
+   "11,596",
+   "30,875",
+   "Housing Authority of the City of Columbia"
+  ],
+  [
+   "South Dakota",
+   "35",
+   "25",
+   "1,497",
+   "7,551",
+   "Sioux Falls Housing and Redevelopment Commission"
+  ],
+  [
+   "Tennessee",
+   "85",
+   "69",
+   "18,198",
+   "43,060",
+   "Memphis Housing Authority"
+  ],
+  [
+   "Texas",
+   "379",
+   "297",
+   "38,604",
+   "183,930",
+   "Housing Authority of the City of Dallas"
+  ],
+  [
+   "Utah",
+   "19",
+   "8",
+   "1,125",
+   "14,214",
+   "Housing Authority of the County of Salt Lake"
+  ],
+  [
+   "Vermont",
+   "9",
+   "3",
+   "450",
+   "9,457",
+   "Vermont State Housing Authority"
+  ],
+  [
+   "Virginia",
+   "41",
+   "26",
+   "12,670",
+   "61,457",
+   "Virginia Housing Development Authority"
+  ],
+  [
+   "Washington",
+   "33",
+   "17",
+   "9,856",
+   "68,336",
+   "Seattle Housing Authority"
+  ],
+  [
+   "West Virginia",
+   "32",
+   "29",
+   "6,317",
+   "16,475",
+   "Charleston/Kanawha Housing Authority"
+  ],
+  [
+   "Wisconsin",
+   "115",
+   "84",
+   "9,865",
+   "35,078",
+   "Housing Authority of the City of Milwaukee"
+  ],
+  [
+   "Wyoming",
+   "8",
+   "7",
+   "639",
+   "2,769",
+   "Housing Authority of the City of Cheyenne"
+  ],
+  [
+   "Territories",
+   "79",
+   "3",
+   "56,713",
+   "39,424",
+   "Puerto Rico Public Housing Administration"
+  ],
+  [
+   "Total",
+   "3,775",
+   "2,660",
+   "850,150",
+   "2,829,998",
+   "New York City Housing Authority"
+  ]
+ ],
+ "facts": {
+  "total": "3,775",
+  "raw": "3,776",
+  "gone": "1",
+  "s": [
+   [
+    "Texas",
+    "379"
+   ],
+   [
+    "Georgia",
+    "178"
+   ],
+   [
+    "New York",
+    "158"
+   ],
+   [
+    "Louisiana",
+    "153"
+   ],
+   [
+    "Alabama",
+    "142"
+   ]
+  ],
+  "ph": "850,150",
+  "vo": "2,829,998",
+  "phM": "850,000",
+  "voM": "2.8 million",
+  "only": "1,641",
+  "vonly": "777",
+  "both": "1,357",
+  "hasph": "2,660",
+  "small": "1,331",
+  "smallS": "35 percent",
+  "smallH": "2 percent",
+  "big": "126",
+  "bigH": "50 percent",
+  "middle": "191",
+  "first": [
+   [
+    "New York City Housing Authority",
+    "New York",
+    "143,420",
+    "122,873"
+   ],
+   [
+    "Chicago Housing Authority",
+    "Illinois",
+    "14,687",
+    "61,032"
+   ],
+   [
+    "Puerto Rico Public Housing Administration",
+    "Puerto Rico",
+    "53,573",
+    "12,452"
+   ],
+   [
+    "Housing Authority of the City of Los Angeles",
+    "California",
+    "5,824",
+    "53,456"
+   ]
+  ],
+  "high": "1,546",
+  "troubled": "45",
+  "sub": "138",
+  "norate": "747",
+  "addr": "3,541",
+  "phone": "3,775",
+  "fy": [
+   [
+    "30 June",
+    "1,174"
+   ],
+   [
+    "31 December",
+    "1,108"
+   ],
+   [
+    "30 September",
+    "817"
+   ],
+   [
+    "31 March",
+    "676"
+   ]
+  ],
+  "cap": "$2.5 billion",
+  "capn": "2,031",
+  "capmid": "$274,000",
+  "empty": "140"
+ },
+ "bytes": {
+  "csv": 530398,
+  "xlsx": 374229
+ },
+ "extra": [
+  [
+   "Fewer than 50 homes",
+   "783",
+   "21 percent",
+   "17,232",
+   "1,706",
+   "$81,000"
+  ],
+  [
+   "50 to 99 homes",
+   "548",
+   "15 percent",
+   "30,449",
+   "7,868",
+   "$187,000"
+  ],
+  [
+   "100 to 299 homes",
+   "943",
+   "25 percent",
+   "89,646",
+   "81,156",
+   "$374,000"
+  ],
+  [
+   "300 to 999 homes",
+   "827",
+   "22 percent",
+   "126,027",
+   "335,043",
+   "$657,000"
+  ],
+  [
+   "1,000 to 4,999 homes",
+   "548",
+   "15 percent",
+   "191,287",
+   "943,427",
+   "$1,382,000"
+  ],
+  [
+   "5,000 homes or more",
+   "126",
+   "3 percent",
+   "395,509",
+   "1,460,798",
+   "$6,938,000"
+  ]
+ ]
+}

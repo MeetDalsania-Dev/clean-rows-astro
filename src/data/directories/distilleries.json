@@ -1,0 +1,1062 @@
+{
+ "slug": "distilleries",
+ "total": 5454,
+ "columns": [
+  "Distillery",
+  "Company",
+  "City",
+  "State",
+  "ZIP",
+  "County",
+  "Other permits",
+  "TTB permit number"
+ ],
+ "show": [
+  0,
+  1,
+  2,
+  3,
+  5,
+  6
+ ],
+ "top": [
+  [
+   "Alaska Proof",
+   "Alaskan Spirits LLC",
+   "Anchorage",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Anchorage Distillery LLC",
+   "Anchorage Distillery LLC",
+   "Anchorage",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Cook Inlet Distillery, LLC",
+   "Cook Inlet Distillery, LLC",
+   "Anchorage",
+   "AK",
+   "Anchorage",
+   "None"
+  ],
+  [
+   "Midnight Sun Brewing",
+   "Midnight Sun Brewing, LLC",
+   "Anchorage",
+   "AK",
+   "Anchorage",
+   "None"
+  ],
+  [
+   "Hoarfrost Distilling",
+   "Dark Lamb Industries LLC",
+   "Fairbanks",
+   "AK",
+   "Fairbanks North Star Borough",
+   "None"
+  ],
+  [
+   "Ursa Major Distilling",
+   "Big Bear Enterprises, LLC Ursa Major Distilling",
+   "Fairbanks",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Port Chilkoot Distillery",
+   "Port Chilkoot Distillery LLC",
+   "Haines",
+   "AK",
+   "Haines Borough",
+   "None"
+  ],
+  [
+   "Alaskan Distilling Co.",
+   "Alaskan Brewing, LLC",
+   "Juneau",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Alaskan Distilling Co.",
+   "Alaskan Brewing, LLC",
+   "Juneau",
+   "AK",
+   "City and Borough of Juneau",
+   "None"
+  ],
+  [
+   "Amalga Distillery LLC",
+   "Amalga Distillery LLC",
+   "Juneau",
+   "AK",
+   "Juneau",
+   "None"
+  ],
+  [
+   "Legends of Alaska Lumberjack cove",
+   "Triton LLC",
+   "Ketchikan",
+   "AK",
+   "",
+   "Wine producer"
+  ],
+  [
+   "Uncharted Alaska Distillery",
+   "Uncharted Alaska Distillery, LLC",
+   "Ketchikan",
+   "AK",
+   "Ketchikan Gateway",
+   "None"
+  ],
+  [
+   "Kodiak Island Still",
+   "Kodiak Island Brewing Company, LLC",
+   "Kodiak",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Arctic Harvest",
+   "Arctic Harvest LLC",
+   "North Pole",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Matanuska Brewing Company, LLC",
+   "Matanuska Brewing Company, LLC",
+   "Palmer",
+   "AK",
+   "Matanuska Susitna",
+   "None"
+  ],
+  [
+   "Seward Distilling Company",
+   "Plan D Enterprises LLC",
+   "Seward",
+   "AK",
+   "",
+   "None"
+  ],
+  [
+   "Harbor Mountain Brewing Company",
+   "Harbor Mountain Brewing Company LLC",
+   "Sitka",
+   "AK",
+   "",
+   "Wine producer"
+  ],
+  [
+   "Sitka Spirits LLC",
+   "Sitka Spirits LLC",
+   "Sitka",
+   "AK",
+   "",
+   "Wholesaler"
+  ],
+  [
+   "Skagway Spirits LLC",
+   "Skagway Spirits LLC",
+   "Skagway",
+   "AK",
+   "Skagway",
+   "None"
+  ],
+  [
+   "High Mark Distillery, Inc.",
+   "High Mark Distillery, Inc.",
+   "Sterling",
+   "AK",
+   "Kenai Peninsula Burough",
+   "None"
+  ],
+  [
+   "Denali Spirits and Distillery",
+   "Twister Creek, Inc.",
+   "Talkeetna",
+   "AK",
+   "Matanuska Susitna",
+   "Wine producer"
+  ],
+  [
+   "Glacier Creek Distillery LLC",
+   "Glacier Creek Distillery LLC",
+   "Wasilla",
+   "AK",
+   "Matanuska Susitna",
+   "None"
+  ],
+  [
+   "KBUG13 Distilling",
+   "K Bug-13 LLC",
+   "Altoona",
+   "AL",
+   "Blount",
+   "None"
+  ],
+  [
+   "Old Black Bear Brewing Company",
+   "Old Black Bear Brewing Company LLC",
+   "Athens",
+   "AL",
+   "Limestone",
+   "Wine producer; Wholesaler"
+  ],
+  [
+   "Big Escambia Spirits, LLC",
+   "Big Escambia Spirits, LLC",
+   "Atmore",
+   "AL",
+   "Escambia",
+   "None"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "58",
+   "33",
+   "16",
+   "9",
+   "Birmingham (11)"
+  ],
+  [
+   "Alaska",
+   "22",
+   "14",
+   "3",
+   "1",
+   "Anchorage (4)"
+  ],
+  [
+   "Arizona",
+   "70",
+   "30",
+   "12",
+   "8",
+   "Phoenix (13)"
+  ],
+  [
+   "Arkansas",
+   "22",
+   "17",
+   "3",
+   "2",
+   "Hot Springs (3)"
+  ],
+  [
+   "California",
+   "526",
+   "217",
+   "192",
+   "139",
+   "Napa (23)"
+  ],
+  [
+   "Colorado",
+   "174",
+   "73",
+   "6",
+   "26",
+   "Denver (26)"
+  ],
+  [
+   "Connecticut",
+   "45",
+   "33",
+   "5",
+   "7",
+   "Stamford (3)"
+  ],
+  [
+   "Delaware",
+   "7",
+   "5",
+   "2",
+   "0",
+   "Milford (2)"
+  ],
+  [
+   "District of Columbia",
+   "14",
+   "1",
+   "2",
+   "1",
+   "Washington (14)"
+  ],
+  [
+   "Florida",
+   "210",
+   "107",
+   "38",
+   "18",
+   "Tampa (15)"
+  ],
+  [
+   "Georgia",
+   "150",
+   "88",
+   "37",
+   "21",
+   "Atlanta (21)"
+  ],
+  [
+   "Hawaii",
+   "30",
+   "18",
+   "5",
+   "6",
+   "Honolulu (6)"
+  ],
+  [
+   "Idaho",
+   "36",
+   "23",
+   "5",
+   "4",
+   "Boise (7)"
+  ],
+  [
+   "Illinois",
+   "119",
+   "81",
+   "12",
+   "8",
+   "Chicago (20)"
+  ],
+  [
+   "Indiana",
+   "117",
+   "67",
+   "13",
+   "4",
+   "Indianapolis (25)"
+  ],
+  [
+   "Iowa",
+   "61",
+   "48",
+   "11",
+   "8",
+   "Des Moines (5)"
+  ],
+  [
+   "Kansas",
+   "43",
+   "28",
+   "5",
+   "3",
+   "Olathe (10)"
+  ],
+  [
+   "Kentucky",
+   "207",
+   "77",
+   "13",
+   "58",
+   "Louisville (40)"
+  ],
+  [
+   "Louisiana",
+   "56",
+   "29",
+   "3",
+   "4",
+   "New Orleans (17)"
+  ],
+  [
+   "Maine",
+   "57",
+   "38",
+   "10",
+   "3",
+   "Portland (15)"
+  ],
+  [
+   "Maryland",
+   "86",
+   "52",
+   "19",
+   "15",
+   "Baltimore (12)"
+  ],
+  [
+   "Massachusetts",
+   "94",
+   "65",
+   "44",
+   "21",
+   "Boston (15)"
+  ],
+  [
+   "Michigan",
+   "314",
+   "154",
+   "234",
+   "18",
+   "Traverse City (21)"
+  ],
+  [
+   "Minnesota",
+   "83",
+   "52",
+   "16",
+   "11",
+   "Minneapolis (14)"
+  ],
+  [
+   "Mississippi",
+   "11",
+   "11",
+   "0",
+   "3",
+   "Bassfield (1)"
+  ],
+  [
+   "Missouri",
+   "131",
+   "75",
+   "33",
+   "39",
+   "St. Louis (22)"
+  ],
+  [
+   "Montana",
+   "43",
+   "24",
+   "2",
+   "3",
+   "Billings (4)"
+  ],
+  [
+   "Nebraska",
+   "31",
+   "24",
+   "1",
+   "3",
+   "Omaha (4)"
+  ],
+  [
+   "Nevada",
+   "39",
+   "12",
+   "1",
+   "2",
+   "Reno (10)"
+  ],
+  [
+   "New Hampshire",
+   "33",
+   "26",
+   "3",
+   "0",
+   "Manchester (4)"
+  ],
+  [
+   "New Jersey",
+   "72",
+   "65",
+   "5",
+   "8",
+   "Clifton (2)"
+  ],
+  [
+   "New Mexico",
+   "57",
+   "22",
+   "15",
+   "21",
+   "Albuquerque (25)"
+  ],
+  [
+   "New York",
+   "343",
+   "208",
+   "68",
+   "49",
+   "Brooklyn (37)"
+  ],
+  [
+   "North Carolina",
+   "185",
+   "112",
+   "26",
+   "87",
+   "Charlotte (14)"
+  ],
+  [
+   "North Dakota",
+   "5",
+   "5",
+   "1",
+   "0",
+   "Bismarck (1)"
+  ],
+  [
+   "Ohio",
+   "175",
+   "112",
+   "53",
+   "14",
+   "Cincinnati (20)"
+  ],
+  [
+   "Oklahoma",
+   "23",
+   "18",
+   "0",
+   "1",
+   "Oklahoma City (4)"
+  ],
+  [
+   "Oregon",
+   "152",
+   "62",
+   "39",
+   "32",
+   "Portland (29)"
+  ],
+  [
+   "Pennsylvania",
+   "330",
+   "186",
+   "36",
+   "27",
+   "Philadelphia (28)"
+  ],
+  [
+   "Rhode Island",
+   "21",
+   "11",
+   "2",
+   "6",
+   "Pawtucket (6)"
+  ],
+  [
+   "South Carolina",
+   "58",
+   "39",
+   "7",
+   "7",
+   "North Charleston (10)"
+  ],
+  [
+   "South Dakota",
+   "19",
+   "13",
+   "2",
+   "0",
+   "Sioux Falls (4)"
+  ],
+  [
+   "Tennessee",
+   "137",
+   "65",
+   "12",
+   "28",
+   "Nashville (16)"
+  ],
+  [
+   "Texas",
+   "334",
+   "147",
+   "63",
+   "39",
+   "Houston (30)"
+  ],
+  [
+   "Utah",
+   "33",
+   "18",
+   "4",
+   "10",
+   "Salt Lake City (9)"
+  ],
+  [
+   "Vermont",
+   "53",
+   "43",
+   "16",
+   "7",
+   "Burlington (4)"
+  ],
+  [
+   "Virginia",
+   "158",
+   "88",
+   "29",
+   "10",
+   "Richmond (10)"
+  ],
+  [
+   "Washington",
+   "225",
+   "117",
+   "44",
+   "26",
+   "Seattle (30)"
+  ],
+  [
+   "West Virginia",
+   "37",
+   "32",
+   "4",
+   "0",
+   "Charleston (2)"
+  ],
+  [
+   "Wisconsin",
+   "127",
+   "89",
+   "45",
+   "15",
+   "Milwaukee (9)"
+  ],
+  [
+   "Wyoming",
+   "21",
+   "15",
+   "0",
+   "1",
+   "Laramie (3)"
+  ],
+  [
+   "Total",
+   "5,454",
+   "2,989",
+   "1,217",
+   "833",
+   "Louisville, Kentucky (40)"
+  ]
+ ],
+ "facts": {
+  "total": "5,454",
+  "raw": "5,595",
+  "out": "141",
+  "companies": "5,039",
+  "s": [
+   [
+    "California",
+    "526"
+   ],
+   [
+    "New York",
+    "343"
+   ],
+   [
+    "Texas",
+    "334"
+   ],
+   [
+    "Pennsylvania",
+    "330"
+   ],
+   [
+    "Michigan",
+    "314"
+   ],
+   [
+    "Washington",
+    "225"
+   ]
+  ],
+  "topS": "10 percent",
+  "top3S": "22 percent",
+  "few": [
+   [
+    "North Dakota",
+    "5"
+   ],
+   [
+    "Delaware",
+    "7"
+   ],
+   [
+    "Mississippi",
+    "11"
+   ]
+  ],
+  "o1": "1,217",
+  "o1S": "22 percent",
+  "o2": "833",
+  "o2S": "15 percent",
+  "alone": "3,683",
+  "aloneS": "68 percent",
+  "brew": "666",
+  "cider": "46",
+  "mead": "22",
+  "cities": [
+   [
+    "Louisville",
+    "Kentucky",
+    "40"
+   ],
+   [
+    "Brooklyn",
+    "New York",
+    "37"
+   ],
+   [
+    "Houston",
+    "Texas",
+    "30"
+   ],
+   [
+    "Seattle",
+    "Washington",
+    "30"
+   ],
+   [
+    "Portland",
+    "Oregon",
+    "29"
+   ]
+  ],
+  "places": "2,989",
+  "multi": "291",
+  "over10": "0",
+  "store": "22"
+ },
+ "bytes": {
+  "csv": 522542,
+  "xlsx": 307195
+ },
+ "extra": [
+  [
+   "Louisville",
+   "Kentucky",
+   "40",
+   "19 percent",
+   "18",
+   "4"
+  ],
+  [
+   "Brooklyn",
+   "New York",
+   "37",
+   "11 percent",
+   "7",
+   "1"
+  ],
+  [
+   "Houston",
+   "Texas",
+   "30",
+   "9 percent",
+   "6",
+   "7"
+  ],
+  [
+   "Seattle",
+   "Washington",
+   "30",
+   "13 percent",
+   "3",
+   "2"
+  ],
+  [
+   "Portland",
+   "Oregon",
+   "29",
+   "19 percent",
+   "10",
+   "3"
+  ],
+  [
+   "Bardstown",
+   "Kentucky",
+   "28",
+   "14 percent",
+   "6",
+   "1"
+  ],
+  [
+   "Philadelphia",
+   "Pennsylvania",
+   "28",
+   "8 percent",
+   "7",
+   "6"
+  ],
+  [
+   "Denver",
+   "Colorado",
+   "26",
+   "15 percent",
+   "9",
+   "0"
+  ],
+  [
+   "Indianapolis",
+   "Indiana",
+   "25",
+   "21 percent",
+   "2",
+   "1"
+  ],
+  [
+   "Albuquerque",
+   "New Mexico",
+   "25",
+   "44 percent",
+   "6",
+   "7"
+  ],
+  [
+   "Napa",
+   "California",
+   "23",
+   "4 percent",
+   "10",
+   "13"
+  ],
+  [
+   "San Diego",
+   "California",
+   "23",
+   "4 percent",
+   "6",
+   "4"
+  ],
+  [
+   "St. Louis",
+   "Missouri",
+   "22",
+   "17 percent",
+   "6",
+   "6"
+  ],
+  [
+   "San Luis Obispo",
+   "California",
+   "21",
+   "4 percent",
+   "0",
+   "1"
+  ],
+  [
+   "Atlanta",
+   "Georgia",
+   "21",
+   "14 percent",
+   "5",
+   "7"
+  ]
+ ]
+}

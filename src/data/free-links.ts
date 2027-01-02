@@ -77,6 +77,12 @@ const lines: Record<string, string> = {
   "/lists/food-and-beverage-email-list": "Selling to kitchens? Care homes and campuses feed people every day. See the free [nursing home list with residents](/directories/list-of-nursing-homes) and the [college list with students](/directories/list-of-colleges-and-universities).",
   "/lists/cto-email-list": `Universities buy like large companies. Our free [college and university directory](/directories/list-of-colleges-and-universities) lists ${n.colleges} of them.`,
   "/lists/software-engineers-email-list": "For campus recruiting take the free [list of four year and two year colleges](/directories/list-of-colleges-and-universities).",
+  "/lists/wine-industry-email-list": `Two registers show the names behind this market: the free [list of wineries by state](/directories/list-of-wineries) with ${n.wineries} permits and the [list of alcohol distributors](/directories/list-of-alcohol-distributors).`,
+  "/lists/wholesalers-email-list": "Drinks are the one wholesale trade with a federal register. Our free [list of beer, wine and liquor wholesalers](/directories/list-of-alcohol-distributors) marks distributors, importers and stores.",
+  "/lists/school-principals-email-list": `Choose the schools first. The free [private school list](/directories/list-of-private-schools) has students and religion for ${n.private_schools} schools and the [list of school districts](/directories/list-of-school-districts) shows who runs the public ones.`,
+  "/lists/utilities-industry-email-list": `The free [list of electric utilities in the US](/directories/list-of-electric-utilities) sorts ${n.electric_utilities} utilities by customers and owner. Pick your size there and send us the cut with your brief.`,
+  "/lists/property-managers-email-list": `Public owners are easy to name. The free [list of housing authorities by state](/directories/list-of-public-housing-authorities) has homes, vouchers and phone for ${n.housing_authorities} of them.`,
+  "/lists/aviation-industry-email-list": `Choose the airports first. The free [list of public use airports](/directories/list-of-airports) shows owner, runway, fuel and tower for ${n.airports} of them.`,
 };
 
 export const freeList = (pathname: string): string | undefined => lines[pathname.replace(/\/$/, "") || "/"];

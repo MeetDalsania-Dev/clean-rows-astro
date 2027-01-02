@@ -12,12 +12,13 @@ import { CHECKED, HUB, fileBase, size, type Directory } from "../../data/directo
 import { statePath } from "../../data/state-lists";
 const { dir } = Astro.props as { dir: Directory };
 const { data } = dir;
+const checked = dir.checked ?? CHECKED;
 const total = data.total.toLocaleString("en-US");
 const heads = data.show.map((i) => data.columns[i]);
 const file = fileBase(dir);
 const id = data.slug.replace(/_/g, "-");
 const url = `https://www.cleanrowsdata.com${dir.path}`;
-const cite = `Clean Rows, ${dir.h1}, based on ${dir.source.name} data, checked on ${CHECKED}. ${url}`;
+const cite = `Clean Rows, ${dir.h1}, based on ${dir.source.name} data, checked on ${checked}. ${url}`;
 const initials = (t: string) => t.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
 const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 ---
@@ -36,7 +37,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
     fileName: `list_of_${data.slug}.xlsx`,
     subline: `${total} rows · ${data.columns.length} columns`,
     rows: dir.data.top.slice(0, 3).map((r) => ({ initials: initials(r[0]), title: r[0].split(",")[0] })),
-    chips: ["Excel and CSV", `Checked ${CHECKED}`],
+    chips: ["Excel and CSV", `Checked ${checked}`],
   }}
   strip={[
     { strong: "Official register", sub: `${dir.source.name}, ${dir.source.date}` },
@@ -96,7 +97,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
       </div>
       <a class="ed-button ed-primary" href="#contact" data-sample>Contact us <span aria-hidden="true">↗</span></a>
     </div>
-    <p class="ed-note">The file has {data.columns.length} columns: {data.columns.map((t, i) => (i ? t.charAt(0).toLowerCase() + t.slice(1) : t)).join(", ").replace(/, ([^,]*)$/, " and $1").replace(/\b(zIP|cMS|nCUA|fDIC|nCES|hRSA)\b/g, (m) => m.toUpperCase())}.</p>
+    <p class="ed-note">The file has {data.columns.length} columns: {data.columns.map((t, i) => (i ? t.charAt(0).toLowerCase() + t.slice(1) : t)).join(", ").replace(/, ([^,]*)$/, " and $1").replace(/\b(zIP|tTB|cMS|nCUA|fDIC|nCES|hRSA|eIA|ePA|fAA|nTD|hUD)\b/g, (m) => m.toUpperCase())}.</p>
   </div>
 </section>
 
@@ -173,10 +174,10 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
         <thead><tr><th scope="col">What you get</th><th scope="col">This free list</th><th scope="col">A Clean Rows list</th></tr></thead>
         <tbody>
           {[
-            ["Organizations", `All ${total} in the register`, "Only those that fit your brief"],
+            ["Organizations", dir.checked ? `All ${total} on this list` : `All ${total} in the register`, "Only those that fit your brief"],
             ["Contacts", "None", cap(dir.list.who)],
             ["Business email", "None", "Verified before delivery"],
-            ["Phone", data.columns.includes("Phone") ? "Main phone" : "None", "Company phone, plus a mobile where a public source lists one"],
+            ["Phone", data.columns.includes("Phone") ? "Main phone" : data.columns.includes("Phone of the owner") ? "Phone of the owner where the FAA has one" : "None", "Company phone, plus a mobile where a public source lists one"],
             ["LinkedIn", "None", "Person and company profile where found"],
             ["Price", "Free", "10,000 contacts for $199, no subscription"],
           ].map(([a, b, c]) => (<tr><th scope="row">{a}</th><td data-label="This free list">{b}</td><td data-label="A Clean Rows list">{c}</td></tr>))}
@@ -212,7 +213,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
     <div>
       {dir.about.map(([head, text]) => (<><h3 class="ed-subhead">{head}</h3><p><InlineLinks text={text} /></p></>))}
       <h3 class="ed-subhead">Who we are not</h3>
-      <p>Clean Rows is not part of the {dir.source.short} and the agency did not review this page. We did not call the phone numbers. If a row is wrong, the register is the place to correct it.</p>
+      <p>Clean Rows is not part of the {dir.source.label} and the agency did not review this page.{!dir.checked || data.columns.some((c) => c.startsWith("Phone")) ? " We did not call the phone numbers." : ""} If a row is wrong, the register is the place to correct it.</p>
     </div>
   </div>
 </section>
@@ -230,12 +231,12 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
         <button type="button" class="button cta-secondary" data-copy-cite="dir-cite-line" data-copy-status="dir-cite-status" aria-label="Copy citation line">Copy citation</button>
         <span id="dir-cite-status" role="status" aria-live="polite" class="ed-note"></span>
       </div>
-      <p><strong>Source:</strong> <a class="ed-inline" href={dir.source.url} rel="noopener">{dir.source.name}</a>, {dir.source.date}. <strong>Checked:</strong> {CHECKED}.</p>
+      <p><strong>Source:</strong> <a class="ed-inline" href={dir.source.url} rel="noopener">{dir.source.name}</a>, {dir.source.date}. <strong>Checked:</strong> {checked}.</p>
     </div>
   </div>
 </section>
 
 <FAQ tint title={`Questions about the ${dir.name.replace("List of", "list of")}`} items={dir.faqs} />
-<Related items={[[dir.list.href, cap(dir.list.label), `Contacts by role: ${dir.list.who}.`], ...dir.related, [HUB[0], "All free company lists", "Ten lists from official registers as Excel and CSV."], ["/pricing", "Pricing", "10,000 contacts for $199, paid once. No seats."]]} />
+<Related items={[[dir.list.href, cap(dir.list.label), `Contacts by role: ${dir.list.who}.`], ...dir.related, [HUB[0], "All free company lists", "Every list from an official register as Excel and CSV."], ["/pricing", "Pricing", "10,000 contacts for $199, paid once. No seats."]]} />
 <Contact sampleOnly team="Other" heading="Test us with" emphasis="a free sample." closing="Costs you nothing." />
 <script is:inline defer src={asset("/directory.js")} data-id={id}></script>

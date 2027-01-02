@@ -1,0 +1,1020 @@
+{
+ "slug": "school_districts",
+ "total": 13315,
+ "columns": [
+  "School district",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "Phone",
+  "Website",
+  "Grades",
+  "Schools",
+  "Part of a supervisory union",
+  "NCES district ID"
+ ],
+ "show": [
+  0,
+  2,
+  3,
+  8,
+  7,
+  6
+ ],
+ "top": [
+  [
+   "Puerto Rico Department of Education",
+   "Hato Rey",
+   "PR",
+   "864",
+   "PK to 12",
+   "www.de.pr.gov"
+  ],
+  [
+   "Los Angeles Unified",
+   "Los Angeles",
+   "CA",
+   "784",
+   "K to 12",
+   "www.lausd.org"
+  ],
+  [
+   "Chicago Public Schools District 299",
+   "Chicago",
+   "IL",
+   "641",
+   "PK to 12",
+   "www.cps.edu"
+  ],
+  [
+   "Miami-Dade",
+   "Miami",
+   "FL",
+   "530",
+   "PK to 12",
+   "www.dadeschools.net"
+  ],
+  [
+   "Clark County",
+   "Las Vegas",
+   "NV",
+   "368",
+   "PK to 12",
+   "www.ccsd.net"
+  ],
+  [
+   "Broward",
+   "Fort Lauderdale",
+   "FL",
+   "323",
+   "PK to 12",
+   "www.browardschools.com"
+  ],
+  [
+   "Hawaii Department of Education",
+   "Honolulu",
+   "HI",
+   "298",
+   "PK to 12",
+   "www.hawaiipublicschools.org"
+  ],
+  [
+   "Hillsborough",
+   "Tampa",
+   "FL",
+   "294",
+   "PK to 12",
+   "www.sdhc.k12.fl.us"
+  ],
+  [
+   "Orange",
+   "Orlando",
+   "FL",
+   "275",
+   "PK to 12",
+   "www.ocps.net"
+  ],
+  [
+   "Houston ISD",
+   "Houston",
+   "TX",
+   "273",
+   "PK to 12",
+   "www.houstonisd.org"
+  ],
+  [
+   "Dallas ISD",
+   "Dallas",
+   "TX",
+   "237",
+   "PK to 12",
+   "www.dallasisd.org"
+  ],
+  [
+   "Palm Beach",
+   "West Palm Beach",
+   "FL",
+   "236",
+   "PK to 12",
+   "www.palmbeachschools.org"
+  ],
+  [
+   "Philadelphia City SD",
+   "Philadelphia",
+   "PA",
+   "220",
+   "PK to 12",
+   "www.philasd.org"
+  ],
+  [
+   "Fairfax County Public Schools",
+   "Falls Church",
+   "VA",
+   "218",
+   "PK to 12",
+   "www.fcps.edu"
+  ],
+  [
+   "Montgomery County Public Schools",
+   "Rockville",
+   "MD",
+   "212",
+   "PK to 12",
+   "www.montgomeryschoolsmd.org"
+  ],
+  [
+   "Memphis-Shelby County Schools",
+   "Memphis",
+   "TN",
+   "209",
+   "PK to 12",
+   "www.scsk12.org"
+  ],
+  [
+   "Wake County Schools",
+   "Cary",
+   "NC",
+   "202",
+   "PK to 13",
+   "www.wcpss.net"
+  ],
+  [
+   "Duval",
+   "Jacksonville",
+   "FL",
+   "199",
+   "PK to 12",
+   "www.duvalschools.org"
+  ],
+  [
+   "Prince George's County Public Schools",
+   "Upper Marlboro",
+   "MD",
+   "198",
+   "PK to 12",
+   "www.pgcps.org"
+  ],
+  [
+   "School District No. 1",
+   "Denver",
+   "CO",
+   "191",
+   "PK to 12",
+   "www.dpsk12.org"
+  ],
+  [
+   "Charlotte-Mecklenburg Schools",
+   "Charlotte",
+   "NC",
+   "185",
+   "PK to 13",
+   "www.cmsk12.org"
+  ],
+  [
+   "Baltimore County Public Schools",
+   "Towson",
+   "MD",
+   "177",
+   "PK to 12",
+   "www.bcps.org"
+  ],
+  [
+   "Albuquerque Public Schools",
+   "Albuquerque",
+   "NM",
+   "175",
+   "PK to 12",
+   "www.aps.edu"
+  ],
+  [
+   "San Diego Unified",
+   "San Diego",
+   "CA",
+   "175",
+   "K to 12",
+   "www.sandiegounified.org"
+  ],
+  [
+   "Jefferson County",
+   "Louisville",
+   "KY",
+   "171",
+   "PK to 12",
+   "www.jefferson.kyschools.us"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AS",
+   "American Samoa"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MH",
+   "Marshall Islands"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "FM",
+   "Micronesia"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "MP",
+   "Northern Mariana Islands"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PW",
+   "Palau"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "140",
+   "1,500",
+   "0",
+   "14",
+   "Mobile County"
+  ],
+  [
+   "Alaska",
+   "52",
+   "481",
+   "6",
+   "5",
+   "Anchorage School District"
+  ],
+  [
+   "Arizona",
+   "223",
+   "1,546",
+   "63",
+   "18",
+   "Tucson Unified District"
+  ],
+  [
+   "Arkansas",
+   "233",
+   "984",
+   "1",
+   "6",
+   "Little Rock School District"
+  ],
+  [
+   "California",
+   "987",
+   "9,226",
+   "230",
+   "106",
+   "Los Angeles Unified"
+  ],
+  [
+   "Colorado",
+   "178",
+   "1,817",
+   "17",
+   "22",
+   "School District No. 1"
+  ],
+  [
+   "Connecticut",
+   "168",
+   "926",
+   "40",
+   "7",
+   "Hartford School District"
+  ],
+  [
+   "Delaware",
+   "19",
+   "208",
+   "2",
+   "3",
+   "Christina School District"
+  ],
+  [
+   "District of Columbia",
+   "1",
+   "117",
+   "0",
+   "1",
+   "District of Columbia Public Schools"
+  ],
+  [
+   "Florida",
+   "67",
+   "4,160",
+   "0",
+   "37",
+   "Miami-Dade"
+  ],
+  [
+   "Georgia",
+   "180",
+   "2,235",
+   "2",
+   "25",
+   "Gwinnett County"
+  ],
+  [
+   "Hawaii",
+   "1",
+   "298",
+   "0",
+   "1",
+   "Hawaii Department of Education"
+  ],
+  [
+   "Idaho",
+   "114",
+   "709",
+   "17",
+   "6",
+   "Joint School District No. 2"
+  ],
+  [
+   "Illinois",
+   "855",
+   "3,981",
+   "209",
+   "19",
+   "Chicago Public Schools District 299"
+  ],
+  [
+   "Indiana",
+   "291",
+   "1,786",
+   "2",
+   "9",
+   "Fort Wayne Community Schools"
+  ],
+  [
+   "Iowa",
+   "325",
+   "1,314",
+   "14",
+   "6",
+   "Des Moines Independent Comm School District"
+  ],
+  [
+   "Kansas",
+   "285",
+   "1,348",
+   "3",
+   "6",
+   "Wichita"
+  ],
+  [
+   "Kentucky",
+   "171",
+   "1,488",
+   "11",
+   "11",
+   "Jefferson County"
+  ],
+  [
+   "Louisiana",
+   "69",
+   "1,147",
+   "0",
+   "19",
+   "Jefferson Parish"
+  ],
+  [
+   "Maine",
+   "253",
+   "559",
+   "83",
+   "0",
+   "Portland Public Schools"
+  ],
+  [
+   "Maryland",
+   "24",
+   "1,405",
+   "0",
+   "16",
+   "Montgomery County Public Schools"
+  ],
+  [
+   "Massachusetts",
+   "323",
+   "1,731",
+   "87",
+   "9",
+   "Boston"
+  ],
+  [
+   "Michigan",
+   "536",
+   "2,887",
+   "72",
+   "13",
+   "Detroit Public Schools Community District"
+  ],
+  [
+   "Minnesota",
+   "329",
+   "2,126",
+   "4",
+   "20",
+   "Minneapolis Public School District"
+  ],
+  [
+   "Mississippi",
+   "138",
+   "1,002",
+   "1",
+   "5",
+   "DeSoto County School District"
+  ],
+  [
+   "Missouri",
+   "518",
+   "2,275",
+   "70",
+   "19",
+   "St. Louis City"
+  ],
+  [
+   "Montana",
+   "390",
+   "840",
+   "171",
+   "1",
+   "Billings Elem"
+  ],
+  [
+   "Nebraska",
+   "244",
+   "1,045",
+   "0",
+   "7",
+   "Omaha Public Schools"
+  ],
+  [
+   "Nevada",
+   "17",
+   "640",
+   "0",
+   "4",
+   "Clark County"
+  ],
+  [
+   "New Hampshire",
+   "182",
+   "459",
+   "85",
+   "2",
+   "Manchester School District"
+  ],
+  [
+   "New Jersey",
+   "559",
+   "2,349",
+   "171",
+   "8",
+   "Newark Public School District"
+  ],
+  [
+   "New Mexico",
+   "89",
+   "800",
+   "0",
+   "8",
+   "Albuquerque Public Schools"
+  ],
+  [
+   "New York",
+   "716",
+   "4,394",
+   "99",
+   "37",
+   "New York City Geographic District # 2"
+  ],
+  [
+   "North Carolina",
+   "121",
+   "2,487",
+   "6",
+   "39",
+   "Wake County Schools"
+  ],
+  [
+   "North Dakota",
+   "167",
+   "512",
+   "18",
+   "4",
+   "Bismarck 1"
+  ],
+  [
+   "Ohio",
+   "619",
+   "3,125",
+   "9",
+   "12",
+   "Columbus City Schools District"
+  ],
+  [
+   "Oklahoma",
+   "506",
+   "1,704",
+   "90",
+   "8",
+   "Tulsa"
+  ],
+  [
+   "Oregon",
+   "173",
+   "1,234",
+   "25",
+   "13",
+   "Portland SD 1J"
+  ],
+  [
+   "Pennsylvania",
+   "500",
+   "2,660",
+   "3",
+   "5",
+   "Philadelphia City SD"
+  ],
+  [
+   "Rhode Island",
+   "36",
+   "267",
+   "3",
+   "2",
+   "Providence"
+  ],
+  [
+   "South Carolina",
+   "75",
+   "1,161",
+   "3",
+   "18",
+   "Greenville 01"
+  ],
+  [
+   "South Dakota",
+   "147",
+   "670",
+   "0",
+   "2",
+   "Sioux Falls School District 49-5"
+  ],
+  [
+   "Tennessee",
+   "141",
+   "1,859",
+   "7",
+   "15",
+   "Memphis-Shelby County Schools"
+  ],
+  [
+   "Texas",
+   "1,022",
+   "8,246",
+   "221",
+   "94",
+   "Houston ISD"
+  ],
+  [
+   "Utah",
+   "41",
+   "944",
+   "0",
+   "13",
+   "Davis District"
+  ],
+  [
+   "Vermont",
+   "129",
+   "295",
+   "46",
+   "0",
+   "Burlington School District"
+  ],
+  [
+   "Virginia",
+   "131",
+   "2,018",
+   "0",
+   "24",
+   "Fairfax County Public Schools"
+  ],
+  [
+   "Washington",
+   "298",
+   "2,448",
+   "57",
+   "31",
+   "Seattle School District No. 1"
+  ],
+  [
+   "West Virginia",
+   "55",
+   "654",
+   "0",
+   "9",
+   "Kanawha County Schools"
+  ],
+  [
+   "Wisconsin",
+   "420",
+   "2,098",
+   "43",
+   "10",
+   "Milwaukee School District"
+  ],
+  [
+   "Wyoming",
+   "48",
+   "334",
+   "3",
+   "3",
+   "Laramie County School District #1"
+  ],
+  [
+   "Territories",
+   "9",
+   "986",
+   "0",
+   "4",
+   "Puerto Rico Department of Education"
+  ],
+  [
+   "Total",
+   "13,315",
+   "91,485",
+   "1,994",
+   "776",
+   "Puerto Rico Department of Education"
+  ]
+ ],
+ "facts": {
+  "total": "13,315",
+  "s": [
+   [
+    "Texas",
+    "1,022"
+   ],
+   [
+    "California",
+    "987"
+   ],
+   [
+    "Illinois",
+    "855"
+   ],
+   [
+    "New York",
+    "716"
+   ],
+   [
+    "Ohio",
+    "619"
+   ]
+  ],
+  "schools": "91,485",
+  "one": "1,994",
+  "none": "125",
+  "noneTop": [
+   [
+    "Maine",
+    "61"
+   ],
+   [
+    "Vermont",
+    "25"
+   ],
+   [
+    "New Hampshire",
+    "15"
+   ]
+  ],
+  "small": "8,446",
+  "smallS": "63 percent",
+  "over100": "54",
+  "over100S": "12 percent",
+  "middle": "3",
+  "web": "12,097",
+  "phone": "13,315",
+  "part": "173",
+  "first": [
+   "Puerto Rico Department of Education",
+   "PR",
+   "864"
+  ],
+  "closed": "43",
+  "charter": "4,215",
+  "service": "755",
+  "all": "19,711",
+  "second": [
+   "Los Angeles Unified",
+   "CA",
+   "784"
+  ],
+  "nyc": "33",
+  "fed": "174",
+  "base": "13,306"
+ },
+ "bytes": {
+  "csv": 1522027,
+  "xlsx": 1164214
+ },
+ "extra": [
+  [
+   "No school of its own",
+   "125",
+   "1 percent",
+   "0",
+   "0 percent",
+   "Maine"
+  ],
+  [
+   "1 school",
+   "1,994",
+   "15 percent",
+   "1,994",
+   "2 percent",
+   "California"
+  ],
+  [
+   "2 to 4 schools",
+   "6,452",
+   "48 percent",
+   "18,367",
+   "20 percent",
+   "Texas"
+  ],
+  [
+   "5 to 9 schools",
+   "2,845",
+   "21 percent",
+   "18,229",
+   "20 percent",
+   "California"
+  ],
+  [
+   "10 to 24 schools",
+   "1,329",
+   "10 percent",
+   "19,286",
+   "21 percent",
+   "California"
+  ],
+  [
+   "25 to 99 schools",
+   "516",
+   "4 percent",
+   "22,368",
+   "24 percent",
+   "California"
+  ],
+  [
+   "100 schools or more",
+   "54",
+   "less than 1 percent",
+   "11,241",
+   "12 percent",
+   "Florida"
+  ]
+ ]
+}

@@ -93,7 +93,7 @@ export const GET: APIRoute = async ({ site }) => {
 
   const sections = [
     group("Free company lists (full files, no signup)", [
-      ["/directories", "All free company lists", "Ten lists of US organizations from official registers. Names, addresses and sizes, no emails and no names of people."],
+      ["/directories", "All free company lists", "Lists of US organizations from official registers. Names, addresses and sizes, no emails and no names of people."],
       ...directories.map((d): Link => [d.path, d.h1, `${d.data.total.toLocaleString("en-US")} ${d.many} from ${d.source.name}, ${d.source.date}. CSV: https://www.cleanrowsdata.com${fileBase(d)}.csv`]),
       ...stateLists.map((d): Link => [d.path, d.h1, `${d.data.total.toLocaleString("en-US")} ${d.national.many} from ${d.national.source.name}, ${d.national.source.date}. CSV: https://www.cleanrowsdata.com${d.file}`]),
     ]),

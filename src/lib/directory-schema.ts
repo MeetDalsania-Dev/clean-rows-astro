@@ -26,7 +26,7 @@ export const datasetSchema = (dir: Directory) => ({
   name: dir.h1,
   description: dir.intro,
   url: `${ORIGIN}${dir.path}`,
-  dateModified: CHECKED_ISO,
+  dateModified: dir.checkedIso ?? CHECKED_ISO,
   spatialCoverage: { "@type": "Place", name: "United States" },
   isAccessibleForFree: true,
   isBasedOn: dir.source.url,

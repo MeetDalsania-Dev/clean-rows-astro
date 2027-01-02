@@ -1,0 +1,1115 @@
+{
+ "slug": "landfills",
+ "total": 2623,
+ "columns": [
+  "Landfill",
+  "Address",
+  "City",
+  "State",
+  "County",
+  "ZIP",
+  "Status",
+  "Owner",
+  "Owner type",
+  "Operator",
+  "Year opened",
+  "Year closed or planned to close",
+  "Tons in place",
+  "Tons a year",
+  "Year of the yearly tons",
+  "Gas collection",
+  "EPA landfill number"
+ ],
+ "show": [
+  0,
+  2,
+  3,
+  6,
+  7,
+  12
+ ],
+ "top": [
+  [
+   "McCarty Road Landfill",
+   "Houston",
+   "TX",
+   "Open",
+   "Republic Services, Inc.",
+   "102,698,106"
+  ],
+  [
+   "Olinda Alpha Sanitary Landfill",
+   "Brea",
+   "CA",
+   "Open",
+   "County of Orange - OC Waste & Recycling",
+   "92,800,120"
+  ],
+  [
+   "Apex Regional Landfill",
+   "Las Vegas",
+   "NV",
+   "Open",
+   "Republic Services, Inc.",
+   "80,704,773"
+  ],
+  [
+   "Denver Arapahoe Disposal Site (DADS)",
+   "Aurora",
+   "CO",
+   "Open",
+   "City and County of Denver",
+   "77,765,921"
+  ],
+  [
+   "Monarch Hill Landfill",
+   "Pompano Beach",
+   "FL",
+   "Open",
+   "WM",
+   "77,055,682"
+  ],
+  [
+   "Sunshine Canyon Landfill",
+   "Sylmar",
+   "CA",
+   "Open",
+   "Republic Services, Inc.",
+   "72,985,822"
+  ],
+  [
+   "DFW Recycling & Disposal Facility",
+   "Lewisville",
+   "TX",
+   "Open",
+   "WM",
+   "72,550,188"
+  ],
+  [
+   "Arbor Hills Landfill",
+   "Northville",
+   "MI",
+   "Open",
+   "GFL Environmental USA Inc.",
+   "72,077,200"
+  ],
+  [
+   "Rumpke Sanitary Landfill, Inc.",
+   "Cincinnati",
+   "OH",
+   "Open",
+   "Rumpke",
+   "70,517,484"
+  ],
+  [
+   "Altamont Landfill & Resource Recovery Facility",
+   "Livermore",
+   "CA",
+   "Open",
+   "WM",
+   "68,280,716"
+  ],
+  [
+   "Columbia Ridge Landfill",
+   "Arlington",
+   "OR",
+   "Open",
+   "WM",
+   "66,976,355"
+  ],
+  [
+   "Woodland Meadows Landfill",
+   "Wayne",
+   "MI",
+   "Open",
+   "WM",
+   "66,427,650"
+  ],
+  [
+   "Roosevelt Regional MSW Landfill",
+   "Roosevelt",
+   "WA",
+   "Open",
+   "Republic Services, Inc.",
+   "64,964,161"
+  ],
+  [
+   "Frank R. Bowerman Sanitary Landfill",
+   "Irvine",
+   "CA",
+   "Open",
+   "County of Orange - OC Waste & Recycling",
+   "64,319,453"
+  ],
+  [
+   "El Sobrante Sanitary Landfill",
+   "Corona",
+   "CA",
+   "Open",
+   "WM",
+   "61,536,484"
+  ],
+  [
+   "Newton County Landfill",
+   "Brook",
+   "IN",
+   "Open",
+   "Republic Services, Inc.",
+   "58,604,391"
+  ],
+  [
+   "McCommas Bluff Landfill",
+   "Dallas",
+   "TX",
+   "Open",
+   "City of Dallas",
+   "58,349,377"
+  ],
+  [
+   "Livingston Landfill",
+   "Pontiac",
+   "IL",
+   "Open",
+   "Republic Services, Inc.",
+   "56,491,509"
+  ],
+  [
+   "Carleton Farms Landfill",
+   "New Boston",
+   "MI",
+   "Open",
+   "Republic Services, Inc.",
+   "55,838,507"
+  ],
+  [
+   "Pine Tree Acres Landfill Inc.",
+   "Lenox",
+   "MI",
+   "Open",
+   "WM",
+   "52,948,725"
+  ],
+  [
+   "Keystone Sanitary Landfill, Inc.",
+   "Dunmore",
+   "PA",
+   "Open",
+   "Keystone Sanitary Landfill, Inc.",
+   "52,825,826"
+  ],
+  [
+   "Seneca Meadows SWMF",
+   "Waterloo",
+   "NY",
+   "Open",
+   "Waste Connections, Inc.",
+   "52,621,226"
+  ],
+  [
+   "Tower Landfill Inc.",
+   "Commerce City",
+   "CO",
+   "Open",
+   "Republic Services, Inc.",
+   "49,212,241"
+  ],
+  [
+   "Chiquita Canyon Sanitary Landfill",
+   "Castaic",
+   "CA",
+   "Open",
+   "Waste Connections, Inc.",
+   "47,907,772"
+  ],
+  [
+   "West Miramar Sanitary Landfill",
+   "San Diego",
+   "CA",
+   "Open",
+   "United States Navy",
+   "47,380,561"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "43",
+   "27",
+   "16",
+   "21",
+   "208 million",
+   "Timberlands Landfill"
+  ],
+  [
+   "Alaska",
+   "8",
+   "5",
+   "3",
+   "4",
+   "24 million",
+   "Anchorage Regional Landfill"
+  ],
+  [
+   "Arizona",
+   "40",
+   "24",
+   "16",
+   "22",
+   "283 million",
+   "Butterfield Station Landfill"
+  ],
+  [
+   "Arkansas",
+   "29",
+   "21",
+   "8",
+   "10",
+   "90 million",
+   "Two Pine Landfill"
+  ],
+  [
+   "California",
+   "295",
+   "114",
+   "175",
+   "158",
+   "2.0 billion",
+   "Olinda Alpha Sanitary Landfill"
+  ],
+  [
+   "Colorado",
+   "37",
+   "25",
+   "12",
+   "15",
+   "289 million",
+   "Denver Arapahoe Disposal Site (DADS)"
+  ],
+  [
+   "Connecticut",
+   "24",
+   "1",
+   "23",
+   "10",
+   "32 million",
+   "Manchester Landfill"
+  ],
+  [
+   "Delaware",
+   "4",
+   "3",
+   "1",
+   "3",
+   "37 million",
+   "Cherry Island Landfill"
+  ],
+  [
+   "District of Columbia",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "None"
+  ],
+  [
+   "Florida",
+   "75",
+   "38",
+   "37",
+   "43",
+   "613 million",
+   "Monarch Hill Landfill"
+  ],
+  [
+   "Georgia",
+   "77",
+   "43",
+   "32",
+   "46",
+   "405 million",
+   "Pine Bluff Landfill"
+  ],
+  [
+   "Hawaii",
+   "15",
+   "8",
+   "7",
+   "6",
+   "44 million",
+   "Waimanalo Gulch Landfill & Ash Monofill"
+  ],
+  [
+   "Idaho",
+   "31",
+   "20",
+   "9",
+   "5",
+   "41 million",
+   "Ada County Landfill"
+  ],
+  [
+   "Illinois",
+   "92",
+   "36",
+   "54",
+   "67",
+   "711 million",
+   "Livingston Landfill"
+  ],
+  [
+   "Indiana",
+   "88",
+   "28",
+   "57",
+   "29",
+   "424 million",
+   "Newton County Landfill"
+  ],
+  [
+   "Iowa",
+   "48",
+   "40",
+   "7",
+   "11",
+   "111 million",
+   "Metro Park East Landfill"
+  ],
+  [
+   "Kansas",
+   "64",
+   "48",
+   "16",
+   "15",
+   "133 million",
+   "Johnson County Landfill"
+  ],
+  [
+   "Kentucky",
+   "38",
+   "23",
+   "15",
+   "23",
+   "218 million",
+   "Outer Loop Recycling and Disposal Facility"
+  ],
+  [
+   "Louisiana",
+   "37",
+   "23",
+   "14",
+   "15",
+   "205 million",
+   "River Birch Landfill"
+  ],
+  [
+   "Maine",
+   "19",
+   "6",
+   "13",
+   "9",
+   "34 million",
+   "Juniper Ridge Landfill"
+  ],
+  [
+   "Maryland",
+   "48",
+   "18",
+   "29",
+   "26",
+   "127 million",
+   "Brown Station Road Sanitary Landfill"
+  ],
+  [
+   "Massachusetts",
+   "50",
+   "6",
+   "44",
+   "32",
+   "112 million",
+   "Fitchburg-Westminster Landfill"
+  ],
+  [
+   "Michigan",
+   "60",
+   "46",
+   "14",
+   "48",
+   "704 million",
+   "Arbor Hills Landfill"
+  ],
+  [
+   "Minnesota",
+   "35",
+   "20",
+   "15",
+   "24",
+   "105 million",
+   "Pine Bend Landfill"
+  ],
+  [
+   "Mississippi",
+   "27",
+   "20",
+   "7",
+   "11",
+   "111 million",
+   "Little Dixie Landfill"
+  ],
+  [
+   "Missouri",
+   "105",
+   "17",
+   "88",
+   "26",
+   "192 million",
+   "Champ Landfill"
+  ],
+  [
+   "Montana",
+   "30",
+   "26",
+   "4",
+   "4",
+   "31 million",
+   "Missoula Landfill"
+  ],
+  [
+   "Nebraska",
+   "32",
+   "21",
+   "11",
+   "7",
+   "82 million",
+   "Douglas County Recycling and Disposal Facility Landfill"
+  ],
+  [
+   "Nevada",
+   "26",
+   "21",
+   "5",
+   "3",
+   "157 million",
+   "Apex Regional Landfill"
+  ],
+  [
+   "New Hampshire",
+   "47",
+   "6",
+   "36",
+   "8",
+   "64 million",
+   "Turnkey Recycling and Environmental Enterprise (TREE)"
+  ],
+  [
+   "New Jersey",
+   "28",
+   "12",
+   "15",
+   "27",
+   "275 million",
+   "Ocean County Landfill"
+  ],
+  [
+   "New Mexico",
+   "17",
+   "12",
+   "5",
+   "6",
+   "79 million",
+   "Camino Real Landfill"
+  ],
+  [
+   "New York",
+   "86",
+   "25",
+   "60",
+   "49",
+   "519 million",
+   "Seneca Meadows SWMF"
+  ],
+  [
+   "North Carolina",
+   "122",
+   "40",
+   "82",
+   "52",
+   "325 million",
+   "Charlotte Motor Speedway Landfill V"
+  ],
+  [
+   "North Dakota",
+   "14",
+   "13",
+   "1",
+   "1",
+   "17 million",
+   "City of Fargo Landfill"
+  ],
+  [
+   "Ohio",
+   "72",
+   "37",
+   "35",
+   "47",
+   "653 million",
+   "Rumpke Sanitary Landfill, Inc."
+  ],
+  [
+   "Oklahoma",
+   "36",
+   "31",
+   "5",
+   "15",
+   "152 million",
+   "East Oak Sanitary Landfill"
+  ],
+  [
+   "Oregon",
+   "24",
+   "19",
+   "5",
+   "11",
+   "183 million",
+   "Columbia Ridge Landfill"
+  ],
+  [
+   "Pennsylvania",
+   "72",
+   "41",
+   "30",
+   "56",
+   "740 million",
+   "Keystone Sanitary Landfill, Inc."
+  ],
+  [
+   "Rhode Island",
+   "5",
+   "1",
+   "4",
+   "2",
+   "43 million",
+   "Central Landfill"
+  ],
+  [
+   "South Carolina",
+   "48",
+   "16",
+   "32",
+   "21",
+   "190 million",
+   "Richland County Landfill"
+  ],
+  [
+   "South Dakota",
+   "9",
+   "8",
+   "1",
+   "2",
+   "17 million",
+   "Sioux Falls Regional Sanitary Landfill (SFRSL)"
+  ],
+  [
+   "Tennessee",
+   "127",
+   "31",
+   "96",
+   "24",
+   "275 million",
+   "South Shelby Landfill"
+  ],
+  [
+   "Texas",
+   "129",
+   "88",
+   "39",
+   "88",
+   "1.2 billion",
+   "McCarty Road Landfill"
+  ],
+  [
+   "Utah",
+   "54",
+   "28",
+   "26",
+   "7",
+   "104 million",
+   "Salt Lake Valley Landfill"
+  ],
+  [
+   "Vermont",
+   "9",
+   "1",
+   "8",
+   "5",
+   "16 million",
+   "NEWSVT Landfill"
+  ],
+  [
+   "Virginia",
+   "74",
+   "41",
+   "33",
+   "45",
+   "392 million",
+   "Atlantic Waste Disposal Inc."
+  ],
+  [
+   "Washington",
+   "54",
+   "15",
+   "39",
+   "28",
+   "242 million",
+   "Roosevelt Regional MSW Landfill"
+  ],
+  [
+   "West Virginia",
+   "22",
+   "18",
+   "3",
+   "11",
+   "60 million",
+   "Meadowfill Landfill"
+  ],
+  [
+   "Wisconsin",
+   "56",
+   "26",
+   "30",
+   "36",
+   "303 million",
+   "Orchard Ridge Recycling and Disposal Facility"
+  ],
+  [
+   "Wyoming",
+   "5",
+   "5",
+   "0",
+   "1",
+   "11 million",
+   "Casper Balefill"
+  ],
+  [
+   "Territories",
+   "36",
+   "24",
+   "12",
+   "8",
+   "99 million",
+   "El Coqui Landfill"
+  ],
+  [
+   "Total",
+   "2,623",
+   "1,266",
+   "1,329",
+   "1,243",
+   "13.5 billion",
+   "McCarty Road Landfill"
+  ]
+ ],
+ "facts": {
+  "total": "2,623",
+  "s": [
+   [
+    "California",
+    "295"
+   ],
+   [
+    "Texas",
+    "129"
+   ],
+   [
+    "Tennessee",
+    "127"
+   ],
+   [
+    "North Carolina",
+    "122"
+   ],
+   [
+    "Missouri",
+    "105"
+   ]
+  ],
+  "so": [
+   [
+    "California",
+    "114"
+   ],
+   [
+    "Texas",
+    "88"
+   ],
+   [
+    "Kansas",
+    "48"
+   ],
+   [
+    "Michigan",
+    "46"
+   ],
+   [
+    "Georgia",
+    "43"
+   ]
+  ],
+  "raw": "2,641",
+  "gone": "18",
+  "open": "1,266",
+  "closed": "1,329",
+  "unknown": "28",
+  "pub": "1,681",
+  "pubO": "776",
+  "pubOS": "61 percent",
+  "priv": "848",
+  "privO": "486",
+  "privW": "66 percent",
+  "wm": "249",
+  "wmO": "168",
+  "rep": "224",
+  "repO": "139",
+  "twoS": "24 percent",
+  "twoW": "49 percent",
+  "waste": "13.5 billion",
+  "wasteO": "10.2 billion",
+  "gasO": "745",
+  "gasOS": "59 percent",
+  "nogas": "408",
+  "gasX": "113",
+  "top": [
+   [
+    "Puente Hills Landfill",
+    "California",
+    "142 million",
+    "Closed"
+   ],
+   [
+    "Fresh Kills Sanitary Landfill",
+    "New York",
+    "135 million",
+    "Closed"
+   ],
+   [
+    "McCarty Road Landfill",
+    "Texas",
+    "103 million",
+    "Open"
+   ]
+  ],
+  "first": [
+   [
+    "McCarty Road Landfill",
+    "Texas",
+    "103 million"
+   ],
+   [
+    "Olinda Alpha Sanitary Landfill",
+    "California",
+    "93 million"
+   ],
+   [
+    "Apex Regional Landfill",
+    "Nevada",
+    "81 million"
+   ]
+  ],
+  "soon": "295",
+  "soonS": "23 percent",
+  "yearO": "1,103",
+  "addr": "2,172"
+ },
+ "bytes": {
+  "csv": 410478,
+  "xlsx": 287928
+ },
+ "extra": [
+  [
+   "Cities, counties and other public owners",
+   "1,681",
+   "776",
+   "61 percent",
+   "3.4 billion",
+   "34 percent",
+   "45 percent"
+  ],
+  [
+   "WM",
+   "249",
+   "168",
+   "13 percent",
+   "2.7 billion",
+   "26 percent",
+   "92 percent"
+  ],
+  [
+   "Republic Services",
+   "224",
+   "139",
+   "11 percent",
+   "2.3 billion",
+   "23 percent",
+   "88 percent"
+  ],
+  [
+   "Waste Connections",
+   "50",
+   "46",
+   "4 percent",
+   "541 million",
+   "5 percent",
+   "76 percent"
+  ],
+  [
+   "GFL Environmental",
+   "33",
+   "33",
+   "3 percent",
+   "359 million",
+   "4 percent",
+   "82 percent"
+  ],
+  [
+   "Rumpke",
+   "16",
+   "11",
+   "1 percent",
+   "154 million",
+   "2 percent",
+   "73 percent"
+  ],
+  [
+   "Noble Environmental",
+   "6",
+   "6",
+   "less than 1 percent",
+   "55 million",
+   "1 percent",
+   "100 percent"
+  ],
+  [
+   "All other owners and unknown",
+   "364",
+   "87",
+   "7 percent",
+   "649 million",
+   "6 percent",
+   "53 percent"
+  ]
+ ]
+}

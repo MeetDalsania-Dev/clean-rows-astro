@@ -11,12 +11,15 @@ import dialysis from "./directories/dialysis_centers.json";
 import healthCenters from "./directories/community_health_centers.json";
 import colleges from "./directories/colleges.json";
 import extra from "./directories/extra.json";
+import { moreDirectories } from "./directories-more";
 
 type Data = { slug: string; total: number; columns: string[]; show: number[]; top: string[][]; stateNames: string[][]; states: string[][]; facts: any; bytes: { csv: number; xlsx: number } };
 type Pair = [string, string];
 type Card = [href: string, title: string, text: string];
 export type Directory = {
   data: Data;
+  checked?: string; // only when the list was taken on another day than CHECKED
+  checkedIso?: string;
   path: string;
   name: string; // "List of banks"
   one: string;
@@ -151,7 +154,7 @@ export const directories: Directory[] = [
     ],
     about: [
       ["What counts as a credit union here", `Every credit union that filed a call report for September 2026 and has federal insurance: ${c.federal} with a federal charter and ${c.state} with a state charter.`],
-      ["What is left out", "A small number of state chartered credit unions with private insurance only are not in the file. Banks have [their own list](/directories/list-of-banks)."],
+      ["What is left out", "A small number of state chartered credit unions with private insurance only are not in the file. Banks have [their own list](/directories/list-of-banks). To see how small most credit unions are read [the average against the middle](/blog/how-big-is-the-average-credit-union)."],
       ["How names are written", "The NCUA file stores short names in capitals. We changed them to normal case and added Federal Credit Union or Credit Union. A trade name has its own column."],
       ["Where the phone comes from", `The phone and the address belong to the main office in the NCUA branch file. ${c.phone} rows have a phone number.`],
     ],
@@ -341,7 +344,7 @@ export const directories: Directory[] = [
     about: [
       ["What counts as a surgery center here", "A center with its own Medicare certification as an ambulatory surgical center. The status in the CMS file is active on 1 October 2026."],
       ["What is left out", "Centers that take only private pay and never asked for certification are missing. Surgery departments inside a hospital belong to the [list of hospitals](/directories/list-of-hospitals)."],
-      ["How specialties are recorded", "Centers name the kinds of surgery they do on their Medicare forms. The file can be older than the current offer, so check the website before you write about one specialty."],
+      ["How specialties are recorded", "Centers name the kinds of surgery they do on their Medicare forms. The file can be older than the current offer, so check the website before you write about one specialty. Our story compares [the specialties of old and new centers](/blog/what-do-surgery-centers-specialize-in)."],
       ["What we corrected", `${s.odd} centers show 30 or more operating rooms, one of them more than 5,000. These look like typing errors, so we left the field blank. Names are in normal case.`],
     ],
     use: [
@@ -594,7 +597,7 @@ export const directories: Directory[] = [
       ["What counts as a health center here", `An organization with at least one active site in the HRSA file: ${k.fqhc} with FQHC status and ${k.look} look alikes. We grouped the sites by the organization number of HRSA.`],
       ["Why we list organizations and not sites", "The head office signs contracts for all sites. A list of 18,000 sites would send you to school nurses and mobile vans. The number of sites is in its own column."],
       ["Where phone and website come from", `HRSA stores them for each site. We took the phone of the head office address where there is one and the website most sites use. ${k.web} rows have a website. Where an old web address belongs to somebody else today, the field is blank.`],
-      ["What is left out", "Private clinics, rural health clinics and free clinics without FQHC status are in other registers."],
+      ["What is left out", "Private clinics, rural health clinics and free clinics without FQHC status are in other registers. For the sites in schools see [the share by state](/blog/school-based-health-centers-by-state)."],
     ],
     use: [
       ["Use the number of sites as size", "An organization with 40 sites has a chief operating officer and an IT team. One with two sites has a director who does it all."],
@@ -655,7 +658,7 @@ export const directories: Directory[] = [
     ],
     about: [
       ["What counts as a college here", `An active school that awards degrees and reports to the federal education statistics system. ${u.four} run programs of four years or more and ${u.two} run two year programs.`],
-      ["What is left out", "Trade and beauty schools that give certificates but no degree are not here. Head offices of college systems are left out as well, because they teach no students."],
+      ["What is left out", "Trade and beauty schools that give certificates but no degree are not here. Head offices of college systems are left out as well, because they teach no students. For the sizes read [how many students a college has](/blog/how-many-students-does-a-college-have)."],
       ["What the student number means", "It is the number of different students over 12 months from July 2023 to June 2024. It is higher than a count on one day in fall."],
       ["What we left out on purpose", "The source file also names the president of each school. We removed names of people from every free file."],
     ],
@@ -682,6 +685,7 @@ export const directories: Directory[] = [
     ],
     card: "Students, control, level, phone and website for every school that awards degrees.",
   },
+  ...moreDirectories,
 ];
 
 export const directory = (path: string) => {

@@ -1,0 +1,1067 @@
+{
+ "slug": "airports",
+ "total": 4612,
+ "columns": [
+  "Airport",
+  "FAA code",
+  "Kind",
+  "City",
+  "State",
+  "County",
+  "Owner",
+  "Owner type",
+  "Phone of the owner",
+  "Longest runway in feet",
+  "Runways",
+  "Fuel",
+  "Control tower",
+  "Airline certificate",
+  "Acres",
+  "FAA site number"
+ ],
+ "show": [
+  0,
+  1,
+  3,
+  4,
+  9,
+  8
+ ],
+ "top": [
+  [
+   "Denver International",
+   "DEN",
+   "Denver",
+   "CO",
+   "16,000",
+   "(303) 342 2200"
+  ],
+  [
+   "Harry Reid International",
+   "LAS",
+   "Las Vegas",
+   "NV",
+   "14,835",
+   "(702) 261 5211"
+  ],
+  [
+   "John F Kennedy International",
+   "JFK",
+   "New York",
+   "NY",
+   "14,511",
+   "(212) 435 3640"
+  ],
+  [
+   "Albuquerque International Sunport",
+   "ABQ",
+   "Albuquerque",
+   "NM",
+   "13,793",
+   "(505) 768 3000"
+  ],
+  [
+   "Grant County International",
+   "MWH",
+   "Moses Lake",
+   "WA",
+   "13,503",
+   "(509) 762 5363"
+  ],
+  [
+   "Infinity One Oklahoma Spaceport",
+   "CSM",
+   "Burns Flat",
+   "OK",
+   "13,503",
+   "(580) 562 3500"
+  ],
+  [
+   "Rick Husband Amarillo International",
+   "AMA",
+   "Amarillo",
+   "TX",
+   "13,502",
+   "(806) 378 3000"
+  ],
+  [
+   "City of Colorado Springs Municipal",
+   "COS",
+   "Colorado Springs",
+   "CO",
+   "13,500",
+   "(719) 550 1919"
+  ],
+  [
+   "Dallas-Fort Worth International",
+   "DFW",
+   "Dallas-Fort Worth",
+   "TX",
+   "13,401",
+   "(972) 574 3200"
+  ],
+  [
+   "March ARB",
+   "RIV",
+   "Riverside",
+   "CA",
+   "13,302",
+   "(951) 655 4053"
+  ],
+  [
+   "Yuma MCAS/Yuma International",
+   "NYL",
+   "Yuma",
+   "AZ",
+   "13,300",
+   "(928) 269 3327"
+  ],
+  [
+   "Sheppard AFB/Wichita Falls Municipal",
+   "SPS",
+   "Wichita Falls",
+   "TX",
+   "13,100",
+   ""
+  ],
+  [
+   "Southern California Logistics",
+   "VCV",
+   "Victorville",
+   "CA",
+   "13,052",
+   "(760) 243 1900"
+  ],
+  [
+   "Miami International",
+   "MIA",
+   "Miami",
+   "FL",
+   "13,016",
+   "(305) 876 7077"
+  ],
+  [
+   "Chicago O'Hare International",
+   "ORD",
+   "Chicago",
+   "IL",
+   "13,000",
+   "(773) 686 2200"
+  ],
+  [
+   "Roswell Air Center",
+   "ROW",
+   "Roswell",
+   "NM",
+   "13,000",
+   "(575) 624 6700"
+  ],
+  [
+   "Los Angeles International",
+   "LAX",
+   "Los Angeles",
+   "CA",
+   "12,923",
+   "(424) 646 5292"
+  ],
+  [
+   "Dover AFB",
+   "DOV",
+   "Dover",
+   "DE",
+   "12,903",
+   ""
+  ],
+  [
+   "Lincoln",
+   "LNK",
+   "Lincoln",
+   "NE",
+   "12,901",
+   "(402) 458 2400"
+  ],
+  [
+   "Topeka Regional",
+   "FOE",
+   "Topeka",
+   "KS",
+   "12,803",
+   "(785) 862 2362"
+  ],
+  [
+   "Huntsville International-Carl T Jones Field",
+   "HSV",
+   "Huntsville",
+   "AL",
+   "12,600",
+   "(256) 772 9395"
+  ],
+  [
+   "Cecil",
+   "VQQ",
+   "Jacksonville",
+   "FL",
+   "12,504",
+   "(904) 741 2013"
+  ],
+  [
+   "Mojave Air & Space Port/Rutan Field",
+   "MHV",
+   "Mojave",
+   "CA",
+   "12,503",
+   "(661) 824 2433"
+  ],
+  [
+   "Grissom ARB",
+   "GUS",
+   "Peru",
+   "IN",
+   "12,501",
+   "(765) 688 4340"
+  ],
+  [
+   "Ted Stevens Anchorage International",
+   "ANC",
+   "Anchorage",
+   "AK",
+   "12,400",
+   "(907) 266 2600"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AS",
+   "American Samoa"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "MP",
+   "Northern Mariana Islands"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "81",
+   "78",
+   "49",
+   "11",
+   "8",
+   "Huntsville International-Carl T Jones Field (12,600 feet)"
+  ],
+  [
+   "Alaska",
+   "374",
+   "352",
+   "49",
+   "9",
+   "24",
+   "Ted Stevens Anchorage International (12,400 feet)"
+  ],
+  [
+   "Arizona",
+   "76",
+   "67",
+   "44",
+   "16",
+   "11",
+   "Yuma MCAS/Yuma International (13,300 feet)"
+  ],
+  [
+   "Arkansas",
+   "96",
+   "91",
+   "54",
+   "7",
+   "5",
+   "Arkansas International (11,602 feet)"
+  ],
+  [
+   "California",
+   "238",
+   "213",
+   "122",
+   "57",
+   "25",
+   "March ARB (13,302 feet)"
+  ],
+  [
+   "Colorado",
+   "74",
+   "65",
+   "47",
+   "10",
+   "14",
+   "Denver International (16,000 feet)"
+  ],
+  [
+   "Connecticut",
+   "18",
+   "11",
+   "9",
+   "7",
+   "2",
+   "Bradley International (9,510 feet)"
+  ],
+  [
+   "Delaware",
+   "7",
+   "4",
+   "3",
+   "2",
+   "1",
+   "Dover AFB (12,903 feet)"
+  ],
+  [
+   "District of Columbia",
+   "1",
+   "0",
+   "1",
+   "0",
+   "0",
+   "South Capitol Street (60 feet)"
+  ],
+  [
+   "Florida",
+   "123",
+   "106",
+   "92",
+   "47",
+   "22",
+   "Miami International (13,016 feet)"
+  ],
+  [
+   "Georgia",
+   "105",
+   "102",
+   "77",
+   "14",
+   "8",
+   "Hartsfield/Jackson Atlanta International (12,390 feet)"
+  ],
+  [
+   "Hawaii",
+   "14",
+   "13",
+   "8",
+   "7",
+   "7",
+   "Daniel K Inouye International (12,360 feet)"
+  ],
+  [
+   "Idaho",
+   "129",
+   "125",
+   "23",
+   "6",
+   "6",
+   "Boise Air TRML/Gowen Field (10,000 feet)"
+  ],
+  [
+   "Illinois",
+   "94",
+   "79",
+   "64",
+   "19",
+   "10",
+   "Chicago O'Hare International (13,000 feet)"
+  ],
+  [
+   "Indiana",
+   "120",
+   "102",
+   "61",
+   "13",
+   "4",
+   "Grissom ARB (12,501 feet)"
+  ],
+  [
+   "Iowa",
+   "109",
+   "104",
+   "59",
+   "5",
+   "7",
+   "Des Moines International (9,004 feet)"
+  ],
+  [
+   "Kansas",
+   "133",
+   "121",
+   "49",
+   "10",
+   "7",
+   "Topeka Regional (12,803 feet)"
+  ],
+  [
+   "Kentucky",
+   "59",
+   "59",
+   "42",
+   "6",
+   "5",
+   "Cincinnati/Northern Kentucky International (12,001 feet)"
+  ],
+  [
+   "Louisiana",
+   "72",
+   "71",
+   "35",
+   "13",
+   "7",
+   "Chennault International (10,702 feet)"
+  ],
+  [
+   "Maine",
+   "48",
+   "41",
+   "22",
+   "2",
+   "3",
+   "Bangor International (11,440 feet)"
+  ],
+  [
+   "Maryland",
+   "32",
+   "16",
+   "17",
+   "6",
+   "3",
+   "Baltimore/Washington International Thurgood Marshall (10,503 feet)"
+  ],
+  [
+   "Massachusetts",
+   "35",
+   "26",
+   "21",
+   "12",
+   "6",
+   "Westover ARB/Metro (11,597 feet)"
+  ],
+  [
+   "Michigan",
+   "156",
+   "125",
+   "66",
+   "17",
+   "16",
+   "Detroit Metro Wayne County (12,003 feet)"
+  ],
+  [
+   "Minnesota",
+   "135",
+   "133",
+   "60",
+   "8",
+   "9",
+   "Minneapolis-St Paul International/Wold-Chamberlain (11,006 feet)"
+  ],
+  [
+   "Mississippi",
+   "78",
+   "74",
+   "42",
+   "11",
+   "8",
+   "Key Field (10,003 feet)"
+  ],
+  [
+   "Missouri",
+   "115",
+   "106",
+   "54",
+   "12",
+   "8",
+   "St Louis Lambert International (11,020 feet)"
+  ],
+  [
+   "Montana",
+   "119",
+   "117",
+   "38",
+   "6",
+   "9",
+   "Billings Logan International (10,518 feet)"
+  ],
+  [
+   "Nebraska",
+   "78",
+   "78",
+   "36",
+   "3",
+   "7",
+   "Lincoln (12,901 feet)"
+  ],
+  [
+   "Nevada",
+   "48",
+   "43",
+   "21",
+   "4",
+   "3",
+   "Harry Reid International (14,835 feet)"
+  ],
+  [
+   "New Hampshire",
+   "22",
+   "16",
+   "8",
+   "4",
+   "2",
+   "Portsmouth International at Pease (11,322 feet)"
+  ],
+  [
+   "New Jersey",
+   "37",
+   "17",
+   "23",
+   "6",
+   "3",
+   "Newark Liberty International (11,000 feet)"
+  ],
+  [
+   "New Mexico",
+   "65",
+   "62",
+   "31",
+   "6",
+   "7",
+   "Albuquerque International Sunport (13,793 feet)"
+  ],
+  [
+   "New York",
+   "98",
+   "66",
+   "54",
+   "19",
+   "19",
+   "John F Kennedy International (14,511 feet)"
+  ],
+  [
+   "North Carolina",
+   "87",
+   "75",
+   "65",
+   "14",
+   "12",
+   "Kinston Regional Jetport at Stallings Field (11,498 feet)"
+  ],
+  [
+   "North Dakota",
+   "87",
+   "87",
+   "27",
+   "4",
+   "8",
+   "Hector International (9,001 feet)"
+  ],
+  [
+   "Ohio",
+   "131",
+   "109",
+   "82",
+   "14",
+   "6",
+   "Rickenbacker International (12,103 feet)"
+  ],
+  [
+   "Oklahoma",
+   "123",
+   "116",
+   "56",
+   "10",
+   "4",
+   "Infinity One Oklahoma Spaceport (13,503 feet)"
+  ],
+  [
+   "Oregon",
+   "92",
+   "87",
+   "34",
+   "11",
+   "6",
+   "Portland International (11,000 feet)"
+  ],
+  [
+   "Pennsylvania",
+   "94",
+   "69",
+   "56",
+   "16",
+   "15",
+   "Philadelphia International (12,000 feet)"
+  ],
+  [
+   "Rhode Island",
+   "7",
+   "6",
+   "5",
+   "2",
+   "1",
+   "Rhode Island TF Green International (8,700 feet)"
+  ],
+  [
+   "South Carolina",
+   "60",
+   "57",
+   "41",
+   "9",
+   "6",
+   "Greenville Spartanburg International (11,001 feet)"
+  ],
+  [
+   "South Dakota",
+   "70",
+   "69",
+   "27",
+   "2",
+   "5",
+   "Joe Foss Field (9,000 feet)"
+  ],
+  [
+   "Tennessee",
+   "74",
+   "73",
+   "62",
+   "9",
+   "6",
+   "Frederick W Smith International/Memphis (11,120 feet)"
+  ],
+  [
+   "Texas",
+   "346",
+   "281",
+   "194",
+   "49",
+   "27",
+   "Rick Husband Amarillo International (13,502 feet)"
+  ],
+  [
+   "Utah",
+   "48",
+   "47",
+   "28",
+   "3",
+   "7",
+   "Salt Lake City International (12,002 feet)"
+  ],
+  [
+   "Vermont",
+   "13",
+   "11",
+   "8",
+   "1",
+   "1",
+   "Patrick Leahy Burlington International (8,319 feet)"
+  ],
+  [
+   "Virginia",
+   "64",
+   "54",
+   "46",
+   "11",
+   "10",
+   "Washington Dulles International (11,500 feet)"
+  ],
+  [
+   "Washington",
+   "121",
+   "105",
+   "39",
+   "13",
+   "9",
+   "Grant County International (13,503 feet)"
+  ],
+  [
+   "West Virginia",
+   "30",
+   "25",
+   "19",
+   "8",
+   "7",
+   "Eastern WV Regional/Shepherd Field (8,815 feet)"
+  ],
+  [
+   "Wisconsin",
+   "113",
+   "94",
+   "58",
+   "13",
+   "8",
+   "General Mitchell International (9,990 feet)"
+  ],
+  [
+   "Wyoming",
+   "42",
+   "39",
+   "29",
+   "4",
+   "9",
+   "Casper/Natrona County International (10,165 feet)"
+  ],
+  [
+   "Territories",
+   "21",
+   "21",
+   "10",
+   "8",
+   "12",
+   "Guam International (12,014 feet)"
+  ],
+  [
+   "Total",
+   "4,612",
+   "4,108",
+   "2,267",
+   "576",
+   "435",
+   "Denver International (16,000 feet)"
+  ]
+ ],
+ "facts": {
+  "total": "4,612",
+  "s": [
+   [
+    "Alaska",
+    "374"
+   ],
+   [
+    "Texas",
+    "346"
+   ],
+   [
+    "California",
+    "238"
+   ],
+   [
+    "Michigan",
+    "156"
+   ],
+   [
+    "Minnesota",
+    "135"
+   ]
+  ],
+  "all": "19,014",
+  "pub": "5,007",
+  "privuse": "14,007",
+  "out": "395",
+  "hid": "8",
+  "moved": "6",
+  "airports": "4,394",
+  "sea": "171",
+  "heli": "45",
+  "otherk": "2",
+  "publ": "4,108",
+  "publS": "89 percent",
+  "priv": "482",
+  "mil": "22",
+  "tower": "576",
+  "towerS": "12 percent",
+  "sched": "435",
+  "schedS": "9 percent",
+  "cert": "517",
+  "jet": "2,267",
+  "jetS": "49 percent",
+  "five": "1,832",
+  "fiveS": "42 percent",
+  "ap": "4,394",
+  "middle": "4,299",
+  "first": [
+   [
+    "Denver International",
+    "Colorado",
+    "16,000"
+   ],
+   [
+    "Harry Reid International",
+    "Nevada",
+    "14,835"
+   ],
+   [
+    "John F Kennedy International",
+    "New York",
+    "14,511"
+   ]
+  ],
+  "phone": "4,075"
+ },
+ "bytes": {
+  "csv": 645525,
+  "xlsx": 462026
+ },
+ "extra": [
+  [
+   "Under 2,000 feet",
+   "101",
+   "2 percent",
+   "0 percent",
+   "0",
+   "1"
+  ],
+  [
+   "2,000 to 2,999 feet",
+   "553",
+   "13 percent",
+   "4 percent",
+   "3",
+   "0"
+  ],
+  [
+   "3,000 to 3,999 feet",
+   "1,100",
+   "25 percent",
+   "17 percent",
+   "8",
+   "1"
+  ],
+  [
+   "4,000 to 4,999 feet",
+   "808",
+   "18 percent",
+   "48 percent",
+   "25",
+   "3"
+  ],
+  [
+   "5,000 to 6,999 feet",
+   "1,319",
+   "30 percent",
+   "88 percent",
+   "176",
+   "100"
+  ],
+  [
+   "7,000 to 9,999 feet",
+   "373",
+   "8 percent",
+   "97 percent",
+   "236",
+   "220"
+  ],
+  [
+   "10,000 feet or more",
+   "140",
+   "3 percent",
+   "98 percent",
+   "128",
+   "110"
+  ]
+ ]
+}

@@ -1,0 +1,1007 @@
+{
+ "slug": "transit_agencies",
+ "total": 2297,
+ "columns": [
+  "Agency",
+  "Name on the bus",
+  "Department",
+  "Address",
+  "City",
+  "State",
+  "ZIP",
+  "Website",
+  "Type",
+  "Service",
+  "Vehicles at peak",
+  "People in the service area",
+  "Square miles",
+  "NTD ID"
+ ],
+ "show": [
+  0,
+  4,
+  5,
+  8,
+  10,
+  7
+ ],
+ "top": [
+  [
+   "MTA New York City Transit",
+   "Brooklyn",
+   "NY",
+   "Unit of a transit agency",
+   "10,226",
+   "www.mta.info"
+  ],
+  [
+   "New Jersey Transit Corporation",
+   "Newark",
+   "NJ",
+   "Other public corporation",
+   "3,432",
+   "www.njtransit.com"
+  ],
+  [
+   "Los Angeles County Metropolitan Transportation Authority",
+   "Los Angeles",
+   "CA",
+   "Transit authority",
+   "2,747",
+   "www.metro.net"
+  ],
+  [
+   "Washington Metropolitan Area Transit Authority",
+   "Washington",
+   "DC",
+   "Transit authority",
+   "2,608",
+   "www.wmata.com"
+  ],
+  [
+   "Chicago Transit Authority",
+   "Chicago",
+   "IL",
+   "Transit authority",
+   "2,575",
+   "www.transitchicago.com"
+  ],
+  [
+   "Pace, the Suburban Bus Division of the Regional Transportation Authority",
+   "Arlington Heights",
+   "IL",
+   "Transit authority",
+   "2,481",
+   "www.pacebus.com"
+  ],
+  [
+   "King County",
+   "Seattle",
+   "WA",
+   "City or county",
+   "2,417",
+   "metro.kingcounty.gov"
+  ],
+  [
+   "Massachusetts Bay Transportation Authority",
+   "Boston",
+   "MA",
+   "Transit authority",
+   "2,199",
+   "www.mbta.com"
+  ],
+  [
+   "Southeastern Pennsylvania Transportation Authority",
+   "Philadelphia",
+   "PA",
+   "Transit authority",
+   "1,933",
+   "www.septa.org"
+  ],
+  [
+   "Maryland Transit Administration",
+   "Baltimore",
+   "MD",
+   "State agency",
+   "1,814",
+   "www.mta.maryland.gov"
+  ],
+  [
+   "Metropolitan Transit Authority of Harris County, Texas",
+   "Houston",
+   "TX",
+   "Transit authority",
+   "1,717",
+   "www.ridemetro.org"
+  ],
+  [
+   "County of Miami-Dade",
+   "Miami",
+   "FL",
+   "City or county",
+   "1,342",
+   "www.miamidade.gov/transit"
+  ],
+  [
+   "Northeast Illinois Regional Commuter Railroad Corporation",
+   "Chicago",
+   "IL",
+   "Transit authority",
+   "1,316",
+   "www.metrarail.com"
+  ],
+  [
+   "Utah Transit Authority",
+   "Salt Lake City",
+   "UT",
+   "Transit authority",
+   "1,206",
+   "www.rideuta.com"
+  ],
+  [
+   "Access Services",
+   "El Monte",
+   "CA",
+   "Transit authority",
+   "1,187",
+   "accessla.org"
+  ],
+  [
+   "MTA Bus Company",
+   "New York",
+   "NY",
+   "Unit of a transit agency",
+   "1,179",
+   "www.mta.info"
+  ],
+  [
+   "Metro-North Commuter Railroad Company, dba: MTA Metro-North Railroad",
+   "New York",
+   "NY",
+   "Unit of a transit agency",
+   "1,149",
+   "www.mta.info"
+  ],
+  [
+   "Dallas Area Rapid Transit",
+   "Dallas",
+   "TX",
+   "Transit authority",
+   "1,082",
+   "www.dart.org"
+  ],
+  [
+   "MTA Long Island Rail Road",
+   "New York",
+   "NY",
+   "Unit of a transit agency",
+   "1,079",
+   "www.mta.info/lirr"
+  ],
+  [
+   "Denver Regional Transportation District",
+   "Denver",
+   "CO",
+   "Transit authority",
+   "1,053",
+   "www.rtd-denver.com"
+  ],
+  [
+   "Orange County Transportation Authority",
+   "Orange",
+   "CA",
+   "Transit authority",
+   "921",
+   "www.octa.net"
+  ],
+  [
+   "Metropolitan Atlanta Rapid Transit Authority",
+   "Atlanta",
+   "GA",
+   "Transit authority",
+   "861",
+   "www.itsmarta.com"
+  ],
+  [
+   "Tri-County Metropolitan Transportation District of Oregon",
+   "Portland",
+   "OR",
+   "Transit authority",
+   "851",
+   "www.trimet.org"
+  ],
+  [
+   "City and County of San Francisco",
+   "San Francisco",
+   "CA",
+   "City or county",
+   "783",
+   "www.sfmta.com"
+  ],
+  [
+   "San Diego Metropolitan Transit System",
+   "San Diego",
+   "CA",
+   "Transit authority",
+   "769",
+   "www.sdmts.com"
+  ]
+ ],
+ "stateNames": [
+  [
+   "AL",
+   "Alabama"
+  ],
+  [
+   "AK",
+   "Alaska"
+  ],
+  [
+   "AS",
+   "American Samoa"
+  ],
+  [
+   "AZ",
+   "Arizona"
+  ],
+  [
+   "AR",
+   "Arkansas"
+  ],
+  [
+   "CA",
+   "California"
+  ],
+  [
+   "CO",
+   "Colorado"
+  ],
+  [
+   "CT",
+   "Connecticut"
+  ],
+  [
+   "DE",
+   "Delaware"
+  ],
+  [
+   "DC",
+   "District of Columbia"
+  ],
+  [
+   "FL",
+   "Florida"
+  ],
+  [
+   "GA",
+   "Georgia"
+  ],
+  [
+   "GU",
+   "Guam"
+  ],
+  [
+   "HI",
+   "Hawaii"
+  ],
+  [
+   "ID",
+   "Idaho"
+  ],
+  [
+   "IL",
+   "Illinois"
+  ],
+  [
+   "IN",
+   "Indiana"
+  ],
+  [
+   "IA",
+   "Iowa"
+  ],
+  [
+   "KS",
+   "Kansas"
+  ],
+  [
+   "KY",
+   "Kentucky"
+  ],
+  [
+   "LA",
+   "Louisiana"
+  ],
+  [
+   "ME",
+   "Maine"
+  ],
+  [
+   "MD",
+   "Maryland"
+  ],
+  [
+   "MA",
+   "Massachusetts"
+  ],
+  [
+   "MI",
+   "Michigan"
+  ],
+  [
+   "MN",
+   "Minnesota"
+  ],
+  [
+   "MS",
+   "Mississippi"
+  ],
+  [
+   "MO",
+   "Missouri"
+  ],
+  [
+   "MT",
+   "Montana"
+  ],
+  [
+   "NE",
+   "Nebraska"
+  ],
+  [
+   "NV",
+   "Nevada"
+  ],
+  [
+   "NH",
+   "New Hampshire"
+  ],
+  [
+   "NJ",
+   "New Jersey"
+  ],
+  [
+   "NM",
+   "New Mexico"
+  ],
+  [
+   "NY",
+   "New York"
+  ],
+  [
+   "NC",
+   "North Carolina"
+  ],
+  [
+   "ND",
+   "North Dakota"
+  ],
+  [
+   "MP",
+   "Northern Mariana Islands"
+  ],
+  [
+   "OH",
+   "Ohio"
+  ],
+  [
+   "OK",
+   "Oklahoma"
+  ],
+  [
+   "OR",
+   "Oregon"
+  ],
+  [
+   "PA",
+   "Pennsylvania"
+  ],
+  [
+   "PR",
+   "Puerto Rico"
+  ],
+  [
+   "RI",
+   "Rhode Island"
+  ],
+  [
+   "SC",
+   "South Carolina"
+  ],
+  [
+   "SD",
+   "South Dakota"
+  ],
+  [
+   "TN",
+   "Tennessee"
+  ],
+  [
+   "TX",
+   "Texas"
+  ],
+  [
+   "VI",
+   "US Virgin Islands"
+  ],
+  [
+   "UT",
+   "Utah"
+  ],
+  [
+   "VT",
+   "Vermont"
+  ],
+  [
+   "VA",
+   "Virginia"
+  ],
+  [
+   "WA",
+   "Washington"
+  ],
+  [
+   "WV",
+   "West Virginia"
+  ],
+  [
+   "WI",
+   "Wisconsin"
+  ],
+  [
+   "WY",
+   "Wyoming"
+  ]
+ ],
+ "states": [
+  [
+   "Alabama",
+   "39",
+   "631",
+   "23",
+   "0",
+   "Birmingham-Jefferson County Transit Authority"
+  ],
+  [
+   "Alaska",
+   "31",
+   "372",
+   "10",
+   "1",
+   "Municipality of Anchorage"
+  ],
+  [
+   "Arizona",
+   "48",
+   "2,045",
+   "16",
+   "3",
+   "Regional Public Transportation Authority"
+  ],
+  [
+   "Arkansas",
+   "15",
+   "645",
+   "7",
+   "2",
+   "Central Arkansas Development Council"
+  ],
+  [
+   "California",
+   "210",
+   "17,698",
+   "47",
+   "30",
+   "Los Angeles County Metropolitan Transportation Authority"
+  ],
+  [
+   "Colorado",
+   "51",
+   "2,149",
+   "37",
+   "4",
+   "Denver Regional Transportation District"
+  ],
+  [
+   "Connecticut",
+   "20",
+   "979",
+   "2",
+   "3",
+   "Connecticut Department of Transportation - CTTRANSIT - Hartford Division"
+  ],
+  [
+   "Delaware",
+   "2",
+   "459",
+   "0",
+   "1",
+   "Delaware Transit Corporation"
+  ],
+  [
+   "District of Columbia",
+   "3",
+   "2,721",
+   "0",
+   "1",
+   "Washington Metropolitan Area Transit Authority"
+  ],
+  [
+   "Florida",
+   "71",
+   "5,951",
+   "16",
+   "10",
+   "County of Miami-Dade"
+  ],
+  [
+   "Georgia",
+   "82",
+   "2,176",
+   "58",
+   "2",
+   "Metropolitan Atlanta Rapid Transit Authority"
+  ],
+  [
+   "Hawaii",
+   "4",
+   "941",
+   "2",
+   "2",
+   "City and County of Honolulu"
+  ],
+  [
+   "Idaho",
+   "18",
+   "332",
+   "6",
+   "0",
+   "Ada County Highway District"
+  ],
+  [
+   "Illinois",
+   "98",
+   "7,983",
+   "41",
+   "7",
+   "Chicago Transit Authority"
+  ],
+  [
+   "Indiana",
+   "68",
+   "1,222",
+   "41",
+   "1",
+   "Indianapolis and Marion County Public Transportation"
+  ],
+  [
+   "Iowa",
+   "40",
+   "1,123",
+   "24",
+   "2",
+   "Des Moines Area Regional Transit Authority"
+  ],
+  [
+   "Kansas",
+   "87",
+   "684",
+   "73",
+   "0",
+   "Johnson County Kansas"
+  ],
+  [
+   "Kentucky",
+   "34",
+   "1,665",
+   "24",
+   "6",
+   "Transit Authority of River City"
+  ],
+  [
+   "Louisiana",
+   "49",
+   "700",
+   "34",
+   "1",
+   "New Orleans Regional Transit Authority"
+  ],
+  [
+   "Maine",
+   "23",
+   "464",
+   "11",
+   "1",
+   "Penquis Community Action Program"
+  ],
+  [
+   "Maryland",
+   "26",
+   "2,741",
+   "6",
+   "3",
+   "Maryland Transit Administration"
+  ],
+  [
+   "Massachusetts",
+   "24",
+   "4,060",
+   "4",
+   "6",
+   "Massachusetts Bay Transportation Authority"
+  ],
+  [
+   "Michigan",
+   "88",
+   "3,388",
+   "58",
+   "8",
+   "City of Detroit"
+  ],
+  [
+   "Minnesota",
+   "48",
+   "2,294",
+   "30",
+   "3",
+   "Metropolitan Council"
+  ],
+  [
+   "Mississippi",
+   "26",
+   "526",
+   "22",
+   "0",
+   "Ms Coast Transportation Authority"
+  ],
+  [
+   "Missouri",
+   "34",
+   "1,390",
+   "21",
+   "4",
+   "Bi-State Development Agency of the Missouri-Illinois Metropolitan District"
+  ],
+  [
+   "Montana",
+   "45",
+   "378",
+   "32",
+   "0",
+   "Missoula Urban Transportation District"
+  ],
+  [
+   "Nebraska",
+   "61",
+   "508",
+   "53",
+   "1",
+   "Regional Metropolitan Transit Authority of Omaha"
+  ],
+  [
+   "Nevada",
+   "19",
+   "1,293",
+   "9",
+   "2",
+   "Regional Transportation Commission of Southern Nevada"
+  ],
+  [
+   "New Hampshire",
+   "11",
+   "140",
+   "5",
+   "0",
+   "Cooperative Alliance for Seacoast Transportation"
+  ],
+  [
+   "New Jersey",
+   "27",
+   "4,173",
+   "3",
+   "1",
+   "New Jersey Transit Corporation"
+  ],
+  [
+   "New Mexico",
+   "35",
+   "565",
+   "13",
+   "2",
+   "New Mexico Department of Transportation"
+  ],
+  [
+   "New York",
+   "70",
+   "16,938",
+   "29",
+   "12",
+   "MTA New York City Transit"
+  ],
+  [
+   "North Carolina",
+   "104",
+   "2,691",
+   "59",
+   "5",
+   "City of Charlotte North Carolina"
+  ],
+  [
+   "North Dakota",
+   "28",
+   "380",
+   "19",
+   "0",
+   "City of Fargo"
+  ],
+  [
+   "Ohio",
+   "69",
+   "2,802",
+   "40",
+   "7",
+   "The Greater Cleveland Regional Transit Authority"
+  ],
+  [
+   "Oklahoma",
+   "39",
+   "1,048",
+   "19",
+   "2",
+   "KI BOIS Community Action Foundation, Inc."
+  ],
+  [
+   "Oregon",
+   "47",
+   "1,743",
+   "28",
+   "4",
+   "Tri-County Metropolitan Transportation District of Oregon"
+  ],
+  [
+   "Pennsylvania",
+   "52",
+   "4,831",
+   "23",
+   "6",
+   "Southeastern Pennsylvania Transportation Authority"
+  ],
+  [
+   "Rhode Island",
+   "2",
+   "304",
+   "0",
+   "1",
+   "Rhode Island Public Transit Authority"
+  ],
+  [
+   "South Carolina",
+   "28",
+   "674",
+   "10",
+   "0",
+   "Charleston Area Regional Transportation Authority"
+  ],
+  [
+   "South Dakota",
+   "21",
+   "398",
+   "12",
+   "0",
+   "Community Transit of Watertown/Sisseton, Inc."
+  ],
+  [
+   "Tennessee",
+   "26",
+   "1,469",
+   "8",
+   "4",
+   "Metropolitan Transit Authority"
+  ],
+  [
+   "Texas",
+   "74",
+   "7,419",
+   "20",
+   "10",
+   "Metropolitan Transit Authority of Harris County, Texas"
+  ],
+  [
+   "Utah",
+   "9",
+   "1,353",
+   "5",
+   "1",
+   "Utah Transit Authority"
+  ],
+  [
+   "Vermont",
+   "10",
+   "515",
+   "7",
+   "1",
+   "Green Mountain Transit Authority"
+  ],
+  [
+   "Virginia",
+   "40",
+   "2,511",
+   "15",
+   "5",
+   "Potomac and Rappahannock Transportation Commission"
+  ],
+  [
+   "Washington",
+   "61",
+   "6,005",
+   "27",
+   "9",
+   "King County"
+  ],
+  [
+   "West Virginia",
+   "19",
+   "448",
+   "10",
+   "0",
+   "West Virginia University"
+  ],
+  [
+   "Wisconsin",
+   "81",
+   "1,331",
+   "53",
+   "2",
+   "Milwaukee County"
+  ],
+  [
+   "Wyoming",
+   "28",
+   "207",
+   "25",
+   "0",
+   "Southern Teton Area Rapid Transit"
+  ],
+  [
+   "Territories",
+   "52",
+   "616",
+   "9",
+   "1",
+   "Metropolitan Bus Authority"
+  ],
+  [
+   "Total",
+   "2,297",
+   "126,079",
+   "1,146",
+   "177",
+   "MTA New York City Transit"
+  ]
+ ],
+ "facts": {
+  "total": "2,297",
+  "s": [
+   [
+    "California",
+    "210"
+   ],
+   [
+    "North Carolina",
+    "104"
+   ],
+   [
+    "Illinois",
+    "98"
+   ],
+   [
+    "Michigan",
+    "88"
+   ],
+   [
+    "Kansas",
+    "87"
+   ]
+  ],
+  "raw": "2,897",
+  "veh": "126,079",
+  "rural": "1,146",
+  "ruralS": "50 percent",
+  "city": "1,134",
+  "cityS": "49 percent",
+  "auth": "417",
+  "non": "362",
+  "tribe": "140",
+  "priv": "65",
+  "uni": "24",
+  "small": "987",
+  "smallS": "44 percent",
+  "smallV": "4 percent",
+  "big": "44",
+  "bigV": "48 percent",
+  "middle": "12",
+  "first": [
+   [
+    "MTA New York City Transit",
+    "10,226"
+   ],
+   [
+    "New Jersey Transit Corporation",
+    "3,432"
+   ],
+   [
+    "Los Angeles County Metropolitan Transportation Authority",
+    "2,747"
+   ],
+   [
+    "Washington Metropolitan Area Transit Authority",
+    "2,608"
+   ],
+   [
+    "Chicago Transit Authority",
+    "2,575"
+   ]
+  ],
+  "blank": "79",
+  "web": "2,225",
+  "dup": "74",
+  "asset": "429",
+  "stater": "54",
+  "otherr": "43",
+  "dba": "1,360"
+ },
+ "bytes": {
+  "csv": 360073,
+  "xlsx": 236046
+ },
+ "extra": [
+  [
+   "1 to 5 vehicles",
+   "560",
+   "25 percent",
+   "1,688",
+   "1 percent",
+   "City or county (67 percent)"
+  ],
+  [
+   "6 to 10 vehicles",
+   "427",
+   "19 percent",
+   "3,308",
+   "3 percent",
+   "City or county (59 percent)"
+  ],
+  [
+   "11 to 25 vehicles",
+   "607",
+   "27 percent",
+   "10,210",
+   "8 percent",
+   "City or county (55 percent)"
+  ],
+  [
+   "26 to 100 vehicles",
+   "450",
+   "20 percent",
+   "21,613",
+   "17 percent",
+   "Transit authority (38 percent)"
+  ],
+  [
+   "101 to 500 vehicles",
+   "130",
+   "6 percent",
+   "28,195",
+   "22 percent",
+   "Transit authority (62 percent)"
+  ],
+  [
+   "More than 500 vehicles",
+   "44",
+   "2 percent",
+   "61,065",
+   "48 percent",
+   "Transit authority (68 percent)"
+  ]
+ ]
+}
